@@ -1,0 +1,28 @@
+{
+  "status": "frozen",
+  "allowlist": [
+    "REPORT.md",
+    "SHA256SUMS",
+    "entry-evidence.json",
+    "loader-evidence.json",
+    "publication_manifest.json",
+    "runtime/build_probe.py",
+    "runtime/observe_probe.lua",
+    "runtime/results/run.json",
+    "runtime/results/runtime.json",
+    "runtime/results/source-integrity.json",
+    "runtime/run_probe.py",
+    "scripts/inspect_entry_selector.py",
+    "scripts/inspect_loader.py",
+    "scripts/verify_runtime.py",
+    "validation.json"
+  ],
+  "excludes": [
+    "All other sibling/private/runtime working directories",
+    "Original EXE, scenario archive and block copy",
+    "Extracted program/table/font/image bytes",
+    "Generated fixture EXE, Lua case file, runtime config/logs",
+    "Private decompilation and scratch notes"
+  ],
+  "scope": "Read-only static loader and bounded script selector proof; six original E8 handler pairs on a private block64 copy; no real archive command executed"
+}

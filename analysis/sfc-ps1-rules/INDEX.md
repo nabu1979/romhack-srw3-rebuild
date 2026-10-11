@@ -16,6 +16,7 @@
 - `ps1/counter-action/`: 原action label、防御/回避選択96件、命中末尾128件。
 - `integration/weapon-hit-encoding/`: 同名3武器のunsigned/signed表現差、21原命令gate。
 - `ps1/name-mapping/`: stat ID→name token→dictionary→fontの限定復号。
+- `ps1/flag68-entry/`: file/block selectorとentry2の局所接続、原E8 handler6case（計12呼出し）。
 - `ps1/flag68/` と `integration/ps1-flag68-runtime/`: 実script命令境界と自作script原VM6件。
 - `ps1/`: self-relative data parser、能力/改造/成長/戦闘coreの静的調査、限定Ghidra script、Python tests、scenario flag候補。
 - `integration/compare_upgrades.py` と `upgrade-comparison.json`: 同じ5段での増分・費用差。ID一致による機体対応はしない。

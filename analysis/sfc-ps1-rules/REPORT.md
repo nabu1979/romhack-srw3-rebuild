@@ -39,7 +39,7 @@ PS1ディスクの製品番号・トラック・検証履歴は[工具検証](..
 - PS1: 各項目4bit、5項目。menu上限は状態flag68により5/10段。HP +200、装甲 +50、運動 +3。EN/限界は最初4回 +5、その後 +10。
 - SFCのHP9999は改造前のmenu拒否条件。算術routineの飽和は65535であり、9999へ丸める実装ではない。人工入力HP9900から10200になることも独立bsnesで確認した。
 - PS1の能力加算helperは加算0ならcapを適用せず無変更。通常の正の加算のcapと、異常base入力の扱いを分ける必要がある。
-- PS1の10段解禁時点は未確定。原VMでのflag書込み6件と、scenario archive block64 entry2の特定命令境界は確認したが、ゲーム内でそこへ到達する条件・時期は未確定。block番号をシナリオ番号とみなさない。
+- PS1の10段解禁時点は未確定。原VMでのflag書込み6件、block64 entry2の命令境界に加え、selector64・読込済みbufferからentry2を選ぶ局所経路を[6caseで照合](ps1/flag68-entry/REPORT.md)した。selector64になる物語上の条件・時期は未確定。block番号をシナリオ番号とみなさない。
 
 対応コードと再生成可能な比較は [compare_upgrades.py](integration/compare_upgrades.py)、[upgrade-comparison.json](integration/upgrade-comparison.json)。
 
@@ -92,6 +92,7 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | SFC名前resolver/武器list/glyph転送→bsnes | 25/25一致 | pointer6、list1、glyph18。全UI/codecではない |
 | SFC集中/必中/ひらめきの限定slice→bsnes | 46/46一致 | override順、回避半減、直感飽和、確定当否時のPRNG進行 |
 | PS1原VM flag書込み→Redux/OpenBIOS | 6/6一致 | 自作script、flag67/68/69、bit保持。scenario/menu到達は別 |
+| PS1原E8 handlerのentry選択/VMへの受渡し→Redux/OpenBIOS | 6/6 case一致 | 実block64の私有copy。archive命令実行前で停止。各caseでE8を2回 |
 | PS1防御/回避のpost-call判断block→Redux/OpenBIOS | 96/96一致 | 予測値を人工入力。65/76・比率70/71・残HP境界。全AIではない |
 | PS1命中末尾→Redux/OpenBIOS | 128/128一致 | 回避/かく乱の半減、100cap、必中。ひらめき早期returnは別 |
 | PS1 policyの原byte移設slice→Redux/OpenBIOS | 108/108一致 | 元29命令/5branchを監査。前処理・callees・全AIは未実行 |

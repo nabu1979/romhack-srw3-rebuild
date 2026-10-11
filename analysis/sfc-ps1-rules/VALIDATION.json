@@ -50,7 +50,8 @@
       "flag_vm": 6,
       "counter_decision": 96,
       "hit_tail": 128,
-      "policy_relocated_branch_slices": 108
+      "policy_relocated_branch_slices": 108,
+      "scenario_entry_select_call_pairs": 6
     }
   },
   "self_authored_interpreter_cases": {
@@ -67,7 +68,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit a86a2c0aa08793ace17c0f7d7ab65e8be0f45ec4",
+  "ci_workflow": "none in repository at parent commit 32f15a00f11a61a95ae49d6b1de9b1ef2a473271",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -77,6 +78,8 @@
     "ps1_counter_consumers": 40,
     "weapon_hit_encoding": 21,
     "ps1_policy": 53,
-    "ps1_policy_level_subject": 87
+    "ps1_policy_level_subject": 87,
+    "ps1_scenario_loader": 39,
+    "ps1_scenario_entry": 64
   }
 }

@@ -1,0 +1,230 @@
+{
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+  "kind": "Static original-word and bounded-byte evidence; no gameplay reachability claim",
+  "dispatch_separation": {
+    "main_table": "0x8011dc08",
+    "bf_main_slot": "0x8011df04",
+    "bf_handler": "0x800ba230",
+    "bf_subtable": "0x80122b90",
+    "bf02_subslot": "0x80122b98",
+    "bf07_subslot": "0x80122bac",
+    "opcode06_main_slot": "0x8011dc20",
+    "opcode06_handler": "0x80069e40",
+    "opcode06_semantics": "Push argument pointer+4, add little-endian relative u32 to argument pointer, return F000"
+  },
+  "selector_handler": {
+    "opcode": 232,
+    "address": "0x800c02a8",
+    "table_base_global": "0x8013bd40",
+    "selection": "FF02 replaces high byte with current state+12, then resolves low byte 2 from loaded block",
+    "selected_pointer_global": "0x80156488",
+    "selection_return": "0x6002",
+    "call_arg": "0xfffa",
+    "call_saves_return": "VM argument pointer + 2",
+    "call_sets_vm_pointer_at": "0x800c04e8",
+    "call_return": "0xf000"
+  },
+  "first_pair": {
+    "select_at": "0x80016d60",
+    "call_at": "0x80016d63",
+    "guard_start": "0x80016d56",
+    "required_current_selector": 74,
+    "selector_64_branch_target": "0x80016d69",
+    "selector_64_result": "Skips this pair",
+    "equal_path_command": {
+      "pc": "0x80016d5d",
+      "opcode": 196,
+      "subopcode": 0,
+      "parameter": 0,
+      "handler": "0x800c2598",
+      "effect": "state+10=0; preserves state+12 and BD40; unconditional return6002"
+    },
+    "f3_semantics": "Compare [8015649C] with u16 at argument+2; unequal adds signed u16 at argument+0 to argument pointer and returns F000; equal returns6004"
+  },
+  "second_pair": {
+    "local_subroutine_start": "0x80016feb",
+    "long_relative_callsite": "0x80010be4",
+    "select_at": "0x80016ff5",
+    "call_at": "0x80016ff8",
+    "return_to": "0x80016ffb",
+    "prefix_lengths": [
+      {
+        "pc": "0x80016feb",
+        "opcode": 208,
+        "subopcode": 3,
+        "argument_bytes": 5
+      },
+      {
+        "pc": "0x80016ff1",
+        "opcode": 192,
+        "subopcode": 0,
+        "argument_bytes": 1
+      },
+      {
+        "pc": "0x80016ff3",
+        "opcode": 191,
+        "subopcode": 7,
+        "argument_bytes": 1
+      }
+    ],
+    "prefix_writes": [
+      "D0/03 clears flags224..255, changing state+BC..BF only",
+      "C0/00 resets [BD28] unit buffer length0x4A0, state halfwords+34,+36,+38, and state+10A length0x534",
+      "BF/07 clears gp+F0 only"
+    ],
+    "prefix_preserves": [
+      "current selector at state+12",
+      "loaded block pointer global BD40"
+    ],
+    "precondition": "Control enters 16FEB with current selector64 and block64 already loaded into the buffer addressed by BD40"
+  },
+  "numeric_resolution": {
+    "block": 64,
+    "entry_index": 2,
+    "block_file_offset": "0x98dd0",
+    "relative_slot_file_offset": "0x98dd8",
+    "relative_delta": "0xe8d",
+    "entry_file_offset": "0x99c65",
+    "first_opcode": 161
+  },
+  "word_gates": {
+    "0x8011df18": "0x800c2554",
+    "0x80122cb0": "0x800c2598",
+    "0x800c256c": "0x24632cb0",
+    "0x800c25a8": "0x90420001",
+    "0x800c25b0": "0xa0620010",
+    "0x800c25b8": "0x24026002",
+    "0x8011dc20": "0x80069e40",
+    "0x80069e54": "0x8ca5bf78",
+    "0x80069e64": "0x24a20004",
+    "0x80069e68": "0xac620000",
+    "0x80069e74": "0x90a20003",
+    "0x80069e78": "0x90a30002",
+    "0x80069e7c": "0x90a40001",
+    "0x80069e80": "0x21600",
+    "0x80069e84": "0x31c00",
+    "0x80069e8c": "0x42200",
+    "0x80069e90": "0x90a30000",
+    "0x80069e9c": "0xa22821",
+    "0x80069ea4": "0xac25bf78",
+    "0x80069eac": "0x3402f000",
+    "0x800ba248": "0x24632b90",
+    "0x800ba254": "0x8c420000",
+    "0x800ba25c": "0x40f809",
+    "0x8011dfa8": "0x800c02a8",
+    "0x8011df04": "0x800ba230",
+    "0x8011dfd4": "0x800c1bc8",
+    "0x80122b98": "0x800ba2dc",
+    "0x80122bac": "0x800ba330",
+    "0x80122bb0": "0x800ba33c",
+    "0x80122b6c": "0x800b9f2c",
+    "0x80122d20": "0x800c2ff8",
+    "0x800b9f9c": "0x24026005",
+    "0x800c3044": "0x24026001",
+    "0x800ba330": "0xaf8000f0",
+    "0x800ba338": "0x24026001",
+    "0x800ba2e8": "0x90430012",
+    "0x800ba2f0": "0xac43649c",
+    "0x800ba2f8": "0x24026001",
+    "0x800c1be8": "0x14820003",
+    "0x800c1bf4": "0x24026004",
+    "0x800c1c10": "0xa31821",
+    "0x800c1c18": "0xac23bf78",
+    "0x800c02bc": "0x90c20001",
+    "0x800c02c0": "0x90c30000",
+    "0x800c031c": "0x104000b0",
+    "0x800c05ec": "0x90420012",
+    "0x800c05f0": "0x306300ff",
+    "0x800c05f8": "0x432825",
+    "0x800c061c": "0x8c84bd40",
+    "0x800c0620": "0xc01a5ef",
+    "0x800c0624": "0x30a500ff",
+    "0x800c062c": "0xae026488",
+    "0x800c03c0": "0x24026002",
+    "0x800c04c8": "0x24420002",
+    "0x800c04cc": "0xac820000",
+    "0x800c04d4": "0x8c426488",
+    "0x800c04e8": "0xac22bf78",
+    "0x800c04f0": "0x3402f000",
+    "0x80069d30": "0x90430000",
+    "0x80069d34": "0x24420001",
+    "0x80069d38": "0xaf820288",
+    "0x80069d3c": "0xaf83028c",
+    "0x8013bd28": "0x8019a218",
+    "0x8013bd3c": "0x8019b9c0"
+  },
+  "inspected_span_hashes": {
+    "c4_dispatch_and_setter": {
+      "start": "0x800c2554",
+      "end_exclusive": "0x800c25bc",
+      "sha256": "65a2eecad3355e68295ac4c33374e210530de57e231cb521316442e1d1c75854"
+    },
+    "long_relative_call": {
+      "start": "0x80069e40",
+      "end_exclusive": "0x80069eb0",
+      "sha256": "552d028ae92b3bf63807c17a8f4605d84b485a7b8bb0b4251e489fff261b2532"
+    },
+    "bf_subdispatch": {
+      "start": "0x800ba230",
+      "end_exclusive": "0x800ba274",
+      "sha256": "c53933c00d00feb60cabc377b82d058906e523ef3e3ea03b68b588552cf2f1cc"
+    },
+    "selector": {
+      "start": "0x800c02a8",
+      "end_exclusive": "0x800c0664",
+      "sha256": "a2b44e24939515d0cc2fab582cdfd10d204c2c92551d07da550b8b6ae74fa79b"
+    },
+    "relative_resolver": {
+      "start": "0x800697bc",
+      "end_exclusive": "0x800697f8",
+      "sha256": "dc3e33a71788da100bf20d821275ff73d6920c919bbc2ea7352dfe8132c79ded"
+    },
+    "range_clear": {
+      "start": "0x800b9f2c",
+      "end_exclusive": "0x800b9fb8",
+      "sha256": "2fe78329e5d578959fdefa895c351bb6109646d1dc8718f6620cf88448b6b428"
+    },
+    "single_flag_clear": {
+      "start": "0x800ba4e0",
+      "end_exclusive": "0x800ba528",
+      "sha256": "ea89979f6f3c3d471571dceba439efc572764699c7f65b15d25c35e7e71be335"
+    },
+    "unit_reset": {
+      "start": "0x800c2ff8",
+      "end_exclusive": "0x800c3050",
+      "sha256": "52e3e66638a454fbeb0cdcc1b67e6bfeb1fdc74783292e27e297fa1eda21ccb3"
+    },
+    "unit_records_reset": {
+      "start": "0x800c71a0",
+      "end_exclusive": "0x800c7250",
+      "sha256": "6ca33b6b4d7cf5dfbcfb5a6a34fc81180d74fa4aa2734c69fb8f8cec750d063d"
+    },
+    "zero_wrapper": {
+      "start": "0x800b2270",
+      "end_exclusive": "0x800b2290",
+      "sha256": "4e4ae1bde58687de9219dacdf3e9532e38b77a60fbfdc6d56e39e3cd0d53ff9d"
+    },
+    "zero_bytes": {
+      "start": "0x80069824",
+      "end_exclusive": "0x80069848",
+      "sha256": "0f25efbc6d8cafa59153e4ea8322951bdbcc58406ff18872983a578e8641f6cf"
+    },
+    "selector_copy": {
+      "start": "0x800ba2dc",
+      "end_exclusive": "0x800ba2fc",
+      "sha256": "9d369e6e91aebf38c1eb0f3db0ccf49aab4e49f2a5922e12f975c8a08199c00d"
+    },
+    "selector_compare": {
+      "start": "0x800c1bc8",
+      "end_exclusive": "0x800c1c24",
+      "sha256": "60b5853ba9f73cfa08a061ab5e36103b1d9cb1c75fd7a8584d40a28a502c9fae"
+    }
+  },
+  "limits": [
+    "Long-callsite 10BE4 is established, but reachability from common table entry3 startup is not proved",
+    "Do not call neighboring builtin script entry8 an established caller",
+    "No semantic story/stage title, victory/intermission label, or game-progress condition for selecting64 is established",
+    "Buffer nonaliasing is checked against original EXE globals; arbitrary externally corrupted pointers are out of scope"
+  ]
+}

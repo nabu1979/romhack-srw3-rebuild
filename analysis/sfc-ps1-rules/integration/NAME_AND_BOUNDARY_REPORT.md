@@ -46,17 +46,21 @@ SFC pilot3は短名アムロ、full nameは「アムロ レイ」。PS1 pilot151
 
 damage201/HP101では切上げ見込み101により回避を選ぶ。実際の防御damageは切捨て100なので、数値だけならHP1が残る場合でも選択は変わらない。再構成で両方をfloorへ統一するとSFCの挙動を変える。
 
-policy bitsごとの入口条件も確認したが、武器選択AI全体やPS1対応routineの全比較は未完了。SFC仕様の境界を確定した成果であり、両版のAI差分全量を説明したものではない。
+[後続の戦闘境界比較](COMBAT_BOUNDARY_REPORT.md)で、PS1の二択核とpolicy主分岐まで接続した。武器選択AI全体や特殊gateは未完了で、両版のAI差分全量を説明したものではない。
 
 ## 4. PS1の5/10段flagは、書込み経路と解禁時点を分けた
 
 [flag68解析](../ps1/flag68/REPORT.md)で、D0/00/u16のscript命令がstate+A8 bit08を立てることを、原VM＋setter/getterの自作6ケースで確認した。実scenario block64のentry2から52bytes先にある命令境界も確認できた。
 
-ただしarchive block64を「第64話」と呼ばない。entryの選択条件・scenario名・待機解除・後段のflag変更は別途必要で、現時点では「何話で10段が解禁」とはまだ断定しない。menuが同じbitで5/10を選ぶことは静的consumerで確認済み。
+続く[entry選択元の追跡](../ps1/flag68-entry/REPORT.md)で、file ID14が3_SCE.BIN、state+0x12のselector64がblock64を選ぶ接続を確認した。通常の別buffer配置で、selector64・block64読込済みの状態から共通subroutine80016FEBへ入ると、E8 FF02でentry2を選びE8 FFFAでVMへ渡す。別候補のselector74条件は64では通らない。
+
+原E8 handlerを実block64の私有copyに対して6case実行し、entry2 pointer選択・returnstack・PC・flagsが一致した。1caseでE8を2回、内部resolverを1回呼ぶ。archiveの先頭命令を実行する前で停止しており、既存D0/68の原VM6caseとは別の限定実行である。
+
+ただしarchive block64を「第64話」と呼ばない。selector64が設定される物語上の条件、共通subroutineの全startup到達条件、scenario名、graphics/audio待機解除、後段のflag変更は残る。現時点では「何話で10段が解禁」とは断定しない。menuが同じbitで5/10を選ぶことは静的consumerで確認済み。
 
 ## 次の比較単位
 
 - 同名アムロslotの使用シナリオ/portraitを追って、変換先候補を絞る。
 - 対応するガンダムの残りの武器field、pilot能力名、各modifierの順序を比較する。
-- SFCの防御/回避境界をPS1のAI/行動選択接続点と対応付ける。
+- 判明した行動選択接続点に必要なSFC入力adapter、武器選択AIの残り、限定selector条件の意味を整理する。
 - 既存UIや改造本体の実装を先行させず、確定したconsumerと不明な到達条件から移植工数を分ける。

@@ -1,0 +1,95 @@
+{
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+  "instruction_gates": 39,
+  "instruction_addresses": [
+    "0x800ba248",
+    "0x800ba244",
+    "0x800ba25c",
+    "0x800ba280",
+    "0x800ba288",
+    "0x800ba29c",
+    "0x800ba2a4",
+    "0x800ba2b4",
+    "0x800ba2c0",
+    "0x800ba2c4",
+    "0x800b21a0",
+    "0x800b21a4",
+    "0x800b21ac",
+    "0x800b21b0",
+    "0x800b21b8",
+    "0x800b21bc",
+    "0x80058ff4",
+    "0x80059000",
+    "0x8005902c",
+    "0x80059038",
+    "0x80059044",
+    "0x80059050",
+    "0x8005906c",
+    "0x80059070",
+    "0x80059114",
+    "0x80059118",
+    "0x80059124",
+    "0x80059128",
+    "0x80059138",
+    "0x8005913c",
+    "0x80059140",
+    "0x80059344",
+    "0x80059348",
+    "0x8005934c",
+    "0x80059350",
+    "0x80059358",
+    "0x800dfaa8",
+    "0x800dfab0",
+    "0x800dfab4"
+  ],
+  "pointer_gates": {
+    "0x8011df04": "0x800ba230",
+    "0x80122b90": "0x800ba274",
+    "0x80122b94": "0x800ba2b0",
+    "0x8011d170": "0x80010200"
+  },
+  "selector": {
+    "field": "u8([8013BD3C]+0x12)",
+    "setter": "BF/00 -> 800BA274; old value copied to +0x13",
+    "loader": "BF/01 -> 800BA2B0 -> 800B2198",
+    "input": 64
+  },
+  "file": {
+    "index": 14,
+    "table": "0x8011d138",
+    "slot": "0x8011d170",
+    "string_address": "0x80010200",
+    "path": "\\THIRD\\3_SCE.BIN",
+    "filename_consumer": "0x8005931c"
+  },
+  "archive": {
+    "block_index": 64,
+    "slot": "0x200",
+    "start": "0x98dd0",
+    "end_exclusive": "0x9bf48",
+    "length": 12664,
+    "formula": "slot=8*index; start=slot+u32(slot); end=slot+4+u32(slot+4)",
+    "entry_index": 2,
+    "entry": "0x99c65",
+    "entry_relative": "0xe95",
+    "flag68_offset": "0x99c99",
+    "flag68_distance_from_entry": 52
+  },
+  "destination": {
+    "pointer": "0x8013bd40",
+    "initialization_witness": "0x800dfab4",
+    "assigned_base": "0x800d45c4"
+  },
+  "preconditions": [
+    "Generic loader requires I/O state [80150D50]==2",
+    "Indexed header pointer [8011D0B8+4*14] must be initialized; initial EXE value is FFFFFFFF",
+    "The selected archive data must have been loaded into [8013BD40] before E8/FF02; E8 does not load the file"
+  ],
+  "limits": [
+    "Static loader/I/O connection only, not a completed CD read",
+    "state+12 is called a selector; no story-number or stage-name assertion",
+    "No total archive block-count assertion",
+    "No full search for all writes of selector64"
+  ]
+}

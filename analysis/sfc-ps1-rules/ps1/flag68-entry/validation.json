@@ -1,0 +1,34 @@
+{
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+  "loader_instruction_gates": 39,
+  "loader_pointer_gates": 4,
+  "entry_word_gates": 64,
+  "entry_inspected_spans": 13,
+  "runtime_cases": 6,
+  "original_e8_handler_calls": 12,
+  "internal_resolver_calls": 6,
+  "first_runtime": {
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 0.8675652300007641,
+    "max_child_rss_kib": 217664,
+    "original_file_modified": false,
+    "retail_bios_used": false
+  },
+  "fresh_public_source_replay": {
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 0.8172097560018301,
+    "max_child_rss_kib": 217668,
+    "original_file_modified": false,
+    "retail_bios_used": false
+  },
+  "replay_observation_byte_identical": true,
+  "source_integrity_reproduced": true,
+  "python_sources_compiled": true,
+  "all_json_parsed": true,
+  "retail_entry_executed": false,
+  "scenario_commands_executed": false,
+  "disc_read_executed": false
+}

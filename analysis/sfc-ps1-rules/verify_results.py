@@ -28,6 +28,9 @@ def main():
     flag = read('integration/ps1-flag68-runtime/results/runtime.json')
     assert flag['all_pass'] and len(flag['cases']) == 6 and all(c['pass'] for c in flag['cases'])
     assert read('integration/ps1-flag68-runtime/results/probe-manifest.json')['original_payload_unchanged']
+    entry_root = ROOT/'ps1/flag68-entry'
+    subprocess.run([sys.executable,str(entry_root/'scripts/verify_runtime.py'),
+        str(entry_root/'runtime/results')],check=True,stdout=subprocess.DEVNULL)
     policy_root = ROOT/'ps1/counter-policy'
     subprocess.run([sys.executable,str(policy_root/'scripts/verify_runtime.py'),
         str(policy_root/'runtime/results/runtime.json')],check=True,stdout=subprocess.DEVNULL)
@@ -83,7 +86,7 @@ def main():
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 416 bounded SFC bsnes + 620 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 416 bounded SFC bsnes + 626 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Scope: full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':

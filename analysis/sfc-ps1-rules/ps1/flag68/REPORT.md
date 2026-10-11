@@ -4,6 +4,8 @@
 
 PS1単品SLPS-02530の改造menuは、state `+A8 bit08` が0なら5段、1なら10段にする。今回、**自作scriptを原VMで実行してflag68の書込みを確認**し、実scenario archiveの候補1か所を単なるbyte一致から「entryから辿れる命令境界」へ進めた。
 
+後続の[entry選択元の追跡](../flag68-entry/REPORT.md)で、selector64とblock64読込を前提にした局所callerと原E8 handler6caseを確認した。以下の命令境界証拠と組み合わせるが、全startup経路の証明ではない。
+
 物語上の解禁時点はまだ未確定。block64を「第64話」と呼ばず、entry2が何のeventとして選ばれるかも別の確認事項として残す。
 
 ## 1. 同じbitへ接続する経路
