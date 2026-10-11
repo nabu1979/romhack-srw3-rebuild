@@ -1,6 +1,6 @@
 # 比較の入口
 
-最初に [REPORT.md](REPORT.md) を読む。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
+最初に [方式候補・未決事項・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)、次に [REPORT.md](REPORT.md) を読む。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
 
 追加の入口は[同一対象と境界](integration/NAME_AND_BOUNDARY_REPORT.md)、[戦闘境界](integration/COMBAT_BOUNDARY_REPORT.md)。
 
@@ -11,6 +11,9 @@
 - `sfc/hit-resolution/`: 共有PRNG・mod100・通常/反撃当否のmodel、bsnes240件の結果。
 - `sfc/name-mapping/`: ガンダム/アムロ/武器3種の名前consumer、辞書、font。独立bsnes25件。
 - `sfc/spirit-hit/`: 集中・必中・ひらめきのstatus producer/consumerと限定bsnes46件。
+- `sfc/level-display/`: 保存/作業levelと数字表示の対応、8件の独立bsnes照合。
+- `ps1/level-display/`: 2つの表示consumer、256 model入力と12件の原数字出力routine照合。
+- [表示levelと成長基準](integration/LEVEL_BASELINE_REPORT.md): 内部値の±1変換と累積基準の差を区別。
 - `sfc/counter-ai/`: 防御/回避選択のstrict不等号と丸め。独立bsnes34件。
 - `ps1/counter-policy/`: packed4分類・levelのdebug同定・限定script上の攻守対応。原byte移設108件。
 - `ps1/counter-action/`: 原action label、防御/回避選択96件、命中末尾128件。
@@ -51,6 +54,8 @@ python ps1/name-mapping/scripts/test_name_decoder.py
 python sfc/sfc_rules.py /path/to/owned_exact.sfc --output /tmp/sfc-evidence.json
 python sfc/name-mapping/test_name_evidence.py --rom /path/to/owned_exact.sfc
 python sfc/spirit-hit/test_spirit_hit.py --rom /path/to/owned_exact.sfc
+python sfc/level-display/test_level_display.py --rom /path/to/owned_exact.sfc
+python ps1/level-display/scripts/check_renderer.py /path/to/owned_exact_boot.exe --output /tmp/ps1-level-evidence.json
 SFC_ROM=/path/to/owned_exact.sfc python -m unittest discover -s sfc -p 'test_sfc_rules.py' -v
 python ps1/scripts/inspect_srw3_rules.py /path/to/owned_exact_boot.exe --output /tmp/ps1-evidence.json
 python integration/compare_upgrades.py --sfc-evidence /tmp/sfc-evidence.json --ps1-evidence /tmp/ps1-evidence.json --output /tmp/upgrade-comparison.json

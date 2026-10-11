@@ -1,0 +1,48 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "checked_instruction_or_table_words": 92,
+  "format_address": "0x8013BD6C",
+  "format": "%ld",
+  "ui_consumers": [
+    {
+      "function": "0x80098FCC",
+      "load": "0x800992E4",
+      "call": "0x800992E8"
+    },
+    {
+      "function": "0x80099C9C",
+      "load": "0x80099FD0",
+      "call": "0x80099FD4"
+    }
+  ],
+  "input": "lbu effective_pilot[2] from pointer at 0x8013BD30",
+  "wrapper": "0x80071C40",
+  "decimal_formatter": "0x8010A820",
+  "arithmetic_model_test_count": 256,
+  "numeric_compensation": 0,
+  "handler_registration": {
+    "table": "0x8015C640",
+    "index_1": "0x80098FCC",
+    "index_4": "0x80099C9C"
+  },
+  "handler_dispatch": "0x8006B8E8..0x8006B910",
+  "selected_screen_templates": [
+    {
+      "index": 1,
+      "address": "0x80035241",
+      "level_label_address": "0x800352aa",
+      "label": "\u30ec\u30d9\u30eb",
+      "glyphs": "DB C8 DA",
+      "label_reading_source": "Previously bitmap-verified sparse mapping in name-mapping/scripts/inspect_names.py"
+    },
+    {
+      "index": 8,
+      "address": "0x800354c6",
+      "level_label_address": "0x80035503",
+      "label": "\u30ec\u30d9\u30eb",
+      "glyphs": "DB C8 DA",
+      "label_reading_source": "Previously bitmap-verified sparse mapping in name-mapping/scripts/inspect_names.py"
+    }
+  ],
+  "scope": "Static byte-checked chain and exhaustive byte-domain arithmetic replay; no live-game execution or screenshot."
+}

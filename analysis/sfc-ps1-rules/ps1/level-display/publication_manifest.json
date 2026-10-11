@@ -1,0 +1,25 @@
+{
+  "status": "frozen",
+  "allowlist": [
+    "REPORT.md",
+    "SHA256SUMS",
+    "publication_manifest.json",
+    "renderer-evidence.json",
+    "runtime/build_probe.py",
+    "runtime/observe_probe.lua",
+    "runtime/results/run.json",
+    "runtime/results/runtime.json",
+    "runtime/results/source-integrity.json",
+    "runtime/run_probe.py",
+    "scripts/check_renderer.py",
+    "scripts/verify_runtime.py",
+    "validation.json"
+  ],
+  "scope": "PS1 pilot byte-level numeric display identity; two original UI consumer sites, original decimal/glyph/ring routines; 12 original-code CPU boundary cases and 256 distinct model checks",
+  "excludes": [
+    "Source and fixture EXE",
+    "All private files, disassembly/decompilation and runtime work directories",
+    "Font or image assets",
+    "Generated Lua inputs and emulator logs/configuration"
+  ]
+}

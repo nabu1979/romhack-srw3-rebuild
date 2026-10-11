@@ -20,7 +20,7 @@ def main():
     assert core['case_count'] == core['passed'] == len(core['cases']) == 36
     assert all(c['passed'] for c in core['cases'])
     assert all(v['unchanged'] for v in core['spans'].values())
-    for folder, count in [('counter-ai',34),('name-mapping',25),('spirit-hit',46)]:
+    for folder, count in [('counter-ai',34),('name-mapping',25),('spirit-hit',46),('level-display',8)]:
         extra = read(f'sfc/{folder}/bsnes_results.json')
         assert extra['case_count'] == extra['passed'] == len(extra['cases']) == count
         assert all(c['passed'] for c in extra['cases'])
@@ -31,6 +31,9 @@ def main():
     entry_root = ROOT/'ps1/flag68-entry'
     subprocess.run([sys.executable,str(entry_root/'scripts/verify_runtime.py'),
         str(entry_root/'runtime/results')],check=True,stdout=subprocess.DEVNULL)
+    level_root = ROOT/'ps1/level-display'
+    subprocess.run([sys.executable,str(level_root/'scripts/verify_runtime.py'),
+        str(level_root/'runtime/results')],check=True,stdout=subprocess.DEVNULL)
     policy_root = ROOT/'ps1/counter-policy'
     subprocess.run([sys.executable,str(policy_root/'scripts/verify_runtime.py'),
         str(policy_root/'runtime/results/runtime.json')],check=True,stdout=subprocess.DEVNULL)
@@ -86,7 +89,7 @@ def main():
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 416 bounded SFC bsnes + 626 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 424 bounded SFC bsnes + 638 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Scope: full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':

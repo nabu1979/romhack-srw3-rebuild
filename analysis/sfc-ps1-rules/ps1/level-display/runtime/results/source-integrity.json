@@ -1,0 +1,57 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "526c64f81a1faa887402fdd3b763cf3b08b94307f7abf9e24748c79424a61a23",
+  "original_payload_unchanged": true,
+  "retail_entry_executed": false,
+  "whole_UI_executed": false,
+  "entry": "0x80160000",
+  "done": "0x80160880",
+  "levels": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    49,
+    50,
+    98,
+    99,
+    100,
+    254,
+    255
+  ],
+  "ring_base": "0x8013c188",
+  "slice": {
+    "source": "0x800992d8",
+    "second_identical_source": "0x80099fc4",
+    "length": 24,
+    "copied_address": "0x80168004",
+    "copy_byte_identical": true,
+    "sha256": "6dd223da9e5d87aecb92168235d2b7343ec1b1db693d75a03537f016f4a4d338",
+    "JAL_original_target": "0x80071c40",
+    "JAL_copied_target": "0x80071c40",
+    "adapter": "Own move s7,ra before slice; jr s7/nop after slice; original JAL return stays within copied slice"
+  },
+  "regions": {
+    "number_wrapper": {
+      "address": "0x80071c40",
+      "length": 456,
+      "sha256": "dbfca23d74670609ff4f01dfd0acbcfe409bd60e4d2dacb9a68c48bfbde2c55a"
+    },
+    "decimal_formatter": {
+      "address": "0x8010a820",
+      "length": 2180,
+      "sha256": "c702c2056b9bc97c05c08e1ef3d6c21139a55995a3fc2975137b6435652c7c59"
+    },
+    "digit_mapper": {
+      "address": "0x80072ddc",
+      "length": 256,
+      "sha256": "c0b6030eaaed07dc15f6a37dd07cd3c3ee5799fbe08ab7ebb4946b517a4f101d"
+    },
+    "UI_ring_writer": {
+      "address": "0x80072acc",
+      "length": 784,
+      "sha256": "54ffe28821a420b2ea4febaa6387a79283062ede1f954ae961efe5c81834173b"
+    }
+  }
+}

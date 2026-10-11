@@ -1,0 +1,30 @@
+{
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "static_instruction_or_table_gates": 92,
+  "arithmetic_model_tests": 256,
+  "CPU_runtime_cases": 12,
+  "first_successful_runtime": {
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 0.8673825830046553,
+    "max_child_rss_kib": 217716,
+    "original_file_modified": false,
+    "retail_bios_used": false
+  },
+  "fresh_public_source_replay": {
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 0.8176703189965338,
+    "max_child_rss_kib": 217296,
+    "original_file_modified": false,
+    "retail_bios_used": false
+  },
+  "replay_observations_byte_identical": true,
+  "original_two_UI_consumer_slices_byte_identical": true,
+  "relocated_JAL_target_preserved": true,
+  "python_sources_compiled": true,
+  "all_json_parsed": true,
+  "initial_harness_issue": "One generated Lua case file had an extra closing brace; rejected before fixture execution, corrected before successful runs",
+  "retail_entry_executed": false,
+  "whole_UI_executed": false
+}

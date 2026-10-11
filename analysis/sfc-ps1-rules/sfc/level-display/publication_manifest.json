@@ -1,0 +1,54 @@
+{
+  "publication_allowlist": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 8100,
+      "sha256": "096cbc7504e0910005b8dda8912deffea24872fcd9bc49578ad2b70353b2d3cf"
+    },
+    {
+      "path": "level_rules.py",
+      "bytes": 1119,
+      "sha256": "103f2af5b40cfa321db4e124c9ceb4eecba45f5868c69caa1cf75e2e601f1841"
+    },
+    {
+      "path": "level_evidence.py",
+      "bytes": 2664,
+      "sha256": "76a10e8ae28d767b7d4b646978b41202ec36bb2c60d2ba8b2894886674f3bd3d"
+    },
+    {
+      "path": "build_and_run.py",
+      "bytes": 5800,
+      "sha256": "3334c9820f7dfd299bea290b25550b4f05532b46da1796ac74e6ba1d2448f939"
+    },
+    {
+      "path": "test_level_display.py",
+      "bytes": 2488,
+      "sha256": "142e89d25f0f0a9c3a5b2454996223768c1f01d9d3635cd8580779146941408a"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 7551,
+      "sha256": "9ddd0d0311aebcfbbca0fc03e2d16e5e866565190a8e5aa7d4f58c02fff662f5"
+    },
+    {
+      "path": "bsnes_results.json",
+      "bytes": 9752,
+      "sha256": "9a1b9e89087442c56b658a669458cc260feb61e1510508fbdc79b72dcd067a60"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 731,
+      "sha256": "ab2738b436ebfe56d965551a9b4abd6df0cfa4998035dedeb8382a0207897d22"
+    }
+  ],
+  "exclude": [
+    "private/",
+    "private-bsnes/",
+    "storage-private/",
+    "__pycache__/"
+  ],
+  "dependencies": [
+    "../sfc_rules.py",
+    "../REPRODUCTION.md"
+  ]
+}

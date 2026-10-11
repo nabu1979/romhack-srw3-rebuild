@@ -1,0 +1,491 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "a96a2b927356964ce595516322495e2e592872cb09cc973d199ab1dc1e00f479",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 20,
+  "bootstrap_bytes": 1911,
+  "case_count": 8,
+  "passed": 8,
+  "output_fields": [
+    "working_level",
+    "growth_steps",
+    "control",
+    "accuracy",
+    "attack",
+    "reaction",
+    "sp",
+    "queue_length_byte",
+    "queue_first_digit",
+    "queue_second_digit_or_0",
+    "queue_write_pointer",
+    "glyph1",
+    "glyph2",
+    "queue_read_pointer"
+  ],
+  "spans": {
+    "roster_growth_working_bridge": {
+      "file_start": "0x2547",
+      "file_end_exclusive": "0x258a",
+      "source_sha256": "8078edb6b53da7a62957ba968c3671787c8d3e47aa4de9fb8ad22468ef677367",
+      "fixture_sha256": "8078edb6b53da7a62957ba968c3671787c8d3e47aa4de9fb8ad22468ef677367",
+      "unchanged": true
+    },
+    "growth_dispatch_and_core": {
+      "file_start": "0x2669",
+      "file_end_exclusive": "0x2739",
+      "source_sha256": "76c6136712ce635b930e08501ee636cdaf9eb863b532f315ec25be4985751ce3",
+      "fixture_sha256": "76c6136712ce635b930e08501ee636cdaf9eb863b532f315ec25be4985751ce3",
+      "unchanged": true
+    },
+    "growth_tables": {
+      "file_start": "0x22ab7",
+      "file_end_exclusive": "0x22f21",
+      "source_sha256": "08789ca0a01a1f431d6e39dfcac6d0915cbb19d3a2d50ddca33bfbb6e2899752",
+      "fixture_sha256": "08789ca0a01a1f431d6e39dfcac6d0915cbb19d3a2d50ddca33bfbb6e2899752",
+      "unchanged": true
+    },
+    "pilot3_pointer": {
+      "file_start": "0x20006",
+      "file_end_exclusive": "0x20008",
+      "source_sha256": "4aeac6b71a3c07c37b023e4e1d5eba1813c322c0f6f7b6730732bf03e20749e5",
+      "fixture_sha256": "4aeac6b71a3c07c37b023e4e1d5eba1813c322c0f6f7b6730732bf03e20749e5",
+      "unchanged": true
+    },
+    "pilot3_record": {
+      "file_start": "0x20182",
+      "file_end_exclusive": "0x2019a",
+      "source_sha256": "3d2e1a5aeba819b5968fd6f229014cc39bf5438290281bc0a81e790304811287",
+      "fixture_sha256": "3d2e1a5aeba819b5968fd6f229014cc39bf5438290281bc0a81e790304811287",
+      "unchanged": true
+    },
+    "ui_level_to_decimal": {
+      "file_start": "0xcb23",
+      "file_end_exclusive": "0xcb2a",
+      "source_sha256": "b487a8da1324f90d3403b39cf639a814fc449175a349b6f9efa341a165e30c16",
+      "fixture_sha256": "b487a8da1324f90d3403b39cf639a814fc449175a349b6f9efa341a165e30c16",
+      "unchanged": true
+    },
+    "decimal_formatter": {
+      "file_start": "0x2b8b",
+      "file_end_exclusive": "0x2bc9",
+      "source_sha256": "5d5f3da0637500fd6047b3f285313cb38c4d0cf58aba1446fc791de42203c4d9",
+      "fixture_sha256": "5d5f3da0637500fd6047b3f285313cb38c4d0cf58aba1446fc791de42203c4d9",
+      "unchanged": true
+    },
+    "queue_write": {
+      "file_start": "0x2ad7",
+      "file_end_exclusive": "0x2aee",
+      "source_sha256": "a9e8e7533424a92d44c535a69d2da42598c83dafefe6070f5d125270b2db27cc",
+      "fixture_sha256": "a9e8e7533424a92d44c535a69d2da42598c83dafefe6070f5d125270b2db27cc",
+      "unchanged": true
+    },
+    "queue_read": {
+      "file_start": "0x2b13",
+      "file_end_exclusive": "0x2b2a",
+      "source_sha256": "f875a27f95c0308f2fd53bd827d17116110ce5a2ea4a118ba2c435bb241a67b6",
+      "fixture_sha256": "f875a27f95c0308f2fd53bd827d17116110ce5a2ea4a118ba2c435bb241a67b6",
+      "unchanged": true
+    },
+    "f5_numeric_consumer": {
+      "file_start": "0x4e9f",
+      "file_end_exclusive": "0x4ecf",
+      "source_sha256": "e21d8724458151c9754877af6721ab2d3ccb18bb069965593ce20814e5535b15",
+      "fixture_sha256": "e21d8724458151c9754877af6721ab2d3ccb18bb069965593ce20814e5535b15",
+      "unchanged": true
+    },
+    "numeric_glyph_fetch": {
+      "file_start": "0x4d9e",
+      "file_end_exclusive": "0x4dc6",
+      "source_sha256": "64d0a9ec69da0f1e33bcf02039f211d00b372aae4249821e092028fe6f743679",
+      "fixture_sha256": "64d0a9ec69da0f1e33bcf02039f211d00b372aae4249821e092028fe6f743679",
+      "unchanged": true
+    },
+    "level_template_label_and_format": {
+      "file_start": "0x1d0fc",
+      "file_end_exclusive": "0x1d102",
+      "source_sha256": "5075c684bd069312bb1ba72c4d67577a4c4d3b6a71f77a16df65aaac86d7c6ce",
+      "fixture_sha256": "5075c684bd069312bb1ba72c4d67577a4c4d3b6a71f77a16df65aaac86d7c6ce",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "reset": [
+      0,
+      4
+    ],
+    "bootstrap": [
+      1572864,
+      1574775
+    ],
+    "after_working_copy_sink": [
+      9610,
+      9611
+    ],
+    "after_ui_decimal_sink": [
+      52010,
+      52013
+    ],
+    "after_f5_handler_sink": [
+      18436,
+      18437
+    ],
+    "glyph_fetch_adapter": [
+      32512,
+      32516
+    ]
+  },
+  "cases": [
+    {
+      "raw_roster_level": 0,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 35,
+        "accuracy": 56,
+        "attack": 16,
+        "reaction": 60,
+        "sp": 70
+      },
+      "expected": [
+        0,
+        0,
+        35,
+        56,
+        16,
+        60,
+        70,
+        1,
+        48,
+        0,
+        2,
+        0,
+        48,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        0,
+        35,
+        56,
+        16,
+        60,
+        70,
+        1,
+        48,
+        0,
+        2,
+        0,
+        48,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 1,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 36,
+        "accuracy": 59,
+        "attack": 18,
+        "reaction": 62,
+        "sp": 72
+      },
+      "expected": [
+        1,
+        1,
+        36,
+        59,
+        18,
+        62,
+        72,
+        1,
+        49,
+        0,
+        2,
+        0,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        1,
+        1,
+        36,
+        59,
+        18,
+        62,
+        72,
+        1,
+        49,
+        0,
+        2,
+        0,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 2,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 38,
+        "accuracy": 61,
+        "attack": 21,
+        "reaction": 63,
+        "sp": 74
+      },
+      "expected": [
+        2,
+        2,
+        38,
+        61,
+        21,
+        63,
+        74,
+        1,
+        50,
+        0,
+        2,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        2,
+        2,
+        38,
+        61,
+        21,
+        63,
+        74,
+        1,
+        50,
+        0,
+        2,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 9,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 48,
+        "accuracy": 80,
+        "attack": 37,
+        "reaction": 75,
+        "sp": 88
+      },
+      "expected": [
+        9,
+        9,
+        48,
+        80,
+        37,
+        75,
+        88,
+        1,
+        57,
+        0,
+        2,
+        0,
+        57,
+        2
+      ],
+      "actual_bsnes": [
+        9,
+        9,
+        48,
+        80,
+        37,
+        75,
+        88,
+        1,
+        57,
+        0,
+        2,
+        0,
+        57,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 10,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 49,
+        "accuracy": 84,
+        "attack": 39,
+        "reaction": 77,
+        "sp": 90
+      },
+      "expected": [
+        10,
+        10,
+        49,
+        84,
+        39,
+        77,
+        90,
+        2,
+        49,
+        48,
+        3,
+        49,
+        48,
+        3
+      ],
+      "actual_bsnes": [
+        10,
+        10,
+        49,
+        84,
+        39,
+        77,
+        90,
+        2,
+        49,
+        48,
+        3,
+        49,
+        48,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 50,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 106,
+        "accuracy": 234,
+        "attack": 130,
+        "reaction": 156,
+        "sp": 170
+      },
+      "expected": [
+        50,
+        50,
+        106,
+        234,
+        130,
+        156,
+        170,
+        2,
+        53,
+        48,
+        3,
+        53,
+        48,
+        3
+      ],
+      "actual_bsnes": [
+        50,
+        50,
+        106,
+        234,
+        130,
+        156,
+        170,
+        2,
+        53,
+        48,
+        3,
+        53,
+        48,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 98,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 193,
+        "accuracy": 255,
+        "attack": 242,
+        "reaction": 255,
+        "sp": 255
+      },
+      "expected": [
+        98,
+        98,
+        193,
+        255,
+        242,
+        255,
+        255,
+        2,
+        57,
+        56,
+        3,
+        57,
+        56,
+        3
+      ],
+      "actual_bsnes": [
+        98,
+        98,
+        193,
+        255,
+        242,
+        255,
+        255,
+        2,
+        57,
+        56,
+        3,
+        57,
+        56,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "raw_roster_level": 99,
+      "pilot_id": 3,
+      "expected_stats": {
+        "control": 198,
+        "accuracy": 255,
+        "attack": 244,
+        "reaction": 255,
+        "sp": 255
+      },
+      "expected": [
+        99,
+        99,
+        198,
+        255,
+        244,
+        255,
+        255,
+        2,
+        57,
+        57,
+        3,
+        57,
+        57,
+        3
+      ],
+      "actual_bsnes": [
+        99,
+        99,
+        198,
+        255,
+        244,
+        255,
+        255,
+        2,
+        57,
+        57,
+        3,
+        57,
+        57,
+        3
+      ],
+      "passed": true
+    }
+  ]
+}

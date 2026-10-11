@@ -25,7 +25,8 @@
     "ps1_counter_action": 15,
     "weapon_hit_encoding": 6,
     "sfc_spirit_hit": 8,
-    "ps1_counter_policy": 14
+    "ps1_counter_policy": 14,
+    "sfc_level_display": 7
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -41,7 +42,8 @@
       "focus_preparation": 16,
       "focus_core_evade_override": 12,
       "spirit_direction_override": 8,
-      "prior_capability_zero": 4
+      "prior_capability_zero": 4,
+      "level_display": 8
     },
     "ps1_redux_openbios": {
       "stat_helpers": 54,
@@ -51,7 +53,8 @@
       "counter_decision": 96,
       "hit_tail": 128,
       "policy_relocated_branch_slices": 108,
-      "scenario_entry_select_call_pairs": 6
+      "scenario_entry_select_call_pairs": 6,
+      "level_numeric_display": 12
     }
   },
   "self_authored_interpreter_cases": {
@@ -68,7 +71,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit 32f15a00f11a61a95ae49d6b1de9b1ef2a473271",
+  "ci_workflow": "none in repository at parent commit 7f0e3a979fde7c5da34e78d5f4830bb5b6fc6b0a",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -80,6 +83,15 @@
     "ps1_policy": 53,
     "ps1_policy_level_subject": 87,
     "ps1_scenario_loader": 39,
-    "ps1_scenario_entry": 64
+    "ps1_scenario_entry": 64,
+    "ps1_level_instruction_or_table_gates": 92
+  },
+  "separate_model_checks": {
+    "ps1_numeric_display": 256
+  },
+  "implementation_status": {
+    "engine_selected": false,
+    "game_body_implementation_started": false,
+    "runtime_target": "not confirmed in the verified conversation for this project"
   }
 }
