@@ -20,7 +20,7 @@ def main():
     assert core['case_count'] == core['passed'] == len(core['cases']) == 36
     assert all(c['passed'] for c in core['cases'])
     assert all(v['unchanged'] for v in core['spans'].values())
-    for folder, count in [('counter-ai',34),('name-mapping',25)]:
+    for folder, count in [('counter-ai',34),('name-mapping',25),('spirit-hit',46)]:
         extra = read(f'sfc/{folder}/bsnes_results.json')
         assert extra['case_count'] == extra['passed'] == len(extra['cases']) == count
         assert all(c['passed'] for c in extra['cases'])
@@ -28,6 +28,14 @@ def main():
     flag = read('integration/ps1-flag68-runtime/results/runtime.json')
     assert flag['all_pass'] and len(flag['cases']) == 6 and all(c['pass'] for c in flag['cases'])
     assert read('integration/ps1-flag68-runtime/results/probe-manifest.json')['original_payload_unchanged']
+    counter_root = ROOT/'ps1/counter-action'
+    subprocess.run([sys.executable,str(counter_root/'scripts/verify_runtime.py'),
+        str(counter_root/'runtime/results/runtime.json')],check=True,stdout=subprocess.DEVNULL)
+    counter_integrity = read('ps1/counter-action/runtime/results/source-integrity.json')
+    assert counter_integrity['original_payload_unchanged']
+    weapons = read('integration/weapon-hit-encoding/evidence.json')
+    assert len(weapons['samples']) == 3 and all(c['selected_weapon_terms_equal'] for c in weapons['samples'])
+    assert len(weapons['instruction_gates']) == 21 and all(c['matches'] for c in weapons['instruction_gates'])
     hit = read('sfc/hit-resolution/bsnes_results.json')
     assert hit['case_count'] == hit['passed'] == len(hit['cases']) == 240
     assert all(v['unchanged'] for v in hit['spans'].values())
@@ -72,7 +80,7 @@ def main():
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 370 bounded SFC bsnes + 288 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 416 bounded SFC bsnes + 512 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Scope: full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':

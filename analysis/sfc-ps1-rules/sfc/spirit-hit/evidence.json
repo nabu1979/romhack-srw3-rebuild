@@ -1,0 +1,181 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "spirits": [
+    {
+      "spirit_id": 9,
+      "status_bit": "0x1000",
+      "setter_cpu": "0x2e9d6",
+      "dispatch_slot_file": "0x168c7",
+      "name_key": "0x1919",
+      "name_table_cpu": "0x6f4cf",
+      "name_pointer_slot_file": "0x37501",
+      "name_cpu": "0x6f57d",
+      "name_file": "0x3757d",
+      "name_bytes": "f0 89 f0 58",
+      "name_with_terminator_sha256": "7692abe42729306725c0fee1edf1f73fd3750e4d14ee3851fec87e51628fccbe",
+      "glyph_codes": [
+        "0x189",
+        "0x158"
+      ],
+      "text": "必中"
+    },
+    {
+      "spirit_id": 10,
+      "status_bit": "0x800",
+      "setter_cpu": "0x2e9ef",
+      "dispatch_slot_file": "0x168c9",
+      "name_key": "0x191a",
+      "name_table_cpu": "0x6f4cf",
+      "name_pointer_slot_file": "0x37503",
+      "name_cpu": "0x6f582",
+      "name_file": "0x37582",
+      "name_bytes": "71 88 80 4c",
+      "name_with_terminator_sha256": "76418d50a18fcbeeb1562ffc7169af0b649f53bfa099ea4f4fc6f08f29ff95af",
+      "glyph_codes": [
+        "0x71",
+        "0x88",
+        "0x80",
+        "0x4c"
+      ],
+      "text": "ひらめき"
+    },
+    {
+      "spirit_id": 12,
+      "status_bit": "0x400",
+      "setter_cpu": "0x2ea21",
+      "dispatch_slot_file": "0x168cd",
+      "name_key": "0x191c",
+      "name_table_cpu": "0x6f4cf",
+      "name_pointer_slot_file": "0x37507",
+      "name_cpu": "0x6f58c",
+      "name_file": "0x3758c",
+      "name_bytes": "f1 f5 f0 58",
+      "name_with_terminator_sha256": "42f2ba31af3397b6b2d722dffc9cfb9cc5bc9884acbbc49fec2df8f9a883201f",
+      "glyph_codes": [
+        "0x2f5",
+        "0x158"
+      ],
+      "text": "集中"
+    }
+  ],
+  "font": {
+    "base_cpu": "0x108856",
+    "base_file": "0x80856",
+    "selected_glyphs": [
+      {
+        "code": "0x4c",
+        "reading": "き",
+        "file": "0x80d16",
+        "bytes": 16,
+        "sha256": "9f051ad86d1ae08827ab93700812acf18d8a13d07dfe2183535ea40399c118de"
+      },
+      {
+        "code": "0x71",
+        "reading": "ひ",
+        "file": "0x80f66",
+        "bytes": 16,
+        "sha256": "9820bb42fcbb07a36cc6f82a7a2fa7c74f537e46c15defc6f85ec4926cec51ea"
+      },
+      {
+        "code": "0x80",
+        "reading": "め",
+        "file": "0x81056",
+        "bytes": 16,
+        "sha256": "d0109b7013aaf08275820f77f5742f34743e3d8ff9fa60a0668574e3c4037c8d"
+      },
+      {
+        "code": "0x88",
+        "reading": "ら",
+        "file": "0x810d6",
+        "bytes": 16,
+        "sha256": "d00c45ff61bfa2ef232904d8a03fd97e5075a485cd023ef14293681696613194"
+      },
+      {
+        "code": "0x158",
+        "reading": "中",
+        "file": "0x82356",
+        "bytes": 32,
+        "sha256": "bf0a8cdfa4bdccc03bbb0e6ed10866b4cb61640c0901bdb389850201673e3331"
+      },
+      {
+        "code": "0x189",
+        "reading": "必",
+        "file": "0x82976",
+        "bytes": 32,
+        "sha256": "9db1bb2275ac788902bf54bae60f452e1429ba072f32059884fb1fb1831091db"
+      },
+      {
+        "code": "0x2f5",
+        "reading": "集",
+        "file": "0x856f6",
+        "bytes": 32,
+        "sha256": "4018177af920252c98eda266b93de4d5e94452ad42f575e0176b6a2cb6542b9e"
+      }
+    ],
+    "small_offset": "code*16",
+    "large_offset": "code*32-0x1000",
+    "renderer_condition": "WRAM $0E1A bit15 set (4bpp output branch)"
+  },
+  "spans": {
+    "spirit_dispatch": {
+      "file_start": "0x16892",
+      "file_end_exclusive": "0x168d5",
+      "sha256": "64db91f48702754362d7e069f18204104b9f921c7fc1072205982c0f0c0611c1"
+    },
+    "name_id_queue": {
+      "file_start": "0xd40d",
+      "file_end_exclusive": "0xd459",
+      "sha256": "dbbd5efa8cd96f1023bc4697eacab2f0b11f1d589efc28ea81259d6b0b8a3988"
+    },
+    "focus_attacker": {
+      "file_start": "0x1b69",
+      "file_end_exclusive": "0x1b98",
+      "sha256": "6c0e6bb21c78686fed2ea436073114fef7c5fe593c734e7a5ff72f1069f96e6e"
+    },
+    "focus_defender": {
+      "file_start": "0x1c28",
+      "file_end_exclusive": "0x1c5e",
+      "sha256": "04dfc2a4ebeaa202d58b69ba0427680932a7f080c788f33a7ecc88671d0b051a"
+    },
+    "normal_overrides": {
+      "file_start": "0x15a91",
+      "file_end_exclusive": "0x15aad",
+      "sha256": "88d6bc3ebcd8523dd881b262fe2068f45f8d333d790925300ede1223c06482c2"
+    },
+    "counter_overrides": {
+      "file_start": "0x15c07",
+      "file_end_exclusive": "0x15c23",
+      "sha256": "bfae545c4c54628d7ada55555fe970bab9871d7f6025a1237c5a0f862183eb3d"
+    },
+    "extended_font_4bpp": {
+      "file_start": "0x4bc6",
+      "file_end_exclusive": "0x4c39",
+      "sha256": "ab036e722ce69fedad009e7e77f3f6ceb55a3439e9c2e7a3dc414b49dd89cbdc"
+    },
+    "font_mode_dispatch": {
+      "file_start": "0x493d",
+      "file_end_exclusive": "0x4945",
+      "sha256": "8e26d2173fa9edf1ced3a59666950b358fad77f52c5d16066a6b0f60d1434b48"
+    },
+    "font_mode_setup_consumer": {
+      "file_start": "0x83ef",
+      "file_end_exclusive": "0x8402",
+      "sha256": "e772e16ced8d8708dd6bfb5ba8291fc6eb3511cad046dbdf3f56161739529de3"
+    },
+    "font_mode_setup_script": {
+      "file_start": "0x6193",
+      "file_end_exclusive": "0x6198",
+      "sha256": "80d81530f4cdb6c9446a19a5a33a54895fd29f3ac8737dfbbb8c79897a534f11"
+    },
+    "spirit_ui_script": {
+      "file_start": "0x6ab0",
+      "file_end_exclusive": "0x6ab5",
+      "sha256": "6addfc5ecf24a2c88e903a674d241a6acd2027b6c6acb508d5d1bf36f07f47c1"
+    },
+    "name_template_call": {
+      "file_start": "0x1e951",
+      "file_end_exclusive": "0x1e954",
+      "sha256": "1359a61b554f96191b930309b415223559c519d82bd0c4a8920b3cd13f305f43"
+    }
+  }
+}

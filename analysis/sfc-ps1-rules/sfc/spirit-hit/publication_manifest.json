@@ -1,0 +1,53 @@
+{
+  "publication_allowlist": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 11059,
+      "sha256": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+    },
+    {
+      "path": "spirit_hit_rules.py",
+      "bytes": 1603,
+      "sha256": "ee53c5b95171fc504e5149ebdbfdda281f0f15bcdae3f98959f82a08cdb81245"
+    },
+    {
+      "path": "spirit_evidence.py",
+      "bytes": 3971,
+      "sha256": "f68970afdae8095b093574feaf3f4b151a3a9a4f075af719240c19f48db4c91a"
+    },
+    {
+      "path": "build_and_run.py",
+      "bytes": 10088,
+      "sha256": "acaa080e0d6ca69a36fb9cbc2983a8cc732df0a2dba6c26a58deff0cb93cdf6c"
+    },
+    {
+      "path": "test_spirit_hit.py",
+      "bytes": 3175,
+      "sha256": "85b5b465aa62c4915ea15a2772aff01a0f66c1a06a94f99330b790e26e5de94c"
+    },
+    {
+      "path": "bsnes_results.json",
+      "bytes": 22835,
+      "sha256": "f46f2aaf9a9b0f9a9abd1406b02aec3031cc043d90ccc72ff96ddc4c31d38ee3"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 5621,
+      "sha256": "dba3a9c23523e97f0ec68d9126f3bd1cb3b2edc13f29e7b23adf9a1f482f6a8d"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 832,
+      "sha256": "19f008af467922c6400a80cf8a522272f1205ec5977bebefe30d5dca26e23680"
+    }
+  ],
+  "exclude": [
+    "private-bsnes/",
+    "label-private/",
+    "__pycache__/"
+  ],
+  "dependencies": [
+    "../sfc_rules.py",
+    "../frontend/game-harness.cpp"
+  ]
+}

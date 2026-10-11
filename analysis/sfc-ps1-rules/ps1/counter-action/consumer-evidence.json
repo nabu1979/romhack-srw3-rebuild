@@ -1,0 +1,86 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "instruction_checks": 40,
+  "instruction_addresses": [
+    "0x8007c65c",
+    "0x8007c680",
+    "0x8007c694",
+    "0x8007c6a8",
+    "0x8007c6b0",
+    "0x8007c6bc",
+    "0x8007c6c4",
+    "0x8007c6cc",
+    "0x8007c6e8",
+    "0x8007c700",
+    "0x8007c70c",
+    "0x8007b184",
+    "0x8007b18c",
+    "0x8007b528",
+    "0x8007b530",
+    "0x8007b534",
+    "0x8007b53c",
+    "0x8007b548",
+    "0x8007b554",
+    "0x8007b564",
+    "0x8007b59c",
+    "0x8007b5e0",
+    "0x8007bacc",
+    "0x8007bad4",
+    "0x8007badc",
+    "0x80094594",
+    "0x80094598",
+    "0x800945a0",
+    "0x800945a4",
+    "0x800945cc",
+    "0x800945e0",
+    "0x8009515c",
+    "0x80095180",
+    "0x8009518c",
+    "0x800951bc",
+    "0x8009527c",
+    "0x80095304",
+    "0x80095308",
+    "0x8009530c",
+    "0x80095314"
+  ],
+  "choice_callers": [
+    "0x80093f48",
+    "0x80093fe8",
+    "0x80094098",
+    "0x80094138",
+    "0x80094154"
+  ],
+  "action_array": "0x8013c0ac",
+  "action_codes": {
+    "defend": 252,
+    "evade": 253,
+    "unable": 251
+  },
+  "functions": [
+    {
+      "role": "choice",
+      "start": "0x8007c654",
+      "end_exclusive": "0x8007c730",
+      "sha256": "b673bde6dd33b0727c1772b0ce5e62ea1efe2b196d00a8e359d171d40b216480"
+    },
+    {
+      "role": "choice_runtime_block",
+      "start": "0x8007c69c",
+      "end_exclusive": "0x8007c730",
+      "sha256": "0c9edb614d55cad81b97a8bf9ee8f17d61494b5e43bd743ef688a8d27b7c1905"
+    },
+    {
+      "role": "hit_runtime_tail",
+      "start": "0x8007b500",
+      "end_exclusive": "0x8007b598",
+      "sha256": "42f7497661e670d2435a74763a6956fbfe94899eef714f42d95731c92840f287"
+    },
+    {
+      "role": "normal_defense_half",
+      "start": "0x80095304",
+      "end_exclusive": "0x80095318",
+      "sha256": "8f0d82eedb4998ec15a7d5fea34267e981d5363e212d277960e2d19e4f8c43f5"
+    }
+  ],
+  "limits": "All direct choice-helper calls lie inside80093C88. This is not a proof that no indirect callers exist. Runtime verifies only two declared blocks."
+}

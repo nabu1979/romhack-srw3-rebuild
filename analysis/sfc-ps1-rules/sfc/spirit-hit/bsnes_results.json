@@ -1,0 +1,1130 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "e7b91ad23aa66910adc7556d678697e5e4874ea9932364b11a69a9ed7a038182",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 20,
+  "bootstrap_bytes": 5249,
+  "case_count": 46,
+  "passed": 46,
+  "spans": {
+    "attacker_focus_preparation": {
+      "file_start": "0x1b69",
+      "file_end_exclusive": "0x1b98",
+      "source_sha256": "6c0e6bb21c78686fed2ea436073114fef7c5fe593c734e7a5ff72f1069f96e6e",
+      "fixture_sha256": "6c0e6bb21c78686fed2ea436073114fef7c5fe593c734e7a5ff72f1069f96e6e",
+      "unchanged": true
+    },
+    "defender_focus_preparation_and_size": {
+      "file_start": "0x1c28",
+      "file_end_exclusive": "0x1c5e",
+      "source_sha256": "04dfc2a4ebeaa202d58b69ba0427680932a7f080c788f33a7ecc88671d0b051a",
+      "fixture_sha256": "04dfc2a4ebeaa202d58b69ba0427680932a7f080c788f33a7ecc88671d0b051a",
+      "unchanged": true
+    },
+    "hit_core": {
+      "file_start": "0x1dcf",
+      "file_end_exclusive": "0x1e1b",
+      "source_sha256": "23ef82a11f8686863270877350d9728d79a3839c0ec9153b192c8924d55f752a",
+      "fixture_sha256": "23ef82a11f8686863270877350d9728d79a3839c0ec9153b192c8924d55f752a",
+      "unchanged": true
+    },
+    "evade_half": {
+      "file_start": "0x156cc",
+      "file_end_exclusive": "0x156d6",
+      "source_sha256": "2b000868c023d7853680fb3aab6f36e95acd0a88d88bedd18981ac3864dd4a63",
+      "fixture_sha256": "2b000868c023d7853680fb3aab6f36e95acd0a88d88bedd18981ac3864dd4a63",
+      "unchanged": true
+    },
+    "normal_override_and_compare": {
+      "file_start": "0x15a6c",
+      "file_end_exclusive": "0x15ad4",
+      "source_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "fixture_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "unchanged": true
+    },
+    "counter_override_and_compare": {
+      "file_start": "0x15be2",
+      "file_end_exclusive": "0x15c4a",
+      "source_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "fixture_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "unchanged": true
+    },
+    "status_setters": {
+      "file_start": "0x169d6",
+      "file_end_exclusive": "0x16a40",
+      "source_sha256": "5edd2206283a565d928b38078232847f2cd75fca78dbd9fca0e8d6d905949bb4",
+      "fixture_sha256": "5edd2206283a565d928b38078232847f2cd75fca78dbd9fca0e8d6d905949bb4",
+      "unchanged": true
+    },
+    "rng": {
+      "file_start": "0x2dcf",
+      "file_end_exclusive": "0x2e5a",
+      "source_sha256": "255e41d22b530f435b2a7be3d94ee67e9575cc68f8ebe591bdedf478156e7b3e",
+      "fixture_sha256": "255e41d22b530f435b2a7be3d94ee67e9575cc68f8ebe591bdedf478156e7b3e",
+      "unchanged": true
+    },
+    "multiply16x8": {
+      "file_start": "0x31d1",
+      "file_end_exclusive": "0x31ff",
+      "source_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "fixture_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "unchanged": true
+    },
+    "divide100": {
+      "file_start": "0x3444",
+      "file_end_exclusive": "0x3476",
+      "source_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "fixture_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "unchanged": true
+    },
+    "normal_and_counter_call_order": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x151af",
+      "source_sha256": "10256908244104c32d0d6ecbefdf5f68a6da57499784fc45ac978b2169a7820c",
+      "fixture_sha256": "10256908244104c32d0d6ecbefdf5f68a6da57499784fc45ac978b2169a7820c",
+      "unchanged": true
+    },
+    "unit_size_helper": {
+      "file_start": "0x1683",
+      "file_end_exclusive": "0x169b",
+      "source_sha256": "e72dd7eb411d4b869eaeb8d40b1f249d18e71c0e7b4b37b222fe98668eb5c579",
+      "fixture_sha256": "e72dd7eb411d4b869eaeb8d40b1f249d18e71c0e7b4b37b222fe98668eb5c579",
+      "unchanged": true
+    },
+    "selected_unit_pointer": {
+      "file_start": "0x21010",
+      "file_end_exclusive": "0x21012",
+      "source_sha256": "12ba9a4b2d834386de03d488965aed246d052a964f10c1e325b63b34acc6307d",
+      "fixture_sha256": "12ba9a4b2d834386de03d488965aed246d052a964f10c1e325b63b34acc6307d",
+      "unchanged": true
+    },
+    "selected_unit_record": {
+      "file_start": "0x215dc",
+      "file_end_exclusive": "0x215fe",
+      "source_sha256": "b1d43823e0d60b96af7b0258a45002913d4d8cfb9d075ff6f38b1825bdcdb0c8",
+      "fixture_sha256": "b1d43823e0d60b96af7b0258a45002913d4d8cfb9d075ff6f38b1825bdcdb0c8",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "reset": [
+      0,
+      4
+    ],
+    "bootstrap": [
+      1572864,
+      1578113
+    ],
+    "same_bank_adapters": [
+      98048,
+      98060
+    ],
+    "normal_after_hit_sink": [
+      88788,
+      88791
+    ],
+    "counter_after_hit_sink": [
+      89162,
+      89165
+    ],
+    "before_sp_event_sink": [
+      92736,
+      92737
+    ]
+  },
+  "output_fields_by_kind": {
+    "status_producer": [
+      "status_word"
+    ],
+    "focus_preparation": [
+      "prepared_component"
+    ],
+    "focus_core_evade_override": [
+      "attacker_accuracy",
+      "defender_evasion",
+      "hit_core",
+      "hit_working_word",
+      "action_flags",
+      "working_damage",
+      "rng_pointer"
+    ],
+    "direction_override": [
+      "hit_working_word",
+      "action_flags",
+      "working_damage",
+      "rng_pointer"
+    ],
+    "prior_capability_zero": [
+      "hit_working_word",
+      "action_flags",
+      "working_damage",
+      "rng_pointer"
+    ]
+  },
+  "cases": [
+    {
+      "kind": "status_producer",
+      "index": 9,
+      "initial": 0,
+      "expected": [
+        4096
+      ],
+      "actual_bsnes": [
+        4096
+      ],
+      "passed": true
+    },
+    {
+      "kind": "status_producer",
+      "index": 9,
+      "initial": 512,
+      "expected": [
+        4608
+      ],
+      "actual_bsnes": [
+        4608
+      ],
+      "passed": true
+    },
+    {
+      "kind": "status_producer",
+      "index": 10,
+      "initial": 0,
+      "expected": [
+        2048
+      ],
+      "actual_bsnes": [
+        2048
+      ],
+      "passed": true
+    },
+    {
+      "kind": "status_producer",
+      "index": 10,
+      "initial": 512,
+      "expected": [
+        2560
+      ],
+      "actual_bsnes": [
+        2560
+      ],
+      "passed": true
+    },
+    {
+      "kind": "status_producer",
+      "index": 12,
+      "initial": 0,
+      "expected": [
+        1024
+      ],
+      "actual_bsnes": [
+        1024
+      ],
+      "passed": true
+    },
+    {
+      "kind": "status_producer",
+      "index": 12,
+      "initial": 512,
+      "expected": [
+        1536
+      ],
+      "actual_bsnes": [
+        1536
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 200,
+      "status": "0x0",
+      "expected": [
+        250
+      ],
+      "actual_bsnes": [
+        250
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 200,
+      "status": "0x400",
+      "expected": [
+        300
+      ],
+      "actual_bsnes": [
+        300
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 205,
+      "status": "0x400",
+      "expected": [
+        305
+      ],
+      "actual_bsnes": [
+        305
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 206,
+      "status": "0x400",
+      "expected": [
+        305
+      ],
+      "actual_bsnes": [
+        305
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 255,
+      "status": "0x0",
+      "expected": [
+        305
+      ],
+      "actual_bsnes": [
+        305
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 255,
+      "status": "0x400",
+      "expected": [
+        305
+      ],
+      "actual_bsnes": [
+        305
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 0,
+      "status": "0x0",
+      "expected": [
+        50
+      ],
+      "actual_bsnes": [
+        50
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "attacker",
+      "raw": 0,
+      "status": "0x400",
+      "expected": [
+        100
+      ],
+      "actual_bsnes": [
+        100
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 200,
+      "status": "0x0",
+      "expected": [
+        280
+      ],
+      "actual_bsnes": [
+        280
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 200,
+      "status": "0x400",
+      "expected": [
+        330
+      ],
+      "actual_bsnes": [
+        330
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 205,
+      "status": "0x400",
+      "expected": [
+        335
+      ],
+      "actual_bsnes": [
+        335
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 206,
+      "status": "0x400",
+      "expected": [
+        335
+      ],
+      "actual_bsnes": [
+        335
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 255,
+      "status": "0x0",
+      "expected": [
+        335
+      ],
+      "actual_bsnes": [
+        335
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 255,
+      "status": "0x400",
+      "expected": [
+        335
+      ],
+      "actual_bsnes": [
+        335
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 0,
+      "status": "0x0",
+      "expected": [
+        80
+      ],
+      "actual_bsnes": [
+        80
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_preparation",
+      "direction": "defender",
+      "raw": 0,
+      "status": "0x400",
+      "expected": [
+        130
+      ],
+      "actual_bsnes": [
+        130
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "plain",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 0,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        250,
+        280,
+        70,
+        70,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        250,
+        280,
+        70,
+        70,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "attacker_focus",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 1024,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        280,
+        120,
+        120,
+        0,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        280,
+        120,
+        120,
+        0,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "defender_focus",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 0,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 1024,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        250,
+        330,
+        20,
+        20,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        250,
+        330,
+        20,
+        20,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "both_focus",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 1024,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 1024,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        330,
+        70,
+        70,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        330,
+        70,
+        70,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "focus_saturation",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 240,
+        "attacker_status": 1024,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        305,
+        280,
+        125,
+        125,
+        0,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        305,
+        280,
+        125,
+        125,
+        0,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "evade",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 0,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        250,
+        280,
+        70,
+        35,
+        800,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        250,
+        280,
+        70,
+        35,
+        800,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "focus_then_evade",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 1024,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        280,
+        120,
+        60,
+        800,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        280,
+        120,
+        60,
+        800,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "sure_hit_after_evade",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 5120,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        280,
+        120,
+        100,
+        512,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        280,
+        120,
+        100,
+        512,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "flash_after_focus_evade",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 1024,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 2048,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        280,
+        120,
+        0,
+        800,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        280,
+        120,
+        0,
+        800,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "flash_beats_sure_hit",
+      "input": {
+        "accuracy": 50,
+        "limit": 100,
+        "intuition": 200,
+        "attacker_status": 5120,
+        "defense_base": 80,
+        "defender_intuition": 200,
+        "defender_status": 3072,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        300,
+        330,
+        70,
+        0,
+        800,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        300,
+        330,
+        70,
+        0,
+        800,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "cap255_then_evade",
+      "input": {
+        "accuracy": 255,
+        "limit": 255,
+        "intuition": 255,
+        "attacker_status": 0,
+        "defense_base": 0,
+        "defender_intuition": 0,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": true,
+      "raw_rng": 99,
+      "expected": [
+        510,
+        0,
+        255,
+        127,
+        512,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        510,
+        0,
+        255,
+        127,
+        512,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "focus_core_evade_override",
+      "name": "uncapped100",
+      "input": {
+        "accuracy": 255,
+        "limit": 255,
+        "intuition": 255,
+        "attacker_status": 0,
+        "defense_base": 0,
+        "defender_intuition": 0,
+        "defender_status": 0,
+        "weapon_accuracy": 100,
+        "size_percent": 100,
+        "tile_percent": 100
+      },
+      "evade": false,
+      "raw_rng": 99,
+      "expected": [
+        510,
+        0,
+        255,
+        255,
+        0,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        510,
+        0,
+        255,
+        255,
+        0,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "normal",
+      "attacker_status": "0x0",
+      "defender_status": "0x0",
+      "expected": [
+        99,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        99,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "normal",
+      "attacker_status": "0x1000",
+      "defender_status": "0x0",
+      "expected": [
+        100,
+        0,
+        1234,
+        2
+      ],
+      "actual_bsnes": [
+        100,
+        0,
+        1234,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "normal",
+      "attacker_status": "0x0",
+      "defender_status": "0x800",
+      "expected": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "normal",
+      "attacker_status": "0x1000",
+      "defender_status": "0x800",
+      "expected": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "counter",
+      "attacker_status": "0x0",
+      "defender_status": "0x0",
+      "expected": [
+        25344,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        25344,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "counter",
+      "attacker_status": "0x1000",
+      "defender_status": "0x0",
+      "expected": [
+        25600,
+        0,
+        5678,
+        2
+      ],
+      "actual_bsnes": [
+        25600,
+        0,
+        5678,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "counter",
+      "attacker_status": "0x0",
+      "defender_status": "0x800",
+      "expected": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direction_override",
+      "direction": "counter",
+      "attacker_status": "0x1000",
+      "defender_status": "0x800",
+      "expected": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        32,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "prior_capability_zero",
+      "attacker_status": "0x0",
+      "defender_status": "0x0",
+      "raw_rng": [
+        1,
+        99
+      ],
+      "expected": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "actual_bsnes": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "kind": "prior_capability_zero",
+      "attacker_status": "0x1000",
+      "defender_status": "0x0",
+      "raw_rng": [
+        1,
+        99
+      ],
+      "expected": [
+        100,
+        16384,
+        1234,
+        4
+      ],
+      "actual_bsnes": [
+        100,
+        16384,
+        1234,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "kind": "prior_capability_zero",
+      "attacker_status": "0x0",
+      "defender_status": "0x800",
+      "raw_rng": [
+        1,
+        99
+      ],
+      "expected": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "actual_bsnes": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "kind": "prior_capability_zero",
+      "attacker_status": "0x1000",
+      "defender_status": "0x800",
+      "raw_rng": [
+        1,
+        99
+      ],
+      "expected": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "actual_bsnes": [
+        0,
+        16416,
+        0,
+        4
+      ],
+      "passed": true
+    }
+  ]
+}

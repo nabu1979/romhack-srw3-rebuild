@@ -1,0 +1,213 @@
+{
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "verification": "Static original instructions plus private original-font pixel inspection; not a live game input trace",
+  "action_array": "0x8013c0ac",
+  "display_consumer": "0x8009b248",
+  "ui_root_pointer": "0x80018d34",
+  "ui_root": "0x80018d38",
+  "nested_table_index": 7,
+  "nested_table": "0x80018e7f",
+  "instruction_checks": 53,
+  "labels": [
+    {
+      "index": 0,
+      "address": "0x8001989b",
+      "file_offset": "0xa09b",
+      "label": "反撃開始",
+      "glyph_codes": [
+        "0x165",
+        "0x155",
+        "0x302",
+        "0x236"
+      ],
+      "encoded_hex": "ec65ec55ee02ed36ff",
+      "sha256": "d6cf297d99bd637e773ce2301cb182ebf4e939386c2e2d19f0d999a3b3eca2a0"
+    },
+    {
+      "index": 1,
+      "address": "0x800198a4",
+      "file_offset": "0xa0a4",
+      "label": "武器",
+      "glyph_codes": [
+        "0x10a",
+        "0x156"
+      ],
+      "encoded_hex": "ec0aec56ff",
+      "sha256": "f72dd8f229ffd074b6e0233ce921e0d98dc6c53828389027942c0e5659119816"
+    },
+    {
+      "index": 2,
+      "address": "0x800198a9",
+      "file_offset": "0xa0a9",
+      "label": "回避",
+      "glyph_codes": [
+        "0x171",
+        "0x172"
+      ],
+      "encoded_hex": "ec71ec72ff",
+      "sha256": "00b2f8f6295dd7f8b3d6b6357fa2e541388105ff35a56ae3d0ac528aa2c4ab0e"
+    },
+    {
+      "index": 3,
+      "address": "0x800198ae",
+      "file_offset": "0xa0ae",
+      "label": "防御",
+      "glyph_codes": [
+        "0x17b",
+        "0x17c"
+      ],
+      "encoded_hex": "ec7bec7cff",
+      "sha256": "7c5c6b6d12accdf326e876034389cd19ea23b975419c3e8c70734b46ca101d7e"
+    },
+    {
+      "index": 4,
+      "address": "0x800198b3",
+      "file_offset": "0xa0b3",
+      "label": "反撃不能",
+      "glyph_codes": [
+        "0x165",
+        "0x155",
+        "0x251",
+        "0x179"
+      ],
+      "encoded_hex": "ec65ec55ed51ec79ff",
+      "sha256": "0b3400e6a72548ba9bba3c90af8fe5707f74a9a7457c54b3810e901f6e83152c"
+    }
+  ],
+  "action_labels": [
+    {
+      "value": "0xfd",
+      "signed_byte": -3,
+      "table_index": 2,
+      "label": "回避"
+    },
+    {
+      "value": "0xfc",
+      "signed_byte": -4,
+      "table_index": 3,
+      "label": "防御"
+    },
+    {
+      "value": "0xfb",
+      "signed_byte": -5,
+      "table_index": 4,
+      "label": "反撃不能"
+    }
+  ],
+  "producers": {
+    "explicit_bytecode_action": {
+      "function": "0x80093bc4",
+      "dispatch_table": "0x80122760",
+      "subopcode": 2,
+      "operation": "If byte at [8013BF78]+1 is FC or FD, copy to 8013C0AD; other arguments choose a weapon through the menu selection state.",
+      "constant_write": "0x80093bf8"
+    },
+    "automatic_action": {
+      "function": "0x80093c88",
+      "dispatch_table": "0x80122760",
+      "subopcode": 3,
+      "operation": "Tactical decision branches call 8007C33C for a weapon and/or 8007C654 for FC/FD, then write 8013C0AD.",
+      "weapon_selector": "0x8007c33c",
+      "weapon_selector_default": "0xfb",
+      "defense_or_evade_selector": "0x8007c654"
+    }
+  },
+  "menu_evidence": {
+    "builder": "0x8009b76c",
+    "operation": "Draws labels 0..3; may omit weapon row when all candidates have bit12 set. Saves visible row to semantic choice mapping at 80152660; initializes menu with 8007463C.",
+    "runtime_ui_dispatch": {
+      "table": "0x8015c640",
+      "display_consumer_index": 10,
+      "display_consumer_setup": [
+        "0x80087390",
+        "0x80087394",
+        "0x80087398"
+      ],
+      "menu_builder_index": 11,
+      "menu_builder_setup": [
+        "0x8008739c",
+        "0x800873a0",
+        "0x800873a4"
+      ],
+      "dispatch_lookup": "0x8006b8e8..0x8006b910",
+      "operation": "lui/addiu constructs function addresses and stores slots 10/11. Dispatcher indexes the table with byte [8013BF78] and calls through jalr."
+    },
+    "cursor_choice_helper": "0x8006ae90",
+    "helper_operation": "Returns 0x5001 | (80152660[80156168[8013C12C]] << 1).",
+    "limit": "The complete controller input to menu branch to bytecode subopcode 2 path is not proved here. Explicit handler and automatic handler are distinct; their existence alone does not prove every player/AI entry condition."
+  },
+  "glyphs": [
+    {
+      "code": "0x10a",
+      "unicode": "武",
+      "address": "0x8003a0e4",
+      "sha256": "f3eafb351243d1663da77e856ffbe56d2252c4c3a99f46f9c81f5cec2d6ab638"
+    },
+    {
+      "code": "0x155",
+      "unicode": "撃",
+      "address": "0x8003aa44",
+      "sha256": "54acea7a521fe50d8112d1a0fa84af485fd11788f84ebc6b6680205f6e6bfcba"
+    },
+    {
+      "code": "0x156",
+      "unicode": "器",
+      "address": "0x8003aa64",
+      "sha256": "9a887b925da60ef2fcc218412777f248dd2fd1bf4c6d0e2bf2a307aeb919bab5"
+    },
+    {
+      "code": "0x165",
+      "unicode": "反",
+      "address": "0x8003ac44",
+      "sha256": "463c8cee77158496c56e0ab452caf516bc8ea7d5f58e833cb076ce3b7063e86e"
+    },
+    {
+      "code": "0x171",
+      "unicode": "回",
+      "address": "0x8003adc4",
+      "sha256": "92bd461286b5619065b4ee809435d653c993b6ab92fdda87ba4f0c195a28444f"
+    },
+    {
+      "code": "0x172",
+      "unicode": "避",
+      "address": "0x8003ade4",
+      "sha256": "d428be35c114b39e9e51e0d5f0ad913cb72c911ad25670270ac0f379e631d1ca"
+    },
+    {
+      "code": "0x179",
+      "unicode": "能",
+      "address": "0x8003aec4",
+      "sha256": "6896bb4f97c65da43d540c4a4714228464f00dead732f8d00557dd638da953ef"
+    },
+    {
+      "code": "0x17b",
+      "unicode": "防",
+      "address": "0x8003af04",
+      "sha256": "f0aaa69f0ab2acfb841455a4d3a16a73b23b823451c5a636a45d3f91b8523ea8"
+    },
+    {
+      "code": "0x17c",
+      "unicode": "御",
+      "address": "0x8003af24",
+      "sha256": "506eee961c43ee542c21a5dfb62b9983988f6f779f541720115473ba869b7de6"
+    },
+    {
+      "code": "0x236",
+      "unicode": "始",
+      "address": "0x8003c664",
+      "sha256": "44a00e7fc58ba9421ba61b6282242e8ef5bbd2efa06c66227b48866a7f3c5715"
+    },
+    {
+      "code": "0x251",
+      "unicode": "不",
+      "address": "0x8003c9c4",
+      "sha256": "c26026cb5237793380610b0ee798e8a66d9155b09032ff8da9aeb21aa1379129"
+    },
+    {
+      "code": "0x302",
+      "unicode": "開",
+      "address": "0x8003dfe4",
+      "sha256": "300d29cccdd6e254e589a2f375f3a96abaff8494cb6367b35bf40e005c48dc66"
+    }
+  ]
+}

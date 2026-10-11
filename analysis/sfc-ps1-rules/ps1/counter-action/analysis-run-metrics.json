@@ -1,0 +1,20 @@
+{
+  "cpu_limit": 1,
+  "java_heap_mib": 384,
+  "per_run_timeout_seconds": 90,
+  "runs": [
+    {
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 12.202517133002402,
+      "max_rss_kib": 261936
+    },
+    {
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 10.797371064007166,
+      "max_rss_kib": 262016
+    }
+  ],
+  "first_run_correction": "Initial93C98 entry was16bytes inside real93C88. Second run corrects entry; wrong-entry decompile is not evidence."
+}

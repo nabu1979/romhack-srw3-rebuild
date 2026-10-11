@@ -1,0 +1,198 @@
+{
+  "scope": "Three names linked independently by original name and weapon-list consumers; static field encoding proof, not full-battle replay",
+  "input_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "samples": [
+    {
+      "name": "ビームサーベル",
+      "sfc_id": 52,
+      "ps1_id": 1,
+      "sfc_record_file": "0x23485",
+      "ps1_record_ram": "0x8002d228",
+      "sfc_unsigned_accuracy": 130,
+      "ps1_raw_accuracy_byte": 30,
+      "ps1_signed_correction": 30,
+      "ps1_weapon_term_with_constant_100": 130,
+      "selected_weapon_terms_equal": true,
+      "hypothetical_sfc_byte_copied_to_ps1_term": -26,
+      "equivalent_encoded_byte": 30
+    },
+    {
+      "name": "ビームライフル",
+      "sfc_id": 56,
+      "ps1_id": 2,
+      "sfc_record_file": "0x234b5",
+      "ps1_record_ram": "0x8002d239",
+      "sfc_unsigned_accuracy": 100,
+      "ps1_raw_accuracy_byte": 0,
+      "ps1_signed_correction": 0,
+      "ps1_weapon_term_with_constant_100": 100,
+      "selected_weapon_terms_equal": true,
+      "hypothetical_sfc_byte_copied_to_ps1_term": 200,
+      "equivalent_encoded_byte": 0
+    },
+    {
+      "name": "バルカン",
+      "sfc_id": 362,
+      "ps1_id": 3,
+      "sfc_record_file": "0x242e9",
+      "ps1_record_ram": "0x8002d24a",
+      "sfc_unsigned_accuracy": 145,
+      "ps1_raw_accuracy_byte": 45,
+      "ps1_signed_correction": 45,
+      "ps1_weapon_term_with_constant_100": 145,
+      "selected_weapon_terms_equal": true,
+      "hypothetical_sfc_byte_copied_to_ps1_term": -11,
+      "equivalent_encoded_byte": 45
+    }
+  ],
+  "instruction_gates": [
+    {
+      "platform": "SFC",
+      "cpu_address": "009cbd",
+      "meaning": "LDY #6",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009cc0",
+      "meaning": "LDA [$00],Y",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009cc2",
+      "meaning": "AND #255",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009cc5",
+      "meaning": "STA $0EE4",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dcf",
+      "meaning": "LDA $0EE4",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dd2",
+      "meaning": "AND #255",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dd5",
+      "meaning": "CLC",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dd6",
+      "meaning": "ADC $0EC8",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dd9",
+      "meaning": "SEC",
+      "matches": true
+    },
+    {
+      "platform": "SFC",
+      "cpu_address": "009dda",
+      "meaning": "SBC $0ED4",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "800b8744",
+      "meaning": "lbu v0,7(s3)",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "800b8748",
+      "meaning": "nop; load delay",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "800b874c",
+      "meaning": "sb v0,0x3a(s0)",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b368",
+      "meaning": "addiu v1,s0,100",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b36c",
+      "meaning": "lbu v0,0x4a(v0)",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b370",
+      "meaning": "lhu a0,0x1e2(sp); fills delay",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b374",
+      "meaning": "sll v0,v0,24",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b378",
+      "meaning": "sra v0,v0,24",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8007b37c",
+      "meaning": "addu s0,v0,v1",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8009a72c",
+      "meaning": "lb a1,0x3a(v0)",
+      "matches": true
+    },
+    {
+      "platform": "PS1",
+      "ram_address": "8009a730",
+      "meaning": "jal 0x80071e08",
+      "matches": true
+    }
+  ],
+  "native_ps1_weapon_term_range": [
+    -28,
+    227
+  ],
+  "sfc_unsigned_field_range": [
+    0,
+    255
+  ],
+  "sfc_values_not_representable_by_native_ps1_term": [
+    228,
+    255
+  ],
+  "actual_weapon_search_for_unrepresentable_values": "not performed",
+  "caveats": [
+    "The last range is a mathematical representability limit, not a claim that a provided weapon uses it.",
+    "Equal selected weapon terms do not imply equal hit formulas, terrain, range, ammunition or final probability.",
+    "Original routines were statically inspected here; no new independent emulator cases are claimed.",
+    "Use a semantic conversion or the eventual SFC formula representation, not a raw record-byte copy."
+  ]
+}

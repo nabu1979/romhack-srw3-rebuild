@@ -1,0 +1,33 @@
+{
+  "allowlist": [
+    "REPORT.md",
+    "action-label-evidence.json",
+    "analysis-run-metrics.json",
+    "consumer-evidence.json",
+    "runtime/build_probe.py",
+    "runtime/observe_probe.lua",
+    "runtime/results/run.json",
+    "runtime/results/runtime.json",
+    "runtime/results/source-integrity.json",
+    "runtime/run_probe.py",
+    "scripts/counter_rules.py",
+    "scripts/inspect_counter_consumers.py",
+    "scripts/test_counter_rules.py",
+    "scripts/verify_action_labels.py",
+    "scripts/verify_runtime.py",
+    "validation.json",
+    "publication_manifest.json",
+    "SHA256SUMS"
+  ],
+  "exclude": [
+    "private/**",
+    "runtime/private/**",
+    "**/__pycache__/**",
+    "*.exe",
+    "*.bin",
+    "*.png",
+    "*.pgm",
+    "Ghidra projects and decompilation"
+  ],
+  "original_payloads_included": false
+}
