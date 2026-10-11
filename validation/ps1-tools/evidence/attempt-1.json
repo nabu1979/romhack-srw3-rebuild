@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "${GHIDRA_HOME}/support/analyzeHeadless",
+    "${VALIDATION_ROOT}/projects",
+    "mips_probe",
+    "-import",
+    "${VALIDATION_ROOT}/fixtures/blank.bin",
+    "-loader",
+    "BinaryLoader",
+    "-loader-baseAddr",
+    "0x80010000",
+    "-processor",
+    "MIPS:LE:32:default",
+    "-noanalysis",
+    "-scriptPath",
+    "${VALIDATION_ROOT}/scripts",
+    "-postScript",
+    "MipsProbe.java",
+    "${VALIDATION_ROOT}/evidence/mips-probe.json",
+    "-deleteProject"
+  ],
+  "returncode": 1,
+  "timed_out": false,
+  "wall_seconds": 0.36817038599110674,
+  "max_rss_kib": 40152,
+  "limits": {
+    "cores": 1,
+    "nice": 10,
+    "address_space_bytes": 2147483648,
+    "wall_seconds": 90,
+    "runtime_network": "not used"
+  }
+}

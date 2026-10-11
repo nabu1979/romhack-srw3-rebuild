@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<iso_project image_name="mkpsxiso.bin" cue_sheet="mkpsxiso.cue">
+    <track type="data" cdvd_style="false">
+        <identifiers system="PLAYSTATION" application="PLAYSTATION" volume="ORIGINAL_TEST" volume_set="ORIGINAL_TEST" publisher="SELF_AUTHORED" data_preparer="PS1_VALIDATION" creation_date="2000010100000000+0" />
+        <default_attributes gmt_offs="0" xa_attrib="255" xa_perm="1365" xa_gid="0" xa_uid="0" />
+        <directory_tree offs="22">
+            <file name="SYSTEM.CNF" source="extracted/SYSTEM.CNF" type="data" date="20000101000000" offs="23" />
+            <file name="TEST.EXE" source="extracted/TEST.EXE" type="data" date="20000101000000" offs="24" />
+            <dir name="DATA" source="extracted/DATA" date="20000101000000" offs="27">
+                <file name="PAYLOAD.BIN" source="extracted/DATA/PAYLOAD.BIN" type="data" date="20000101000000" offs="28" />
+                <file name="EMPTY.DAT" source="extracted/DATA/EMPTY.DAT" type="data" date="20000101000000" offs="33" />
+                <dummy sectors="16" type="0" offs="34" />
+            </dir>
+        </directory_tree>
+    </track>
+    <track type="audio" source="extracted/TRACK-02.WAV" />
+</iso_project>

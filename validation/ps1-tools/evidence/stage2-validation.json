@@ -1,0 +1,19 @@
+{
+  "scope": "self-authored CPU, GTE, disc fixtures; no real hardware or broad game compatibility",
+  "integrity_checks_passed": true,
+  "psx_loader_fixture_passed": true,
+  "psx_loader_sp_context_initialized": false,
+  "independent_ps1_emulator_cpu_fixture_passed": true,
+  "lua_exec_breakpoint_and_eight_writes_observed": true,
+  "ghidra_standard_and_psx_load_delay_conformance": false,
+  "ghidra_standard_and_psx_gte_execution_supported": false,
+  "redux_gte_numeric_cases_passed": 3,
+  "redux_mfc2_load_delay_passed": true,
+  "disc_chd_roundtrip_byte_identical": true,
+  "default_disc_rebuild_byte_identical": false,
+  "real_chd_inventory_verified": false,
+  "gdb_remote_connection_and_register_ram_reads": true,
+  "gdb_python_bulk_read_memory_verified": false,
+  "ghidra_live_debugger_bridge_verified": false,
+  "commercial_bios_used": false
+}

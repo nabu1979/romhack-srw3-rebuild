@@ -1,0 +1,56 @@
+{
+  "redux_argv": [
+    "${VALIDATION_ROOT}/redux/squashfs-root/AppRun",
+    "-cli",
+    "-interpreter",
+    "-debugger",
+    "-gdb",
+    "-gdb-port",
+    "33691",
+    "-no-webserver",
+    "-noupdate",
+    "-softgpu",
+    "-portable",
+    "${VALIDATION_ROOT}/disc-stage2/gdb-runtime",
+    "-bios",
+    "${VALIDATION_ROOT}/redux/squashfs-root/usr/share/pcsx-redux/resources/openbios.bin",
+    "-exec",
+    "dofile('${VALIDATION_ROOT}/disc-stage2/scripts/redux_gdb_pause.lua')",
+    "-exe",
+    "${VALIDATION_ROOT}/fixtures/cpu-delay.exe",
+    "-run"
+  ],
+  "port": 33691,
+  "socket_denial_retried": false,
+  "fixture_source": "self-authored CPU-delay PS-X EXE",
+  "network_destination": "127.0.0.1:33691",
+  "fixture_paused": true,
+  "redux_status_before_gdb": null,
+  "lua_snapshot": {
+    "pc": 2147549324,
+    "result_words": [
+      17,
+      34,
+      34,
+      7,
+      8,
+      5,
+      2147549304,
+      1347371825
+    ]
+  },
+  "gdb_argv": [
+    "${VALIDATION_ROOT}/disc-stage2/scripts/gdb-multiarch",
+    "-nx",
+    "-batch",
+    "-x",
+    "${VALIDATION_ROOT}/disc-stage2/scripts/gdb-read-fixture.gdb"
+  ],
+  "gdb_returncode": 0,
+  "redux_final_returncode": 255,
+  "redux_stopped_by_runner": true,
+  "wall_seconds": 2.2788628470007097,
+  "max_child_rss_kib": 218896,
+  "read_success": true,
+  "permission_error_reported": false
+}

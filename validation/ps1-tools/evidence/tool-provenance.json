@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-10-11T10:57:00Z",
+  "ghidra": {
+    "version": "12.1.4 PUBLIC",
+    "source": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.4_build",
+    "reused": true
+  },
+  "jdk": {
+    "version": "Temurin 21.0.12.1+1",
+    "reused": true
+  },
+  "psx_loader": {
+    "commit": "85d9efaf5693418979152c2298f776734824035b",
+    "release": "https://github.com/lab313ru/ghidra_psx_ldr/releases/tag/2026.07.08",
+    "asset": {
+      "name": "ghidra_12.1.2_PUBLIC_20260709_ghidra_psx_ldr.zip",
+      "url": "https://github.com/lab313ru/ghidra_psx_ldr/releases/download/2026.07.08/ghidra_12.1.2_PUBLIC_20260709_ghidra_psx_ldr.zip",
+      "size": 9158719,
+      "sha256": "sha256:e4fa27857a63b57b510a70d88e34aa8659d31f417558505ba83472103b5a26ac"
+    },
+    "status": "not installed or executed; source inspected only"
+  },
+  "redux": {
+    "commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "source": "https://github.com/grumpycoders/pcsx-redux/commit/9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "official_linux_distribution": "https://distrib.app/pub/org/pcsx-redux/project/dev-linux-x64",
+    "status": "not installed or executed; exact distribution artifact not yet resolved"
+  },
+  "mkpsxiso": {
+    "version": "2.30",
+    "release": "https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30",
+    "asset": {
+      "name": "mkpsxiso-2.30-Linux.zip",
+      "url": "https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-Linux.zip",
+      "size": 733590,
+      "sha256": "sha256:8e387e6db51dee3eb7cb08f4d59293a24c48f58bd541631acf9301d78015a1fc"
+    },
+    "status": "not installed or executed"
+  },
+  "chdman": {
+    "upstream_latest_tag": "mame0289",
+    "debian_package": "mame-tools 0.276+dfsg.1-1+deb13u1",
+    "source": "https://packages.debian.org/trixie/mame-tools",
+    "status": "not found in PATH or inspected existing tool locations"
+  },
+  "gdb_multiarch": {
+    "debian_package": "16.3-1",
+    "source": "https://packages.debian.org/trixie/gdb-multiarch",
+    "status": "not installed"
+  }
+}

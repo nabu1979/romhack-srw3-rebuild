@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+export LD_LIBRARY_PATH="$root/tools/gdb/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+# Keep debug-info requests disabled: validation uses only local, self-authored code.
+export DEBUGINFOD_URLS=
+exec "$root/tools/gdb/usr/bin/gdb-multiarch" --data-directory="$root/tools/gdb/usr/share/gdb" "$@"

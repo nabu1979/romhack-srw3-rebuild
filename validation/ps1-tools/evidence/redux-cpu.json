@@ -1,0 +1,57 @@
+{
+  "scope": "independent PCSX-Redux interpreter, OpenBIOS boot and CLI PS-X EXE load; no hardware test",
+  "pc": 2147549324,
+  "pass": true,
+  "result_words": [
+    17,
+    34,
+    34,
+    7,
+    8,
+    5,
+    2147549304,
+    1347371825
+  ],
+  "write_watchpoint_hits": [
+    {
+      "address": 2147552768,
+      "width": 4,
+      "pc": 2147549228
+    },
+    {
+      "address": 2147552772,
+      "width": 4,
+      "pc": 2147549232
+    },
+    {
+      "address": 2147552776,
+      "width": 4,
+      "pc": 2147549252
+    },
+    {
+      "address": 2147552780,
+      "width": 4,
+      "pc": 2147549276
+    },
+    {
+      "address": 2147552784,
+      "width": 4,
+      "pc": 2147549292
+    },
+    {
+      "address": 2147552788,
+      "width": 4,
+      "pc": 2147549304
+    },
+    {
+      "address": 2147552792,
+      "width": 4,
+      "pc": 2147549308
+    },
+    {
+      "address": 2147552796,
+      "width": 4,
+      "pc": 2147549320
+    }
+  ]
+}

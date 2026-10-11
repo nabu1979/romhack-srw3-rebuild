@@ -1,0 +1,86 @@
+{
+  "steps": [
+    {
+      "step": "sync_enable",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "sync_initial_stopped",
+      "ok": true,
+      "output": "Couldn't record page with PC: Cannot access memory at address 0x80010000\nCouldn't record page with SP: Cannot access memory at address 0x801ff000\n"
+    },
+    {
+      "step": "tx_start",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "put_inferiors",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "put_threads",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "put_frames",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "put_registers",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "python_read_memory_0x80010e00",
+      "ok": false,
+      "error": "MemoryError('Cannot access memory at address 0x80010e00')"
+    },
+    {
+      "step": "python_read_memory_0xffffffff80010e00",
+      "ok": true,
+      "hex": "1100000022000000220000000700000008000000050000007800018031434f50"
+    },
+    {
+      "step": "python_read_memory_0x10e00",
+      "ok": true,
+      "hex": "1100000022000000220000000700000008000000050000007800018031434f50"
+    },
+    {
+      "step": "put_ram_virtual",
+      "ok": false,
+      "error": "error('Error occurred in Python: Cannot access memory at address 0x80010e00')"
+    },
+    {
+      "step": "put_ram_physical",
+      "ok": true,
+      "output": "Wrote 32 bytes\n"
+    },
+    {
+      "step": "adapted_kseg0_ram",
+      "ok": true,
+      "details": {
+        "trace_address": "0x80010e00",
+        "gdb_canonical_address": "0xffffffff80010e00",
+        "length": 32,
+        "data_hex": "1100000022000000220000000700000008000000050000007800018031434f50",
+        "put_count": 32,
+        "adapter": "explicit PS1-only read; no monkey patch or target writes"
+      }
+    },
+    {
+      "step": "tx_commit",
+      "ok": true,
+      "output": ""
+    },
+    {
+      "step": "trace_save",
+      "ok": true,
+      "output": ""
+    }
+  ]
+}

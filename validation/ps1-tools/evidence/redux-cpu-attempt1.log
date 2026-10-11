@@ -1,0 +1,14 @@
+The memory card ${VALIDATION_ROOT}/redux/run/memcard1.mcd doesn't exist - creating it
+The memory card ${VALIDATION_ROOT}/redux/run/memcard2.mcd doesn't exist - creating it
+Audio: driver dummy, 44100 Hz, 441 frames per period
+PCSX-Redux Lua Console 
+LuaJIT 2.1.1785598229 
+JIT: ON SSE3 SSE4.1 BMI2 fold cse dce fwd dse narrow loop abc sink fuse 
+PCSX-Redux booting
+Copyright (C) 2019-2025 PCSX-Redux authors
+CPU type: Interpreted
+Loaded BIOS: ${VALIDATION_ROOT}/redux/squashfs-root/usr/share/pcsx-redux/resources/openbios.bin
+OpenBIOS detected (fbdfd439)
+FIXTURE LOADED entry=80010000 
+FIXTURE COMPLETE pass=false words=0,0,0,0,0,0,0,0 
+Breakpoint triggered: PC=0x8001008c - Cause: 8001008c::Exec::4 (Lua Breakpoint) 

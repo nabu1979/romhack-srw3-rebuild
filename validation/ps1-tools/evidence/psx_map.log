@@ -1,0 +1,83 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+openjdk version "21.0.12.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS, mixed mode)
+Module manifest file error on line 3 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: MODULE DEPENDENCIES:
+Module manifest file error on line 4 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: Ghidra
+Module manifest file error on line 3 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: MODULE DEPENDENCIES:
+Module manifest file error on line 4 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: Ghidra
+INFO  Using log config file: jar:file:${GHIDRA_HOME}/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: ${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: ${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.app.plugin.core.analysis.MipsPreAnalyzer' from '${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/Extensions/ghidra_psx_ldr/lib/ghidra_psx_ldr.jar'. Already found at '${GHIDRA_HOME}/Ghidra/Processors/MIPS/lib/MIPS.jar'. (ClassSearcher)  
+INFO  Class search complete (1223 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3662 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    ${GHIDRA_HOME}/Ghidra/Processors/JVM/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/PyGhidra/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/FunctionID/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/VersionTracking/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/FileFormats/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/Decompiler/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/SystemEmulation/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/BytePatterns/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/PDB/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/PIC/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/GnuDemangler/ghidra_scripts
+    ${VALIDATION_ROOT}/scripts
+    ${GHIDRA_HOME}/Ghidra/Debug/Debugger/ghidra_scripts
+    ${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/Extensions/ghidra_psx_ldr/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/BSim/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/Atmel/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/Base/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/8051/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/DATA/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/WildcardAssembler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: ${VALIDATION_ROOT}/projects/psx_map (HeadlessAnalyzer)  
+INFO  Creating project: ${VALIDATION_ROOT}/projects/psx_map (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: ${VALIDATION_ROOT}/projects/psx_map (HeadlessAnalyzer)  
+INFO  IMPORTING: file://${VALIDATION_ROOT}/fixtures/cpu-delay.exe (HeadlessAnalyzer)  
+WARN  532 NOP constructors found (SleighCompile)  
+WARN  Use -n switch to list each individually (SleighCompile)  
+WARN  53 unnecessary extensions/truncations were converted to copies (SleighCompile)  
+WARN  Use -u switch to list each individually (SleighCompile)  
+WARN  mips.sinc:812: Unreferenced table: 'S18L3' (SleighCompile)  
+WARN  mips.sinc:815: Unreferenced table: 'S16L32' (SleighCompile)  
+WARN  mips.sinc:816: Unreferenced table: 'S16L48' (SleighCompile)  
+INFO  Using Loader: PSX Executables Loader (ProgramLoader)  
+INFO  Using Language/Compiler: PSX:LE:32:default:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://${VALIDATION_ROOT}/fixtures/cpu-delay.exe?MD5=6a90a44ea620da015620ddd52a3658c5...
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PsxMapProbe.java '${VALIDATION_ROOT}/evidence/psx-map.json'  (HeadlessAnalyzer)  
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 67108864 bytes. Error detail: Failed to reserve memory for metaspace
+# An error report file with more information is saved as:
+# ${WORKSPACE_ROOT}/hs_err_pid80.log
+#
+# Compiler replay data is saved as:
+# ${WORKSPACE_ROOT}/replay_pid80.log

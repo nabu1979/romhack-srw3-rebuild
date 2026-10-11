@@ -1,0 +1,38 @@
+{
+  "checked_date_utc": "2026-10-11",
+  "read_only": true,
+  "files": [
+    {
+      "reported_name": "Dai-3-Ji Super Robot Taisen (JP).chd",
+      "reported_bytes": 347355189,
+      "mime_type": "application/octet-stream",
+      "metadata_verified": true,
+      "local_content_available": false,
+      "sha256": null,
+      "platform_title_serial_revision_tracks": "NOT IDENTIFIED FROM CONTENT",
+      "fetch_status": "HTTP 413 256MiB connector limit"
+    },
+    {
+      "reported_name": "Super Robot Taisen F (JP).chd",
+      "reported_bytes": 327228438,
+      "mime_type": "application/octet-stream",
+      "metadata_verified": true,
+      "local_content_available": false,
+      "sha256": null,
+      "platform_title_serial_revision_tracks": "NOT IDENTIFIED FROM CONTENT",
+      "fetch_status": "not attempted: metadata size exceeds same 256MiB connector limit"
+    },
+    {
+      "reported_name": "Super Robot Taisen F Kanketsuhen (JP).chd",
+      "reported_bytes": 340291923,
+      "mime_type": "application/octet-stream",
+      "metadata_verified": true,
+      "local_content_available": false,
+      "sha256": null,
+      "platform_title_serial_revision_tracks": "NOT IDENTIFIED FROM CONTENT",
+      "fetch_status": "not attempted: metadata size exceeds same 256MiB connector limit"
+    }
+  ],
+  "blocking_error": "HTTP error prior to action invocation. HTTPException: 413: File too large to download: 347355189 bytes exceeds the 268435456-byte limit.",
+  "next_input_needed": "Supported large-file retrieval or supplied chunks no greater than 256MiB; alternatively SYSTEM.CNF, boot EXE and chdman info/verify text for scoped identification."
+}

@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "${VALIDATION_ROOT}/redux/squashfs-root/AppRun",
+    "-cli",
+    "-interpreter",
+    "-debugger",
+    "-no-gdb",
+    "-no-webserver",
+    "-noupdate",
+    "-softgpu",
+    "-portable",
+    "${VALIDATION_ROOT}/redux/run",
+    "-bios",
+    "${VALIDATION_ROOT}/redux/squashfs-root/usr/share/pcsx-redux/resources/openbios.bin",
+    "-exec",
+    "dofile('${VALIDATION_ROOT}/scripts/redux_cpu_probe.lua')",
+    "-exe",
+    "${VALIDATION_ROOT}/fixtures/cpu-delay.exe",
+    "-run"
+  ],
+  "returncode": 0,
+  "timed_out": false,
+  "wall_seconds": 0.8185567620093934,
+  "max_rss_kib": 219128
+}

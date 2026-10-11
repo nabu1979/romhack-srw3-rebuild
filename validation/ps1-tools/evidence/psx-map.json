@@ -1,0 +1,234 @@
+{
+  "language": "PSX:LE:32:default",
+  "format": "PSX Executables Loader",
+  "entries": [
+    "80010000"
+  ],
+  "blocks": [
+    {
+      "name": "CACHE",
+      "execute": true,
+      "end": "1f8003ff",
+      "start": "1f800000",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "UNK1",
+      "execute": true,
+      "end": "1f800fff",
+      "start": "1f800400",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "MCTRL1",
+      "execute": false,
+      "end": "1f801023",
+      "start": "1f801000",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "IO_PORTS",
+      "execute": false,
+      "end": "1f80105f",
+      "start": "1f801040",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "MCTRL2",
+      "execute": false,
+      "end": "1f801063",
+      "start": "1f801060",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "INT_CTRL",
+      "execute": false,
+      "end": "1f801075",
+      "start": "1f801070",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_MDEC_IN",
+      "execute": false,
+      "end": "1f80108b",
+      "start": "1f801080",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_MDEC_OUT",
+      "execute": false,
+      "end": "1f80109b",
+      "start": "1f801090",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_GPU",
+      "execute": false,
+      "end": "1f8010ab",
+      "start": "1f8010a0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_CDROM",
+      "execute": false,
+      "end": "1f8010bb",
+      "start": "1f8010b0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_SPU",
+      "execute": false,
+      "end": "1f8010cb",
+      "start": "1f8010c0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_PIO",
+      "execute": false,
+      "end": "1f8010db",
+      "start": "1f8010d0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_OTC",
+      "execute": false,
+      "end": "1f8010eb",
+      "start": "1f8010e0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "DMA_CTRL_INT",
+      "execute": false,
+      "end": "1f8010f7",
+      "start": "1f8010f0",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "TMR_DOTCLOCK",
+      "execute": false,
+      "end": "1f80110f",
+      "start": "1f801100",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "TMR_HRETRACE",
+      "execute": false,
+      "end": "1f80111f",
+      "start": "1f801110",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "TMR_SYSCLOCK",
+      "execute": false,
+      "end": "1f80112f",
+      "start": "1f801120",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "CDROM_REGS",
+      "execute": false,
+      "end": "1f801803",
+      "start": "1f801800",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "GPU_REGS",
+      "execute": false,
+      "end": "1f801817",
+      "start": "1f801810",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "MDEC_REGS",
+      "execute": false,
+      "end": "1f801827",
+      "start": "1f801820",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "SPU_VOICES",
+      "execute": false,
+      "end": "1f801d7f",
+      "start": "1f801c00",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "SPU_CTRL_REGS",
+      "execute": false,
+      "end": "1f801dbf",
+      "start": "1f801d80",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "RAM",
+      "execute": true,
+      "end": "8000ffff",
+      "start": "80000000",
+      "write": true,
+      "initialized": false
+    },
+    {
+      "name": "CODE",
+      "execute": true,
+      "end": "80010fff",
+      "start": "80010000",
+      "write": false,
+      "initialized": true
+    },
+    {
+      "name": "RAM",
+      "execute": true,
+      "end": "801fffff",
+      "start": "80011000",
+      "write": false,
+      "initialized": false
+    }
+  ],
+  "entry_context": {
+    "gp": "0",
+    "sp": "null",
+    "pc": "null"
+  },
+  "entry_bytes": [
+    0,
+    96,
+    128,
+    64,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    128,
+    16,
+    60
+  ],
+  "first_instruction": "mtc0 zero,Status,0x0",
+  "data_word": 34
+}

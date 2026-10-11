@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "${GHIDRA_HOME}/support/analyzeHeadless",
+    "${VALIDATION_ROOT}/projects",
+    "psx_semantics",
+    "-import",
+    "${VALIDATION_ROOT}/fixtures/blank.bin",
+    "-loader",
+    "BinaryLoader",
+    "-loader-baseAddr",
+    "0x80010000",
+    "-processor",
+    "PSX:LE:32:default",
+    "-noanalysis",
+    "-scriptPath",
+    "${VALIDATION_ROOT}/stage2_scripts",
+    "-postScript",
+    "MipsProbe.java",
+    "${VALIDATION_ROOT}/evidence/psx-semantics.json",
+    "-deleteProject"
+  ],
+  "returncode": 0,
+  "timed_out": false,
+  "wall_seconds": 7.3348957679991145,
+  "max_rss_kib": 220884
+}

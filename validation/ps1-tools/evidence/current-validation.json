@@ -1,0 +1,22 @@
+{
+  "scope": "Self-authored fixtures and read-only PS1 image identification; no game compatibility claim",
+  "fixture_stage_assertions_passed": true,
+  "ps1_pcode_load_delay_and_gte_execution_supported": false,
+  "default_disc_rebuild_raw_byte_identical": false,
+  "provided_zip_and_chd_integrity_checks_passed": 3,
+  "content_serials": [
+    "SLPS-02530",
+    "SLPS-01727",
+    "SLPS-01924"
+  ],
+  "game_revision_and_known_good_dump_identity_verified": false,
+  "complete_box_image_tested": false,
+  "headless_trace_registers_and_physical_alias_verified": true,
+  "stock_virtual_pc_sp_page_sync_verified": false,
+  "bounded_sign_extension_adapter_virtual_ram_verified": true,
+  "same_trace_reopened_in_new_ghidra_process": true,
+  "gui_resume_step_reconnect_verified": false,
+  "retail_bios_used": false,
+  "game_executed": false,
+  "note": "Checks evidence consistency; does not rerun external tools or authenticate a commercial release."
+}

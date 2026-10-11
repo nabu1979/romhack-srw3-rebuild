@@ -1,0 +1,39 @@
+{
+  "zip_bytes": 1119877,
+  "zip_sha256": "692c0e597c848447c35bc56e1c10331cdf6b51aace9827442e3105a4ccba0cd0",
+  "files": [
+    {
+      "name": "Dai-3-ji Super Robot Taisen (Japan).sfc",
+      "bytes": 1572864,
+      "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "zip_crc32": "dfe9cc90",
+      "internal_headers": {
+        "0x7fc0": {
+          "title_bytes_hex": "c0deb233bcdebdb0cadfb0dbcedeafc4c0b2bedd20",
+          "title_ascii": "���3���������������� ",
+          "map_mode": "0x20",
+          "rom_type": "0x2",
+          "rom_size": "0xb",
+          "region": "0x0",
+          "version": 0,
+          "checksum_complement": "0xf4e",
+          "checksum": "0xf0b1",
+          "checksum_pair_valid": true,
+          "title_shift_jis": "ﾀﾞｲ3ｼﾞｽｰﾊﾟｰﾛﾎﾞｯﾄﾀｲｾﾝ "
+        },
+        "0xffc0": {
+          "title_bytes_hex": "ffffffffffffffffffffffffffffffffffffffffff",
+          "title_ascii": "���������������������",
+          "map_mode": "0xff",
+          "rom_type": "0xff",
+          "rom_size": "0xff",
+          "region": "0xff",
+          "version": 255,
+          "checksum_complement": "0xffff",
+          "checksum": "0xffff",
+          "checksum_pair_valid": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "fixture": "Original PS-X EXE + original deterministic payload + empty file + synthesized CDDA; no commercial game/BIOS/SDK/license data",
+  "tools": {
+    "mkpsxiso": "2.30",
+    "dumpsxiso": "2.30",
+    "chdman": "0.276 Debian 0.276+dfsg.1-1+deb13u1"
+  },
+  "image_bytes": 646800,
+  "image_sectors_2352": 275,
+  "tracks": [
+    {
+      "track": 1,
+      "type": "MODE2/2352",
+      "index1_lba": 0,
+      "sectors": 50
+    },
+    {
+      "track": 2,
+      "type": "AUDIO",
+      "index0_lba": 50,
+      "index1_lba": 200,
+      "audio_sectors": 75,
+      "pregap_sectors": 150
+    }
+  ],
+  "hashes": {
+    "original.bin": "c94563a428404435e30d1cec9ae687f053e582e7ca7b363e7519c411f42019f9",
+    "rebuilt.bin": "551ffc157e686810513e8bedbce8246c8bb9c027fd2c3947eaa80ec7c2fc71ff",
+    "rebuilt-no-license.bin": "c94563a428404435e30d1cec9ae687f053e582e7ca7b363e7519c411f42019f9",
+    "chd-extracted.bin": "c94563a428404435e30d1cec9ae687f053e582e7ca7b363e7519c411f42019f9",
+    "original.chd": "30fc5e6131d964051e693cd0dbdbead4e0a8b708ca55beb351ca7717529bbca9",
+    "original-data.iso": "dac1bf18d4564fda09a26e818aba5fe7142368c05405a1df7467b9ac9355055b",
+    "rebuilt-data.iso": "dac1bf18d4564fda09a26e818aba5fe7142368c05405a1df7467b9ac9355055b"
+  },
+  "default_rebuild_byte_identical": false,
+  "default_rebuild_different_bytes": 552,
+  "default_rebuild_different_sectors": {
+    "0": 46,
+    "1": 46,
+    "2": 46,
+    "3": 46,
+    "4": 46,
+    "5": 46,
+    "6": 46,
+    "7": 46,
+    "8": 46,
+    "9": 46,
+    "10": 46,
+    "11": 46
+  },
+  "default_rebuild_differences_only_edc_ecc_in_lba_0_to_11": true,
+  "no_license_fixture_rebuild_byte_identical": true,
+  "chd_roundtrip_byte_identical": true,
+  "cue_tracks_and_indices_equal": true,
+  "iso_2048_projection_equal": true,
+  "source_and_extracted_files": [
+    {
+      "path": "SYSTEM.CNF",
+      "bytes": 65,
+      "source_sha256": "3430cd94a9d01fec0d81f3210d36148007bb10f461983ba6ed510ccd1aae01ae",
+      "extracted_sha256": "3430cd94a9d01fec0d81f3210d36148007bb10f461983ba6ed510ccd1aae01ae",
+      "equal": true
+    },
+    {
+      "path": "TEST.EXE",
+      "bytes": 6144,
+      "source_sha256": "cd177ac0ed29d31b586bd1836f359db5fceab1436533652623b037cb1e03d8a2",
+      "extracted_sha256": "cd177ac0ed29d31b586bd1836f359db5fceab1436533652623b037cb1e03d8a2",
+      "equal": true
+    },
+    {
+      "path": "DATA/PAYLOAD.BIN",
+      "bytes": 8193,
+      "source_sha256": "be6273e13d00a911a32f9640c3454d471423eb153e6a427227af4ac0d0ca978c",
+      "extracted_sha256": "be6273e13d00a911a32f9640c3454d471423eb153e6a427227af4ac0d0ca978c",
+      "equal": true
+    },
+    {
+      "path": "DATA/EMPTY.DAT",
+      "bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "extracted_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "equal": true
+    }
+  ],
+  "audio_pcm_equal": true,
+  "audio_pcm_sha256": "b1edf4d1647e43115610fb3bb362d82f3094b38778c0deb6e3c2ea11a7fe5150",
+  "iso_files_original": [
+    {
+      "path": "DATA",
+      "lba": 27,
+      "bytes": 2048,
+      "directory": true
+    },
+    {
+      "path": "DATA/EMPTY.DAT",
+      "lba": 33,
+      "bytes": 0,
+      "directory": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DATA/PAYLOAD.BIN",
+      "lba": 28,
+      "bytes": 8193,
+      "directory": false,
+      "sha256": "be6273e13d00a911a32f9640c3454d471423eb153e6a427227af4ac0d0ca978c"
+    },
+    {
+      "path": "SYSTEM.CNF",
+      "lba": 23,
+      "bytes": 65,
+      "directory": false,
+      "sha256": "3430cd94a9d01fec0d81f3210d36148007bb10f461983ba6ed510ccd1aae01ae"
+    },
+    {
+      "path": "TEST.EXE",
+      "lba": 24,
+      "bytes": 6144,
+      "directory": false,
+      "sha256": "cd177ac0ed29d31b586bd1836f359db5fceab1436533652623b037cb1e03d8a2"
+    }
+  ],
+  "iso_files_rebuilt": [
+    {
+      "path": "DATA",
+      "lba": 27,
+      "bytes": 2048,
+      "directory": true
+    },
+    {
+      "path": "DATA/EMPTY.DAT",
+      "lba": 33,
+      "bytes": 0,
+      "directory": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DATA/PAYLOAD.BIN",
+      "lba": 28,
+      "bytes": 8193,
+      "directory": false,
+      "sha256": "be6273e13d00a911a32f9640c3454d471423eb153e6a427227af4ac0d0ca978c"
+    },
+    {
+      "path": "SYSTEM.CNF",
+      "lba": 23,
+      "bytes": 65,
+      "directory": false,
+      "sha256": "3430cd94a9d01fec0d81f3210d36148007bb10f461983ba6ed510ccd1aae01ae"
+    },
+    {
+      "path": "TEST.EXE",
+      "lba": 24,
+      "bytes": 6144,
+      "directory": false,
+      "sha256": "cd177ac0ed29d31b586bd1836f359db5fceab1436533652623b037cb1e03d8a2"
+    }
+  ],
+  "limitation": "No real-disc verification yet. The generated no-license fixture exposes an EDC/ECC normalization in the default extracted license path. Do not generalize the fixture-specific no-license workaround to commercial discs."
+}

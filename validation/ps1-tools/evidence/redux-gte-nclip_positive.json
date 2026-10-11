@@ -1,0 +1,25 @@
+{
+  "case": "nclip_positive",
+  "pass": true,
+  "expected": {
+    "flag": 0,
+    "mac0": 6,
+    "v0": 85,
+    "v1": 6
+  },
+  "observed": {
+    "flag": 0,
+    "ir0": 0,
+    "ir1": 0,
+    "ir2": 0,
+    "ir3": 0,
+    "mac0": 6,
+    "mac1": 0,
+    "mac2": 0,
+    "mac3": 0,
+    "sxy2": 196608,
+    "sz3": 0,
+    "v0": 85,
+    "v1": 6
+  }
+}

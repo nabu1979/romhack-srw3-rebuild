@@ -1,0 +1,43 @@
+{
+  "trace_path": "/New Traces/ps1-fixture-live.3",
+  "reopened_in_new_ghidra_process": true,
+  "registers": {
+    "pc": "0x8001008c",
+    "s0": "0x80010e00",
+    "a0": "0x80010f00",
+    "v0": "0x5",
+    "t0": "0x504f4331",
+    "ra": "0x80010078"
+  },
+  "ram_80010e00": {
+    "all_bytes_known": true,
+    "words": [
+      17,
+      34,
+      34,
+      7,
+      8,
+      5,
+      2147549304,
+      1347371825
+    ],
+    "match": true,
+    "count": 32
+  },
+  "ram_10e00": {
+    "all_bytes_known": true,
+    "words": [
+      17,
+      34,
+      34,
+      7,
+      8,
+      5,
+      2147549304,
+      1347371825
+    ],
+    "match": true,
+    "count": 32
+  },
+  "pass": true
+}

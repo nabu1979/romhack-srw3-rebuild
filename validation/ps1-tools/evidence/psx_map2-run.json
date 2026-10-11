@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "${GHIDRA_HOME}/support/analyzeHeadless",
+    "${VALIDATION_ROOT}/projects",
+    "psx_map2",
+    "-import",
+    "${VALIDATION_ROOT}/fixtures/cpu-delay.exe",
+    "-noanalysis",
+    "-scriptPath",
+    "${VALIDATION_ROOT}/scripts",
+    "-postScript",
+    "PsxMapProbe.java",
+    "${VALIDATION_ROOT}/evidence/psx-map.json",
+    "-deleteProject"
+  ],
+  "returncode": 0,
+  "timed_out": false,
+  "wall_seconds": 9.546798806986772,
+  "max_rss_kib": 238752
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iso_project image_name="original.bin" cue_sheet="original.cue">
+ <track type="data">
+  <identifiers system="PLAYSTATION" application="PLAYSTATION" volume="ORIGINAL_TEST" volume_set="ORIGINAL_TEST" publisher="SELF_AUTHORED" data_preparer="PS1_VALIDATION" creation_date="2000010100000000+00"/>
+  <default_attributes gmt_offs="0" xa_attrib="255" xa_perm="1365" xa_gid="0" xa_uid="0"/>
+  <directory_tree>
+   <file name="SYSTEM.CNF" source="source/SYSTEM.CNF" type="data" date="20000101000000"/>
+   <file name="TEST.EXE" source="source/TEST.EXE" type="data" date="20000101000000"/>
+   <dir name="DATA" date="20000101000000">
+    <file name="PAYLOAD.BIN" source="source/PAYLOAD.BIN" type="data" date="20000101000000"/>
+    <file name="EMPTY.DAT" source="source/EMPTY.DAT" type="data" date="20000101000000"/>
+   </dir>
+   <dummy sectors="16"/>
+  </directory_tree>
+ </track>
+ <track type="audio" source="source/TONE.WAV"><pregap duration="00:02:00"/></track>
+</iso_project>

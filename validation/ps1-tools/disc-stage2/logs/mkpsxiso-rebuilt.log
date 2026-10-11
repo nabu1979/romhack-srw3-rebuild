@@ -1,0 +1,47 @@
+MKPSXISO 2.30 - PlayStation ISO Image Maker
+Get the latest version at https://github.com/Lameguy64/mkpsxiso
+Original work: Meido-Tek Productions (John "Lameguy" Wilbert Villamor/Lameguy64)
+Maintained by: Silent (CookiePLMonster) and spicyjpeg
+Contributions: marco-calautti, G4Vi, Nagtan and all the ones from github
+
+Building ISO Image: "rebuilt.bin" + "rebuilt.cue"
+
+Scanning tracks...
+
+  Track #1 data:
+    Identifiers:
+      System ID         : PLAYSTATION
+      Volume ID         : ORIGINAL_TEST
+      Volume Set ID     : ORIGINAL_TEST
+      Publisher ID      : SELF_AUTHORED
+      Data Preparer ID  : PS1_VALIDATION
+      Application ID    : PLAYSTATION
+      Creation Date     : 2000010100000000+0
+
+    License file: "extracted/license_data.dat"
+
+    Parsing directory tree...
+      Files Total: 4
+      Directories: 1
+      Total file system size: 117600 bytes (50 sectors)
+
+  Track #2 audio:
+    DA File "TRACK-02.WAV"
+
+Wrote file LBA log "${VALIDATION_ROOT}/disc-stage2/results/rebuilt-lba.txt"
+
+Writing ISO...
+  Writing files...
+    Packing "extracted/SYSTEM.CNF"... Done.
+    Packing "extracted/TEST.EXE"... Done.
+    Packing "extracted/DATA/PAYLOAD.BIN"... Done.
+    Packing "extracted/DATA/EMPTY.DAT"... Done.
+
+  Writing CDDA tracks...
+    Packing audio "extracted/TRACK-02.WAV"... Done.
+
+  Writing license data...Ok.
+  Writing directories... Ok.
+
+ISO image generated successfully.
+Total image size: 646800 bytes (275 sectors)

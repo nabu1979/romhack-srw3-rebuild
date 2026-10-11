@@ -1,0 +1,245 @@
+{
+  "format": "PS-X EXE",
+  "entry": 2147549184,
+  "load": 2147549184,
+  "payload_size": 4096,
+  "output_address": 2147552768,
+  "expected_words_no_irq": [
+    17,
+    34,
+    34,
+    7,
+    8,
+    5,
+    2147549304,
+    1347371825
+  ],
+  "labels": {
+    "taken": 2147549276,
+    "return_from_callee": 2147549304,
+    "done": 2147549324,
+    "bad_path": 2147549332,
+    "callee": 2147549348
+  },
+  "sha256": "cd177ac0ed29d31b586bd1836f359db5fceab1436533652623b037cb1e03d8a2",
+  "execution_status": "not yet run on an independent PS1 emulator or hardware",
+  "expectation_source": "https://psx-spx.consoledev.net/cpuspecifications/",
+  "header_source": "https://psx-spx.consoledev.net/cdromfileformats/#filenameexe-general-purpose-executable",
+  "instructions": [
+    {
+      "address": 2147549184,
+      "word": 1082155008,
+      "description": "mtc0 zero, Status"
+    },
+    {
+      "address": 2147549188,
+      "word": 0,
+      "description": "nop"
+    },
+    {
+      "address": 2147549192,
+      "word": 0,
+      "description": "nop"
+    },
+    {
+      "address": 2147549196,
+      "word": 1007714305,
+      "description": "lui s0, 0x8001"
+    },
+    {
+      "address": 2147549200,
+      "word": 907021824,
+      "description": "ori s0, s0, 0xe00"
+    },
+    {
+      "address": 2147549204,
+      "word": 1006927873,
+      "description": "lui a0, 0x8001"
+    },
+    {
+      "address": 2147549208,
+      "word": 881069824,
+      "description": "ori a0, a0, 0xf00"
+    },
+    {
+      "address": 2147549212,
+      "word": 604504081,
+      "description": "addiu t0, zero, 0x11"
+    },
+    {
+      "address": 2147549216,
+      "word": 2357723136,
+      "description": "lw t0, 0(a0)"
+    },
+    {
+      "address": 2147549220,
+      "word": 16781345,
+      "description": "addu v0, t0, zero"
+    },
+    {
+      "address": 2147549224,
+      "word": 16783393,
+      "description": "addu v1, t0, zero"
+    },
+    {
+      "address": 2147549228,
+      "word": 2919366656,
+      "description": "sw v0, 0(s0)"
+    },
+    {
+      "address": 2147549232,
+      "word": 2919432196,
+      "description": "sw v1, 4(s0)"
+    },
+    {
+      "address": 2147549236,
+      "word": 604504081,
+      "description": "addiu t0, zero, 0x11"
+    },
+    {
+      "address": 2147549240,
+      "word": 2357723136,
+      "description": "lw t0, 0(a0)"
+    },
+    {
+      "address": 2147549244,
+      "word": 0,
+      "description": "nop"
+    },
+    {
+      "address": 2147549248,
+      "word": 16781345,
+      "description": "addu v0, t0, zero"
+    },
+    {
+      "address": 2147549252,
+      "word": 2919366664,
+      "description": "sw v0, 8(s0)"
+    },
+    {
+      "address": 2147549256,
+      "word": 604504065,
+      "description": "addiu t0, zero, 0x1"
+    },
+    {
+      "address": 2147549260,
+      "word": 604569601,
+      "description": "addiu t1, zero, 0x1"
+    },
+    {
+      "address": 2147549264,
+      "word": 285802498,
+      "description": "beq t0, t1, taken"
+    },
+    {
+      "address": 2147549268,
+      "word": 604110855,
+      "description": "addiu v0, zero, 0x7"
+    },
+    {
+      "address": 2147549272,
+      "word": 604110947,
+      "description": "addiu v0, zero, 0x63"
+    },
+    {
+      "address": 2147549276,
+      "word": 2919366668,
+      "description": "sw v0, 12(s0)"
+    },
+    {
+      "address": 2147549280,
+      "word": 604569602,
+      "description": "addiu t1, zero, 0x2"
+    },
+    {
+      "address": 2147549284,
+      "word": 285802507,
+      "description": "beq t0, t1, bad_path"
+    },
+    {
+      "address": 2147549288,
+      "word": 604110856,
+      "description": "addiu v0, zero, 0x8"
+    },
+    {
+      "address": 2147549292,
+      "word": 2919366672,
+      "description": "sw v0, 16(s0)"
+    },
+    {
+      "address": 2147549296,
+      "word": 201343017,
+      "description": "jal callee"
+    },
+    {
+      "address": 2147549300,
+      "word": 604110853,
+      "description": "addiu v0, zero, 0x5"
+    },
+    {
+      "address": 2147549304,
+      "word": 2919366676,
+      "description": "sw v0, 20(s0)"
+    },
+    {
+      "address": 2147549308,
+      "word": 2921267224,
+      "description": "sw ra, 24(s0)"
+    },
+    {
+      "address": 2147549312,
+      "word": 1007177807,
+      "description": "lui t0, 0x504f"
+    },
+    {
+      "address": 2147549316,
+      "word": 889733937,
+      "description": "ori t0, t0, 0x4331"
+    },
+    {
+      "address": 2147549320,
+      "word": 2919759900,
+      "description": "sw t0, 28(s0)"
+    },
+    {
+      "address": 2147549324,
+      "word": 134234147,
+      "description": "j done"
+    },
+    {
+      "address": 2147549328,
+      "word": 0,
+      "description": "nop"
+    },
+    {
+      "address": 2147549332,
+      "word": 604113837,
+      "description": "addiu v0, zero, 0xbad"
+    },
+    {
+      "address": 2147549336,
+      "word": 2919366672,
+      "description": "sw v0, 16(s0)"
+    },
+    {
+      "address": 2147549340,
+      "word": 134234147,
+      "description": "j done"
+    },
+    {
+      "address": 2147549344,
+      "word": 0,
+      "description": "nop"
+    },
+    {
+      "address": 2147549348,
+      "word": 65011720,
+      "description": "jr ra"
+    },
+    {
+      "address": 2147549352,
+      "word": 0,
+      "description": "nop"
+    }
+  ]
+}

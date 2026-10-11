@@ -1,0 +1,52 @@
+{
+  "mode": "Stock TraceRmiPlugin/Handler and DBTrace with minimal headless service host; GUI not tested",
+  "trace_name": "ps1-fixture-live",
+  "trace_path": "/New Traces/ps1-fixture-live.3",
+  "language": "MIPS:LE:32:default",
+  "snapshot": 0,
+  "register_attributes": {
+    "pc": "0x8001008c",
+    "s0": "0x80010e00",
+    "a0": "0x80010f00",
+    "v0": "0x5",
+    "t0": "0x504f4331",
+    "ra": "0x80010078"
+  },
+  "register_database": {
+    "pc": "8001008c",
+    "s0": "80010e00",
+    "a0": "80010f00",
+    "v0": "5",
+    "t0": "504f4331",
+    "ra": "80010078"
+  },
+  "ram_80010e00": {
+    "state": "KNOWN",
+    "count": 32,
+    "words": [
+      17,
+      34,
+      34,
+      7,
+      8,
+      5,
+      2147549304,
+      1347371825
+    ]
+  },
+  "ram_10e00": {
+    "state": "KNOWN",
+    "count": 32,
+    "words": [
+      17,
+      34,
+      34,
+      7,
+      8,
+      5,
+      2147549304,
+      1347371825
+    ]
+  },
+  "saved": true
+}

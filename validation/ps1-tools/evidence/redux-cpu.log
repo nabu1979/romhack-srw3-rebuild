@@ -1,0 +1,37 @@
+Loading memory card ${VALIDATION_ROOT}/redux/run/memcard1.mcd
+Loading memory card ${VALIDATION_ROOT}/redux/run/memcard2.mcd
+Audio: driver dummy, 44100 Hz, 441 frames per period
+PCSX-Redux Lua Console 
+LuaJIT 2.1.1785598229 
+JIT: ON SSE3 SSE4.1 BMI2 fold cse dce fwd dse narrow loop abc sink fuse 
+PCSX-Redux booting
+Copyright (C) 2019-2025 PCSX-Redux authors
+CPU type: Interpreted
+Loaded BIOS: ${VALIDATION_ROOT}/redux/squashfs-root/usr/share/pcsx-redux/resources/openbios.bin
+OpenBIOS detected (fbdfd439)
+FIXTURE WATCHPOINTS ARMED boot_pc=bfc00000 
+BIOS Trace1: 0x0f
+BIOS Trace1: 0x0e
+BIOS Trace1: 0x01
+BIOS Trace1: 0x02
+BIOS Trace1: 0x03
+BIOS Trace1: 0x04
+BIOS Trace1: 0x01
+BIOS Trace1: 0x03
+BIOS Trace1: 0x04
+BIOS Trace1: 0x05
+BIOS Trace1: 0x06
+BIOS Trace1: 0x02
+BIOS Trace1: 0x05
+PS-X Realtime Kernel OpenBios - build id unknown.
+Copyright (C) 2019-2026 PCSX-Redux authors.
+BIOS Trace1: 0x06
+KERNEL SETUP!
+
+Configuration : EvCB	0x10		TCB	0x04
+BIOS Trace1: 0x07
+Hijacked shell, loading ${VALIDATION_ROOT}/fixtures/cpu-delay.exe...
+Successful: new PC = 80010000...
+FIXTURE COMPLETE pass=true words=17,34,34,7,8,5,2147549304,1347371825 
+REGS s0=80010e00 a0=80010f00 v0=00000005 t0=504f4331 raw=00000011 
+Breakpoint triggered: PC=0x8001008c - Cause: 8001008c::Exec::4 (Lua Breakpoint) 

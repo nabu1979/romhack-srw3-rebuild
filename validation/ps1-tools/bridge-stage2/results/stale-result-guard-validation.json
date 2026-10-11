@@ -1,0 +1,12 @@
+[
+  {
+    "script": "run_bridge.py",
+    "expected_stale_result_rejection": true,
+    "returncode": 1
+  },
+  {
+    "script": "reopen_trace.py",
+    "expected_stale_result_rejection": true,
+    "returncode": 1
+  }
+]

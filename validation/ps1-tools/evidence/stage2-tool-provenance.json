@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-10-11T11:18:00Z",
+  "ghidra": {
+    "version": "12.1.4 PUBLIC",
+    "source": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.4_build",
+    "reused": true
+  },
+  "jdk": {
+    "version": "Temurin 21.0.12.1+1",
+    "reused": true
+  },
+  "psx_loader": {
+    "commit": "85d9efaf5693418979152c2298f776734824035b",
+    "release": "https://github.com/lab313ru/ghidra_psx_ldr/releases/tag/2026.07.08",
+    "asset": {
+      "name": "ghidra_12.1.2_PUBLIC_20260709_ghidra_psx_ldr.zip",
+      "url": "https://github.com/lab313ru/ghidra_psx_ldr/releases/download/2026.07.08/ghidra_12.1.2_PUBLIC_20260709_ghidra_psx_ldr.zip",
+      "size": 9158719,
+      "sha256": "sha256:e4fa27857a63b57b510a70d88e34aa8659d31f417558505ba83472103b5a26ac"
+    },
+    "status": "installed task-private and executed on Ghidra 12.1.4; fixture only",
+    "actual_sha256": "e4fa27857a63b57b510a70d88e34aa8659d31f417558505ba83472103b5a26ac"
+  },
+  "redux": {
+    "commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "source": "https://github.com/grumpycoders/pcsx-redux/commit/9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "official_linux_distribution": "https://distrib.app/pub/org/pcsx-redux/project/dev-linux-x64",
+    "status": "executed: CPU, GTE and GDB fixtures",
+    "build": 396,
+    "manifest_url": "https://distrib.app/storage/manifests/pcsx-redux/dev-linux-x64/manifest-396.json",
+    "asset_url": "https://distrib.app/storage/assets/bb4/5d7/dda/ae2f7a1c5e2f15077b427bcba7e093a96bc4b415aa1dc063ad404f4/PCSX-Redux-9272f440-linux-x86_64.zip",
+    "bytes": 91016315,
+    "sha256": "18c1b39e9bce5d64db8c8a7f32c350e5cda33789a7ebe52176648f82128053ee",
+    "openbios_sha256": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "commercial_bios_used": false
+  },
+  "mkpsxiso": {
+    "version": "2.30",
+    "release": "https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30",
+    "asset": {
+      "name": "mkpsxiso-2.30-Linux.zip",
+      "url": "https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-Linux.zip",
+      "size": 733590,
+      "sha256": "sha256:8e387e6db51dee3eb7cb08f4d59293a24c48f58bd541631acf9301d78015a1fc"
+    },
+    "status": "installed task-private; self-authored disc roundtrip executed"
+  },
+  "chdman": {
+    "upstream_latest_tag": "mame0289",
+    "debian_package": "mame-tools 0.276+dfsg.1-1+deb13u1",
+    "source": "https://packages.debian.org/trixie/mame-tools",
+    "status": "installed task-private; self-authored disc create/verify/extract executed; no real CHD fetched"
+  },
+  "gdb_multiarch": {
+    "debian_package": "16.3-1",
+    "source": "https://packages.debian.org/trixie/gdb-multiarch",
+    "status": "installed task-private; connected to Redux and read fixture registers/RAM"
+  },
+  "scope": "Approved task-private tools; see historical tool-provenance.json for pre-install state",
+  "disc_dependency_provenance": "disc-stage2/results/tool-provenance.json"
+}

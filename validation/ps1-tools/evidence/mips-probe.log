@@ -1,0 +1,99 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+Picked up JAVA_TOOL_OPTIONS: -Xmx384m -XX:ReservedCodeCacheSize=32m -XX:CompressedClassSpaceSize=64m -XX:ActiveProcessorCount=1 -Duser.home=${VALIDATION_ROOT}/home
+openjdk version "21.0.12.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS, mixed mode)
+Module manifest file error on line 3 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: MODULE DEPENDENCIES:
+Module manifest file error on line 4 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: Ghidra
+Module manifest file error on line 3 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: MODULE DEPENDENCIES:
+Module manifest file error on line 4 of file: ${GHIDRA_HOME}/Ghidra/Extensions/ghidra-snes/Module.manifest
+	-> Invalid line encountered: Ghidra
+INFO  Using log config file: jar:file:${GHIDRA_HOME}/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: ${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: ${VALIDATION_ROOT}/config/agent-ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1136 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: ${VALIDATION_ROOT}/cache/agent-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (5436 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 94 extension points (46 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    ${GHIDRA_HOME}/Ghidra/Features/BytePatterns/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/PDB/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/JVM/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/PIC/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/GnuDemangler/ghidra_scripts
+    ${VALIDATION_ROOT}/scripts
+    ${GHIDRA_HOME}/Ghidra/Debug/Debugger/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/BSim/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/PyGhidra/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/Atmel/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/Base/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/FunctionID/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/VersionTracking/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/8051/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/FileFormats/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Processors/DATA/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/Decompiler/ghidra_scripts
+    ${GHIDRA_HOME}/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: ${VALIDATION_ROOT}/projects/mips_probe (HeadlessAnalyzer)  
+INFO  Creating project: ${VALIDATION_ROOT}/projects/mips_probe (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: ${VALIDATION_ROOT}/projects/mips_probe (HeadlessAnalyzer)  
+INFO  IMPORTING: file://${VALIDATION_ROOT}/fixtures/blank.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x80010000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: MIPS:LE:32:default:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: MipsProbe.java '${VALIDATION_ROOT}/evidence/mips-probe.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: ${VALIDATION_ROOT}/scripts/MipsProbe.java (HeadlessAnalyzer)  
+INFO  MipsProbe.java> RESULT branch_taken {pc=2147549196, v0=7} match=true (GhidraScript)  
+INFO  MipsProbe.java> RESULT branch_not_taken {pc=2147549256, v0=7} match=true (GhidraScript)  
+INFO  MipsProbe.java> RESULT jal_link_delay {v0=5, ra=2147549320, pc=2147549328} match=true (GhidraScript)  
+INFO  MipsProbe.java> RESULT load_delay_hazard {v1=34, v0=34} match=false (GhidraScript)  
+INFO  MipsProbe.java> RESULT load_delay_nop_control {v0=34} match=true (GhidraScript)  
+INFO  MipsProbe.java> RESULT load_followed_by_same_register_write {v0=51} match=true (GhidraScript)  
+ERROR Emulation failure at 80010180: blank.bin (EmulatorHelper) ghidra.pcode.emulate.UnimplementedCallOtherException: Unimplemented CALLOTHER pcodeop (copFunction), PC=80010180
+	at ghidra.pcode.emulate.Emulate.executeCallother(Emulate.java:364)
+	at ghidra.pcode.emulate.Emulate.executeCurrentOp(Emulate.java:553)
+	at ghidra.pcode.emulate.Emulate.executeInstruction(Emulate.java:440)
+	at ghidra.app.emulator.DefaultEmulator.executeInstruction(DefaultEmulator.java:367)
+	at ghidra.app.emulator.EmulatorHelper.executeInstruction(EmulatorHelper.java:543)
+	at ghidra.app.emulator.EmulatorHelper.step(EmulatorHelper.java:598)
+	at MipsProbe.test(MipsProbe.java:26)
+	at MipsProbe.run(MipsProbe.java:40)
+	at ghidra.app.script.GhidraScript.executeNormal(GhidraScript.java:460)
+	at ghidra.app.script.GhidraScript.doExecute(GhidraScript.java:314)
+	at ghidra.app.script.GhidraScript.execute(GhidraScript.java:290)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScript(HeadlessAnalyzer.java:585)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:937)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1093)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1591)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1751)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1692)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1776)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:452)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+ 
+INFO  MipsProbe.java> RESULT gte_rtps {pc=2147549568} match=false (GhidraScript)  
+INFO  /blank.bin: file created (agent) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /blank.bin (mips_probe:/blank.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

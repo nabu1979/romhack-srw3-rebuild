@@ -1,0 +1,430 @@
+{
+  "validation_date_utc": "2026-10-11",
+  "tool": "chdman 0.276 (Debian mame-tools 0.276+dfsg.1-1+deb13u1)",
+  "inputs": [
+    {
+      "input_label": "Dai-3-Ji Super Robot Taisen (JP)",
+      "platform_evidence": {
+        "iso_system_id": "PLAYSTATION",
+        "iso_application_id": "PLAYSTATION",
+        "boot_format": "PS-X EXE"
+      },
+      "reassembly": {
+        "part_order": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "part": 1,
+            "bytes": 104857600,
+            "sha256": "f6eff3238d0721b078e210d92febcdef1028c93b8e8402a9f9463c74add77f9d"
+          },
+          {
+            "part": 2,
+            "bytes": 104857600,
+            "sha256": "34f945e585fc13aa861ce2b5313c6fa1b9903b7f909b3135928c76fb1c8f8abe"
+          },
+          {
+            "part": 3,
+            "bytes": 104857600,
+            "sha256": "fec8e9b2bdf03739e8a67dad99e0e018e0a847becb6ccf61821d59f7644f5b88"
+          },
+          {
+            "part": 4,
+            "bytes": 32782595,
+            "sha256": "640d2d14b58ed91a4f5d768ee50d9c006771643d390c4c907772945734fa98fd"
+          }
+        ],
+        "combined_zip_bytes": 347355395,
+        "combined_zip_sha256": "212c24760a8ed813f33a6cf7bfa3e8b6c8a8935c5dd12b81e119baf0de1b2588",
+        "zip_members": [
+          {
+            "name": "Dai-3-Ji Super Robot Taisen (JP).chd",
+            "bytes": 347355189,
+            "expected_crc32": "6613917e",
+            "observed_crc32": "6613917e",
+            "crc_pass": true
+          }
+        ]
+      },
+      "chd": {
+        "file_bytes": 347355189,
+        "file_sha256": "c874fbbfb73fe34e5b7a9a2d1a24d4bc0d52b8e84265f24cf0932ef0849bc019",
+        "format_version": 5,
+        "logical_bytes": 602844480,
+        "hunk_bytes": 19584,
+        "unit_bytes": 2448,
+        "total_units": 246260,
+        "sha1": "eae5a7ffc56bf36ff58dbd51bb4514eea38e6fa3",
+        "data_sha1": "e050e0202eaa1eba139db7b9251fa60989aa9686",
+        "raw_sha1_verify_pass": true,
+        "overall_sha1_verify_pass": true,
+        "track_metadata": [
+          {
+            "track": 1,
+            "type": "MODE2_RAW",
+            "subtype": "NONE",
+            "frames": 232605,
+            "pregap": 0,
+            "pgtype": "MODE1",
+            "pgsub": "NONE",
+            "postgap": 0
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "subtype": "NONE",
+            "frames": 13650,
+            "pregap": 150,
+            "pgtype": "VAUDIO",
+            "pgsub": "NONE",
+            "postgap": 0
+          }
+        ]
+      },
+      "extracted_raw_image": {
+        "bytes": 579191760,
+        "sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "sector_bytes": 2352,
+        "sectors": 246255,
+        "cue_track_structure": [
+          {
+            "track": 1,
+            "type": "MODE2/2352",
+            "indices": {
+              "01": {
+                "msf": "00:00:00",
+                "lba": 0
+              }
+            }
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "indices": {
+              "00": {
+                "msf": "51:41:30",
+                "lba": 232605
+              },
+              "01": {
+                "msf": "51:43:30",
+                "lba": 232755
+              }
+            }
+          }
+        ]
+      },
+      "boot_identification": {
+        "product_code": "SLPS-02530",
+        "iso_volume_id": "SLPS_02530",
+        "system_cnf_boot_target": "SLPS_025.30",
+        "system_cnf_bytes": 61,
+        "system_cnf_lba": 230643,
+        "system_cnf_sha256": "0480f482dba3c8f59f2f570924cb5e7328a35fd99e9c3c04eea46950fba8272c",
+        "boot_exe_bytes": 1230848,
+        "boot_exe_lba": 230042,
+        "boot_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+        "boot_header": {
+          "magic": "PS-X EXE",
+          "pc": "0x80054274",
+          "gp": "0x0",
+          "load_address": "0x80010000",
+          "payload_bytes": 1228800,
+          "stack_address": "0x801ffff0",
+          "stack_offset": "0x0"
+        },
+        "boot_magic_valid": true,
+        "declared_payload_fits_file": true
+      },
+      "release_revision_status": "Not established from filenames, serial or timestamps alone. The boot product code and input hashes are verified; edition/revision catalog matching is a separate step.",
+      "scope": "Read-only structure, integrity, SYSTEM.CNF and boot EXE header/hash inspection. No game execution, compatibility test or broad game analysis."
+    },
+    {
+      "input_label": "Super Robot Taisen F (JP)",
+      "platform_evidence": {
+        "iso_system_id": "PLAYSTATION",
+        "iso_application_id": "PLAYSTATION",
+        "boot_format": "PS-X EXE"
+      },
+      "reassembly": {
+        "part_order": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "part": 1,
+            "bytes": 104857600,
+            "sha256": "de8c890cb59c2ec15f8e7e03d9d4aee44d7ae20158cebea72a35817eb15ccb04"
+          },
+          {
+            "part": 2,
+            "bytes": 104857600,
+            "sha256": "ed5183f2925562f6d700094d93e7c6bd03f5d85d73c910ead90776231dc38eec"
+          },
+          {
+            "part": 3,
+            "bytes": 104857600,
+            "sha256": "49f432ed4eceefd279de47f018343e6372b8758515f440d993401dedcc3014a9"
+          },
+          {
+            "part": 4,
+            "bytes": 12655830,
+            "sha256": "a058b7e881617ff2ae8b04829c8e1cd07b0ed1eb3b32ab8abaa2841be2494196"
+          }
+        ],
+        "combined_zip_bytes": 327228630,
+        "combined_zip_sha256": "f41aba394f2a4cc9617543912d62ade60a190bf1819950ed07c010337c5022cc",
+        "zip_members": [
+          {
+            "name": "Super Robot Taisen F (JP).chd",
+            "bytes": 327228438,
+            "expected_crc32": "93151e3b",
+            "observed_crc32": "93151e3b",
+            "crc_pass": true
+          }
+        ]
+      },
+      "chd": {
+        "file_bytes": 327228438,
+        "file_sha256": "4ec1cda36f4ae69394ca8e6a54ac759737bc059dd4d3432524afdc7caeda2937",
+        "format_version": 5,
+        "logical_bytes": 558310464,
+        "hunk_bytes": 19584,
+        "unit_bytes": 2448,
+        "total_units": 228068,
+        "sha1": "3b86350787d8d9512e276f646a6ef7d8fe2191d4",
+        "data_sha1": "5e370172091ec46fbdfa82fed9120d391b74728f",
+        "raw_sha1_verify_pass": true,
+        "overall_sha1_verify_pass": true,
+        "track_metadata": [
+          {
+            "track": 1,
+            "type": "MODE2_RAW",
+            "subtype": "NONE",
+            "frames": 214414,
+            "pregap": 0,
+            "pgtype": "MODE1",
+            "pgsub": "NONE",
+            "postgap": 0
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "subtype": "NONE",
+            "frames": 13650,
+            "pregap": 150,
+            "pgtype": "VAUDIO",
+            "pgsub": "NONE",
+            "postgap": 0
+          }
+        ]
+      },
+      "extracted_raw_image": {
+        "bytes": 536406528,
+        "sha256": "4cba0996b97c40d0602019dfb1730697b0461388946d2270603c4efd2e385b25",
+        "sector_bytes": 2352,
+        "sectors": 228064,
+        "cue_track_structure": [
+          {
+            "track": 1,
+            "type": "MODE2/2352",
+            "indices": {
+              "01": {
+                "msf": "00:00:00",
+                "lba": 0
+              }
+            }
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "indices": {
+              "00": {
+                "msf": "47:38:64",
+                "lba": 214414
+              },
+              "01": {
+                "msf": "47:40:64",
+                "lba": 214564
+              }
+            }
+          }
+        ]
+      },
+      "boot_identification": {
+        "product_code": "SLPS-01727",
+        "iso_volume_id": "SLPS_01727",
+        "system_cnf_boot_target": "SLPS_017.27",
+        "system_cnf_bytes": 60,
+        "system_cnf_lba": 75351,
+        "system_cnf_sha256": "b35b7bf72f3bd958436fca628cda1b20db0b8f7b1b43bd4a8b9dc76f34f5e1f8",
+        "boot_exe_bytes": 1269760,
+        "boot_exe_lba": 74441,
+        "boot_exe_sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+        "boot_header": {
+          "magic": "PS-X EXE",
+          "pc": "0x800530e4",
+          "gp": "0x0",
+          "load_address": "0x80010000",
+          "payload_bytes": 1267712,
+          "stack_address": "0x801ffff0",
+          "stack_offset": "0x0"
+        },
+        "boot_magic_valid": true,
+        "declared_payload_fits_file": true
+      },
+      "release_revision_status": "Not established from filenames, serial or timestamps alone. The boot product code and input hashes are verified; edition/revision catalog matching is a separate step.",
+      "scope": "Read-only structure, integrity, SYSTEM.CNF and boot EXE header/hash inspection. No game execution, compatibility test or broad game analysis."
+    },
+    {
+      "input_label": "Super Robot Taisen F Kanketsuhen (JP)",
+      "platform_evidence": {
+        "iso_system_id": "PLAYSTATION",
+        "iso_application_id": "PLAYSTATION",
+        "boot_format": "PS-X EXE"
+      },
+      "reassembly": {
+        "part_order": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "part": 1,
+            "bytes": 104857600,
+            "sha256": "c0e158a1a2ef92a812983b2233db8406c4b746263df4aa6e4c82b63bfd0101c4"
+          },
+          {
+            "part": 2,
+            "bytes": 104857600,
+            "sha256": "bf5029caaf9e4951f110745cc54bb9d4b23eeb7a5942a37b7abf841d07a7228a"
+          },
+          {
+            "part": 3,
+            "bytes": 104857600,
+            "sha256": "8c0b694af03e062b92ed82c18b95b571e6fb94d7cf856bfa0399bbc9e293fecd"
+          },
+          {
+            "part": 4,
+            "bytes": 25719339,
+            "sha256": "baef25ebfa7bc5ee44e4bb159b850c989014a450d3857cb886a70f473a2e51da"
+          }
+        ],
+        "combined_zip_bytes": 340292139,
+        "combined_zip_sha256": "87913cabc088510b732c4c7d90dc169d623cde698c81a4eadccdcdcc15711623",
+        "zip_members": [
+          {
+            "name": "Super Robot Taisen F Kanketsuhen (JP).chd",
+            "bytes": 340291923,
+            "expected_crc32": "1f7a2258",
+            "observed_crc32": "1f7a2258",
+            "crc_pass": true
+          }
+        ]
+      },
+      "chd": {
+        "file_bytes": 340291923,
+        "file_sha256": "64d755b4c39e3a1bc5263d335d87a00c9392adb69f77bd53be19c66364fac4ec",
+        "format_version": 5,
+        "logical_bytes": 580548096,
+        "hunk_bytes": 19584,
+        "unit_bytes": 2448,
+        "total_units": 237152,
+        "sha1": "f2587e200ebb55eee1dcd7092b2e745102d5db3a",
+        "data_sha1": "e723f10423e4fd393157c42684d115ec83df4898",
+        "raw_sha1_verify_pass": true,
+        "overall_sha1_verify_pass": true,
+        "track_metadata": [
+          {
+            "track": 1,
+            "type": "MODE2_RAW",
+            "subtype": "NONE",
+            "frames": 223500,
+            "pregap": 0,
+            "pgtype": "MODE1",
+            "pgsub": "NONE",
+            "postgap": 0
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "subtype": "NONE",
+            "frames": 13650,
+            "pregap": 150,
+            "pgtype": "VAUDIO",
+            "pgsub": "NONE",
+            "postgap": 0
+          }
+        ]
+      },
+      "extracted_raw_image": {
+        "bytes": 557776800,
+        "sha256": "1bc6719328bee1e60b0b477edf6535a6a936e068ebb0007f90f21b4c64057a3e",
+        "sector_bytes": 2352,
+        "sectors": 237150,
+        "cue_track_structure": [
+          {
+            "track": 1,
+            "type": "MODE2/2352",
+            "indices": {
+              "01": {
+                "msf": "00:00:00",
+                "lba": 0
+              }
+            }
+          },
+          {
+            "track": 2,
+            "type": "AUDIO",
+            "indices": {
+              "00": {
+                "msf": "49:40:00",
+                "lba": 223500
+              },
+              "01": {
+                "msf": "49:42:00",
+                "lba": 223650
+              }
+            }
+          }
+        ]
+      },
+      "boot_identification": {
+        "product_code": "SLPS-01924",
+        "iso_volume_id": "SLPS_01924",
+        "system_cnf_boot_target": "SLPS_019.24",
+        "system_cnf_bytes": 61,
+        "system_cnf_lba": 19656,
+        "system_cnf_sha256": "8984b0929a08968805cae135203a1cc783c04865aac8140b14e172b02582936b",
+        "boot_exe_bytes": 1277952,
+        "boot_exe_lba": 19657,
+        "boot_exe_sha256": "94eda13d943f476e7c547571579f3f52b5b6df6177ad0f38621b54f4e03782fc",
+        "boot_header": {
+          "magic": "PS-X EXE",
+          "pc": "0x80055998",
+          "gp": "0x0",
+          "load_address": "0x80010000",
+          "payload_bytes": 1275904,
+          "stack_address": "0x801ffff0",
+          "stack_offset": "0x0"
+        },
+        "boot_magic_valid": true,
+        "declared_payload_fits_file": true
+      },
+      "release_revision_status": "Not established from filenames, serial or timestamps alone. The boot product code and input hashes are verified; edition/revision catalog matching is a separate step.",
+      "scope": "Read-only structure, integrity, SYSTEM.CNF and boot EXE header/hash inspection. No game execution, compatibility test or broad game analysis."
+    }
+  ],
+  "limitations": [
+    "ZIP CRC and CHD internal hashes prove internal consistency of the supplied copies, not agreement with an external known-good dump.",
+    "No game, BIOS, extracted executable bytes, full directory listing, full CUE, account identifiers, private URLs or absolute filesystem paths are included."
+  ]
+}

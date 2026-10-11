@@ -1,0 +1,14 @@
+The target architecture is set to "mips:3000".
+The target is set to little endian.
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x8001008c in ?? ()
+pc: 0x8001008c
+s0: 0x80010e00
+a0: 0x80010f00
+v0: 0x5
+t0: 0x504f4331
+ra: 0x80010078
+0x80010e00:	0x00000011	0x00000022	0x00000022	0x00000007
+0x80010e10:	0x00000008	0x00000005	0x80010078	0x504f4331
+GDB_REMOTE_READS {"registers": {"pc": 2147549324, "s0": 2147552768, "a0": 2147553024, "v0": 5, "t0": 1347371825, "ra": 2147549304}, "ram_address": 2147552768, "words": [17, 34, 34, 7, 8, 5, 2147549304, 1347371825], "expected_words": [17, 34, 34, 7, 8, 5, 2147549304, 1347371825], "words_match": true, "pc_match": true, "scope": "read-only GDB remote after OpenBIOS boot and original fixture completion"}

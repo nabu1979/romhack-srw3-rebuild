@@ -1,0 +1,32 @@
+{
+  "scope": "Self-authored fixture; headless RMI trace transport/database only. GUI services replaced with non-recording activation sink.",
+  "standard_bridge": {
+    "trace_created_and_saved": "PASS",
+    "six_registers_readback": "PASS",
+    "physical_ram_0x00010e00_32_bytes": "PASS",
+    "virtual_ram_0x80010e00": "FAIL",
+    "automatic_PC_SP_page_capture": "FAIL"
+  },
+  "explicit_ps1_adapter": {
+    "kseg0_32_bytes_0x80010e00": "PASS",
+    "new_Ghidra_process_reopen_and_verify": "PASS",
+    "automatic_virtual_memory_sync": "NOT_IMPLEMENTED"
+  },
+  "untested": [
+    "Debugger GUI operation",
+    "Ghidra-initiated execution/step control",
+    "automatic symbol/static mapping synchronization",
+    "PSX-specific GTE register mapping",
+    "commercial game inputs",
+    "hardware equivalence"
+  ],
+  "safety": {
+    "network": "loopback only",
+    "permission_errors": false,
+    "denied_socket_retry": false,
+    "new_downloads": false,
+    "target_memory_writes": false,
+    "commercial_BIOS_or_game": false
+  },
+  "result": "LIMITED_HEADLESS_BRIDGE_PASS_WITH_STANDARD_VIRTUAL_MEMORY_LIMITATION"
+}

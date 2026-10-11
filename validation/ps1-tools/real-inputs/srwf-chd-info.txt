@@ -1,0 +1,24 @@
+chdman - MAME Compressed Hunks of Data (CHD) manager 0.276 (unknown)
+Input file: srwf.chd
+File Version: 5
+Logical size: 558,310,464 bytes
+Hunk Size:    19,584 bytes
+Total Hunks:  28,509
+Unit Size:    2,448 bytes
+Total Units:  228,068
+Compression:  cdlz (CD LZMA), cdzl (CD Deflate), cdfl (CD FLAC)
+CHD size:     327,228,438 bytes
+Ratio:        58.6%
+SHA1:         3b86350787d8d9512e276f646a6ef7d8fe2191d4
+Data SHA1:    5e370172091ec46fbdfa82fed9120d391b74728f
+Metadata:     Tag='CHT2'  Index=0  Length=93 bytes
+              TRACK:1 TYPE:MODE2_RAW SUBTYPE:NONE FRAMES:214414 PREGAP:0 PGTYPE:MODE1 PGSUB:NONE POSTGAP:0.
+Metadata:     Tag='CHT2'  Index=1  Length=91 bytes
+              TRACK:2 TYPE:AUDIO SUBTYPE:NONE FRAMES:13650 PREGAP:150 PGTYPE:VAUDIO PGSUB:NONE POSTGAP:0.
+
+     Hunks  Percent  Name
+----------  -------  ------------------------------------
+     1,706     6.0%  Copy from self                          
+    11,872    41.6%  CD LZMA                                 
+    14,930    52.4%  CD Deflate                              
+         1     0.0%  CD FLAC                                 

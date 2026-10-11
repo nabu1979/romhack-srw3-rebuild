@@ -1,0 +1,19 @@
+{
+  "tested_versions": {
+    "Ghidra": "12.1.4",
+    "JDK": "21.0.12.1+1",
+    "GDB": "16.3-1",
+    "GDB embedded Python": "3.13.5",
+    "protobuf": "6.31.0",
+    "PCSX-Redux": "build396 / 9272f440"
+  },
+  "dependency_handling": "No download or pip install. Already-approved Ghidra source modules loaded by PYTHONPATH; bundled pure Python protobuf wheel extracted locally.",
+  "bundled_files_sha256": {
+    "Ghidra/Debug/Debugger-agent-gdb/pypkg/src/ghidragdb/commands.py": "489beb7b835677264d3f7d2e3c2caf7abcfedd9b65c60d6741a6fed3bd1baa61",
+    "Ghidra/Debug/Debugger-agent-gdb/pypkg/src/ghidragdb/arch.py": "8406a5bafae8e76b5d395a1142bccbbc2f99c9b6c7ce0bc4ead3d48b44fc6855",
+    "Ghidra/Debug/Debugger-agent-gdb/pypkg/src/ghidragdb/util.py": "0eb29a006dfb8a699a453b4ad8eebfae71b2e4a520744856c7f83105e18515d0",
+    "Ghidra/Debug/Debugger-rmi-trace/pypkg/src/ghidratrace/client.py": "f36197706419eb2dee47d2af488f2645094fad19432cc582cea4f7f464ea8895",
+    "Ghidra/Debug/Debugger-rmi-trace/pypkg/dist/protobuf-6.31.0-py3-none-any.whl": "6ac2e82556e822c17a8d23aa1190bbc1d06efb9c261981da95c71c9da09e9e23",
+    "Ghidra/Debug/Debugger-rmi-trace/lib/Debugger-rmi-trace.jar": "7f23863136e9595c9e00dc6c98b506c218bf03f27ebc48b26df42b16454cc35a"
+  }
+}
