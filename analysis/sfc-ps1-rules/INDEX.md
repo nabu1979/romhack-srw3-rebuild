@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [A/Bの紙上比較と限定試作案](integration/AB_PROTOTYPE_PROPOSAL.md): 状態所有、code/state予算の選択、測定待ちと本人判断を分離。未実行の提案。
+
 - `ps1/battle-handoff/`: 通常1戦闘（攻撃＋反撃）のresult→表示→実HP。31操作/観測slice、30全RAM境界、公開数値の独立validator。[結果と限界](ps1/battle-handoff/REPORT.md)。
 
 - [第1場面の配置・event・ID比較](integration/FIRST_SCENARIO_REPORT.md): SFC初期index 0とPS1 selector 1。4つの変換単位、3人の宣言配置、未確定のVM到達条件。
