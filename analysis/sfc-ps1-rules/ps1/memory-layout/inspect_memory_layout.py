@@ -204,6 +204,17 @@ def inspect(exe, cnf, scenario, disc_inventory):
     }
 
 
+def protect_output(output, inputs):
+    """Reject path, symlink and hardlink aliases of immutable inputs before reading."""
+    if output is None:
+        return
+    target = Path(output)
+    for item in inputs:
+        source = Path(item)
+        if target.resolve() == source.resolve() or (target.exists() and source.exists() and target.samefile(source)):
+            raise ValueError('Refusing to overwrite an input file')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('exe')
@@ -212,6 +223,7 @@ def main():
     p.add_argument('disc_inventory', help='Previously published, hash-bound disc-inventory.json')
     p.add_argument('--output', required=True)
     args = p.parse_args()
+    protect_output(args.output, [getattr(args, key) for key in EXPECTED])
     result = inspect(*(Path(getattr(args, k)).read_bytes() for k in EXPECTED))
     Path(args.output).write_text(json.dumps(result, indent=2, ensure_ascii=False)+'\n')
     print(json.dumps(dict(status='passed', span_gates=len(SPANS), injection_space_established=False)))

@@ -31,6 +31,8 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 旧loader資料の「800DFAB4が8013BD40を初期化する」との結び付けを訂正した。実store先は8015BD40。正しいscenario pointer初期値は原EXE dataにある8019141C。LUIの符号付きoffset・base register・途中clobberの負対照テストを追加し、今回再利用する結果境界17例、save6例、loader3例も再計算した。既存の人工bufferでのE8実行6件は影響しない。[訂正内容](ps1/flag68-entry/REPORT.md)
 
+[実HP確定と表示消費](ps1/result-ownership/REPORT.md)を7つの計算後入力で追加実行した。HP確定を両側へ任せると二重適用になり、独立descriptorの表示sliceだけならraw HPは変わらない。通常enqueueは人工設定で、方式B全体のhandoffは未確認。[状態寿命](ps1/state-lifetime/REPORT.md)では、main/reset/saveが同じunit/state範囲を使うことを確認し、既存契約のまま空きRAMとみなす案を除外した。phase限定再利用は未証明。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。
@@ -107,7 +109,8 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | SFC原level経路と数字出力→bsnes | 8/8一致 | roster→成長step→作業level→数字glyph。通常保存copyは別途静的確認 |
 | PS1原UI consumer・数字formatter→Redux/OpenBIOS | 12/12一致 | 元6命令を移設し原formatterを実行。全画面描画・到達可能levelではない |
 | PS1数字出力の自作model | 256入力一致 | byte域のmodel検査であり、256件のCPU試験ではない |
-| 再現用Python unit tests | 137/137成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
+| PS1結果保存・HP反映・表示消費slice→Redux/OpenBIOS | 7/7入力一致 | 当否決定後D=30/0を人工入力。通常enqueue・切出し外副作用は未実行 |
+| 再現用Python unit tests | 152/152成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。
 

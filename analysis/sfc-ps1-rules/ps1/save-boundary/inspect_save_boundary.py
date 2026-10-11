@@ -128,7 +128,18 @@ def inspect(path):
       io_boundary=dict(handler='0x8006c310',data_pointer='0x801c6000',callee='0x8005791c',bios_call='B0/35',stub='0x8010b2b0',buffer_write='0x800579f0 with original length in delay slot'),
       lui_address_audit=audit,
       scope=['Static representative pack/unpack and write boundary only','No card or retail save opened or written','Caller selection and all save types not enumerated','No complete schema, compatibility or successful roundtrip claim'])
+
+def protect_output(output, inputs):
+    """Reject path, symlink and hardlink aliases of immutable inputs before reading."""
+    if output is None:
+        return
+    target = Path(output)
+    for item in inputs:
+        source = Path(item)
+        if target.resolve() == source.resolve() or (target.exists() and source.exists() and target.samefile(source)):
+            raise ValueError('Refusing to overwrite an input file')
+
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('exe');p.add_argument('--output',type=Path);a=p.parse_args();s=json.dumps(inspect(a.exe),ensure_ascii=False,indent=2)+'\n'
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('exe');p.add_argument('--output',type=Path);a=p.parse_args();protect_output(a.output,[a.exe]);s=json.dumps(inspect(a.exe),ensure_ascii=False,indent=2)+'\n'
     if a.output:a.output.write_text(s)
     else:print(s,end='')

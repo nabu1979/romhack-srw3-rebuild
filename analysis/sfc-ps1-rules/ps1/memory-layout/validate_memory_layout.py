@@ -9,6 +9,17 @@ from inspect_memory_layout import EXPECTED, VerificationError, inspect, require,
 from test_effective_address import EffectiveAddressTests
 
 
+def protect_output(output, inputs):
+    """Reject path, symlink and hardlink aliases of immutable inputs before reading."""
+    if output is None:
+        return
+    target = Path(output)
+    for item in inputs:
+        source = Path(item)
+        if target.resolve() == source.resolve() or (target.exists() and source.exists() and target.samefile(source)):
+            raise ValueError('Refusing to overwrite an input file')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in EXPECTED:
@@ -16,6 +27,7 @@ def main():
     p.add_argument('--evidence', required=True)
     p.add_argument('--output', required=True)
     args = p.parse_args()
+    protect_output(args.output, [getattr(args, key) for key in EXPECTED]+[args.evidence])
     paths = [Path(getattr(args, key)) for key in EXPECTED]
     inputs = [path.read_bytes() for path in paths]
     before = [sha(data) for data in inputs]

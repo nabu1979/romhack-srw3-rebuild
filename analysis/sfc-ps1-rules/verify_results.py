@@ -86,6 +86,14 @@ def main():
             '--upgrades',str(ROOT/'integration/upgrade-comparison.json'),
             '--output',str(named)],check=True,stdout=subprocess.DEVNULL)
         assert json.loads(named.read_text()) == read('integration/named-unit-comparison.json')
+    ownership = read('ps1/result-ownership/runtime-results.json')
+    assert ownership['case_count'] == len(ownership['cases']) == 7 and ownership['all_passed']
+    assert ownership['numeric_field_checks'] == 175 and ownership['original_input_unchanged']
+    assert not ownership['game_save_or_disc_loaded'] and not ownership['original_boot_entry_executed']
+    assert read('ps1/result-ownership/reproduction-validation.json')['same_observation_json_bytes']
+    lifetime = read('ps1/state-lifetime/validation.json')
+    assert lifetime['span_gates'] == 14 and lifetime['independently_checked_intersections'] == 10
+    assert lifetime['inputs_and_evidence_unchanged'] and not lifetime['phase_reuse_proven']
     memory = read('ps1/memory-layout/memory-layout-evidence.json')
     assert memory['startup_clear']['bytes'] == 137984
     assert memory['scenario_read']['initial_destination'] == '0x8019141c'
@@ -102,12 +110,12 @@ def main():
     assert loader['correction']['actual_store_target'] == '0x8015bd40'
     common = (ROOT/'ps1/memory-layout/effective_address.py').read_bytes()
     for copy in ['ps1/result-boundary/effective_address.py','ps1/save-boundary/effective_address.py',
-                 'ps1/flag68-entry/scripts/effective_address.py']:
+                 'ps1/flag68-entry/scripts/effective_address.py','ps1/state-lifetime/effective_address.py']:
         assert (ROOT/copy).read_bytes() == common, copy
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 424 bounded SFC bsnes + 638 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 424 bounded SFC bsnes + 645 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Scope: full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':

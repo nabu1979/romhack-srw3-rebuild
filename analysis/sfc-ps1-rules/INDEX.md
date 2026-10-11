@@ -6,6 +6,9 @@
 
 ## ファイル
 
+- `ps1/result-ownership/`: 二重HP適用の不合格条件と、表示sliceのraw HP不変。7つの計算後入力。
+- `ps1/state-lifetime/`: main/reset/saveの同一範囲使用と、phase再利用の未証明。
+
 - `ps1/memory-layout/`: 起動clear・heap引数・scenario読込み先。安全な追加RAMは未確定。
 - `ps1/result-boundary/`: 結果recordからHP反映・表示状態・結果scriptへ。17 EAの独立監査付き。
 - `ps1/save-boundary/`: 固定state copy・行の詰め直し・checksum・card書込み入口の静的代表例。
@@ -53,6 +56,9 @@ python ps1/name-mapping/scripts/test_name_decoder.py
 (cd ps1/memory-layout && python -m unittest -v test_effective_address)
 (cd ps1/save-boundary && python -m unittest -v test_save_boundary)
 (cd ps1/result-boundary && python -m unittest -v test_result_address_semantics)
+(cd ps1/state-lifetime && python -m unittest -v test_state_lifetime)
+python integration/test_readonly_outputs.py
+python ps1/result-ownership/test_output_guards.py
 ```
 
 ## 実入力でparser/モデル検査を再現

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scope": "source and numerical read-only result-ownership analysis only",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 7708,
+      "sha256": "7ecefd758213d61a73d9cf85cf393be6ca995e6ea394f719f5e58517d7bc2c8d"
+    },
+    {
+      "path": "build_probe.py",
+      "bytes": 9763,
+      "sha256": "77496055920b13c71b5de5a39541a57caf055fde7c15aa114dad7d0a97bd18ca"
+    },
+    {
+      "path": "observe_probe.lua",
+      "bytes": 1050,
+      "sha256": "6df445b22d23b2be2534e5f2fc10943bd2a34aa7cfb3d3de19244daac27176fa"
+    },
+    {
+      "path": "run_probe.py",
+      "bytes": 2174,
+      "sha256": "3296a6e594b77da342ac30215f3a8f87b32d57f9c855b11bc7de91c9b6cc0b99"
+    },
+    {
+      "path": "verify_probe.py",
+      "bytes": 6892,
+      "sha256": "acf583034295bd9b3c741cc74ef6d48b7e82d5af6efa0a62b8073fa5f0666009"
+    },
+    {
+      "path": "safe_outputs.py",
+      "bytes": 837,
+      "sha256": "5d8194740602c6b52af5455b941d4c3511eaf1b64882afb90b5653649fe30361"
+    },
+    {
+      "path": "test_output_guards.py",
+      "bytes": 1765,
+      "sha256": "25b9137aac6f8d43b54d08d82ce031a2accb979322270d271b28419ae54abcd5"
+    },
+    {
+      "path": "runtime-results.json",
+      "bytes": 16427,
+      "sha256": "88d251b51225eea602d58a1a28716c2c82e994e773a4ef33aed43361a690c83e"
+    },
+    {
+      "path": "slice-evidence.json",
+      "bytes": 6626,
+      "sha256": "99c05314805d33769d2da25e396e426cd161c9e496f39006d9293db7a10c7e28"
+    },
+    {
+      "path": "output-guard-validation.json",
+      "bytes": 408,
+      "sha256": "61d43ac2b1e856a9bee072d29afb92feaac86fe402f9162649d09a2b881eb44e"
+    },
+    {
+      "path": "reproduction-validation.json",
+      "bytes": 872,
+      "sha256": "03af90ea91702307af0e8b376e796299f3f4b4f30c90982a0258a5210a94ce94"
+    }
+  ],
+  "excluded": [
+    "game executable and data",
+    "raw copied instruction byte dumps",
+    "derived executable fixture",
+    "save and disc images",
+    "private runtime logs and paths",
+    "__pycache__"
+  ]
+}

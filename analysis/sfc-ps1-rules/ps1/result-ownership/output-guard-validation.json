@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "negative_guard_checks": 10,
+  "checks": [
+    "probe.exe:same_path",
+    "probe.exe:symlink",
+    "probe.exe:hardlink",
+    "probe-manifest.json:same_path",
+    "probe-manifest.json:symlink",
+    "probe-manifest.json:hardlink",
+    "probe-cases.lua:same_path",
+    "probe-cases.lua:symlink",
+    "probe-cases.lua:hardlink",
+    "output_output_hardlink"
+  ],
+  "dummy_only": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "all_passed": true,
+  "distinct_cpu_input_cases": 7,
+  "runs": 2,
+  "same_observation_json_bytes": true,
+  "same_fixture_bytes": true,
+  "same_fixture_manifest_bytes": true,
+  "fixture_sha256": "d9798db51530ebd79d1c9377d42adf66b2bd5b42bb62188ce634fe8e497548a1",
+  "observation_sha256": "f19dee53e215432e140ea688c7ee4cd449a83316ecc163a5c661451a09dc1721",
+  "source_sha256_after_both_runs": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "retail_bios_used": false,
+  "slice_calls_per_run": {
+    "paired_result_stores": 7,
+    "result_read_and_negative_delta": 5,
+    "ordinary_raw_hp_commit": 5,
+    "hp_presentation_step": 259,
+    "absorption_enqueue_and_clear_leaf": 2
+  },
+  "case_count_note": "37 display-step calls per case are repeated consumption ticks, not 37 CPU cases; replay reproduces the same seven cases."
+}

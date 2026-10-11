@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "span_gates": 14,
+  "independently_checked_lui_addresses": 16,
+  "independently_checked_intersections": 10,
+  "test_groups": {
+    "EffectiveAddressTests": {
+      "tests": 13,
+      "passed": true
+    },
+    "ArithmeticTests": {
+      "tests": 6,
+      "passed": true
+    },
+    "OutputProtectionTests": {
+      "tests": 5,
+      "passed": true
+    }
+  },
+  "negative_input_controls": [
+    {
+      "input": "exe",
+      "in_memory_mutation_rejected": true
+    },
+    {
+      "input": "scenario",
+      "in_memory_mutation_rejected": true
+    }
+  ],
+  "saved_evidence_matches": true,
+  "deterministic": true,
+  "inputs_and_evidence_unchanged": true,
+  "game_execution": false,
+  "phase_reuse_proven": false,
+  "original_save_or_memory_card_accessed": false
+}

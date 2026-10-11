@@ -1,0 +1,437 @@
+{
+  "schema": "srw3-state-lifetime-v1",
+  "input_hashes": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95"
+  },
+  "static_span_gates": [
+    {
+      "name": "main_initialization_clear",
+      "start": "0x80068924",
+      "end_exclusive": "0x8006893c",
+      "file_offset": "0x00059124",
+      "file_end_exclusive": "0x0005913c",
+      "sha256": "c4fed7b9843f68e88409410071c8ddcb4e3ddd1939110133a35e7da404d4cb4b"
+    },
+    {
+      "name": "scenario_pointer_load",
+      "start": "0x800b2198",
+      "end_exclusive": "0x800b21c0",
+      "file_offset": "0x000a2998",
+      "file_end_exclusive": "0x000a29c0",
+      "sha256": "5162870e36c81d6105e88e40df76e2bca9d776d99454f17b72a5ec10f0ff51a8"
+    },
+    {
+      "name": "state_reset",
+      "start": "0x800c2ff8",
+      "end_exclusive": "0x800c3050",
+      "file_offset": "0x000b37f8",
+      "file_end_exclusive": "0x000b3850",
+      "sha256": "52e3e66638a454fbeb0cdcc1b67e6bfeb1fdc74783292e27e297fa1eda21ccb3"
+    },
+    {
+      "name": "unit_reset",
+      "start": "0x800c71a0",
+      "end_exclusive": "0x800c7250",
+      "file_offset": "0x000b79a0",
+      "file_end_exclusive": "0x000b7a50",
+      "sha256": "6ca33b6b4d7cf5dfbcfb5a6a34fc81180d74fa4aa2734c69fb8f8cec750d063d"
+    },
+    {
+      "name": "zero_wrapper",
+      "start": "0x800b2270",
+      "end_exclusive": "0x800b2290",
+      "file_offset": "0x000a2a70",
+      "file_end_exclusive": "0x000a2a90",
+      "sha256": "4e4ae1bde58687de9219dacdf3e9532e38b77a60fbfdc6d56e39e3cd0d53ff9d"
+    },
+    {
+      "name": "zero_bytes",
+      "start": "0x80069824",
+      "end_exclusive": "0x80069848",
+      "file_offset": "0x0005a024",
+      "file_end_exclusive": "0x0005a048",
+      "sha256": "0f25efbc6d8cafa59153e4ea8322951bdbcc58406ff18872983a578e8641f6cf"
+    },
+    {
+      "name": "pack_clear",
+      "start": "0x8006c9c0",
+      "end_exclusive": "0x8006ca3c",
+      "file_offset": "0x0005d1c0",
+      "file_end_exclusive": "0x0005d23c",
+      "sha256": "7d8293addf2876fc9bb1062433b1be1aea9face224d72294b340d96fe5f13aae"
+    },
+    {
+      "name": "pack_unit_copy",
+      "start": "0x8006caa4",
+      "end_exclusive": "0x8006cae0",
+      "file_offset": "0x0005d2a4",
+      "file_end_exclusive": "0x0005d2e0",
+      "sha256": "7f1833d4ae456d462dde1a230591d19f629c97fadc2bb113090a13b6cc57c211"
+    },
+    {
+      "name": "pack_state_copy",
+      "start": "0x8006ccd8",
+      "end_exclusive": "0x8006cd2c",
+      "file_offset": "0x0005d4d8",
+      "file_end_exclusive": "0x0005d52c",
+      "sha256": "b97e0b03fad0cf9aa7c352009005d642a8fe3fd5641f55c8b86e2e484502ca6e"
+    },
+    {
+      "name": "pack_state_rows",
+      "start": "0x8006cd2c",
+      "end_exclusive": "0x8006ce08",
+      "file_offset": "0x0005d52c",
+      "file_end_exclusive": "0x0005d608",
+      "sha256": "e5d62bd5109a1b4ad3b102d4acc11374a28ad7b5a80fc9197c8576605a7c2602"
+    },
+    {
+      "name": "pack_state_checksums",
+      "start": "0x8006ce08",
+      "end_exclusive": "0x8006ce40",
+      "file_offset": "0x0005d608",
+      "file_end_exclusive": "0x0005d640",
+      "sha256": "22a1989b52ee2d85249d8c1cfddc3b2f3e23ff52005f8d2a483dc6e8bec7cd13"
+    },
+    {
+      "name": "load_clear_and_read",
+      "start": "0x8006c220",
+      "end_exclusive": "0x8006c2ac",
+      "file_offset": "0x0005ca20",
+      "file_end_exclusive": "0x0005caac",
+      "sha256": "aaa22d90bf0d0ff9cf52e38cea646b5f917fa23fa9bed4b230e305a65af0ddcc"
+    },
+    {
+      "name": "unpack_state_copy",
+      "start": "0x8006c5a4",
+      "end_exclusive": "0x8006c64c",
+      "file_offset": "0x0005cda4",
+      "file_end_exclusive": "0x0005ce4c",
+      "sha256": "8a53972421f37e1eed80cc8f9f15bc5e0d4075ace14f8ac518b484c52fe733ab"
+    },
+    {
+      "name": "memset_stub",
+      "start": "0x8010a7e0",
+      "end_exclusive": "0x8010a7f0",
+      "file_offset": "0x000fafe0",
+      "file_end_exclusive": "0x000faff0",
+      "sha256": "b37fa2b9db10059f918f356ec2d8e6130006a52a972c8c07b335c8ac9cc07f58"
+    }
+  ],
+  "lui_address_audit": [
+    {
+      "start": "0x800b21a8",
+      "end_exclusive": "0x800b21b0",
+      "effective_address": "0x8013bd40",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c302c",
+      "end_exclusive": "0x800c3034",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c71a4",
+      "end_exclusive": "0x800c71ac",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006ccd8",
+      "end_exclusive": "0x8006cce0",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006c5f0",
+      "end_exclusive": "0x8006c5f8",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006cd70",
+      "end_exclusive": "0x8006cd78",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006cdd0",
+      "end_exclusive": "0x8006cdd8",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006ce18",
+      "end_exclusive": "0x8006ce20",
+      "effective_address": "0x8013bd3c",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006caa4",
+      "end_exclusive": "0x8006caac",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x8006cd3c",
+      "end_exclusive": "0x8006cd44",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c71c0",
+      "end_exclusive": "0x800c71c8",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c71d4",
+      "end_exclusive": "0x800c71dc",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c71e8",
+      "end_exclusive": "0x800c71f0",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c71fc",
+      "end_exclusive": "0x800c7204",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c7210",
+      "end_exclusive": "0x800c7218",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    },
+    {
+      "start": "0x800c7224",
+      "end_exclusive": "0x800c722c",
+      "effective_address": "0x8013bd28",
+      "independent_match": true
+    }
+  ],
+  "pointer_initial_values": [
+    {
+      "slot": "0x8013bd40",
+      "file_offset": "0x0012c540",
+      "value": "0x8019141c"
+    },
+    {
+      "slot": "0x8013bd3c",
+      "file_offset": "0x0012c53c",
+      "value": "0x8019b9c0"
+    },
+    {
+      "slot": "0x8013bd28",
+      "file_offset": "0x0012c528",
+      "value": "0x8019a218"
+    }
+  ],
+  "ranges": {
+    "main_initialization_clear": {
+      "start": "0x8019141c",
+      "end_exclusive": "0x801c0000",
+      "bytes": 191460
+    },
+    "scenario_block64_logical_at_initial_pointer": {
+      "start": "0x8019141c",
+      "end_exclusive": "0x80194594",
+      "bytes": 12664
+    },
+    "unit_rows": {
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019a6b8",
+      "bytes": 1184
+    },
+    "state_header": {
+      "start": "0x8019b9c0",
+      "end_exclusive": "0x8019bacc",
+      "bytes": 268
+    },
+    "state_rows": {
+      "start": "0x8019baca",
+      "end_exclusive": "0x8019bffe",
+      "bytes": 1332
+    },
+    "save_input_short_clear": {
+      "start": "0x801c0000",
+      "end_exclusive": "0x801c1b80",
+      "bytes": 7040
+    },
+    "save_input_long_clear": {
+      "start": "0x801c0000",
+      "end_exclusive": "0x801c1e80",
+      "bytes": 7808
+    },
+    "save_input_state_slice": {
+      "start": "0x801c0208",
+      "end_exclusive": "0x801c0314",
+      "bytes": 268
+    },
+    "save_output_clear": {
+      "start": "0x801c6000",
+      "end_exclusive": "0x801c7e80",
+      "bytes": 7808
+    },
+    "save_output_state_slice": {
+      "start": "0x801c6208",
+      "end_exclusive": "0x801c6314",
+      "bytes": 268
+    },
+    "unclassified_gap_between_save_buffers": {
+      "start": "0x801c1e80",
+      "end_exclusive": "0x801c6000",
+      "bytes": 16768
+    }
+  },
+  "intersections": [
+    {
+      "left": "main_initialization_clear",
+      "right": "scenario_block64_logical_at_initial_pointer",
+      "overlap_bytes": 12664,
+      "independent_match": true
+    },
+    {
+      "left": "main_initialization_clear",
+      "right": "unit_rows",
+      "overlap_bytes": 1184,
+      "independent_match": true
+    },
+    {
+      "left": "main_initialization_clear",
+      "right": "state_header",
+      "overlap_bytes": 268,
+      "independent_match": true
+    },
+    {
+      "left": "main_initialization_clear",
+      "right": "state_rows",
+      "overlap_bytes": 1332,
+      "independent_match": true
+    },
+    {
+      "left": "main_initialization_clear",
+      "right": "save_input_long_clear",
+      "overlap_bytes": 0,
+      "independent_match": true
+    },
+    {
+      "left": "state_header",
+      "right": "state_rows",
+      "overlap_bytes": 2,
+      "independent_match": true
+    },
+    {
+      "left": "save_input_long_clear",
+      "right": "save_input_state_slice",
+      "overlap_bytes": 268,
+      "independent_match": true
+    },
+    {
+      "left": "save_output_clear",
+      "right": "save_output_state_slice",
+      "overlap_bytes": 268,
+      "independent_match": true
+    },
+    {
+      "left": "save_input_long_clear",
+      "right": "save_output_clear",
+      "overlap_bytes": 0,
+      "independent_match": true
+    },
+    {
+      "left": "unclassified_gap_between_save_buffers",
+      "right": "save_output_clear",
+      "overlap_bytes": 0,
+      "independent_match": true
+    }
+  ],
+  "same_region_witnesses": [
+    {
+      "region": "state_header",
+      "uses": [
+        "main initialization clear at 80068934",
+        "pack source at 8006CCD8..CD28",
+        "unpack destination at 8006C5F0..C648",
+        "post-pack checksum writes first 16 bytes at 8006CE18..CE3C"
+      ]
+    },
+    {
+      "region": "state_rows",
+      "uses": [
+        "main initialization clear at 80068934",
+        "C0/00 reset calls byte-zero at 800C3038",
+        "pack reads selected rows in 8006CD70..CDE4"
+      ],
+      "rows": 74,
+      "stride": 18
+    },
+    {
+      "region": "unit_rows",
+      "uses": [
+        "main initialization clear at 80068934",
+        "unit reset 800C71A0 clears 4A0 bytes and sets six byte sentinels per row",
+        "pack source 8006CAA4..CADC"
+      ]
+    },
+    {
+      "region": "save_input_state_slice",
+      "uses": [
+        "load clear covers it in both 1B80/1E80 branches",
+        "unpack reads it into state_header"
+      ]
+    },
+    {
+      "region": "save_output_state_slice",
+      "uses": [
+        "pack clears containing 1E80 buffer",
+        "pack copies state_header into it"
+      ]
+    }
+  ],
+  "classifications": [
+    {
+      "regions": [
+        "main_initialization_clear",
+        "save_input_short_clear",
+        "save_input_long_clear",
+        "save_output_clear"
+      ],
+      "status": "reject_as_free_resident_ram_with_existing_contracts_unchanged",
+      "reason": "Existing fixed clear/read/write contracts reach these addresses. This does not prohibit redesign or proven phase-specific reuse."
+    },
+    {
+      "regions": [
+        "scenario_block64_logical_at_initial_pointer",
+        "unit_rows",
+        "state_header",
+        "state_rows"
+      ],
+      "status": "existing_use_under_initial_pointer_configuration",
+      "reason": "Global pointer values are initial EXE data. No exhaustive writer search or whole-game pointer stability proof."
+    },
+    {
+      "regions": [
+        "unclassified_gap_between_save_buffers"
+      ],
+      "status": "reuse_not_proved",
+      "reason": "Disjointness from selected slices does not establish ownership, lifetime or freedom from other consumers."
+    }
+  ],
+  "phase_reuse_proven": false,
+  "additional_safe_resident_bytes": null,
+  "next_observation": "One disposable representative scenario-change plus save/load roundtrip trace: record writes to these named ranges and pointer slots, with caller/PC and operation boundary timestamps. Do not expand to all allocations or all scenarios.",
+  "limits": [
+    "Static operational boundaries, not a proven chronological game-phase path.",
+    "Scenario block logical size is not its full buffer capacity or sector-rounded I/O footprint.",
+    "State reset/read witnesses assume the initial pointer configuration unless separately observed.",
+    "No allocation/free census, full-game high-water, overlay lifetime or free-RAM certification.",
+    "No game/BIOS execution, original save read/write, card I/O, patch or architecture selection."
+  ]
+}

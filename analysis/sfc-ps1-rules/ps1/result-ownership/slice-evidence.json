@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "slices": [
+    {
+      "name": "paired_result_stores",
+      "start": "0x80095758",
+      "end_exclusive": "0x80095760",
+      "bytes": 8,
+      "sha256": "175032b9e08ca0e104a6fe01dffb5dbc9785cbf0876f6d5b3e24f085a17c7dce",
+      "copied_byte_identical": true,
+      "original_addresses_preserved": true,
+      "own_return_outside_slice": "0x80095760"
+    },
+    {
+      "name": "result_read_and_negative_delta",
+      "start": "0x8009598c",
+      "end_exclusive": "0x800959ac",
+      "bytes": 32,
+      "sha256": "f40a574c6108eff060c8ada8a3f4d3e4efd4cfaa98158e0ba8e039dc43743172",
+      "copied_byte_identical": true,
+      "original_addresses_preserved": true,
+      "own_return_outside_slice": "0x800959ac"
+    },
+    {
+      "name": "ordinary_raw_hp_commit",
+      "start": "0x80095a34",
+      "end_exclusive": "0x80095a68",
+      "bytes": 52,
+      "sha256": "e3ac8e35c4aa172aa4496c40bc4ed676252d2443aec1c9f2624b27519004f7e0",
+      "copied_byte_identical": true,
+      "original_addresses_preserved": true,
+      "own_return_outside_slice": "0x80095a68"
+    },
+    {
+      "name": "hp_presentation_step",
+      "start": "0x800d0c50",
+      "end_exclusive": "0x800d0ce8",
+      "bytes": 152,
+      "sha256": "05dbabd1826d374ceacb99c506dadf30d37b81f8219a1b5390a646bc72a80008",
+      "copied_byte_identical": true,
+      "original_addresses_preserved": true,
+      "own_return_outside_slice": "0x800d0ce8"
+    },
+    {
+      "name": "absorption_enqueue_and_clear_leaf",
+      "start": "0x800dbc5c",
+      "end_exclusive": "0x800dbcf4",
+      "bytes": 152,
+      "sha256": "dcf23f1962c74cbf00fbba2d299bb68986d4debc2aa91330cd910161c4564f42",
+      "copied_byte_identical": true,
+      "original_addresses_preserved": true,
+      "own_return_outside_slice": null
+    }
+  ],
+  "control_transfers": [
+    {
+      "name": "paired_result_stores",
+      "start": "0x80095758",
+      "end_exclusive": "0x80095760",
+      "bytes": 8,
+      "sha256": "175032b9e08ca0e104a6fe01dffb5dbc9785cbf0876f6d5b3e24f085a17c7dce",
+      "copied_byte_identical": true,
+      "relocated": false,
+      "own_return": "0x80095760",
+      "control_transfers": []
+    },
+    {
+      "name": "result_read_and_negative_delta",
+      "start": "0x8009598c",
+      "end_exclusive": "0x800959ac",
+      "bytes": 32,
+      "sha256": "f40a574c6108eff060c8ada8a3f4d3e4efd4cfaa98158e0ba8e039dc43743172",
+      "copied_byte_identical": true,
+      "relocated": false,
+      "own_return": "0x800959ac",
+      "control_transfers": [
+        {
+          "pc": "0x800959a4",
+          "target": "0x80095a34",
+          "target_kind": "own_return_or_declared_slice"
+        }
+      ]
+    },
+    {
+      "name": "ordinary_raw_hp_commit",
+      "start": "0x80095a34",
+      "end_exclusive": "0x80095a68",
+      "bytes": 52,
+      "sha256": "e3ac8e35c4aa172aa4496c40bc4ed676252d2443aec1c9f2624b27519004f7e0",
+      "copied_byte_identical": true,
+      "relocated": false,
+      "own_return": "0x80095a68",
+      "control_transfers": []
+    },
+    {
+      "name": "hp_presentation_step",
+      "start": "0x800d0c50",
+      "end_exclusive": "0x800d0ce8",
+      "bytes": 152,
+      "sha256": "05dbabd1826d374ceacb99c506dadf30d37b81f8219a1b5390a646bc72a80008",
+      "copied_byte_identical": true,
+      "relocated": false,
+      "own_return": "0x800d0ce8",
+      "control_transfers": [
+        {
+          "pc": "0x800d0c60",
+          "target": "0x800d0ce8",
+          "target_kind": "own_return_or_declared_slice"
+        },
+        {
+          "pc": "0x800d0c6c",
+          "target": "0x800d0c78",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800d0c94",
+          "target": "0x800d0cc8",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800d0cb0",
+          "target": "0x800d0cc0",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800d0cb8",
+          "target": "0x800d0ce8",
+          "target_kind": "own_return_or_declared_slice"
+        },
+        {
+          "pc": "0x800d0cc0",
+          "target": "0x800d0ce8",
+          "target_kind": "own_return_or_declared_slice"
+        },
+        {
+          "pc": "0x800d0cd4",
+          "target": "0x800d0ce4",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800d0cdc",
+          "target": "0x800d0ce8",
+          "target_kind": "own_return_or_declared_slice"
+        }
+      ]
+    },
+    {
+      "name": "absorption_enqueue_and_clear_leaf",
+      "start": "0x800dbc5c",
+      "end_exclusive": "0x800dbcf4",
+      "bytes": 152,
+      "sha256": "dcf23f1962c74cbf00fbba2d299bb68986d4debc2aa91330cd910161c4564f42",
+      "copied_byte_identical": true,
+      "relocated": false,
+      "own_return": null,
+      "control_transfers": [
+        {
+          "pc": "0x800dbc70",
+          "target": "0x800dbc80",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800dbc8c",
+          "target": "0x800dbcec",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800dbca4",
+          "target": "0x800dbcec",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800dbcac",
+          "target": "0x800dbcd0",
+          "target_kind": "copied_slice"
+        },
+        {
+          "pc": "0x800dbcc8",
+          "target": "0x800dbce8",
+          "target_kind": "copied_slice"
+        }
+      ]
+    }
+  ],
+  "effective_address_checks": {
+    "raw_unit_pointer_slot": "0x8013bd34",
+    "display_accumulator_base": "0x80156cb8",
+    "secondary_damage_clear": "0x8013c114"
+  },
+  "display_slice_writes": [
+    {
+      "pc": "0x800d0c84",
+      "opcode": 41,
+      "base_register": 4,
+      "offset": 1904
+    },
+    {
+      "pc": "0x800d0cbc",
+      "opcode": 41,
+      "base_register": 5,
+      "offset": 14
+    },
+    {
+      "pc": "0x800d0cc4",
+      "opcode": 41,
+      "base_register": 5,
+      "offset": 14
+    },
+    {
+      "pc": "0x800d0ce0",
+      "opcode": 41,
+      "base_register": 5,
+      "offset": 14
+    },
+    {
+      "pc": "0x800d0ce4",
+      "opcode": 41,
+      "base_register": 5,
+      "offset": 14
+    }
+  ],
+  "display_pointer_input": "A1=0x8015d948, a separate display descriptor; raw unit table value=0x801d0000",
+  "boundary": "Own JR RA/NOP at four slice ends; no original instruction bytes inside a copied span are modified",
+  "original_reader_branch": "Action 0 makes the branch at 0x800959a4 not taken; its delay slot supplies negative damage",
+  "ordinary_enqueue_not_proved": true
+}
