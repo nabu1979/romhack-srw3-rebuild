@@ -33,6 +33,8 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 [実HP確定と表示消費](ps1/result-ownership/REPORT.md)を7つの計算後入力で追加実行した。HP確定を両側へ任せると二重適用になり、独立descriptorの表示sliceだけならraw HPは変わらない。通常enqueueは人工設定で、方式B全体のhandoffは未確認。[状態寿命](ps1/state-lifetime/REPORT.md)では、main/reset/saveが同じunit/state範囲を使うことを確認し、既存契約のまま空きRAMとみなす案を除外した。phase限定再利用は未証明。
 
+続く[自然phaseのwriter観測](ps1/phase-trace/REPORT.md)では、原ディスクから第1話の操作phaseへ進み、新規cardへのゲーム内saveとContinue後の操作復帰まで確認した。導入中からsave候補2範囲にCPU copyがあり、map遷移ではGPU→RAM転送がその間のgapも横断した。これらを既存契約のまま追加常駐RAMへ使う案は成立しない。selectorは1のままで、別scenario切替や通常戦闘enqueue、全phaseの寿命を確認したものではない。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。

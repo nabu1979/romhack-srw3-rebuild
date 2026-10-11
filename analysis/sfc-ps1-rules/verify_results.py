@@ -112,11 +112,24 @@ def main():
     for copy in ['ps1/result-boundary/effective_address.py','ps1/save-boundary/effective_address.py',
                  'ps1/flag68-entry/scripts/effective_address.py','ps1/state-lifetime/effective_address.py']:
         assert (ROOT/copy).read_bytes() == common, copy
+    phase = read('ps1/phase-trace/validation.json')
+    assert phase['checks_passed'] and phase['successful_slices'] == 18
+    assert len(phase['snapshot_links']) == 17 and phase['boundary_range_hash_equalities'] == 147
+    assert phase['gpu_transfer']['gap_overlap_bytes'] == 16768
+    assert phase['load_entry_order'] == ['load_read', 'unpack', 'scenario_read']
+    assert phase['game_save_card1_changed']
+    assert phase['save_after_vs_load_after_matching_fixed_slices'] == ['state_head_0x10c', 'state_rows_0x534']
+    with tempfile.TemporaryDirectory() as temp:
+        replay = pathlib.Path(temp)/'phase-validation.json'
+        subprocess.run([sys.executable, str(ROOT/'ps1/phase-trace/validate_evidence.py'),
+            '--output', str(replay)], check=True, stdout=subprocess.DEVNULL)
+        assert json.loads(replay.read_text()) == phase
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
     print('PASS: saved result integrity, 424 bounded SFC bsnes + 645 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
-    print('Scope: full-game compatibility and complete battle execution remain untested.')
+    print('Natural-disc observation: first-map control and one fresh-card save/continue; 18 slices are not extra bounded CPU cases.')
+    print('Scope: distinct-scenario transitions, full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':
     main()

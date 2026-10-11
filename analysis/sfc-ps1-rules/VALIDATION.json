@@ -32,7 +32,8 @@
     "ps1_result_address_semantics": 8,
     "readonly_output_aliases": 4,
     "ps1_state_lifetime_arithmetic": 6,
-    "ps1_state_lifetime_output_protection": 5
+    "ps1_state_lifetime_output_protection": 5,
+    "ps1_natural_phase_runner": 4
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -78,7 +79,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit 589b470d0055771a8bcbcb1ce58dddb244d83ef1",
+  "ci_workflow": "none in repository at parent commit 7317b396201698fa2bbcc96d0ed4c08f954be331",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -115,5 +116,20 @@
     "save_boundary": 6,
     "state_lifetime": 16
   },
-  "test_count_note": "152 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Separate artifact checks, ten result-fixture output-alias controls and emulator ticks are not extra CPU cases."
+  "test_count_note": "156 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Natural game phases, repeated emulator ticks, artifact checks and alias subcases are not extra bounded CPU cases.",
+  "natural_disc_phase_observation": {
+    "emulator": "PCSX-Redux build 396 / OpenBIOS",
+    "original_disc_boot": true,
+    "first_map_control": true,
+    "fresh_card_save_and_continue": true,
+    "resumed_unit_menu_control": true,
+    "retail_bios_used": false,
+    "scenario_selectors_observed": [
+      1
+    ],
+    "distinct_scenario_transition_verified": false,
+    "normal_battle_enqueue_verified": false,
+    "all_phase_lifetimes_verified": false,
+    "cpu_case_counts_unchanged": true
+  }
 }

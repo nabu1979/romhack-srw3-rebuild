@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/grumpycoders/pcsx-redux",
+  "commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+  "installed_build": 396,
+  "scope": "Bounded source review, using previously retrieved pinned official repository files. No emulator or game was run for this support note.",
+  "sources": [
+    {
+      "id": "breakpoint_lua",
+      "path": "src/core/pcsxffi.lua",
+      "lines": {
+        "start": 123,
+        "end": 171
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pcsxffi.lua#L123-L171",
+      "git_blob_sha": "7b34d4bb099cc4938a194a87051b373296bccd68",
+      "claim": "PCSX.addBreakpoint(address, type, width, cause, callback); custom callback replaces default pause; false removes; retain returned object."
+    },
+    {
+      "id": "cpu_dispatch",
+      "path": "src/core/psxinterpreter.cc",
+      "lines": {
+        "start": 1705,
+        "end": 1709
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/psxinterpreter.cc#L1705-L1709",
+      "git_blob_sha": "8d41e7655e2695d7158190383fbcb7e5427e706c",
+      "claim": "Debug interpreter passes next PC and next instruction into Debug::process."
+    },
+    {
+      "id": "cpu_decode",
+      "path": "src/core/debug.cc",
+      "lines": {
+        "start": 116,
+        "end": 151
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/debug.cc#L116-L151",
+      "git_blob_sha": "c0816c64ddcb52596d11329dc3107c1a95ac9224",
+      "claim": "Decode newCode and effective address for the upcoming instruction."
+    },
+    {
+      "id": "cpu_store_hooks",
+      "path": "src/core/debug.cc",
+      "lines": {
+        "start": 207,
+        "end": 227
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/debug.cc#L207-L227",
+      "git_blob_sha": "c0816c64ddcb52596d11329dc3107c1a95ac9224",
+      "claim": "SB/SH/SW/SWL/SWR/SWC2 trigger Write checks with width 1/2/4 before the upcoming store."
+    },
+    {
+      "id": "dma_bridge",
+      "path": "src/core/debug.h",
+      "lines": {
+        "start": 43,
+        "end": 51
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/debug.h#L43-L51",
+      "git_blob_sha": "8155f1477610cd9405deb478397539067ffe9774",
+      "claim": "DMA read/write helpers use ordinary breakpoint types and cause 'DMA channel N read/write'."
+    },
+    {
+      "id": "cd_dma",
+      "path": "src/core/cdrom.cc",
+      "lines": {
+        "start": 715,
+        "end": 730
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/cdrom.cc#L715-L730",
+      "git_blob_sha": "4dac7e10e910cc7014e6591d1e51a6cf3541ab76",
+      "claim": "Channel 3 writes via MemoryAsFile then emits debug-gated Write notification."
+    },
+    {
+      "id": "gpu_dma_to_ram",
+      "path": "src/core/gpu.cc",
+      "lines": {
+        "start": 392,
+        "end": 406
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/gpu.cc#L392-L406",
+      "git_blob_sha": "db19fa75e46f0053d6f89756263bf5203e2983a1",
+      "claim": "Channel 2 VRAM-to-RAM transfer precedes debug-gated Write notification."
+    },
+    {
+      "id": "gpu_dma_from_ram",
+      "path": "src/core/gpu.cc",
+      "lines": {
+        "start": 416,
+        "end": 430
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/gpu.cc#L416-L430",
+      "git_blob_sha": "db19fa75e46f0053d6f89756263bf5203e2983a1",
+      "claim": "Channel 2 RAM-to-VRAM transfer has a RAM Read notification, not RAM Write."
+    },
+    {
+      "id": "snapshot_ram_binding",
+      "path": "src/core/sstate.cc",
+      "lines": {
+        "start": 44,
+        "end": 49
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/sstate.cc#L44-L49",
+      "git_blob_sha": "64e0852cd7dc4d1380d0dff431e9f8d6e1730e1e",
+      "claim": "Snapshot RAM binds directly to m_wram."
+    },
+    {
+      "id": "snapshot_ram_type",
+      "path": "src/core/sstate.h",
+      "lines": {
+        "start": 45,
+        "end": 45
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/sstate.h#L45",
+      "git_blob_sha": "a29f8c01469b343f2a74f7c7efc6ddfa92c634dc",
+      "claim": "Snapshot RAM is a FieldPtr of FixedBytes."
+    },
+    {
+      "id": "snapshot_commit",
+      "path": "src/core/sstate.cc",
+      "lines": {
+        "start": 401,
+        "end": 418
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/sstate.cc#L401-L418",
+      "git_blob_sha": "64e0852cd7dc4d1380d0dff431e9f8d6e1730e1e",
+      "claim": "Snapshot load deserializes and commits state."
+    },
+    {
+      "id": "snapshot_field_commit",
+      "path": "src/support/protobuf.h",
+      "lines": {
+        "start": 479,
+        "end": 482
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/support/protobuf.h#L479-L482",
+      "git_blob_sha": "2d4faa1e3437727a26958a54554b5a96a9017326",
+      "claim": "FieldPtr commit calls copyFrom."
+    },
+    {
+      "id": "snapshot_memcpy",
+      "path": "src/support/protobuf.h",
+      "lines": {
+        "start": 342,
+        "end": 345
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/support/protobuf.h#L342-L345",
+      "git_blob_sha": "2d4faa1e3437727a26958a54554b5a96a9017326",
+      "claim": "FixedBytes copyFrom copies memory directly; no breakpoint call in this path."
+    },
+    {
+      "id": "snapshot_completed",
+      "path": "src/core/sstate.cc",
+      "lines": {
+        "start": 460,
+        "end": 479
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/sstate.cc#L460-L479",
+      "git_blob_sha": "64e0852cd7dc4d1380d0dff431e9f8d6e1730e1e",
+      "claim": "SaveStateLoaded event follows completed restore; loadSafe defers if inside CPU Execute."
+    },
+    {
+      "id": "host_memory_write",
+      "path": "src/core/psxmem.cc",
+      "lines": {
+        "start": 866,
+        "end": 898
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/psxmem.cc#L866-L898",
+      "git_blob_sha": "366d927ab52f3dd26a71b0e2ae5fb19184a2176a",
+      "claim": "MemoryAsFile writeBlock uses direct copies without a Write breakpoint call; callers can separately emit notifications."
+    },
+    {
+      "id": "pad_constants",
+      "path": "src/core/pad.cc",
+      "lines": {
+        "start": 1438,
+        "end": 1475
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pad.cc#L1438-L1475",
+      "git_blob_sha": "948f11f170811a3ab79fdc2c7c349d19aa25e7dc",
+      "claim": "PCSX.CONSTS.PAD.BUTTON constants."
+    },
+    {
+      "id": "pad_path",
+      "path": "src/core/pad.cc",
+      "lines": {
+        "start": 1493,
+        "end": 1501
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pad.cc#L1493-L1501",
+      "git_blob_sha": "948f11f170811a3ab79fdc2c7c349d19aa25e7dc",
+      "claim": "PCSX.SIO0.slots[1].pads[1] controller object."
+    },
+    {
+      "id": "pad_overrides",
+      "path": "src/core/pad.cc",
+      "lines": {
+        "start": 1521,
+        "end": 1554
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pad.cc#L1521-L1554",
+      "git_blob_sha": "948f11f170811a3ab79fdc2c7c349d19aa25e7dc",
+      "claim": "setOverride and clearOverride take numeric argument 1; use dot syntax; set clears active-low bit."
+    },
+    {
+      "id": "events",
+      "path": "src/core/eventslua.cc",
+      "lines": {
+        "start": 169,
+        "end": 209
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/eventslua.cc#L169-L209",
+      "git_blob_sha": "404935f3104d39f141611aa2637cdade0b3f880b",
+      "claim": "Exact Lua event spellings include GPU::Vsync and ExecutionFlow::SaveStateLoaded."
+    },
+    {
+      "id": "capture_api",
+      "path": "src/core/pcsxffi.lua",
+      "lines": {
+        "start": 217,
+        "end": 227
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pcsxffi.lua#L217-L227",
+      "git_blob_sha": "7b34d4bb099cc4938a194a87051b373296bccd68",
+      "claim": "takeScreenShot returns data Slice, width, height and bpp; getVRAM returns Slice."
+    },
+    {
+      "id": "capture_bpp",
+      "path": "src/core/gpu.h",
+      "lines": {
+        "start": 190,
+        "end": 195
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/gpu.h#L190-L195",
+      "git_blob_sha": "cf76acde8e19e50e43b15f0905354f3dab9e80d8",
+      "claim": "ScreenShot enum BPP_16=0, BPP_24=1."
+    },
+    {
+      "id": "capture_soft",
+      "path": "src/gpu/soft/gpu.cc",
+      "lines": {
+        "start": 656,
+        "end": 687
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/gpu/soft/gpu.cc#L656-L687",
+      "git_blob_sha": "3df2f49fdf51358d0b9124e60de65af102f1ea8c",
+      "claim": "Software GPU screenshot is packed display-region raw pixels, two or three bytes per pixel."
+    },
+    {
+      "id": "slice_bytes",
+      "path": "src/lua/fileffimeta.lua",
+      "lines": {
+        "start": 20,
+        "end": 22
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/lua/fileffimeta.lua#L20-L22",
+      "git_blob_sha": "d29f218332646136d8b72fe60939eb3dca03bc43",
+      "claim": "tostring(Slice) returns binary bytes, #Slice returns length."
+    },
+    {
+      "id": "snapshot_lua",
+      "path": "src/core/pcsxffi.lua",
+      "lines": {
+        "start": 254,
+        "end": 268
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pcsxffi.lua#L254-L268",
+      "git_blob_sha": "7b34d4bb099cc4938a194a87051b373296bccd68",
+      "claim": "createSaveState returns Slice; loadSaveState requires a Slice or File object; getMemoryAsFile wrapper."
+    },
+    {
+      "id": "snapshot_ffi",
+      "path": "src/core/pcsxlua.cc",
+      "lines": {
+        "start": 135,
+        "end": 140
+      },
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pcsxlua.cc#L135-L140",
+      "git_blob_sha": "0ffb0f16d5567aa5a771b8136c277b0523b96bab",
+      "claim": "Lua save-state loads use SaveStates::loadSafe."
+    }
+  ],
+  "limits": [
+    "CPU timing conclusion is from the inspected debug interpreter path; not a blanket audit of every CPU backend.",
+    "CD-ROM and GPU DMA are representative explicit notification paths, not an exhaustive DMA audit.",
+    "No Write callback is not proof of unchanged memory. Save-state restore and MemoryAsFile host writes have direct-copy paths without that hook.",
+    "Callback address/width for DMA denote transfer range; inspect the fixed watched address separately. DMA PC is not a CPU store instruction address.",
+    "Raw screenshot and snapshot data are private execution artifacts, not included here."
+  ]
+}

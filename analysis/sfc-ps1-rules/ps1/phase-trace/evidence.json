@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "fixed_subslices": {
+    "scenario_prefix_4096": {
+      "base": 2149127196,
+      "length": 4096
+    },
+    "unit_initial_0x4a0": {
+      "base": 2149163544,
+      "length": 1184
+    },
+    "state_head_0x10c": {
+      "base": 2149169600,
+      "length": 268
+    },
+    "state_rows_0x534": {
+      "base": 2149169866,
+      "length": 1332
+    }
+  },
+  "runs": [
+    {
+      "label": "01-openbios-direct",
+      "file": "evidence-runs/01-openbios-direct.json",
+      "sha256": "a543c6b6665c6399bbcb242de99dc3233f577afe7f8a18825316d72cbf46ade8"
+    },
+    {
+      "label": "02-direct-continue",
+      "file": "evidence-runs/02-direct-continue.json",
+      "sha256": "3fc945279394507a219923573fd9a1b384a4d7feacd135244128c35a64d576bd"
+    },
+    {
+      "label": "03-intro-skip",
+      "file": "evidence-runs/03-intro-skip.json",
+      "sha256": "5a51dc0b3cdfe887c1355ed10d3df0e3ae563c21994a18a539d79b240977652a"
+    },
+    {
+      "label": "04-dialogue-1",
+      "file": "evidence-runs/04-dialogue-1.json",
+      "sha256": "ff5ab7a1fd2d69d53b0a559d1d3845a43540cb54593b983859456696d3e6194d"
+    },
+    {
+      "label": "05-map-arrival",
+      "file": "evidence-runs/05-map-arrival.json",
+      "sha256": "ee32c04dbe8732251cf87bf0ca3998005ef9151f3c982e712e5eb68a5e8d32ff"
+    },
+    {
+      "label": "06-map-menu",
+      "file": "evidence-runs/06-map-menu.json",
+      "sha256": "6f3fb541b81f8c43ca4501b7e5e040fd385f50033eb78d31924cf5af8990e87e"
+    },
+    {
+      "label": "07-map-dialogue-2",
+      "file": "evidence-runs/07-map-dialogue-2.json",
+      "sha256": "c1cf65c007159c57d3230c3dc666220e214cb77b6281703f11dedc7293db2e82"
+    },
+    {
+      "label": "08-system-menu",
+      "file": "evidence-runs/08-system-menu.json",
+      "sha256": "ea696700799b4db5ab6357d4f0a65a01950331be49644df64e0b2f45ea2adfe3"
+    },
+    {
+      "label": "09-save-highlight",
+      "file": "evidence-runs/09-save-highlight.json",
+      "sha256": "21e2c10f7001af94713926275691acbb8626eb27a5530b4474f8f5d04d37f263"
+    },
+    {
+      "label": "10-save-enter",
+      "file": "evidence-runs/10-save-enter.json",
+      "sha256": "dfe4b4b8ccde7430173639f27463d3cd360b164f9b4f336624bc65d8ff64ee6d"
+    },
+    {
+      "label": "11-save-confirm",
+      "file": "evidence-runs/11-save-confirm.json",
+      "sha256": "5543e73003aa2291c35f2ee5393ebd7424cdc3a989ab1d7d2dbec8c69b419088"
+    },
+    {
+      "label": "12-create-system-data",
+      "file": "evidence-runs/12-create-system-data.json",
+      "sha256": "fa2476f436106c6ae12ff128918a79a630cae4b11f0ce9e54f7e125b56d7934e"
+    },
+    {
+      "label": "13-return-title",
+      "file": "evidence-runs/13-return-title.json",
+      "sha256": "d5b50964eae3c2bf99689059241f43a80a7461301bf47f97f72abaabfe7f4f44"
+    },
+    {
+      "label": "14-finish-exit",
+      "file": "evidence-runs/14-finish-exit.json",
+      "sha256": "4b32ecd8304bf79ee2b3432f581ec645a95449e09550be4fb50c794df89e56ba"
+    },
+    {
+      "label": "15-title-wait",
+      "file": "evidence-runs/15-title-wait.json",
+      "sha256": "d5581294566c6c15b7c300735e66f19fb0103f9f108e1f203f0b68c7ed9807fd"
+    },
+    {
+      "label": "16-continue-highlight",
+      "file": "evidence-runs/16-continue-highlight.json",
+      "sha256": "19624d317dc7b037bca64eb8ea184f92580c2219be84071003294802862c7c70"
+    },
+    {
+      "label": "17-continue-load",
+      "file": "evidence-runs/17-continue-load.json",
+      "sha256": "18649404337c4e0f981872883368aa08c10b47bc9ae316b32abfe449a5e48f4f"
+    },
+    {
+      "label": "18-loaded-menu",
+      "file": "evidence-runs/18-loaded-menu.json",
+      "sha256": "49c89c1f53dd9b33d0b68c135a26fd0b13f02cfbe644779aa7a5213660ee212e"
+    }
+  ]
+}

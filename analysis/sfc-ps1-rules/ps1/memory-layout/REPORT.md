@@ -65,3 +65,7 @@ python -m unittest test_effective_address.py
 自作EA helperはLUIからload/storeまでの**欠落のない局所命令列**を受け、signed offset、base register一致、途中clobberを検査する。branch/call/trap・未知命令は保守的に棄却し、一般的なdataflow解析には使わない。13テストは8016/8014+BD40、positive offset、境界値、別base、load/addiu/register-move/LUI clobber、制御分岐の負対照を含む。
 
 [validation.json](validation.json) は10 span gates、再計算一致、決定性、4入力の改変拒否、入力hash不変を確認。ゲーム/BIOS/実機試験ではない。公開物は自作source、短い報告、hash・住所・数値JSONのみ。原EXE/archive、dump、decompile、runtime log、私的pathは含めない。
+
+## 後続の限定動的観測
+
+[自然phaseのwriter trace](../phase-trace/REPORT.md)で、原ディスクのnew game→第1話操作→新規card save/load→操作復帰を確認した。save候補域は導入でもCPU copyに使われ、map遷移ではGPU DMAが801C0000..801CD3FFを横断した。この範囲内のgapを、既存契約のまま追加常駐RAMとみなせない。selectorは1のままで、別scenario切替・全phase寿命・既存save互換性は未確認。ここまでの静的証拠はそのまま保持し、動的観測と区別する。

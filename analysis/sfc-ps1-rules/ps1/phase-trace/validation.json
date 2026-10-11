@@ -1,0 +1,198 @@
+{
+  "checks_passed": true,
+  "successful_slices": 18,
+  "current_observer_hash_verified_slices": [
+    "03-intro-skip",
+    "04-dialogue-1",
+    "05-map-arrival",
+    "06-map-menu",
+    "07-map-dialogue-2",
+    "08-system-menu",
+    "09-save-highlight",
+    "10-save-enter",
+    "11-save-confirm",
+    "12-create-system-data",
+    "13-return-title",
+    "14-finish-exit",
+    "15-title-wait",
+    "16-continue-highlight",
+    "17-continue-load",
+    "18-loaded-menu"
+  ],
+  "snapshot_links": [
+    {
+      "previous": "01-openbios-direct",
+      "next": "02-direct-continue",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 6
+    },
+    {
+      "previous": "02-direct-continue",
+      "next": "03-intro-skip",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 6
+    },
+    {
+      "previous": "03-intro-skip",
+      "next": "04-dialogue-1",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "04-dialogue-1",
+      "next": "05-map-arrival",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "05-map-arrival",
+      "next": "06-map-menu",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "06-map-menu",
+      "next": "07-map-dialogue-2",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "07-map-dialogue-2",
+      "next": "08-system-menu",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "08-system-menu",
+      "next": "09-save-highlight",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "09-save-highlight",
+      "next": "10-save-enter",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "10-save-enter",
+      "next": "11-save-confirm",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "11-save-confirm",
+      "next": "12-create-system-data",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "12-create-system-data",
+      "next": "13-return-title",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "13-return-title",
+      "next": "14-finish-exit",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "14-finish-exit",
+      "next": "15-title-wait",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "15-title-wait",
+      "next": "16-continue-highlight",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "16-continue-highlight",
+      "next": "17-continue-load",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    },
+    {
+      "previous": "17-continue-load",
+      "next": "18-loaded-menu",
+      "snapshot_hash_matches": true,
+      "matching_named_range_hashes": 9
+    }
+  ],
+  "boundary_range_hash_equalities": 147,
+  "phase_entry_counts": {
+    "observer_armed": 18,
+    "sample": 87,
+    "original_entry": 1,
+    "main_entry": 1,
+    "main_clear": 1,
+    "state_reset": 4,
+    "controller": 116,
+    "scenario_read": 2,
+    "slice_complete": 18,
+    "snapshot_restored": 17,
+    "save_pack": 1,
+    "load_read": 1,
+    "unpack": 1
+  },
+  "natural_scenario_dma": {
+    "notifications": 7,
+    "width_each": 2048,
+    "count_times_width": 14336,
+    "bounding_span": 12288,
+    "unique_covered_bytes": null
+  },
+  "gpu_transfer": {
+    "deduplicated_notifications": 1,
+    "overlapping_subscriptions": 2,
+    "physical_half_open": [
+      1835008,
+      1889280
+    ],
+    "gap_overlap_bytes": 16768
+  },
+  "game_save_card1_changed": true,
+  "load_entry_order": [
+    "load_read",
+    "unpack",
+    "scenario_read"
+  ],
+  "save_after_vs_load_after_matching_fixed_slices": [
+    "state_head_0x10c",
+    "state_rows_0x534"
+  ],
+  "result_field_write_groups_after_bootstrap": [],
+  "result_watch_coverage": {
+    "monitored_slices": [
+      "01-openbios-direct",
+      "03-intro-skip",
+      "04-dialogue-1",
+      "05-map-arrival",
+      "06-map-menu",
+      "07-map-dialogue-2",
+      "08-system-menu",
+      "09-save-highlight",
+      "10-save-enter",
+      "11-save-confirm",
+      "12-create-system-data",
+      "13-return-title",
+      "14-finish-exit",
+      "15-title-wait",
+      "16-continue-highlight",
+      "17-continue-load",
+      "18-loaded-menu"
+    ],
+    "not_monitored_slices": [
+      "02-direct-continue"
+    ]
+  },
+  "negative_conclusions": [
+    "No proof of unused RAM from missing callbacks.",
+    "No distinct-scenario selector transition established.",
+    "No result enqueue or exactly-once apply proof."
+  ]
+}

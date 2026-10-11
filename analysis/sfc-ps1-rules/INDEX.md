@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- `ps1/phase-trace/`: 原ディスクの自然起動→第1話の操作→使い捨てcard save/load→操作復帰。実phaseのwriterと、save候補域を横断するGPU DMA。
+
 - `ps1/result-ownership/`: 二重HP適用の不合格条件と、表示sliceのraw HP不変。7つの計算後入力。
 - `ps1/state-lifetime/`: main/reset/saveの同一範囲使用と、phase再利用の未証明。
 
@@ -59,6 +61,7 @@ python ps1/name-mapping/scripts/test_name_decoder.py
 (cd ps1/state-lifetime && python -m unittest -v test_state_lifetime)
 python integration/test_readonly_outputs.py
 python ps1/result-ownership/test_output_guards.py
+(cd ps1/phase-trace && python -m unittest -v test_runner)
 ```
 
 ## 実入力でparser/モデル検査を再現

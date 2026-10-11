@@ -52,7 +52,7 @@ F/F完結編は表示・演出の比較対象である。F基盤へ移る案を�
 | 容量・メモリ | payload 1,200 KiB、起動clear 134.75 KiB、名目heap引数632,464 bytes。scenario等の既存bufferがheap範囲に重なる | その数値は追加空き容量ではない。安全な常駐領域、peak、overlay寿命、stack深度は未確定 |
 | 戦闘計算→結果 | 最終damageは結果recordの+2/+4へ同時保存。+2は実HP反映へ、+4は結果script/段階的HP表示状態へ渡る | 返り値だけの置換で表示演出を維持できる証拠ではない。全flags/全副作用/全animationは未確認 |
 | 乱数の結合 | 結果scriptにも、命中scheduler/criticalと同じPRNG入口へのcallがある | 実戦での到達と消費回数は未実測。SFC互換streamをどう保つかは設計判断 |
-| scenario→save | block selector +12とflag68を含むstate +A8は、代表serializerの固定10Ch bytes copyに含まれる。ほかに行の詰め直しとchecksumがある | SFC map/配置/eventの全対応、全save型、実カードroundtrip、既存save互換性は未確認 |
+| scenario→save | block selector +12とflag68を含むstate +A8は、代表serializerの固定10Ch bytes copyに含まれる。ほかに行の詰め直しとchecksumがある | SFC map/配置/eventの全対応、全save型、既存save互換性は未確認。後続の実phase観測で第1話1件の新規card roundtripは確認した |
 
 根拠と再現: [メモリ](../ps1/memory-layout/REPORT.md)、[結果と表示](../ps1/result-boundary/REPORT.md)、[セーブとの接続](../ps1/save-boundary/REPORT.md)。今回追加分は静的な代表接続で、ゲーム本体実装・GPU描画・実機起動の試験ではない。
 
@@ -81,7 +81,21 @@ F/F完結編は表示・演出の比較対象である。F基盤へ移る案を�
 
 [結果所有の7入力](../ps1/result-ownership/REPORT.md)と[状態寿命の代表境界](../ps1/state-lifetime/REPORT.md)を参照。7入力は当否計算後のDを与えた実験で、命中判定・SFC engine・全PS1戦闘を動かしたものではない。
 
-この限定比較の終了条件は、二重適用が起きる契約を排除できること、表示sliceだけのraw HP不変を判定できること、空きRAM認定ができない代表使用域と次の観測を絞れることだった。ここは達成した。方式選択に残る大きな未確認は、通常enqueueと切出し外の副作用、phase実時系列、代表SFC scenarioの構造である。新たな細部caseだけを足してこの未確認を解消したことにはしない。
+この限定比較の終了条件は、二重適用が起きる契約を排除できること、表示sliceだけのraw HP不変を判定できること、空きRAM認定ができない代表使用域と次の観測を絞れることだった。ここは達成した。方式選択に残る大きな未確認は、通常enqueueと切出し外の副作用、未観測phaseの実時系列、代表SFC scenarioの構造である。新たな細部caseだけを足してこの未確認を解消したことにはしない。
+
+### 実phaseの1往復で確認したこと
+
+原CUE/BINをOpenBIOSで自然起動し、通常controller入力だけで第1話ターン1の操作メニューへ到達した。新規の使い捨てcardへセーブし、タイトルのContinueからmapへ復帰、ユニットの「移動・精神・能力」メニューを開けた。game entry/実RAMを人工stateへ置き換えていない。途中のemulator snapshot復帰と、ゲーム内card save/loadは別に記録している。
+
+- save_pack → タイトル復帰 → load_read → unpack → scenario_read の原入口を観測した。selectorは一貫して1であり、**別scenario間の切替を確認したわけではない**。 保存後とload後の固定state head 0x10C・rows比較slice 0x534のhashは一致した。全state・全save形式の一致ではない。
+- 導入中からsave入力候補801C0000側・save出力候補801C6000側にCPU copyがあった。save/load時だけ使う範囲とは扱えない。
+- 導入→map遷移のGPU→RAM転送1件は801C0000..801CD3FF（0xD400 bytes）に及び、従来未認定だったgap 801C1E80..801C6000も横断した。**この観測phaseで、既存利用を残したまま常駐領域にする案は不合格**。
+- unpackの行書込みは、静的に確認した0x534-byte clear範囲より上にも到達した。固定clearの長さをstate全体の境界とは扱わない。666回のbyte writeが作るbounding範囲も、連続全域の使用や構造体サイズを証明しない。
+- 通常戦闘の+4→表示queueへのenqueueは未観測。表示sliceの局所合格を、自然な戦闘handoff全体の合格へ広げない。
+
+[観測・再現・APIの限界](../ps1/phase-trace/REPORT.md)を参照。CPU store通知は書込み前、代表DMA通知は転送後である。snapshot復元は通知を通らないため別にhashを照合した。通知なしを空きRAMの証拠にしない。
+
+この段階の終了条件だった「自然経路で操作phaseと代表save/loadのwriter観測が可能か」は成立した。進行済みsaveや提供BIOSの追加利用は必要なかった。A/BのRAM共存条件は厳しくなったが、A/Bを排除する結果でもC採用の根拠でもない。未確認の全phase寿命を追い続けず、今後は方式選択に影響する代表SFC scenarioの構造や通常戦闘handoffの必要性に基づいて次の範囲を決める。
 
 ## 4. 今ある差分を、方式ごとの作業へ読み替える
 

@@ -1,0 +1,45 @@
+{
+  "method": "Private raw screenshots visually inspected; no image assets published",
+  "observations": [
+    {
+      "run": "01-openbios-direct",
+      "capture": "frame-5400",
+      "description": "タイトルの Start / Load / Continue を表示",
+      "width": 320,
+      "height": 232,
+      "pixels_sha256": "c8aa40170b08a19f66cc5539febcd6e6a33ce627d80a9d09e5a4aa0b36788afd"
+    },
+    {
+      "run": "08-system-menu",
+      "capture": "final",
+      "description": "第1話 map の操作メニュー。ターン1・資金1000、セーブ項目を表示",
+      "width": 320,
+      "height": 232,
+      "pixels_sha256": "e3982869b6f65ebf6e687c73cf874a2e8cbce16c4fac6255a7da0cab730753a2"
+    },
+    {
+      "run": "12-create-system-data",
+      "capture": "frame-0300",
+      "description": "セーブ終了・ゲームを続けるかの確認を表示",
+      "width": 320,
+      "height": 232,
+      "pixels_sha256": "9a032fecd5c920533889e1a28577a6ee7879317b0edcafaeb5d1beabff624de1"
+    },
+    {
+      "run": "17-continue-load",
+      "capture": "frame-1500",
+      "description": "Continue 後に同じ第1話 map を表示",
+      "width": 320,
+      "height": 232,
+      "pixels_sha256": "2ea1128a25c5994d3d1236435c465807147ce64e0e7db3f65982bf6e3d1d0e6f"
+    },
+    {
+      "run": "18-loaded-menu",
+      "capture": "final",
+      "description": "CIRCLE 入力で移動・精神・能力のユニットメニューを表示",
+      "width": 320,
+      "height": 232,
+      "pixels_sha256": "3de9bc4c8616fc0699e6840576b9850f0323133ba213a966cccb1dfffbe86f40"
+    }
+  ]
+}
