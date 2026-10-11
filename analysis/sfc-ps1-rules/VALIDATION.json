@@ -38,7 +38,12 @@
     "ps1_first_scenario": 17,
     "first_scenario_comparison": 7,
     "battle_arithmetic_contract": 8,
-    "battle_public_evidence": 25
+    "battle_public_evidence": 25,
+    "combat_port_paired_input": 10,
+    "combat_port_static_design": 9,
+    "combat_port_consumers": 10,
+    "combat_port_runtime_host": 12,
+    "combat_port_public_replay": 8
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -67,7 +72,9 @@
       "policy_relocated_branch_slices": 108,
       "scenario_entry_select_call_pairs": 6,
       "level_numeric_display": 12,
-      "post_result_hp_ownership_slices": 7
+      "post_result_hp_ownership_slices": 7,
+      "experimental_sfc_damage_core_tail": 42,
+      "experimental_sfc_damage_to_hp_flow": 1
     }
   },
   "self_authored_interpreter_cases": {
@@ -84,7 +91,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit ba771dc098e5ee60c559ec47cbc9b45c66f49dcb",
+  "ci_workflow": "none in repository at parent commit d2da98e62c1262edcaf5a83e5407f020838599c4",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -108,7 +115,11 @@
   "implementation_status": {
     "engine_selected": false,
     "game_body_implementation_started": false,
-    "runtime_target": "PS1 required by owner on 2026-10-11"
+    "runtime_target": "PS1 required by owner on 2026-10-11",
+    "isolated_port_fixture_started": true,
+    "permanent_game_patch_applied": false,
+    "natural_game_with_port_executed": false,
+    "maps_and_deployment": "PS1 standalone retained per owner scope update"
   },
   "static_span_checks": {
     "ps1_memory_layout": 10,
@@ -121,7 +132,7 @@
     "save_boundary": 6,
     "state_lifetime": 16
   },
-  "test_count_note": "228 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Natural game phases, repeated emulator ticks, artifact checks and alias subcases are not extra bounded CPU cases.",
+  "test_count_note": "277 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Natural game phases, repeated emulator ticks, artifact checks and alias subcases are not extra bounded CPU cases.",
   "natural_disc_phase_observation": {
     "emulator": "PCSX-Redux build 396 / OpenBIOS",
     "original_disc_boot": true,
@@ -182,5 +193,23 @@
     "independently_reconstructed_state_samples": 2238,
     "independent_private_files_checked": 311,
     "unchanged_code_span_hash_checks": 310
+  },
+  "isolated_combat_port": {
+    "arithmetic_tail_cpu_cases": 42,
+    "sfc_model_domain_cases": 39,
+    "representation_stress_cases": 3,
+    "synthetic_hp_flow": 1,
+    "runtime_identity_checks": 85,
+    "downstream_numeric_fields": 24,
+    "drain_steps_model_only": 23,
+    "new_original_sfc_cpu_run": false,
+    "hit_rule_ported": false,
+    "natural_battle_with_port": false,
+    "game_save_load_with_port": false,
+    "shared_direct_damage_callers": 5,
+    "static_instruction_gates": 67,
+    "static_span_hashes": 11,
+    "independent_verifier_corruption_checks": 11,
+    "full_game_compatibility": false
   }
 }

@@ -40,6 +40,10 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 [通常戦闘handoff](ps1/battle-handoff/REPORT.md)を1回観測した。攻撃336・反撃326で、result+2/+4→+4から表示残量→表示HP更新→map復帰時+2から実HPへ各1回確定、という順だった。表示descriptorとraw stateは別の所有。全戦闘のexactly-onceや方式B全体の合格ではない。
 
+## 限定移植の追記
+
+[独立damage fixture](integration/combat-port/REPORT.md)で、準備済みSFC能力によるcore650をPS1命令で計算し、人工routingと既存sliceで表示1500→850→実HP850を確認した。42算術/tail入力＋1消費flowであり、自然戦闘・命中・変更後save/loadの実装成功ではない。既存tailのcore0→10や、予測/反撃への共有consumerも明示した。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。

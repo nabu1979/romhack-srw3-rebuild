@@ -1,0 +1,182 @@
+{
+  "status": "pass",
+  "no_emulator_execution": true,
+  "source_sha256_before": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "source_sha256_after": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "sfc_growth": [
+    {
+      "record_offset": "0xd",
+      "group": 0,
+      "pattern": 3,
+      "base": 35,
+      "growth_terms": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "L8": 47
+    },
+    {
+      "record_offset": "0xe",
+      "group": 1,
+      "pattern": 1,
+      "base": 56,
+      "growth_terms": [
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "L8": 77
+    },
+    {
+      "record_offset": "0xf",
+      "group": 2,
+      "pattern": 2,
+      "base": 16,
+      "growth_terms": [
+        2,
+        3,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "L8": 34
+    },
+    {
+      "record_offset": "0x10",
+      "group": 3,
+      "pattern": 1,
+      "base": 60,
+      "growth_terms": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "L8": 73
+    },
+    {
+      "record_offset": "0x11",
+      "group": 4,
+      "pattern": 1,
+      "base": 70,
+      "growth_terms": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L8": 86
+    }
+  ],
+  "prepared_fields": {
+    "pilot_attack_scaled": 340,
+    "defense_value": 240,
+    "attacker_accuracy": 277,
+    "defender_evasion": 320
+  },
+  "sfc_expected_core": {
+    "damage_core": 650,
+    "hit_core": 57
+  },
+  "ps1_selector": 1,
+  "ps1_L8_values": [
+    94,
+    100,
+    126,
+    125,
+    139,
+    174,
+    61
+  ],
+  "ps1_L8_gains": [
+    14,
+    14,
+    9,
+    7,
+    9,
+    7,
+    11
+  ],
+  "ps1_diagnostic_only": {
+    "damage": 430,
+    "hit": 87
+  },
+  "source_and_output_checks": [
+    {
+      "check": "SFC revision gate",
+      "result": "rejected"
+    },
+    {
+      "check": "PS1 revision gate",
+      "result": "rejected"
+    },
+    {
+      "check": "existing file",
+      "result": "rejected"
+    },
+    {
+      "check": "symlink alias",
+      "result": "rejected"
+    },
+    {
+      "check": "hardlink alias",
+      "result": "rejected"
+    },
+    {
+      "check": "actual ROM as output",
+      "result": "rejected"
+    },
+    {
+      "check": "actual EXE as output",
+      "result": "rejected"
+    }
+  ],
+  "stored_bsnes_evidence": {
+    "total_cases": 36,
+    "verified_spans": [
+      "growth_routine",
+      "growth_pointers_and_series",
+      "combat_core",
+      "multiply8",
+      "multiply16x8",
+      "multiply16x16",
+      "divide32x16",
+      "divide100"
+    ],
+    "scope": "Existing independent cases; this exact paired 650/57 case was not newly run."
+  },
+  "limits": [
+    "All terrain, tile, size and morale coefficients are injected, not decoded from natural state.",
+    "Selected PS1 record identity is explicit, not proof of live scenario variant or deployment.",
+    "Ability names are semantic labels; exact record offsets and consumers are the arithmetic contract.",
+    "Published generator uses relative repository imports and explicit source arguments. New output paths are allowed, but existing files and symlink/hardlink aliases are rejected."
+  ]
+}

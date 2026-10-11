@@ -1,0 +1,230 @@
+{
+  "audit_passed": true,
+  "scope": "Read-only arithmetic, byte identities, static fixture dataflow, and frozen observer evidence; no new emulator execution",
+  "authoritative_run": "caller-supplied private run",
+  "exact_reproduction": {},
+  "case_count": 42,
+  "sfc_model_domain_cases": 39,
+  "representation_stress_cases": 3,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "paired_input_sha256": "19421b65b1ee6f87861bdec03612b1fbf3b6af57905770b35c77088437a98a8a",
+  "candidate_sha256": "37b1eed12f7b0a7a138acb3cd7c5047c4c7052e60b92e6c578da7242e7cbd1df",
+  "fixture_sha256": "b68a0581bcfa543c148ca3e5c2899a95e35a0b2bc4ad06e7b2aa02b3fab11a6d",
+  "source_inputs_unchanged_during_audit": true,
+  "original_slice_total_bytes": 572,
+  "slices": [
+    {
+      "name": "retained_damage_tail",
+      "bytes": 320,
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98",
+      "byte_identical": true
+    },
+    {
+      "name": "native_zero_return_helper",
+      "bytes": 8,
+      "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43",
+      "byte_identical": true
+    },
+    {
+      "name": "paired_result_stores",
+      "bytes": 8,
+      "sha256": "175032b9e08ca0e104a6fe01dffb5dbc9785cbf0876f6d5b3e24f085a17c7dce",
+      "byte_identical": true
+    },
+    {
+      "name": "result_read_and_negative_delta",
+      "bytes": 32,
+      "sha256": "f40a574c6108eff060c8ada8a3f4d3e4efd4cfaa98158e0ba8e039dc43743172",
+      "byte_identical": true
+    },
+    {
+      "name": "ordinary_raw_hp_commit",
+      "bytes": 52,
+      "sha256": "e3ac8e35c4aa172aa4496c40bc4ed676252d2443aec1c9f2624b27519004f7e0",
+      "byte_identical": true
+    },
+    {
+      "name": "hp_presentation_step",
+      "bytes": 152,
+      "sha256": "05dbabd1826d374ceacb99c506dadf30d37b81f8219a1b5390a646bc72a80008",
+      "byte_identical": true
+    }
+  ],
+  "candidate_bytes": 312,
+  "active_bytes": 208,
+  "padding_bytes": 104,
+  "candidate_gpr_writes": [
+    "v0",
+    "v1",
+    "a0",
+    "t0",
+    "t1",
+    "s1",
+    "s2"
+  ],
+  "candidate_also_clobbers": [
+    "HI",
+    "LO"
+  ],
+  "candidate_memory_store_instructions": 0,
+  "runtime_code_identity_checks": 85,
+  "candidate_frame_bytes_compared_by_observer": 1032,
+  "candidate_promised_gprs_compared_by_observer": 25,
+  "preservation_limit": "Entry-to-resume candidate boundary only, on a synthetic prepared frame; full snapshots were not retained for an independent replay comparison",
+  "selected_cases": [
+    {
+      "case": "paired_amuro_gundam_rifle_L8",
+      "observed_core": 650,
+      "observed_tail": 650,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "selector_zero",
+      "observed_core": 650,
+      "observed_tail": 650,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "zero_attack",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "equal_products",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "defense_exceeds_attack",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "weapon_factor_zero",
+      "observed_core": 100,
+      "observed_tail": 100,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "attack_factor_zero",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "defense_factor_zero",
+      "observed_core": 890,
+      "observed_tail": 890,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "map_factor_zero",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "truncation_70",
+      "observed_core": 387,
+      "observed_tail": 387,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "half_650",
+      "observed_core": 650,
+      "observed_tail": 325,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "half_odd_651",
+      "observed_core": 651,
+      "observed_tail": 325,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "core_9_native_minimum",
+      "observed_core": 9,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "core_10_native_minimum",
+      "observed_core": 10,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "max_sfc_domain",
+      "observed_core": 10200,
+      "observed_tail": 10200,
+      "within_stated_sfc_model_domain": true
+    },
+    {
+      "case": "native_width_max_attack",
+      "observed_core": 531267,
+      "observed_tail": 65000,
+      "within_stated_sfc_model_domain": false
+    },
+    {
+      "case": "native_width_max_defense",
+      "observed_core": 0,
+      "observed_tail": 10,
+      "within_stated_sfc_model_domain": false
+    },
+    {
+      "case": "native_width_high_products",
+      "observed_core": 19897,
+      "observed_tail": 19897,
+      "within_stated_sfc_model_domain": false
+    }
+  ],
+  "static_flow_call_counts": {
+    "0x80095758": 1,
+    "0x800d0c50": 45,
+    "0x8009598c": 1,
+    "0x80095a34": 1
+  },
+  "flow": {
+    "returned_damage": 650,
+    "produced_primary": 650,
+    "produced_secondary": 650,
+    "raw_before_display": 1500,
+    "queued_damage": 650,
+    "secondary_after_route": 0,
+    "display_after_first_step": 1338,
+    "pending_after_first_step": 488,
+    "raw_after_first_step": 1500,
+    "display_after_drain": 850,
+    "pending_after_drain": 0,
+    "raw_before_commit": 1500,
+    "raw_after_commit": 850,
+    "primary_after_commit": 650,
+    "secondary_after_commit": 0,
+    "display_after_extra_steps": 850,
+    "raw_after_extra_steps": 850,
+    "pending_after_extra_steps": 0,
+    "raw_guard_before": 2774181210,
+    "raw_guard_after": 2774181210,
+    "display_guard": 2774181210,
+    "result_guard": 42330,
+    "queue_guard_before": 2774181210,
+    "queue_guard_after": 2774181210
+  },
+  "presentation_model_steps_to_drain": 23,
+  "actual_not_expected_substitution": "All 42 returned values are stored from v0; first returned v0 feeds original paired stores through s2; 23 other fields are direct runtime memory loads; observer reads core from s1 and never loads expected outputs",
+  "historical_first_run": "See historical audit: observer failed at entry on unknown zero GPR name; it is not counted as a pass or reverified by this supplied-run audit",
+  "limitations": [
+    "No natural battle, original state builders, permanent patch, retail entry, or live adapter was executed by this audit or this isolated fixture.",
+    "650 is a synthetic prepared damage-core value; 57 hit chance, RNG and hit/miss are outside this prototype.",
+    "Retained native half/minimum/maximum semantics are not full SFC final-damage semantics.",
+    "Queue transfer and secondary clearing are self-authored; original natural enqueue chain remains untested.",
+    "Exactly one raw-HP commit applies to this constructed nonlethal flow, not every natural battle.",
+    "Frame and promised-register checks are candidate-boundary checks; retained-tail epilogue restoration is not the same invariant.",
+    "23 drain steps is an independent numeric model result; the fixture samples after 1 and 41 calls and does not capture each intermediate step.",
+    "Existing save/card immutability outside source/pair hashes is not independently established by this result audit; runner uses a new private portable directory and fresh blank cards may be created.",
+    "No additional emulator, timing, dynarec, real-console, save/load, lethal/special-path, or all-SFC-rule validation was performed."
+  ]
+}

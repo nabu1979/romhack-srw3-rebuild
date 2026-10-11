@@ -145,13 +145,15 @@ def main():
         subprocess.run([sys.executable, '-B', str(ROOT/'ps1/battle-handoff/verify_public_evidence.py'),
             str(ROOT/'ps1/battle-handoff'), '--output', str(replay)], check=True, stdout=subprocess.DEVNULL)
         assert json.loads(replay.read_text()) == read('ps1/battle-handoff/public-validation.json')
+    subprocess.run([sys.executable, '-B', str(ROOT/'integration/combat-port/verify_saved.py')], check=True, stdout=subprocess.DEVNULL)
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 424 bounded SFC bsnes + 645 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 424 bounded SFC bsnes + 688 bounded PS1 Redux cases (645 prior, 42 experimental arithmetic/tail, 1 synthetic HP flow); upgrade/name comparisons and scheduler replay regenerated.')
     print('Natural-disc observation: first-map control and one fresh-card save/continue; 18 slices are not extra bounded CPU cases.')
     print('Representative scene: three named declarations and saved writer correlation replay; no new game execution.')
     print('Natural battle: one ordinary action/counteraction; 2 enqueues, 42 display steps and 2 raw HP commits, after presentation.')
+    print('Experimental port: prepared SFC damage only; artificial queue route, retained PS1 tail, no natural integration or modified save/load.')
     print('Scope: distinct-scenario transitions, full-game compatibility and special battle paths remain untested.')
 
 if __name__ == '__main__':

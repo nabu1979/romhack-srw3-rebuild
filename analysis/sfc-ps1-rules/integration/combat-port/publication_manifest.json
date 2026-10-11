@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "scope": "Combat input mapping, shared consumer audit, self-authored arithmetic source and bounded numeric/hashed execution; no game/BIOS/private fixture payload",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 7326,
+      "sha256": "2a1bd1de0d1b3748fb01a0eae41fa0ea43a30090660c7db67ad002df912ad29f"
+    },
+    {
+      "path": "connection-design/README.md",
+      "bytes": 10187,
+      "sha256": "adbda2fc3538c863ea3b1c9122a7d951e7668714a06a5493a5049c27bc2a51e8"
+    },
+    {
+      "path": "connection-design/design_core.py",
+      "bytes": 9573,
+      "sha256": "8dfe1ca32581110e42a67ae24883c0b1ca4890bbc516cfdd7a7197d875277ec0"
+    },
+    {
+      "path": "connection-design/static-evidence.json",
+      "bytes": 2027,
+      "sha256": "fe346ecc973a89a8b3c983ac4281b9607aca1fea8f79d359a175536cb47d075c"
+    },
+    {
+      "path": "connection-design/test_design.py",
+      "bytes": 5690,
+      "sha256": "b8e8f764b2efa925fdf5a3dddb08cd671bca7ae83fd8f4734dc6e03026bebe17"
+    },
+    {
+      "path": "consumer-audit/REPORT.md",
+      "bytes": 12990,
+      "sha256": "b35f013c58b567d26fbce5267ae134f1730c392c64e4656eb403980a29452b56"
+    },
+    {
+      "path": "consumer-audit/audit_consumers.py",
+      "bytes": 8582,
+      "sha256": "05c98f576562e8c88805bdb11567e7f87ae7cad1d895f5ef51c09b5c8f757502"
+    },
+    {
+      "path": "consumer-audit/evidence.json",
+      "bytes": 5000,
+      "sha256": "387829312cd4b90df429146c8fa0d1b2e8e53088833af4a2431a1f7b30d04536"
+    },
+    {
+      "path": "consumer-audit/test_consumers.py",
+      "bytes": 3724,
+      "sha256": "98a925383b909daaf0a462a9113783e97c35e6c1b78b6b33130619775ec02b57"
+    },
+    {
+      "path": "dependencies/DEPENDENCIES_ja.md",
+      "bytes": 14487,
+      "sha256": "7edb1da55a4cbef177ef91dd522c2285a24a68b95cefc8e3aa5e7d8af26ed95a"
+    },
+    {
+      "path": "dependencies/build_pair.py",
+      "bytes": 9160,
+      "sha256": "dbb1e98ffbdd17610036119609d22203d1cf8c4f80c8a95d81a54df7b74c8c82"
+    },
+    {
+      "path": "dependencies/paired-input.json",
+      "bytes": 5338,
+      "sha256": "19421b65b1ee6f87861bdec03612b1fbf3b6af57905770b35c77088437a98a8a"
+    },
+    {
+      "path": "dependencies/test_pair.py",
+      "bytes": 5956,
+      "sha256": "2a3efc774555239f49cf495ef2540c5a2fc70e4bd47035d81a6edb9961c6421e"
+    },
+    {
+      "path": "input-review/REVIEW.md",
+      "bytes": 4452,
+      "sha256": "19b22cdd165ea5a808c9728b8574686763c0af7a3108ea4bef2402d4d4b5ac86"
+    },
+    {
+      "path": "input-review/review-result.json",
+      "bytes": 3536,
+      "sha256": "02350afcb505641158ad1fbb88c8c001a6a7860a8417c822d3562ae21c82c828"
+    },
+    {
+      "path": "input-review/review_input.py",
+      "bytes": 7446,
+      "sha256": "40b5894c5d569050f8ba17c6a62d2057adbc3a663a38321955cfc8e8ae96c3e9"
+    },
+    {
+      "path": "public-validation.json",
+      "bytes": 373,
+      "sha256": "75514bd28aa9af95f68c6803c04b36918feaf44499b4fb42974368e2a936c426"
+    },
+    {
+      "path": "runtime-prototype/README.md",
+      "bytes": 9221,
+      "sha256": "3e546b3e9608022f22bf51381a0710100974888a2dd74025691bc6a97658ea8c"
+    },
+    {
+      "path": "runtime-prototype/build_probe.py",
+      "bytes": 16658,
+      "sha256": "c3ee33179b816613607dd21ba3bfc0c765a121b4aafeedffbd74b207d1b7a574"
+    },
+    {
+      "path": "runtime-prototype/observe_probe.lua",
+      "bytes": 3655,
+      "sha256": "bd37f7d605e8fd330e13a6a6e867d0209f2edc6819a3b3bfc9abce3ed10d581f"
+    },
+    {
+      "path": "runtime-prototype/results/observed.json",
+      "bytes": 6064,
+      "sha256": "7f10aeb05654ec2fd6e89cebc81b271c6914d5dc8087ad51d3fca4a0a8afad2d"
+    },
+    {
+      "path": "runtime-prototype/results/probe-manifest.json",
+      "bytes": 23558,
+      "sha256": "12cbcbec0b0661f13dca53d19cbde9340a695a9459b17ec0d620250cbd200ddd"
+    },
+    {
+      "path": "runtime-prototype/results/reproduction-validation.json",
+      "bytes": 1335,
+      "sha256": "6dabe151cece26086812cabbc49d39651a85be493765b738b2547ef09bf0e43e"
+    },
+    {
+      "path": "runtime-prototype/results/run.json",
+      "bytes": 291,
+      "sha256": "817fbc785191d07f23496d45a9756c11df83cb2b8acbd43a07f0cae85cd7b707"
+    },
+    {
+      "path": "runtime-prototype/results/runtime-results.json",
+      "bytes": 31583,
+      "sha256": "24e33cc5b1aeefb0ca5e7d16fbb4b1f67ae6a6805a44185469d573f69001544c"
+    },
+    {
+      "path": "runtime-prototype/results/slice-evidence.json",
+      "bytes": 2087,
+      "sha256": "b7aed3e26bcc5741be61e52b6af4c1f56be8b580697c63e7848795afb9fc927f"
+    },
+    {
+      "path": "runtime-prototype/run_probe.py",
+      "bytes": 2831,
+      "sha256": "e572b3852ff31d4feb1c2849a9952905ab96cffde51dcb47a0915a778e0a0399"
+    },
+    {
+      "path": "runtime-prototype/test_probe.py",
+      "bytes": 4769,
+      "sha256": "e7e1f2457264dde4c852a14cacd52e003efb07bcc3aed609eb7fe6eea5b3fe95"
+    },
+    {
+      "path": "runtime-prototype/verify_probe.py",
+      "bytes": 8111,
+      "sha256": "65a2147f17b9e3c4aa15b01d0a639eb182c7d274d60b32b921c232a843f4e756"
+    },
+    {
+      "path": "runtime-review/REPORT.md",
+      "bytes": 8155,
+      "sha256": "58c32f3b38515d88ee43be9770adbdb0bb11e9b58597cb03051b1bc02cf3b457"
+    },
+    {
+      "path": "runtime-review/audit_runtime_results.py",
+      "bytes": 15853,
+      "sha256": "6315450f7e8dd874e7b1b596a1076f978523a09bf0ad16e2c725091f02d8f489"
+    },
+    {
+      "path": "runtime-review/historical-independent-runtime-audit.json",
+      "bytes": 7893,
+      "sha256": "da1b4455eb90bc5dd38f3c62838f28d985e8a5b30c4a047f14b11cdb9f84bcf0"
+    },
+    {
+      "path": "runtime-review/independent-runtime-audit.json",
+      "bytes": 7826,
+      "sha256": "6b10759fd692f80c8edf28eda6b023f78996757a68c850aa432af8596efb62ee"
+    },
+    {
+      "path": "runtime-review/portable-reproduction-comparison.json",
+      "bytes": 251,
+      "sha256": "50da7cc2e13e62c189bd732580378378781daf4d0fcf2c99ce600deb9ba1abaa"
+    },
+    {
+      "path": "runtime-review/test_verifier_rejection.py",
+      "bytes": 4005,
+      "sha256": "ed8dabbf874ce13acab8f4843b5bfc56d66b11a537eec081d495be5ea1ea7d42"
+    },
+    {
+      "path": "runtime-review/verifier-rejection-controls-optimized.json",
+      "bytes": 1696,
+      "sha256": "359689a33d814a5481cd115cee25a2d893555101b38dc7b711c3a6846814a189"
+    },
+    {
+      "path": "runtime-review/verifier-rejection-controls.json",
+      "bytes": 1696,
+      "sha256": "359689a33d814a5481cd115cee25a2d893555101b38dc7b711c3a6846814a189"
+    },
+    {
+      "path": "test_saved.py",
+      "bytes": 1155,
+      "sha256": "487a0514a3625223db56bba7bcdb233d10cc7406fe29e344908fe4585f66e8f1"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1391,
+      "sha256": "1a56b94a9aad851a0b11847d76355909a4b4ec910b87de0eaf7e2afa39d1fc95"
+    },
+    {
+      "path": "verify_saved.py",
+      "bytes": 5858,
+      "sha256": "9269e72354f575093f9804f89d94379dd72e8392c8e2605a318ddbb0d549a1c7"
+    }
+  ],
+  "excluded": [
+    "game/BIOS bytes",
+    "derived executable fixture",
+    "cards/snapshots/full RAM",
+    "fonts/images/audio",
+    "private paths/download links"
+  ]
+}

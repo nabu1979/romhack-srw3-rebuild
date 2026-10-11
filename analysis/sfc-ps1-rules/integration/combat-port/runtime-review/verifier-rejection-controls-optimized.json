@@ -1,0 +1,61 @@
+{
+  "all_rejected_without_output": true,
+  "controls": [
+    {
+      "control": "core_actual_differs",
+      "rejected": true,
+      "message": "Core output mismatch: paired_amuro_gundam_rifle_L8"
+    },
+    {
+      "control": "tail_actual_differs",
+      "rejected": true,
+      "message": "Retained native tail mismatch: paired_amuro_gundam_rifle_L8"
+    },
+    {
+      "control": "frame_changed",
+      "rejected": true,
+      "message": "Candidate ABI preservation failed"
+    },
+    {
+      "control": "promised_register_changed",
+      "rejected": true,
+      "message": "Candidate ABI preservation failed"
+    },
+    {
+      "control": "reciprocal_register_changed",
+      "rejected": true,
+      "message": "Tail reciprocal ABI mismatch"
+    },
+    {
+      "control": "flow_actual_differs",
+      "rejected": true,
+      "message": "Downstream flow or guard mismatch"
+    },
+    {
+      "control": "identity_count_incomplete",
+      "rejected": true,
+      "message": "Runtime code identity checks incomplete"
+    },
+    {
+      "control": "completion_pc_differs",
+      "rejected": true,
+      "message": "Observer stopped at unexpected PC"
+    },
+    {
+      "control": "expected_manifest_changed",
+      "rejected": true,
+      "message": "Case manifest does not regenerate"
+    },
+    {
+      "control": "unsuccessful_run",
+      "rejected": true,
+      "message": "Run was not a successful interpreter completion"
+    },
+    {
+      "control": "fixture_bytes_changed",
+      "rejected": true,
+      "message": "Fixture identity changed"
+    }
+  ],
+  "scope": "Eleven in-memory fail-closed verifier controls; no new emulator cases, original writes, fixture copies, or subprocesses"
+}

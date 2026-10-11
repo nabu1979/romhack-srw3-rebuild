@@ -1,0 +1,32 @@
+{
+  "same_bytes": {
+    "probe.exe": true,
+    "probe-manifest.json": true,
+    "probe-cases.lua": true,
+    "observed.json": true
+  },
+  "case_count_per_run": 42,
+  "sfc_model_cases_per_run": 39,
+  "distinct_cases": 42,
+  "host_tests_normal": 12,
+  "host_tests_optimized": 12,
+  "final_validation_runs": 2,
+  "initial_observer_failure": "run01 stopped at entry before candidate execution: Redux reported no member named 'zero'; observer register aliases zero/fp were corrected to r0/s8",
+  "development_run02": "42 cases completed before adding runtime code identity checks",
+  "final_run03": "42 cases with 85 runtime identity checks",
+  "optimized_reproduction_run04": "42 same cases, exact identical observations and fixture",
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "portable_publication_reproduction": {
+    "probe.exe": true,
+    "probe-cases.lua": true,
+    "observed.json": true
+  },
+  "portable_manifest_changed_fields": [
+    "design_source_sha256"
+  ],
+  "portable_design_source_sha256": "8dfe1ca32581110e42a67ae24883c0b1ca4890bbc516cfdd7a7197d875277ec0",
+  "distinct_cases_remain": 42,
+  "portable_tests_normal": 12,
+  "portable_tests_optimized": 12,
+  "portable_result_source": "Published verifier and same-byte fresh fixture run; execution wall/RSS metrics may differ"
+}

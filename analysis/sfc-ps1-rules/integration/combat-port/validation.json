@@ -1,0 +1,49 @@
+{
+  "scope": "Final portable package source/model/saved-evidence revalidation, with exact owned inputs for applicable source tests; no extra cases added by repeated runs",
+  "new_distinct_unit_test_methods": 49,
+  "suites": [
+    {
+      "suite": "dependencies",
+      "unit_test_methods": 10,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "connection-design",
+      "unit_test_methods": 9,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "consumer-audit",
+      "unit_test_methods": 10,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "runtime-prototype",
+      "unit_test_methods": 12,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": ".",
+      "unit_test_methods": 8,
+      "normal": "PASS",
+      "optimized": "PASS"
+    }
+  ],
+  "original_inputs_after_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "public_numeric_replay": "PASS",
+  "cpu_distinct_cases": 42,
+  "synthetic_consumption_flow": 1,
+  "new_original_sfc_cpu_cases": 0,
+  "runtime_code_identity_checks": 85,
+  "independent_verifier_corruption_controls_normal_optimized": 11,
+  "permanent_patch": false,
+  "natural_battle_with_port": false,
+  "changed_game_save_load": false
+}

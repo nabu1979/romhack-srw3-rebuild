@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "slices": [
+    {
+      "name": "retained_damage_tail",
+      "start": "0x8007bacc",
+      "end_exclusive": "0x8007bc0c",
+      "bytes": 320,
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98",
+      "copied_byte_identical": true
+    },
+    {
+      "name": "native_zero_return_helper",
+      "start": "0x800b3e88",
+      "end_exclusive": "0x800b3e90",
+      "bytes": 8,
+      "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43",
+      "copied_byte_identical": true
+    },
+    {
+      "name": "paired_result_stores",
+      "start": "0x80095758",
+      "end_exclusive": "0x80095760",
+      "bytes": 8,
+      "sha256": "175032b9e08ca0e104a6fe01dffb5dbc9785cbf0876f6d5b3e24f085a17c7dce",
+      "copied_byte_identical": true
+    },
+    {
+      "name": "result_read_and_negative_delta",
+      "start": "0x8009598c",
+      "end_exclusive": "0x800959ac",
+      "bytes": 32,
+      "sha256": "f40a574c6108eff060c8ada8a3f4d3e4efd4cfaa98158e0ba8e039dc43743172",
+      "copied_byte_identical": true
+    },
+    {
+      "name": "ordinary_raw_hp_commit",
+      "start": "0x80095a34",
+      "end_exclusive": "0x80095a68",
+      "bytes": 52,
+      "sha256": "e3ac8e35c4aa172aa4496c40bc4ed676252d2443aec1c9f2624b27519004f7e0",
+      "copied_byte_identical": true
+    },
+    {
+      "name": "hp_presentation_step",
+      "start": "0x800d0c50",
+      "end_exclusive": "0x800d0ce8",
+      "bytes": 152,
+      "sha256": "05dbabd1826d374ceacb99c506dadf30d37b81f8219a1b5390a646bc72a80008",
+      "copied_byte_identical": true
+    }
+  ],
+  "candidate_start": "0x8007b994",
+  "candidate_resume": "0x8007bacc",
+  "candidate_span_bytes": 312,
+  "candidate_active_bytes": 208,
+  "candidate_sha256": "37b1eed12f7b0a7a138acb3cd7c5047c4c7052e60b92e6c578da7242e7cbd1df",
+  "original_tail_end": "0x8007bc0c",
+  "ordinary_route": "Self-authored +4 load, queue write and +4 clear; not natural game producer chain",
+  "runtime_identity_verified": true
+}

@@ -71,7 +71,7 @@ Complete Boxは必要に応じた追加比較対象とし、現時点のベー�
 
 **PS1単品版第3次を中心となるベース候補として調査を進める。**
 
-PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。限定接続検証の範囲を整理しており、ゲーム本体の変更・接続実験はまだ始めていない。過去の別engine案は比較履歴として残すが、並行開発は行わない。
+PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。独立fixtureでSFC damage coreと既存HP表示/確定の限定接続を確認した。通常ゲームへの常設変更や自然戦闘の移植は未実行。過去の別engine案は比較履歴として残すが、並行開発は行わない。
 
 **完成物はPS1で動くことを必須とする（2026-10-11決定）。** PS1以外の実行環境を必須とする案は対象外。[最新の戦闘移植範囲](analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)を先に参照し、[方式比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)とは区別する。
 
@@ -171,6 +171,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [解析コード・実行結果・再現入口](analysis/sfc-ps1-rules/INDEX.md)
 - [ガンダム・アムロ・武器の対応と、反撃AI/改造flagの境界](analysis/sfc-ps1-rules/integration/NAME_AND_BOUNDARY_REPORT.md)
 - [防御/回避の選択核と命中値の表現差](analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md)
+- [限定戦闘移植: SFC damage coreのPS1実行と共有consumer](analysis/sfc-ps1-rules/integration/combat-port/REPORT.md)
 - [通常戦闘1回の結果・表示・実HP handoff](analysis/sfc-ps1-rules/ps1/battle-handoff/REPORT.md)
 - [第1場面の配置・event・ID参照と変換単位](analysis/sfc-ps1-rules/integration/FIRST_SCENARIO_REPORT.md)
 - [第1話の自然起動・使い捨てcard保存復帰と状態寿命](analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md)

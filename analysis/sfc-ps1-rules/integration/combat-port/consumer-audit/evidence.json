@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_bytes": 1230848,
+  "instruction_gates": 67,
+  "direct_j_jal_calls": [
+    "0x8007c694",
+    "0x8008d5a0",
+    "0x80093f04",
+    "0x8009402c",
+    "0x8009527c"
+  ],
+  "outside_direct_entries_to_splice": [],
+  "aligned_literal_pointers_to_routine": [],
+  "prefix_cfg": {
+    "reachable_instruction_addresses": 255,
+    "exit_addresses": [
+      "0x8007b994"
+    ],
+    "callee_calls": [
+      {
+        "site": "0x8007b61c",
+        "target": "0x800b627c"
+      },
+      {
+        "site": "0x8007b63c",
+        "target": "0x800b627c"
+      },
+      {
+        "site": "0x8007b678",
+        "target": "0x800b3e90"
+      },
+      {
+        "site": "0x8007b6b4",
+        "target": "0x800b3e90"
+      },
+      {
+        "site": "0x8007b940",
+        "target": "0x8007bc0c"
+      },
+      {
+        "site": "0x8007b970",
+        "target": "0x8007bc0c"
+      },
+      {
+        "site": "0x8007b88c",
+        "target": "0x800697bc"
+      }
+    ],
+    "assumption": "Both conditional directions explored; external callees return normally. Static CFG only."
+  },
+  "visible_forecast_direct_damage_calls": [],
+  "range_hashes": [
+    {
+      "role": "damage_prefix",
+      "start": "0x8007b598",
+      "end_exclusive": "0x8007b994",
+      "sha256": "9afae9e4db6b259dcca7f3c8805e0dbefdcd7184842f2168797d28b19f5d4be0"
+    },
+    {
+      "role": "preserved_tail",
+      "start": "0x8007bacc",
+      "end_exclusive": "0x8007bc0c",
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98"
+    },
+    {
+      "role": "zero_helper",
+      "start": "0x800b3e88",
+      "end_exclusive": "0x800b3e90",
+      "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43"
+    },
+    {
+      "role": "choice",
+      "start": "0x8007c654",
+      "end_exclusive": "0x8007c730",
+      "sha256": "b673bde6dd33b0727c1772b0ce5e62ea1efe2b196d00a8e359d171d40b216480"
+    },
+    {
+      "role": "packed_record_producer",
+      "start": "0x8008d51c",
+      "end_exclusive": "0x8008d644",
+      "sha256": "c48fa4f94f205333897f922a85da5e7d83d6301372a558a5de8e5a925f208ad6"
+    },
+    {
+      "role": "packed_record_selector",
+      "start": "0x8007c524",
+      "end_exclusive": "0x8007c610",
+      "sha256": "3032eb1bb16651560ed660631706d3750725fc9613811b8cfc045f457cb5cdb4"
+    },
+    {
+      "role": "policy_mode1",
+      "start": "0x80093ed0",
+      "end_exclusive": "0x80093f58",
+      "sha256": "ce587ad885dc8de40fe96ee262d2ac6db16c422d017a1e4658ce80728e31cd2d"
+    },
+    {
+      "role": "policy_mode2",
+      "start": "0x80093ff8",
+      "end_exclusive": "0x800940a8",
+      "sha256": "8b210df0749cae999b9fbb87fe3948583d3c6233216bfa1733dea052c5c059d9"
+    },
+    {
+      "role": "result_input_and_modifiers",
+      "start": "0x80095248",
+      "end_exclusive": "0x80095318",
+      "sha256": "d5a04a18fdd84fd20e4ad1045f808709449a894ba64ad20dd2d3ea5861fd0a0c"
+    },
+    {
+      "role": "result_store",
+      "start": "0x80095758",
+      "end_exclusive": "0x80095760",
+      "sha256": "175032b9e08ca0e104a6fe01dffb5dbc9785cbf0876f6d5b3e24f085a17c7dce"
+    },
+    {
+      "role": "visible_forecast",
+      "start": "0x8009b248",
+      "end_exclusive": "0x8009b76c",
+      "sha256": "fee4eb9c8e28292ed4fa75976021d8a492ff19e677c978f0f747a3598d4cb089"
+    }
+  ],
+  "pair": {
+    "case_id": "amuro_gundam_beam_rifle_L8_mirror_prepared_core",
+    "fixture_sha256": "19421b65b1ee6f87861bdec03612b1fbf3b6af57905770b35c77088437a98a8a",
+    "prepared_core": 650,
+    "conditional_ordinary_tail_no_half": 650,
+    "conditional_ordinary_tail_half": 325,
+    "conditional_packed_no_half_words": [
+      1300,
+      1301
+    ],
+    "warning": "Python arithmetic only. These conditional base returns are not final damage, a natural caller input, an actual policy outcome or CPU observations. Current HP and PS1 hit results are not set by this fixture."
+  },
+  "design_audit": {
+    "start": "0x8007b994",
+    "resume": "0x8007bacc",
+    "span_bytes": 312,
+    "active_bytes": 208,
+    "padding_bytes": 104,
+    "code_sha256": "37b1eed12f7b0a7a138acb3cd7c5047c4c7052e60b92e6c578da7242e7cbd1df",
+    "labels": {
+      "zero_damage": "0x8007ba50",
+      "finish": "0x8007ba54"
+    },
+    "clobbered_gprs": [
+      "a0",
+      "s1",
+      "s2",
+      "t0",
+      "t1",
+      "v0",
+      "v1"
+    ],
+    "also_clobbers": [
+      "HI",
+      "LO"
+    ],
+    "memory_writes": 0,
+    "control_flow_paths": 2,
+    "path_instruction_counts": [
+      40,
+      51
+    ],
+    "load_delay_audit": "pass",
+    "mfhilo_two_instruction_audit": "pass",
+    "max_attack_product": 2083401000,
+    "max_defense_product": 2005371000,
+    "max_map_product": 53126700
+  },
+  "source_sha256_after": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scope": "Static original EXE inspection and Python arithmetic; no emulator, game patch, snapshot write, original write or GitHub write."
+}

@@ -1,0 +1,72 @@
+{
+  "design": {
+    "start": "0x8007b994",
+    "resume": "0x8007bacc",
+    "span_bytes": 312,
+    "active_bytes": 208,
+    "padding_bytes": 104,
+    "code_sha256": "37b1eed12f7b0a7a138acb3cd7c5047c4c7052e60b92e6c578da7242e7cbd1df",
+    "labels": {
+      "zero_damage": "0x8007ba50",
+      "finish": "0x8007ba54"
+    },
+    "clobbered_gprs": [
+      "a0",
+      "s1",
+      "s2",
+      "t0",
+      "t1",
+      "v0",
+      "v1"
+    ],
+    "also_clobbers": [
+      "HI",
+      "LO"
+    ],
+    "memory_writes": 0,
+    "control_flow_paths": 2,
+    "path_instruction_counts": [
+      40,
+      51
+    ],
+    "load_delay_audit": "pass",
+    "mfhilo_two_instruction_audit": "pass",
+    "max_attack_product": 2083401000,
+    "max_defense_product": 2005371000,
+    "max_map_product": 53126700
+  },
+  "source": {
+    "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "file_offset_start": "0x6c194",
+    "file_offset_end_exclusive": "0x6c2cc",
+    "spans": {
+      "whole_routine": {
+        "start": "0x8007b598",
+        "end_exclusive": "0x8007bc0c",
+        "bytes": 1652,
+        "sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c"
+      },
+      "replace": {
+        "start": "0x8007b994",
+        "end_exclusive": "0x8007bacc",
+        "bytes": 312,
+        "sha256": "70416c640f886f119b795ee8c88b0e7297d4c200eb348929c5808ba05518bb5f"
+      },
+      "builder_prefix": {
+        "start": "0x8007b598",
+        "end_exclusive": "0x8007b994",
+        "bytes": 1020,
+        "sha256": "9afae9e4db6b259dcca7f3c8805e0dbefdcd7184842f2168797d28b19f5d4be0"
+      },
+      "preserve_tail": {
+        "start": "0x8007bacc",
+        "end_exclusive": "0x8007bc0c",
+        "bytes": 320,
+        "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98"
+      }
+    },
+    "outside_direct_encoding_candidates_entering_patch": [],
+    "original_unchanged": true
+  },
+  "execution": "not run; design, read-only identity/branch scan and static hazard checks only"
+}

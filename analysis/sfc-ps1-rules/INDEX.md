@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [限定戦闘移植](integration/combat-port/REPORT.md): 5共有consumerの監査、42 MIPS算術/tail入力と1人工HP接続。公開JSON再検証と元入力による再現を分離。
+
 - [A/Bの紙上比較と限定試作案](integration/AB_PROTOTYPE_PROPOSAL.md): 状態所有、code/state予算の選択、測定待ちと本人判断を分離。未実行の提案。
 
 - `ps1/battle-handoff/`: 通常1戦闘（攻撃＋反撃）のresult→表示→実HP。31操作/観測slice、30全RAM境界、公開数値の独立validator。[結果と限界](ps1/battle-handoff/REPORT.md)。
