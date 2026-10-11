@@ -1,0 +1,64 @@
+{
+  "schema_version": 2,
+  "scope": "public analysis-only allowlist, including independent effective-address audit",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "381e3dfdfed3109e27e8f27be0c8f0675f78f27682a88654df7bf87140974f87",
+      "bytes": 9109
+    },
+    {
+      "path": "inspect_result_boundary.py",
+      "sha256": "3bf187d23235ee6e1fb9fe6c450ca6fbfe446f2fddfb918c9aecf7e1ce0935c7",
+      "bytes": 14152
+    },
+    {
+      "path": "test_result_boundary.py",
+      "sha256": "42a9973909ca79f00501c7fcb18c9d69a746f0289ced424c379190fe295f98fd",
+      "bytes": 4820
+    },
+    {
+      "path": "boundary-evidence.json",
+      "sha256": "09d765a00488eb69a7be4508dbec99ffbcc6f4ecaff441b19f795e282676513f",
+      "bytes": 6166
+    },
+    {
+      "path": "validation.json",
+      "sha256": "22e4543a11cd43c60b36b22e46ad591712fe5afb11796e7c3801210d56ba5c62",
+      "bytes": 1827
+    },
+    {
+      "path": "effective_address.py",
+      "sha256": "42ff3b9c4b04e5adfaad5a38bdb3e9c8a9b66d9193fd9a2930dc308e81e23695",
+      "bytes": 2378
+    },
+    {
+      "path": "test_effective_address.py",
+      "sha256": "aeddf27b92f4faf8dc13e34a48ec9be1db3c78e72159de00f4c78cbf32ae3789",
+      "bytes": 3098
+    },
+    {
+      "path": "audit_result_addresses.py",
+      "sha256": "4b9d1fa2798df9092ea93073d7b0dd8edda5295bed5aac6e2c2a8bd389cdacaa",
+      "bytes": 6543
+    },
+    {
+      "path": "test_result_address_semantics.py",
+      "sha256": "a7f9d68c4e008a12148919e8df87b20bb6b9fcdf53f0a8426493b07ec5a119cd",
+      "bytes": 2139
+    },
+    {
+      "path": "effective-address-evidence.json",
+      "sha256": "90cebc474c0c2954d0dd02c64bf61729d7130fd84dc827d1778bcb72fade6073",
+      "bytes": 7337
+    }
+  ],
+  "excluded": [
+    "game images and executable payloads",
+    "game data and fonts",
+    "derived runtime fixtures",
+    "dumps and decompiler output",
+    "private paths and logs",
+    "__pycache__"
+  ]
+}

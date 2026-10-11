@@ -1,0 +1,91 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "static_instruction_gates": 80,
+  "cpu_runtime_cases": 0,
+  "pack_function": "0x8006c9c0",
+  "unpack_function": "0x8006c5a4",
+  "save_buffer": "0x801c6000",
+  "save_pack_clear_length": 7808,
+  "direct_state_copy": {
+    "source_pointer": "0x8013bd3c",
+    "output_offset": 520,
+    "length": 268,
+    "selector12_file_offset": "0x21a",
+    "flag68_file_offset": "0x2b0",
+    "pack": "0x8006ccd8..0x8006cd28",
+    "unpack": "0x8006c5f0..0x8006c648"
+  },
+  "additional_copies": [
+    {
+      "source_pointer": "0x8013bd28",
+      "output_offset": 1528,
+      "length": 1184
+    },
+    {
+      "source_pointer": "0x8013bd34",
+      "output_offset": 4104,
+      "length": 3472
+    }
+  ],
+  "variable_tail": {
+    "source": "state+0x10a",
+    "rows": 74,
+    "stride": 18,
+    "output_offset": 788,
+    "terminator": 255,
+    "condition": "row id != 255 and row flags & 0x10000000 == 0; trailing zero trimming"
+  },
+  "checksum": {
+    "function": "0x80057f20",
+    "offset": 512,
+    "length": 7808,
+    "model": "seed four halfwords 0/FFFF/0/FFFF, sum16 and xor8 over entire buffer, write sum/complement/xor/complement",
+    "post_pack_side_effect": "four halfwords promoted into first four words of live state"
+  },
+  "io_boundary": {
+    "handler": "0x8006c310",
+    "data_pointer": "0x801c6000",
+    "callee": "0x8005791c",
+    "bios_call": "B0/35",
+    "stub": "0x8010b2b0",
+    "buffer_write": "0x800579f0 with original length in delay slot"
+  },
+  "lui_address_audit": [
+    {
+      "lui": "0x8006ccd8",
+      "memory": "0x8006ccdc",
+      "effective_address": "0x8013bd3c"
+    },
+    {
+      "lui": "0x8006c5f0",
+      "memory": "0x8006c5f4",
+      "effective_address": "0x8013bd3c"
+    },
+    {
+      "lui": "0x8006caa4",
+      "memory": "0x8006caa8",
+      "effective_address": "0x8013bd28"
+    },
+    {
+      "lui": "0x8006cae0",
+      "memory": "0x8006cae4",
+      "effective_address": "0x8013bd34"
+    },
+    {
+      "lui": "0x8006ce18",
+      "memory": "0x8006ce1c",
+      "effective_address": "0x8013bd3c"
+    },
+    {
+      "lui": "0x8006cd70",
+      "memory": "0x8006cd74",
+      "effective_address": "0x8013bd3c"
+    }
+  ],
+  "scope": [
+    "Static representative pack/unpack and write boundary only",
+    "No card or retail save opened or written",
+    "Caller selection and all save types not enumerated",
+    "No complete schema, compatibility or successful roundtrip claim"
+  ]
+}

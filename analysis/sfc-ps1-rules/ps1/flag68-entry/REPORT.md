@@ -22,7 +22,9 @@ state+12はここでは「selector」と呼ぶ。どの話・eventで64になる
 
 file14では `80058FE8` が8-byte header pairを読む。block nのheader slotを8nとすると、開始位置は `slot+u32(slot)`、終端は `slot+4+u32(slot+4)`。その差がread length。selector64の実数値は [loader-evidence.json](loader-evidence.json) に記録した。
 
-このloaderにはI/O状態 `[80150D50]==2` とheader cache初期化が必要。今回の静的証拠はread要求へ渡す値までで、CD I/Oの完了を実行した試験ではない。読込buffer初期化の一例は `800DFAB4` の `[8013BD40]=800D45C4`。
+このloaderにはI/O状態 `[80150D50]==2` とheader cache初期化が必要。今回の静的証拠はread要求へ渡す値までで、CD I/Oの完了を実行した試験ではない。原EXEのdata word `8013BD40` に格納された初期値は `8019141C`。後からの全書込み・buffer寿命は未確認。
+
+**訂正（2026-10-11）:** 以前の「`800DFAB4` が `[8013BD40]=800D45C4` を初期化する」との説明を撤回する。`800DFA9C` のLUI a0,8016と符号付きBD40から、同store先は別slotの `8015BD40`。loader `800B21AC` が読む `8013BD40` とは一致しない。3つの代表addressをLUI/base/途中clobber検査で再計算した。この訂正はblock64の範囲・命令境界、loaderの読込元slot、人工bufferを使ったE8 handler6caseの観測結果には影響しない。詳細は[アドレス監査](../memory-layout/REPORT.md)。
 
 ## 2. entry2の選択と呼出し
 

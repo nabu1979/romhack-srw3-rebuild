@@ -1,8 +1,13 @@
 {
   "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
   "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
-  "instruction_gates": 39,
+  "instruction_gates": 44,
   "instruction_addresses": [
+    "0x800dfa9c",
+    "0x800dfaa0",
+    "0x800dfaa4",
+    "0x800dfaac",
+    "0x800b21a8",
     "0x800ba248",
     "0x800ba244",
     "0x800ba25c",
@@ -47,7 +52,8 @@
     "0x8011df04": "0x800ba230",
     "0x80122b90": "0x800ba274",
     "0x80122b94": "0x800ba2b0",
-    "0x8011d170": "0x80010200"
+    "0x8011d170": "0x80010200",
+    "0x8013bd40": "0x8019141c"
   },
   "selector": {
     "field": "u8([8013BD3C]+0x12)",
@@ -78,8 +84,31 @@
   },
   "destination": {
     "pointer": "0x8013bd40",
-    "initialization_witness": "0x800dfab4",
-    "assigned_base": "0x800d45c4"
+    "initial_data_value": "0x8019141c",
+    "evidence": "word stored in original EXE data; later writes/lifetime not exhaustive"
+  },
+  "address_audit": [
+    {
+      "start": "0x800dfa9c",
+      "end": "0x800dfab4",
+      "effective_address": "0x8015bd40"
+    },
+    {
+      "start": "0x800b21a8",
+      "end": "0x800b21ac",
+      "effective_address": "0x8013bd40"
+    },
+    {
+      "start": "0x800ba2b0",
+      "end": "0x800ba2b4",
+      "effective_address": "0x8013bd3c"
+    }
+  ],
+  "correction": {
+    "retracted": "800DFAB4 initializes 8013BD40 to 800D45C4",
+    "actual_store_target": "0x8015bd40",
+    "reason": "LUI a0,8016 plus signed BD40; different pointer slot",
+    "unaffected": "indexed archive ranges, loader read at B21AC, and artificial-buffer E8 observations"
   },
   "preconditions": [
     "Generic loader requires I/O state [80150D50]==2",

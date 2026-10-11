@@ -15,7 +15,8 @@
     "scripts/inspect_entry_selector.py",
     "scripts/inspect_loader.py",
     "scripts/verify_runtime.py",
-    "validation.json"
+    "validation.json",
+    "scripts/effective_address.py"
   ],
   "excludes": [
     "All other sibling/private/runtime working directories",

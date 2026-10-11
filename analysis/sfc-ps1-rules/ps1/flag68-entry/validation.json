@@ -1,8 +1,8 @@
 {
   "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
   "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
-  "loader_instruction_gates": 39,
-  "loader_pointer_gates": 4,
+  "loader_instruction_gates": 44,
+  "loader_pointer_gates": 5,
   "entry_word_gates": 64,
   "entry_inspected_spans": 13,
   "runtime_cases": 6,
@@ -30,5 +30,7 @@
   "all_json_parsed": true,
   "retail_entry_executed": false,
   "scenario_commands_executed": false,
-  "disc_read_executed": false
+  "disc_read_executed": false,
+  "corrected_destination_initialization": true,
+  "address_audit_cases": 3
 }

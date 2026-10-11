@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "input_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scope": "read-only static representative result-boundary audit",
+  "instruction_gates": {
+    "producer_and_call_site": 26,
+    "field_builder": 8,
+    "hp_commit": 17,
+    "other_commit_effects": 6,
+    "conditional_result_copy": 6,
+    "result_script_selector": 14,
+    "result_consumption_and_hp_presentation": 18,
+    "prng_and_scheduler_state": 14
+  },
+  "instruction_gate_count": 109,
+  "region_hash_gates": [
+    {
+      "name": "producer",
+      "start": "0x8009510c",
+      "end_exclusive": "0x80095794",
+      "sha256": "bf300a87fbb21298da2a6b8cd3d3c3a60743836b7021f6cba460ab8a2352889a"
+    },
+    {
+      "name": "caller_setup",
+      "start": "0x8009426c",
+      "end_exclusive": "0x800942ec",
+      "sha256": "1bb6f942c05b4b76ea553edc6974488be9933bc60b5901f10354e9c9d9009cb8"
+    },
+    {
+      "name": "builder_hp_en",
+      "start": "0x80094dcc",
+      "end_exclusive": "0x80094e3c",
+      "sha256": "a7fcb957fb81ec0f56c00fee5a731cdc8106868ab804fb1a2ca7a4cdd19c4771"
+    },
+    {
+      "name": "commit",
+      "start": "0x800957a8",
+      "end_exclusive": "0x80095dac",
+      "sha256": "b248219f1c6c86a77487dbf863acdb151ebb26fd76826b6bfc47ebaed6002dd1"
+    },
+    {
+      "name": "kill_hp_zero",
+      "start": "0x80095dac",
+      "end_exclusive": "0x80095e14",
+      "sha256": "9530b73f62be634a23aea2c6e1a0c5ab450a4079b46a49976b616e11a902898d"
+    },
+    {
+      "name": "script_selector",
+      "start": "0x800d2c00",
+      "end_exclusive": "0x800d2de8",
+      "sha256": "1e039eefb3e084574251f823af81d88a05237923ef10327004b486c6092b1ff7"
+    },
+    {
+      "name": "script_random_dispatch",
+      "start": "0x800d33f8",
+      "end_exclusive": "0x800d3438",
+      "sha256": "9673e619a08423548d2159e6f93a70f53239ed1e55e76bfe410301fefe95d196"
+    },
+    {
+      "name": "script_random_choice",
+      "start": "0x800d3b50",
+      "end_exclusive": "0x800d3bcc",
+      "sha256": "5d0cf6c7fc6411ef50fe10905aedc4169a70c92a377bd56c3275fd5b261c99d0"
+    },
+    {
+      "name": "hp_presentation_step",
+      "start": "0x800d0b98",
+      "end_exclusive": "0x800d0ce8",
+      "sha256": "5a913565af90af34cde4ba5252a197e2cd5a47ab23edb3922445b234355db43f"
+    },
+    {
+      "name": "absorbed_result_consumer",
+      "start": "0x800dbc5c",
+      "end_exclusive": "0x800dbcf4",
+      "sha256": "dcf23f1962c74cbf00fbba2d299bb68986d4debc2aa91330cd910161c4564f42"
+    },
+    {
+      "name": "conditional_result_copy",
+      "start": "0x800c088c",
+      "end_exclusive": "0x800c08f4",
+      "sha256": "095fc0e3ad8c2b1994451a8e7e488b423419d151a296138b0ee43c3c66248517"
+    }
+  ],
+  "pointer_gates": {
+    "0x80052818": "0x8015a428",
+    "0x8005281c": "0x801557c0",
+    "0x80052820": "0x8015d948",
+    "0x80052824": "0x80156278"
+  },
+  "all_gates_passed": true,
+  "result_records": {
+    "side_0": "0x8013c110",
+    "side_1": "0x8013c108",
+    "flags_offset": 0,
+    "primary_damage_offset": 2,
+    "secondary_mutable_damage_offset": 4,
+    "writer": "0x8009510c",
+    "paired_stores": [
+      "0x80095758",
+      "0x8009575c"
+    ],
+    "note": "Both values initially match. Offset +4 has a proven consuming/clearing path; do not merge fields."
+  },
+  "paths": [
+    {
+      "name": "ordinary HP commit",
+      "consumer": "0x800957a8",
+      "read_damage": "0x8009598c",
+      "negate": "0x800959a8",
+      "store": "0x80095a64",
+      "destination": "(*0x8013bd34) + target_raw_unit_index*0x1e + 0x16",
+      "conditions": "No kill flag, no absorption condition; actor/support resolution occurs before commit",
+      "exceptions": "Kill flag invokes 0x80095dac (HP zero at 0x80095e04); absorption can add HP up to max"
+    },
+    {
+      "name": "result-dependent script input",
+      "consumer": "0x800d2c00",
+      "inputs": [
+        "result.flags",
+        "result+4",
+        "side descriptor+0x0e current HP",
+        "side descriptor+0x10 max HP"
+      ],
+      "normal_formula": "((current_hp - result_plus_4) * 100) / max_hp, integer division then uint16",
+      "normal_thresholds": [
+        30,
+        90
+      ],
+      "callee": "0x800d3108",
+      "call": "0x800d2dd0",
+      "flags_precede_formula": [
+        "0x0002",
+        "0x0008",
+        "0x0040",
+        "0x0400"
+      ],
+      "render_limit": "Confirms result-driven script preparation; final GPU output and complete battle traversal not traced"
+    },
+    {
+      "name": "absorbed result moves to presentation accumulator",
+      "consumer": "0x800dbc5c",
+      "condition": "result.flags & 0x0400, plus byte state != 0xff",
+      "read_and_clear": [
+        "0x800dbcd8",
+        "0x800dbce0"
+      ],
+      "destination": "0x80156cb8+0x0770",
+      "store": "0x800dbce8",
+      "later_consumer": "0x800d0b98",
+      "later_effect": "Drains accumulator by max(remaining>>2,1) and changes selected descriptor+0x0e HP; absorb bit selects capped addition, otherwise subtract with zero floor",
+      "render_limit": "HP presentation-state update proved; pixel output not exercised"
+    }
+  ],
+  "side_effect_boundaries": {
+    "hit_scheduler": "0x8007c798 reads/writes history matrix at 0x8015d730 and conditionally calls 0x8010a7f0",
+    "critical": "0x80098224 conditionally calls the same PRNG at 0x800982ec",
+    "result_script": "0x800d3108 opcode 0x0d reaches PRNG call at 0x800d3b50 via branch at 0x800d341c",
+    "shared_prng_entry": "0x8010a7f0 tail-jumps to BIOS vector 0xa0, selector 0x2f; same call target is statically proved, internal BIOS state not inspected",
+    "commit_other_state": [
+      "raw unit+0x18 decrements",
+      "pilot-related byte+9 capped increment",
+      "unit record+4 OR 0x20000000",
+      "kill path has further counters/morale-like fields"
+    ],
+    "limit": "No complete transitive side-effect inventory or real-battle PRNG count; opcode reachability depends on loaded script"
+  },
+  "not_established": [
+    "drop-in adapter ABI",
+    "all battle variants",
+    "all special flags",
+    "full animation/UI preservation",
+    "PS1 runtime fit or timing",
+    "real-hardware execution",
+    "SFC-compatible end-to-end RNG sequence"
+  ]
+}

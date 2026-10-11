@@ -6,6 +6,10 @@
 
 ## ファイル
 
+- `ps1/memory-layout/`: 起動clear・heap引数・scenario読込み先。安全な追加RAMは未確定。
+- `ps1/result-boundary/`: 結果recordからHP反映・表示状態・結果scriptへ。17 EAの独立監査付き。
+- `ps1/save-boundary/`: 固定state copy・行の詰め直し・checksum・card書込み入口の静的代表例。
+
 - `sfc/`: input identification、改造・成長・戦闘core parser/model、限定65816 interpreter、tests、bsnes改造35件の結果。
 - `sfc/core-runtime/`: 成長18件・戦闘core18件の独立bsnes照合。[対象と再現](sfc/core-runtime/REPORT_ja.md)。
 - `sfc/hit-resolution/`: 共有PRNG・mod100・通常/反撃当否のmodel、bsnes240件の結果。
@@ -46,6 +50,9 @@ python ps1/name-mapping/scripts/test_name_decoder.py
 (cd ps1/counter-action/scripts && python -m unittest -v test_counter_rules)
 (cd ps1/counter-policy/scripts && python -m unittest -v test_policy_rules)
 (cd integration/weapon-hit-encoding && python -m unittest -v test_weapon_hit)
+(cd ps1/memory-layout && python -m unittest -v test_effective_address)
+(cd ps1/save-boundary && python -m unittest -v test_save_boundary)
+(cd ps1/result-boundary && python -m unittest -v test_result_address_semantics)
 ```
 
 ## 実入力でparser/モデル検査を再現

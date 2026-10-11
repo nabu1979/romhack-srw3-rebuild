@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "deterministic_recomputation": true,
+  "saved_evidence_matches": true,
+  "input_integrity_unchanged": true,
+  "span_gates": 10,
+  "effective_address_tests": 13,
+  "negative_input_controls": [
+    {
+      "input": "exe",
+      "mutation": "last byte XOR 1 in memory only",
+      "rejected": true
+    },
+    {
+      "input": "cnf",
+      "mutation": "last byte XOR 1 in memory only",
+      "rejected": true
+    },
+    {
+      "input": "scenario",
+      "mutation": "last byte XOR 1 in memory only",
+      "rejected": true
+    },
+    {
+      "input": "disc_inventory",
+      "mutation": "last byte XOR 1 in memory only",
+      "rejected": true
+    }
+  ],
+  "real_game_or_bios_execution": false,
+  "safe_injection_space_proven": false
+}

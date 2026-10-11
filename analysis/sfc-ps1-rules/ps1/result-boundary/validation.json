@@ -1,0 +1,52 @@
+{
+  "input_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "all_passed": true,
+  "check_count": 9,
+  "checks": [
+    "exact input passes all identity, layout, instruction, region, pointer gates",
+    "deterministic report",
+    "truncated input rejected",
+    "same payload with different header rejected by identity",
+    "paired-result-store mutation rejected by identity and independent instruction gates",
+    "non-anchor producer mutation rejected by region hash gate",
+    "side descriptor pointer mutation rejected by pointer gate",
+    "14 independently decoded direct call/branch edges match",
+    "paired damage stores are halfword writes at +4 and +2"
+  ],
+  "instruction_gate_count": 109,
+  "region_hash_gate_count": 11,
+  "pointer_gate_count": 4,
+  "control_transfer_edges": {
+    "0x800949f8": "0x8009510c",
+    "0x800951bc": "0x8007b17c",
+    "0x800951e4": "0x8007c798",
+    "0x800951fc": "0x80095758",
+    "0x80095224": "0x80098224",
+    "0x8009527c": "0x8007b598",
+    "0x80095964": "0x80095980",
+    "0x80095970": "0x80095dac",
+    "0x800d2dd0": "0x800d3108",
+    "0x800d341c": "0x800d3b50",
+    "0x800d7598": "0x800d2c00",
+    "0x800982ec": "0x8010a7f0",
+    "0x8007c8a4": "0x8010a7f0",
+    "0x800d3b50": "0x8010a7f0"
+  },
+  "runtime_execution": false,
+  "meaning": "Static artifact/gate verification only, not behavioral emulation or real-hardware validation",
+  "semantic_address_audit": {
+    "effective_address_proofs": 17,
+    "bios_stub_semantic_proof": {
+      "entry": "0x8010a7f0",
+      "vector": "0xa0",
+      "selector": "0x2f",
+      "vector_register": 10,
+      "selector_register": 9,
+      "selector_is_delay_slot": true
+    },
+    "helper_unit_tests": 21,
+    "helper_unit_tests_passed": true,
+    "conclusions_changed": false
+  },
+  "input_unchanged": true
+}

@@ -1,0 +1,211 @@
+{
+  "schema": "srw3-ps1-memory-layout-v1",
+  "scope": "Hash-bound static representative witnesses; no game, BIOS, disc I/O, patch or boot execution.",
+  "input_hashes": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "cnf": "0480f482dba3c8f59f2f570924cb5e7328a35fd99e9c3c04eea46950fba8272c",
+    "scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+    "disc_inventory": "1fa2779174f31fe5d72404bd112ddd745119602e8b03b1ed79bfc476ab3c7e99"
+  },
+  "gates": [
+    {
+      "name": "startup_clear",
+      "start": "0x80054274",
+      "end_exclusive": "0x80054298",
+      "file_offset": "0x00044a74",
+      "file_end_exclusive": "0x00044a98",
+      "sha256": "4a643ffca17367c30424b3ef2ae711b9588f43dc8b494ab4aeba9fbf6cd1e954",
+      "passed": true
+    },
+    {
+      "name": "startup_stack_heap",
+      "start": "0x80054298",
+      "end_exclusive": "0x8005431c",
+      "file_offset": "0x00044a98",
+      "file_end_exclusive": "0x00044b1c",
+      "sha256": "ef8b51f512d5e19eb54e0acac095afea38716651783ece12ae4dbe09286bc592",
+      "passed": true
+    },
+    {
+      "name": "bios_init_heap_stub",
+      "start": "0x8010b130",
+      "end_exclusive": "0x8010b140",
+      "file_offset": "0x000fb930",
+      "file_end_exclusive": "0x000fb940",
+      "sha256": "b2a341cca7698a1f246a9a4f43bed1f46d59a771f52cdb1602bbbbbb5ebadb5b",
+      "passed": true
+    },
+    {
+      "name": "main_buffer_clear",
+      "start": "0x80068924",
+      "end_exclusive": "0x8006893c",
+      "file_offset": "0x00059124",
+      "file_end_exclusive": "0x0005913c",
+      "sha256": "c4fed7b9843f68e88409410071c8ddcb4e3ddd1939110133a35e7da404d4cb4b",
+      "passed": true
+    },
+    {
+      "name": "bios_memset_stub",
+      "start": "0x8010a7e0",
+      "end_exclusive": "0x8010a7f0",
+      "file_offset": "0x000fafe0",
+      "file_end_exclusive": "0x000faff0",
+      "sha256": "b37fa2b9db10059f918f356ec2d8e6130006a52a972c8c07b335c8ac9cc07f58",
+      "passed": true
+    },
+    {
+      "name": "scenario_read_call",
+      "start": "0x800b2198",
+      "end_exclusive": "0x800b21c0",
+      "file_offset": "0x000a2998",
+      "file_end_exclusive": "0x000a29c0",
+      "sha256": "5162870e36c81d6105e88e40df76e2bca9d776d99454f17b72a5ec10f0ff51a8",
+      "passed": true
+    },
+    {
+      "name": "archive_read_argument_forwarder",
+      "start": "0x80058fe8",
+      "end_exclusive": "0x80059164",
+      "file_offset": "0x000497e8",
+      "file_end_exclusive": "0x00049964",
+      "sha256": "d68b8a5700c411f9d1b37de1da0ddd09f82a57cfa32e8d1c71c99df680602427",
+      "passed": true
+    },
+    {
+      "name": "file_read_helper",
+      "start": "0x80058724",
+      "end_exclusive": "0x80058bc4",
+      "file_offset": "0x00048f24",
+      "file_end_exclusive": "0x000493c4",
+      "sha256": "9481d97aa78b5b32756389c541ff529a5c2260c3f16c4b9f2e10e60bd554c60b",
+      "passed": true
+    },
+    {
+      "name": "read_setup_helper",
+      "start": "0x80100c10",
+      "end_exclusive": "0x80100dac",
+      "file_offset": "0x000f1410",
+      "file_end_exclusive": "0x000f15ac",
+      "sha256": "6a4cea3673ce8abbf02fb8b119720e328c37c77c33d850aeab03f2267bc515c3",
+      "passed": true
+    },
+    {
+      "name": "different_pointer_store",
+      "start": "0x800dfa9c",
+      "end_exclusive": "0x800dfab8",
+      "file_offset": "0x000d029c",
+      "file_end_exclusive": "0x000d02b8",
+      "sha256": "043f6039d1874e58bced2902b4eb76deac217a561383b4f714574bf2237df900",
+      "passed": true
+    }
+  ],
+  "header": {
+    "exe_bytes": 1230848,
+    "pc": "0x80054274",
+    "gp": "0x00000000",
+    "load_start": "0x80010000",
+    "load_end_exclusive": "0x8013c000",
+    "payload_bytes": 1228800,
+    "data_address": "0x00000000",
+    "data_bytes": 0,
+    "memfill_address": "0x00000000",
+    "memfill_bytes": 0,
+    "stack_base": "0x801ffff0",
+    "stack_offset": 0
+  },
+  "startup_clear": {
+    "start": "0x8013be70",
+    "end_exclusive": "0x8015d970",
+    "bytes": 137984,
+    "stores": 34496,
+    "payload_overlap_bytes": 400,
+    "classification": "BSS-like explicit zero-fill; not linker section metadata or unused RAM"
+  },
+  "stack_and_heap": {
+    "system_cnf_stack": "0x801fff00",
+    "startup_sp": "0x80200000",
+    "startup_gp": "0x8013bcf0",
+    "ram_top_table_slot": "0x80054324",
+    "ram_top_value": 2097152,
+    "reserve_data_slot": "0x80124408",
+    "reserve_argument_bytes": 32768,
+    "heap_call": "0x80054300",
+    "heap_bios_stub": "0x8010b130",
+    "heap_base_argument": "0x8015d974",
+    "heap_size_argument": 632464,
+    "argument_end_exclusive": "0x801f8004",
+    "nominal_reserve_boundary": "0x801f8000",
+    "note": "Heap base includes +4 in the call delay slot, size does not subtract that +4. No allocator free-space or high-water claim."
+  },
+  "main_buffer_clear": {
+    "start": "0x8019141c",
+    "end_exclusive": "0x801c0000",
+    "bytes": 191460,
+    "call": "0x80068934",
+    "wholly_within_heap_argument_window": true
+  },
+  "scenario_read": {
+    "pointer_slot": "0x8013bd40",
+    "pointer_file_offset": "0x0012c540",
+    "initial_destination": "0x8019141c",
+    "file_index": 14,
+    "callsite": "0x800b21b8",
+    "forwarding_helper": "0x80058fe8",
+    "file_read_helper": "0x80058724",
+    "read_setup_helper": "0x80100c10",
+    "representative_block": 64,
+    "file_start": "0x00098dd0",
+    "file_end_exclusive": "0x0009bf48",
+    "logical_block_bytes": 12664,
+    "intra_sector_offset": 1488,
+    "sector_count_argument": 7,
+    "write_bytes_if_2048_byte_sector_mode": 14336,
+    "write_end_if_initial_pointer_and_2048_byte_mode": "0x80194c1c",
+    "auxiliary_argument": "0x801d0000",
+    "auxiliary_argument_role": "Additional address argument; not certified as a CD buffer or free area.",
+    "preconditions": [
+      "Loader I/O state 2 and initialized archive header cache.",
+      "The CD branch is selected by nonzero [0x80150d5c]; the zero branch uses the file-read helper instead.",
+      "Pointer must still equal its initial EXE value.",
+      "7-sector argument is static; byte coverage additionally assumes 2048-byte sector mode.",
+      "No CD I/O completion or scenario reachability was executed."
+    ]
+  },
+  "correction": {
+    "witness_span": "different_pointer_store",
+    "store": "0x800dfab4",
+    "actual_pointer_slot": "0x8015bd40",
+    "assigned_value": "0x800d45c4",
+    "rejected_pointer_slot": "0x8013bd40",
+    "statement": "This store does not initialize the scenario pointer at 0x8013bd40. Its different target role is not established."
+  },
+  "disc": {
+    "raw_image_bytes": 579191760,
+    "raw_sector_bytes": 2352,
+    "raw_sectors": 246255,
+    "raw_image_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "chd_compressed_bytes": 347355189,
+    "chd_sha256": "c874fbbfb73fe34e5b7a9a2d1a24d4bc0d52b8e84265f24cf0932ef0849bc019",
+    "data_track_frames": 232605,
+    "audio_track_frames": 13650,
+    "boot_exe_lba": 230042,
+    "note": "Image/file sizes are storage metrics, not resident RAM or safe append capacity. No full directory listing."
+  },
+  "budget_conclusions": {
+    "retail_main_ram_bytes": 2097152,
+    "main_ram_end_exclusive": "0x80200000",
+    "arithmetic_gap_after_loaded_payload_bytes": 802816,
+    "gap_is_not_free_ram": true,
+    "heap_argument_window_is_not_free_ram": true,
+    "proven_injection_span": null,
+    "safe_extra_resident_bytes_established": null
+  },
+  "not_established": [
+    "Allocation lifetimes, free heap or peak live-set in all gameplay phases.",
+    "Full dynamic/indirect writer inventory for buffers and pointer slots.",
+    "Overlay topology, reuse phases, decompression peaks and callback ownership.",
+    "Stack high-water, interrupt nesting, GPU/SPU/streaming buffer lifetimes.",
+    "Disc rebuild/LBA/streaming timing compatibility after modification.",
+    "Retail BIOS or hardware boot and end-to-end game compatibility."
+  ]
+}

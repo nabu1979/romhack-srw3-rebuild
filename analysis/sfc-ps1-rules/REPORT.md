@@ -2,7 +2,7 @@
 
 2026-10-11。仕様正本はSFC版。PS1の第一候補は単品版 **SLPS-02530**。F/F完結編のルールを採用する判断はしていない。
 
-実装方式は未決で本体変更は未着手。[方式候補・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)を先に参照する。この文書の移植/差替え候補は、既存PS1 engineを採用した場合の条件付き情報である。
+完成物のPS1動作は必須。実装方式は未決で本体変更は未着手。[方式候補・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)を先に参照する。この文書の移植/差替え候補は、既存PS1 engineを採用した場合の条件付き情報である。
 
 ## 結論
 
@@ -24,6 +24,12 @@ PS1ディスクの製品番号・トラック・検証履歴は[工具検証](..
 [同一対象と境界の比較](integration/NAME_AND_BOUNDARY_REPORT.md)では、SFC機体ID39とPS1 ID1をガンダムとして接続した。基礎HP・EN・装甲と武器3種の威力は一致し、限界は145/185。SFC反撃のraw直感・HP切上げ境界をbsnes34件、名前/武器list/glyph転送を25件、PS1 flag68の原VM経路を6件追加確認した。全scenarioや同名pilotの稼働variantは未確定。
 
 続く[戦闘境界の比較](integration/COMBAT_BOUNDARY_REPORT.md)では、PS1の防御/回避選択核96件と命中末尾128件を独立実行し、SFCと異なる判断条件・cap前の回避半減を確認した。同名3武器は命中項が一致しても、SFC unsigned値とPS1 signed補正でbyte表現が異なる。SFCの集中・必中・ひらめき境界46件も追加確認し、確定当否時にも進むPRNGとPS1 schedulerの省略経路を区別した。さらにpolicy入口の条件を比較し、PS1のlevel比較とSFCのHP半分条件の違いを確認した（元byte移設branch slice108件）。
+
+## PS1動作を必須とした方式比較
+
+PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表示演出＋SFC互換logic、C 別実装の採否は未決。追加の代表検査で、[起動clear・heapと既存bufferの重なり](ps1/memory-layout/REPORT.md)、[結果recordから実HP/段階的表示/scriptへの結合](ps1/result-boundary/REPORT.md)、[scenario stateと固定save copy](ps1/save-boundary/REPORT.md)を確認した。追加空きRAM・表示の完全分離・save互換性を証明したものではない。
+
+旧loader資料の「800DFAB4が8013BD40を初期化する」との結び付けを訂正した。実store先は8015BD40。正しいscenario pointer初期値は原EXE dataにある8019141C。LUIの符号付きoffset・base register・途中clobberの負対照テストを追加し、今回再利用する結果境界17例、save6例、loader3例も再計算した。既存の人工bufferでのE8実行6件は影響しない。[訂正内容](ps1/flag68-entry/REPORT.md)
 
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
@@ -101,7 +107,7 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | SFC原level経路と数字出力→bsnes | 8/8一致 | roster→成長step→作業level→数字glyph。通常保存copyは別途静的確認 |
 | PS1原UI consumer・数字formatter→Redux/OpenBIOS | 12/12一致 | 元6命令を移設し原formatterを実行。全画面描画・到達可能levelではない |
 | PS1数字出力の自作model | 256入力一致 | byte域のmodel検査であり、256件のCPU試験ではない |
-| 再現用Python tests | 108/108成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
+| 再現用Python unit tests | 137/137成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。
 
@@ -109,7 +115,7 @@ Ghidra PSXのload delayとGhidraSNESのCPYに既知の意味差があるため�
 
 ## 6. 方式選択に残る条件
 
-1. 実装方式と実行対象の制約を区別する。PS1単品版は第一調査候補であり、既存engine採用済みではない。実行対象の指定は今回の確認済み範囲では未確認。
+1. 実装方式と実行対象の制約を区別する。PS1単品版は第一調査候補であり、既存engine採用済みではない。PS1以外の実行環境を必須とする案は除外する。
 2. 既存PS1利用案では、規則と表示/演出の結び付き、状態の寿命、コードやdataの配置余地、保存/再開との接続が大きな未確認部分。別engine案ではasset/animation/eventの再利用形式と再実装量が未確認。
 3. 代表scenarioのmap・配置・ID参照・event形式を比較できていない。flag68の局所経路だけでは、SFC scenarioを保てるかや総工数を判断できない。7段制維持に解禁話数の完全同定は不要なので、この枝はここで止める。
 4. 成長のlevel基準は比較した。経験値・資金の更新と全保存経路、武器AIや未比較の精神/特殊能力は、方式選択への影響を見て調べる順を決める。

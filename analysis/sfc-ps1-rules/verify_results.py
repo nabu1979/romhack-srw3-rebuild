@@ -86,6 +86,24 @@ def main():
             '--upgrades',str(ROOT/'integration/upgrade-comparison.json'),
             '--output',str(named)],check=True,stdout=subprocess.DEVNULL)
         assert json.loads(named.read_text()) == read('integration/named-unit-comparison.json')
+    memory = read('ps1/memory-layout/memory-layout-evidence.json')
+    assert memory['startup_clear']['bytes'] == 137984
+    assert memory['scenario_read']['initial_destination'] == '0x8019141c'
+    assert memory['budget_conclusions']['proven_injection_span'] is None
+    result = read('ps1/result-boundary/validation.json')
+    assert result['semantic_address_audit']['effective_address_proofs'] == 17
+    assert result['semantic_address_audit']['helper_unit_tests_passed']
+    assert not result['runtime_execution']
+    save = read('ps1/save-boundary/evidence.json')
+    assert save['static_instruction_gates'] == 80 and len(save['lui_address_audit']) == 6
+    assert save['direct_state_copy']['length'] == 0x10c and save['cpu_runtime_cases'] == 0
+    loader = read('ps1/flag68-entry/loader-evidence.json')
+    assert loader['destination']['initial_data_value'] == '0x8019141c'
+    assert loader['correction']['actual_store_target'] == '0x8015bd40'
+    common = (ROOT/'ps1/memory-layout/effective_address.py').read_bytes()
+    for copy in ['ps1/result-boundary/effective_address.py','ps1/save-boundary/effective_address.py',
+                 'ps1/flag68-entry/scripts/effective_address.py']:
+        assert (ROOT/copy).read_bytes() == common, copy
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path

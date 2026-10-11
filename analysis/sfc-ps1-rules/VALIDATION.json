@@ -26,7 +26,10 @@
     "weapon_hit_encoding": 6,
     "sfc_spirit_hit": 8,
     "ps1_counter_policy": 14,
-    "sfc_level_display": 7
+    "sfc_level_display": 7,
+    "ps1_effective_address": 13,
+    "ps1_save_boundary": 8,
+    "ps1_result_address_semantics": 8
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -71,7 +74,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit 7f0e3a979fde7c5da34e78d5f4830bb5b6fc6b0a",
+  "ci_workflow": "none in repository at parent commit 124adaf5949e455d4ed17806d31487fa4734fc64",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -82,9 +85,11 @@
     "weapon_hit_encoding": 21,
     "ps1_policy": 53,
     "ps1_policy_level_subject": 87,
-    "ps1_scenario_loader": 39,
+    "ps1_scenario_loader": 44,
     "ps1_scenario_entry": 64,
-    "ps1_level_instruction_or_table_gates": 92
+    "ps1_level_instruction_or_table_gates": 92,
+    "ps1_result_boundary": 109,
+    "ps1_save_boundary": 80
   },
   "separate_model_checks": {
     "ps1_numeric_display": 256
@@ -92,6 +97,16 @@
   "implementation_status": {
     "engine_selected": false,
     "game_body_implementation_started": false,
-    "runtime_target": "not confirmed in the verified conversation for this project"
-  }
+    "runtime_target": "PS1 required by owner on 2026-10-11"
+  },
+  "static_span_checks": {
+    "ps1_memory_layout": 10,
+    "ps1_result_boundary": 11
+  },
+  "semantic_effective_address_checks": {
+    "corrected_loader": 3,
+    "result_boundary": 17,
+    "save_boundary": 6
+  },
+  "test_count_note": "137 distinct unit tests; identical shared 13-case EA suite is counted once although vendored in two folders. Separate result-boundary 9 artifact checks and memory 4 input-mutation controls are not CPU cases."
 }

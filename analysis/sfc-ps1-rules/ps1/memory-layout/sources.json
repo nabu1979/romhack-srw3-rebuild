@@ -1,0 +1,32 @@
+{
+  "checked_date_utc": "2026-10-11",
+  "references": [
+    {
+      "title": "Sony Computer Entertainment, Introducing the New-Styled PS one (SCPH-100)",
+      "date": "2000-06-08",
+      "url": "https://www.appelsiini.net/keitai-l/ps/PS1_press_release.pdf",
+      "location": "Page 2, Basic Specifications and Features",
+      "provenance": "Sony-authored primary press release hosted by a third-party archive",
+      "supports": "Main memory 2 MB; graphics memory 8 Mbit and sound memory 4 Mbit are separate; 2x CD-ROM."
+    },
+    {
+      "title": "psx-spx: Memory Map",
+      "url": "https://psx-spx.consoledev.net/memorymap/",
+      "provenance": "Primary community hardware/BIOS research documentation, not a Sony specification",
+      "supports": "2048 KiB main RAM, KUSEG/KSEG0/KSEG1 aliases, first 64 KiB BIOS convention, separate VRAM/SPU memory; mirrors do not add capacity."
+    },
+    {
+      "title": "psx-spx: CDROM File Playstation EXE and SYSTEM.CNF",
+      "url": "https://psx-spx.consoledev.net/cdromfileformats/#cdrom-file-playstation-exe-and-systemcnf",
+      "provenance": "Primary community format/BIOS research documentation",
+      "supports": "0x800-byte EXE header, load address/size, BSS memfill and stack fields; SYSTEM.CNF stack can supersede header."
+    },
+    {
+      "title": "psx-spx: BIOS Memory Allocation",
+      "url": "https://psx-spx.consoledev.net/kernelbios/#bios-memory-allocation",
+      "provenance": "Primary community BIOS research documentation",
+      "supports": "A0(0x39) InitHeap accepts start and size; this initializes a heap and is not a measurement of available memory. A0(0x2B) is memset in the same BIOS reference."
+    }
+  ],
+  "local_evidence": "All game-specific addresses and sizes are derived from user-supplied hash-bound inputs by inspect_memory_layout.py. No external game dump was obtained."
+}
