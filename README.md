@@ -111,9 +111,23 @@ romhack-srw3-rebuild/
 └─ agent-work/
 ```
 
-- `game-images/`: 解析対象となるSFC/PS1ゲームイメージの保管場所。
+- `game-images/`: 解析対象となるSFC/PS1ゲームイメージと、PS1解析用BIOSの保管場所。
 - `extracted/`: ゲームイメージから抽出した音声・画像・実行ファイル・データ・dump等の保管場所。
 - `agent-work/`: AIエージェントが解析・変換・比較・検証に使う一時作業領域。恒久的に残すべき解析結果・コード・仕様はGitHubへ戻す。
+
+### 分割されたPS1ゲームイメージ
+
+接続ツールから大容量ファイルを扱えるようにするため、PS1ゲームイメージはCHDをZIP化したうえで約100 MiB単位に分割して `game-images/` に置く。
+
+現在の対象：
+
+- `Dai-3-Ji Super Robot Taisen (JP).zip.001` ～ `.004`
+- `Super Robot Taisen F (JP).zip.001` ～ `.004`
+- `Super Robot Taisen F Kanketsuhen (JP).zip.001` ～ `.004`
+
+利用時は同一basenameの各partを番号順に結合して元のZIPを復元し、その後展開してCHDを取得する。分割partは原本そのものではなく、AIエージェントや接続ツールから扱うための搬送形式として扱う。
+
+SFC版『第3次』は容量が小さいため通常のZIPのまま保管する。
 
 必要になった時点で、生成物用 `generated/` や参考資料用 `reference/` を追加する。フォルダ構成は実際の運用に合わせて拡張し、不要な先行細分化はしない。
 
