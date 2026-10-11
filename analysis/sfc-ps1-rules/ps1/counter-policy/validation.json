@@ -1,0 +1,25 @@
+{
+  "model_unit_tests": {
+    "passed": 14,
+    "total": 14
+  },
+  "static_instruction_assertions": {
+    "policy": 53,
+    "level_and_subject": 87
+  },
+  "short_debug_labels": 3,
+  "dispatch_pointers": 7,
+  "script_commands": 8,
+  "original_cpu_branch_slice_cases": {
+    "passed": 108,
+    "total": 108
+  },
+  "maximum_hp_invariance_pairs": 54,
+  "independent_model_recheck": true,
+  "published_runtime_scripts_fresh_reproduction": true,
+  "reproduction_observations_byte_identical": true,
+  "level_verifier_executed_from_public_location_with_explicit_inspector_directory": true,
+  "full_original_policy_function_executed": false,
+  "weapon_ai_executed": false,
+  "full_ui_executed": false
+}

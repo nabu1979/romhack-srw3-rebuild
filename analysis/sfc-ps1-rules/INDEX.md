@@ -12,6 +12,7 @@
 - `sfc/name-mapping/`: ガンダム/アムロ/武器3種の名前consumer、辞書、font。独立bsnes25件。
 - `sfc/spirit-hit/`: 集中・必中・ひらめきのstatus producer/consumerと限定bsnes46件。
 - `sfc/counter-ai/`: 防御/回避選択のstrict不等号と丸め。独立bsnes34件。
+- `ps1/counter-policy/`: packed4分類・levelのdebug同定・限定script上の攻守対応。原byte移設108件。
 - `ps1/counter-action/`: 原action label、防御/回避選択96件、命中末尾128件。
 - `integration/weapon-hit-encoding/`: 同名3武器のunsigned/signed表現差、21原命令gate。
 - `ps1/name-mapping/`: stat ID→name token→dictionary→fontの限定復号。
@@ -39,6 +40,7 @@ python verify_results.py
 python ps1/name-mapping/scripts/test_name_decoder.py
 (cd ps1/flag68 && python -m unittest -v test_flag_evidence)
 (cd ps1/counter-action/scripts && python -m unittest -v test_counter_rules)
+(cd ps1/counter-policy/scripts && python -m unittest -v test_policy_rules)
 (cd integration/weapon-hit-encoding && python -m unittest -v test_weapon_hit)
 ```
 

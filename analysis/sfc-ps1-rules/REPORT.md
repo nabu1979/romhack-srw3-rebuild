@@ -21,7 +21,7 @@ PS1ディスクの製品番号・トラック・検証履歴は[工具検証](..
 
 [同一対象と境界の比較](integration/NAME_AND_BOUNDARY_REPORT.md)では、SFC機体ID39とPS1 ID1をガンダムとして接続した。基礎HP・EN・装甲と武器3種の威力は一致し、限界は145/185。SFC反撃のraw直感・HP切上げ境界をbsnes34件、名前/武器list/glyph転送を25件、PS1 flag68の原VM経路を6件追加確認した。全scenarioや同名pilotの稼働variantは未確定。
 
-続く[戦闘境界の比較](integration/COMBAT_BOUNDARY_REPORT.md)では、PS1の防御/回避選択核96件と命中末尾128件を独立実行し、SFCと異なる判断条件・cap前の回避半減を確認した。同名3武器は命中項が一致しても、SFC unsigned値とPS1 signed補正でbyte表現が異なる。SFCの集中・必中・ひらめき境界46件も追加確認し、確定当否時にも進むPRNGとPS1 schedulerの省略経路を区別した。
+続く[戦闘境界の比較](integration/COMBAT_BOUNDARY_REPORT.md)では、PS1の防御/回避選択核96件と命中末尾128件を独立実行し、SFCと異なる判断条件・cap前の回避半減を確認した。同名3武器は命中項が一致しても、SFC unsigned値とPS1 signed補正でbyte表現が異なる。SFCの集中・必中・ひらめき境界46件も追加確認し、確定当否時にも進むPRNGとPS1 schedulerの省略経路を区別した。さらにpolicy入口の条件を比較し、PS1のlevel比較とSFCのHP半分条件の違いを確認した（元byte移設branch slice108件）。
 
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
@@ -94,7 +94,8 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | PS1原VM flag書込み→Redux/OpenBIOS | 6/6一致 | 自作script、flag67/68/69、bit保持。scenario/menu到達は別 |
 | PS1防御/回避のpost-call判断block→Redux/OpenBIOS | 96/96一致 | 予測値を人工入力。65/76・比率70/71・残HP境界。全AIではない |
 | PS1命中末尾→Redux/OpenBIOS | 128/128一致 | 回避/かく乱の半減、100cap、必中。ひらめき早期returnは別 |
-| PS1自作parser/model tests | 17/17成功 | 境界・self-relative pointer・モデルの整数丸め。実MIPS戦闘全体ではない |
+| PS1 policyの原byte移設slice→Redux/OpenBIOS | 108/108一致 | 元29命令/5branchを監査。前処理・callees・全AIは未実行 |
+| 再現用Python tests | 101/101成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。
 
@@ -103,7 +104,7 @@ Ghidra PSXのload delayとGhidraSNESのCPYに既知の意味差があるため�
 ## 6. 次の実装判断に必要なこと
 
 1. ガンダムと先頭3武器は[名前consumerから対応付けた](integration/NAME_AND_BOUNDARY_REPORT.md)。同名アムロslotや他の機体/武器は、シナリオ・portrait等を含めて候補を絞る。ID一致での一括変換を避ける。
-2. SFCとPS1の防御/回避選択核を分離できた。policy入口・武器AI・必要な入力adapter、残りの精神・criticalと後段処理を比較する。現在は移植範囲の全量見積もりができる段階ではない。
+2. SFCとPS1の防御/回避選択核を分離できた。policy入口の主条件も比較した。武器AI・特殊gate・必要な入力adapter、残りの精神・criticalと後段処理は引き続き別の比較対象。現在は移植範囲の全量見積もりができる段階ではない。
 3. 成長・戦闘coreの独立bsnes代表入力は18件ずつ確認した。次は同一機体/表示levelの対応を付けた実データ側で、必要な境界を絞る。
 4. 原本を変更しない小fixtureで、まず改造4項目と当否処理をSFC仕様として再現できる接続点を選ぶ。ゲーム全体パッチはまだ作っていない。
 5. シナリオ・分岐・敵配置・資金/経験値・UI/演出の比較は別の単位で扱う。F/F完結編の見せ方を参照してもSFCルールに自動採用しない。

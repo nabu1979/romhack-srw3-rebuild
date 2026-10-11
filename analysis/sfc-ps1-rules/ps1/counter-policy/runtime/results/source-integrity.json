@@ -1,0 +1,72 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "65f748144cf53ab476ea7b8294abf8618e0fb2934cb7a7c2c615190750a22c25",
+  "original_payload_unchanged": true,
+  "original_entry_executed": false,
+  "slices": [
+    {
+      "name": "mode1_post_damage",
+      "source": 2148089612,
+      "length": 40,
+      "address": 2148958208,
+      "choice": 40,
+      "weapon": 76,
+      "sha256": "fa71a1f74ebd16bbf50bad06b83527b150c214f513aef945e27a54f950447524",
+      "copy_byte_identical": true,
+      "conditional_branches": [
+        {
+          "source_pc": "0x80093f24",
+          "source_target": "0x80093f58",
+          "mapped_pc": "0x80168018",
+          "mapped_target": "0x8016804c",
+          "target_kind": "own_boundary_return"
+        },
+        {
+          "source_pc": "0x80093f2c",
+          "source_target": "0x80093f58",
+          "mapped_pc": "0x80168020",
+          "mapped_target": "0x8016804c",
+          "target_kind": "own_boundary_return"
+        }
+      ]
+    },
+    {
+      "name": "mode2_post_damage_or_level",
+      "source": 2148089908,
+      "length": 76,
+      "address": 2148958464,
+      "choice": 76,
+      "weapon": 116,
+      "sha256": "d77cc27329148443910fc81b6b1ce298f2efab24388d9268b5bba067fd132b1b",
+      "copy_byte_identical": true,
+      "conditional_branches": [
+        {
+          "source_pc": "0x8009404c",
+          "source_target": "0x8009405c",
+          "mapped_pc": "0x80168118",
+          "mapped_target": "0x80168128",
+          "target_kind": "inside_original_slice"
+        },
+        {
+          "source_pc": "0x80094054",
+          "source_target": "0x80094080",
+          "mapped_pc": "0x80168120",
+          "mapped_target": "0x8016814c",
+          "target_kind": "own_boundary_return"
+        },
+        {
+          "source_pc": "0x80094078",
+          "source_target": "0x800940a8",
+          "mapped_pc": "0x80168144",
+          "mapped_target": "0x80168174",
+          "target_kind": "own_boundary_return"
+        }
+      ]
+    }
+  ],
+  "boundary_returns": "Own 1=choice-call edge,0=weapon-call edge; neither callee runs",
+  "hit_zero_model": "Mode2 enters existing level-only edge; mode1 hit-zero edge is static-only",
+  "copied_original_instruction_count": 29,
+  "relative_branches_audited": 5,
+  "absolute_code_transfer_or_pc_capture_in_slices": false
+}

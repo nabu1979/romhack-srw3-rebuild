@@ -10,6 +10,8 @@ SFC 正本の `ceil(coreDamage/2)<HP && armorRaw*5>rawIntuition` を復元する
 2. **入力 adapter**: SFC 互換の coreDamage、currentHP、raw armor、raw intuition を渡す必要がある。PS1 の運動性/回避能力を raw intuition と読み替える根拠はない。PS1 が現在使う「既に半減済みの予測値」を SFC の coreDamage の代わりに使ってはならない。
 3. **policy 入口 `80093C88`**: どの状況で判断核へ入り、どの状況で武器選択を優先するかは別層。SFC の policy 条件との一致は未比較なので、判断核だけで AI 全体が SFC 同一になるとは言えない。
 
+後続の[policy入口比較](../counter-policy/REPORT.md)で、主分岐のlevel条件とno-weapon fallbackを追加確認した。全武器AIの検証とは区別する。
+
 **実際の通常防御 damage が floor(/2) である点は SFC と共通。これを ceil へ変える理由はない。** SFC の ceil は選択時の致死予測だけである。SFC 根拠は `sfc/counter-ai/REPORT_ja.md` と原命令 bsnes 34 cases。
 
 対象 EXE SHA256: `c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7`。全アドレスはこの入力の RAM address。原 EXE/disc/save 不変。

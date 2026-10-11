@@ -24,7 +24,8 @@
     "ps1_flag_evidence": 3,
     "ps1_counter_action": 15,
     "weapon_hit_encoding": 6,
-    "sfc_spirit_hit": 8
+    "sfc_spirit_hit": 8,
+    "ps1_counter_policy": 14
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -48,7 +49,8 @@
       "hit_scheduler": 128,
       "flag_vm": 6,
       "counter_decision": 96,
-      "hit_tail": 128
+      "hit_tail": 128,
+      "policy_relocated_branch_slices": 108
     }
   },
   "self_authored_interpreter_cases": {
@@ -65,7 +67,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit 91f4b999491b7b4837a134710b174882d89e80a3",
+  "ci_workflow": "none in repository at parent commit a86a2c0aa08793ace17c0f7d7ab65e8be0f45ec4",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -73,6 +75,8 @@
     "ps1_weapon_path": 24,
     "ps1_counter_actions": 53,
     "ps1_counter_consumers": 40,
-    "weapon_hit_encoding": 21
+    "weapon_hit_encoding": 21,
+    "ps1_policy": 53,
+    "ps1_policy_level_subject": 87
   }
 }

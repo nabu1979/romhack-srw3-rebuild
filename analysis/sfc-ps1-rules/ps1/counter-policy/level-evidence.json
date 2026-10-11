@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "load_address": "0x80010000",
+  "verified_instruction_count": 87,
+  "dispatch_pointer_checks": 7,
+  "field": {
+    "structure": "effective pilot / MELT_PILOT_WORK",
+    "offset": 2,
+    "type": "unsigned byte",
+    "name": "level",
+    "confidence": "direct debug label and byte dataflow"
+  },
+  "debug_label": {
+    "address": "0x80052020",
+    "file_offset": "0x42820",
+    "text": " level=%2d\\n",
+    "raw_load": "0x80077C64",
+    "effective_load": "0x800781D8"
+  },
+  "copy": {
+    "source": "[0x8013BD38] + 12 * uint8(index) + 2",
+    "destination": "effective pilot + 2",
+    "load": "0x800B3F30",
+    "store": "0x800B3F38"
+  },
+  "effective_debug": {
+    "base": "sp + 0x1C8",
+    "base_setup": "0x800777E0",
+    "builder_call": "0x80078198",
+    "load": "sp + 0x1CA",
+    "formatter_call": "0x800781DC"
+  },
+  "policy_operand_sources": {
+    "local": {
+      "base": "sp + 0x1C0",
+      "builder_call": "0x80093D00",
+      "pilot_index": "byte at sp + 0x1F (local effective robot + 0xF)"
+    },
+    "global": {
+      "base": "[0x8013BD30]",
+      "same_builder_witness": "0x80096CD0"
+    }
+  },
+  "policy_comparison": {
+    "address": "0x80094074",
+    "predicate": "local_effective_pilot.level < global_effective_pilot.level",
+    "branch_if_false": "0x800940A8"
+  },
+  "small_synthetic_comparison_samples": [
+    {
+      "local_level": 10,
+      "global_level": 11,
+      "sltu_result": 1,
+      "branch_800940A8_taken": false
+    },
+    {
+      "local_level": 10,
+      "global_level": 10,
+      "sltu_result": 0,
+      "branch_800940A8_taken": true
+    },
+    {
+      "local_level": 11,
+      "global_level": 10,
+      "sltu_result": 0,
+      "branch_800940A8_taken": true
+    }
+  ],
+  "growth_support": "0x800B46C0 returns zero growth below level 2; otherwise sums level-1 entries",
+  "defender_subject_witness": {
+    "scope": "Specific static VM sequence 0x80011D00..0x80011D16 only; no all-path guarantee",
+    "start": "0x80011D00",
+    "length": 22,
+    "file_offset": "0x2500",
+    "sha256": "757c6e3ad122057bfd6849ae1a33ff4da3d2a14a42b848bbae609ab8bbe4af2f",
+    "commands": [
+      {
+        "address": "0x80011d00",
+        "length": 3,
+        "meaning": "select BFFD defender as current unit"
+      },
+      {
+        "address": "0x80011d03",
+        "length": 2,
+        "meaning": "build global effective robot and pilot"
+      },
+      {
+        "address": "0x80011d05",
+        "length": 3,
+        "meaning": "cursor/camera placement for current unit"
+      },
+      {
+        "address": "0x80011d08",
+        "length": 3,
+        "meaning": "two-tick VM wait"
+      },
+      {
+        "address": "0x80011d0b",
+        "length": 3,
+        "meaning": "prepare weapon list"
+      },
+      {
+        "address": "0x80011d0e",
+        "length": 3,
+        "meaning": "prepare range map"
+      },
+      {
+        "address": "0x80011d11",
+        "length": 3,
+        "meaning": "filter weapon list"
+      },
+      {
+        "address": "0x80011d14",
+        "length": 2,
+        "meaning": "counter policy"
+      }
+    ],
+    "identity_chain": "BFFD -> C13C -> unit+2 -> global robot -> robot+0xF -> global pilot",
+    "preservation": "Reviewed intervening VM commands preserve current-unit selection and global pilot ID/level. Nested pilot builders use stack destinations.",
+    "important_exception": "Global pilot is not wholly read-only: B81A4 may call B8BE4 to update global pilot +0x10; that helper does not write +0 or +2.",
+    "limitations": "Static command and helper inspection; no runtime execution, asynchronous-engine proof or alternate-script coverage"
+  },
+  "scope": "Static, hash-bound byte verification. Debug UI and script were not executed.",
+  "verified_groups": {
+    "raw_pilot_debug": [
+      "0x80077c04",
+      "0x80077c3c",
+      "0x80077c40",
+      "0x80077c4c",
+      "0x80077c50",
+      "0x80077c54",
+      "0x80077c58",
+      "0x80077c5c",
+      "0x80077c60",
+      "0x80077c64",
+      "0x80077c68",
+      "0x80077c6c"
+    ],
+    "builder_copy": [
+      "0x800b3e98",
+      "0x800b3ea4",
+      "0x800b3ea8",
+      "0x800b3eac",
+      "0x800b3ec4",
+      "0x800b3f20",
+      "0x800b3f24",
+      "0x800b3f2c",
+      "0x800b3f30",
+      "0x800b3f38"
+    ],
+    "effective_pilot_debug": [
+      "0x800777dc",
+      "0x800777e0",
+      "0x80078194",
+      "0x80078198",
+      "0x8007819c",
+      "0x800781a0",
+      "0x800781ac",
+      "0x800781b0",
+      "0x800781cc",
+      "0x800781d8",
+      "0x800781dc",
+      "0x800781e0"
+    ],
+    "global_effective_builder": [
+      "0x80096cbc",
+      "0x80096cc0",
+      "0x80096cc4",
+      "0x80096cc8",
+      "0x80096ccc",
+      "0x80096cd0",
+      "0x80096cd4"
+    ],
+    "local_effective_builder": [
+      "0x80093cfc",
+      "0x80093d00",
+      "0x80093d04"
+    ],
+    "policy_compare": [
+      "0x8009405c",
+      "0x80094060",
+      "0x80094064",
+      "0x80094068",
+      "0x8009406c",
+      "0x80094070",
+      "0x80094074",
+      "0x80094078",
+      "0x8009407c"
+    ],
+    "growth_support": [
+      "0x800b46d8",
+      "0x800b46dc",
+      "0x800b46e4",
+      "0x800b4734",
+      "0x800b4740",
+      "0x800b4744",
+      "0x800b4748",
+      "0x800b474c",
+      "0x800b4750"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "allowlist": [
+    "REPORT.md",
+    "level-evidence.json",
+    "policy-evidence.json",
+    "runtime/build_probe.py",
+    "runtime/observe_probe.lua",
+    "runtime/results/run.json",
+    "runtime/results/runtime.json",
+    "runtime/results/source-integrity.json",
+    "runtime/run_probe.py",
+    "scripts/inspect_policy.py",
+    "scripts/policy_rules.py",
+    "scripts/test_policy_rules.py",
+    "scripts/verify_level.py",
+    "scripts/verify_runtime.py",
+    "validation.json",
+    "publication_manifest.json",
+    "SHA256SUMS"
+  ],
+  "exclude": [
+    "private/**",
+    "runtime/private/**",
+    "**/__pycache__/**",
+    "game EXE/ROM/font/images",
+    "Ghidra projects/decompilation",
+    "save/state"
+  ],
+  "original_payloads_included": false
+}
