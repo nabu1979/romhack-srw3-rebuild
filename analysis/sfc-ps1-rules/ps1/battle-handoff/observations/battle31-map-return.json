@@ -1,0 +1,644 @@
+{
+  "label": "battle31-map-return",
+  "events": [
+    {
+      "cycles": 20761520015,
+      "frame": 185,
+      "kind": "point",
+      "label": "commit_damage_read",
+      "ordinal": 1,
+      "pc": 2148096396,
+      "ra": 2148096264,
+      "seq": 6,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2148778156,
+        "a1": 0,
+        "a2": 255,
+        "a3": 4286578687,
+        "s0": 2148777982,
+        "s2": 2149580624,
+        "s3": 1,
+        "sp": 2149580152,
+        "v0": 2148778156,
+        "v1": 2148778256
+      }
+    },
+    {
+      "cycles": 20761520061,
+      "frame": 185,
+      "kind": "point",
+      "label": "raw_index_read",
+      "ordinal": 1,
+      "pc": 2148096568,
+      "ra": 2148096264,
+      "raw_index_address": 2149580617,
+      "raw_index_byte": 9,
+      "seq": 7,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 0,
+        "a2": 255,
+        "a3": 4286578687,
+        "s0": 4294966960,
+        "s2": 336,
+        "s3": 1,
+        "sp": 2149580152,
+        "v0": 2149580153,
+        "v1": 2149580188
+      }
+    },
+    {
+      "cycles": 20761520086,
+      "frame": 185,
+      "kind": "point",
+      "label": "raw_hp_store",
+      "ordinal": 1,
+      "pc": 2148096612,
+      "ra": 2148096264,
+      "seq": 8,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 0,
+        "a2": 255,
+        "a3": 4286578687,
+        "s0": 4294966960,
+        "s2": 336,
+        "s3": 1,
+        "sp": 2149580152,
+        "v0": 564,
+        "v1": 2149166390
+      }
+    },
+    {
+      "address": 2149166412,
+      "bytes": {
+        "0": 132,
+        "1": 3
+      },
+      "cause": "Lua Breakpoint",
+      "cycles": 20761520086,
+      "frame": 185,
+      "kind": "write",
+      "label": "raw_hp_candidate",
+      "pc": 2148096612,
+      "possible_delay_slot": false,
+      "ra": 2148096264,
+      "seq": 9,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "timing": "pre-CPU-store",
+      "width": 2,
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 0,
+        "a2": 255,
+        "a3": 4286578687,
+        "s0": 4294966960,
+        "s2": 336,
+        "s3": 1,
+        "sp": 2149580152,
+        "v0": 564,
+        "v1": 2149166390
+      }
+    },
+    {
+      "address": 2149166412,
+      "bytes": {
+        "0": 52,
+        "1": 2
+      },
+      "cycles": 20761520089,
+      "frame": 185,
+      "kind": "post_store",
+      "pc": 2148096616,
+      "ra": 2148096264,
+      "seq": 10,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "timing": "after store at validated successor PC before its instruction",
+      "width": 2,
+      "write_seq": 9
+    },
+    {
+      "cycles": 20761583096,
+      "frame": 185,
+      "kind": "point",
+      "label": "commit_damage_read",
+      "ordinal": 2,
+      "pc": 2148096396,
+      "ra": 2148096264,
+      "seq": 11,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2148778157,
+        "a1": 0,
+        "a2": 255,
+        "a3": 4286578687,
+        "s0": 1,
+        "s2": 336,
+        "s3": 0,
+        "sp": 2149580152,
+        "v0": 2148778156,
+        "v1": 2148778248
+      }
+    },
+    {
+      "cycles": 20761585224,
+      "frame": 185,
+      "kind": "point",
+      "label": "raw_index_read",
+      "ordinal": 2,
+      "pc": 2148096568,
+      "ra": 2148096512,
+      "raw_index_address": 2149580616,
+      "raw_index_byte": 22,
+      "seq": 12,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 2147636226,
+        "a2": 2147636228,
+        "a3": 0,
+        "s0": 4294966970,
+        "s2": 326,
+        "s3": 0,
+        "sp": 2149580152,
+        "v0": 2149580152,
+        "v1": 0
+      }
+    },
+    {
+      "cycles": 20761585249,
+      "frame": 185,
+      "kind": "point",
+      "label": "raw_hp_store",
+      "ordinal": 2,
+      "pc": 2148096612,
+      "ra": 2148096512,
+      "seq": 13,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 2147636226,
+        "a2": 2147636228,
+        "a3": 0,
+        "s0": 4294966970,
+        "s2": 326,
+        "s3": 0,
+        "sp": 2149580152,
+        "v0": 474,
+        "v1": 2149166780
+      }
+    },
+    {
+      "address": 2149166802,
+      "bytes": {
+        "0": 32,
+        "1": 3
+      },
+      "cause": "Lua Breakpoint",
+      "cycles": 20761585249,
+      "frame": 185,
+      "kind": "write",
+      "label": "raw_hp_candidate",
+      "pc": 2148096612,
+      "possible_delay_slot": false,
+      "ra": 2148096512,
+      "seq": 14,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "timing": "pre-CPU-store",
+      "width": 2,
+      "gpr": {
+        "a0": 2149580168,
+        "a1": 2147636226,
+        "a2": 2147636228,
+        "a3": 0,
+        "s0": 4294966970,
+        "s2": 326,
+        "s3": 0,
+        "sp": 2149580152,
+        "v0": 474,
+        "v1": 2149166780
+      }
+    },
+    {
+      "address": 2149166802,
+      "bytes": {
+        "0": 218,
+        "1": 1
+      },
+      "cycles": 20761585252,
+      "frame": 185,
+      "kind": "post_store",
+      "pc": 2148096616,
+      "ra": 2148096512,
+      "seq": 15,
+      "state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "timing": "after store at validated successor PC before its instruction",
+      "width": 2,
+      "write_seq": 14
+    }
+  ],
+  "private_events_sha256": "238a25cee251634e1b999c9063c5cbde1642dc851aa1300009c6ec77b61a6085"
+}

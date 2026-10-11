@@ -1,0 +1,32 @@
+{
+  "provenance_source": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba771dc098e5ee60c559ec47cbc9b45c66f49dcb/validation/ps1-tools/evidence/stage2-tool-provenance.json",
+  "manifest_url": "https://distrib.app/storage/manifests/pcsx-redux/dev-linux-x64/manifest-396.json",
+  "build": 396,
+  "commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+  "asset_url": "https://distrib.app/storage/assets/bb4/5d7/dda/ae2f7a1c5e2f15077b427bcba7e093a96bc4b415aa1dc063ad404f4/PCSX-Redux-9272f440-linux-x86_64.zip",
+  "expected_identities_match": true,
+  "identities": {
+    "manifest-396.json": {
+      "bytes": 1032,
+      "sha256": "7e2bf8ec14e5be2a1128677c1967a64c38135d7c0072be911472fbcd609d548d"
+    },
+    "PCSX-Redux-9272f440-linux-x86_64.zip": {
+      "bytes": 91016315,
+      "sha256": "18c1b39e9bce5d64db8c8a7f32c350e5cda33789a7ebe52176648f82128053ee"
+    },
+    "PCSX-Redux-HEAD-x86_64.AppImage": {
+      "bytes": 91675128,
+      "sha256": "d2637c93ac503c42a88b4454b6fbbcfc818305070fe71f6202ec034a8bf6e539"
+    },
+    "squashfs-root/AppRun": {
+      "bytes": 24533952,
+      "sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec"
+    },
+    "squashfs-root/usr/share/pcsx-redux/resources/openbios.bin": {
+      "bytes": 524288,
+      "sha256": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f"
+    }
+  },
+  "startup_smoke_passed": true,
+  "retail_bios_used": false
+}

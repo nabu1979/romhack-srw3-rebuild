@@ -122,7 +122,7 @@ def inspect(path):
       pack_function='0x8006c9c0',unpack_function='0x8006c5a4',
       save_buffer=hex(save_base),save_pack_clear_length=0x1e80,
       direct_state_copy=dict(source_pointer='0x8013bd3c',output_offset=0x208,length=length,selector12_file_offset=hex(selector),flag68_file_offset=hex(flag68),pack='0x8006ccd8..0x8006cd28',unpack='0x8006c5f0..0x8006c648'),
-      additional_copies=[dict(source_pointer='0x8013bd28',output_offset=0x5f8,length=0x4a0),dict(source_pointer='0x8013bd34',output_offset=0x1008,length=0xd90)],
+      additional_copies=[dict(source_pointer='0x8013bd28',output_offset=0x5f8,length=0x4a0),dict(source_pointer='0x8013bd34',output_offset=0x1008,length=0xd98,loop_length=0xd90,tail_length=8,tail='0x8006cb80..0x8006cb9c',correction_evidence='../battle-handoff/observation-audit.json#save_copy_paths')],
       variable_tail=dict(source='state+0x10a',rows=0x4a,stride=0x12,output_offset=0x314,terminator=255,condition='row id != 255 and row flags & 0x10000000 == 0; trailing zero trimming'),
       checksum=dict(function='0x80057f20',offset=0x200,length=0x1e80,model='seed four halfwords 0/FFFF/0/FFFF, sum16 and xor8 over entire buffer, write sum/complement/xor/complement',post_pack_side_effect='four halfwords promoted into first four words of live state'),
       io_boundary=dict(handler='0x8006c310',data_pointer='0x801c6000',callee='0x8005791c',bios_call='B0/35',stub='0x8010b2b0',buffer_write='0x800579f0 with original length in delay slot'),

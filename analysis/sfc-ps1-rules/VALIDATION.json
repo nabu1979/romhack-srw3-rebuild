@@ -28,7 +28,7 @@
     "ps1_counter_policy": 14,
     "sfc_level_display": 7,
     "ps1_effective_address": 13,
-    "ps1_save_boundary": 8,
+    "ps1_save_boundary": 9,
     "ps1_result_address_semantics": 8,
     "readonly_output_aliases": 4,
     "ps1_state_lifetime_arithmetic": 6,
@@ -36,7 +36,9 @@
     "ps1_natural_phase_runner": 4,
     "sfc_first_scenario": 14,
     "ps1_first_scenario": 17,
-    "first_scenario_comparison": 7
+    "first_scenario_comparison": 7,
+    "battle_arithmetic_contract": 8,
+    "battle_public_evidence": 25
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -82,7 +84,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit ba21c5f3e4dbc7838f7eacfd639a3c78d197323e",
+  "ci_workflow": "none in repository at parent commit ba771dc098e5ee60c559ec47cbc9b45c66f49dcb",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -119,7 +121,7 @@
     "save_boundary": 6,
     "state_lifetime": 16
   },
-  "test_count_note": "194 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Natural game phases, repeated emulator ticks, artifact checks and alias subcases are not extra bounded CPU cases.",
+  "test_count_note": "228 distinct unit tests. Identical shared 13-case EA suite is counted once across vendored copies. Natural game phases, repeated emulator ticks, artifact checks and alias subcases are not extra bounded CPU cases.",
   "natural_disc_phase_observation": {
     "emulator": "PCSX-Redux build 396 / OpenBIOS",
     "original_disc_boot": true,
@@ -133,7 +135,8 @@
     "distinct_scenario_transition_verified": false,
     "normal_battle_enqueue_verified": false,
     "all_phase_lifetimes_verified": false,
-    "cpu_case_counts_unchanged": true
+    "cpu_case_counts_unchanged": true,
+    "normal_battle_scope": "Historical 18-slice save/load trace did not observe battle. Separate later one-battle evidence is in natural_battle_observation and ps1/battle-handoff."
   },
   "representative_scene_comparison": {
     "sfc_internal_index": 0,
@@ -148,5 +151,36 @@
     "conversion_units_identified": 4,
     "new_unit_tests_normal_and_optimized": 38,
     "original_decoder_cpu_execution": false
+  },
+  "natural_battle_observation": {
+    "battles": 1,
+    "action_and_counteraction": true,
+    "normal_nonkill_nonabsorption_results": 2,
+    "damage": [
+      336,
+      326
+    ],
+    "normal_enqueues": 2,
+    "display_residual_steps": 42,
+    "display_hp_steps": 42,
+    "raw_hp_changing_commits": 2,
+    "operation_and_observation_slices": 31,
+    "snapshot_and_full_2mib_ram_links": 30,
+    "order": [
+      "result pair",
+      "normal enqueue",
+      "display descriptor HP",
+      "raw HP commit"
+    ],
+    "retail_bios_used": false,
+    "original_or_user_save_changed": false,
+    "global_exactly_once_proven": false,
+    "new_bounded_cpu_fixture_cases": 0,
+    "audit_cli_and_negative_checks": 39,
+    "selected_semantic_cpu_writes": 144,
+    "selected_semantic_after_pairs": 144,
+    "independently_reconstructed_state_samples": 2238,
+    "independent_private_files_checked": 311,
+    "unchanged_code_span_hash_checks": 310
   }
 }

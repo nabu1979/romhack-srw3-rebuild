@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "REPORT.md",
-      "bytes": 4735,
-      "sha256": "1f3777fb9fa5e0ed1d71446213b2271373cfc159e5fb63fa43bbf365946ceb62"
+      "bytes": 5331,
+      "sha256": "e30e4540764376c2529e5296507eeed7bca69a9bf67e8c2154df7093a4a0c706"
     },
     {
       "path": "effective_address.py",
@@ -12,23 +12,23 @@
     },
     {
       "path": "evidence.json",
-      "bytes": 2489,
-      "sha256": "e6bd2a546bf04012b0d334c545a7a9f3aebeb97aefd7057bf5405d17db70d916"
+      "bytes": 2669,
+      "sha256": "0379e4c62776347c3c482058bf70f088b37a59c585e064217f98038b123ea4d6"
     },
     {
       "path": "inspect_save_boundary.py",
-      "bytes": 6216,
-      "sha256": "3412438db549f3b4cae672701099d2643975c970c91ed134120b0d2e856f4577"
+      "bytes": 6357,
+      "sha256": "0df4a6b88d48479a69ca4a19831e21eec672aed53f0f3e1da3cc0c5f6650fc99"
     },
     {
       "path": "test_save_boundary.py",
-      "bytes": 1993,
-      "sha256": "f84f4462e8a15b8ff6936a873fbca67e8de6b4e9932453641a43724394a3aea0"
+      "bytes": 2244,
+      "sha256": "5efa0ed186e4b1ec718f58113f713c297c1d67a8f8bc6365b22c136d2eb80610"
     },
     {
       "path": "validation.json",
-      "bytes": 213,
-      "sha256": "de55683ea93d5864b3a5f5c86c56a1ba874ef1947965e368885ddf1adfb2f242"
+      "bytes": 409,
+      "sha256": "9bdcbd73d635ace399eeea3e6eecf4687636d7919fe1ca1be8d7688ebe0253d9"
     }
   ],
   "scope": "static serializer boundary and self-authored checks; no save or game payload"

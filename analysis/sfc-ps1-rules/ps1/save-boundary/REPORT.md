@@ -14,7 +14,9 @@
 |---|---:|---:|---|
 | `8013BD3C` | `+208` | `10C` bytes | `8006CCD8..CD28`: 100h bytes loop + 3 word |
 | `8013BD28` | `+5F8` | `4A0` bytes | `8006CAA4..CADC` |
-| `8013BD34` | `+1008` | `D90` bytes | `8006CAE0`以降、alignment別分岐あり |
+| `8013BD34` | `+1008` | `D98` bytes | D90h loop + 共通8-byte tail、alignment別分岐あり |
+
+**copy長の訂正（通常戦闘監視域の確認時）:** 旧版はD90h loopだけを全長として記録していた。CAF8側の非aligned loopとCB50側のaligned loopは、どちらもCB80..9Cの共通8-byte tailへ進むため、総長はD98h。[37命令gateと分岐・合流の根拠](../battle-handoff/observation-audit.json)を追加し、parser/evidenceも訂正した。初期raw pointer8019AC28と次state pointer8019B9C0の差にも一致する。10Ch state copy、flag/selector位置、checksum model、以前の自然save/load観測の結論は変わらない。
 
 既存調査でscenario/block selectorとして確認した `(*8013BD3C)+12` は保存buffer `+21A`、flag68を含む `+A8` は `+2B0` に入る。代表unpack `8006C5A4` の `8006C5F0..C648` は読込みbuffer `801C0000+208` からlive stateへ同じ10Ch bytesを戻す。したがって、selectorやflag表現の変更はscenario VMだけで閉じず、この固定copyとも整合させる必要がある。
 

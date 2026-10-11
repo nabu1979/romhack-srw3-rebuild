@@ -1,9 +1,16 @@
 {
   "static_instruction_gates": 80,
   "effective_address_pairs": 6,
-  "python_unit_tests": 8,
+  "python_unit_tests": 9,
   "cpu_runtime_cases": 0,
   "read_only_input": true,
   "no_card_or_save_access": true,
-  "model_only_checksum": true
+  "model_only_checksum": true,
+  "copy_length_correction": {
+    "previous_loop_only_length": 3472,
+    "tail": 8,
+    "total": 3480,
+    "static_path_gates": 37,
+    "evidence": "../battle-handoff/observation-audit.json"
+  }
 }

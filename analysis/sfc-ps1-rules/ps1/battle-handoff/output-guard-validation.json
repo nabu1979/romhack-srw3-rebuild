@@ -1,0 +1,207 @@
+{
+  "all_passed": true,
+  "test_count": 39,
+  "tests": [
+    {
+      "mode": "normal",
+      "check": "published_layout_default_root",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "explicit_analysis_root_same_result",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "output_is_required",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "mutated_header_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "mutated_instruction_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "mutated_pointer_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "output_same_path_rejected",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "output_symlink_rejected",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "output_hardlink_rejected",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "script_source_output_alias_rejected",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "dependency_output_alias_rejected",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_instruction_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_tail_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_extent_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_alignment_dispatch_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_unaligned_exit_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "independent_aligned_exit_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "atomic_replace_failure_preserves_output_and_cleans_temp",
+      "passed": true
+    },
+    {
+      "mode": "normal",
+      "check": "serialization_failure_preserves_output_and_cleans_temp",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "published_layout_default_root",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "explicit_analysis_root_same_result",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "output_is_required",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "mutated_header_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "mutated_instruction_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "mutated_pointer_rejected_without_changes",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "output_same_path_rejected",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "output_symlink_rejected",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "output_hardlink_rejected",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "script_source_output_alias_rejected",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "dependency_output_alias_rejected",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_instruction_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_tail_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_extent_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_alignment_dispatch_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_unaligned_exit_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "independent_aligned_exit_gate_active",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "atomic_replace_failure_preserves_output_and_cleans_temp",
+      "passed": true
+    },
+    {
+      "mode": "optimized",
+      "check": "serialization_failure_preserves_output_and_cleans_temp",
+      "passed": true
+    },
+    {
+      "mode": "comparison",
+      "check": "normal_and_optimized_json_byte_identical",
+      "passed": true
+    }
+  ],
+  "input_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "original_input_unchanged": true,
+  "repository_dependency_sources_unchanged": true,
+  "normal_and_optimized_output_byte_identical": true,
+  "temporary_game_copies_removed": true,
+  "game_execution": false
+}

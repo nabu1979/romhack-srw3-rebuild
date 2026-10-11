@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "One observed ordinary action/counteraction, battle24 through battle31",
+  "slices": 31,
+  "declared_snapshot_and_ram_links": 30,
+  "selected_cpu_writes": 144,
+  "selected_after_pairs": 144,
+  "normal_enqueues": 2,
+  "display_queue_steps": 42,
+  "display_hp_steps": 42,
+  "raw_hp_changing_commits": 2,
+  "absorption_entry_calls": 2,
+  "absorption_selected_field_writes": 0,
+  "results": [
+    {
+      "result": 0,
+      "damage": 336,
+      "flags": 3,
+      "target_row": 9,
+      "raw_hp_address": "0x8019ad4c",
+      "descriptor": "0x8015d948",
+      "initial_hp": 900,
+      "final_hp": 564,
+      "display_steps": 21,
+      "normal_enqueue": {
+        "run": "battle26-animation",
+        "seq": 204,
+        "frame": 284,
+        "pc": "0x80064668"
+      },
+      "display_first": {
+        "run": "battle26-animation",
+        "seq": 216,
+        "frame": 284,
+        "pc": "0x800d0ce0"
+      },
+      "display_last": {
+        "run": "battle27-counter-animation",
+        "seq": 133,
+        "frame": 24,
+        "pc": "0x800d0ce0"
+      },
+      "raw_commit": {
+        "run": "battle31-map-return",
+        "seq": 9,
+        "frame": 185,
+        "pc": "0x80095a64"
+      },
+      "hp_changing_commits_in_battle": 1,
+      "preceding_same_value_stores": 1
+    },
+    {
+      "result": 1,
+      "damage": 326,
+      "flags": 2,
+      "target_row": 22,
+      "raw_hp_address": "0x8019aed2",
+      "descriptor": "0x8015a428",
+      "initial_hp": 800,
+      "final_hp": 474,
+      "display_steps": 21,
+      "normal_enqueue": {
+        "run": "battle29-counter-hit",
+        "seq": 113,
+        "frame": 116,
+        "pc": "0x80064668"
+      },
+      "display_first": {
+        "run": "battle29-counter-hit",
+        "seq": 125,
+        "frame": 116,
+        "pc": "0x800d0ce0"
+      },
+      "display_last": {
+        "run": "battle29-counter-hit",
+        "seq": 330,
+        "frame": 156,
+        "pc": "0x800d0ce0"
+      },
+      "raw_commit": {
+        "run": "battle31-map-return",
+        "seq": 14,
+        "frame": 185,
+        "pc": "0x80095a64"
+      },
+      "hp_changing_commits_in_battle": 1,
+      "preceding_same_value_stores": 1
+    }
+  ],
+  "limits": [
+    "Published hash chains are declarations; private-byte verification is a separate audit.",
+    "No global exactly-once claim; no exhaustive proof of all emulator CPU/DMA/host write paths.",
+    "No unpaired control-byte or beyond-allocation writes were included in this selected evidence.",
+    "Map UI identity is not established by this numeric-only validator."
+  ]
+}

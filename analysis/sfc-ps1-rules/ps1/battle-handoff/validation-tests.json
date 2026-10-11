@@ -1,0 +1,24 @@
+{
+  "tests_normal": {
+    "returncode": 0,
+    "test_methods": 25,
+    "success": true
+  },
+  "tests_optimized": {
+    "returncode": 0,
+    "test_methods": 25,
+    "success": true
+  },
+  "public_normal": {
+    "returncode": 0
+  },
+  "public_optimized": {
+    "returncode": 0
+  },
+  "private_optimized": {
+    "returncode": 0
+  },
+  "public_normal_optimized_byte_identical": true,
+  "private_normal_optimized_byte_identical": true,
+  "public_saved_output_identical": true
+}

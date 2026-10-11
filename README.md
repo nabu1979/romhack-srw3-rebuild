@@ -168,6 +168,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [解析コード・実行結果・再現入口](analysis/sfc-ps1-rules/INDEX.md)
 - [ガンダム・アムロ・武器の対応と、反撃AI/改造flagの境界](analysis/sfc-ps1-rules/integration/NAME_AND_BOUNDARY_REPORT.md)
 - [防御/回避の選択核と命中値の表現差](analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md)
+- [通常戦闘1回の結果・表示・実HP handoff](analysis/sfc-ps1-rules/ps1/battle-handoff/REPORT.md)
 - [第1場面の配置・event・ID参照と変換単位](analysis/sfc-ps1-rules/integration/FIRST_SCENARIO_REPORT.md)
 - [第1話の自然起動・使い捨てcard保存復帰と状態寿命](analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md)
 

@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- `ps1/battle-handoff/`: 通常1戦闘（攻撃＋反撃）のresult→表示→実HP。31操作/観測slice、30全RAM境界、公開数値の独立validator。[結果と限界](ps1/battle-handoff/REPORT.md)。
+
 - [第1場面の配置・event・ID比較](integration/FIRST_SCENARIO_REPORT.md): SFC初期index 0とPS1 selector 1。4つの変換単位、3人の宣言配置、未確定のVM到達条件。
 - `sfc/first-scenario/`, `ps1/first-scenario/`, `integration/first-scenario/`: read-only解析器、38追加unit tests、静的根拠と既存trace照合。新しいゲーム実行なし。
 

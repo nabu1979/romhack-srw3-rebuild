@@ -105,6 +105,9 @@ def main():
     save = read('ps1/save-boundary/evidence.json')
     assert save['static_instruction_gates'] == 80 and len(save['lui_address_audit']) == 6
     assert save['direct_state_copy']['length'] == 0x10c and save['cpu_runtime_cases'] == 0
+    assert save['additional_copies'][1]['length'] == 0xd98
+    assert save['additional_copies'][1]['loop_length'] == 0xd90
+    assert save['additional_copies'][1]['tail_length'] == 8
     loader = read('ps1/flag68-entry/loader-evidence.json')
     assert loader['destination']['initial_data_value'] == '0x8019141c'
     assert loader['correction']['actual_store_target'] == '0x8015bd40'
@@ -137,13 +140,19 @@ def main():
         subprocess.run([sys.executable, '-B', str(ROOT/'ps1/first-scenario/correlate_trace.py'),
             str(ROOT/'ps1/phase-trace/evidence-runs'), '--output',str(replay)],check=True,stdout=subprocess.DEVNULL)
         assert json.loads(replay.read_text()) == read('ps1/first-scenario/trace-correlation.json')
+    with tempfile.TemporaryDirectory() as temp:
+        replay = pathlib.Path(temp)/'battle-validation.json'
+        subprocess.run([sys.executable, '-B', str(ROOT/'ps1/battle-handoff/verify_public_evidence.py'),
+            str(ROOT/'ps1/battle-handoff'), '--output', str(replay)], check=True, stdout=subprocess.DEVNULL)
+        assert json.loads(replay.read_text()) == read('ps1/battle-handoff/public-validation.json')
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
     print('PASS: saved result integrity, 424 bounded SFC bsnes + 645 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Natural-disc observation: first-map control and one fresh-card save/continue; 18 slices are not extra bounded CPU cases.')
     print('Representative scene: three named declarations and saved writer correlation replay; no new game execution.')
-    print('Scope: distinct-scenario transitions, full-game compatibility and complete battle execution remain untested.')
+    print('Natural battle: one ordinary action/counteraction; 2 enqueues, 42 display steps and 2 raw HP commits, after presentation.')
+    print('Scope: distinct-scenario transitions, full-game compatibility and special battle paths remain untested.')
 
 if __name__ == '__main__':
     main()

@@ -24,7 +24,11 @@
     {
       "source_pointer": "0x8013bd34",
       "output_offset": 4104,
-      "length": 3472
+      "length": 3480,
+      "loop_length": 3472,
+      "tail_length": 8,
+      "tail": "0x8006cb80..0x8006cb9c",
+      "correction_evidence": "../battle-handoff/observation-audit.json#save_copy_paths"
     }
   ],
   "variable_tail": {

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "input_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "input_unchanged": true,
+  "existing_ea_audit_passed": true,
+  "existing_ea_proof_count": 17,
+  "new_ea_proofs": [
+    {
+      "name": "normal state current read",
+      "start": "0x80064578",
+      "end_inclusive": "0x80064584",
+      "address": "0x8015742e",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "normal state limit read",
+      "start": "0x80064578",
+      "end_inclusive": "0x80064580",
+      "address": "0x80157431",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "normal side selector",
+      "start": "0x800645a0",
+      "end_inclusive": "0x800645a4",
+      "address": "0x80151450",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "side 1 secondary read",
+      "start": "0x800645b8",
+      "end_inclusive": "0x800645bc",
+      "address": "0x8013c10c",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "side 1 secondary decrease",
+      "start": "0x800645f8",
+      "end_inclusive": "0x800645fc",
+      "address": "0x8013c10c",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "side 0 secondary read",
+      "start": "0x80064608",
+      "end_inclusive": "0x8006460c",
+      "address": "0x8013c114",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "side 0 secondary decrease",
+      "start": "0x8006464c",
+      "end_inclusive": "0x80064650",
+      "address": "0x8013c114",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "normal accumulator read",
+      "start": "0x80064654",
+      "end_inclusive": "0x8006465c",
+      "address": "0x80157428",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "normal accumulator write",
+      "start": "0x80064654",
+      "end_inclusive": "0x80064668",
+      "address": "0x80157428",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "normal state increment",
+      "start": "0x80064654",
+      "end_inclusive": "0x80064674",
+      "address": "0x8015742e",
+      "base_clobber_and_signed_offset_checked": true
+    },
+    {
+      "name": "raw pointer slot",
+      "start": "0x80095a48",
+      "end_inclusive": "0x80095a4c",
+      "address": "0x8013bd34",
+      "base_clobber_and_signed_offset_checked": true
+    }
+  ],
+  "anchor_count": 12,
+  "negative_controls": [
+    "wrong LUI high half does not alias 8013BD34",
+    "intermediate ADDIU base clobber rejected",
+    "intermediate control transfer rejected"
+  ],
+  "pointer_words": {
+    "0x8013bd34": "0x8019ac28",
+    "0x8013bd3c": "0x8019b9c0",
+    "0x80052818": "0x8015a428",
+    "0x8005281c": "0x801557c0",
+    "0x80052820": "0x8015d948",
+    "0x80052824": "0x80156278",
+    "0x8011d738": "0x80064578",
+    "0x80122770": "0x8009426c",
+    "0x80122774": "0x800957a8"
+  },
+  "spans": [
+    {
+      "start": "0x80064578",
+      "end_exclusive": "0x80064694",
+      "sha256": "d8b7b1aa213f0ebb9fb475c0848ffda4b8f4635b829ed0f72393f07ab9f715d4"
+    },
+    {
+      "start": "0x80094e0c",
+      "end_exclusive": "0x80094e24",
+      "sha256": "57b23b4ed8ac0248ef4f33c141f3c967a827556c24b58e2ea2a72d7fdc8a5a54"
+    },
+    {
+      "start": "0x80095a34",
+      "end_exclusive": "0x80095a68",
+      "sha256": "e3ac8e35c4aa172aa4496c40bc4ed676252d2443aec1c9f2624b27519004f7e0"
+    },
+    {
+      "start": "0x8006cae0",
+      "end_exclusive": "0x8006cba0",
+      "sha256": "a9fd94ced503b46a823bb1f89874f4d2abdb862318880756f8ed1ef5d828591e"
+    }
+  ],
+  "raw_table_capacity": {
+    "initial_base": "0x8019ac28",
+    "next_state_base": "0x8019b9c0",
+    "extent_hex": "0xd98",
+    "row_stride_hex": "0x1e",
+    "row_count": 116,
+    "limit": "Static contiguous capacity corroborated by save copy; live pointer and chosen index must be read at runtime. Byte index allows 256 numerical candidates, not proof of 256 valid rows."
+  },
+  "save_length_correction": "Both aligned (CB50) and unaligned (CAF8) D90-byte loops reach the common eight-byte tail at 8006CB80..9C; total copy length is D98. CAF8 is the unaligned path, not the aligned path.",
+  "normal_enqueue": {
+    "entry": "0x80064578",
+    "result_selection": "80151450 bit1: set -> 8013C108, clear -> 8013C110",
+    "state_current": "0x8015742e",
+    "state_limit": "0x80157431",
+    "operation": "If current != 255 and N=(limit-current)&255 != 0, Q=floor(result+4 / N); result+4 -= Q; accumulator += Q; current++; set current=255 when it reaches limit.",
+    "result_writers": [
+      "0x800645fc",
+      "0x80064650"
+    ],
+    "accumulator_writer": "0x80064668",
+    "accumulator_after": "0x8006466c",
+    "classification": "Strong static regular enqueue candidate; routine has no absorption-bit test. Only observed non-absorption flags establish a normal battle handoff.",
+    "limit": "Reachability and exactly-once per battle are not yet established."
+  },
+  "full_game_execution": false,
+  "save_copy_paths": {
+    "source_pointer_slot": "0x8013bd34",
+    "output_offset": "0x1008",
+    "loop_length": "0xd90",
+    "tail_length": "0x8",
+    "total_length": "0xd98",
+    "loop_iterations": 217,
+    "loop_stride": "0x10",
+    "alignment_dispatch": {
+      "pc": "0x8006caf0",
+      "condition": "(source & 3) == 0",
+      "aligned_target": "0x8006cb50",
+      "unaligned_fallthrough": "0x8006caf8"
+    },
+    "unaligned_path": {
+      "loop": "0x8006cafc..0x8006cb44",
+      "exit_jump": "0x8006cb48",
+      "delay_slot": "0x8006cb4c",
+      "next_pc": "0x8006cb80"
+    },
+    "aligned_path": {
+      "loop": "0x8006cb54..0x8006cb7c",
+      "exit_branch": "0x8006cb78",
+      "delay_slot": "0x8006cb7c",
+      "next_pc": "0x8006cb80"
+    },
+    "common_tail": "0x8006cb80..0x8006cb9c",
+    "both_paths_use_common_tail": true,
+    "path_instruction_gate_count": 37,
+    "limit": "Static original control flow for this one copy only; not a runtime card/save test."
+  }
+}

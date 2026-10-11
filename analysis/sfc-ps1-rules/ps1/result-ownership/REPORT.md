@@ -1,5 +1,7 @@
 # 戦闘結果・実HP確定・表示消費の局所所有契約
 
+追記: 後続の[通常戦闘1回](../battle-handoff/REPORT.md)で自然なenqueueと実HP確定まで観測した。この文書自身の局所/静的検査と、その追加結果の範囲は分ける。
+
 2026-10-11。SLPS-02530の提供EXEから限定した原byte sliceを私有の自作fixtureへコピーし、既存PCSX-Redux interpreter / OpenBIOSで実行した。ゲーム原本、save、discを変更・実行していない。
 
 ## 結論

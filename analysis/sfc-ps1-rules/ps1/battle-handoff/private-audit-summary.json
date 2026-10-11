@@ -1,0 +1,288 @@
+{
+  "status": "PASS",
+  "scope": "Read-only verification of existing 31-slice capture; no game execution",
+  "audited_files": 311,
+  "audited_files_unchanged": true,
+  "run_reported_original_inputs_unchanged": true,
+  "actual_snapshot_links": 30,
+  "actual_full_2mib_ram_links": 30,
+  "state_samples_reconstructed": 2238,
+  "private_public_projection_matches": true,
+  "code_span_hash_matches": 310,
+  "cpu_write_notifications": 802,
+  "causes": {
+    "Lua Breakpoint": 802
+  },
+  "immediate_after_pairs": 548,
+  "unpaired_notifications": 254,
+  "raw_candidate_classification": {
+    "within_116_row_extent": 27,
+    "outside_116_row_extent": 600
+  },
+  "unpaired_groups": [
+    {
+      "label": "display_queue",
+      "pc": "0x800d7574",
+      "address_or_class": "0x80157433",
+      "count": 1
+    },
+    {
+      "label": "display_queue",
+      "pc": "0x800d7c0c",
+      "address_or_class": "0x80157430",
+      "count": 2
+    },
+    {
+      "label": "raw_hp_candidate",
+      "pc": "0x80076c44",
+      "address_or_class": "outside_116_row_extent",
+      "count": 72
+    },
+    {
+      "label": "raw_hp_candidate",
+      "pc": "0x80076c80",
+      "address_or_class": "outside_116_row_extent",
+      "count": 72
+    },
+    {
+      "label": "raw_hp_candidate",
+      "pc": "0xbfc09114",
+      "address_or_class": "outside_116_row_extent",
+      "count": 106
+    },
+    {
+      "label": "side_flag",
+      "pc": "0x80094be0",
+      "address_or_class": "0x80151450",
+      "count": 1
+    }
+  ],
+  "per_run": [
+    {
+      "run": "battle01-system"
+    },
+    {
+      "run": "battle02-system"
+    },
+    {
+      "run": "battle03-phase-confirm"
+    },
+    {
+      "run": "battle04-enemy-phase"
+    },
+    {
+      "run": "battle05-enemy-dialogue"
+    },
+    {
+      "run": "battle06-enemy-dialogue",
+      "writes": 3,
+      "within_116_row_extent": 3,
+      "after_pairs": 3
+    },
+    {
+      "run": "battle07-enemy-dialogue"
+    },
+    {
+      "run": "battle08-enemy-dialogue"
+    },
+    {
+      "run": "battle09-enemy-dialogue"
+    },
+    {
+      "run": "battle10-enemy-dialogue"
+    },
+    {
+      "run": "battle11-enemy-dialogue"
+    },
+    {
+      "run": "battle12-enemy-move",
+      "writes": 22,
+      "within_116_row_extent": 22,
+      "after_pairs": 22
+    },
+    {
+      "run": "battle13-player-phase"
+    },
+    {
+      "run": "battle14-gundam-select"
+    },
+    {
+      "run": "battle15-cursor"
+    },
+    {
+      "run": "battle16-gundam-select"
+    },
+    {
+      "run": "battle17-gundam-status"
+    },
+    {
+      "run": "battle18-move-range"
+    },
+    {
+      "run": "battle19-move-east"
+    },
+    {
+      "run": "battle20-wait-system"
+    },
+    {
+      "run": "battle21-enemy-phase"
+    },
+    {
+      "run": "battle22-enemy-move"
+    },
+    {
+      "run": "battle23-first-attack-prompt"
+    },
+    {
+      "run": "battle24-start-one-battle",
+      "writes": 67,
+      "after_pairs": 49,
+      "outside_116_row_extent": 16
+    },
+    {
+      "run": "battle25-animation",
+      "writes": 73,
+      "outside_116_row_extent": 71,
+      "after_pairs": 21
+    },
+    {
+      "run": "battle26-animation",
+      "writes": 59,
+      "after_pairs": 57,
+      "outside_116_row_extent": 33
+    },
+    {
+      "run": "battle27-counter-animation",
+      "writes": 66,
+      "outside_116_row_extent": 32,
+      "after_pairs": 53
+    },
+    {
+      "run": "battle28-counter-animation",
+      "writes": 27,
+      "after_pairs": 5,
+      "outside_116_row_extent": 22
+    },
+    {
+      "run": "battle29-counter-hit",
+      "writes": 102,
+      "after_pairs": 100,
+      "outside_116_row_extent": 53
+    },
+    {
+      "run": "battle30-battle-return",
+      "writes": 380,
+      "after_pairs": 235,
+      "outside_116_row_extent": 373
+    },
+    {
+      "run": "battle31-map-return",
+      "writes": 3,
+      "after_pairs": 3,
+      "within_116_row_extent": 2
+    }
+  ],
+  "public_verification": {
+    "status": "PASS",
+    "scope": "One observed ordinary action/counteraction, battle24 through battle31",
+    "slices": 31,
+    "declared_snapshot_and_ram_links": 30,
+    "selected_cpu_writes": 144,
+    "selected_after_pairs": 144,
+    "normal_enqueues": 2,
+    "display_queue_steps": 42,
+    "display_hp_steps": 42,
+    "raw_hp_changing_commits": 2,
+    "absorption_entry_calls": 2,
+    "absorption_selected_field_writes": 0,
+    "results": [
+      {
+        "result": 0,
+        "damage": 336,
+        "flags": 3,
+        "target_row": 9,
+        "raw_hp_address": "0x8019ad4c",
+        "descriptor": "0x8015d948",
+        "initial_hp": 900,
+        "final_hp": 564,
+        "display_steps": 21,
+        "normal_enqueue": {
+          "run": "battle26-animation",
+          "seq": 204,
+          "frame": 284,
+          "pc": "0x80064668"
+        },
+        "display_first": {
+          "run": "battle26-animation",
+          "seq": 216,
+          "frame": 284,
+          "pc": "0x800d0ce0"
+        },
+        "display_last": {
+          "run": "battle27-counter-animation",
+          "seq": 133,
+          "frame": 24,
+          "pc": "0x800d0ce0"
+        },
+        "raw_commit": {
+          "run": "battle31-map-return",
+          "seq": 9,
+          "frame": 185,
+          "pc": "0x80095a64"
+        },
+        "hp_changing_commits_in_battle": 1,
+        "preceding_same_value_stores": 1
+      },
+      {
+        "result": 1,
+        "damage": 326,
+        "flags": 2,
+        "target_row": 22,
+        "raw_hp_address": "0x8019aed2",
+        "descriptor": "0x8015a428",
+        "initial_hp": 800,
+        "final_hp": 474,
+        "display_steps": 21,
+        "normal_enqueue": {
+          "run": "battle29-counter-hit",
+          "seq": 113,
+          "frame": 116,
+          "pc": "0x80064668"
+        },
+        "display_first": {
+          "run": "battle29-counter-hit",
+          "seq": 125,
+          "frame": 116,
+          "pc": "0x800d0ce0"
+        },
+        "display_last": {
+          "run": "battle29-counter-hit",
+          "seq": 330,
+          "frame": 156,
+          "pc": "0x800d0ce0"
+        },
+        "raw_commit": {
+          "run": "battle31-map-return",
+          "seq": 14,
+          "frame": 185,
+          "pc": "0x80095a64"
+        },
+        "hp_changing_commits_in_battle": 1,
+        "preceding_same_value_stores": 1
+      }
+    ],
+    "limits": [
+      "Published hash chains are declarations; private-byte verification is a separate audit.",
+      "No global exactly-once claim; no exhaustive proof of all emulator CPU/DMA/host write paths.",
+      "No unpaired control-byte or beyond-allocation writes were included in this selected evidence.",
+      "Map UI identity is not established by this numeric-only validator."
+    ]
+  },
+  "limitations": [
+    "Original media/BIOS/user-save unchanged is reported by run.json; this audit independently checks its own inspected input hashes and fresh card outputs.",
+    "No observed DMA notification, not proof every DMA/host mutation path is instrumented.",
+    "After evidence covers 548 of 802 notifications; 254 lack immediate after and are explicitly classified.",
+    "The 116-row boundary comes from exact-build static extent evidence, not the 256-candidate watch.",
+    "No global exactly-once guarantee and no proof against transient mutations on uninstrumented paths."
+  ]
+}

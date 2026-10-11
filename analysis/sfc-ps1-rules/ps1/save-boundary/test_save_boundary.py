@@ -10,6 +10,10 @@ class SaveTests(unittest.TestCase):
         self.assertEqual(d['length'],0x10c)
         self.assertEqual(int(d['selector12_file_offset'],16)-d['output_offset'],0x12)
         self.assertEqual(int(d['flag68_file_offset'],16)-d['output_offset'],0xa8)
+    def test_saved_copy_tail(self):
+        d=json.loads((R/'evidence.json').read_text())['additional_copies'][1]
+        self.assertEqual((d['loop_length'],d['tail_length'],d['length']),(0xd90,8,0xd98))
+        self.assertEqual(d['length'],116*0x1e)
     def test_saved_audit_pointers(self):
         d=json.loads((R/'evidence.json').read_text());self.assertEqual(len(d['lui_address_audit']),6)
         self.assertEqual({x['effective_address'] for x in d['lui_address_audit']},{'0x8013bd3c','0x8013bd28','0x8013bd34'})

@@ -37,6 +37,8 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 追加の[第1場面比較](integration/FIRST_SCENARIO_REPORT.md)では、map/地形、人物・機体登録、配置、event継続の4つの変換単位を分離した。3人の宣言座標は一律平行移動で一致しない。PS1 C7候補の到達、通常root→entry4、地形対応は未証明のまま残し、全scene解析には広げていない。
 
+[通常戦闘handoff](ps1/battle-handoff/REPORT.md)を1回観測した。攻撃336・反撃326で、result+2/+4→+4から表示残量→表示HP更新→map復帰時+2から実HPへ各1回確定、という順だった。表示descriptorとraw stateは別の所有。全戦闘のexactly-onceや方式B全体の合格ではない。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。
@@ -114,7 +116,7 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | PS1原UI consumer・数字formatter→Redux/OpenBIOS | 12/12一致 | 元6命令を移設し原formatterを実行。全画面描画・到達可能levelではない |
 | PS1数字出力の自作model | 256入力一致 | byte域のmodel検査であり、256件のCPU試験ではない |
 | PS1結果保存・HP反映・表示消費slice→Redux/OpenBIOS | 7/7入力一致 | 当否決定後D=30/0を人工入力。通常enqueue・切出し外副作用は未実行 |
-| 再現用Python unit tests | 152/152成功 | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
+| 再現用Python unit tests | 最新件数はVALIDATION.json | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。
 
@@ -124,7 +126,7 @@ Ghidra PSXのload delayとGhidraSNESのCPYに既知の意味差があるため�
 
 1. 実装方式と実行対象の制約を区別する。PS1単品版は第一調査候補であり、既存engine採用済みではない。PS1以外の実行環境を必須とする案は除外する。
 2. 既存PS1利用案では、規則と表示/演出の結び付き、状態の寿命、コードやdataの配置余地、保存/再開との接続が大きな未確認部分。別engine案ではasset/animation/eventの再利用形式と再実装量が未確認。
-3. 代表scenarioのmap・配置・ID参照・event形式を比較できていない。flag68の局所経路だけでは、SFC scenarioを保てるかや総工数を判断できない。7段制維持に解禁話数の完全同定は不要なので、この枝はここで止める。
+3. 代表scenarioのmap・配置・ID参照・event形式は1場面の変換単位まで比較した。全scene互換性や総工数の証明ではない。flag68解禁話数や全opcodeへ広げず、残るgateを方式判断に結び付けて扱う。
 4. 成長のlevel基準は比較した。経験値・資金の更新と全保存経路、武器AIや未比較の精神/特殊能力は、方式選択への影響を見て調べる順を決める。
 5. [方式候補・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)に比較段階の完了条件をまとめた。現在は未達で、ゲーム本体の実装へ自動的に進むものではない。
 

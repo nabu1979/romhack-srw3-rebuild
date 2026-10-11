@@ -1,0 +1,3550 @@
+{
+  "schema": 1,
+  "source_commit": "ba771dc098e5ee60c559ec47cbc9b45c66f49dcb",
+  "scope": "One natural battle with action and counteraction; preceding controller navigation is retained",
+  "runs": [
+    {
+      "label": "battle01-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "2dc1f2acf2763b9910cce5a15c325a097753c4aaa2d631654ff864fe75dd36d9",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "ade14135272603369c2d9055600d8ca6c15a67885ccb2e18881a34da5e029bc6",
+      "private_events_bytes": 2592,
+      "event_count": 11,
+      "initial_ram_sha256": "24549f0f80d1e5c6a3f1dc2d76a79baa9e39d1b227573c4689824fb8fac8cba2",
+      "final_ram_sha256": "5d097b800a53b43a53f499d15f74956fa8090c67b1b12eff703512f80a270031",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "3e0f3161ce9faa41a618e72f978eb0a3f970219ad4bf803195eb921bf69961d3",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "be7c37c4cd2a4b8f1a46859ef89297bcdf91f55eb079e9878abe4cb16a3d2df3",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle01-system.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "d08132141806957e4478bd34e534593cc6b7b7d776fc9b3abe5becb3830a9043"
+    },
+    {
+      "label": "battle02-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 110,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "3e0f3161ce9faa41a618e72f978eb0a3f970219ad4bf803195eb921bf69961d3",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "377120d598559d8ef6424cb22961743b10eea80031885ca79bcc9b47b5b6ea54",
+      "private_events_bytes": 2593,
+      "event_count": 11,
+      "initial_ram_sha256": "5d097b800a53b43a53f499d15f74956fa8090c67b1b12eff703512f80a270031",
+      "final_ram_sha256": "90e84acbf4ffaa4b02f39068548e49a9c8c2e86a935eefdb7acb5f3c4cf20838",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "88288382455dd856e42cc903035ef388458bbdf125f8710001cf21a0ee068427",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "b0d4a007be1c0c1ee0a386618c59f51ccd17409f6c2c5617e94ea9a30ddc2a8d",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle02-system.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "4443557ec8de7efd29e2f9030c470738cd2276e7a92c1ef4dbdcdf72f3149ef5"
+    },
+    {
+      "label": "battle03-phase-confirm",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "88288382455dd856e42cc903035ef388458bbdf125f8710001cf21a0ee068427",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "b23fcbde506e0b70eb54518208e7f9499dab3550e594eb4cd55c2e26a8d4cb11",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "90e84acbf4ffaa4b02f39068548e49a9c8c2e86a935eefdb7acb5f3c4cf20838",
+      "final_ram_sha256": "7c8b8da00a64ff5e975017268f79d49fd33dab1397c280b624dbc1c894659e14",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "62988a4ef5821419bf84285292de0a52ef8de6e2f0803c3812b61ae7d4aa7539",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "86fe165a8439de15c20f5daaf043c7b8db14d18016a957b1177bd91cae69beaa",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle03-phase-confirm.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "a0591120e07e6f1cffb6200d939e3c7a96f26c1c4f7666434c888052cacd10f5"
+    },
+    {
+      "label": "battle04-enemy-phase",
+      "frames": 900,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "62988a4ef5821419bf84285292de0a52ef8de6e2f0803c3812b61ae7d4aa7539",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "d1a32edcdc3d80e633773bd7bf05b6becc996ed4ff95f9a90595fe0f7fe7f3e8",
+      "private_events_bytes": 3064,
+      "event_count": 9,
+      "initial_ram_sha256": "7c8b8da00a64ff5e975017268f79d49fd33dab1397c280b624dbc1c894659e14",
+      "final_ram_sha256": "85cc290a741d35f7e26468ff956b712df2fcff5aa8a508e4366881e2e5da1bac",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "d2b52a783a414c0485ab2194b7701cc1ff8494b52f09184a08cd59242f3d8872",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "333fdda6e6e854591813867585ffb6a2258461b477f8b272850611e80c72b400",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle04-enemy-phase.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "28753d02f57db03796e3fb1f97bafcf5c6e155cea91185ab4e874d35b5fc22c1"
+    },
+    {
+      "label": "battle05-enemy-dialogue",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "d2b52a783a414c0485ab2194b7701cc1ff8494b52f09184a08cd59242f3d8872",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "fc0ed144f4c535d05c497754e0f2822f38d828748af992d68c5512c0cc800120",
+      "private_events_bytes": 2579,
+      "event_count": 8,
+      "initial_ram_sha256": "85cc290a741d35f7e26468ff956b712df2fcff5aa8a508e4366881e2e5da1bac",
+      "final_ram_sha256": "184905aa700f22e6a7288648be84d3dba222cbc51acef60c5ba9812752d9c1b3",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "ef29684c714114016ac19c941ef6b2c59945fb7ecb3bfeb1e5c6bee50b18f307",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "fd7f9332d61a07f53dd8ed84de8dfdcf5f50922acd9e31f86ae910ef9c94ce9b",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle05-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "d0ca2f9801101d9443cb3a20930e807705ed3c07367e3ddcec5cef71bdda3014"
+    },
+    {
+      "label": "battle06-enemy-dialogue",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "ef29684c714114016ac19c941ef6b2c59945fb7ecb3bfeb1e5c6bee50b18f307",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "72ebcf3f2f7032bac6c8446d7b1a11cb1521c9fc798189b204fa8148c636ef69",
+      "private_events_bytes": 7687,
+      "event_count": 14,
+      "initial_ram_sha256": "184905aa700f22e6a7288648be84d3dba222cbc51acef60c5ba9812752d9c1b3",
+      "final_ram_sha256": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "5caaf6f46cb9758bac28862d45c83ea8526bdb42f588617229a725926caeb497",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "559269dd98087461db07608d4b3dbbfced0a650a49a1d03366012c0d38a6ef7f",
+      "point_counts": {},
+      "write_notifications": 3,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle06-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "4c041bf467a4ce5338e14196be143c69659fe35161db4fae0df24dd2f5a7c899"
+    },
+    {
+      "label": "battle07-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "5caaf6f46cb9758bac28862d45c83ea8526bdb42f588617229a725926caeb497",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "2e24b8d0e0132a9ebaa802b53089a1a8843a8b72d22335ed8e75c9adc1892592",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318",
+      "final_ram_sha256": "84a1118a7c476622df249b1488b77b93f14025aabc7f1e8fc6d8b5ce79f93c37",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "9453237f91e0c41ba9f2ac109591cf8da7be5f5636895c2bc2dbb2b5d6cbc334",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "ffed5f67629e2407bbe402542e71ea28fe23ed8c6205a17cf57b4add3d6bc0f8",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle07-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "7d695d1fb55cd554590a0ce829bdfd04e727c9fbdaf28bc4b27c1b1afc1bc942"
+    },
+    {
+      "label": "battle08-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "9453237f91e0c41ba9f2ac109591cf8da7be5f5636895c2bc2dbb2b5d6cbc334",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "eb91dfef80dfa684b102a4bfd8971449a76c8665423dc2ec5eecb841fad7dd0b",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "84a1118a7c476622df249b1488b77b93f14025aabc7f1e8fc6d8b5ce79f93c37",
+      "final_ram_sha256": "1e9c9a737ff95afad1783203373e3420b9756fb4bf004473a429e501fd56a7dd",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "f3969f0bc240136bb573df4a2bf094c3faee24994e03a5db88d200b5da85dc6e",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "4b9e66886e236d4f3d23131183cdd283d00c4c4d77d463e641cea8b0f041deda",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle08-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "7485a7e3a988d0a4f56f60f589028bfb803b96167b90d0fae51b8cb24d56cc7b"
+    },
+    {
+      "label": "battle09-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "f3969f0bc240136bb573df4a2bf094c3faee24994e03a5db88d200b5da85dc6e",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "2009f90313026ce78b1f6476385097f19788455601df42bf964d303e7f5c223c",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "1e9c9a737ff95afad1783203373e3420b9756fb4bf004473a429e501fd56a7dd",
+      "final_ram_sha256": "486131e1bffa56916d0fc32f983cacdc9406c0d5ae3fa12a42be4fc695c4417c",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "188696601f70c0d14ebbb96ff085947f4abafaac0131be17cdc753381b501211",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "62d73d05f08263ab0bc8f50457e31e00adaf93819476583f6d36bbc3fd062399",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle09-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "e9ae5017c5745387cf68a3b75eeeedefae2a2b283484c3f670e8dbf61139e2ea"
+    },
+    {
+      "label": "battle10-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "188696601f70c0d14ebbb96ff085947f4abafaac0131be17cdc753381b501211",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "7d6f4a48ac826e3be9f0f7ab222d8ba1a8084982abf062f5c80b2a572206313a",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "486131e1bffa56916d0fc32f983cacdc9406c0d5ae3fa12a42be4fc695c4417c",
+      "final_ram_sha256": "a9e216477d88a66d81f757206c25355f7440785f1dbf2d8fc98076f6806ba834",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "838a5cb454985cb368cde6b0bb9e9c7dbebfcde0e8fe25b1f9fdbf7314fe0c0f",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "00375b1075cb47acb2bcfdfbdeeee5033dc78d6451de31852ed2e466ae084a15",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle10-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "ba059cb53a1643606b0b65ae4dcc42a76db2887ddbefcae3c9a31175ff368ea9"
+    },
+    {
+      "label": "battle11-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "838a5cb454985cb368cde6b0bb9e9c7dbebfcde0e8fe25b1f9fdbf7314fe0c0f",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "7a4c1aaeefa69c1a380925c899e28b2fb6d08662dc3fc3f5b7e92b2d24cb799e",
+      "private_events_bytes": 2094,
+      "event_count": 7,
+      "initial_ram_sha256": "a9e216477d88a66d81f757206c25355f7440785f1dbf2d8fc98076f6806ba834",
+      "final_ram_sha256": "e08c20bb43983d82a7f814f889f1c9d85f63558e077c03562c21b3d8c0e50056",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "7b81a420c3adfcf788283d9d71364ce10db327d4e294e7e1b311fb85ac821311",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "7b1a557bb4c169e5c01615e32f77aa1881c7b1481a4f5582d40f2efa99c8e81e",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle11-enemy-dialogue.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "7a573bc8b9000003003e7f728d0f9f678ceac4edaf994b6da2659d78e59b8ab7"
+    },
+    {
+      "label": "battle12-enemy-move",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "7b81a420c3adfcf788283d9d71364ce10db327d4e294e7e1b311fb85ac821311",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "11b58f06cb7aa8c5497fb09035e8466730f34cb859a985fd48b8001ddfae136b",
+      "private_events_bytes": 39451,
+      "event_count": 49,
+      "initial_ram_sha256": "e08c20bb43983d82a7f814f889f1c9d85f63558e077c03562c21b3d8c0e50056",
+      "final_ram_sha256": "8eb7dc7677348ce28388427a140becd6e6fb20d14c0969fa3c0568b1060926df",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "26857e645d3c905bd9d72944f07086b851f1d5d4a01b8476e33f258e96a509b6",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "0d932ab667939e97c015e7cd282324fdc834b8559606bb83700a15fc7add0268",
+      "point_counts": {},
+      "write_notifications": 22,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle12-enemy-move.json",
+      "selected_event_count": 4,
+      "selected_events_sha256": "cc1d4e0d84ae2cf0330c4b77f8321f6cc6c226681a069f5d36ad8d1200f64dee"
+    },
+    {
+      "label": "battle13-player-phase",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "26857e645d3c905bd9d72944f07086b851f1d5d4a01b8476e33f258e96a509b6",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "f6b8238c80d913f775d5f1cdb36573bf1677737c734d18676414e2da2adeb315",
+      "private_events_bytes": 1845,
+      "event_count": 5,
+      "initial_ram_sha256": "8eb7dc7677348ce28388427a140becd6e6fb20d14c0969fa3c0568b1060926df",
+      "final_ram_sha256": "3b6b7defbd5d1b1b356ed57a2e25a032916e713cd0ee6e0d762d6bfe957c9b5c",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "c1f52d0209e18711e9f6e89be81f58a6c96ecac5a7a45e85236541ba665a53f1",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "38f0405745151ab0638556cbb995c217923aadbe3294c042d2da9623c70a899b",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle13-player-phase.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "7a3babdd03c54757711b985e0b09b845d755a850cac84e905edc396d71594e8b"
+    },
+    {
+      "label": "battle14-gundam-select",
+      "frames": 450,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 230,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 240,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 270,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 280,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 310,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 320,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 350,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 360,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "c1f52d0209e18711e9f6e89be81f58a6c96ecac5a7a45e85236541ba665a53f1",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "c94da3e1af878b60438d6a791e9517499084d85bdcd59c16ae2e34fe783f886e",
+      "private_events_bytes": 4074,
+      "event_count": 23,
+      "initial_ram_sha256": "3b6b7defbd5d1b1b356ed57a2e25a032916e713cd0ee6e0d762d6bfe957c9b5c",
+      "final_ram_sha256": "2a1d7b21e9c70d1a229c5af643dda53b973784505fe22d8ae64bac04786ea1ac",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "eac9c2c0b093ef26e74d925b5d29773f20d42ed959741db398e4043b3d0c43df",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "94e1f318ad1d7c9d293b8dbedbd589f8a1ade92f00e8d01e677755954f6522a6",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle14-gundam-select.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "9ca605bf73c42762f7fb1861943a4effeefe8ff6a19128a5220c74e5b48571cb"
+    },
+    {
+      "label": "battle15-cursor",
+      "frames": 150,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CROSS",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "eac9c2c0b093ef26e74d925b5d29773f20d42ed959741db398e4043b3d0c43df",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "ae4787a35efcb34afa6e822774a38005778dc62e0958c60a448df3273ce17bfd",
+      "private_events_bytes": 1607,
+      "event_count": 6,
+      "initial_ram_sha256": "2a1d7b21e9c70d1a229c5af643dda53b973784505fe22d8ae64bac04786ea1ac",
+      "final_ram_sha256": "575a1da0c059e6941ca67b51b2e6e9457712664119d62dd895c4080cf0bf3725",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "5d5757f342d675501ba65f0e3c735adcab7f137de5fc16f60f527a02e47d0b45",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "58261a7bdb19821508a7d5490923bee85098ca6b3ef5e6e353e5e4ff9393ec0b",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle15-cursor.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "bf228a7890ebe94f5be482919e0de0b4a286289d14c6372ead3c807cc4335c86"
+    },
+    {
+      "label": "battle16-gundam-select",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 50,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 52,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 72,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 112,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 152,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 170,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 172,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 192,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "5d5757f342d675501ba65f0e3c735adcab7f137de5fc16f60f527a02e47d0b45",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "297d414d73e90461cc7b40ed5449a69c8108b103d81dc9d0dd502149b355846f",
+      "private_events_bytes": 4078,
+      "event_count": 23,
+      "initial_ram_sha256": "575a1da0c059e6941ca67b51b2e6e9457712664119d62dd895c4080cf0bf3725",
+      "final_ram_sha256": "5110a71e975152e65f692f3649713e9804217b2ca00a6b8fc2d2e6d5eaf89735",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "1c1041fa28c606c1c32dea21c1c8eb09e7409a9e141549ac02dc380b1aff6b02",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "d9cab8126e5b3c7656d7d9d021f54237e6efd4b0c1733ea37abb57dd454cf8ac",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle16-gundam-select.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "502dfca8fedebeedf4d5be56e009524b34b74986755ae106e76b9a0d36766420"
+    },
+    {
+      "label": "battle17-gundam-status",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 60,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 62,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "1c1041fa28c606c1c32dea21c1c8eb09e7409a9e141549ac02dc380b1aff6b02",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "e1a9814c7ccba805048c8e867dc9db643793c3e9ef88863269cd431a0b2f1fab",
+      "private_events_bytes": 2586,
+      "event_count": 11,
+      "initial_ram_sha256": "5110a71e975152e65f692f3649713e9804217b2ca00a6b8fc2d2e6d5eaf89735",
+      "final_ram_sha256": "555cbbbbef452117aaa7dda211eb7044b83a7d7d1ecca5f3cb72154272a4249b",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "aed1682a5224c7c38a59690e875d76b3667a6b3cd95d7089d4b0d567c74597b2",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "cdb17f85244b41865b36e598e3d082e02073903376a2e3f894d8d864cef81628",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle17-gundam-status.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "3637514f0cab4e7636f44ba2535fbe67cbf3c3b11673e42eef71cea61ffc8a1c"
+    },
+    {
+      "label": "battle18-move-range",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 72,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 112,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 152,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "aed1682a5224c7c38a59690e875d76b3667a6b3cd95d7089d4b0d567c74597b2",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "2db45e5d3179bdaa36ae4177f74af868a41c541d28c95363d95c20512468c369",
+      "private_events_bytes": 2845,
+      "event_count": 13,
+      "initial_ram_sha256": "555cbbbbef452117aaa7dda211eb7044b83a7d7d1ecca5f3cb72154272a4249b",
+      "final_ram_sha256": "80121bc2dfb79e1da1ec604c7155f04df8bb207e9424687e0460cdad26726007",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "edf6f61fd09f8a1954766e64d58abd2092f597b8f81e29598d82a53ca953e6e2",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "a44b2fffd23b75b10a91fecc12a83ce708309887c635d4271db33b49bcba4d5f",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle18-move-range.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "1447adc4b85a4302203eddee2e7a569dde5927c06bdf78d93f0e1784cd4254fb"
+    },
+    {
+      "label": "battle19-move-east",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 55,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 57,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 82,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 105,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 107,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 155,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 157,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 180,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 182,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "edf6f61fd09f8a1954766e64d58abd2092f597b8f81e29598d82a53ca953e6e2",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "332d1acdd095224d6c09ec7a1b135c5fe49b3ea8dd12b0e29f1b3e360b6a23b1",
+      "private_events_bytes": 4080,
+      "event_count": 20,
+      "initial_ram_sha256": "80121bc2dfb79e1da1ec604c7155f04df8bb207e9424687e0460cdad26726007",
+      "final_ram_sha256": "73dd2fd4808951de484735debad9b2cb68da5d855cfa28f8ab0337f72d740d5b",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "e4a2c40701ab222e26945f874a116d47a94c3d00f5dc5b63981f90fcc0943c03",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "90f6174f4ab11d0b043c536345f52275a54c5375d627679ee57fc0df85904c67",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle19-move-east.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "5eb51ab0ec5e6da2d66418716157797f7cfac4685049a752dcf89b9c293998f6"
+    },
+    {
+      "label": "battle20-wait-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 82,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "e4a2c40701ab222e26945f874a116d47a94c3d00f5dc5b63981f90fcc0943c03",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "20ae7f675493b4774e8392faa9e498855048b0c9f166e5153a73f92c8bbeabec",
+      "private_events_bytes": 2594,
+      "event_count": 11,
+      "initial_ram_sha256": "73dd2fd4808951de484735debad9b2cb68da5d855cfa28f8ab0337f72d740d5b",
+      "final_ram_sha256": "5c5f5692420ddecc0128a4d29f006a2e7ea91af01f22819f2f06a6fc1f57a15b",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "68a877a3bd979e33adff9c275b124f7c46482f48f261705456cc64b3a8b4064a",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "56c61e0bfa17743f88c467f7409cbacf64888a31f1af67d546933f112482c7da",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle20-wait-system.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "1dc2c9f919463e87741e69969df34ba87b0be248bc18ac5c1c403f5709f125a4"
+    },
+    {
+      "label": "battle21-enemy-phase",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "68a877a3bd979e33adff9c275b124f7c46482f48f261705456cc64b3a8b4064a",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "cd0393890151bf2b2b0521f6d1b25de598f1dfe9c0dadd6339ecbbbb25307563",
+      "private_events_bytes": 2343,
+      "event_count": 9,
+      "initial_ram_sha256": "5c5f5692420ddecc0128a4d29f006a2e7ea91af01f22819f2f06a6fc1f57a15b",
+      "final_ram_sha256": "3cb8eda4c5492c7b03fa3a2601bd3b001f18f61d265e02d6dc69ccf549f201f7",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "f62768e5deb6fbda0018bfcb1035d17a58bdf1844c39a17f620dae3aec277f2a",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "f0f4ec0a52cfd6bdd69e83a649202dcecf85391a74e107fd69c38e3772e53f1d",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle21-enemy-phase.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "7438e251403e6bd7db96c473d07ce2e97d9903504b54382b16754cc09c298ef0"
+    },
+    {
+      "label": "battle22-enemy-move",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "f62768e5deb6fbda0018bfcb1035d17a58bdf1844c39a17f620dae3aec277f2a",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "5e443836c49ab13fe1a87dc1410a52c55f3c437ff4f563070fca06d5d4b9bd1e",
+      "private_events_bytes": 1845,
+      "event_count": 5,
+      "initial_ram_sha256": "3cb8eda4c5492c7b03fa3a2601bd3b001f18f61d265e02d6dc69ccf549f201f7",
+      "final_ram_sha256": "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "b97ed54a7a6238f32d87525c7d8b5c34ed5417546c2a66d421527624bf145976",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "54b426bfca250e6660232ba48dbd1341ed552debc00ad5293eac2b79a1c1d7f7",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle22-enemy-move.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "60ca51c93199c68bf506b820af0dd50b054880a177a32555f88e8928c6d3e4e0"
+    },
+    {
+      "label": "battle23-first-attack-prompt",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "b97ed54a7a6238f32d87525c7d8b5c34ed5417546c2a66d421527624bf145976",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "d3d3db613b1bfbc05ffa8d4dc1cba43afd160b3ed91dfbd74e6e68ebbf834c48",
+      "private_events_bytes": 1845,
+      "event_count": 5,
+      "initial_ram_sha256": "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+      "final_ram_sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8",
+      "point_counts": {},
+      "write_notifications": 0,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle23-first-attack-prompt.json",
+      "selected_event_count": 0,
+      "selected_events_sha256": "c3c04d84d730cf3792c79af6c9bbb82f7812aab027fb485c3eaf623aeff79cb4"
+    },
+    {
+      "label": "battle24-start-one-battle",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "0aaf942b28e99b2cf68021893b95d73b32769edd59a6404522f558fe98a98d96",
+      "private_events_bytes": 112338,
+      "event_count": 129,
+      "initial_ram_sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+      "final_ram_sha256": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "f4d1744d965bedebcd573348a62490e1de6f7d844a449eb978d6528881e33b7d",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "0c5cc90b079d0d9c1ded1376357d23a9782a704a83e01731f50ccd162e246492",
+      "point_counts": {
+        "calculation_store": 2,
+        "descriptor_initial_hp_copy": 2,
+        "descriptor_initial_maxhp_copy": 2
+      },
+      "write_notifications": 67,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 800,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 900,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 336,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 326,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 1,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle24-start-one-battle.json",
+      "selected_event_count": 90,
+      "selected_events_sha256": "ea628b67f12ec7033c20c5abc29aa84c4b21217e1a69803c1872964d0f4f36e0"
+    },
+    {
+      "label": "battle25-animation",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "f4d1744d965bedebcd573348a62490e1de6f7d844a449eb978d6528881e33b7d",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "ad2ef464cf08ea75c04832beadc99b8a840d8ce602b7ff6de60a7a0960445427",
+      "private_events_bytes": 144606,
+      "event_count": 154,
+      "initial_ram_sha256": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+      "final_ram_sha256": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "8b94179383a1eeb597c477c445f254bf8339bdd635b10d6d1d6785c2d8073417",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "877d92638ea00c9259c39d6159aa116bbe78956b7bb32cbeb306f1e962b0cf1d",
+      "point_counts": {
+        "display_step_entry": 55
+      },
+      "write_notifications": 73,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 800,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 900,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 336,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 326,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 1,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle25-animation.json",
+      "selected_event_count": 2,
+      "selected_events_sha256": "302a6c769053a5cd8cd2e41c869aceed81f931a0b8d169e2f7b9300a9be8d883"
+    },
+    {
+      "label": "battle26-animation",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "8b94179383a1eeb597c477c445f254bf8339bdd635b10d6d1d6785c2d8073417",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "a3bc80399dc39977448b5f2ac1dcc2487cb68908b74f814d77320e89f31a67f8",
+      "private_events_bytes": 265383,
+      "event_count": 292,
+      "initial_ram_sha256": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+      "final_ram_sha256": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "a61d007a1170bce24d8420c6d180f63c53a185c6692ea8ef5b2120f4e032c2c0",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "5e1d9af169a19f4cbe9d01675424047f1c21fb93426ae2adb142e9bd9ab8cae4",
+      "point_counts": {
+        "absorption_enqueue": 1,
+        "display_hp_store": 8,
+        "display_queue_consume": 8,
+        "display_step_entry": 150,
+        "enqueue_result0_decrement": 1,
+        "normal_enqueue_entry": 1,
+        "normal_enqueue_return": 1,
+        "normal_queue_add": 1
+      },
+      "write_notifications": 59,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 800,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 599,
+            "max_hp": 900
+          }
+        },
+        "queue": 35,
+        "queue_done": 1,
+        "queue_n": 255,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 326,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 5,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle26-animation.json",
+      "selected_event_count": 44,
+      "selected_events_sha256": "e56714afd76024d5427cc81749b5c7a8db049dabcdcfaad0461afa3f4b780025"
+    },
+    {
+      "label": "battle27-counter-animation",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "a61d007a1170bce24d8420c6d180f63c53a185c6692ea8ef5b2120f4e032c2c0",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "12f48a1277ecf4c6652d1629153e4606d5df800dfde97b6eb925ac781c71639c",
+      "private_events_bytes": 270258,
+      "event_count": 298,
+      "initial_ram_sha256": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+      "final_ram_sha256": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "51b9bee164f8a5649ff42716bd30764a2c6c1e2d815797966dc20f2b57b8d211",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "74308da630aa29f78bd9e4e1287a768aca7a98c9a480a0e5af8a6ae0067b591e",
+      "point_counts": {
+        "display_hp_store": 13,
+        "display_queue_consume": 13,
+        "display_step_entry": 148
+      },
+      "write_notifications": 66,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 800,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 326,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 3,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle27-counter-animation.json",
+      "selected_event_count": 56,
+      "selected_events_sha256": "052e413bda97afb30969ec05348b4b820924786d139a5f036a2830c4e8d3dee2"
+    },
+    {
+      "label": "battle28-counter-animation",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "51b9bee164f8a5649ff42716bd30764a2c6c1e2d815797966dc20f2b57b8d211",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "11efd3ac0f8900d4be9f69261e113501656b1450b7102618d9b4e649ad2c3e5d",
+      "private_events_bytes": 172254,
+      "event_count": 186,
+      "initial_ram_sha256": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+      "final_ram_sha256": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "4658f17b2edc6ae04ea06bbf1d15f10331e9373a2d49ba94a1752d023ff8819c",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "2502995fc04919296f887e6642bbf70f30502ad1dae152ee852eb1e995956223",
+      "point_counts": {
+        "display_step_entry": 149
+      },
+      "write_notifications": 27,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 800,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 326,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 3,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle28-counter-animation.json",
+      "selected_event_count": 2,
+      "selected_events_sha256": "c3eeab25a652eda40cbfe62e721d0e51a3602a5654fa69ed51cec0ef6bbdc04f"
+    },
+    {
+      "label": "battle29-counter-hit",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "4658f17b2edc6ae04ea06bbf1d15f10331e9373a2d49ba94a1752d023ff8819c",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "3492e53daed82bcaacbf4b3cf1bd10f358804b5299ee281c32ed9de509602801",
+      "private_events_bytes": 363285,
+      "event_count": 404,
+      "initial_ram_sha256": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+      "final_ram_sha256": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "1dcfff055ff66fa5c507662f0c5629708fc919fd87c5b5942dabd5d91b7d2e4a",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "8bd645c578234a725264a2fe3089b754b86ebe99d7d86c9c23cd440b37127dac",
+      "point_counts": {
+        "absorption_enqueue": 1,
+        "display_hp_store": 21,
+        "display_queue_consume": 21,
+        "display_step_entry": 150,
+        "enqueue_result1_decrement": 1,
+        "normal_enqueue_entry": 1,
+        "normal_enqueue_return": 1,
+        "normal_queue_add": 1
+      },
+      "write_notifications": 102,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 255,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 7,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle29-counter-hit.json",
+      "selected_event_count": 96,
+      "selected_events_sha256": "de4edf686ce2f35b0c454f61406833f4ead140eee89cfc2200be359dfc6af4c2"
+    },
+    {
+      "label": "battle30-battle-return",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "1dcfff055ff66fa5c507662f0c5629708fc919fd87c5b5942dabd5d91b7d2e4a",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "b92651f2ae377bc425d01920019da250a1210cadf791f10d640de5c3b076b3a1",
+      "private_events_bytes": 610133,
+      "event_count": 653,
+      "initial_ram_sha256": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+      "final_ram_sha256": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "340b84579a845bd4eb53da512f552f70abb1bae6bcc82ae1b2e8bd3e80f94510",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_pixel_sha256": "0c5cc90b079d0d9c1ded1376357d23a9782a704a83e01731f50ccd162e246492",
+      "point_counts": {
+        "display_step_entry": 33
+      },
+      "write_notifications": 380,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle30-battle-return.json",
+      "selected_event_count": 4,
+      "selected_events_sha256": "7e4b02480e3c0c968c76baa104133c36d44b989959349f5f77b0b1f33f8683ef"
+    },
+    {
+      "label": "battle31-map-return",
+      "frames": 300,
+      "actions": [],
+      "returncode": 0,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "340b84579a845bd4eb53da512f552f70abb1bae6bcc82ae1b2e8bd3e80f94510",
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86",
+      "private_events_sha256": "238a25cee251634e1b999c9063c5cbde1642dc851aa1300009c6ec77b61a6085",
+      "private_events_bytes": 13141,
+      "event_count": 17,
+      "initial_ram_sha256": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+      "final_ram_sha256": "2d13bf7eb5ca8db420a9635293e23b85403d9b78a13d32e3742f26420eb6725b",
+      "ram_bytes": 2097152,
+      "final_snapshot_sha256": "772e1ab8b0395a02c1964867f996584f17ee75793bf91d5056c81901e154c196",
+      "initial_target_hp": {
+        "0x8019ad4c": 900,
+        "0x8019aed2": 800
+      },
+      "final_target_hp": {
+        "0x8019ad4c": 564,
+        "0x8019aed2": 474
+      },
+      "final_pixel_sha256": "5a68f3ed0c9550e806f75fe068c1bcaa81f3e763ef4f3bac8b2c273058bec4d2",
+      "point_counts": {
+        "commit_damage_read": 2,
+        "raw_hp_store": 2,
+        "raw_index_read": 2
+      },
+      "write_notifications": 3,
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 474,
+            "max_hp": 800
+          },
+          "8015d948": {
+            "hp": 564,
+            "max_hp": 900
+          }
+        },
+        "queue": 0,
+        "queue_done": 1,
+        "queue_n": 0,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 336,
+          "d4": 0,
+          "flags": 3,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 326,
+          "d4": 0,
+          "flags": 2,
+          "tail": 0
+        },
+        "selector": 1,
+        "side_flag": 0,
+        "state_pointer": 2149169600
+      },
+      "card_outputs_sha256": {
+        "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "selected_events_file": "observations/battle31-map-return.json",
+      "selected_event_count": 10,
+      "selected_events_sha256": "18998b5c1d6a5e6586d36c54992e46ecf84617cc8fe2e99bf5b70e10098e453f"
+    }
+  ],
+  "snapshot_links": [
+    {
+      "from": "battle01-system",
+      "to": "battle02-system",
+      "sha256": "3e0f3161ce9faa41a618e72f978eb0a3f970219ad4bf803195eb921bf69961d3"
+    },
+    {
+      "from": "battle02-system",
+      "to": "battle03-phase-confirm",
+      "sha256": "88288382455dd856e42cc903035ef388458bbdf125f8710001cf21a0ee068427"
+    },
+    {
+      "from": "battle03-phase-confirm",
+      "to": "battle04-enemy-phase",
+      "sha256": "62988a4ef5821419bf84285292de0a52ef8de6e2f0803c3812b61ae7d4aa7539"
+    },
+    {
+      "from": "battle04-enemy-phase",
+      "to": "battle05-enemy-dialogue",
+      "sha256": "d2b52a783a414c0485ab2194b7701cc1ff8494b52f09184a08cd59242f3d8872"
+    },
+    {
+      "from": "battle05-enemy-dialogue",
+      "to": "battle06-enemy-dialogue",
+      "sha256": "ef29684c714114016ac19c941ef6b2c59945fb7ecb3bfeb1e5c6bee50b18f307"
+    },
+    {
+      "from": "battle06-enemy-dialogue",
+      "to": "battle07-enemy-dialogue",
+      "sha256": "5caaf6f46cb9758bac28862d45c83ea8526bdb42f588617229a725926caeb497"
+    },
+    {
+      "from": "battle07-enemy-dialogue",
+      "to": "battle08-enemy-dialogue",
+      "sha256": "9453237f91e0c41ba9f2ac109591cf8da7be5f5636895c2bc2dbb2b5d6cbc334"
+    },
+    {
+      "from": "battle08-enemy-dialogue",
+      "to": "battle09-enemy-dialogue",
+      "sha256": "f3969f0bc240136bb573df4a2bf094c3faee24994e03a5db88d200b5da85dc6e"
+    },
+    {
+      "from": "battle09-enemy-dialogue",
+      "to": "battle10-enemy-dialogue",
+      "sha256": "188696601f70c0d14ebbb96ff085947f4abafaac0131be17cdc753381b501211"
+    },
+    {
+      "from": "battle10-enemy-dialogue",
+      "to": "battle11-enemy-dialogue",
+      "sha256": "838a5cb454985cb368cde6b0bb9e9c7dbebfcde0e8fe25b1f9fdbf7314fe0c0f"
+    },
+    {
+      "from": "battle11-enemy-dialogue",
+      "to": "battle12-enemy-move",
+      "sha256": "7b81a420c3adfcf788283d9d71364ce10db327d4e294e7e1b311fb85ac821311"
+    },
+    {
+      "from": "battle12-enemy-move",
+      "to": "battle13-player-phase",
+      "sha256": "26857e645d3c905bd9d72944f07086b851f1d5d4a01b8476e33f258e96a509b6"
+    },
+    {
+      "from": "battle13-player-phase",
+      "to": "battle14-gundam-select",
+      "sha256": "c1f52d0209e18711e9f6e89be81f58a6c96ecac5a7a45e85236541ba665a53f1"
+    },
+    {
+      "from": "battle14-gundam-select",
+      "to": "battle15-cursor",
+      "sha256": "eac9c2c0b093ef26e74d925b5d29773f20d42ed959741db398e4043b3d0c43df"
+    },
+    {
+      "from": "battle15-cursor",
+      "to": "battle16-gundam-select",
+      "sha256": "5d5757f342d675501ba65f0e3c735adcab7f137de5fc16f60f527a02e47d0b45"
+    },
+    {
+      "from": "battle16-gundam-select",
+      "to": "battle17-gundam-status",
+      "sha256": "1c1041fa28c606c1c32dea21c1c8eb09e7409a9e141549ac02dc380b1aff6b02"
+    },
+    {
+      "from": "battle17-gundam-status",
+      "to": "battle18-move-range",
+      "sha256": "aed1682a5224c7c38a59690e875d76b3667a6b3cd95d7089d4b0d567c74597b2"
+    },
+    {
+      "from": "battle18-move-range",
+      "to": "battle19-move-east",
+      "sha256": "edf6f61fd09f8a1954766e64d58abd2092f597b8f81e29598d82a53ca953e6e2"
+    },
+    {
+      "from": "battle19-move-east",
+      "to": "battle20-wait-system",
+      "sha256": "e4a2c40701ab222e26945f874a116d47a94c3d00f5dc5b63981f90fcc0943c03"
+    },
+    {
+      "from": "battle20-wait-system",
+      "to": "battle21-enemy-phase",
+      "sha256": "68a877a3bd979e33adff9c275b124f7c46482f48f261705456cc64b3a8b4064a"
+    },
+    {
+      "from": "battle21-enemy-phase",
+      "to": "battle22-enemy-move",
+      "sha256": "f62768e5deb6fbda0018bfcb1035d17a58bdf1844c39a17f620dae3aec277f2a"
+    },
+    {
+      "from": "battle22-enemy-move",
+      "to": "battle23-first-attack-prompt",
+      "sha256": "b97ed54a7a6238f32d87525c7d8b5c34ed5417546c2a66d421527624bf145976"
+    },
+    {
+      "from": "battle23-first-attack-prompt",
+      "to": "battle24-start-one-battle",
+      "sha256": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627"
+    },
+    {
+      "from": "battle24-start-one-battle",
+      "to": "battle25-animation",
+      "sha256": "f4d1744d965bedebcd573348a62490e1de6f7d844a449eb978d6528881e33b7d"
+    },
+    {
+      "from": "battle25-animation",
+      "to": "battle26-animation",
+      "sha256": "8b94179383a1eeb597c477c445f254bf8339bdd635b10d6d1d6785c2d8073417"
+    },
+    {
+      "from": "battle26-animation",
+      "to": "battle27-counter-animation",
+      "sha256": "a61d007a1170bce24d8420c6d180f63c53a185c6692ea8ef5b2120f4e032c2c0"
+    },
+    {
+      "from": "battle27-counter-animation",
+      "to": "battle28-counter-animation",
+      "sha256": "51b9bee164f8a5649ff42716bd30764a2c6c1e2d815797966dc20f2b57b8d211"
+    },
+    {
+      "from": "battle28-counter-animation",
+      "to": "battle29-counter-hit",
+      "sha256": "4658f17b2edc6ae04ea06bbf1d15f10331e9373a2d49ba94a1752d023ff8819c"
+    },
+    {
+      "from": "battle29-counter-hit",
+      "to": "battle30-battle-return",
+      "sha256": "1dcfff055ff66fa5c507662f0c5629708fc919fd87c5b5942dabd5d91b7d2e4a"
+    },
+    {
+      "from": "battle30-battle-return",
+      "to": "battle31-map-return",
+      "sha256": "340b84579a845bd4eb53da512f552f70abb1bae6bcc82ae1b2e8bd3e80f94510"
+    }
+  ],
+  "full_ram_links": [
+    {
+      "from": "battle01-system",
+      "to": "battle02-system",
+      "sha256": "5d097b800a53b43a53f499d15f74956fa8090c67b1b12eff703512f80a270031",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle02-system",
+      "to": "battle03-phase-confirm",
+      "sha256": "90e84acbf4ffaa4b02f39068548e49a9c8c2e86a935eefdb7acb5f3c4cf20838",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle03-phase-confirm",
+      "to": "battle04-enemy-phase",
+      "sha256": "7c8b8da00a64ff5e975017268f79d49fd33dab1397c280b624dbc1c894659e14",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle04-enemy-phase",
+      "to": "battle05-enemy-dialogue",
+      "sha256": "85cc290a741d35f7e26468ff956b712df2fcff5aa8a508e4366881e2e5da1bac",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle05-enemy-dialogue",
+      "to": "battle06-enemy-dialogue",
+      "sha256": "184905aa700f22e6a7288648be84d3dba222cbc51acef60c5ba9812752d9c1b3",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle06-enemy-dialogue",
+      "to": "battle07-enemy-dialogue",
+      "sha256": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle07-enemy-dialogue",
+      "to": "battle08-enemy-dialogue",
+      "sha256": "84a1118a7c476622df249b1488b77b93f14025aabc7f1e8fc6d8b5ce79f93c37",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle08-enemy-dialogue",
+      "to": "battle09-enemy-dialogue",
+      "sha256": "1e9c9a737ff95afad1783203373e3420b9756fb4bf004473a429e501fd56a7dd",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle09-enemy-dialogue",
+      "to": "battle10-enemy-dialogue",
+      "sha256": "486131e1bffa56916d0fc32f983cacdc9406c0d5ae3fa12a42be4fc695c4417c",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle10-enemy-dialogue",
+      "to": "battle11-enemy-dialogue",
+      "sha256": "a9e216477d88a66d81f757206c25355f7440785f1dbf2d8fc98076f6806ba834",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle11-enemy-dialogue",
+      "to": "battle12-enemy-move",
+      "sha256": "e08c20bb43983d82a7f814f889f1c9d85f63558e077c03562c21b3d8c0e50056",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle12-enemy-move",
+      "to": "battle13-player-phase",
+      "sha256": "8eb7dc7677348ce28388427a140becd6e6fb20d14c0969fa3c0568b1060926df",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle13-player-phase",
+      "to": "battle14-gundam-select",
+      "sha256": "3b6b7defbd5d1b1b356ed57a2e25a032916e713cd0ee6e0d762d6bfe957c9b5c",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle14-gundam-select",
+      "to": "battle15-cursor",
+      "sha256": "2a1d7b21e9c70d1a229c5af643dda53b973784505fe22d8ae64bac04786ea1ac",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle15-cursor",
+      "to": "battle16-gundam-select",
+      "sha256": "575a1da0c059e6941ca67b51b2e6e9457712664119d62dd895c4080cf0bf3725",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle16-gundam-select",
+      "to": "battle17-gundam-status",
+      "sha256": "5110a71e975152e65f692f3649713e9804217b2ca00a6b8fc2d2e6d5eaf89735",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle17-gundam-status",
+      "to": "battle18-move-range",
+      "sha256": "555cbbbbef452117aaa7dda211eb7044b83a7d7d1ecca5f3cb72154272a4249b",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle18-move-range",
+      "to": "battle19-move-east",
+      "sha256": "80121bc2dfb79e1da1ec604c7155f04df8bb207e9424687e0460cdad26726007",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle19-move-east",
+      "to": "battle20-wait-system",
+      "sha256": "73dd2fd4808951de484735debad9b2cb68da5d855cfa28f8ab0337f72d740d5b",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle20-wait-system",
+      "to": "battle21-enemy-phase",
+      "sha256": "5c5f5692420ddecc0128a4d29f006a2e7ea91af01f22819f2f06a6fc1f57a15b",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle21-enemy-phase",
+      "to": "battle22-enemy-move",
+      "sha256": "3cb8eda4c5492c7b03fa3a2601bd3b001f18f61d265e02d6dc69ccf549f201f7",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle22-enemy-move",
+      "to": "battle23-first-attack-prompt",
+      "sha256": "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle23-first-attack-prompt",
+      "to": "battle24-start-one-battle",
+      "sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle24-start-one-battle",
+      "to": "battle25-animation",
+      "sha256": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle25-animation",
+      "to": "battle26-animation",
+      "sha256": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle26-animation",
+      "to": "battle27-counter-animation",
+      "sha256": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle27-counter-animation",
+      "to": "battle28-counter-animation",
+      "sha256": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle28-counter-animation",
+      "to": "battle29-counter-hit",
+      "sha256": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle29-counter-hit",
+      "to": "battle30-battle-return",
+      "sha256": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+      "bytes": 2097152
+    },
+    {
+      "from": "battle30-battle-return",
+      "to": "battle31-map-return",
+      "sha256": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+      "bytes": 2097152
+    }
+  ],
+  "observed_target_hp_addresses": [
+    "0x8019ad4c",
+    "0x8019aed2"
+  ],
+  "point_counts_are_entries_not_independent_battles": true,
+  "first_battle_run": "battle24-start-one-battle",
+  "last_run": "battle31-map-return",
+  "new_bounded_fixture_cases": 0,
+  "original_or_user_save_changed": false
+}
