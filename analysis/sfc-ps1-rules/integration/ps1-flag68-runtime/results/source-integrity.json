@@ -1,0 +1,7 @@
+{
+  "expected_original_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "original_source_sha256_after": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "post_run_hash_matches_expected": true,
+  "original_payload_unchanged_in_fixture": true,
+  "observation": "build-time source hash gate and byte equality; independent post-run original readback"
+}

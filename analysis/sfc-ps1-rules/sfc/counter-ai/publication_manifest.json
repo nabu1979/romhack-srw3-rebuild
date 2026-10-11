@@ -1,0 +1,43 @@
+{
+  "publication_allowlist": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 7763,
+      "sha256": "fa7aca344d1e78d758c3b8440b5f025a7be23e2fa0b639933e760615c491336a"
+    },
+    {
+      "path": "counter_rules.py",
+      "bytes": 1274,
+      "sha256": "e4961a6dd2ed6e1409d9e8f99cbe71279ea8673abe0d1e0b8c95d478e3881722"
+    },
+    {
+      "path": "build_and_run.py",
+      "bytes": 6370,
+      "sha256": "bf899540d7c0ea8134553dcb91489e016228fdbbac0ae44b3f09c66a802c4339"
+    },
+    {
+      "path": "test_counter_rules.py",
+      "bytes": 1614,
+      "sha256": "543011ddcd4cb22b753b48cc74b16c0201e216ca78ddefb66296d177f7dd7599"
+    },
+    {
+      "path": "bsnes_results.json",
+      "bytes": 22387,
+      "sha256": "4683a03d8d1191c7bbf867422ab7eca777709a5227ccda73a246ed3eec4916c5"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 2585,
+      "sha256": "7fec13df3037442b432d894521e96745054628202ae5635b945e46e9f383ac11"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 641,
+      "sha256": "7953aa9a0181cf0ec2eba0bd204b66f11a012ffec1e31598d4a4c6b08c392aa3"
+    }
+  ],
+  "exclude": [
+    "private-bsnes/",
+    "__pycache__/"
+  ]
+}

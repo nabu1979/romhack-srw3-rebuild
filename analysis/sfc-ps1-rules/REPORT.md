@@ -17,6 +17,10 @@
 
 PS1ディスクの製品番号・トラック・検証履歴は[工具検証](../../validation/ps1-tools/real-inputs/README.md)を参照。hashと内部整合性の一致は、外部の既知良品dumpとの真正性照合を意味しない。
 
+## 追加で確認した対象・境界
+
+[同一対象と境界の比較](integration/NAME_AND_BOUNDARY_REPORT.md)では、SFC機体ID39とPS1 ID1をガンダムとして接続した。基礎HP・EN・装甲と武器3種の威力は一致し、限界は145/185。SFC反撃のraw直感・HP切上げ境界をbsnes34件、名前/武器list/glyph転送を25件、PS1 flag68の原VM経路を6件追加確認した。全scenarioや同名pilotの稼働variantは未確定。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。
@@ -82,6 +86,9 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | PS1原能力加算helper→Redux/OpenBIOS | 54/54一致 | 6能力のcap、0加算、他fieldの不変 |
 | PS1原地形helper→Redux/OpenBIOS | 100/100一致 | mode別field選択と合成係数、限定引数 |
 | PS1原当否scheduler→Redux/OpenBIOS | 128/128一致 | 全状態396bytes、乱数562戻値のreplay、他陣営/bucket非干渉 |
+| SFC反撃の防御/回避slice→bsnes | 34/34一致 | raw直感/装甲のstrict境界、HP切上げ、policy入口。武器AI全体ではない |
+| SFC名前resolver/武器list/glyph転送→bsnes | 25/25一致 | pointer6、list1、glyph18。全UI/codecではない |
+| PS1原VM flag書込み→Redux/OpenBIOS | 6/6一致 | 自作script、flag67/68/69、bit保持。scenario/menu到達は別 |
 | PS1自作parser/model tests | 17/17成功 | 境界・self-relative pointer・モデルの整数丸め。実MIPS戦闘全体ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。
@@ -90,8 +97,8 @@ Ghidra PSXのload delayとGhidraSNESのCPYに既知の意味差があるため�
 
 ## 6. 次の実装判断に必要なこと
 
-1. 名前encoding/シナリオ配置などを根拠に同一機体・pilotを対応付ける。ID一致での一括変換を避ける。
-2. SFCの精神・critical・防御/回避AIとPS1の後段処理を1つずつ比較する。現在は移植範囲の全量見積もりができる段階ではない。
+1. ガンダムと先頭3武器は[名前consumerから対応付けた](integration/NAME_AND_BOUNDARY_REPORT.md)。同名アムロslotや他の機体/武器は、シナリオ・portrait等を含めて候補を絞る。ID一致での一括変換を避ける。
+2. SFCの防御/回避選択の一部境界は確定した。対応するPS1 AI、残りの精神・criticalと後段処理を1つずつ比較する。現在は移植範囲の全量見積もりができる段階ではない。
 3. 成長・戦闘coreの独立bsnes代表入力は18件ずつ確認した。次は同一機体/表示levelの対応を付けた実データ側で、必要な境界を絞る。
 4. 原本を変更しない小fixtureで、まず改造4項目と当否処理をSFC仕様として再現できる接続点を選ぶ。ゲーム全体パッチはまだ作っていない。
 5. シナリオ・分岐・敵配置・資金/経験値・UI/演出の比較は別の単位で扱う。F/F完結編の見せ方を参照してもSFCルールに自動採用しない。

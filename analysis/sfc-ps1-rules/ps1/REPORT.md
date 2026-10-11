@@ -21,7 +21,7 @@
 | pilot成長 | 7 selector、能力ごとの4bit growth-mode、level-1個の増分累積 | 静的確認済み |
 | 武器 | 自己相対table、基本攻撃力、改造系列selector、命中補正等 | 静的確認済み |
 | 命中・基礎damage | 関連routine、整数丸め順、精神flagの一部を確認 | 静的確認済み。最終戦闘全体は未検証 |
-| names | 独自text encodingを未復号 | 未検証。IDと名を推測で結び付けない |
+| names | [限定name consumer照合](name-mapping/REPORT.md)でガンダム・アムロ・武器3種を辞書/fontへ接続 | 少量対象を確認、全codec・同名variantの稼働条件は未検証 |
 
 Ghidra PSX言語の既知のload-delay問題を考慮し、主要dataflowは自作word decoderでMIPS命令と照合した。Ghidra decompiler表示単独を実CPU実行証明にしない。独立CPU実行の結果は[比較総括](../REPORT.md)とintegrationの各runtime結果を参照する。
 
@@ -52,7 +52,7 @@ builder `0x800B627C` は `ROBOT_WORK` 配列pointer `0x8013BD34` の `30*slot` �
 
 数値はlittle-endian。helperは **加算値0なら何もしない**。従ってcap超の入力baseも0加算時には自動修正しない。通常値に対しての飽和挙動と異常入力全般の保証を混同しない。
 
-少量例: robot ID1 (RAM `0x80021AF2`, file `0x122F2`) は移動6、装甲120、運動32、限界185、EN100、HP1500。names未復号。外部のComplete Box用アドレスをこのIDの名前の証拠には使わない。
+少量例: robot ID1 (RAM `0x80021AF2`, file `0x122F2`) は移動6、装甲120、運動32、限界185、EN100、HP1500。後続の[name consumer/font照合](name-mapping/REPORT.md)でガンダムと確認。外部のComplete Box用アドレスをこのIDの名前の証拠には使わない。
 
 ## 3. 改造の増分・費用・menu limit
 
@@ -109,7 +109,7 @@ builder `0x800B84B8`。effective weaponsはrobot effective structの `+0x2C + 20
 - record `+7 byte`: 命中補正。hit計算時はsigned8として扱う
 - record `+1 bit4`: pilotの2種類の攻撃能力の選択
 - record `+0x0B`: 4種の2bit武器適応値。builderで順序を組み替える
-- ID1のbase攻撃力400、改造系列1。ID名は未照合
+- ID1のbase攻撃力400、改造系列1。後続の[name consumer照合](name-mapping/REPORT.md)でガンダム装備のビームサーベルと確認
 
 ## 6. 命中計算 `0x8007B17C`
 
@@ -192,7 +192,7 @@ critical計算は攻防pilot `+0x12` の差＋武器critical table補正、特�
 - file `0x32E7`、block1 (`0x23BC`開始) 内 `+0xF2B`
 - file `0x99C99`、block64 (`0x98DD0`開始) 内 `+0xEC9`
 
-`inspect_scenario_flag.py` で同じ入力から再現できる。**byte一致からVM命令境界、実行到達性、stage名、通常進行の解禁タイミングは確定しない。**
+`inspect_scenario_flag.py` で同じ入力から再現できる。**byte一致だけからVM命令境界、実行到達性、stage名、通常進行の解禁タイミングは確定しない。** 後続の[限定VM解析](flag68/REPORT.md)でblock64のentry2から命令境界まで確認し、人工scriptのflag setを原VM6件で照合した。stage名・通常進行の解禁条件は引き続き未確定。
 
 ## 検証と再現
 

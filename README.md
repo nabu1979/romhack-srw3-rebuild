@@ -160,6 +160,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 - [最初の差分と移植対象](analysis/sfc-ps1-rules/REPORT.md)
 - [解析コード・実行結果・再現入口](analysis/sfc-ps1-rules/INDEX.md)
+- [ガンダム・アムロ・武器の対応と、反撃AI/改造flagの境界](analysis/sfc-ps1-rules/integration/NAME_AND_BOUNDARY_REPORT.md)
 
 改造段階・費用・成長の表現・地形係数・整数丸め・当否制御に差があり、基本能力の数値を差し替えるだけではSFCの体験を維持できない。同一IDによる機体対応や、PS1の仕様を正解とした変更は行っていない。ゲーム本体・BIOS・セーブを含めず、原本は変更していない。
 

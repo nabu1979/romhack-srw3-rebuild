@@ -8,7 +8,7 @@
 
 - [SFCバイナリ改造wiki](https://w.atwiki.jp/kotan2132/pages/13.html): byteを変えて能力表示を観察した調査。アムロpointer、操縦/命中/攻撃/反応/SP、直感の対応が手元の少量sampleと一致した。ROM revision/hashが未記載のため、全内容を同一版の仕様とみなさない。画面ラベルの最終照合は未実施。
 - [霜月信明の機体構造調査投稿、post565、2014-11-26](https://medaka.5ch.io/test/read.cgi/gameurawaza/1383096877): pointerとvariable recordの探索手掛かり。表終端の桁不足を含む記載があるため、今回使う範囲とconsumerを実ROMで独立確認した。
-- [レトロゲームラボラトリー、反撃命令の自己解析、2025-09-06](https://www.retrogamelaboratory.com/2025/09/3_028625193.html) と [2025-09-01の記事](https://www.retrogamelaboratory.com/2025/09/3.html): 防御/回避の比較能力を直感/反応と異なって説明している。この記事だけでAIの正解を決めず、次のROM検証対象とした。装甲350という固定値の流用や、境界の推測採用はしない。
+- [レトロゲームラボラトリー、反撃命令の自己解析、2025-09-06](https://www.retrogamelaboratory.com/2025/09/3_028625193.html) と [2025-09-01の記事](https://www.retrogamelaboratory.com/2025/09/3.html): 防御/回避の比較能力を直感/反応と異なって説明している。この記事だけでAIの正解を決めず、[原ROMのcounter-ai consumerと独立bsnes34件](sfc/counter-ai/REPORT_ja.md)でraw直感比較・strict不等号・HP切上げ境界を確認した。装甲350という固定値や集中補正込みという説明は、その局所routineには採用しない。
 - [同作者の地形細分化案、2022-03-08](https://www.retrogamelaboratory.com/2022/03/4_8.html): SFC第3次のrating合算方式の手掛かり。記事内の第4次向け提案係数をSFC第3次の係数として転載しない。今回のSFC係数は実ROM lookupから読んだ。
 
 ## 未読・不採用

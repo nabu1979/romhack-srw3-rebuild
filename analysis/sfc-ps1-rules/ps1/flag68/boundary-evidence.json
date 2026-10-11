@@ -1,0 +1,233 @@
+{
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scenario_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+  "block": 64,
+  "entry_index": 2,
+  "entry_offset": "0x99c65",
+  "entry_relative": "0xe95",
+  "walk": [
+    {
+      "offset": "0x99c65",
+      "block_relative": "0xe95",
+      "opcode": "0xa1",
+      "subopcode": 2,
+      "argument_bytes": 2,
+      "handler": "0x800ef764",
+      "next_offset": "0x99c68"
+    },
+    {
+      "offset": "0x99c68",
+      "block_relative": "0xe98",
+      "opcode": "0x60",
+      "subopcode": 0,
+      "argument_bytes": 4,
+      "handler": "0x800dbd94",
+      "next_offset": "0x99c6d"
+    },
+    {
+      "offset": "0x99c6d",
+      "block_relative": "0xe9d",
+      "opcode": "0x60",
+      "subopcode": 5,
+      "argument_bytes": 1,
+      "handler": "0x800dbf04",
+      "next_offset": "0x99c6f"
+    },
+    {
+      "offset": "0x99c6f",
+      "block_relative": "0xe9f",
+      "opcode": "0xa1",
+      "subopcode": 2,
+      "argument_bytes": 2,
+      "handler": "0x800ef764",
+      "next_offset": "0x99c72"
+    },
+    {
+      "offset": "0x99c72",
+      "block_relative": "0xea2",
+      "opcode": "0x0",
+      "subopcode": null,
+      "argument_bytes": 0,
+      "handler": "0x80069848",
+      "next_offset": "0x99c73"
+    },
+    {
+      "offset": "0x99c73",
+      "block_relative": "0xea3",
+      "opcode": "0xa1",
+      "subopcode": 0,
+      "argument_bytes": 2,
+      "handler": "0x800eedc4",
+      "next_offset": "0x99c76"
+    },
+    {
+      "offset": "0x99c76",
+      "block_relative": "0xea6",
+      "opcode": "0xa0",
+      "subopcode": 1,
+      "argument_bytes": 1,
+      "handler": "0x800eedf0",
+      "next_offset": "0x99c78"
+    },
+    {
+      "offset": "0x99c78",
+      "block_relative": "0xea8",
+      "opcode": "0xa0",
+      "subopcode": 3,
+      "argument_bytes": 7,
+      "handler": "0x800eefac",
+      "next_offset": "0x99c80"
+    },
+    {
+      "offset": "0x99c80",
+      "block_relative": "0xeb0",
+      "opcode": "0xa0",
+      "subopcode": 4,
+      "argument_bytes": 5,
+      "handler": "0x800ef014",
+      "next_offset": "0x99c86"
+    },
+    {
+      "offset": "0x99c86",
+      "block_relative": "0xeb6",
+      "opcode": "0xa6",
+      "subopcode": null,
+      "argument_bytes": 7,
+      "handler": "0x800ef33c",
+      "next_offset": "0x99c8e"
+    },
+    {
+      "offset": "0x99c8e",
+      "block_relative": "0xebe",
+      "opcode": "0x1",
+      "subopcode": null,
+      "argument_bytes": 0,
+      "handler": "0x8006a2a8",
+      "next_offset": "0x99c8f"
+    },
+    {
+      "offset": "0x99c8f",
+      "block_relative": "0xebf",
+      "opcode": "0x2",
+      "subopcode": null,
+      "argument_bytes": 0,
+      "handler": "0x8006a2c4",
+      "next_offset": "0x99c90"
+    },
+    {
+      "offset": "0x99c90",
+      "block_relative": "0xec0",
+      "opcode": "0xa5",
+      "subopcode": null,
+      "argument_bytes": 1,
+      "handler": "0x800ef3ac",
+      "next_offset": "0x99c92"
+    },
+    {
+      "offset": "0x99c92",
+      "block_relative": "0xec2",
+      "opcode": "0xa",
+      "subopcode": null,
+      "argument_bytes": 2,
+      "handler": "0x80069fe4",
+      "next_offset": "0x99c95"
+    },
+    {
+      "offset": "0x99c95",
+      "block_relative": "0xec5",
+      "opcode": "0x1",
+      "subopcode": null,
+      "argument_bytes": 0,
+      "handler": "0x8006a2a8",
+      "next_offset": "0x99c96"
+    },
+    {
+      "offset": "0x99c96",
+      "block_relative": "0xec6",
+      "opcode": "0xa",
+      "subopcode": null,
+      "argument_bytes": 2,
+      "handler": "0x80069fe4",
+      "next_offset": "0x99c99"
+    },
+    {
+      "offset": "0x99c99",
+      "block_relative": "0xec9",
+      "opcode": "0xd0",
+      "subopcode": 0,
+      "argument_bytes": 3,
+      "handler": "0x800b9e6c",
+      "next_offset": "0x99c9d",
+      "flag_index": 68
+    }
+  ],
+  "instruction_length_gates": {
+    "0x8006984c": {
+      "word": "0x34028000",
+      "sha256": "92192ed0c01cf03121d3843b74ce758b82bd2952589bfa235331980dc202002f"
+    },
+    "0x8006a2c0": {
+      "word": "0x3402f000",
+      "sha256": "2612e7008c1b67dad6c16774dd299c9a552d4389ae46014e65e1574298c5457e"
+    },
+    "0x8006a2dc": {
+      "word": "0x3402f000",
+      "sha256": "2612e7008c1b67dad6c16774dd299c9a552d4389ae46014e65e1574298c5457e"
+    },
+    "0x8006a03c": {
+      "word": "0x3402d002",
+      "sha256": "9e5c984f7dac128f3ae886d85f58201814086d90a1808cf252132ccc7c50dfd0"
+    },
+    "0x800ef4cc": {
+      "word": "0x24026001",
+      "sha256": "37c77a1557f79fa705ac0c28f2c74e1cda5be88dd24f7dc3442ca0df423600a8"
+    },
+    "0x800ef3a0": {
+      "word": "0x24026007",
+      "sha256": "bf98f3bef9878ba8bb3bed1fb5efc38fb836446bca0f5cb17af0709400dab30d"
+    },
+    "0x800ef784": {
+      "word": "0x24026002",
+      "sha256": "227b9013b76bc140f262122a0c1640e1ae4984b8bbaa9946fd9e4537363bb4fa"
+    },
+    "0x800ef77c": {
+      "word": "0x3402d002",
+      "sha256": "9e5c984f7dac128f3ae886d85f58201814086d90a1808cf252132ccc7c50dfd0"
+    },
+    "0x800eede4": {
+      "word": "0x24026002",
+      "sha256": "227b9013b76bc140f262122a0c1640e1ae4984b8bbaa9946fd9e4537363bb4fa"
+    },
+    "0x800dbddc": {
+      "word": "0x24026004",
+      "sha256": "3f64580732580ff2ba42cb17083331a3069386e9778e56347b1bde51c7ceccea"
+    },
+    "0x800dbf18": {
+      "word": "0x24026001",
+      "sha256": "37c77a1557f79fa705ac0c28f2c74e1cda5be88dd24f7dc3442ca0df423600a8"
+    },
+    "0x800eee0c": {
+      "word": "0x24026001",
+      "sha256": "37c77a1557f79fa705ac0c28f2c74e1cda5be88dd24f7dc3442ca0df423600a8"
+    },
+    "0x800ef008": {
+      "word": "0x24026007",
+      "sha256": "bf98f3bef9878ba8bb3bed1fb5efc38fb836446bca0f5cb17af0709400dab30d"
+    },
+    "0x800ef070": {
+      "word": "0x24026005",
+      "sha256": "6eb8ab9d455dd4da0548d7e02de2b11ebdf1452c3ce4aa5e62cfe05732aca46a"
+    },
+    "0x800b9e94": {
+      "word": "0x24026003",
+      "sha256": "2f7e08bf61b0ddc289d859f0b520a63464f502efa6e8fda6316fdb4665e53304"
+    }
+  },
+  "result": "flag68 set is on a decoded boundary 52 bytes after self-relative entry2 of archive block64",
+  "limits": [
+    "No claim block64 is a numbered playable stage",
+    "Entry2 selection/caller and story reachability not yet established",
+    "Some commands can yield/retry pending renderer/audio state; no wall-clock reachability claim",
+    "Block1 remains pattern candidate; this decoder intentionally does not silently guess unknown instructions"
+  ]
+}

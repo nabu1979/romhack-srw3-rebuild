@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "verification": "Static original instruction checks plus private original-font pixel inspection; no full-game UI trace",
+  "instruction_checks": 31,
+  "dispatch_checks": 4,
+  "tables": {
+    "robot": {
+      "pointer": "0x80120760",
+      "base": "0x80120764",
+      "file_offset": "0x110f64",
+      "slot_count": 448,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 448,
+      "monotone": true,
+      "first_record": "0x80120e64",
+      "last_record": "0x8012209d",
+      "pointer_table_sha256": "632396f86b968b0538dfc13d5b0b342b08000e7e43eb74a1f9bfca54893ab15d"
+    },
+    "pilot_full": {
+      "pointer": "0x8011f084",
+      "base": "0x8011f088",
+      "file_offset": "0x10f888",
+      "slot_count": 400,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 400,
+      "monotone": true,
+      "first_record": "0x8011f6c8",
+      "last_record": "0x8012074f",
+      "pointer_table_sha256": "7baa3a728561f4f03f2f7875d9396bc87a725bc3d8d86b917d3b3bd6ce9894a8"
+    },
+    "pilot_short": {
+      "pointer": "0x8011e150",
+      "base": "0x8011e154",
+      "file_offset": "0x10e954",
+      "slot_count": 400,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 392,
+      "monotone": true,
+      "first_record": "0x8011e794",
+      "last_record": "0x8011f07d",
+      "pointer_table_sha256": "ce5e77b5fd0319f9d3c2bc63b25783dad4e52058470d1b8fb303dcc53dd73f3e"
+    },
+    "weapon": {
+      "pointer": "0x8001c224",
+      "base": "0x8001c228",
+      "file_offset": "0xca28",
+      "slot_count": 1408,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 1408,
+      "monotone": true,
+      "first_record": "0x8001d828",
+      "last_record": "0x80020b77",
+      "pointer_table_sha256": "73a0302053f8131a4c989a8a0d2e7095230f0834d50e2c4a8856bb57937fe32d"
+    }
+  },
+  "names": [
+    {
+      "kind": "robot",
+      "id": 1,
+      "token": "0xef01",
+      "address": "0x80120e74",
+      "file_offset": "0x111674",
+      "name": "ガンダム",
+      "encoded_hex": "9bdfafcfff",
+      "sha256": "ec8547adee680668c1e41b62029ae510f518a974116ab0b86319f337b76d9dc4"
+    },
+    {
+      "kind": "pilot_full",
+      "id": 151,
+      "token": "0xf197",
+      "address": "0x8011fc5b",
+      "file_offset": "0x11045b",
+      "name": "アムロ＝レイ",
+      "encoded_hex": "91cfdce3db93ff",
+      "sha256": "bff87685b7d2186924decbc11784352999ac8db179ccf1f37ab3a201bb390e79"
+    },
+    {
+      "kind": "pilot_full",
+      "id": 181,
+      "token": "0xf1b5",
+      "address": "0x8011fd2e",
+      "file_offset": "0x11052e",
+      "name": "アムロ＝レイ",
+      "encoded_hex": "91cfdce3db93ff",
+      "sha256": "bff87685b7d2186924decbc11784352999ac8db179ccf1f37ab3a201bb390e79"
+    },
+    {
+      "kind": "pilot_short",
+      "id": 151,
+      "token": "0xf397",
+      "address": "0x8011ea9e",
+      "file_offset": "0x10f29e",
+      "name": "アムロ",
+      "encoded_hex": "91cfdcff",
+      "sha256": "a362c7e4ea33addd56215dd64a74ca6b0568296f8e0ec4d9cc88193179ab5ded"
+    },
+    {
+      "kind": "weapon",
+      "id": 1,
+      "token": "0xf501",
+      "address": "0x8001d833",
+      "file_offset": "0xe033",
+      "name": "ビームサーベル",
+      "encoded_hex": "c211cfa411c8daff",
+      "sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232"
+    },
+    {
+      "kind": "weapon",
+      "id": 2,
+      "token": "0xf502",
+      "address": "0x8001d83b",
+      "file_offset": "0xe03b",
+      "name": "ビームライフル",
+      "encoded_hex": "c211cfd893c4daff",
+      "sha256": "0f12e989825b0a6413486feb86f0033a9ce3b4a676143d659d3a86bff0a3d323"
+    },
+    {
+      "kind": "weapon",
+      "id": 3,
+      "token": "0xf503",
+      "address": "0x8001d843",
+      "file_offset": "0xe043",
+      "name": "バルカン",
+      "encoded_hex": "bfda9adfff",
+      "sha256": "eca694cc7f4722e101e05e89966257f475f810cbb7b68560f402c4514f3573fd"
+    }
+  ],
+  "robot_sample": {
+    "id": 1,
+    "name_status": "consumer-and-font-linked",
+    "address": "0x80021af2",
+    "file_offset": "0x122f2",
+    "move": 6,
+    "limit": 185,
+    "armor": 120,
+    "en": 100,
+    "hp": 1500,
+    "dex": 32,
+    "name": "ガンダム"
+  },
+  "pilot_samples": [
+    {
+      "id": 151,
+      "name_status": "consumer-and-font-linked",
+      "address": "0x80029c56",
+      "file_offset": "0x1a456",
+      "selector_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base": [
+        80,
+        86,
+        117,
+        118,
+        130,
+        167,
+        50
+      ],
+      "growth_modes": [
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        2
+      ],
+      "levels": {
+        "1": {
+          "gains": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_plus_growth_capped": [
+            80,
+            86,
+            117,
+            118,
+            130,
+            167,
+            50
+          ]
+        },
+        "10": {
+          "gains": [
+            18,
+            18,
+            12,
+            9,
+            12,
+            8,
+            14
+          ],
+          "base_plus_growth_capped": [
+            98,
+            104,
+            129,
+            127,
+            142,
+            175,
+            64
+          ]
+        }
+      },
+      "caveat": "Base plus level growth only; later special-ability bonuses are excluded",
+      "name": "アムロ＝レイ"
+    },
+    {
+      "id": 181,
+      "name_status": "consumer-and-font-linked",
+      "address": "0x8002a1b8",
+      "file_offset": "0x1a9b8",
+      "selector_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base": [
+        80,
+        86,
+        117,
+        118,
+        130,
+        167,
+        50
+      ],
+      "growth_modes": [
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        2
+      ],
+      "levels": {
+        "1": {
+          "gains": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_plus_growth_capped": [
+            80,
+            86,
+            117,
+            118,
+            130,
+            167,
+            50
+          ]
+        },
+        "10": {
+          "gains": [
+            18,
+            18,
+            12,
+            9,
+            12,
+            8,
+            14
+          ],
+          "base_plus_growth_capped": [
+            98,
+            104,
+            129,
+            127,
+            142,
+            175,
+            64
+          ]
+        }
+      },
+      "caveat": "Base plus level growth only; later special-ability bonuses are excluded",
+      "name": "アムロ＝レイ"
+    }
+  ],
+  "duplicate_name_caveat": {
+    "zero_base_slot": 10,
+    "nonzero_base_slots": [
+      151,
+      181
+    ],
+    "identity_limit": "Same displayed name alone does not establish scenario-era/portrait/roster identity"
+  },
+  "invalid_shortcuts": [
+    {
+      "kind": "robot",
+      "stat_id": 2,
+      "record_first_9_bits": 4,
+      "conclusion": "This record field is not the UI dictionary index"
+    },
+    {
+      "kind": "pilot",
+      "stat_id": 151,
+      "record_first_9_bits": 152,
+      "conclusion": "This record field is not the UI dictionary index"
+    }
+  ],
+  "font": {
+    "pointer": "0x80037fa0",
+    "base": "0x80037fa4",
+    "stride": 32,
+    "narrow_width": 8,
+    "height": 16,
+    "row_stride": 2,
+    "mapping_scope": "Only listed glyphs visually checked; E3 is equals, not middle dot",
+    "glyphs": [
+      {
+        "code": "0x11",
+        "unicode": "ー",
+        "address": "0x800381c4",
+        "sha256": "df4000aee51139b6b35f57b7cb0865ac7641525f6ae6bc2458ed072e40acb192"
+      },
+      {
+        "code": "0x91",
+        "unicode": "ア",
+        "address": "0x800391c4",
+        "sha256": "c0f06eab50376816ff334c611504e34407e541ba0c2b56dcbecd01a9f3a9dbe1"
+      },
+      {
+        "code": "0x93",
+        "unicode": "イ",
+        "address": "0x80039204",
+        "sha256": "dfb5c82da0db3ef02f3636c96729ddb61d92576d6f593d75806d87aea4cd9bfe"
+      },
+      {
+        "code": "0x9a",
+        "unicode": "カ",
+        "address": "0x800392e4",
+        "sha256": "a5a121399dfa1d421ae0bb969372a1d7b9a91dbdf42c193444850930d367fe17"
+      },
+      {
+        "code": "0x9b",
+        "unicode": "ガ",
+        "address": "0x80039304",
+        "sha256": "f6d2142cc336896df68603a4076ce635b9e974fce90c1fc6d529c78e6dbf58f7"
+      },
+      {
+        "code": "0xa4",
+        "unicode": "サ",
+        "address": "0x80039424",
+        "sha256": "9e46e13b7dc6f4bae029bc362e7ca353affe4eefc3393591e268b511c1b772cb"
+      },
+      {
+        "code": "0xaf",
+        "unicode": "ダ",
+        "address": "0x80039584",
+        "sha256": "b627f9ab0841199dabda025ad3e8ad91ed2f772ea1bbf0bb84d99f037b9e0c03"
+      },
+      {
+        "code": "0xbf",
+        "unicode": "バ",
+        "address": "0x80039784",
+        "sha256": "83659ebb99d53d3b8fcc47ae83d52477fab71f22da72be355d8e045e176dd724"
+      },
+      {
+        "code": "0xc2",
+        "unicode": "ビ",
+        "address": "0x800397e4",
+        "sha256": "3fd62383320bd148bc60c329320dfb3831eab87d9bdf3995f2cd556717869ed7"
+      },
+      {
+        "code": "0xc4",
+        "unicode": "フ",
+        "address": "0x80039824",
+        "sha256": "e4a37440b4341b48b538a02cd95cb34f08c31ef6a2cb4af23b8a54b26ebc2849"
+      },
+      {
+        "code": "0xc8",
+        "unicode": "ベ",
+        "address": "0x800398a4",
+        "sha256": "bb3da892046a8488d28c9da9f9b24451a2c93e5b5b632e399a6fc811cf07907e"
+      },
+      {
+        "code": "0xcf",
+        "unicode": "ム",
+        "address": "0x80039984",
+        "sha256": "3c3ef991d2b11e2066ace87b047613e3f39dc9f40d9930957bb935e641e88e0f"
+      },
+      {
+        "code": "0xd8",
+        "unicode": "ラ",
+        "address": "0x80039aa4",
+        "sha256": "63baa5db37d1e193e546d09a444cae0a2e00761dd2d12a568a1351038b056486"
+      },
+      {
+        "code": "0xda",
+        "unicode": "ル",
+        "address": "0x80039ae4",
+        "sha256": "16eb7eb09e25bdabb4338f8284178cad18f5b43e6d3c49615e6128c65ff0e9fc"
+      },
+      {
+        "code": "0xdb",
+        "unicode": "レ",
+        "address": "0x80039b04",
+        "sha256": "40822aef180f7c464fc611ce4ad6def215c7f07c757d667651082230bf7f1874"
+      },
+      {
+        "code": "0xdc",
+        "unicode": "ロ",
+        "address": "0x80039b24",
+        "sha256": "6d0535d8479d5f62a6b50b751445160167cff76d63fce41c2ef3a5b17cc334bf"
+      },
+      {
+        "code": "0xdf",
+        "unicode": "ン",
+        "address": "0x80039b84",
+        "sha256": "8093856060777b991396c0dca4bb32a482873983fe15957f27ef78f8903553ca"
+      },
+      {
+        "code": "0xe3",
+        "unicode": "＝",
+        "address": "0x80039c04",
+        "sha256": "47246af7e057ca8e5a792f54abab131ec3658a4d97da35632d58d93587a04210"
+      }
+    ]
+  }
+}

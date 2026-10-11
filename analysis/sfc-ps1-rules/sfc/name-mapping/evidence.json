@@ -1,0 +1,462 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "selected_names": [
+    {
+      "label": "pilot_full",
+      "key": "0x1003",
+      "category": "0x10",
+      "entry_id": 3,
+      "category_pointer_file": "0x52a7",
+      "pointer_table_cpu": "0x6d339",
+      "entry_pointer_file": "0x3533f",
+      "string_cpu": "0x6d4ba",
+      "string_file": "0x354ba",
+      "string_bytes": "91 cf dc 00 db 93",
+      "text": "アムロ レイ",
+      "string_with_terminator_sha256": "2ad045a270572ca76fd8dbf73965dc4f0747d44c9f9a3d657aed1df4d475df56"
+    },
+    {
+      "label": "pilot_short",
+      "key": "0x1103",
+      "category": "0x11",
+      "entry_id": 3,
+      "category_pointer_file": "0x52aa",
+      "pointer_table_cpu": "0x6da4e",
+      "entry_pointer_file": "0x35a54",
+      "string_cpu": "0x6dbcf",
+      "string_file": "0x35bcf",
+      "string_bytes": "91 cf dc",
+      "text": "アムロ",
+      "string_with_terminator_sha256": "a362c7e4ea33addd56215dd64a74ca6b0568296f8e0ec4d9cc88193179ab5ded"
+    },
+    {
+      "label": "gundam",
+      "key": "0x1227",
+      "category": "0x12",
+      "entry_id": 39,
+      "category_pointer_file": "0x52ad",
+      "pointer_table_cpu": "0x6df33",
+      "entry_pointer_file": "0x35f81",
+      "string_cpu": "0x6e1d6",
+      "string_file": "0x361d6",
+      "string_bytes": "9b df af cf",
+      "text": "ガンダム",
+      "string_with_terminator_sha256": "ec8547adee680668c1e41b62029ae510f518a974116ab0b86319f337b76d9dc4"
+    },
+    {
+      "label": "beam_saber",
+      "key": "0x1334",
+      "category": "0x13",
+      "entry_id": 52,
+      "category_pointer_file": "0x52b0",
+      "pointer_table_cpu": "0x6e570",
+      "entry_pointer_file": "0x365d8",
+      "string_cpu": "0x6e8e6",
+      "string_file": "0x368e6",
+      "string_bytes": "c2 11 cf a4 11 c8 da",
+      "text": "ビームサーベル",
+      "string_with_terminator_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232"
+    },
+    {
+      "label": "beam_rifle",
+      "key": "0x1338",
+      "category": "0x13",
+      "entry_id": 56,
+      "category_pointer_file": "0x52b0",
+      "pointer_table_cpu": "0x6e570",
+      "entry_pointer_file": "0x365e0",
+      "string_cpu": "0x6e8ee",
+      "string_file": "0x368ee",
+      "string_bytes": "c2 11 cf d8 93 c4 da",
+      "text": "ビームライフル",
+      "string_with_terminator_sha256": "0f12e989825b0a6413486feb86f0033a9ce3b4a676143d659d3a86bff0a3d323"
+    },
+    {
+      "label": "vulcan",
+      "key": "0x146a",
+      "category": "0x14",
+      "entry_id": 106,
+      "category_pointer_file": "0x52b3",
+      "pointer_table_cpu": "0x6eefc",
+      "entry_pointer_file": "0x36fd0",
+      "string_cpu": "0x6f2d9",
+      "string_file": "0x372d9",
+      "string_bytes": "bf da 9a df",
+      "text": "バルカン",
+      "string_with_terminator_sha256": "eca694cc7f4722e101e05e89966257f475f810cbb7b68560f402c4514f3573fd"
+    }
+  ],
+  "unit": {
+    "unit_id": 39,
+    "rom_offset": "0x215dc",
+    "hp": 1500,
+    "en": 100,
+    "limit": 145,
+    "armor_raw": 12,
+    "name_key": "0x1227",
+    "pointer_file": "0x21010",
+    "armor_battle_scaled": 120,
+    "move": 6
+  },
+  "pilot": {
+    "pilot_id": 3,
+    "pointer_file": "0x20006",
+    "record_file": "0x20182",
+    "full_name_key": "0x1003",
+    "short_name_key": "0x1103"
+  },
+  "gundam_weapon_entries": [
+    {
+      "slot": 0,
+      "entry_file": "0x215f2",
+      "raw": "0x2034",
+      "weapon_id": 52,
+      "stat_pointer_file": "0x22f89",
+      "stat_record_file": "0x23485",
+      "power_raw": 40,
+      "power": 400,
+      "range": 1,
+      "accuracy": 130,
+      "ammo": 0
+    },
+    {
+      "slot": 1,
+      "entry_file": "0x215f4",
+      "raw": "0x38",
+      "weapon_id": 56,
+      "stat_pointer_file": "0x22f91",
+      "stat_record_file": "0x234b5",
+      "power_raw": 55,
+      "power": 550,
+      "range": 4,
+      "accuracy": 100,
+      "ammo": 10
+    },
+    {
+      "slot": 2,
+      "entry_file": "0x215f6",
+      "raw": "0x56a",
+      "weapon_id": 362,
+      "stat_pointer_file": "0x231f5",
+      "stat_record_file": "0x242e9",
+      "power_raw": 30,
+      "power": 300,
+      "range": 1,
+      "accuracy": 145,
+      "ammo": 5
+    },
+    {
+      "slot": 3,
+      "entry_file": "0x215f8",
+      "raw": "0x2042",
+      "weapon_id": 66,
+      "stat_pointer_file": "0x22fa5",
+      "stat_record_file": "0x2352d",
+      "power_raw": 50,
+      "power": 500,
+      "range": 1,
+      "accuracy": 70,
+      "ammo": 0
+    },
+    {
+      "slot": 4,
+      "entry_file": "0x215fa",
+      "raw": "0x843",
+      "weapon_id": 67,
+      "stat_pointer_file": "0x22fa7",
+      "stat_record_file": "0x23539",
+      "power_raw": 75,
+      "power": 750,
+      "range": 3,
+      "accuracy": 90,
+      "ammo": 3
+    }
+  ],
+  "font": {
+    "base_cpu": "0x108856",
+    "base_file": "0x80856",
+    "glyph_width": 8,
+    "glyph_height": 16,
+    "bytes_per_glyph": 16,
+    "selected_glyphs": [
+      {
+        "code": "0x0",
+        "reading": " ",
+        "file_start": "0x80856",
+        "file_end_exclusive": "0x80866",
+        "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      {
+        "code": "0x11",
+        "reading": "ー",
+        "file_start": "0x80966",
+        "file_end_exclusive": "0x80976",
+        "sha256": "8ab6e90abd21b8042edcfa1af7d7eb19d8fe84344c3cc3a6355648f14055bf85"
+      },
+      {
+        "code": "0x91",
+        "reading": "ア",
+        "file_start": "0x81166",
+        "file_end_exclusive": "0x81176",
+        "sha256": "d942adb76ffdd275d9c41bea79ae8008a058bf19042d6ed61a611ad32117e00b"
+      },
+      {
+        "code": "0x93",
+        "reading": "イ",
+        "file_start": "0x81186",
+        "file_end_exclusive": "0x81196",
+        "sha256": "764038e448f8761a3156222ae0fd9f284937c1a984a86e035eecb585df1d6009"
+      },
+      {
+        "code": "0x9a",
+        "reading": "カ",
+        "file_start": "0x811f6",
+        "file_end_exclusive": "0x81206",
+        "sha256": "2dc3ca6110344ab168c014f90a1b95bd7d03620bbbf82a49a3fa4ba080c3ba77"
+      },
+      {
+        "code": "0x9b",
+        "reading": "ガ",
+        "file_start": "0x81206",
+        "file_end_exclusive": "0x81216",
+        "sha256": "f4da3871e8ae0582f37275b85e192f107e468dc564ecb80e3a9822f1efcaddf7"
+      },
+      {
+        "code": "0xa4",
+        "reading": "サ",
+        "file_start": "0x81296",
+        "file_end_exclusive": "0x812a6",
+        "sha256": "6be89efd7311c559f84ca8a28d9a12f5e3d871dadb5892ffcebf687c40ff8469"
+      },
+      {
+        "code": "0xaf",
+        "reading": "ダ",
+        "file_start": "0x81346",
+        "file_end_exclusive": "0x81356",
+        "sha256": "a18823a804a3ead5b6385e6b80e4793dd2600b7d842a23839e2815b2459c3c7e"
+      },
+      {
+        "code": "0xbf",
+        "reading": "バ",
+        "file_start": "0x81446",
+        "file_end_exclusive": "0x81456",
+        "sha256": "7efbf15bf0d4b5127f61311b2cb8286e94958834b06261f9414abcbb106561c3"
+      },
+      {
+        "code": "0xc2",
+        "reading": "ビ",
+        "file_start": "0x81476",
+        "file_end_exclusive": "0x81486",
+        "sha256": "841931632dea3d1b5baa7f5f723a20c7bac95d0fab60d464a2e74b037bcf4bd9"
+      },
+      {
+        "code": "0xc4",
+        "reading": "フ",
+        "file_start": "0x81496",
+        "file_end_exclusive": "0x814a6",
+        "sha256": "c92867f21e3a78fd68eee91c9d6a2a36c53d486853efd21f16e9ceab89398bae"
+      },
+      {
+        "code": "0xc8",
+        "reading": "ベ",
+        "file_start": "0x814d6",
+        "file_end_exclusive": "0x814e6",
+        "sha256": "0b4dc178533e0cf931717fc4b5bc1d8438c697b531fe1fb089e89a1e7b3b64ad"
+      },
+      {
+        "code": "0xcf",
+        "reading": "ム",
+        "file_start": "0x81546",
+        "file_end_exclusive": "0x81556",
+        "sha256": "cc0f54a84dd8dd4051d192ff7a5a61df505658194ed25b50fddf898e872c33cc"
+      },
+      {
+        "code": "0xd8",
+        "reading": "ラ",
+        "file_start": "0x815d6",
+        "file_end_exclusive": "0x815e6",
+        "sha256": "cbe9f44cd69abb19bfcfd00b9ea330205145f38a6ca9069bad052b62d6c7624a"
+      },
+      {
+        "code": "0xda",
+        "reading": "ル",
+        "file_start": "0x815f6",
+        "file_end_exclusive": "0x81606",
+        "sha256": "c572d76f944c79cca360f61c1fc10b7e919b42c3c6cdfc33bcb8320612d7e227"
+      },
+      {
+        "code": "0xdb",
+        "reading": "レ",
+        "file_start": "0x81606",
+        "file_end_exclusive": "0x81616",
+        "sha256": "bb2801e598129c1262ba6fc851fdd3c156f7f051436a60d582b431e9f58307dc"
+      },
+      {
+        "code": "0xdc",
+        "reading": "ロ",
+        "file_start": "0x81616",
+        "file_end_exclusive": "0x81626",
+        "sha256": "d3c656ef76addb34ff51cf5d485a9682931dfb3d7f4c715776527b8f92ebcca6"
+      },
+      {
+        "code": "0xdf",
+        "reading": "ン",
+        "file_start": "0x81646",
+        "file_end_exclusive": "0x81656",
+        "sha256": "17b19f1af40f2ff0fe1d3dcf8f26c16d9049e3a787ca7b2516054fa9781f938b"
+      }
+    ]
+  },
+  "spans": {
+    "direct_name_resolver": {
+      "file_start": "0x47cd",
+      "file_end_exclusive": "0x47f1",
+      "sha256": "aee7b0f11698512a1025b8ce25e85dae842bbe8958278b896ff735c5efa017a0"
+    },
+    "text_loop_to_glyph_call": {
+      "file_start": "0x4804",
+      "file_end_exclusive": "0x490e",
+      "sha256": "0a116a94da2aab3e3ca7663aa0cc65b84d204814fdabb44f977ac09d999af667"
+    },
+    "nested_name_resolver": {
+      "file_start": "0x4ecf",
+      "file_end_exclusive": "0x4f29",
+      "sha256": "45dee78527f5f1ca88ad32d35cea137f48657045d7fc71e3766489b79a432a09"
+    },
+    "command_dispatch": {
+      "file_start": "0x5257",
+      "file_end_exclusive": "0x5277",
+      "sha256": "0c9a40ef196a0fbe4ca5e948c7e058bc73eea91508d25847d59c257b194f8857"
+    },
+    "name_category_pointers": {
+      "file_start": "0x52a7",
+      "file_end_exclusive": "0x52b6",
+      "sha256": "5d58049af15d1a669d368e50435ad0e1876d2799cda407cc1e9bab6360d3b9f5"
+    },
+    "font_pointer_initializer": {
+      "file_start": "0x658",
+      "file_end_exclusive": "0x67c",
+      "sha256": "922b7e3b055cda71b136d9309ac5acfb3cdd9d44c1cf9ecc3eff27587a6d4c74"
+    },
+    "font_pointer_header": {
+      "file_start": "0x80003",
+      "file_end_exclusive": "0x80006",
+      "sha256": "d4b55ad1e0b29436b92aa706396570d7dd4ec09be6b18760a37bdb5ad79b98a7"
+    },
+    "glyph_renderer_small_branch": {
+      "file_start": "0x490e",
+      "file_end_exclusive": "0x4997",
+      "sha256": "b64c99ac58f5d72fa6e43fd070a4325079475aa3770427e5d9fbc87d0ee509f7"
+    },
+    "unit_stat_pointer_consumer": {
+      "file_start": "0x1683",
+      "file_end_exclusive": "0x169b",
+      "sha256": "e72dd7eb411d4b869eaeb8d40b1f249d18e71c0e7b4b37b222fe98668eb5c579"
+    },
+    "pilot_stat_pointer_consumer": {
+      "file_start": "0x16dc",
+      "file_end_exclusive": "0x16f4",
+      "sha256": "d7b96a4cc9272ba0618a74ce757c04548f97f92232fe1b13fbfdfd8295a5cc57"
+    },
+    "unit_and_pilot_name_queue": {
+      "file_start": "0xc904",
+      "file_end_exclusive": "0xc925",
+      "sha256": "6d2e008cd47cdc426bcc8329d7fe3fc7e26abd00a8276961c1f24c7867881fe7"
+    },
+    "weapon_name_and_stat_consumer": {
+      "file_start": "0xcc56",
+      "file_end_exclusive": "0xcc7d",
+      "sha256": "3dd721b34b737a4f5551a4824123bf078b1e876bb47d4d319383906afbf84ff8"
+    },
+    "unit_weapon_list_producer": {
+      "file_start": "0x1746",
+      "file_end_exclusive": "0x1798",
+      "sha256": "5a90971a3e73f9c5639cb1e81128d42994153092cddb5fe525067fbd79f979af"
+    },
+    "weapon_combat_prepare": {
+      "file_start": "0x1c66",
+      "file_end_exclusive": "0x1cc9",
+      "sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024"
+    },
+    "text_mode_command": {
+      "file_start": "0x4e7a",
+      "file_end_exclusive": "0x4e9f",
+      "sha256": "2b718c83ae6aeec9aa433183fbc7eec3e112a509c9a2af9f86c5a2f5e2307e8d"
+    },
+    "unit_ui_script_bridge": {
+      "file_start": "0x66a9",
+      "file_end_exclusive": "0x66ae",
+      "sha256": "c31716aaa82e8305b4fc96f0837b830584ee290268a35448b107beefe61930ee"
+    },
+    "pilot_ui_script_bridge": {
+      "file_start": "0x66f8",
+      "file_end_exclusive": "0x66fd",
+      "sha256": "35671c421e7b5b86cade770519bf3a11e38b6f0fa653fae7672f7e6fdd432047"
+    },
+    "short_name_ui_script_bridge": {
+      "file_start": "0x63ab",
+      "file_end_exclusive": "0x63b0",
+      "sha256": "ea6d1032bc3158b5c24f37a4694dc2e716a3be0707dcb3ac183c877e9bfb3c5a"
+    },
+    "weapon_ui_script_bridge": {
+      "file_start": "0x6719",
+      "file_end_exclusive": "0x671e",
+      "sha256": "3fdd8157a3c993093f9926c129e120acb7aa2cec89d18e2473f8a8d2d65cc2e2"
+    },
+    "main_script_dispatch": {
+      "file_start": "0x325",
+      "file_end_exclusive": "0x35b",
+      "sha256": "adc17916f482b27d2e16b78cbf7ab4a1f165b5ca1502aab57f738a389ccacebe"
+    },
+    "opcode_32_dispatch_entry": {
+      "file_start": "0x5efb",
+      "file_end_exclusive": "0x5eff",
+      "sha256": "362cfcb00e8242669af1f9f3fdcd77ff14046bbaeb0851c1239e21b30e8d8427"
+    },
+    "opcode_1a_1b_entries": {
+      "file_start": "0x5e9b",
+      "file_end_exclusive": "0x5ea3",
+      "sha256": "832985ff6eafd4f5e060f927fc67fb7ab8fa05632b36734fccf13f43a6a9f080"
+    },
+    "ui_subcommand_dispatch": {
+      "file_start": "0xc077",
+      "file_end_exclusive": "0xc07e",
+      "sha256": "dc855c2f7f2e26937711ad84dd0609ab32cba7a77316cb0e970440b3494d0160"
+    },
+    "unit_pilot_weapon_subcommand_entries": {
+      "file_start": "0xc0c4",
+      "file_end_exclusive": "0xc0ce",
+      "sha256": "697b8cc4f5d5327982e8d260c0938edc1bc67b31e1c0fceba5bcb17f066f09ea"
+    },
+    "text_1a_1b_name_entry_callers": {
+      "file_start": "0x8460",
+      "file_end_exclusive": "0x8479",
+      "sha256": "4d9777d511342cf5abad419642f9acd9cd594635d153d76d6f97bb6c55f3bab2"
+    },
+    "unit_name_template_call": {
+      "file_start": "0x1cdcb",
+      "file_end_exclusive": "0x1cdce",
+      "sha256": "c2681b189ba634bb37f5859c0415a2e4b599259d656db2367ffa1852be713eb1"
+    },
+    "full_pilot_template_call": {
+      "file_start": "0x1cde4",
+      "file_end_exclusive": "0x1cde7",
+      "sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516"
+    },
+    "dedicated_pilot_template_call": {
+      "file_start": "0x1d0e5",
+      "file_end_exclusive": "0x1d0e8",
+      "sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516"
+    },
+    "short_pilot_template_call": {
+      "file_start": "0x1be58",
+      "file_end_exclusive": "0x1be5b",
+      "sha256": "f59527f07674ec6665f6fee6279d68f6c1068964a2f33bc7cffb6c658e01d966"
+    },
+    "weapon_template_call": {
+      "file_start": "0x1d346",
+      "file_end_exclusive": "0x1d349",
+      "sha256": "fe9da06fc3bbeddd78d9035b248bd28652f32b1c4e691bb02653c701f2e3b538"
+    }
+  }
+}

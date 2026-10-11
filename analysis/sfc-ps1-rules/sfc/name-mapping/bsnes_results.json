@@ -1,0 +1,535 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "76e7afdbaacd81566a57dd276bf6531ef244cbebe1ab4fe9090fed0739ebb93e",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 20,
+  "bootstrap_bytes": 2900,
+  "case_count": 25,
+  "passed": 25,
+  "counts": {
+    "name_pointer": 6,
+    "unit_weapon_list": 1,
+    "glyph_transfer": 18
+  },
+  "spans": {
+    "direct_name_resolver": {
+      "file_start": "0x47cd",
+      "file_end_exclusive": "0x47f1",
+      "source_sha256": "aee7b0f11698512a1025b8ce25e85dae842bbe8958278b896ff735c5efa017a0",
+      "fixture_sha256": "aee7b0f11698512a1025b8ce25e85dae842bbe8958278b896ff735c5efa017a0",
+      "unchanged": true
+    },
+    "text_loop_to_glyph_call": {
+      "file_start": "0x4804",
+      "file_end_exclusive": "0x490e",
+      "source_sha256": "0a116a94da2aab3e3ca7663aa0cc65b84d204814fdabb44f977ac09d999af667",
+      "fixture_sha256": "0a116a94da2aab3e3ca7663aa0cc65b84d204814fdabb44f977ac09d999af667",
+      "unchanged": true
+    },
+    "nested_name_resolver": {
+      "file_start": "0x4ecf",
+      "file_end_exclusive": "0x4f29",
+      "source_sha256": "45dee78527f5f1ca88ad32d35cea137f48657045d7fc71e3766489b79a432a09",
+      "fixture_sha256": "45dee78527f5f1ca88ad32d35cea137f48657045d7fc71e3766489b79a432a09",
+      "unchanged": true
+    },
+    "command_dispatch": {
+      "file_start": "0x5257",
+      "file_end_exclusive": "0x5277",
+      "source_sha256": "0c9a40ef196a0fbe4ca5e948c7e058bc73eea91508d25847d59c257b194f8857",
+      "fixture_sha256": "0c9a40ef196a0fbe4ca5e948c7e058bc73eea91508d25847d59c257b194f8857",
+      "unchanged": true
+    },
+    "name_category_pointers": {
+      "file_start": "0x52a7",
+      "file_end_exclusive": "0x52b6",
+      "source_sha256": "5d58049af15d1a669d368e50435ad0e1876d2799cda407cc1e9bab6360d3b9f5",
+      "fixture_sha256": "5d58049af15d1a669d368e50435ad0e1876d2799cda407cc1e9bab6360d3b9f5",
+      "unchanged": true
+    },
+    "font_pointer_initializer": {
+      "file_start": "0x658",
+      "file_end_exclusive": "0x67c",
+      "source_sha256": "922b7e3b055cda71b136d9309ac5acfb3cdd9d44c1cf9ecc3eff27587a6d4c74",
+      "fixture_sha256": "922b7e3b055cda71b136d9309ac5acfb3cdd9d44c1cf9ecc3eff27587a6d4c74",
+      "unchanged": true
+    },
+    "font_pointer_header": {
+      "file_start": "0x80003",
+      "file_end_exclusive": "0x80006",
+      "source_sha256": "d4b55ad1e0b29436b92aa706396570d7dd4ec09be6b18760a37bdb5ad79b98a7",
+      "fixture_sha256": "d4b55ad1e0b29436b92aa706396570d7dd4ec09be6b18760a37bdb5ad79b98a7",
+      "unchanged": true
+    },
+    "glyph_renderer_small_branch": {
+      "file_start": "0x490e",
+      "file_end_exclusive": "0x4997",
+      "source_sha256": "b64c99ac58f5d72fa6e43fd070a4325079475aa3770427e5d9fbc87d0ee509f7",
+      "fixture_sha256": "b64c99ac58f5d72fa6e43fd070a4325079475aa3770427e5d9fbc87d0ee509f7",
+      "unchanged": true
+    },
+    "unit_stat_pointer_consumer": {
+      "file_start": "0x1683",
+      "file_end_exclusive": "0x169b",
+      "source_sha256": "e72dd7eb411d4b869eaeb8d40b1f249d18e71c0e7b4b37b222fe98668eb5c579",
+      "fixture_sha256": "e72dd7eb411d4b869eaeb8d40b1f249d18e71c0e7b4b37b222fe98668eb5c579",
+      "unchanged": true
+    },
+    "pilot_stat_pointer_consumer": {
+      "file_start": "0x16dc",
+      "file_end_exclusive": "0x16f4",
+      "source_sha256": "d7b96a4cc9272ba0618a74ce757c04548f97f92232fe1b13fbfdfd8295a5cc57",
+      "fixture_sha256": "d7b96a4cc9272ba0618a74ce757c04548f97f92232fe1b13fbfdfd8295a5cc57",
+      "unchanged": true
+    },
+    "unit_and_pilot_name_queue": {
+      "file_start": "0xc904",
+      "file_end_exclusive": "0xc925",
+      "source_sha256": "6d2e008cd47cdc426bcc8329d7fe3fc7e26abd00a8276961c1f24c7867881fe7",
+      "fixture_sha256": "6d2e008cd47cdc426bcc8329d7fe3fc7e26abd00a8276961c1f24c7867881fe7",
+      "unchanged": true
+    },
+    "weapon_name_and_stat_consumer": {
+      "file_start": "0xcc56",
+      "file_end_exclusive": "0xcc7d",
+      "source_sha256": "3dd721b34b737a4f5551a4824123bf078b1e876bb47d4d319383906afbf84ff8",
+      "fixture_sha256": "3dd721b34b737a4f5551a4824123bf078b1e876bb47d4d319383906afbf84ff8",
+      "unchanged": true
+    },
+    "unit_weapon_list_producer": {
+      "file_start": "0x1746",
+      "file_end_exclusive": "0x1798",
+      "source_sha256": "5a90971a3e73f9c5639cb1e81128d42994153092cddb5fe525067fbd79f979af",
+      "fixture_sha256": "5a90971a3e73f9c5639cb1e81128d42994153092cddb5fe525067fbd79f979af",
+      "unchanged": true
+    },
+    "weapon_combat_prepare": {
+      "file_start": "0x1c66",
+      "file_end_exclusive": "0x1cc9",
+      "source_sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024",
+      "fixture_sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024",
+      "unchanged": true
+    },
+    "text_mode_command": {
+      "file_start": "0x4e7a",
+      "file_end_exclusive": "0x4e9f",
+      "source_sha256": "2b718c83ae6aeec9aa433183fbc7eec3e112a509c9a2af9f86c5a2f5e2307e8d",
+      "fixture_sha256": "2b718c83ae6aeec9aa433183fbc7eec3e112a509c9a2af9f86c5a2f5e2307e8d",
+      "unchanged": true
+    },
+    "unit_ui_script_bridge": {
+      "file_start": "0x66a9",
+      "file_end_exclusive": "0x66ae",
+      "source_sha256": "c31716aaa82e8305b4fc96f0837b830584ee290268a35448b107beefe61930ee",
+      "fixture_sha256": "c31716aaa82e8305b4fc96f0837b830584ee290268a35448b107beefe61930ee",
+      "unchanged": true
+    },
+    "pilot_ui_script_bridge": {
+      "file_start": "0x66f8",
+      "file_end_exclusive": "0x66fd",
+      "source_sha256": "35671c421e7b5b86cade770519bf3a11e38b6f0fa653fae7672f7e6fdd432047",
+      "fixture_sha256": "35671c421e7b5b86cade770519bf3a11e38b6f0fa653fae7672f7e6fdd432047",
+      "unchanged": true
+    },
+    "short_name_ui_script_bridge": {
+      "file_start": "0x63ab",
+      "file_end_exclusive": "0x63b0",
+      "source_sha256": "ea6d1032bc3158b5c24f37a4694dc2e716a3be0707dcb3ac183c877e9bfb3c5a",
+      "fixture_sha256": "ea6d1032bc3158b5c24f37a4694dc2e716a3be0707dcb3ac183c877e9bfb3c5a",
+      "unchanged": true
+    },
+    "weapon_ui_script_bridge": {
+      "file_start": "0x6719",
+      "file_end_exclusive": "0x671e",
+      "source_sha256": "3fdd8157a3c993093f9926c129e120acb7aa2cec89d18e2473f8a8d2d65cc2e2",
+      "fixture_sha256": "3fdd8157a3c993093f9926c129e120acb7aa2cec89d18e2473f8a8d2d65cc2e2",
+      "unchanged": true
+    },
+    "main_script_dispatch": {
+      "file_start": "0x325",
+      "file_end_exclusive": "0x35b",
+      "source_sha256": "adc17916f482b27d2e16b78cbf7ab4a1f165b5ca1502aab57f738a389ccacebe",
+      "fixture_sha256": "adc17916f482b27d2e16b78cbf7ab4a1f165b5ca1502aab57f738a389ccacebe",
+      "unchanged": true
+    },
+    "opcode_32_dispatch_entry": {
+      "file_start": "0x5efb",
+      "file_end_exclusive": "0x5eff",
+      "source_sha256": "362cfcb00e8242669af1f9f3fdcd77ff14046bbaeb0851c1239e21b30e8d8427",
+      "fixture_sha256": "362cfcb00e8242669af1f9f3fdcd77ff14046bbaeb0851c1239e21b30e8d8427",
+      "unchanged": true
+    },
+    "opcode_1a_1b_entries": {
+      "file_start": "0x5e9b",
+      "file_end_exclusive": "0x5ea3",
+      "source_sha256": "832985ff6eafd4f5e060f927fc67fb7ab8fa05632b36734fccf13f43a6a9f080",
+      "fixture_sha256": "832985ff6eafd4f5e060f927fc67fb7ab8fa05632b36734fccf13f43a6a9f080",
+      "unchanged": true
+    },
+    "ui_subcommand_dispatch": {
+      "file_start": "0xc077",
+      "file_end_exclusive": "0xc07e",
+      "source_sha256": "dc855c2f7f2e26937711ad84dd0609ab32cba7a77316cb0e970440b3494d0160",
+      "fixture_sha256": "dc855c2f7f2e26937711ad84dd0609ab32cba7a77316cb0e970440b3494d0160",
+      "unchanged": true
+    },
+    "unit_pilot_weapon_subcommand_entries": {
+      "file_start": "0xc0c4",
+      "file_end_exclusive": "0xc0ce",
+      "source_sha256": "697b8cc4f5d5327982e8d260c0938edc1bc67b31e1c0fceba5bcb17f066f09ea",
+      "fixture_sha256": "697b8cc4f5d5327982e8d260c0938edc1bc67b31e1c0fceba5bcb17f066f09ea",
+      "unchanged": true
+    },
+    "text_1a_1b_name_entry_callers": {
+      "file_start": "0x8460",
+      "file_end_exclusive": "0x8479",
+      "source_sha256": "4d9777d511342cf5abad419642f9acd9cd594635d153d76d6f97bb6c55f3bab2",
+      "fixture_sha256": "4d9777d511342cf5abad419642f9acd9cd594635d153d76d6f97bb6c55f3bab2",
+      "unchanged": true
+    },
+    "unit_name_template_call": {
+      "file_start": "0x1cdcb",
+      "file_end_exclusive": "0x1cdce",
+      "source_sha256": "c2681b189ba634bb37f5859c0415a2e4b599259d656db2367ffa1852be713eb1",
+      "fixture_sha256": "c2681b189ba634bb37f5859c0415a2e4b599259d656db2367ffa1852be713eb1",
+      "unchanged": true
+    },
+    "full_pilot_template_call": {
+      "file_start": "0x1cde4",
+      "file_end_exclusive": "0x1cde7",
+      "source_sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516",
+      "fixture_sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516",
+      "unchanged": true
+    },
+    "dedicated_pilot_template_call": {
+      "file_start": "0x1d0e5",
+      "file_end_exclusive": "0x1d0e8",
+      "source_sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516",
+      "fixture_sha256": "8082e93175be02472b4f1c5f32a67e1d9a5f4f89a5fee2ea1776dfaf0d5c9516",
+      "unchanged": true
+    },
+    "short_pilot_template_call": {
+      "file_start": "0x1be58",
+      "file_end_exclusive": "0x1be5b",
+      "source_sha256": "f59527f07674ec6665f6fee6279d68f6c1068964a2f33bc7cffb6c658e01d966",
+      "fixture_sha256": "f59527f07674ec6665f6fee6279d68f6c1068964a2f33bc7cffb6c658e01d966",
+      "unchanged": true
+    },
+    "weapon_template_call": {
+      "file_start": "0x1d346",
+      "file_end_exclusive": "0x1d349",
+      "source_sha256": "fe9da06fc3bbeddd78d9035b248bd28652f32b1c4e691bb02653c701f2e3b538",
+      "fixture_sha256": "fe9da06fc3bbeddd78d9035b248bd28652f32b1c4e691bb02653c701f2e3b538",
+      "unchanged": true
+    },
+    "name_pilot_full": {
+      "file_start": "0x354ba",
+      "file_end_exclusive": "0x354c1",
+      "source_sha256": "2ad045a270572ca76fd8dbf73965dc4f0747d44c9f9a3d657aed1df4d475df56",
+      "fixture_sha256": "2ad045a270572ca76fd8dbf73965dc4f0747d44c9f9a3d657aed1df4d475df56",
+      "unchanged": true
+    },
+    "name_pilot_short": {
+      "file_start": "0x35bcf",
+      "file_end_exclusive": "0x35bd3",
+      "source_sha256": "a362c7e4ea33addd56215dd64a74ca6b0568296f8e0ec4d9cc88193179ab5ded",
+      "fixture_sha256": "a362c7e4ea33addd56215dd64a74ca6b0568296f8e0ec4d9cc88193179ab5ded",
+      "unchanged": true
+    },
+    "name_gundam": {
+      "file_start": "0x361d6",
+      "file_end_exclusive": "0x361db",
+      "source_sha256": "ec8547adee680668c1e41b62029ae510f518a974116ab0b86319f337b76d9dc4",
+      "fixture_sha256": "ec8547adee680668c1e41b62029ae510f518a974116ab0b86319f337b76d9dc4",
+      "unchanged": true
+    },
+    "name_beam_saber": {
+      "file_start": "0x368e6",
+      "file_end_exclusive": "0x368ee",
+      "source_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+      "fixture_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+      "unchanged": true
+    },
+    "name_beam_rifle": {
+      "file_start": "0x368ee",
+      "file_end_exclusive": "0x368f6",
+      "source_sha256": "0f12e989825b0a6413486feb86f0033a9ce3b4a676143d659d3a86bff0a3d323",
+      "fixture_sha256": "0f12e989825b0a6413486feb86f0033a9ce3b4a676143d659d3a86bff0a3d323",
+      "unchanged": true
+    },
+    "name_vulcan": {
+      "file_start": "0x372d9",
+      "file_end_exclusive": "0x372de",
+      "source_sha256": "eca694cc7f4722e101e05e89966257f475f810cbb7b68560f402c4514f3573fd",
+      "fixture_sha256": "eca694cc7f4722e101e05e89966257f475f810cbb7b68560f402c4514f3573fd",
+      "unchanged": true
+    },
+    "unit_record": {
+      "file_start": "0x215dc",
+      "file_end_exclusive": "0x215fe",
+      "source_sha256": "b1d43823e0d60b96af7b0258a45002913d4d8cfb9d075ff6f38b1825bdcdb0c8",
+      "fixture_sha256": "b1d43823e0d60b96af7b0258a45002913d4d8cfb9d075ff6f38b1825bdcdb0c8",
+      "unchanged": true
+    },
+    "selected_font_region": {
+      "file_start": "0x80856",
+      "file_end_exclusive": "0x81656",
+      "source_sha256": "72c376581b6fc9532438d9cb4378633ca7a3f62cf265f0b12354bc0efc66162c",
+      "fixture_sha256": "72c376581b6fc9532438d9cb4378633ca7a3f62cf265f0b12354bc0efc66162c",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "reset_trampoline": [
+      0,
+      4
+    ],
+    "resolver_boundary_return": [
+      18417,
+      18418
+    ],
+    "appended_bootstrap": [
+      1572864,
+      1575764
+    ]
+  },
+  "cases": [
+    {
+      "kind": "name_pointer",
+      "label": "pilot_full",
+      "name_key": "0x1003",
+      "expected": 447674,
+      "wram_offset": "0x3000",
+      "actual_bsnes": 447674,
+      "passed": true
+    },
+    {
+      "kind": "name_pointer",
+      "label": "pilot_short",
+      "name_key": "0x1103",
+      "expected": 449487,
+      "wram_offset": "0x3008",
+      "actual_bsnes": 449487,
+      "passed": true
+    },
+    {
+      "kind": "name_pointer",
+      "label": "gundam",
+      "name_key": "0x1227",
+      "expected": 451030,
+      "wram_offset": "0x3010",
+      "actual_bsnes": 451030,
+      "passed": true
+    },
+    {
+      "kind": "name_pointer",
+      "label": "beam_saber",
+      "name_key": "0x1334",
+      "expected": 452838,
+      "wram_offset": "0x3018",
+      "actual_bsnes": 452838,
+      "passed": true
+    },
+    {
+      "kind": "name_pointer",
+      "label": "beam_rifle",
+      "name_key": "0x1338",
+      "expected": 452846,
+      "wram_offset": "0x3020",
+      "actual_bsnes": 452846,
+      "passed": true
+    },
+    {
+      "kind": "name_pointer",
+      "label": "vulcan",
+      "name_key": "0x146a",
+      "expected": 455385,
+      "wram_offset": "0x3028",
+      "actual_bsnes": 455385,
+      "passed": true
+    },
+    {
+      "kind": "unit_weapon_list",
+      "unit_id": 39,
+      "expected_count": 5,
+      "expected_words": [
+        8244,
+        56,
+        1386,
+        8258,
+        2115
+      ],
+      "actual_count": 5,
+      "actual_words": [
+        8244,
+        56,
+        1386,
+        8258,
+        2115
+      ],
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x0",
+      "reading": " ",
+      "expected_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "wram_offset": "0x3100",
+      "actual_bsnes_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x11",
+      "reading": "ー",
+      "expected_sha256": "8ab6e90abd21b8042edcfa1af7d7eb19d8fe84344c3cc3a6355648f14055bf85",
+      "wram_offset": "0x3110",
+      "actual_bsnes_sha256": "8ab6e90abd21b8042edcfa1af7d7eb19d8fe84344c3cc3a6355648f14055bf85",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x91",
+      "reading": "ア",
+      "expected_sha256": "d942adb76ffdd275d9c41bea79ae8008a058bf19042d6ed61a611ad32117e00b",
+      "wram_offset": "0x3120",
+      "actual_bsnes_sha256": "d942adb76ffdd275d9c41bea79ae8008a058bf19042d6ed61a611ad32117e00b",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x93",
+      "reading": "イ",
+      "expected_sha256": "764038e448f8761a3156222ae0fd9f284937c1a984a86e035eecb585df1d6009",
+      "wram_offset": "0x3130",
+      "actual_bsnes_sha256": "764038e448f8761a3156222ae0fd9f284937c1a984a86e035eecb585df1d6009",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x9a",
+      "reading": "カ",
+      "expected_sha256": "2dc3ca6110344ab168c014f90a1b95bd7d03620bbbf82a49a3fa4ba080c3ba77",
+      "wram_offset": "0x3140",
+      "actual_bsnes_sha256": "2dc3ca6110344ab168c014f90a1b95bd7d03620bbbf82a49a3fa4ba080c3ba77",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0x9b",
+      "reading": "ガ",
+      "expected_sha256": "f4da3871e8ae0582f37275b85e192f107e468dc564ecb80e3a9822f1efcaddf7",
+      "wram_offset": "0x3150",
+      "actual_bsnes_sha256": "f4da3871e8ae0582f37275b85e192f107e468dc564ecb80e3a9822f1efcaddf7",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xa4",
+      "reading": "サ",
+      "expected_sha256": "6be89efd7311c559f84ca8a28d9a12f5e3d871dadb5892ffcebf687c40ff8469",
+      "wram_offset": "0x3160",
+      "actual_bsnes_sha256": "6be89efd7311c559f84ca8a28d9a12f5e3d871dadb5892ffcebf687c40ff8469",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xaf",
+      "reading": "ダ",
+      "expected_sha256": "a18823a804a3ead5b6385e6b80e4793dd2600b7d842a23839e2815b2459c3c7e",
+      "wram_offset": "0x3170",
+      "actual_bsnes_sha256": "a18823a804a3ead5b6385e6b80e4793dd2600b7d842a23839e2815b2459c3c7e",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xbf",
+      "reading": "バ",
+      "expected_sha256": "7efbf15bf0d4b5127f61311b2cb8286e94958834b06261f9414abcbb106561c3",
+      "wram_offset": "0x3180",
+      "actual_bsnes_sha256": "7efbf15bf0d4b5127f61311b2cb8286e94958834b06261f9414abcbb106561c3",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xc2",
+      "reading": "ビ",
+      "expected_sha256": "841931632dea3d1b5baa7f5f723a20c7bac95d0fab60d464a2e74b037bcf4bd9",
+      "wram_offset": "0x3190",
+      "actual_bsnes_sha256": "841931632dea3d1b5baa7f5f723a20c7bac95d0fab60d464a2e74b037bcf4bd9",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xc4",
+      "reading": "フ",
+      "expected_sha256": "c92867f21e3a78fd68eee91c9d6a2a36c53d486853efd21f16e9ceab89398bae",
+      "wram_offset": "0x31a0",
+      "actual_bsnes_sha256": "c92867f21e3a78fd68eee91c9d6a2a36c53d486853efd21f16e9ceab89398bae",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xc8",
+      "reading": "ベ",
+      "expected_sha256": "0b4dc178533e0cf931717fc4b5bc1d8438c697b531fe1fb089e89a1e7b3b64ad",
+      "wram_offset": "0x31b0",
+      "actual_bsnes_sha256": "0b4dc178533e0cf931717fc4b5bc1d8438c697b531fe1fb089e89a1e7b3b64ad",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xcf",
+      "reading": "ム",
+      "expected_sha256": "cc0f54a84dd8dd4051d192ff7a5a61df505658194ed25b50fddf898e872c33cc",
+      "wram_offset": "0x31c0",
+      "actual_bsnes_sha256": "cc0f54a84dd8dd4051d192ff7a5a61df505658194ed25b50fddf898e872c33cc",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xd8",
+      "reading": "ラ",
+      "expected_sha256": "cbe9f44cd69abb19bfcfd00b9ea330205145f38a6ca9069bad052b62d6c7624a",
+      "wram_offset": "0x31d0",
+      "actual_bsnes_sha256": "cbe9f44cd69abb19bfcfd00b9ea330205145f38a6ca9069bad052b62d6c7624a",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xda",
+      "reading": "ル",
+      "expected_sha256": "c572d76f944c79cca360f61c1fc10b7e919b42c3c6cdfc33bcb8320612d7e227",
+      "wram_offset": "0x31e0",
+      "actual_bsnes_sha256": "c572d76f944c79cca360f61c1fc10b7e919b42c3c6cdfc33bcb8320612d7e227",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xdb",
+      "reading": "レ",
+      "expected_sha256": "bb2801e598129c1262ba6fc851fdd3c156f7f051436a60d582b431e9f58307dc",
+      "wram_offset": "0x31f0",
+      "actual_bsnes_sha256": "bb2801e598129c1262ba6fc851fdd3c156f7f051436a60d582b431e9f58307dc",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xdc",
+      "reading": "ロ",
+      "expected_sha256": "d3c656ef76addb34ff51cf5d485a9682931dfb3d7f4c715776527b8f92ebcca6",
+      "wram_offset": "0x3200",
+      "actual_bsnes_sha256": "d3c656ef76addb34ff51cf5d485a9682931dfb3d7f4c715776527b8f92ebcca6",
+      "passed": true
+    },
+    {
+      "kind": "glyph_transfer",
+      "glyph": "0xdf",
+      "reading": "ン",
+      "expected_sha256": "17b19f1af40f2ff0fe1d3dcf8f26c16d9049e3a787ca7b2516054fa9781f938b",
+      "wram_offset": "0x3210",
+      "actual_bsnes_sha256": "17b19f1af40f2ff0fe1d3dcf8f26c16d9049e3a787ca7b2516054fa9781f938b",
+      "passed": true
+    }
+  ]
+}

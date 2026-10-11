@@ -1,0 +1,40 @@
+{
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "robot_stat_id": 1,
+  "robot_stat_address": "0x80021af2",
+  "samples": [
+    {
+      "slot": 0,
+      "weapon_id": 1,
+      "name": "ビームサーベル",
+      "base_power": 400,
+      "list_entry": "0x80021b22",
+      "stat_address": "0x8002d228",
+      "name_address": "0x8001d833",
+      "token": "0xf501"
+    },
+    {
+      "slot": 1,
+      "weapon_id": 2,
+      "name": "ビームライフル",
+      "base_power": 550,
+      "list_entry": "0x80021b26",
+      "stat_address": "0x8002d239",
+      "name_address": "0x8001d83b",
+      "token": "0xf502"
+    },
+    {
+      "slot": 2,
+      "weapon_id": 3,
+      "name": "バルカン",
+      "base_power": 300,
+      "list_entry": "0x80021b2a",
+      "stat_address": "0x8002d24a",
+      "name_address": "0x8001d843",
+      "token": "0xf503"
+    }
+  ],
+  "instruction_checks": 24,
+  "relation": "Same weapon ID indexes stat table and display-name dictionary",
+  "caveat": "Static original-byte consumer proof, not a runtime battle trace; power is the base field, not damage"
+}

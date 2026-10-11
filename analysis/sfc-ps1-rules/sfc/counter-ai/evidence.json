@@ -1,0 +1,61 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "independent_bsnes_cases": 34,
+  "passed": 34,
+  "routine_cpu": "0x02D666..0x02D6D5",
+  "choice_cpu": "0x02D69E",
+  "defend_condition": "ceil(core_damage/2) < current_HP and armor_raw*5 > raw_intuition",
+  "raw_intuition_wram": "0x1906+Y",
+  "reaction_wram_not_directly_read": "0x1A06+Y",
+  "armor_raw_wram": "0x1A87+Y",
+  "current_hp_wram": "0x1806+Y",
+  "predicted_damage_wram": "0x0EE7",
+  "working_damage_wram": "0x0E92",
+  "working_hit_wram": "0x0E96",
+  "focus_0400_affects_choice_directly": false,
+  "focus_ui_name_status": "high-confidence identification; flag behavior proven, UI label not rendered",
+  "comparison_stat_label_status": "external exact-byte identity + ROM loader consumer; UI label not rendered",
+  "spans": {
+    "policy_and_defend_evade": {
+      "start": "0x15666",
+      "end_exclusive": "0x156d6",
+      "source_sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37",
+      "fixture_sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37",
+      "unchanged": true
+    },
+    "attacker_effective_intuition": {
+      "start": "0x1b7a",
+      "end_exclusive": "0x1b98",
+      "source_sha256": "e592b4b3897342442a405a0488b20009b9327a846ca3a04895204e96bef38c31",
+      "fixture_sha256": "e592b4b3897342442a405a0488b20009b9327a846ca3a04895204e96bef38c31",
+      "unchanged": true
+    },
+    "defender_effective_intuition": {
+      "start": "0x1c28",
+      "end_exclusive": "0x1c45",
+      "source_sha256": "3d29ff3cf9eeb70c24d839d0e784f289d2ed799bef28c7fcee7945376eb8b615",
+      "fixture_sha256": "3d29ff3cf9eeb70c24d839d0e784f289d2ed799bef28c7fcee7945376eb8b615",
+      "unchanged": true
+    },
+    "focus_flag_setter_and_sp_cost": {
+      "start": "0x16a21",
+      "end_exclusive": "0x16a58",
+      "source_sha256": "f970b756be3431151952fedd161e1f3d1347544498140bf535e473c10a1945b4",
+      "fixture_sha256": "f970b756be3431151952fedd161e1f3d1347544498140bf535e473c10a1945b4",
+      "unchanged": true
+    },
+    "main_call_order": {
+      "start": "0x1513b",
+      "end_exclusive": "0x1515d",
+      "source_sha256": "6b4db249974d8739947ce1bdd48eb33082cccd44aa45962c09b4f2cc3f3db408",
+      "fixture_sha256": "6b4db249974d8739947ce1bdd48eb33082cccd44aa45962c09b4f2cc3f3db408",
+      "unchanged": true
+    }
+  },
+  "limits": [
+    "Only defender policy dispatch and defend/evade decision",
+    "No full weapon AI",
+    "No all-spirit interaction claim",
+    "Reaction may affect core damage upstream and hence lethal guard"
+  ]
+}

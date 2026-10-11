@@ -1,0 +1,119 @@
+{
+  "scope": "Only named Gundam and three linked weapon samples; no ID-equality assumption",
+  "input_hashes": {
+    "sfc_rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_boot_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "gundam": {
+    "sfc_id": 39,
+    "ps1_id": 1,
+    "fields": [
+      {
+        "field": "HP",
+        "sfc_base": 1500,
+        "ps1_base": 1500,
+        "same_base": true,
+        "sfc_after_5": 3000,
+        "ps1_after_5": 2500,
+        "sfc_cost_5": 55000,
+        "ps1_cost_5": 36000
+      },
+      {
+        "field": "EN",
+        "sfc_base": 100,
+        "ps1_base": 100,
+        "same_base": true,
+        "sfc_after_5": 150,
+        "ps1_after_5": 130,
+        "sfc_cost_5": 10000,
+        "ps1_cost_5": 9000
+      },
+      {
+        "field": "limit",
+        "sfc_base": 145,
+        "ps1_base": 185,
+        "same_base": false,
+        "sfc_after_5": 195,
+        "ps1_after_5": 215,
+        "sfc_cost_5": 15000,
+        "ps1_cost_5": 9000
+      },
+      {
+        "field": "armor",
+        "sfc_base": 120,
+        "ps1_base": 120,
+        "same_base": true,
+        "sfc_after_5": 370,
+        "ps1_after_5": 370,
+        "sfc_cost_5": 71000,
+        "ps1_cost_5": 53000
+      },
+      {
+        "field": "move",
+        "sfc_base": 6,
+        "ps1_base": 6,
+        "same_base": true
+      }
+    ],
+    "same_selected_encoded_name_with_terminator": true
+  },
+  "weapons": [
+    {
+      "name": "ビームサーベル",
+      "sfc_stat_id": 52,
+      "ps1_stat_id": 1,
+      "sfc_base_power": 400,
+      "ps1_base_power": 400,
+      "same_base_power": true,
+      "same_selected_encoded_name_with_terminator": true,
+      "sfc_stat_record_file": "0x23485",
+      "ps1_stat_record_ram": "0x8002d228"
+    },
+    {
+      "name": "ビームライフル",
+      "sfc_stat_id": 56,
+      "ps1_stat_id": 2,
+      "sfc_base_power": 550,
+      "ps1_base_power": 550,
+      "same_base_power": true,
+      "same_selected_encoded_name_with_terminator": true,
+      "sfc_stat_record_file": "0x234b5",
+      "ps1_stat_record_ram": "0x8002d239"
+    },
+    {
+      "name": "バルカン",
+      "sfc_stat_id": 362,
+      "ps1_stat_id": 3,
+      "sfc_base_power": 300,
+      "ps1_base_power": 300,
+      "same_base_power": true,
+      "same_selected_encoded_name_with_terminator": true,
+      "sfc_stat_record_file": "0x242e9",
+      "ps1_stat_record_ram": "0x8002d24a"
+    }
+  ],
+  "amuro": {
+    "sfc_id": 3,
+    "sfc_full_name": "アムロ レイ",
+    "ps1_named_candidates": [
+      {
+        "id": 151,
+        "name": "アムロ＝レイ"
+      },
+      {
+        "id": 181,
+        "name": "アムロ＝レイ"
+      }
+    ],
+    "ps1_zero_base_same_name_slot": 10,
+    "one_to_one_scenario_variant_selected": false
+  },
+  "caveats": [
+    "After-5 results are arithmetic from verified tables below caps, not five menu purchases",
+    "Same weapon base power does not imply same range, ammunition, terrain or damage",
+    "Selected name byte equality does not establish full codec or archive compatibility",
+    "SFC armor uses raw times10 from battle consumer; numeric UI rendering separately unverified",
+    "PS1 mobility is not mapped to an equivalent independent SFC field",
+    "Limit has different formula consumers across versions; equal labels do not imply equal effects"
+  ]
+}

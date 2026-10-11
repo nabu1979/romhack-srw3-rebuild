@@ -2,11 +2,17 @@
 
 最初に [REPORT.md](REPORT.md) を読む。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
 
+追加の入口は[同一対象と境界](integration/NAME_AND_BOUNDARY_REPORT.md)。
+
 ## ファイル
 
 - `sfc/`: input identification、改造・成長・戦闘core parser/model、限定65816 interpreter、tests、bsnes改造35件の結果。
 - `sfc/core-runtime/`: 成長18件・戦闘core18件の独立bsnes照合。[対象と再現](sfc/core-runtime/REPORT_ja.md)。
 - `sfc/hit-resolution/`: 共有PRNG・mod100・通常/反撃当否のmodel、bsnes240件の結果。
+- `sfc/name-mapping/`: ガンダム/アムロ/武器3種の名前consumer、辞書、font。独立bsnes25件。
+- `sfc/counter-ai/`: 防御/回避選択のstrict不等号と丸め。独立bsnes34件。
+- `ps1/name-mapping/`: stat ID→name token→dictionary→fontの限定復号。
+- `ps1/flag68/` と `integration/ps1-flag68-runtime/`: 実script命令境界と自作script原VM6件。
 - `ps1/`: self-relative data parser、能力/改造/成長/戦闘coreの静的調査、限定Ghidra script、Python tests、scenario flag候補。
 - `integration/compare_upgrades.py` と `upgrade-comparison.json`: 同じ5段での増分・費用差。ID一致による機体対応はしない。
 - `integration/ps1-helper-runtime/`: 6つの能力加算helper、54境界ケース。
@@ -26,12 +32,16 @@ python verify_results.py
 (cd ps1/scripts && python -m unittest -v test_rule_inspector test_battle_arithmetic)
 (cd sfc/hit-resolution && python -m unittest -v test_hit_rules)
 (cd sfc/core-runtime && python -m unittest -v test_runtime_results)
+(cd sfc/counter-ai && python -m unittest -v test_counter_rules)
+python ps1/name-mapping/scripts/test_name_decoder.py
+(cd ps1/flag68 && python -m unittest -v test_flag_evidence)
 ```
 
 ## 実入力でparser/モデル検査を再現
 
 ```sh
 python sfc/sfc_rules.py /path/to/owned_exact.sfc --output /tmp/sfc-evidence.json
+python sfc/name-mapping/test_name_evidence.py --rom /path/to/owned_exact.sfc
 SFC_ROM=/path/to/owned_exact.sfc python -m unittest discover -s sfc -p 'test_sfc_rules.py' -v
 python ps1/scripts/inspect_srw3_rules.py /path/to/owned_exact_boot.exe --output /tmp/ps1-evidence.json
 python integration/compare_upgrades.py --sfc-evidence /tmp/sfc-evidence.json --ps1-evidence /tmp/ps1-evidence.json --output /tmp/upgrade-comparison.json

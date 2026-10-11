@@ -1,0 +1,1135 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "04e02f00217406838f52baed52b69bad3fc76b4f579b74cb3bff1d77d625e160",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 10,
+  "bootstrap_bytes": 4093,
+  "case_count": 34,
+  "passed": 34,
+  "output_order": [
+    "flags",
+    "working_damage",
+    "working_hit",
+    "out_of_scope_route",
+    "raw_intuition"
+  ],
+  "spans": {
+    "policy_and_defend_evade": {
+      "start": "0x15666",
+      "end_exclusive": "0x156d6",
+      "source_sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37",
+      "fixture_sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37",
+      "unchanged": true
+    },
+    "attacker_effective_intuition": {
+      "start": "0x1b7a",
+      "end_exclusive": "0x1b98",
+      "source_sha256": "e592b4b3897342442a405a0488b20009b9327a846ca3a04895204e96bef38c31",
+      "fixture_sha256": "e592b4b3897342442a405a0488b20009b9327a846ca3a04895204e96bef38c31",
+      "unchanged": true
+    },
+    "defender_effective_intuition": {
+      "start": "0x1c28",
+      "end_exclusive": "0x1c45",
+      "source_sha256": "3d29ff3cf9eeb70c24d839d0e784f289d2ed799bef28c7fcee7945376eb8b615",
+      "fixture_sha256": "3d29ff3cf9eeb70c24d839d0e784f289d2ed799bef28c7fcee7945376eb8b615",
+      "unchanged": true
+    },
+    "focus_flag_setter_and_sp_cost": {
+      "start": "0x16a21",
+      "end_exclusive": "0x16a58",
+      "source_sha256": "f970b756be3431151952fedd161e1f3d1347544498140bf535e473c10a1945b4",
+      "fixture_sha256": "f970b756be3431151952fedd161e1f3d1347544498140bf535e473c10a1945b4",
+      "unchanged": true
+    },
+    "main_call_order": {
+      "start": "0x1513b",
+      "end_exclusive": "0x1515d",
+      "source_sha256": "6b4db249974d8739947ce1bdd48eb33082cccd44aa45962c09b4f2cc3f3db408",
+      "fixture_sha256": "6b4db249974d8739947ce1bdd48eb33082cccd44aa45962c09b4f2cc3f3db408",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "reset_trampoline": [
+      0,
+      4
+    ],
+    "same_bank_call_adapter": [
+      98048,
+      98052
+    ],
+    "bootstrap": [
+      1572864,
+      1576957
+    ],
+    "out_of_scope_route1": [
+      87766,
+      87774
+    ],
+    "out_of_scope_route2": [
+      87850,
+      87858
+    ],
+    "out_of_scope_route3": [
+      87971,
+      87979
+    ]
+  },
+  "cases": [
+    {
+      "name": "armor40_intuition199",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 40,
+        "intuition_raw": 199,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        199
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        199
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor40_intuition200",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 40,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor40_intuition201",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 40,
+        "intuition_raw": 201,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        201
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        201
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor41_intuition200",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor41_intuition204",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 204,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        204
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        204
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor41_intuition205",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 205,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        205
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        205
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor42_intuition205",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 42,
+        "intuition_raw": 205,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        205
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        205
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor0_intuition0",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 0,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "armor255_intuition255",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 255,
+        "intuition_raw": 255,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        255
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        255
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage200_hp100",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 200,
+        "current_hp": 100,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        200,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        200,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage200_hp101",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 200,
+        "current_hp": 101,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage201_hp100",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 201,
+        "working_damage": 201,
+        "current_hp": 100,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage201_hp101",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 201,
+        "working_damage": 201,
+        "current_hp": 101,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage201_hp102",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 201,
+        "working_damage": 201,
+        "current_hp": 102,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage199_hp100",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 199,
+        "working_damage": 199,
+        "current_hp": 100,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        199,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        199,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage199_hp101",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 199,
+        "working_damage": 199,
+        "current_hp": 101,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        99,
+        99,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        448,
+        99,
+        99,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage0_hp0",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 0,
+        "working_damage": 0,
+        "current_hp": 0,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        0,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        0,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage0_hp1",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 0,
+        "working_damage": 0,
+        "current_hp": 1,
+        "maximum_hp": 2000,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        0,
+        99,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        448,
+        0,
+        99,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage65535_hp32768",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 65535,
+        "working_damage": 65535,
+        "current_hp": 32768,
+        "maximum_hp": 32768,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        65535,
+        49,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        704,
+        65535,
+        49,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "damage65535_hp32769",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 65535,
+        "working_damage": 65535,
+        "current_hp": 32769,
+        "maximum_hp": 32769,
+        "armor_raw": 100,
+        "intuition_raw": 0,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        32767,
+        99,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        448,
+        32767,
+        99,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "focusflag0_reaction0",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 0,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "focusflag0_reaction255",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 255,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "focusflag1024_reaction0",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": true,
+      "reaction_raw": 0,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "focusflag1024_reaction255",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": true,
+      "reaction_raw": 255,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "hit_input0",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 0,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        0,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        0,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "hit_input100",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 100,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        100,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        100,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "hit_input255",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 255,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        255,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        255,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode00",
+      "input": {
+        "policy": 0,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 1000,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        192,
+        201,
+        99,
+        1,
+        200
+      ],
+      "actual_bsnes": [
+        192,
+        201,
+        99,
+        1,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode80_below",
+      "input": {
+        "policy": 128,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 99,
+        "maximum_hp": 201,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode80_equal",
+      "input": {
+        "policy": 128,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 100,
+        "maximum_hp": 201,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        704,
+        201,
+        49,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode80_above",
+      "input": {
+        "policy": 128,
+        "predicted_damage": 200,
+        "working_damage": 201,
+        "current_hp": 101,
+        "maximum_hp": 201,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        192,
+        201,
+        99,
+        2,
+        200
+      ],
+      "actual_bsnes": [
+        192,
+        201,
+        99,
+        2,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode40_lethal",
+      "input": {
+        "policy": 64,
+        "predicted_damage": 201,
+        "working_damage": 201,
+        "current_hp": 201,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        100,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "mode40_nonlethal",
+      "input": {
+        "policy": 64,
+        "predicted_damage": 201,
+        "working_damage": 201,
+        "current_hp": 202,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        192,
+        201,
+        99,
+        3,
+        200
+      ],
+      "actual_bsnes": [
+        192,
+        201,
+        99,
+        3,
+        200
+      ],
+      "passed": true
+    },
+    {
+      "name": "separate_working_damage",
+      "input": {
+        "policy": 192,
+        "predicted_damage": 200,
+        "working_damage": 1001,
+        "current_hp": 101,
+        "maximum_hp": 2000,
+        "armor_raw": 41,
+        "intuition_raw": 200,
+        "working_hit": 99,
+        "weapon_flags": 192
+      },
+      "focus_flag_0400": false,
+      "reaction_raw": 60,
+      "expected": [
+        448,
+        500,
+        99,
+        0,
+        200
+      ],
+      "actual_bsnes": [
+        448,
+        500,
+        99,
+        0,
+        200
+      ],
+      "passed": true
+    }
+  ]
+}

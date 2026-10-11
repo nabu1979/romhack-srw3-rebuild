@@ -17,19 +17,28 @@
     "sfc_hit": 4,
     "sfc_core_results": 3,
     "ps1_parser": 7,
-    "ps1_arithmetic_model": 10
+    "ps1_arithmetic_model": 10,
+    "sfc_counter_ai": 5,
+    "sfc_name_mapping": 8,
+    "ps1_name_decoder": 10,
+    "ps1_flag_evidence": 3
   },
   "independent_execution": {
     "sfc_bsnes": {
       "upgrade": 35,
       "hit_resolution": 240,
       "growth": 18,
-      "battle_core": 18
+      "battle_core": 18,
+      "counter_ai": 34,
+      "name_pointer": 6,
+      "unit_weapon_list": 1,
+      "glyph_transfer": 18
     },
     "ps1_redux_openbios": {
       "stat_helpers": 54,
       "terrain_helper": 100,
-      "hit_scheduler": 128
+      "hit_scheduler": 128,
+      "flag_vm": 6
     }
   },
   "self_authored_interpreter_cases": {
@@ -38,7 +47,19 @@
     "sfc_battle_core": 100
   },
   "full_gameplay_verified": false,
-  "named_entity_cross_version_mapping_verified": false,
+  "named_entity_cross_version_mapping_verified": {
+    "gundam": {
+      "sfc_id": 39,
+      "ps1_id": 1
+    },
+    "weapons": 3,
+    "amuro_variant_selected": false
+  },
   "ci_workflow": "none in repository at parent commit 267bdd5e670a163b197e1204eb0cdefd0726e316",
-  "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save"
+  "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
+  "static_instruction_checks": {
+    "ps1_name_and_font": 31,
+    "ps1_name_dispatch": 4,
+    "ps1_weapon_path": 24
+  }
 }

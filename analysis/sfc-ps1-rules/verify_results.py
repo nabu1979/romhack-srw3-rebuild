@@ -20,6 +20,14 @@ def main():
     assert core['case_count'] == core['passed'] == len(core['cases']) == 36
     assert all(c['passed'] for c in core['cases'])
     assert all(v['unchanged'] for v in core['spans'].values())
+    for folder, count in [('counter-ai',34),('name-mapping',25)]:
+        extra = read(f'sfc/{folder}/bsnes_results.json')
+        assert extra['case_count'] == extra['passed'] == len(extra['cases']) == count
+        assert all(c['passed'] for c in extra['cases'])
+        assert all(v['unchanged'] for v in extra['spans'].values())
+    flag = read('integration/ps1-flag68-runtime/results/runtime.json')
+    assert flag['all_pass'] and len(flag['cases']) == 6 and all(c['pass'] for c in flag['cases'])
+    assert read('integration/ps1-flag68-runtime/results/probe-manifest.json')['original_payload_unchanged']
     hit = read('sfc/hit-resolution/bsnes_results.json')
     assert hit['case_count'] == hit['passed'] == len(hit['cases']) == 240
     assert all(v['unchanged'] for v in hit['spans'].values())
@@ -53,10 +61,18 @@ def main():
             '--ps1-evidence',str(ROOT/'ps1/rule-evidence.json'),
             '--output',str(output)], check=True, stdout=subprocess.DEVNULL)
         assert json.loads(output.read_text()) == read('integration/upgrade-comparison.json')
+        named = pathlib.Path(temp)/'named.json'
+        subprocess.run([sys.executable,str(ROOT/'integration/compare_named_units.py'),
+            '--sfc-names',str(ROOT/'sfc/name-mapping/evidence.json'),
+            '--ps1-names',str(ROOT/'ps1/name-mapping/name-evidence.json'),
+            '--ps1-weapons',str(ROOT/'ps1/name-mapping/weapon-path-evidence.json'),
+            '--upgrades',str(ROOT/'integration/upgrade-comparison.json'),
+            '--output',str(named)],check=True,stdout=subprocess.DEVNULL)
+        assert json.loads(named.read_text()) == read('integration/named-unit-comparison.json')
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 35 SFC upgrade + 36 SFC growth/core + 240 SFC hit + 54 PS1 helper + 100 PS1 terrain + 128 PS1 scheduler calls; comparison and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 370 bounded SFC bsnes + 288 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Scope: full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':
