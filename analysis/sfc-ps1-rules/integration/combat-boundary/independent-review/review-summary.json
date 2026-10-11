@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "review_status": "passed_for_declared_bounded_contract",
+  "producer_sources_frozen": true,
+  "sources_match_owned_revisions": true,
+  "audit_emulator_runs": 0,
+  "audit_source_mutations": 0,
+  "audit_binary_outputs": 0,
+  "resolved_findings": [
+    "PS1 tail signed HP-sum overflow rejected",
+    "SFC cross-CPU source/span/schema assertions fail closed",
+    "Dangling PS1 output/runtime symlinks rejected before launch",
+    "Live unresolved-class/readiness/shield invariants pinned",
+    "SFC popup-mask versus combat-byte domain established for scenario0/tileset2",
+    "Parent aggregate API reconstructs every published cross-CPU row and rejects corruption"
+  ],
+  "tests": {
+    "independent": {
+      "normal": 15,
+      "optimized": 15,
+      "status": "passed"
+    },
+    "sfc_host": {
+      "normal": 12,
+      "optimized": 12,
+      "status": "passed"
+    },
+    "ps1_host": {
+      "normal": 25,
+      "optimized": 25,
+      "status": "passed"
+    },
+    "comparison_host": {
+      "normal": 10,
+      "optimized": 10,
+      "status": "passed"
+    },
+    "live_adapter_host": {
+      "normal": 17,
+      "optimized": 17,
+      "status": "passed"
+    },
+    "terrain_host": {
+      "normal": 4,
+      "optimized": 4,
+      "status": "passed"
+    },
+    "aggregate_host": {
+      "normal": 11,
+      "optimized": 11,
+      "status": "passed"
+    },
+    "distinct_test_methods_per_mode": 94
+  },
+  "saved_evidence": {
+    "sfc_cpu_rows": 77,
+    "native_ps1_fixture_cases": 94,
+    "mips_candidate_cases": 183,
+    "cross_cpu_rows": 77,
+    "cross_cpu_distinct_final_inputs": 70,
+    "normal_optimized_saved_audit_identical": true
+  },
+  "live_reproduction": {
+    "exact_source_regeneration_matches_frozen_evidence": true,
+    "evidence_sha256": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a",
+    "native_saved_damage": [
+      336,
+      326
+    ],
+    "sfc_prepared_damage_cores": [
+      325,
+      357
+    ],
+    "sfc_prepared_hit_cores": [
+      99,
+      86
+    ],
+    "target_weapon_policy": "User-selected exclusion of upgrades on both sides",
+    "target_weapon_power": [
+      350,
+      420
+    ],
+    "raw_enemy_weapon_stage": 3,
+    "raw_enemy_effective_weapon_power": 500,
+    "target_upgrade_contribution": 0,
+    "menu_cost_display_changes_performed": false,
+    "final_live_port_ready": false
+  },
+  "terrain": {
+    "first_scenario_tileset": 2,
+    "rle_file_start": "0x2fb1c",
+    "rle_file_end_exclusive": "0x2fb3e",
+    "rle_sha256": "49a8b2c4d1bbce605019adb4f719b16fa370708e71eee93529b6003235f0166c",
+    "decoded_class_count": 256,
+    "decoded_class_minimum": 0,
+    "decoded_class_maximum": 49,
+    "producer_high_bits_absent": true,
+    "class20_replacement_values": [
+      20,
+      33,
+      21,
+      21,
+      22,
+      22,
+      0,
+      0
+    ],
+    "same_label_classes": [
+      24,
+      36,
+      37,
+      38
+    ],
+    "hit_percent": 100,
+    "damage_percent": 100,
+    "exact_sfc_class": null,
+    "scope": "First-scenario metadata, original tileset2 RLE producer and reviewed class20 substitution only; no all-map or arbitrary raw-class claim"
+  },
+  "publication": {
+    "audited_producer_files": 51,
+    "utf8_text_only": true,
+    "copied_rom_exe_ram_font_binary_payloads": false,
+    "sfc_labeled_short_instruction_anchor_bytes": 64,
+    "note": "Short labeled source anchors are intentionally present; zero-original-byte claim is not made."
+  },
+  "remaining_limits": [
+    "Only one existing natural battle is reconstructed; no new natural gameplay execution",
+    "Native PS1 helper bodies are neutral adapters in the isolated fixture",
+    "New final MIPS candidate is not linked to the previous prepared-core candidate or natural result consumer",
+    "RNG ownership, native hit/critical production, status/result translation and shield/final-rule adoption unresolved",
+    "Terrain consensus only PS1 mode9/state1/tile24 and SFC scenario0/tileset2; exact SFC class remains null",
+    "Diagnostic SFC levels are observed PS1 levels; campaign starting-level policy not selected",
+    "Weapon-upgrade menu/payment/display removal is not implemented by this adapter",
+    "Maps/deployment and original inputs/saves unchanged"
+  ],
+  "assembled_public_package": {
+    "new_source_files_reviewed": [
+      "verify_saved.py",
+      "test_saved.py"
+    ],
+    "report_reviewed": true,
+    "aggregate_cli_normal_and_optimized": "PASS",
+    "unexpected_code_or_result_copy_differences": []
+  }
+}

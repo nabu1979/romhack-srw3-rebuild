@@ -1,0 +1,410 @@
+{
+  "source_sha256": {
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "method": "Static original consumers plus private original-font glyph inspection; no new game execution.",
+  "slot_mapping": {
+    "ps1_display_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "sfc_display_order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "labels": [
+      "空",
+      "陸",
+      "海",
+      "宇/宇宙"
+    ],
+    "space": {
+      "ps1_slot": 3,
+      "sfc_slot": 1
+    }
+  },
+  "coefficient_consensus_contract": {
+    "semantic": "space",
+    "ps1_slot": 3,
+    "sfc_slot": 1,
+    "ps1_tile_label": "宇宙空間",
+    "sfc_tile_label": "宇宙",
+    "sfc_exact_tile_class": null,
+    "sfc_scope": {
+      "scenario_index": 0,
+      "tileset_selector": 2,
+      "raw_class_domain": "0..63 via original producer; relevant stream max49"
+    },
+    "sfc_same_label_class_candidates": [
+      24,
+      36,
+      37,
+      38
+    ],
+    "sfc_candidate_tile_damage_percent": 100,
+    "sfc_candidate_tile_hit_percent": 100,
+    "tile_damage_percent": 100,
+    "tile_hit_percent": 100,
+    "coefficient_basis": "Source-derived agreement of all same-label SFC space candidates; not neutral injection",
+    "scope": "Bounded semantic coefficient consensus proven; exact class remains nonunique."
+  },
+  "native_actors": [
+    {
+      "robot_id": 211,
+      "pilot_id": 170,
+      "weapon_id": 784,
+      "weapon_slot": 2,
+      "weapon_stage": 0,
+      "robot_rank_source_cpu": "0x800250b0",
+      "robot_rank_mask": 7,
+      "pilot_rank_source_cpu": "0x80029ff0",
+      "pilot_rank_mask": 7,
+      "weapon_rank_source_cpu": "0x80030632",
+      "weapon_rank_mask": 3,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "weapon_rank": 3,
+      "joint_percent": 120,
+      "weapon_percent": 100
+    },
+    {
+      "robot_id": 224,
+      "pilot_id": 322,
+      "weapon_id": 825,
+      "weapon_slot": 1,
+      "weapon_stage": 3,
+      "robot_rank_source_cpu": "0x800253f6",
+      "robot_rank_mask": 7,
+      "pilot_rank_source_cpu": "0x8002b3c2",
+      "pilot_rank_mask": 7,
+      "weapon_rank_source_cpu": "0x800308eb",
+      "weapon_rank_mask": 3,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "weapon_rank": 3,
+      "joint_percent": 120,
+      "weapon_percent": 100
+    }
+  ],
+  "sfc_same_label_space_pairs": {
+    "24": {
+      "hit_percent": 100,
+      "damage_percent": 100,
+      "pair_cpu": "0x9e4b",
+      "name_pointer_cpu": "0x6f30e"
+    },
+    "36": {
+      "hit_percent": 100,
+      "damage_percent": 100,
+      "pair_cpu": "0x9e63",
+      "name_pointer_cpu": "0x6f326"
+    },
+    "37": {
+      "hit_percent": 100,
+      "damage_percent": 100,
+      "pair_cpu": "0x9e65",
+      "name_pointer_cpu": "0x6f328"
+    },
+    "38": {
+      "hit_percent": 100,
+      "damage_percent": 100,
+      "pair_cpu": "0x9e67",
+      "name_pointer_cpu": "0x6f32a"
+    }
+  },
+  "sfc_raw_class_domain": {
+    "scope": "Original first scenario0, tileset2 class producer and class20 replacement",
+    "tileset_selector": 2,
+    "rle_start_file": "0x2fb1c",
+    "rle_end_exclusive_file": "0x2fb3e",
+    "rle_sha256": "49a8b2c4d1bbce605019adb4f719b16fa370708e71eee93529b6003235f0166c",
+    "expanded_count": 256,
+    "expanded_sha256": "c2bdd54aa0f2f35b9a4953348d8805f31c0242d86c187d8d25c7cb4e378851bc",
+    "minimum_raw_class": 0,
+    "maximum_raw_class": 49,
+    "high_bit_values_count": 0,
+    "class20_replacement_values": [
+      20,
+      33,
+      21,
+      21,
+      22,
+      22,
+      0,
+      0
+    ],
+    "limit": "Not a proof for arbitrary corrupted state or other tilesets; no tile matrix is extracted."
+  },
+  "tile_identity_limit": "Exact SFC space class is nonunique. Same-label candidate bonus consensus is100/100; target coefficients are supplied only as a semantic candidate consensus, not an exact class identification.",
+  "ps1_spans": {
+    "joint_selector": {
+      "start_cpu": "0x8007bc0c",
+      "end_exclusive_cpu": "0x8007be38",
+      "sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc"
+    },
+    "weapon_selector": {
+      "start_cpu": "0x8007b794",
+      "end_exclusive_cpu": "0x8007b938",
+      "sha256": "c49347a4a549258c9850fb356848d8e5f08c6c343b318739f6176537ce5707db"
+    },
+    "tile_damage_selector": {
+      "start_cpu": "0x8007b730",
+      "end_exclusive_cpu": "0x8007b794",
+      "sha256": "18a795f65a67f77474a09e57a973e4eccbd0ab52fd90a6250fea839bd89c7628"
+    },
+    "tile_hit_selector": {
+      "start_cpu": "0x8007b1d4",
+      "end_exclusive_cpu": "0x8007b24c",
+      "sha256": "15902377560358c90ad1e05bc5b63b82f4a326a0811e06199bd8af6748feed8d"
+    },
+    "status_rank_print_order": {
+      "start_cpu": "0x80099404",
+      "end_exclusive_cpu": "0x80099434",
+      "sha256": "f1383e05e566e2437cdca1389ef8521ebc62b6668506cc3a02b5211d7d6238fa"
+    },
+    "status_space_rank_consumer": {
+      "start_cpu": "0x800727d0",
+      "end_exclusive_cpu": "0x8007281c",
+      "sha256": "b15b9b91fc07a3df38bc07e457e4566da5e58ae97f3c180e2036b448188dcc92"
+    },
+    "status_template_resolver": {
+      "start_cpu": "0x80071720",
+      "end_exclusive_cpu": "0x8007178c",
+      "sha256": "fa12670147598db54c49a4fdac980619f75f1d7830e26e7bfc4ad74f9ef35f4b"
+    },
+    "glyph_prefix_consumer": {
+      "start_cpu": "0x800717a8",
+      "end_exclusive_cpu": "0x800717e8",
+      "sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf"
+    },
+    "font_consumer": {
+      "start_cpu": "0x8006f7b0",
+      "end_exclusive_cpu": "0x8006f7cc",
+      "sha256": "fe8edf92700044329313eb04993f13c54ff50e56f0da7b17a2cbc991405f75e5"
+    },
+    "status_template": {
+      "start_cpu": "0x80035241",
+      "end_exclusive_cpu": "0x8003535a",
+      "sha256": "cf41896a2a70bcc60bd3ec0de79a11db786f32f5c36b151345bd04d8af3232d9"
+    },
+    "tile_cursor_consumer": {
+      "start_cpu": "0x8009aac0",
+      "end_exclusive_cpu": "0x8009aaf4",
+      "sha256": "98dce1b18ffb0eb880ffea23f9a8742636f2f3b893715479a53a9875460b9b92"
+    },
+    "tile_name_queue": {
+      "start_cpu": "0x8009ad10",
+      "end_exclusive_cpu": "0x8009ad48",
+      "sha256": "cdc0fd7bfc160026216b0ab2ecfeb9f026cab7589178ff7fb9429c792a1ab227"
+    },
+    "tile_dictionary_dispatch": {
+      "start_cpu": "0x80070f44",
+      "end_exclusive_cpu": "0x80070f64",
+      "sha256": "6583ae145b89b9921845674c3a4b976c05571c7ec92eaed39655feaca0fc4d31"
+    },
+    "tile24_name": {
+      "start_cpu": "0x8001b643",
+      "end_exclusive_cpu": "0x8001b64c",
+      "sha256": "8d2e4c854a647e1363337d1b42441961949960bbf8c699c1a79c052fe27de5c7"
+    }
+  },
+  "sfc_spans": {
+    "joint_decode": {
+      "start_file": "0x16dc",
+      "end_exclusive_file": "0x1746",
+      "sha256": "be2275711e10b117416c068fea620e6eb2cca46a85db4c52b8c32c1eaf520849"
+    },
+    "joint_coefficients": {
+      "start_file": "0x1b98",
+      "end_exclusive_file": "0x1ba7",
+      "sha256": "6c7a5ca4ea7cd489b3f1b1cff1e2af195760834710a9a8e98e8a001da1695c38"
+    },
+    "weapon_coefficients": {
+      "start_file": "0x1cc9",
+      "end_exclusive_file": "0x1cd1",
+      "sha256": "2790d0191d9ee3fff488d76b33b842c08bf71b8a897d5dd4139d8396d37eeb7b"
+    },
+    "combat_slot_and_tile_selector": {
+      "start_file": "0x1cd1",
+      "end_exclusive_file": "0x1d1e",
+      "sha256": "a3ad0f9b4f6e58af1ebe61eed110e003b12258fc252c5f7c1948f765055bf049"
+    },
+    "combined_status_rank_order": {
+      "start_file": "0xc98c",
+      "end_exclusive_file": "0xc9c2",
+      "sha256": "5a7265d2f0bb479faf763cce0d58dc078d7388ce9cf81590854a22feef9c8d7e"
+    },
+    "unit_status_rank_order": {
+      "start_file": "0xcae4",
+      "end_exclusive_file": "0xcb06",
+      "sha256": "88f770d3eadc2983da33e3e0550331ebfe4e5c52c32e60bdbfd23af170b0d9ad"
+    },
+    "status_terrain_template": {
+      "start_file": "0x1ce47",
+      "end_exclusive_file": "0x1ce6c",
+      "sha256": "1aab10524f44fe574baf77dce268b0e67a59e90dff4574d328bf9f65d0094f64"
+    },
+    "font_initializer": {
+      "start_file": "0x658",
+      "end_exclusive_file": "0x67c",
+      "sha256": "922b7e3b055cda71b136d9309ac5acfb3cdd9d44c1cf9ecc3eff27587a6d4c74"
+    },
+    "wide_glyph_consumer_4bpp": {
+      "start_file": "0x4bc6",
+      "end_exclusive_file": "0x4bf3",
+      "sha256": "a6f33a7237f7c079804b31ffaa458ec10b70d475f9883e881009f2cc34c54604"
+    },
+    "glyph_prefix_consumer": {
+      "start_file": "0x4828",
+      "end_exclusive_file": "0x4843",
+      "sha256": "9ddb9e078ce0e16225aef31744cdc6776a6c9ec75322bc74a95764d27293ed2a"
+    },
+    "tile_popup_producer": {
+      "start_file": "0xc63d",
+      "end_exclusive_file": "0xc67b",
+      "sha256": "15ae95166399334dedfd8c291b960ba3471e17d5041b6e04916c4348981c7ac9"
+    },
+    "tile_popup_name_template": {
+      "start_file": "0x1c63b",
+      "end_exclusive_file": "0x1c641",
+      "sha256": "7d1a9ac86de1e298cf6019a6cdd5d7a8d2bfa39320ddb2283d11416e95e55cdf"
+    },
+    "nested_dictionary_resolver": {
+      "start_file": "0x4ecf",
+      "end_exclusive_file": "0x4f29",
+      "sha256": "45dee78527f5f1ca88ad32d35cea137f48657045d7fc71e3766489b79a432a09"
+    },
+    "tile_dictionary_category_pointer": {
+      "start_file": "0x52bc",
+      "end_exclusive_file": "0x52bf",
+      "sha256": "382ccf072e3c192ee5622e5e56f74c6836de07fe5aefbddaee4a0fdc7f0483fa"
+    },
+    "space_name": {
+      "start_file": "0x373b5",
+      "end_exclusive_file": "0x373ba",
+      "sha256": "e0d03e809bf07a84c919cb16b8caee6dc4e7233ca3bdc61f2a1a51cc74a43d4f"
+    },
+    "first_scenario_tileset_selector": {
+      "start_file": "0xb87b",
+      "end_exclusive_file": "0xb8b3",
+      "sha256": "8d1a82a8d18413630c6aba0e1edb62a1918d8631488e3e4af173d370b065473d"
+    },
+    "first_scenario_metadata": {
+      "start_file": "0x30000",
+      "end_exclusive_file": "0x30007",
+      "sha256": "b3b9cf5c354a0fb110cee8cd62d23cda014c9c0e9e02b8e72761194ed18658de"
+    },
+    "class_lookup_producer": {
+      "start_file": "0xb92a",
+      "end_exclusive_file": "0xb97b",
+      "sha256": "dabcb19c6f1ff58a174c2294afecd2d3b70007ff7fa8f1a9b14004cf55269d3b"
+    },
+    "tileset2_class_rle_pointer": {
+      "start_file": "0x2fab2",
+      "end_exclusive_file": "0x2fab4",
+      "sha256": "e9e5decc58f4b77ee22f52e4159c162480fb348f1cc35a8e7adb500f2adcb090"
+    },
+    "tileset2_class_rle": {
+      "start_file": "0x2fb1c",
+      "end_exclusive_file": "0x2fb3e",
+      "sha256": "49a8b2c4d1bbce605019adb4f719b16fa370708e71eee93529b6003235f0166c"
+    },
+    "class20_replacement": {
+      "start_file": "0xbd85",
+      "end_exclusive_file": "0xbdb8",
+      "sha256": "46ddaa6579b586d0e91b759bfbce309b276bde345d6689dcc545d96099f7a418"
+    }
+  },
+  "ps1_glyphs": [
+    {
+      "code": "0x1b6",
+      "reading": "空",
+      "start_cpu": "0x8003b664",
+      "bytes": 32,
+      "sha256": "1625b7a9bb2171c222a8f4265ac191f51965fa84a5ead5fd0430c4c704e0df2b"
+    },
+    {
+      "code": "0x1f1",
+      "reading": "陸",
+      "start_cpu": "0x8003bdc4",
+      "bytes": 32,
+      "sha256": "294d614b25907dcbba139d614fb0e228aafe4cc37d6975d58a8deb6a44ab8f25"
+    },
+    {
+      "code": "0x14f",
+      "reading": "海",
+      "start_cpu": "0x8003a984",
+      "bytes": 32,
+      "sha256": "f3c2898d8feaa2dc3ec4fb6db324ba68989eba3f6788089a4583043be8df5ece"
+    },
+    {
+      "code": "0x50d",
+      "reading": "宇",
+      "start_cpu": "0x80042144",
+      "bytes": 32,
+      "sha256": "3fd1911c0e93a9d21865b9b1f7ce6183f630774f0151fc888ac18e97091b699d"
+    },
+    {
+      "code": "0x50e",
+      "reading": "宙",
+      "start_cpu": "0x80042164",
+      "bytes": 32,
+      "sha256": "11f52bbf310e4d2e921ff3fa4ccf571d9b792167a4f20557efb042892bf3aecd"
+    },
+    {
+      "code": "0x260",
+      "reading": "間",
+      "start_cpu": "0x8003cba4",
+      "bytes": 32,
+      "sha256": "a6f2688cb3d3270417d2e4f1b5e78c549a5312e98d19f0f5a5b8cf829b8e255e"
+    }
+  ],
+  "sfc_glyphs": [
+    {
+      "code": "0x1b6",
+      "reading": "空",
+      "start_file": "0x82f16",
+      "bytes": 32,
+      "sha256": "d5bbc64d21b6164ae1061599957cce4bfe698c35a0658f067376ee631a859ce8"
+    },
+    {
+      "code": "0x1f1",
+      "reading": "陸",
+      "start_file": "0x83676",
+      "bytes": 32,
+      "sha256": "6f11f1d5c66cc329d5c8bb9d579f927e1c77c91426c5ba08d40a85dc517cc7c1"
+    },
+    {
+      "code": "0x14f",
+      "reading": "海",
+      "start_file": "0x82236",
+      "bytes": 32,
+      "sha256": "bd0c57907f36890e26c15ee4dafcc5e31dc46f9f3aac3d3e25835407626a8f45"
+    },
+    {
+      "code": "0x16c",
+      "reading": "宇",
+      "start_file": "0x825d6",
+      "bytes": 32,
+      "sha256": "8924c6552efba0b70a4cfcef6845ffacadcf518a95287f23fde6a6f7755a78d2"
+    },
+    {
+      "code": "0x16d",
+      "reading": "宙",
+      "start_file": "0x825f6",
+      "bytes": 32,
+      "sha256": "7604cbd8936c59bc53ab243406dd5b8dc9489800d2a2de11538cc740a5d906dd"
+    }
+  ],
+  "remaining_unknowns": [
+    "Exact SFC class among the four same-label variants",
+    "All non-mode9/state1/tile24 mappings and other SFC tilesets",
+    "Meaning of SFC fifth decoded slot",
+    "Whether shared UI letter grades imply equal numeric rank scales; they are not assumed"
+  ]
+}

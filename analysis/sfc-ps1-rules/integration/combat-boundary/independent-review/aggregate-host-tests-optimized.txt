@@ -1,0 +1,16 @@
+test_genuine (test_saved.SavedBoundary.test_genuine) ... ok
+test_reject_automatic_ready_claim (test_saved.SavedBoundary.test_reject_automatic_ready_claim) ... ok
+test_reject_candidate_result (test_saved.SavedBoundary.test_reject_candidate_result) ... ok
+test_reject_changed_comparison (test_saved.SavedBoundary.test_reject_changed_comparison) ... ok
+test_reject_critical_draw (test_saved.SavedBoundary.test_reject_critical_draw) ... ok
+test_reject_final_damage (test_saved.SavedBoundary.test_reject_final_damage) ... ok
+test_reject_live_stage (test_saved.SavedBoundary.test_reject_live_stage) ... ok
+test_reject_missing_original_row (test_saved.SavedBoundary.test_reject_missing_original_row) ... ok
+test_reject_published_cross_row (test_saved.SavedBoundary.test_reject_published_cross_row) ... ok
+test_reject_source_revision (test_saved.SavedBoundary.test_reject_source_revision) ... ok
+test_reject_unconfigured_frontend (test_saved.SavedBoundary.test_reject_unconfigured_frontend) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.088s
+
+OK

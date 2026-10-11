@@ -1,0 +1,26 @@
+{
+  "publishable": [
+    "REPORT_ja.md",
+    "final_damage.py",
+    "inspect_final.py",
+    "run_final.py",
+    "build_frontend.py",
+    "final_frontend.cpp",
+    "test_final_damage.py",
+    "final-evidence.json",
+    "final-runtime-results.json",
+    "frontend-provenance.json",
+    "validation.json",
+    "tests.txt",
+    "tests-optimized.txt",
+    "publication_manifest.json",
+    "SHA256SUMS"
+  ],
+  "private_exclusions": [
+    "private-*",
+    "evidence.json",
+    "runtime-results.json"
+  ],
+  "input_policy": "ROM, original code dumps, glyphs, emulator objects/binaries, WRAM and intermediary outputs excluded",
+  "source_rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+}

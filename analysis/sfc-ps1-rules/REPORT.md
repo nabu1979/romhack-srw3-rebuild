@@ -44,6 +44,8 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 [独立damage fixture](integration/combat-port/REPORT.md)で、準備済みSFC能力によるcore650をPS1命令で計算し、人工routingと既存sliceで表示1500→850→実HP850を確認した。42算術/tail入力＋1消費flowであり、自然戦闘・命中・変更後save/loadの実装成功ではない。既存tailのcore0→10や、予測/反撃への共有consumerも明示した。
 
+[最終damageとlive能力変換](integration/combat-boundary/REPORT.md)では、SFC通常最終部77件、元PS1後段94件、自作MIPS最終関数183件を追加照合した。SFCは防御先行、熱血/criticalは共通×2枝で重複せず、命中0→1、critical枝だけ9999capとなる。旧208-byte coreとの連続実行や自然移植ではない。既存336/326の戦闘はlive ID・能力・武器改造・地形から再構成し、敵武器3段は本人方針によりSFC入力へ加算しない。武器改造menu/支払い/関連表示も全除外が要件で、本体対応は未実装。特殊能力や自然接続の未確認とは分離した。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。
@@ -72,7 +74,7 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 | 2者の合成 | 和0..14から30,35,…100%を選ぶ | どちらか0なら0%。それ以外は平均を切捨て、rating1..4を60/80/100/120%へ |
 | 武器のrating→係数 | 0/40/50/60/70/80/90/100% | 0/40/70/100% |
 
-この表のratingは内部コードであり、両版の同じ数字・A/B等のUI表記が同じ適応を意味するとは未確認。空/陸/海/宇等のslot名もまだ対応付けていない。武器使用可否の前段判定は別なので、算術上の係数だけから攻撃可能性を推測しない。
+この表のratingは内部コードであり、両版の同じ数字・A/B等のUI表記が同じ適応を意味するとは未確認。この表の作成時点ではslot名も未対応だったが、後続の[限定adapter](integration/combat-boundary/live-adapter/REPORT_ja.md)で宇宙のPS1 slot3↔SFC slot1を原UIから確認した。全地形の移植成立とは区別する。武器使用可否の前段判定は別なので、算術上の係数だけから攻撃可能性を推測しない。
 
 PS1の合成helper `8007BC0C` はglobal mode0/7/8/9により別のfieldを選ぶ。限定入口（引数mode0）を原命令のままReduxで100ケース実行し、係数・field選択・入力不変が一致した。SFCのlookup/consumerは実ROMと自作限定interpreterから確認し、戦闘coreの18代表入力を独立bsnesでも照合した。地形全経路の実行検証ではない。
 
@@ -121,6 +123,9 @@ PS1の `8007C798` はrate6..95で陣営別・確率帯別の履歴領域を読�
 | PS1原UI consumer・数字formatter→Redux/OpenBIOS | 12/12一致 | 元6命令を移設し原formatterを実行。全画面描画・到達可能levelではない |
 | PS1数字出力の自作model | 256入力一致 | byte域のmodel検査であり、256件のCPU試験ではない |
 | PS1結果保存・HP反映・表示消費slice→Redux/OpenBIOS | 7/7入力一致 | 当否決定後D=30/0を人工入力。通常enqueue・切出し外副作用は未実行 |
+| SFC通常最終部→bsnes | 77/77一致 | 境界63・critical選択10・原core650/57から4接続。特殊能力は中立 |
+| PS1元tail/outer→Redux/OpenBIOS | 94/94一致 | 予測half・精神/critical/実防御・最小/HPcap。特殊helperは中立adapter |
+| 自作SFC最終算術MIPS→Redux/OpenBIOS | 183/183一致 | 原SFC77観測/70入力投影とdamage/kill一致。乱数・自然接続なし |
 | 再現用Python unit tests | 最新件数はVALIDATION.json | parser・名前・model・保存結果・元入力hash検査。全戦闘の証明ではない |
 
 自作fixtureは原本から作る私有の派生コピー。比較する元routineの対象sliceを変更せず、別領域の自作bootstrapから呼び、結果だけを観測する。SFC当否fixtureは命中後branch入口にreturnを置き、critical以降へ進めない明示的な境界を持つ。原本・セーブは変更していない。市販BIOSの取得・使用は不要だった。SFCでは自作SMP待機loop、PS1では承認済みOpenBIOSを用いた。実機やゲーム通しプレイの結果とは区別する。

@@ -1,0 +1,22 @@
+test_memory_does_not_wrap_invalid_addresses (test_live_adapter.Models.test_memory_does_not_wrap_invalid_addresses) ... ok
+test_native_round_each_stage (test_live_adapter.Models.test_native_round_each_stage) ... ok
+test_native_selector_branches (test_live_adapter.Models.test_native_selector_branches) ... ok
+test_new_output_is_exclusive (test_live_adapter.Models.test_new_output_is_exclusive) ... ok
+test_original_name_prefix_is_not_numeric_id_alias (test_live_adapter.Models.test_original_name_prefix_is_not_numeric_id_alias) ... ok
+test_packed_machine_fields (test_live_adapter.Models.test_packed_machine_fields) ... ok
+test_rank_semantics_are_not_interchangeable (test_live_adapter.Models.test_rank_semantics_are_not_interchangeable) ... ok
+test_sfc_integer_boundaries (test_live_adapter.Models.test_sfc_integer_boundaries) ... ok
+test_sfc_prepared_contract_and_missing_values (test_live_adapter.Models.test_sfc_prepared_contract_and_missing_values) ... ok
+test_unknown_exe_is_rejected (test_live_adapter.Models.test_unknown_exe_is_rejected) ... ok
+test_weapon_storage_is_independent (test_live_adapter.Models.test_weapon_storage_is_independent) ... ok
+test_different_weapon_environment_source (test_live_adapter.PublicEvidence.test_different_weapon_environment_source) ... ok
+test_fixed_actor_and_sfc_namespaces (test_live_adapter.PublicEvidence.test_fixed_actor_and_sfc_namespaces) ... ok
+test_public_replay (test_live_adapter.PublicEvidence.test_public_replay) ... ok
+test_rejects_mutated_evidence (test_live_adapter.PublicEvidence.test_rejects_mutated_evidence) ... ok
+test_verified_space_and_pre_tile_endpoint_are_separate (test_live_adapter.PublicEvidence.test_verified_space_and_pre_tile_endpoint_are_separate) ... ok
+test_weapon_policy_keeps_source_and_target_separate (test_live_adapter.PublicEvidence.test_weapon_policy_keeps_source_and_target_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.008s
+
+OK

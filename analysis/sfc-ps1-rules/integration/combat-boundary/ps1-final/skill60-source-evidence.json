@@ -1,0 +1,60 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scope": "Static bounded ID60 evidence only; not original-helper CPU execution",
+  "ranges": [
+    {
+      "name": "barrier",
+      "start": "0x80097cec",
+      "end_exclusive": "0x80097f44",
+      "sha256": "7a64f4bf69e580c82e6d4234f5bf71c2c1ab2e1b68a38f75187715a33eb9e5b3"
+    },
+    {
+      "name": "evasion",
+      "start": "0x80098034",
+      "end_exclusive": "0x80098140",
+      "sha256": "4bb8937656a009d0bbcf7208c1d63f87e0ebe13cd9cea0be60894e457671c191"
+    },
+    {
+      "name": "half_special",
+      "start": "0x80098140",
+      "end_exclusive": "0x80098224",
+      "sha256": "c499b5fa7775fb0ad1c3537effc1e29a7c970346ef7d5b37642ad26753e6a5ee"
+    },
+    {
+      "name": "half_coefficients_60_68",
+      "start": "0x80122748",
+      "end_exclusive": "0x80122751",
+      "sha256": "af9f09bfc1660997b53c4b0d0ac6399f8480df315527b3caa6285106741b6c6c"
+    }
+  ],
+  "half_special": {
+    "first_gate": "defender prepared unit +0x198 bit27",
+    "gate_pc": "0x8009814c",
+    "pilot_scan": "first matching unsigned ID60..68 in four defender pilot +0x1e bytes",
+    "scan_pc": "0x80098164",
+    "coefficient_address_for_id60": "0x80122748",
+    "coefficient_for_id60": 1,
+    "zero_coefficient_returns": 0,
+    "sixteen_coefficient_returns": 1,
+    "otherwise_calls_rng": "0x8010a7f0",
+    "successful_consumer": "0x800954c8: unsigned damage half, then result bits7..8",
+    "enclosing_call_exclusions": [
+      "actual result mode bits4..5 equal0x20",
+      "opposite action byte0xfb"
+    ]
+  },
+  "barrier": {
+    "pilot_60_direct_scan": false,
+    "scans": "prepared unit trait IDs1/2/3 and equipment IDs16/7; weapon bit9 gates them"
+  },
+  "evasion": {
+    "pilot_60_direct_scan": false,
+    "pilot_ids": [
+      69,
+      77
+    ],
+    "first_gate": "defender prepared +0x198 bit26",
+    "additional_gate": "attacker selected weapon +0x32 bit11"
+  },
+  "limitation": "Active pilot ID60 alone does not prove half-special eligibility or activation. Need prepared+198 and helper return/RNG; no Japanese label or probability claim."
+}

@@ -1,0 +1,36 @@
+{
+  "publishable": [
+    "REVIEW.md",
+    "audit_saved_evidence.py",
+    "test_independent_contracts.py",
+    "review-summary.json",
+    "audited-source-hashes.json",
+    "sealed-saved-evidence-audit.json",
+    "sealed-saved-evidence-audit-optimized.json",
+    "live-source-reproduction-audit.json",
+    "live-source-reproduction-audit-optimized.json",
+    "independent-tests.txt",
+    "independent-tests-optimized.txt",
+    "sfc-host-tests.txt",
+    "sfc-host-tests-optimized.txt",
+    "ps1-host-tests.txt",
+    "ps1-host-tests-optimized.txt",
+    "live-host-tests.txt",
+    "live-host-tests-optimized.txt",
+    "terrain-host-tests.txt",
+    "terrain-host-tests-optimized.txt",
+    "comparison-tests.txt",
+    "comparison-tests-optimized.txt",
+    "aggregate-host-tests.txt",
+    "aggregate-host-tests-optimized.txt",
+    "publication_manifest.json",
+    "SHA256SUMS"
+  ],
+  "excluded_intermediates": [
+    "saved-evidence-audit*.json",
+    "final-saved-evidence-audit*.json",
+    "live-reproduction*.json",
+    "model-comparison-reproduction.json"
+  ],
+  "scope": "Final sealed review only; source/numeric/hash/test text. Do not recursively copy this working directory."
+}

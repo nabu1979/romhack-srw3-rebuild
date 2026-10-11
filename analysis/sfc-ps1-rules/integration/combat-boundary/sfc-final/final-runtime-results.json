@@ -1,0 +1,3695 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_unchanged_after_run": true,
+  "fixture_sha256": "d020219b484571695a740786a149366c6b4cdf89e209e39bd746bf4d31906522",
+  "frontend_sha256": "95bb813506a871b17b9a749957d280f4405dffb2022307e47569fe4b23f6bbf1",
+  "frontend_kind": "New small LoROM frontend linked to previously approved bsnes objects; not historic game-probe",
+  "frontend_runtime": {
+    "done": true,
+    "frames": 3,
+    "configuration_readback_verified": true,
+    "sa1_present": false,
+    "research_enabled": false
+  },
+  "timeout_seconds": 30,
+  "affinity_cores": 1,
+  "output_fields": [
+    "damage_result",
+    "result_flags",
+    "rng_pointer",
+    "unchanged_current_hp",
+    "core_damage",
+    "core_hit"
+  ],
+  "case_count": 77,
+  "passed": 77,
+  "spans": {
+    "weapon_prepare": {
+      "file_start": "0x1c66",
+      "file_end_exclusive": "0x1cc9",
+      "source_sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024",
+      "fixture_sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024",
+      "unchanged": true
+    },
+    "prepared_core": {
+      "file_start": "0x1d1e",
+      "file_end_exclusive": "0x1e1b",
+      "source_sha256": "dd934e2372991e242de78aa3f833cd84841e791cc818af56af0799f32104fd18",
+      "fixture_sha256": "dd934e2372991e242de78aa3f833cd84841e791cc818af56af0799f32104fd18",
+      "unchanged": true
+    },
+    "caller_core_action_hit_order": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x1515d",
+      "source_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "fixture_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "unchanged": true
+    },
+    "defend_half": {
+      "file_start": "0x156c2",
+      "file_end_exclusive": "0x156cc",
+      "source_sha256": "3e017e8ef35b74e3c41ae8ba0d55f76bad3e7d4855275a29de509c14a88d74be",
+      "fixture_sha256": "3e017e8ef35b74e3c41ae8ba0d55f76bad3e7d4855275a29de509c14a88d74be",
+      "unchanged": true
+    },
+    "normal_full_resolution": {
+      "file_start": "0x15a6c",
+      "file_end_exclusive": "0x15be2",
+      "source_sha256": "6da585e75a208f5a9b8c5378219b619ced45a3b29fbd10ae685bf2bed82c20e3",
+      "fixture_sha256": "6da585e75a208f5a9b8c5378219b619ced45a3b29fbd10ae685bf2bed82c20e3",
+      "unchanged": true
+    },
+    "critical_decision": {
+      "file_start": "0x15ad4",
+      "file_end_exclusive": "0x15b1f",
+      "source_sha256": "7182fd220067f83f58d553941bd7c4a42c177ae8935ab25d239150dabf51389e",
+      "fixture_sha256": "7182fd220067f83f58d553941bd7c4a42c177ae8935ab25d239150dabf51389e",
+      "unchanged": true
+    },
+    "critical_double_cap": {
+      "file_start": "0x15b1f",
+      "file_end_exclusive": "0x15b39",
+      "source_sha256": "1fe68f3d94d7e1619fe07a982bd7c1aa983abe60d9de08c87c32c44370e947f5",
+      "fixture_sha256": "1fe68f3d94d7e1619fe07a982bd7c1aa983abe60d9de08c87c32c44370e947f5",
+      "unchanged": true
+    },
+    "hit_minimum_one": {
+      "file_start": "0x15b39",
+      "file_end_exclusive": "0x15b43",
+      "source_sha256": "5a42dd8e370ca1127ca00dc32d135eaee406cafcc5288eb6c84c7321e04aa4d9",
+      "fixture_sha256": "5a42dd8e370ca1127ca00dc32d135eaee406cafcc5288eb6c84c7321e04aa4d9",
+      "unchanged": true
+    },
+    "special_hp_cap": {
+      "file_start": "0x15ba4",
+      "file_end_exclusive": "0x15be2",
+      "source_sha256": "0cddba7906e0f56ccea72c20beadceac405eaefb03da1a7a96a2cff03bd310b6",
+      "fixture_sha256": "0cddba7906e0f56ccea72c20beadceac405eaefb03da1a7a96a2cff03bd310b6",
+      "unchanged": true
+    },
+    "counter_critical_and_tail": {
+      "file_start": "0x15c4a",
+      "file_end_exclusive": "0x15d3b",
+      "source_sha256": "392a9f5bd64c5734acb29a9dae026dd87542cf57753b8c16f445b7014bfce8e8",
+      "fixture_sha256": "392a9f5bd64c5734acb29a9dae026dd87542cf57753b8c16f445b7014bfce8e8",
+      "unchanged": true
+    },
+    "heat_setter": {
+      "file_start": "0x169bd",
+      "file_end_exclusive": "0x169d6",
+      "source_sha256": "f4f26bccfe01da2ab158519af0ec213e013da0f0835c6ef0bf070b40fc56ebe9",
+      "fixture_sha256": "f4f26bccfe01da2ab158519af0ec213e013da0f0835c6ef0bf070b40fc56ebe9",
+      "unchanged": true
+    },
+    "rng": {
+      "file_start": "0x2dcf",
+      "file_end_exclusive": "0x2e5a",
+      "source_sha256": "255e41d22b530f435b2a7be3d94ee67e9575cc68f8ebe591bdedf478156e7b3e",
+      "fixture_sha256": "255e41d22b530f435b2a7be3d94ee67e9575cc68f8ebe591bdedf478156e7b3e",
+      "unchanged": true
+    },
+    "multiply8": {
+      "file_start": "0x31b7",
+      "file_end_exclusive": "0x31d1",
+      "source_sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f",
+      "fixture_sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f",
+      "unchanged": true
+    },
+    "multiply16x8": {
+      "file_start": "0x31d1",
+      "file_end_exclusive": "0x31ff",
+      "source_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "fixture_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "unchanged": true
+    },
+    "multiply16x16": {
+      "file_start": "0x3241",
+      "file_end_exclusive": "0x32a5",
+      "source_sha256": "6664ce0ef734f71afc78856b5ef1ece951eab86853146bc774247b1bb94efd40",
+      "fixture_sha256": "6664ce0ef734f71afc78856b5ef1ece951eab86853146bc774247b1bb94efd40",
+      "unchanged": true
+    },
+    "divide32x16": {
+      "file_start": "0x3410",
+      "file_end_exclusive": "0x3444",
+      "source_sha256": "51b43e3287d96b73de35ba64d10bdfa1801c5f76f12039199c89ebc361f52566",
+      "fixture_sha256": "51b43e3287d96b73de35ba64d10bdfa1801c5f76f12039199c89ebc361f52566",
+      "unchanged": true
+    },
+    "divide100": {
+      "file_start": "0x3444",
+      "file_end_exclusive": "0x3476",
+      "source_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "fixture_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "unchanged": true
+    },
+    "selected_weapon_pointer": {
+      "file_start": "0x22f91",
+      "file_end_exclusive": "0x22f93",
+      "source_sha256": "2ce7e38ddcdc6aca29f9449b2e078e57023dfacb0522ba57b7d34107d42a75e0",
+      "fixture_sha256": "2ce7e38ddcdc6aca29f9449b2e078e57023dfacb0522ba57b7d34107d42a75e0",
+      "unchanged": true
+    },
+    "selected_weapon_record": {
+      "file_start": "0x234b5",
+      "file_end_exclusive": "0x234c1",
+      "source_sha256": "2e3647ff2e7cd00c558c11248c990d84062c51685667ebc9717ca2f4af013ff0",
+      "fixture_sha256": "2e3647ff2e7cd00c558c11248c990d84062c51685667ebc9717ca2f4af013ff0",
+      "unchanged": true
+    },
+    "joint_terrain_coefficients": {
+      "file_start": "0x1b98",
+      "file_end_exclusive": "0x1ba7",
+      "source_sha256": "6c7a5ca4ea7cd489b3f1b1cff1e2af195760834710a9a8e98e8a001da1695c38",
+      "fixture_sha256": "6c7a5ca4ea7cd489b3f1b1cff1e2af195760834710a9a8e98e8a001da1695c38",
+      "unchanged": true
+    },
+    "weapon_terrain_coefficients": {
+      "file_start": "0x1cc9",
+      "file_end_exclusive": "0x1cd1",
+      "source_sha256": "2790d0191d9ee3fff488d76b33b842c08bf71b8a897d5dd4139d8396d37eeb7b",
+      "fixture_sha256": "2790d0191d9ee3fff488d76b33b842c08bf71b8a897d5dd4139d8396d37eeb7b",
+      "unchanged": true
+    },
+    "size_coefficients": {
+      "file_start": "0x1c5e",
+      "file_end_exclusive": "0x1c66",
+      "source_sha256": "3c9248b7ecf3072319df97563490758d80eb5bedcb6837c079cf03adc2879b30",
+      "fixture_sha256": "3c9248b7ecf3072319df97563490758d80eb5bedcb6837c079cf03adc2879b30",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "reset_trampoline": [
+      0,
+      4
+    ],
+    "same_bank_adapters": [
+      98048,
+      98056
+    ],
+    "appended_bootstrap": [
+      1572864,
+      1590022
+    ]
+  },
+  "cases": [
+    {
+      "input": {
+        "name": "core0_def0_crit0",
+        "core_damage": 0,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        0,
+        4,
+        65535,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        0,
+        4,
+        65535,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core0_def1_crit0",
+        "core_damage": 0,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        256,
+        4,
+        65535,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        256,
+        4,
+        65535,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core0_def0_crit1",
+        "core_damage": 0,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        16,
+        2,
+        65535,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1,
+        16,
+        2,
+        65535,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core0_def1_crit1",
+        "core_damage": 0,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        272,
+        2,
+        65535,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1,
+        272,
+        2,
+        65535,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core1_def0_crit0",
+        "core_damage": 1,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        0,
+        4,
+        65535,
+        1,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 1,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        0,
+        4,
+        65535,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core1_def1_crit0",
+        "core_damage": 1,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        256,
+        4,
+        65535,
+        1,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        256,
+        4,
+        65535,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core1_def0_crit1",
+        "core_damage": 1,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2,
+        16,
+        2,
+        65535,
+        1,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 2,
+        "before_hp_cap": 2,
+        "damage_result": 2,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        2,
+        16,
+        2,
+        65535,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core1_def1_crit1",
+        "core_damage": 1,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        272,
+        2,
+        65535,
+        1,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1,
+        272,
+        2,
+        65535,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core2_def0_crit0",
+        "core_damage": 2,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2,
+        0,
+        4,
+        65535,
+        2,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2,
+        "after_critical": 2,
+        "before_hp_cap": 2,
+        "damage_result": 2,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        2,
+        0,
+        4,
+        65535,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core2_def1_crit0",
+        "core_damage": 2,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        256,
+        4,
+        65535,
+        2,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 1,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        256,
+        4,
+        65535,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core2_def0_crit1",
+        "core_damage": 2,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        4,
+        16,
+        2,
+        65535,
+        2,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2,
+        "after_critical": 4,
+        "before_hp_cap": 4,
+        "damage_result": 4,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        4,
+        16,
+        2,
+        65535,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core2_def1_crit1",
+        "core_damage": 2,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2,
+        272,
+        2,
+        65535,
+        2,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 2,
+        "before_hp_cap": 2,
+        "damage_result": 2,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        2,
+        272,
+        2,
+        65535,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core3_def0_crit0",
+        "core_damage": 3,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        3,
+        0,
+        4,
+        65535,
+        3,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 3,
+        "after_critical": 3,
+        "before_hp_cap": 3,
+        "damage_result": 3,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        3,
+        0,
+        4,
+        65535,
+        3,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core3_def1_crit0",
+        "core_damage": 3,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        256,
+        4,
+        65535,
+        3,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 1,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        256,
+        4,
+        65535,
+        3,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core3_def0_crit1",
+        "core_damage": 3,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        6,
+        16,
+        2,
+        65535,
+        3,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 3,
+        "after_critical": 6,
+        "before_hp_cap": 6,
+        "damage_result": 6,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        6,
+        16,
+        2,
+        65535,
+        3,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core3_def1_crit1",
+        "core_damage": 3,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2,
+        272,
+        2,
+        65535,
+        3,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 1,
+        "after_critical": 2,
+        "before_hp_cap": 2,
+        "damage_result": 2,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        2,
+        272,
+        2,
+        65535,
+        3,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9_def0_crit0",
+        "core_damage": 9,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9,
+        0,
+        4,
+        65535,
+        9,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 9,
+        "after_critical": 9,
+        "before_hp_cap": 9,
+        "damage_result": 9,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        9,
+        0,
+        4,
+        65535,
+        9,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9_def1_crit0",
+        "core_damage": 9,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        4,
+        256,
+        4,
+        65535,
+        9,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4,
+        "after_critical": 4,
+        "before_hp_cap": 4,
+        "damage_result": 4,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        4,
+        256,
+        4,
+        65535,
+        9,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9_def0_crit1",
+        "core_damage": 9,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        18,
+        16,
+        2,
+        65535,
+        9,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 9,
+        "after_critical": 18,
+        "before_hp_cap": 18,
+        "damage_result": 18,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        18,
+        16,
+        2,
+        65535,
+        9,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9_def1_crit1",
+        "core_damage": 9,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        8,
+        272,
+        2,
+        65535,
+        9,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4,
+        "after_critical": 8,
+        "before_hp_cap": 8,
+        "damage_result": 8,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        8,
+        272,
+        2,
+        65535,
+        9,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10_def0_crit0",
+        "core_damage": 10,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        10,
+        0,
+        4,
+        65535,
+        10,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10,
+        "after_critical": 10,
+        "before_hp_cap": 10,
+        "damage_result": 10,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        10,
+        0,
+        4,
+        65535,
+        10,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10_def1_crit0",
+        "core_damage": 10,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        5,
+        256,
+        4,
+        65535,
+        10,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5,
+        "after_critical": 5,
+        "before_hp_cap": 5,
+        "damage_result": 5,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        5,
+        256,
+        4,
+        65535,
+        10,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10_def0_crit1",
+        "core_damage": 10,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        20,
+        16,
+        2,
+        65535,
+        10,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10,
+        "after_critical": 20,
+        "before_hp_cap": 20,
+        "damage_result": 20,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        20,
+        16,
+        2,
+        65535,
+        10,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10_def1_crit1",
+        "core_damage": 10,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        10,
+        272,
+        2,
+        65535,
+        10,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5,
+        "after_critical": 10,
+        "before_hp_cap": 10,
+        "damage_result": 10,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        10,
+        272,
+        2,
+        65535,
+        10,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core650_def0_crit0",
+        "core_damage": 650,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        650,
+        0,
+        4,
+        65535,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        650,
+        0,
+        4,
+        65535,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core650_def1_crit0",
+        "core_damage": 650,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        325,
+        256,
+        4,
+        65535,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        325,
+        256,
+        4,
+        65535,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core650_def0_crit1",
+        "core_damage": 650,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1300,
+        16,
+        2,
+        65535,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1300,
+        16,
+        2,
+        65535,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core650_def1_crit1",
+        "core_damage": 650,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        650,
+        272,
+        2,
+        65535,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        650,
+        272,
+        2,
+        65535,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core651_def0_crit0",
+        "core_damage": 651,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        651,
+        0,
+        4,
+        65535,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 651,
+        "before_hp_cap": 651,
+        "damage_result": 651,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        651,
+        0,
+        4,
+        65535,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core651_def1_crit0",
+        "core_damage": 651,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        325,
+        256,
+        4,
+        65535,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        325,
+        256,
+        4,
+        65535,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core651_def0_crit1",
+        "core_damage": 651,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1302,
+        16,
+        2,
+        65535,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        2,
+        65535,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core651_def1_crit1",
+        "core_damage": 651,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        650,
+        272,
+        2,
+        65535,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        650,
+        272,
+        2,
+        65535,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core4999_def0_crit0",
+        "core_damage": 4999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        4999,
+        0,
+        4,
+        65535,
+        4999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4999,
+        "after_critical": 4999,
+        "before_hp_cap": 4999,
+        "damage_result": 4999,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        4999,
+        0,
+        4,
+        65535,
+        4999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core4999_def1_crit0",
+        "core_damage": 4999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2499,
+        256,
+        4,
+        65535,
+        4999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2499,
+        "after_critical": 2499,
+        "before_hp_cap": 2499,
+        "damage_result": 2499,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        2499,
+        256,
+        4,
+        65535,
+        4999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core4999_def0_crit1",
+        "core_damage": 4999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9998,
+        16,
+        2,
+        65535,
+        4999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4999,
+        "after_critical": 9998,
+        "before_hp_cap": 9998,
+        "damage_result": 9998,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9998,
+        16,
+        2,
+        65535,
+        4999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core4999_def1_crit1",
+        "core_damage": 4999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        4998,
+        272,
+        2,
+        65535,
+        4999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2499,
+        "after_critical": 4998,
+        "before_hp_cap": 4998,
+        "damage_result": 4998,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        4998,
+        272,
+        2,
+        65535,
+        4999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core5000_def0_crit0",
+        "core_damage": 5000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        5000,
+        0,
+        4,
+        65535,
+        5000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5000,
+        "after_critical": 5000,
+        "before_hp_cap": 5000,
+        "damage_result": 5000,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        5000,
+        0,
+        4,
+        65535,
+        5000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core5000_def1_crit0",
+        "core_damage": 5000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        2500,
+        256,
+        4,
+        65535,
+        5000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2500,
+        "after_critical": 2500,
+        "before_hp_cap": 2500,
+        "damage_result": 2500,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        2500,
+        256,
+        4,
+        65535,
+        5000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core5000_def0_crit1",
+        "core_damage": 5000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        5000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5000,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        5000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core5000_def1_crit1",
+        "core_damage": 5000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        5000,
+        272,
+        2,
+        65535,
+        5000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 2500,
+        "after_critical": 5000,
+        "before_hp_cap": 5000,
+        "damage_result": 5000,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        5000,
+        272,
+        2,
+        65535,
+        5000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9999_def0_crit0",
+        "core_damage": 9999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        0,
+        4,
+        65535,
+        9999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 9999,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        9999,
+        0,
+        4,
+        65535,
+        9999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9999_def1_crit0",
+        "core_damage": 9999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        4999,
+        256,
+        4,
+        65535,
+        9999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4999,
+        "after_critical": 4999,
+        "before_hp_cap": 4999,
+        "damage_result": 4999,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        4999,
+        256,
+        4,
+        65535,
+        9999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9999_def0_crit1",
+        "core_damage": 9999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        9999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 9999,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        9999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core9999_def1_crit1",
+        "core_damage": 9999,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9998,
+        272,
+        2,
+        65535,
+        9999,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 4999,
+        "after_critical": 9998,
+        "before_hp_cap": 9998,
+        "damage_result": 9998,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9998,
+        272,
+        2,
+        65535,
+        9999,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10000_def0_crit0",
+        "core_damage": 10000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        10000,
+        0,
+        4,
+        65535,
+        10000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10000,
+        "after_critical": 10000,
+        "before_hp_cap": 10000,
+        "damage_result": 10000,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        10000,
+        0,
+        4,
+        65535,
+        10000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10000_def1_crit0",
+        "core_damage": 10000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        5000,
+        256,
+        4,
+        65535,
+        10000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5000,
+        "after_critical": 5000,
+        "before_hp_cap": 5000,
+        "damage_result": 5000,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        5000,
+        256,
+        4,
+        65535,
+        10000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10000_def0_crit1",
+        "core_damage": 10000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        10000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10000,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        10000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10000_def1_crit1",
+        "core_damage": 10000,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        272,
+        2,
+        65535,
+        10000,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5000,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        272,
+        2,
+        65535,
+        10000,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10200_def0_crit0",
+        "core_damage": 10200,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        10200,
+        0,
+        4,
+        65535,
+        10200,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10200,
+        "after_critical": 10200,
+        "before_hp_cap": 10200,
+        "damage_result": 10200,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        10200,
+        0,
+        4,
+        65535,
+        10200,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10200_def1_crit0",
+        "core_damage": 10200,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        5100,
+        256,
+        4,
+        65535,
+        10200,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5100,
+        "after_critical": 5100,
+        "before_hp_cap": 5100,
+        "damage_result": 5100,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        5100,
+        256,
+        4,
+        65535,
+        10200,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10200_def0_crit1",
+        "core_damage": 10200,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        10200,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 10200,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        10200,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "core10200_def1_crit1",
+        "core_damage": 10200,
+        "current_hp": 65535,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        272,
+        2,
+        65535,
+        10200,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 5100,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        272,
+        2,
+        65535,
+        10200,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "hp_cap_0",
+        "core_damage": 650,
+        "current_hp": 0,
+        "hit": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        0,
+        32768,
+        4,
+        0,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 0,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        0,
+        32768,
+        4,
+        0,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "hp_cap_1",
+        "core_damage": 650,
+        "current_hp": 1,
+        "hit": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        1,
+        32768,
+        4,
+        1,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 1,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1,
+        32768,
+        4,
+        1,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "hp_cap_649",
+        "core_damage": 650,
+        "current_hp": 649,
+        "hit": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        649,
+        32768,
+        4,
+        649,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 649,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        649,
+        32768,
+        4,
+        649,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "hp_cap_650",
+        "core_damage": 650,
+        "current_hp": 650,
+        "hit": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        650,
+        32768,
+        4,
+        650,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        650,
+        32768,
+        4,
+        650,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "hp_cap_651",
+        "core_damage": 650,
+        "current_hp": 651,
+        "hit": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        650,
+        0,
+        4,
+        651,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        650,
+        0,
+        4,
+        651,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "miss_zero_not_minimum_one",
+        "core_damage": 650,
+        "current_hp": 1500,
+        "hit": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        0,
+        32,
+        2,
+        1500,
+        650,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": null,
+        "before_hp_cap": null,
+        "damage_result": 0,
+        "lethal_flag": false,
+        "result_flags": 32
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        0,
+        32,
+        2,
+        1500,
+        650,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "miss_hp_zero",
+        "core_damage": 0,
+        "current_hp": 0,
+        "hit": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        0,
+        32,
+        2,
+        0,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": null,
+        "before_hp_cap": null,
+        "damage_result": 0,
+        "lethal_flag": false,
+        "result_flags": 32
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        0,
+        32,
+        2,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "defend_miss_hp_zero",
+        "core_damage": 0,
+        "current_hp": 0,
+        "hit": false,
+        "defend": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        0,
+        288,
+        2,
+        0,
+        0,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 0,
+        "after_critical": null,
+        "before_hp_cap": null,
+        "damage_result": 0,
+        "lethal_flag": false,
+        "result_flags": 288
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        0,
+        288,
+        2,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "artificial_u16_carry_32767",
+        "core_damage": 32767,
+        "current_hp": 65535,
+        "hit": true,
+        "critical": true,
+        "raw_u16_boundary": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        32767,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 32767,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        32767,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "artificial_u16_carry_32768",
+        "core_damage": 32768,
+        "current_hp": 65535,
+        "hit": true,
+        "critical": true,
+        "raw_u16_boundary": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        32768,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 32768,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        32768,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "artificial_u16_carry_65535",
+        "core_damage": 65535,
+        "current_hp": 65535,
+        "hit": true,
+        "critical": true,
+        "raw_u16_boundary": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 1
+      },
+      "expected": [
+        9999,
+        16,
+        2,
+        65535,
+        65535,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 65535,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        9999,
+        16,
+        2,
+        65535,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "equal_reaction_random_zero",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 0,
+        "reaction_inputs": [
+          73,
+          145,
+          73,
+          145
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "equal_reaction_random_one",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 1,
+        "reaction_inputs": [
+          73,
+          145,
+          73,
+          145
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 651,
+        "before_hp_cap": 651,
+        "damage_result": 651,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "clipped_reaction_below",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 50,
+        "reaction_inputs": [
+          200,
+          100,
+          50,
+          50
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": 51,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "clipped_reaction_equal",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 51,
+        "reaction_inputs": [
+          200,
+          100,
+          50,
+          50
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 651,
+        "before_hp_cap": 651,
+        "damage_result": 651,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 51,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "max_delta_wrap",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 255,
+        "reaction_inputs": [
+          255,
+          255,
+          0,
+          255
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": 256,
+        "rng_draws": 0,
+        "reason": "threshold_wrap"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "flag0100_below",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 127,
+        "reaction_inputs": [
+          255,
+          255,
+          0,
+          255
+        ],
+        "flag0100": true
+      },
+      "expected": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": 128,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "flag0100_equal",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 128,
+        "reaction_inputs": [
+          255,
+          255,
+          0,
+          255
+        ],
+        "flag0100": true
+      },
+      "expected": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 651,
+        "before_hp_cap": 651,
+        "damage_result": 651,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 128,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        651,
+        0,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "heat_skips_random_zero",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 0,
+        "reaction_inputs": [
+          73,
+          145,
+          73,
+          145
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "heat_skips_random_255",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 99,
+        "raw_critical": 255,
+        "reaction_inputs": [
+          73,
+          145,
+          73,
+          145
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        2,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "low_byte_not_mod100",
+        "core_damage": 651,
+        "current_hp": 1500,
+        "hit": true,
+        "critical": true,
+        "heat": false,
+        "raw_hit": 99,
+        "raw_critical": 256,
+        "reaction_inputs": [
+          73,
+          145,
+          73,
+          145
+        ],
+        "flag0100": false
+      },
+      "expected": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "stage_model": {
+        "after_defend": 651,
+        "after_critical": 1302,
+        "before_hp_cap": 1302,
+        "damage_result": 1302,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        1302,
+        16,
+        4,
+        1500,
+        651,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "paired_original_core_def0_heat0",
+        "core_damage": 650,
+        "current_hp": 1500,
+        "hit": true,
+        "defend": false,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 56,
+        "raw_critical": 1,
+        "prepared_core": {
+          "pilot_attack_scaled": 340,
+          "weapon_power": 550,
+          "weapon_terrain_percent": 100,
+          "attack_terrain_percent": 100,
+          "attack_morale": 100,
+          "defense_value": 240,
+          "defense_terrain_percent": 100,
+          "defense_morale": 100,
+          "tile_damage_percent": 100,
+          "weapon_accuracy": 100,
+          "attacker_accuracy": 277,
+          "defender_evasion": 320,
+          "size_percent": 100,
+          "tile_hit_percent": 100
+        }
+      },
+      "expected": [
+        650,
+        0,
+        4,
+        1500,
+        650,
+        57
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        650,
+        0,
+        4,
+        1500,
+        650,
+        57
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "paired_original_core_def1_heat0",
+        "core_damage": 650,
+        "current_hp": 1500,
+        "hit": true,
+        "defend": true,
+        "critical": false,
+        "heat": false,
+        "raw_hit": 56,
+        "raw_critical": 1,
+        "prepared_core": {
+          "pilot_attack_scaled": 340,
+          "weapon_power": 550,
+          "weapon_terrain_percent": 100,
+          "attack_terrain_percent": 100,
+          "attack_morale": 100,
+          "defense_value": 240,
+          "defense_terrain_percent": 100,
+          "defense_morale": 100,
+          "tile_damage_percent": 100,
+          "weapon_accuracy": 100,
+          "attacker_accuracy": 277,
+          "defender_evasion": 320,
+          "size_percent": 100,
+          "tile_hit_percent": 100
+        }
+      },
+      "expected": [
+        325,
+        256,
+        4,
+        1500,
+        650,
+        57
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "critical_model": {
+        "critical": false,
+        "threshold": 1,
+        "rng_draws": 1,
+        "reason": "raw_low_byte_comparison"
+      },
+      "actual_bsnes": [
+        325,
+        256,
+        4,
+        1500,
+        650,
+        57
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "paired_original_core_def0_heat1",
+        "core_damage": 650,
+        "current_hp": 1500,
+        "hit": true,
+        "defend": false,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 56,
+        "raw_critical": 1,
+        "prepared_core": {
+          "pilot_attack_scaled": 340,
+          "weapon_power": 550,
+          "weapon_terrain_percent": 100,
+          "attack_terrain_percent": 100,
+          "attack_morale": 100,
+          "defense_value": 240,
+          "defense_terrain_percent": 100,
+          "defense_morale": 100,
+          "tile_damage_percent": 100,
+          "weapon_accuracy": 100,
+          "attacker_accuracy": 277,
+          "defender_evasion": 320,
+          "size_percent": 100,
+          "tile_hit_percent": 100
+        }
+      },
+      "expected": [
+        1300,
+        16,
+        2,
+        1500,
+        650,
+        57
+      ],
+      "stage_model": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        1300,
+        16,
+        2,
+        1500,
+        650,
+        57
+      ],
+      "passed": true
+    },
+    {
+      "input": {
+        "name": "paired_original_core_def1_heat1",
+        "core_damage": 650,
+        "current_hp": 1500,
+        "hit": true,
+        "defend": true,
+        "critical": true,
+        "heat": true,
+        "raw_hit": 56,
+        "raw_critical": 1,
+        "prepared_core": {
+          "pilot_attack_scaled": 340,
+          "weapon_power": 550,
+          "weapon_terrain_percent": 100,
+          "attack_terrain_percent": 100,
+          "attack_morale": 100,
+          "defense_value": 240,
+          "defense_terrain_percent": 100,
+          "defense_morale": 100,
+          "tile_damage_percent": 100,
+          "weapon_accuracy": 100,
+          "attacker_accuracy": 277,
+          "defender_evasion": 320,
+          "size_percent": 100,
+          "tile_hit_percent": 100
+        }
+      },
+      "expected": [
+        650,
+        272,
+        2,
+        1500,
+        650,
+        57
+      ],
+      "stage_model": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "critical_model": {
+        "critical": true,
+        "threshold": null,
+        "rng_draws": 0,
+        "reason": "heat"
+      },
+      "actual_bsnes": [
+        650,
+        272,
+        2,
+        1500,
+        650,
+        57
+      ],
+      "passed": true
+    }
+  ]
+}

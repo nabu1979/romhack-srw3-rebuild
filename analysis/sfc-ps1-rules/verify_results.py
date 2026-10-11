@@ -146,14 +146,16 @@ def main():
             str(ROOT/'ps1/battle-handoff'), '--output', str(replay)], check=True, stdout=subprocess.DEVNULL)
         assert json.loads(replay.read_text()) == read('ps1/battle-handoff/public-validation.json')
     subprocess.run([sys.executable, '-B', str(ROOT/'integration/combat-port/verify_saved.py')], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, '-B', str(ROOT/'integration/combat-boundary/verify_saved.py')], check=True, stdout=subprocess.DEVNULL)
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
-    print('PASS: saved result integrity, 424 bounded SFC bsnes + 688 bounded PS1 Redux cases (645 prior, 42 experimental arithmetic/tail, 1 synthetic HP flow); upgrade/name comparisons and scheduler replay regenerated.')
+    print('PASS: saved result integrity, 501 bounded SFC bsnes + 965 bounded PS1 Redux cases (688 prior, 94 native final slices, 183 experimental SFC final arithmetic); upgrade/name comparisons and scheduler replay regenerated.')
     print('Natural-disc observation: first-map control and one fresh-card save/continue; 18 slices are not extra bounded CPU cases.')
     print('Representative scene: three named declarations and saved writer correlation replay; no new game execution.')
     print('Natural battle: one ordinary action/counteraction; 2 enqueues, 42 display steps and 2 raw HP commits, after presentation.')
-    print('Experimental port: prepared SFC damage only; artificial queue route, retained PS1 tail, no natural integration or modified save/load.')
+    print('Experimental components: prior core/HP flow plus separate SFC final candidate; 77 source-CPU rows / 70 final-input projections match. No natural integration or modified save/load.')
+    print('Live read-only input: native336/326 reconstructed; approved weapon-upgrade exclusion yields prepared SFC core325/357, hit99/86. Full final status/RNG integration remains unproved.')
     print('Scope: distinct-scenario transitions, full-game compatibility and special battle paths remain untested.')
 
 if __name__ == '__main__':

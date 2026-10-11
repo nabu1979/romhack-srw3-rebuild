@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "audit_mode": "Read-only saved-evidence audit; no emulator execution or new binary files",
+  "source_hashes": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "owned_sources_unchanged": true,
+  "sfc": {
+    "saved_wram_cases_verified": 77,
+    "current_fixture_builder_reproduces_saved_binary": true,
+    "normal_optimized_wram_identical": true,
+    "retained_spans_verified": 22,
+    "fixture_sha256": "d020219b484571695a740786a149366c6b4cdf89e209e39bd746bf4d31906522",
+    "frontend_sha256": "95bb813506a871b17b9a749957d280f4405dffb2022307e47569fe4b23f6bbf1",
+    "report_sha256": "56560336565989cb864c0c73fe736bbb320306f3ad87840f38eea8655070cb02"
+  },
+  "ps1": {
+    "ps1_case_count": 94,
+    "ps1_passed": 94,
+    "sfc_candidate_cases": 183,
+    "sfc_candidate_passed": 183,
+    "identity_checks": 95,
+    "neutral_adapter_calls": {
+      "barrier_neutral": 94,
+      "half_special_neutral": 80,
+      "evasion_special_neutral": 93
+    },
+    "retained_slices_verified": [
+      {
+        "name": "retained_damage_tail",
+        "bytes": 320,
+        "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98"
+      },
+      {
+        "name": "native_zero_helper",
+        "bytes": 8,
+        "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43"
+      },
+      {
+        "name": "original_actual_postcore",
+        "bytes": 1244,
+        "sha256": "02b457cf59ebbcf22c89c86a84dee83dc7a2c0cca4d22729f3ff6e1124adb1e3"
+      }
+    ],
+    "current_candidate_generator_matches_loaded_fixture": true,
+    "fixture_sha256": "e005dd5da2410c8ce487b786c9f86ea692f43a9f2db840d7c29e6b474ceb4879",
+    "report_sha256": "7edd886d7abafd0995cccbafc81fab14078521436289ee9cc642a7fe958427fd"
+  },
+  "cross_cpu": {
+    "source_cpu_rows": 77,
+    "distinct_final_input_projections": 70,
+    "only_outputs_compared": [
+      "damage",
+      "kill marker"
+    ],
+    "rng_translation_verified": false
+  },
+  "bounded_sfc_tile_consensus": {
+    "first_scenario_tileset": 2,
+    "rle_file_start": "0x2fb1c",
+    "rle_file_end_exclusive": "0x2fb3e",
+    "rle_sha256": "49a8b2c4d1bbce605019adb4f719b16fa370708e71eee93529b6003235f0166c",
+    "decoded_class_count": 256,
+    "decoded_class_minimum": 0,
+    "decoded_class_maximum": 49,
+    "producer_high_bits_absent": true,
+    "class20_replacement_values": [
+      20,
+      33,
+      21,
+      21,
+      22,
+      22,
+      0,
+      0
+    ],
+    "same_label_classes": [
+      24,
+      36,
+      37,
+      38
+    ],
+    "hit_percent": 100,
+    "damage_percent": 100,
+    "exact_sfc_class": null,
+    "scope": "First-scenario metadata, original tileset2 RLE producer and reviewed class20 substitution only; no all-map or arbitrary raw-class claim"
+  },
+  "limits": [
+    "Saved observations and runtime instrumentation were reviewed; this audit does not add new CPU runs.",
+    "PS1 special helper bodies are replaced by explicit neutral adapters in the fixture.",
+    "Standalone MIPS candidate ABI is not a natural gameplay splice.",
+    "No map, deployment, save, source ROM/EXE, or real-game state was modified."
+  ]
+}

@@ -1,0 +1,20 @@
+test_invalid_public_model_types_fail_closed (__main__.BoundedModelAudit.test_invalid_public_model_types_fail_closed) ... ok
+test_live_adapter_no_implicit_policy (__main__.BoundedModelAudit.test_live_adapter_no_implicit_policy) ... ok
+test_live_output_existing_and_dangling_aliases_rejected (__main__.BoundedModelAudit.test_live_output_existing_and_dangling_aliases_rejected) ... ok
+test_native_candidate_abi_static (__main__.BoundedModelAudit.test_native_candidate_abi_static) ... ok
+test_ps1_gates_and_mercy_remain_ordered (__main__.BoundedModelAudit.test_ps1_gates_and_mercy_remain_ordered) ... ok
+test_ps1_outer_order_and_width (__main__.BoundedModelAudit.test_ps1_outer_order_and_width) ... ok
+test_ps1_runner_dangling_output_rejected_before_launch (__main__.BoundedModelAudit.test_ps1_runner_dangling_output_rejected_before_launch) ... ok
+test_ps1_signed_sum_outside_nonoverflowing_contract_rejected (__main__.BoundedModelAudit.test_ps1_signed_sum_outside_nonoverflowing_contract_rejected) ... ok
+test_ps1_tail_minimum_cap_and_prediction_half (__main__.BoundedModelAudit.test_ps1_tail_minimum_cap_and_prediction_half) ... ok
+test_public_numeric_evidence_rejects_corruption (__main__.BoundedModelAudit.test_public_numeric_evidence_rejects_corruption) ... ok
+test_sfc_all_u16_carry_and_half (__main__.BoundedModelAudit.test_sfc_all_u16_carry_and_half) ... ok
+test_sfc_critical_low_byte_and_threshold_wrap (__main__.BoundedModelAudit.test_sfc_critical_low_byte_and_threshold_wrap) ... ok
+test_sfc_existing_output_aliases_are_rejected (__main__.BoundedModelAudit.test_sfc_existing_output_aliases_are_rejected) ... ok
+test_sfc_hp_order_and_noncritical_uncapped (__main__.BoundedModelAudit.test_sfc_hp_order_and_noncritical_uncapped) ... ok
+test_sfc_miss_skips_minimum_and_hp_lethality (__main__.BoundedModelAudit.test_sfc_miss_skips_minimum_and_hp_lethality) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.282s
+
+OK

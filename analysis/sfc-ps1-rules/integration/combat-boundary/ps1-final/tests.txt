@@ -1,0 +1,30 @@
+test_absorption_explicit (test_boundary.BoundaryTests.test_absorption_explicit) ... ok
+test_aliases (test_boundary.BoundaryTests.test_aliases) ... ok
+test_bad_domain (test_boundary.BoundaryTests.test_bad_domain) ... ok
+test_candidate_static (test_boundary.BoundaryTests.test_candidate_static) ... ok
+test_mercy_threshold (test_boundary.BoundaryTests.test_mercy_threshold) ... ok
+test_native_defend_gate_exact (test_boundary.BoundaryTests.test_native_defend_gate_exact) ... ok
+test_native_outer_cap (test_boundary.BoundaryTests.test_native_outer_cap) ... ok
+test_native_spirit_order (test_boundary.BoundaryTests.test_native_spirit_order) ... ok
+test_positive_min_zero_preserved (test_boundary.BoundaryTests.test_positive_min_zero_preserved) ... ok
+test_prediction_half_before_min_cap (test_boundary.BoundaryTests.test_prediction_half_before_min_cap) ... ok
+test_public_numeric_projection (test_boundary.BoundaryTests.test_public_numeric_projection) ... ok
+test_runner_rejects_dangling_outputs (test_boundary.BoundaryTests.test_runner_rejects_dangling_outputs) ... ok
+test_sfc_cap_only_doubled (test_boundary.BoundaryTests.test_sfc_cap_only_doubled) ... ok
+test_sfc_half_order (test_boundary.BoundaryTests.test_sfc_half_order) ... ok
+test_sfc_invalid_input (test_boundary.BoundaryTests.test_sfc_invalid_input) ... ok
+test_sfc_min_and_miss (test_boundary.BoundaryTests.test_sfc_min_and_miss) ... ok
+test_sfc_nonstacking (test_boundary.BoundaryTests.test_sfc_nonstacking) ... ok
+test_sfc_report_identity_and_schema (test_boundary.BoundaryTests.test_sfc_report_identity_and_schema) ... ok
+test_tail_gap_before_min (test_boundary.BoundaryTests.test_tail_gap_before_min) ... ok
+test_tail_minimum (test_boundary.BoundaryTests.test_tail_minimum) ... ok
+test_tail_signed_add_overflow_rejected (test_boundary.BoundaryTests.test_tail_signed_add_overflow_rejected) ... ok
+test_tail_zero_gate (test_boundary.BoundaryTests.test_tail_zero_gate) ... ok
+test_unique_cases (test_boundary.BoundaryTests.test_unique_cases) ... ok
+test_verifier_rejects_numeric_tamper (test_boundary.BoundaryTests.test_verifier_rejects_numeric_tamper) ... ok
+test_wrong_source_and_existing_output (test_boundary.BoundaryTests.test_wrong_source_and_existing_output) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.042s
+
+OK

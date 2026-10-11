@@ -1,0 +1,61 @@
+{
+  "scope": "Final published-layout source/model/saved-evidence check; no extra CPU cases added by rerunning host tests",
+  "new_distinct_unit_methods": 94,
+  "suites": [
+    {
+      "suite": "sfc-final",
+      "distinct_methods": 12,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "ps1-final",
+      "distinct_methods": 25,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "live-adapter",
+      "distinct_methods": 17,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "live-adapter/terrain-semantics",
+      "distinct_methods": 4,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "independent-review",
+      "distinct_methods": 15,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": "comparison",
+      "distinct_methods": 10,
+      "normal": "PASS",
+      "optimized": "PASS"
+    },
+    {
+      "suite": ".",
+      "distinct_methods": 11,
+      "normal": "PASS",
+      "optimized": "PASS"
+    }
+  ],
+  "public_numeric_replay": "PASS",
+  "original_inputs_after_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "new_sfc_original_cpu_cases": 77,
+  "new_ps1_original_slice_cases": 94,
+  "new_sfc_final_candidate_cpu_cases": 183,
+  "new_natural_game_runs": 0,
+  "new_emulator_runs_in_this_post_assembly_validation": 0,
+  "weapon_upgrade_target_contribution": 0,
+  "weapon_upgrade_menu_removal_implemented": false,
+  "natural_port_connected": false
+}

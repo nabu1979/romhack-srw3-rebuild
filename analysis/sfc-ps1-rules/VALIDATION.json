@@ -43,7 +43,14 @@
     "combat_port_static_design": 9,
     "combat_port_consumers": 10,
     "combat_port_runtime_host": 12,
-    "combat_port_public_replay": 8
+    "combat_port_public_replay": 8,
+    "sfc_final_boundary": 12,
+    "ps1_final_boundary": 25,
+    "live_combat_adapter": 17,
+    "live_space_terrain_contract": 4,
+    "independent_final_boundary_review": 15,
+    "same_core_final_comparison": 10,
+    "combat_boundary_public_replay": 11
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -60,7 +67,10 @@
       "focus_core_evade_override": 12,
       "spirit_direction_override": 8,
       "prior_capability_zero": 4,
-      "level_display": 8
+      "level_display": 8,
+      "final_damage_boundaries": 63,
+      "critical_selection": 10,
+      "prepared_core_to_final": 4
     },
     "ps1_redux_openbios": {
       "stat_helpers": 54,
@@ -74,7 +84,9 @@
       "level_numeric_display": 12,
       "post_result_hp_ownership_slices": 7,
       "experimental_sfc_damage_core_tail": 42,
-      "experimental_sfc_damage_to_hp_flow": 1
+      "experimental_sfc_damage_to_hp_flow": 1,
+      "native_damage_tail_and_outer": 94,
+      "experimental_sfc_final_candidate": 183
     }
   },
   "self_authored_interpreter_cases": {
@@ -91,7 +103,7 @@
     "weapons": 3,
     "amuro_variant_selected": false
   },
-  "ci_workflow": "none in repository at parent commit d2da98e62c1262edcaf5a83e5407f020838599c4",
+  "ci_workflow": "none in repository at parent commit 3296a406205aa1ec70010a1b29969a97695ca66e",
   "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save",
   "static_instruction_checks": {
     "ps1_name_and_font": 31,
@@ -211,5 +223,38 @@
     "static_span_hashes": 11,
     "independent_verifier_corruption_checks": 11,
     "full_game_compatibility": false
+  },
+  "combat_boundary": {
+    "report": "integration/combat-boundary/REPORT.md",
+    "sfc_original_cpu": 77,
+    "native_ps1_slice_cpu": 94,
+    "sfc_final_mips_candidate_cpu": 183,
+    "cross_cpu_rows": 77,
+    "distinct_final_input_projections": 70,
+    "candidate_bytes": 116,
+    "candidate_core_and_final_linked": false,
+    "native_static_input_reconstruction": [
+      336,
+      326
+    ],
+    "sfc_prepared_core_after_weapon_upgrade_exclusion": [
+      325,
+      357
+    ],
+    "sfc_prepared_hit_core": [
+      99,
+      86
+    ],
+    "natural_sfc_integration": false,
+    "full_final_status_translation": false,
+    "modified_game_save_load": false,
+    "new_natural_game_run": false,
+    "weapon_upgrade_policy": "Exclude enemy and player weapon upgrades, additive power, menu, payment and related display. Preserve source fields for safe compatibility; machine upgrades separate. No reward adjustment to retain weapon upgrades.",
+    "policy_applied_to_independent_adapter": true,
+    "weapon_upgrade_menu_removal_implemented": false,
+    "space_contract": "PS1 slot3 to SFC slot1; canonical first-scenario tileset2 candidate class consensus100/100; exact SFC class not selected",
+    "source_inputs_unchanged": true,
+    "new_distinct_python_unit_methods": 94,
+    "scope": "Prepared numeric inputs and original/synthetic bounded execution; no permanent game splice."
   }
 }

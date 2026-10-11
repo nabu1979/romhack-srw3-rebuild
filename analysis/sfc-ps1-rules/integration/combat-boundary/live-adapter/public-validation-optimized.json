@@ -1,0 +1,20 @@
+{
+  "public_scalar_validation": "passed",
+  "native_static_model_damage": [
+    336,
+    326
+  ],
+  "existing_capture_comparison": "passed",
+  "weapon_upgrades_excluded_from_sfc_core": true,
+  "sfc_damage_cores": [
+    325,
+    357
+  ],
+  "sfc_hit_cores": [
+    99,
+    86
+  ],
+  "final_and_live_integration_ready": false,
+  "exact_source_rechecked": false,
+  "scope": "Public checks replay saved scalars and invariants; they do not authenticate missing ROM/RAM files or prove a new CPU execution."
+}

@@ -1,0 +1,53 @@
+{
+  "final_case_count": 77,
+  "final_passed": 77,
+  "groups": {
+    "final_boundary": 63,
+    "critical_selection": 10,
+    "original_core_to_final": 4
+  },
+  "host_tests": {
+    "normal": 12,
+    "optimized": 12
+  },
+  "optimized_runtime_identical": true,
+  "final_frontend_sha256": "95bb813506a871b17b9a749957d280f4405dffb2022307e47569fe4b23f6bbf1",
+  "source_rom_unchanged": true,
+  "history": [
+    {
+      "run": "run01",
+      "completion": "failed marker validation; no pass count claimed",
+      "cause": "Self-authored bootstrap used bank00 absolute2F00 rather than WRAM7E2F00 for completion marker; original routines unchanged"
+    },
+    {
+      "run": "run02",
+      "cases": 75,
+      "passed": 75,
+      "scope": "first successful boundary set"
+    },
+    {
+      "run": "run03",
+      "cases": 77,
+      "passed": 77,
+      "scope": "added miss+HP0 boundaries"
+    },
+    {
+      "run": "run04",
+      "cases": 77,
+      "passed": 77,
+      "scope": "optimized exact reproduction"
+    },
+    {
+      "run": "run05",
+      "cases": 77,
+      "passed": 77,
+      "scope": "added emulator config readback and SA1 absence enforcement"
+    },
+    {
+      "run": "run06",
+      "cases": 77,
+      "passed": 77,
+      "scope": "optimized exact reproduction of final77; repeats do not add distinct coverage"
+    }
+  ]
+}

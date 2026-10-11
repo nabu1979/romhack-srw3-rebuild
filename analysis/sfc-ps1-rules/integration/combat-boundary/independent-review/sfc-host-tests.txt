@@ -1,0 +1,17 @@
+test_cap_only_in_critical_branch (test_final_damage.FinalTests.test_cap_only_in_critical_branch) ... ok
+test_critical_low_byte_strict_comparison (test_final_damage.FinalTests.test_critical_low_byte_strict_comparison) ... ok
+test_current_hp_equality_is_kill (test_final_damage.FinalTests.test_current_hp_equality_is_kill) ... ok
+test_delta_halving_flag_and_limit (test_final_damage.FinalTests.test_delta_halving_flag_and_limit) ... ok
+test_exact_owned_rom_optional (test_final_damage.FinalTests.test_exact_owned_rom_optional) ... ok
+test_fresh_output_guards (test_final_damage.FinalTests.test_fresh_output_guards) ... ok
+test_heat_and_wrap_skip_critical_draw (test_final_damage.FinalTests.test_heat_and_wrap_skip_critical_draw) ... ok
+test_input_domain_rejections (test_final_damage.FinalTests.test_input_domain_rejections) ... ok
+test_minimum_is_hit_only_and_before_hp_cap (test_final_damage.FinalTests.test_minimum_is_hit_only_and_before_hp_cap) ... ok
+test_order_odd_defend_before_double (test_final_damage.FinalTests.test_order_odd_defend_before_double) ... ok
+test_saved_cpu_evidence_all_cases (test_final_damage.FinalTests.test_saved_cpu_evidence_all_cases) ... ok
+test_saved_source_span_and_anchor_consistency (test_final_damage.FinalTests.test_saved_source_span_and_anchor_consistency) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.051s
+
+OK

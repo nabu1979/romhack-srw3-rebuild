@@ -1,0 +1,258 @@
+[
+  {
+    "capture": "battle23-first-attack-prompt/initial.ram",
+    "sha256": "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+    "global_mode_cpu": "0x80150391",
+    "global_mode_byte": 41,
+    "actors": [
+      {
+        "work_slot": 7,
+        "work_cpu": "0x8019a288",
+        "x": 3,
+        "y": 20,
+        "movement_state": 1,
+        "tile_cpu": "0x8016ab1b",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019ad36",
+        "rank_override_selector_cpu": "0x8019ad38",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019ad48",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "work_slot": 62,
+        "work_cpu": "0x8019a5f8",
+        "x": 3,
+        "y": 19,
+        "movement_state": 1,
+        "tile_cpu": "0x8016aadb",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019aebc",
+        "rank_override_selector_cpu": "0x8019aebe",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019aece",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "capture": "battle23-first-attack-prompt/final.ram",
+    "sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "global_mode_cpu": "0x80150391",
+    "global_mode_byte": 41,
+    "actors": [
+      {
+        "work_slot": 7,
+        "work_cpu": "0x8019a288",
+        "x": 3,
+        "y": 20,
+        "movement_state": 1,
+        "tile_cpu": "0x8016ab1b",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019ad36",
+        "rank_override_selector_cpu": "0x8019ad38",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019ad48",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "work_slot": 62,
+        "work_cpu": "0x8019a5f8",
+        "x": 3,
+        "y": 19,
+        "movement_state": 1,
+        "tile_cpu": "0x8016aadb",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019aebc",
+        "rank_override_selector_cpu": "0x8019aebe",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019aece",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "capture": "battle24-start-one-battle/initial.ram",
+    "sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "global_mode_cpu": "0x80150391",
+    "global_mode_byte": 41,
+    "actors": [
+      {
+        "work_slot": 7,
+        "work_cpu": "0x8019a288",
+        "x": 3,
+        "y": 20,
+        "movement_state": 1,
+        "tile_cpu": "0x8016ab1b",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019ad36",
+        "rank_override_selector_cpu": "0x8019ad38",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019ad48",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "work_slot": 62,
+        "work_cpu": "0x8019a5f8",
+        "x": 3,
+        "y": 19,
+        "movement_state": 1,
+        "tile_cpu": "0x8016aadb",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019aebc",
+        "rank_override_selector_cpu": "0x8019aebe",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019aece",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "capture": "battle24-start-one-battle/final.ram",
+    "sha256": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+    "global_mode_cpu": "0x80150391",
+    "global_mode_byte": 41,
+    "actors": [
+      {
+        "work_slot": 7,
+        "work_cpu": "0x8019a288",
+        "x": 3,
+        "y": 20,
+        "movement_state": 1,
+        "tile_cpu": "0x8016ab1b",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019ad36",
+        "rank_override_selector_cpu": "0x8019ad38",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019ad48",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "work_slot": 62,
+        "work_cpu": "0x8019a5f8",
+        "x": 3,
+        "y": 19,
+        "movement_state": 1,
+        "tile_cpu": "0x8016aadb",
+        "tile_id": 24,
+        "native_pair_cpu": "0x800519f0",
+        "native_damage_percent": 100,
+        "native_hit_percent": 100,
+        "raw_cpu": "0x8019aebc",
+        "rank_override_selector_cpu": "0x8019aebe",
+        "rank_override_selector": 0,
+        "part_bytes_cpu": "0x8019aece",
+        "part_offsets_decimal": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "part_ids": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+]

@@ -62,16 +62,20 @@ Complete Boxは必要に応じた追加比較対象とし、現時点のベー�
 - 戦闘能力値・計算式はSFC版『第3次』に基づき、PS1単品版のマップ・配置は変えない。
 - 「便利だから」「後年の作品では一般的だから」という理由だけで新システムを追加しない。
 - 独自の現代向けバランス調整は目的にしない。PS1のマップ・配置を維持した組合せの難易度は別途評価する。
+- 単なるバランス改善より、SFC版の戦闘・育成構造を保つことを採否基準にする。PS1の追加要素を残すためにSFC側の報酬等を調整するのではなく、その追加要素の持込みを見直す。
+- 武器改造は敵味方とも除外する。計算上の威力加算だけでなく、改造menu・費用支払い・関連表示も対象。機体改造とは区別し、武器改造維持のための報酬調整はしない（2026-10-11決定）。
 - 戦闘の規則と数値の正本はSFC版『第3次』とする。配置が持つ初期条件や、戦闘外の仕様は未決点を分離する。
 - F/F完結編のUI・演出は比較候補として残すが、今回の戦闘移植の先行必須作業や採用済み仕様にしない。
 - 完成物がPS1上で動くことを必須とする。
 - 実装方式は解析結果から決める。
 
+既存配置・saveが持つ武器改造段階は、入力原本を破壊せず安全な互換処理を設計する。段階の効力と購入経路をなくすことが要件で、raw fieldの即時削除を要件にはしない。今回の独立adapter検証はbase武器威力を使い、ゲーム本体のmenu/支払い除去は未実装。
+
 ## 未決事項
 
 **PS1単品版第3次を中心となるベース候補として調査を進める。**
 
-PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。独立fixtureでSFC damage coreと既存HP表示/確定の限定接続を確認した。通常ゲームへの常設変更や自然戦闘の移植は未実行。過去の別engine案は比較履歴として残すが、並行開発は行わない。
+PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。独立fixtureでSFC damage coreと既存HP表示/確定の限定接続を確認した。さらにSFC最終補正の原命令照合と自作MIPS候補、保存済み自然戦闘の能力入力追跡を進めた。通常ゲームへの常設変更や自然戦闘の移植は未実行。過去の別engine案は比較履歴として残すが、並行開発は行わない。
 
 **完成物はPS1で動くことを必須とする（2026-10-11決定）。** PS1以外の実行環境を必須とする案は対象外。[最新の戦闘移植範囲](analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)を先に参照し、[方式比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)とは区別する。
 
@@ -172,6 +176,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [ガンダム・アムロ・武器の対応と、反撃AI/改造flagの境界](analysis/sfc-ps1-rules/integration/NAME_AND_BOUNDARY_REPORT.md)
 - [防御/回避の選択核と命中値の表現差](analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md)
 - [限定戦闘移植: SFC damage coreのPS1実行と共有consumer](analysis/sfc-ps1-rules/integration/combat-port/REPORT.md)
+- [最終damageとlive能力変換: 原命令照合・MIPS候補・未決の武器改造](analysis/sfc-ps1-rules/integration/combat-boundary/REPORT.md)
 - [通常戦闘1回の結果・表示・実HP handoff](analysis/sfc-ps1-rules/ps1/battle-handoff/REPORT.md)
 - [第1場面の配置・event・ID参照と変換単位](analysis/sfc-ps1-rules/integration/FIRST_SCENARIO_REPORT.md)
 - [第1話の自然起動・使い捨てcard保存復帰と状態寿命](analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md)

@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "scope": "Same declared prepared core; selected ordinary hit-path models. Not the different native base formulas, a live battle, or a ported game.",
+  "controls": {
+    "hit": true,
+    "special_helpers": "neutral zero adapters",
+    "weapon_bit9": 0,
+    "linked_target": "none",
+    "mercy": false,
+    "critical_selection": "explicit booleans, not RNG or live flag translation"
+  },
+  "heat_contract": "SFC heat and random critical choose one doubled branch. PS1 heat precedes and can stack with critical.",
+  "prediction_half": "Not used here. Native tail prediction-half is separate from outer actual defend.",
+  "case_count": 13,
+  "cases": [
+    {
+      "input": {
+        "name": "prepared650_neutral",
+        "core": 650
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 650,
+        "after_critical": 650,
+        "after_defend": 650,
+        "after_special_gates": 650,
+        "after_positive_minimum": 650,
+        "after_mercy": 650,
+        "final_register": 650,
+        "stored_primary": 650,
+        "stored_secondary": 650,
+        "result_flags": 2
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    },
+    {
+      "input": {
+        "name": "prepared650_defend",
+        "core": 650,
+        "defend": true
+      },
+      "sfc_final": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 650,
+        "after_critical": 650,
+        "after_defend": 325,
+        "after_special_gates": 325,
+        "after_positive_minimum": 325,
+        "after_mercy": 325,
+        "final_register": 325,
+        "stored_primary": 325,
+        "stored_secondary": 325,
+        "result_flags": 34
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    },
+    {
+      "input": {
+        "name": "prepared650_critical",
+        "core": 650,
+        "critical": true
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 650,
+        "after_critical": 975,
+        "after_defend": 975,
+        "after_special_gates": 975,
+        "after_positive_minimum": 975,
+        "after_mercy": 975,
+        "final_register": 975,
+        "stored_primary": 975,
+        "stored_secondary": 975,
+        "result_flags": 6
+      },
+      "damage_difference_ps1_minus_sfc": -325,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "prepared650_heat",
+        "core": 650,
+        "heat": true
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 1300,
+        "after_critical": 1300,
+        "after_defend": 1300,
+        "after_special_gates": 1300,
+        "after_positive_minimum": 1300,
+        "after_mercy": 1300,
+        "final_register": 1300,
+        "stored_primary": 1300,
+        "stored_secondary": 1300,
+        "result_flags": 2
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    },
+    {
+      "input": {
+        "name": "prepared650_heat_and_critical",
+        "core": 650,
+        "heat": true,
+        "critical": true
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 1300,
+        "after_critical": 1950,
+        "after_defend": 1950,
+        "after_special_gates": 1950,
+        "after_positive_minimum": 1950,
+        "after_mercy": 1950,
+        "final_register": 1950,
+        "stored_primary": 1950,
+        "stored_secondary": 1950,
+        "result_flags": 6
+      },
+      "damage_difference_ps1_minus_sfc": 650,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "odd651_defend_critical",
+        "core": 651,
+        "defend": true,
+        "critical": true
+      },
+      "sfc_final": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "ps1_base_tail_return": 651,
+      "ps1_outer": {
+        "input": 651,
+        "after_spirit": 651,
+        "after_critical": 976,
+        "after_defend": 488,
+        "after_special_gates": 488,
+        "after_positive_minimum": 488,
+        "after_mercy": 488,
+        "final_register": 488,
+        "stored_primary": 488,
+        "stored_secondary": 488,
+        "result_flags": 38
+      },
+      "damage_difference_ps1_minus_sfc": -162,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "odd651_defend_heat_critical",
+        "core": 651,
+        "defend": true,
+        "heat": true,
+        "critical": true
+      },
+      "sfc_final": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "ps1_base_tail_return": 651,
+      "ps1_outer": {
+        "input": 651,
+        "after_spirit": 1302,
+        "after_critical": 1953,
+        "after_defend": 976,
+        "after_special_gates": 976,
+        "after_positive_minimum": 976,
+        "after_mercy": 976,
+        "final_register": 976,
+        "stored_primary": 976,
+        "stored_secondary": 976,
+        "result_flags": 38
+      },
+      "damage_difference_ps1_minus_sfc": 326,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "zero_core_hit",
+        "core": 0
+      },
+      "sfc_final": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "ps1_base_tail_return": 10,
+      "ps1_outer": {
+        "input": 10,
+        "after_spirit": 10,
+        "after_critical": 10,
+        "after_defend": 10,
+        "after_special_gates": 10,
+        "after_positive_minimum": 10,
+        "after_mercy": 10,
+        "final_register": 10,
+        "stored_primary": 10,
+        "stored_secondary": 10,
+        "result_flags": 2
+      },
+      "damage_difference_ps1_minus_sfc": 9,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "one_core_defend_hit",
+        "core": 1,
+        "defend": true
+      },
+      "sfc_final": {
+        "after_defend": 0,
+        "after_critical": 0,
+        "before_hp_cap": 1,
+        "damage_result": 1,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "ps1_base_tail_return": 10,
+      "ps1_outer": {
+        "input": 10,
+        "after_spirit": 10,
+        "after_critical": 10,
+        "after_defend": 5,
+        "after_special_gates": 5,
+        "after_positive_minimum": 10,
+        "after_mercy": 10,
+        "final_register": 10,
+        "stored_primary": 10,
+        "stored_secondary": 10,
+        "result_flags": 34
+      },
+      "damage_difference_ps1_minus_sfc": 9,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "core10000_neutral",
+        "core": 10000
+      },
+      "sfc_final": {
+        "after_defend": 10000,
+        "after_critical": 10000,
+        "before_hp_cap": 10000,
+        "damage_result": 10000,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "ps1_base_tail_return": 10000,
+      "ps1_outer": {
+        "input": 10000,
+        "after_spirit": 10000,
+        "after_critical": 10000,
+        "after_defend": 10000,
+        "after_special_gates": 10000,
+        "after_positive_minimum": 10000,
+        "after_mercy": 10000,
+        "final_register": 10000,
+        "stored_primary": 10000,
+        "stored_secondary": 10000,
+        "result_flags": 2
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    },
+    {
+      "input": {
+        "name": "core10000_critical",
+        "core": 10000,
+        "critical": true
+      },
+      "sfc_final": {
+        "after_defend": 10000,
+        "after_critical": 9999,
+        "before_hp_cap": 9999,
+        "damage_result": 9999,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "ps1_base_tail_return": 10000,
+      "ps1_outer": {
+        "input": 10000,
+        "after_spirit": 10000,
+        "after_critical": 15000,
+        "after_defend": 15000,
+        "after_special_gates": 15000,
+        "after_positive_minimum": 15000,
+        "after_mercy": 15000,
+        "final_register": 15000,
+        "stored_primary": 15000,
+        "stored_secondary": 15000,
+        "result_flags": 6
+      },
+      "damage_difference_ps1_minus_sfc": 5001,
+      "same_damage": false
+    },
+    {
+      "input": {
+        "name": "equal_current_hp",
+        "core": 650,
+        "hp": 650
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 650,
+        "after_critical": 650,
+        "after_defend": 650,
+        "after_special_gates": 650,
+        "after_positive_minimum": 650,
+        "after_mercy": 650,
+        "final_register": 650,
+        "stored_primary": 650,
+        "stored_secondary": 650,
+        "result_flags": 10
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    },
+    {
+      "input": {
+        "name": "current_hp_zero",
+        "core": 650,
+        "hp": 0
+      },
+      "sfc_final": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 0,
+        "lethal_flag": true,
+        "result_flags": 32768
+      },
+      "ps1_base_tail_return": 650,
+      "ps1_outer": {
+        "input": 650,
+        "after_spirit": 650,
+        "after_critical": 650,
+        "after_defend": 650,
+        "after_special_gates": 650,
+        "after_positive_minimum": 650,
+        "after_mercy": 650,
+        "final_register": 0,
+        "stored_primary": 0,
+        "stored_secondary": 0,
+        "result_flags": 10
+      },
+      "damage_difference_ps1_minus_sfc": 0,
+      "same_damage": true
+    }
+  ],
+  "limits": [
+    "No SFC-to-PS1 status-ID adoption",
+    "No unsupported PS1 soul equivalence selected",
+    "No weapon upgrade-stage policy selected",
+    "No live terrain-slot conversion or natural enqueue executed",
+    "Model comparison; original CPU and candidate CPU evidence is in sibling packages"
+  ]
+}

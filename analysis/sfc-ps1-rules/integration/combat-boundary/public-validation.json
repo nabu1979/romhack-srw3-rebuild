@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "sfc_original_cpu_cases": 77,
+  "ps1_original_slice_cases": 94,
+  "sfc_final_candidate_cpu_cases": 183,
+  "cross_cpu_rows": 77,
+  "cross_cpu_unique_inputs": 70,
+  "same_core_model_comparisons": 13,
+  "live_native_reconstructed_damage": [
+    336,
+    326
+  ],
+  "live_sfc_adapter_ready": false,
+  "scope": "Public scalar/model replay only; no new CPU/game execution, original-byte authentication, or natural port integration."
+}
