@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "evidence_recomputed": [
+    "structure-evidence.json",
+    "scene-evidence.json",
+    "map-header-evidence.json",
+    "trace-correlation.json"
+  ],
+  "tests": [
+    {
+      "optimized": false,
+      "methods": 17,
+      "passed": true
+    },
+    {
+      "optimized": true,
+      "methods": 17,
+      "passed": true
+    }
+  ],
+  "in_memory_revision_mutations_rejected": [
+    "exe",
+    "scenario",
+    "map"
+  ],
+  "inputs_unchanged": true,
+  "new_emulator_runs": 0,
+  "source_sha256": {
+    "correlate_trace.py": "af80454cd3676a07dc6a31bc0ac7ea7153cce915c20c2ef157822908ffcc00f5",
+    "effective_address.py": "42ff3b9c4b04e5adfaad5a38bdb3e9c8a9b66d9193fd9a2930dc308e81e23695",
+    "inspect_map_header.py": "702b0af4a678e2e9d321e8f5e1154812d48cb38593a7efd36c3c16dcb3de9a64",
+    "inspect_scene.py": "61f64117c143bdd53fc20657410914c8d5901341aed68aedcec34abd834f8ae4",
+    "inspect_selector1.py": "e2888a600fa08eae20e0ae18db263db196b3b1fc909ced71e1c6cc57f6d98530",
+    "test_scene.py": "71165623a01397f4a0fb841cd19f581573aaabbbd7515eb92062ee0ae640ca6f",
+    "test_selector1.py": "5c91393e6e3cbe0484738759ffa88b719f549af7d1762b999f04d8a488fc6f02",
+    "validate_outputs.py": "80c68482d8bae9dcaa8519fa2d94729b790203a412c33d8e07eebea214609e1c"
+  },
+  "evidence_sha256": {
+    "structure-evidence.json": "24b12eeeb5cb997ab1bd356fe3d283d9a9079075bc8ebc5501f26ed7e9cbbdb2",
+    "scene-evidence.json": "0b5e49b67ffd0a21d693b530f62eb0a9bdf265aee7c8cbe6313ce6a9dc766f56",
+    "map-header-evidence.json": "d51554b8b5f95bc7de32d6e07f1400734a543328e75d2572d90b6ccc10a54e1b",
+    "trace-correlation.json": "5b1988042206944f97afd4c2581e07722b6f8e69fb6c74b0e124704df514a979"
+  },
+  "public_policy": "Source, numeric/hash evidence and report only; no raw image, save, payload or full script"
+}

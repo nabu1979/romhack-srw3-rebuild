@@ -1,0 +1,74 @@
+{
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "map": "e5f4c77348691aed14ea62a8014f70f69f7eac096bc37e76ac90e5cb343b94b0"
+  },
+  "file_id": 1,
+  "filename": "\\3_MAP.BIN",
+  "scenario_selector": 1,
+  "map_state_field": "state+0x10",
+  "map_state_value": 1,
+  "archive_index": 0,
+  "block": {
+    "start": "0x378",
+    "end_exclusive": "0x952",
+    "length": 1498,
+    "sha256": "bd7c6d972dafe3aaefacd5d42d596ccfd1fb1868a36520134d0cdad9beff0a43"
+  },
+  "compressed_header_offset": "0x3c2",
+  "compressed_bytes_consumed": 11,
+  "decoded_prefix_length": 12,
+  "decoded_prefix_sha256": "5090c677200fe24b2fa1ce91ea2464ee5f6833c4cbd8e00ecde9135c8fa60ee3",
+  "boundary_fields": {
+    "decoded_offset_0A_x": 26,
+    "decoded_offset_0B_y": 27,
+    "x_global": "0x801503dc",
+    "y_global": "0x801503dd"
+  },
+  "consumer_semantics": "Field 0A substitutes for a unit x coordinate, and field 0B for y, in the unlimited-range branch (sentinel99).",
+  "size_status": "Boundary values only; width/height versus inclusive maximum coordinate convention not established",
+  "instruction_gates": {
+    "0x80086250": "0x24040001",
+    "0x80086298": "0x90460010",
+    "0x800862ac": "0x24c6ffff",
+    "0x800862c0": "0x3484004a",
+    "0x800862c4": "0xc01514e",
+    "0x8008630c": "0x92820000",
+    "0x80086314": "0xa2020004",
+    "0x80086318": "0x92820001",
+    "0x80086324": "0xa2020005",
+    "0x800546b0": "0x30e20100",
+    "0x80054700": "0x610c2",
+    "0x80054704": "0x2403e000",
+    "0x8005470c": "0x30c60007",
+    "0x80054718": "0x24c60002",
+    "0x800547dc": "0x24c60002",
+    "0x800a5464": "0x904203dc",
+    "0x800a5488": "0x90420000",
+    "0x800a54f4": "0x904203dd",
+    "0x800a54d8": "0x90620000",
+    "0x800a54b4": "0x90420001"
+  },
+  "effective_address_audits": [
+    {
+      "start": "0x800a5460",
+      "end": "0x800a5464",
+      "effective_address": "0x801503dc"
+    },
+    {
+      "start": "0x800a54f0",
+      "end": "0x800a54f4",
+      "effective_address": "0x801503dd"
+    }
+  ],
+  "decoder_span": {
+    "start": "0x80054538",
+    "end_exclusive": "0x80054824",
+    "sha256": "7d9ca9ec92ace8b7a39b14f2e63572a4f703f54e0590f7fb7679c273c9bec7a1"
+  },
+  "limits": [
+    "Stops after 12 output bytes; no terrain or map payload extraction",
+    "No new emulator run or general decompression correctness claim",
+    "Original decoder literal-run optimization is represented by equivalent per-bit literals"
+  ]
+}

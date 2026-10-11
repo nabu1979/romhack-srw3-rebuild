@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "source_authority": "SFC rules, difficulty and scenario",
+  "runtime_target": "PS1 required; A/B/C not selected",
+  "selected_scene": {
+    "sfc_internal_index": 0,
+    "ps1_selector": 1,
+    "basis": "SFC initial static route and prior PS1 natural first-map trace; individual PS1 VM operands not retained"
+  },
+  "counts": {
+    "sfc_roster_records": 11,
+    "sfc_enemy_records": 16,
+    "sfc_map_placements_including_carrier": 9,
+    "ps1_declared_ca02_records": 16,
+    "ps1_declared_ca01_records": 9,
+    "existing_trace_writer_counts": {
+      "C7_pair_builder_writes_each": 11,
+      "CA02_builder_writes": 16,
+      "CA01_writes": 9,
+      "CA01_mode_80_writes": 1
+    },
+    "count_limit": "Matching counts are not proof of identical individual entities, content or command invocation counts"
+  },
+  "selected_identity_correspondences": [
+    {
+      "identity": "amuro",
+      "name": "アムロ",
+      "sfc_pilot_id": 3,
+      "ps1_declared_pilot_key": 181,
+      "sfc_unit_id": 39,
+      "ps1_c7_candidate_robot_id": 1,
+      "sfc_coordinates": [
+        5,
+        17
+      ],
+      "ps1_declared_coordinates": [
+        6,
+        20
+      ],
+      "delta": [
+        1,
+        3
+      ],
+      "sfc_level_raw": 8,
+      "ps1_c7_candidate_level_argument": 8,
+      "ps1_placement_mode_bits": 0,
+      "selected_short_name_hash_equal": null,
+      "ps1_c7_cfg_status": "Consumer semantics verified; entry2 command boundary/call path not established",
+      "individual_record_runtime_operands_observed": false
+    },
+    {
+      "identity": "bright",
+      "name": "ブライト",
+      "sfc_pilot_id": 18,
+      "ps1_declared_pilot_key": 152,
+      "sfc_unit_id": 176,
+      "ps1_c7_candidate_robot_id": 52,
+      "sfc_coordinates": [
+        2,
+        20
+      ],
+      "ps1_declared_coordinates": [
+        2,
+        24
+      ],
+      "delta": [
+        0,
+        4
+      ],
+      "sfc_level_raw": 6,
+      "ps1_c7_candidate_level_argument": 6,
+      "ps1_placement_mode_bits": 128,
+      "selected_short_name_hash_equal": true,
+      "ps1_c7_cfg_status": "Consumer semantics verified; entry2 command boundary/call path not established",
+      "individual_record_runtime_operands_observed": false
+    },
+    {
+      "identity": "kai",
+      "name": "カイ",
+      "sfc_pilot_id": 19,
+      "ps1_declared_pilot_key": 159,
+      "sfc_unit_id": 68,
+      "ps1_c7_candidate_robot_id": 16,
+      "sfc_coordinates": [
+        3,
+        17
+      ],
+      "ps1_declared_coordinates": [
+        4,
+        22
+      ],
+      "delta": [
+        1,
+        5
+      ],
+      "sfc_level_raw": 2,
+      "ps1_c7_candidate_level_argument": 2,
+      "ps1_placement_mode_bits": 0,
+      "selected_short_name_hash_equal": true,
+      "ps1_c7_cfg_status": "Consumer semantics verified; entry2 command boundary/call path not established",
+      "individual_record_runtime_operands_observed": false
+    }
+  ],
+  "coordinate_comparison": {
+    "single_translation_matches": false,
+    "distinct_translations": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "scope": "Declared placement coordinates only; not a general geometry impossibility proof"
+  },
+  "map_contract": {
+    "sfc_valid_dimensions": [
+      24,
+      24
+    ],
+    "sfc_backing_stride": 64,
+    "ps1_scenario_selector": 1,
+    "ps1_map_state_value": 1,
+    "ps1_archive_index": 0,
+    "ps1_boundary_fields": {
+      "decoded_offset_0A_x": 26,
+      "decoded_offset_0B_y": 27,
+      "x_global": "0x801503dc",
+      "y_global": "0x801503dd"
+    },
+    "ps1_size_status": "Boundary values only; width/height versus inclusive maximum coordinate convention not established",
+    "topology_equivalence_proven": false
+  },
+  "conversion_units": [
+    "scenario/map identity and terrain topology",
+    "pilot identity, unit identity and roster registration",
+    "placement coordinates and carrier/mode flags",
+    "event flag, actor reference, call/yield/resume state"
+  ],
+  "not_proven": [
+    "PS1 entry2 candidate C7 record reachability and runtime operands",
+    "usual root-to-entry4 VM control flow",
+    "terrain-label/topology equivalence",
+    "full victory/reinforcement/branching event coverage",
+    "converted-save compatibility",
+    "A/B/C feasibility, final cost or implementation choice"
+  ],
+  "new_game_execution": false,
+  "game_body_changed": false,
+  "input_artifact_sha256": {
+    "sfc": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb",
+    "ps1": "0b5e49b67ffd0a21d693b530f62eb0a9bdf265aee7c8cbe6313ce6a9dc766f56",
+    "map": "d51554b8b5f95bc7de32d6e07f1400734a543328e75d2572d90b6ccc10a54e1b",
+    "trace": "5b1988042206944f97afd4c2581e07722b6f8e69fb6c74b0e124704df514a979"
+  }
+}

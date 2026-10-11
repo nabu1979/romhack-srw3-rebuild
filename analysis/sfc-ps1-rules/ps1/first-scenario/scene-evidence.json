@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95"
+  },
+  "selector": 1,
+  "entry4": {
+    "offset": "0x3390",
+    "prefix_commands": [
+      {
+        "offset": "0x3390",
+        "opcode": "0xc4",
+        "subopcode": 15,
+        "effective_argument_advance": 3,
+        "handler": "0x800c29bc"
+      },
+      {
+        "offset": "0x3394",
+        "opcode": "0xc4",
+        "subopcode": 0,
+        "effective_argument_advance": 2,
+        "handler": "0x800c2598"
+      },
+      {
+        "offset": "0x3397",
+        "opcode": "0x80",
+        "subopcode": 1,
+        "effective_argument_advance": 1,
+        "handler": "0x80086244"
+      },
+      {
+        "offset": "0x3399",
+        "opcode": "0x80",
+        "subopcode": 11,
+        "effective_argument_advance": 2,
+        "handler": "0x80087914"
+      },
+      {
+        "offset": "0x339c",
+        "opcode": "0x82",
+        "subopcode": 0,
+        "effective_argument_advance": 2,
+        "handler": "0x800881ac"
+      },
+      {
+        "offset": "0x339f",
+        "opcode": "0xa",
+        "subopcode": null,
+        "effective_argument_advance": 2,
+        "handler": "0x80069fe4"
+      },
+      {
+        "offset": "0x33a2",
+        "opcode": "0xc4",
+        "subopcode": 1,
+        "effective_argument_advance": 2,
+        "handler": "0x800c25bc"
+      },
+      {
+        "offset": "0x33a5",
+        "opcode": "0xc0",
+        "subopcode": 6,
+        "effective_argument_advance": 3,
+        "handler": "0x800c33a4"
+      },
+      {
+        "offset": "0x33a9",
+        "opcode": "0xa",
+        "subopcode": null,
+        "effective_argument_advance": 2,
+        "handler": "0x80069fe4"
+      },
+      {
+        "offset": "0x33ac",
+        "opcode": "0x82",
+        "subopcode": 0,
+        "effective_argument_advance": 2,
+        "handler": "0x800881ac"
+      },
+      {
+        "offset": "0x33af",
+        "opcode": "0xa",
+        "subopcode": null,
+        "effective_argument_advance": 2,
+        "handler": "0x80069fe4"
+      },
+      {
+        "offset": "0x33b2",
+        "opcode": "0x82",
+        "subopcode": 2,
+        "effective_argument_advance": 2,
+        "handler": "0x80088488"
+      },
+      {
+        "offset": "0x33b5",
+        "opcode": "0xa",
+        "subopcode": null,
+        "effective_argument_advance": 2,
+        "handler": "0x80069fe4"
+      },
+      {
+        "offset": "0x33b8",
+        "opcode": "0xe9",
+        "subopcode": null,
+        "effective_argument_advance": 0,
+        "handler": "0x800c0664"
+      }
+    ],
+    "prefix_sha256": "a50e86ec37132f53ea9146a44d0c7693dad947322eafa5d30a8a34632ceb9b57",
+    "return_at": "0x33b8",
+    "continuation_at": "0x33b9",
+    "contract": "E9 saves next script pointer at 80156488 and returns to its caller; caller must invoke the selected continuation again"
+  },
+  "creation_group": {
+    "opcode_offset": "0x33b9",
+    "records": 16,
+    "record_stride": 12,
+    "mode": 17,
+    "sha256": "8568dc8dcd8f4b35ad59ff03cab12080ef017ff95453b2854b8ae5554fba9639",
+    "next_opcode_offset": "0x347e",
+    "field_contract": "u8 x,y; u16 pilot key in low9 and level argument in high7; u16 robot ID in low9; auxiliary s16 reference is relative to its own field"
+  },
+  "bridge": {
+    "commands": [
+      {
+        "offset": "0x347e",
+        "opcode": "0x90",
+        "subopcode": 2,
+        "effective_argument_advance": 2,
+        "handler": "0x8008bbc4"
+      },
+      {
+        "offset": "0x3481",
+        "opcode": "0xe1",
+        "subopcode": null,
+        "effective_argument_advance": 1,
+        "handler": "0x800b20b8"
+      },
+      {
+        "offset": "0x3483",
+        "opcode": "0xa",
+        "subopcode": null,
+        "effective_argument_advance": 2,
+        "handler": "0x80069fe4"
+      }
+    ],
+    "call_contract": "E1 calls common script index17 with return at argument pointer+1; following placement requires that call to return"
+  },
+  "existing_roster_placement": {
+    "opcode_offset": "0x3486",
+    "records": 9,
+    "record_stride": 4,
+    "flagged_records": 1,
+    "sha256": "84c31c2a69b56c577005413ee3f4637ca17bb411b07fc64060055466fbef736f",
+    "next_opcode_offset": "0x34ae",
+    "field_contract": "x=byte0&3F; y=byte1&3F; mode=byte1&C0; u16 pilot key at+2; FF in either coordinate terminates"
+  },
+  "named_samples": [
+    {
+      "pilot": {
+        "id": 181,
+        "name": "アムロ",
+        "dictionary_root": "0x8011e150",
+        "address": "0x8011eb24",
+        "encoded_sha256": "a362c7e4ea33addd56215dd64a74ca6b0568296f8e0ec4d9cc88193179ab5ded",
+        "glyph_evidence": [
+          {
+            "code": 145,
+            "address": "0x800391c4",
+            "sha256": "c0f06eab50376816ff334c611504e34407e541ba0c2b56dcbecd01a9f3a9dbe1"
+          },
+          {
+            "code": 207,
+            "address": "0x80039984",
+            "sha256": "3c3ef991d2b11e2066ace87b047613e3f39dc9f40d9930957bb935e641e88e0f"
+          },
+          {
+            "code": 220,
+            "address": "0x80039b24",
+            "sha256": "6d0535d8479d5f62a6b50b751445160167cff76d63fce41c2ef3a5b17cc334bf"
+          }
+        ]
+      },
+      "placement": {
+        "offset": "0x34a8",
+        "x": 6,
+        "y": 20,
+        "mode_bits": 0,
+        "pilot_key": 181
+      },
+      "roster_candidate": {
+        "offset": "0x3356",
+        "robot": {
+          "id": 1,
+          "name": "ガンダム",
+          "dictionary_root": "0x80120760",
+          "address": "0x80120e74",
+          "encoded_sha256": "ec8547adee680668c1e41b62029ae510f518a974116ab0b86319f337b76d9dc4",
+          "glyph_evidence": [
+            {
+              "code": 155,
+              "address": "0x80039304",
+              "sha256": "f6d2142cc336896df68603a4076ce635b9e974fce90c1fc6d529c78e6dbf58f7"
+            },
+            {
+              "code": 175,
+              "address": "0x80039584",
+              "sha256": "b627f9ab0841199dabda025ad3e8ad91ed2f772ea1bbf0bb84d99f037b9e0c03"
+            },
+            {
+              "code": 207,
+              "address": "0x80039984",
+              "sha256": "3c3ef991d2b11e2066ace87b047613e3f39dc9f40d9930957bb935e641e88e0f"
+            },
+            {
+              "code": 223,
+              "address": "0x80039b84",
+              "sha256": "8093856060777b991396c0dca4bb32a482873983fe15957f27ef78f8903553ca"
+            }
+          ]
+        },
+        "level_argument": 8,
+        "status": "Consumer semantics verified; entry2 command boundary/call path not established"
+      }
+    },
+    {
+      "pilot": {
+        "id": 152,
+        "name": "ブライト",
+        "dictionary_root": "0x8011e150",
+        "address": "0x8011eaa2",
+        "encoded_sha256": "2eb995f83e59eece495abc35f54d236f034929f4049ac0207542ba237fed7159",
+        "glyph_evidence": [
+          {
+            "code": 147,
+            "address": "0x80039204",
+            "sha256": "dfb5c82da0db3ef02f3636c96729ddb61d92576d6f593d75806d87aea4cd9bfe"
+          },
+          {
+            "code": 183,
+            "address": "0x80039684",
+            "sha256": "b5be7dc022a3590014ced608703692c4786d26d2d03d86238cb199e34dfe68fc"
+          },
+          {
+            "code": 197,
+            "address": "0x80039844",
+            "sha256": "93f82d10e7ebd03e483daa29d329e2f13cf3342f4be113be57e92ef64b121ae2"
+          },
+          {
+            "code": 216,
+            "address": "0x80039aa4",
+            "sha256": "63baa5db37d1e193e546d09a444cae0a2e00761dd2d12a568a1351038b056486"
+          }
+        ]
+      },
+      "placement": {
+        "offset": "0x3488",
+        "x": 2,
+        "y": 24,
+        "mode_bits": 128,
+        "pilot_key": 152
+      },
+      "roster_candidate": {
+        "offset": "0x335b",
+        "robot": {
+          "id": 52,
+          "name": "ホワイトベース",
+          "dictionary_root": "0x80120760",
+          "address": "0x8012101d",
+          "encoded_sha256": "a13bd2ee683c7d0d80f530863b226232f7e96fb12c7465511e0451721675ee51",
+          "glyph_evidence": [
+            {
+              "code": 17,
+              "address": "0x800381c4",
+              "sha256": "df4000aee51139b6b35f57b7cb0865ac7641525f6ae6bc2458ed072e40acb192"
+            },
+            {
+              "code": 147,
+              "address": "0x80039204",
+              "sha256": "dfb5c82da0db3ef02f3636c96729ddb61d92576d6f593d75806d87aea4cd9bfe"
+            },
+            {
+              "code": 168,
+              "address": "0x800394a4",
+              "sha256": "e4690fa6fc36a94abda3767f5a93a498d99c7ca363333a05b605ab40505e85e2"
+            },
+            {
+              "code": 183,
+              "address": "0x80039684",
+              "sha256": "b5be7dc022a3590014ced608703692c4786d26d2d03d86238cb199e34dfe68fc"
+            },
+            {
+              "code": 200,
+              "address": "0x800398a4",
+              "sha256": "bb3da892046a8488d28c9da9f9b24451a2c93e5b5b632e399a6fc811cf07907e"
+            },
+            {
+              "code": 202,
+              "address": "0x800398e4",
+              "sha256": "e21a3b0993312fa3aecde7d8ba438e14c2a55acaa0b43694cdaea43d374e14fb"
+            },
+            {
+              "code": 221,
+              "address": "0x80039b44",
+              "sha256": "67720eca519f0465548cfe9d1ec6f4f974d3d3eadc2b577275f50de77ad2e8f9"
+            }
+          ]
+        },
+        "level_argument": 6,
+        "status": "Consumer semantics verified; entry2 command boundary/call path not established"
+      }
+    },
+    {
+      "pilot": {
+        "id": 159,
+        "name": "カイ",
+        "dictionary_root": "0x8011e150",
+        "address": "0x8011eabf",
+        "encoded_sha256": "a52a5e9a0efa63d0eca8359bb8a7ca27f9434bfde5cb746b68d58dfbe7b05aaf",
+        "glyph_evidence": [
+          {
+            "code": 147,
+            "address": "0x80039204",
+            "sha256": "dfb5c82da0db3ef02f3636c96729ddb61d92576d6f593d75806d87aea4cd9bfe"
+          },
+          {
+            "code": 154,
+            "address": "0x800392e4",
+            "sha256": "a5a121399dfa1d421ae0bb969372a1d7b9a91dbdf42c193444850930d367fe17"
+          }
+        ]
+      },
+      "placement": {
+        "offset": "0x3498",
+        "x": 4,
+        "y": 22,
+        "mode_bits": 0,
+        "pilot_key": 159
+      },
+      "roster_candidate": {
+        "offset": "0x3378",
+        "robot": {
+          "id": 16,
+          "name": "ガンキャノン",
+          "dictionary_root": "0x80120760",
+          "address": "0x80120ef3",
+          "encoded_sha256": "d48be37949340edc3668365a5626a253bd82b5b345f2131ee1b7670d595914af",
+          "glyph_evidence": [
+            {
+              "code": 155,
+              "address": "0x80039304",
+              "sha256": "f6d2142cc336896df68603a4076ce635b9e974fce90c1fc6d529c78e6dbf58f7"
+            },
+            {
+              "code": 156,
+              "address": "0x80039324",
+              "sha256": "793b67fbf260a1032e7b77886926f5fa8157094549d2eeecda9c74335a416cd5"
+            },
+            {
+              "code": 189,
+              "address": "0x80039744",
+              "sha256": "90b2743381087a36b63d39879d5f0842deae9a7ab7e56302f67cadc03369d1df"
+            },
+            {
+              "code": 210,
+              "address": "0x800399e4",
+              "sha256": "b74ea44d8735eefc426d53fca143504193da9867d64741d1c5500d4af292c553"
+            },
+            {
+              "code": 223,
+              "address": "0x80039b84",
+              "sha256": "8093856060777b991396c0dca4bb32a482873983fe15957f27ef78f8903553ca"
+            }
+          ]
+        },
+        "level_argument": 2,
+        "status": "Consumer semantics verified; entry2 command boundary/call path not established"
+      }
+    }
+  ],
+  "map_selection": {
+    "state_field": "0x10",
+    "value": 1,
+    "loader": "0x80086244",
+    "file_id": 1,
+    "archive_index_formula": "u8(state+0x10)-1",
+    "selected_index": 0,
+    "dimensions": "not established from the two supplied files"
+  },
+  "unresolved_connections": {
+    "normal_root_to_entry4": "Not traced; header resolution and local entry4 boundaries only",
+    "entry2_to_c7": "Not established; requires more than one or two extra command families",
+    "specific_entry2_blockers": [
+      {
+        "offset": "0x326b",
+        "opcode": "A2/03",
+        "handler": "0x800ef85c",
+        "issue": "Conditional argument advance (6001 or 6007)"
+      },
+      {
+        "offset": "0x3270",
+        "opcode": "A0/08",
+        "handler": "0x800ef118",
+        "issue": "Signed-byte relative loop"
+      },
+      {
+        "offset": "0x3273",
+        "opcode": "12",
+        "handler": "0x8006a23c",
+        "issue": "State-indexed relative branch table"
+      },
+      {
+        "offset": "0x32ca",
+        "opcode": "A3",
+        "issue": "Display payload boundary not integrated into a decoder"
+      },
+      {
+        "offset": "0x32f0",
+        "opcode": "B3",
+        "handler": "0x800ca978",
+        "issue": "Common-script call and return not followed"
+      }
+    ]
+  },
+  "instruction_gates": {
+    "0x800c29f8": "0x24026003",
+    "0x800c25b8": "0x24026002",
+    "0x80086d38": "0x24026001",
+    "0x80087dc4": "0x24026002",
+    "0x800883dc": "0x24026002",
+    "0x800c25dc": "0x24026002",
+    "0x800c33c8": "0x24026003",
+    "0x80088494": "0x24620001",
+    "0x8008849c": "0xac22bf78",
+    "0x80088520": "0x24026001",
+    "0x800c0678": "0x3402f000",
+    "0x800c1d88": "0xac626488",
+    "0x800c1db0": "0xac22bf78",
+    "0x800c63e0": "0x2442000c",
+    "0x800c63fc": "0x24026003",
+    "0x800c6344": "0x90640001",
+    "0x800c6348": "0x90650002",
+    "0x800c63bc": "0x316601ff",
+    "0x800c63c0": "0xb3a42",
+    "0x800c6350": "0xafa20010",
+    "0x800c61a8": "0x30e5003f",
+    "0x800c6184": "0x30a4003f",
+    "0x800c6260": "0x24026002",
+    "0x8008bc8c": "0x24026002",
+    "0x800b20d0": "0x24050001",
+    "0x800b215c": "0x451021",
+    "0x800b217c": "0xacc20000",
+    "0x800b4f5c": "0x24026004",
+    "0x800b7fbc": "0x52a42",
+    "0x800b7fcc": "0x321001ff",
+    "0x800b49cc": "0xa4510000",
+    "0x800b49d0": "0xa0500002",
+    "0x800b4b9c": "0x94420000",
+    "0x800ca598": "0x90a20010",
+    "0x80086250": "0x24040001",
+    "0x80086298": "0x90460010",
+    "0x800862ac": "0x24c6ffff"
+  },
+  "effective_address_audits": [
+    {
+      "start": "0x800c1d6c",
+      "last": "0x800c1d88",
+      "effective_address": "0x80156488"
+    },
+    {
+      "start": "0x800c1dac",
+      "last": "0x800c1db0",
+      "effective_address": "0x8013bf78"
+    },
+    {
+      "start": "0x800c62a8",
+      "last": "0x800c62ac",
+      "effective_address": "0x8013bf78"
+    },
+    {
+      "start": "0x800b4b7c",
+      "last": "0x800b4b80",
+      "effective_address": "0x8013bd38"
+    },
+    {
+      "start": "0x80086270",
+      "last": "0x80086274",
+      "effective_address": "0x8013bd3c"
+    }
+  ],
+  "consumer_spans": {
+    "entry4_vm_lengths": {
+      "start": "0x80069af4",
+      "end_exclusive": "0x80069d48",
+      "sha256": "5175f94773768c9167b6c95e12efd82361d8c38a93381e0dc65446af36da3675"
+    },
+    "continuation_return": {
+      "start": "0x800c1d6c",
+      "end_exclusive": "0x800c1dbc",
+      "sha256": "ab3e369d91ea788f5832bf622dd62bf0dcad0a42235b8049f399fde1e22fd2a5"
+    },
+    "placement_ca02": {
+      "start": "0x800c6288",
+      "end_exclusive": "0x800c6418",
+      "sha256": "cd31e21592e48220310b26ab4ae0d0e8779e4d24708a213e85c3e9f81425b648"
+    },
+    "placement_ca01": {
+      "start": "0x800c6108",
+      "end_exclusive": "0x800c6288",
+      "sha256": "f652027ab27c960c04d17a38e8d6ce58fe61455f1f107653e1f9213a1a144ab6"
+    },
+    "pilot_key_lookup": {
+      "start": "0x800b4b78",
+      "end_exclusive": "0x800b4bcc",
+      "sha256": "ac136ca88f72e98518beb6e02ccc0568196131bfe1a2aab19e5e8eab3a3bfe03"
+    },
+    "pilot_to_robot_lookup": {
+      "start": "0x800ca558",
+      "end_exclusive": "0x800ca624",
+      "sha256": "671ef42970680a3fc629ccd71b989ea88eeaf90914c8e085b83af6e3d82b00fc"
+    },
+    "c7_candidate_consumer": {
+      "start": "0x800b4f00",
+      "end_exclusive": "0x800b4f68",
+      "sha256": "99b884656bd0802fc760e46135ce66bb2b191dbdbe0bbe5377a49b25a56bf2ae"
+    },
+    "c7_pair_builder": {
+      "start": "0x800b7f88",
+      "end_exclusive": "0x800b80e8",
+      "sha256": "ba2e7f145216c5f5d538755b82292fe95897c2cbb5420b875e5f1f248052a9c2"
+    },
+    "map_loader": {
+      "start": "0x80086244",
+      "end_exclusive": "0x80086328",
+      "sha256": "543d850febdd78bc6db0f2a0f4fb46286028554fe9b1cf193c002e525ccce979"
+    }
+  },
+  "limits": [
+    "Read-only static structure, no new emulator run",
+    "Existing natural trace associates first map with selector1 but contains aggregate VM PCs only",
+    "This report does not establish which continuation calls executed in the natural trace",
+    "Entry2 C7 candidates are not a decoded initial-roster execution path",
+    "Level arguments are encoded values, not independently verified displayed levels",
+    "Speaker/portrait/dialogue IDs remain separate from pilot, robot and roster IDs"
+  ]
+}

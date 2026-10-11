@@ -1,0 +1,272 @@
+{
+  "source_commit": "ba21c5f3e4dbc7838f7eacfd639a3c78d197323e",
+  "sources": [
+    {
+      "file": "01-openbios-direct.json",
+      "sha256": "a543c6b6665c6399bbcb242de99dc3233f577afe7f8a18825316d72cbf46ade8",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/01-openbios-direct.json"
+    },
+    {
+      "file": "02-direct-continue.json",
+      "sha256": "3fc945279394507a219923573fd9a1b384a4d7feacd135244128c35a64d576bd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/02-direct-continue.json"
+    },
+    {
+      "file": "03-intro-skip.json",
+      "sha256": "5a51dc0b3cdfe887c1355ed10d3df0e3ae563c21994a18a539d79b240977652a",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/03-intro-skip.json"
+    },
+    {
+      "file": "04-dialogue-1.json",
+      "sha256": "ff5ab7a1fd2d69d53b0a559d1d3845a43540cb54593b983859456696d3e6194d",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/04-dialogue-1.json"
+    },
+    {
+      "file": "05-map-arrival.json",
+      "sha256": "ee32c04dbe8732251cf87bf0ca3998005ef9151f3c982e712e5eb68a5e8d32ff",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/05-map-arrival.json"
+    },
+    {
+      "file": "06-map-menu.json",
+      "sha256": "6f3fb541b81f8c43ca4501b7e5e040fd385f50033eb78d31924cf5af8990e87e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/06-map-menu.json"
+    },
+    {
+      "file": "07-map-dialogue-2.json",
+      "sha256": "c1cf65c007159c57d3230c3dc666220e214cb77b6281703f11dedc7293db2e82",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/07-map-dialogue-2.json"
+    },
+    {
+      "file": "08-system-menu.json",
+      "sha256": "ea696700799b4db5ab6357d4f0a65a01950331be49644df64e0b2f45ea2adfe3",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/08-system-menu.json"
+    },
+    {
+      "file": "09-save-highlight.json",
+      "sha256": "21e2c10f7001af94713926275691acbb8626eb27a5530b4474f8f5d04d37f263",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/09-save-highlight.json"
+    },
+    {
+      "file": "10-save-enter.json",
+      "sha256": "dfe4b4b8ccde7430173639f27463d3cd360b164f9b4f336624bc65d8ff64ee6d",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/10-save-enter.json"
+    },
+    {
+      "file": "11-save-confirm.json",
+      "sha256": "5543e73003aa2291c35f2ee5393ebd7424cdc3a989ab1d7d2dbec8c69b419088",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/11-save-confirm.json"
+    },
+    {
+      "file": "12-create-system-data.json",
+      "sha256": "fa2476f436106c6ae12ff128918a79a630cae4b11f0ce9e54f7e125b56d7934e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/12-create-system-data.json"
+    },
+    {
+      "file": "13-return-title.json",
+      "sha256": "d5b50964eae3c2bf99689059241f43a80a7461301bf47f97f72abaabfe7f4f44",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/13-return-title.json"
+    },
+    {
+      "file": "14-finish-exit.json",
+      "sha256": "4b32ecd8304bf79ee2b3432f581ec645a95449e09550be4fb50c794df89e56ba",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/14-finish-exit.json"
+    },
+    {
+      "file": "15-title-wait.json",
+      "sha256": "d5581294566c6c15b7c300735e66f19fb0103f9f108e1f203f0b68c7ed9807fd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/15-title-wait.json"
+    },
+    {
+      "file": "16-continue-highlight.json",
+      "sha256": "19624d317dc7b037bca64eb8ea184f92580c2219be84071003294802862c7c70",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/16-continue-highlight.json"
+    },
+    {
+      "file": "17-continue-load.json",
+      "sha256": "18649404337c4e0f981872883368aa08c10b47bc9ae316b32abfe449a5e48f4f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/17-continue-load.json"
+    },
+    {
+      "file": "18-loaded-menu.json",
+      "sha256": "49c89c1f53dd9b33d0b68c135a26fd0b13f02cfbe644779aa7a5213660ee212e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/evidence-runs/18-loaded-menu.json"
+    }
+  ],
+  "matched_writer_groups": [
+    {
+      "source": "04-dialogue-1.json",
+      "match": [
+        "ra:C7_pair_builder"
+      ],
+      "writer_pc": "0x800b7ba4",
+      "sampled_ra": "0x800b8048",
+      "count": 11,
+      "region": "main_pool",
+      "first_frame": 462,
+      "last_frame": 462
+    },
+    {
+      "source": "04-dialogue-1.json",
+      "match": [
+        "ra:C7_pair_builder"
+      ],
+      "writer_pc": "0x800b7bb8",
+      "sampled_ra": "0x800b8048",
+      "count": 11,
+      "region": "main_pool",
+      "first_frame": 462,
+      "last_frame": 462
+    },
+    {
+      "source": "04-dialogue-1.json",
+      "match": [
+        "ra:C7_pair_builder"
+      ],
+      "writer_pc": "0x800b7bd0",
+      "sampled_ra": "0x800b8048",
+      "count": 11,
+      "region": "main_pool",
+      "first_frame": 462,
+      "last_frame": 462
+    },
+    {
+      "source": "04-dialogue-1.json",
+      "match": [
+        "pc:C7_pair_builder",
+        "ra:C7_pair_builder"
+      ],
+      "writer_pc": "0x800b807c",
+      "sampled_ra": "0x800b8058",
+      "count": 11,
+      "region": "main_pool",
+      "first_frame": 462,
+      "last_frame": 462
+    },
+    {
+      "source": "04-dialogue-1.json",
+      "match": [
+        "pc:C7_pair_builder",
+        "ra:C7_pair_builder"
+      ],
+      "writer_pc": "0x800b808c",
+      "sampled_ra": "0x800b8090",
+      "count": 11,
+      "region": "main_pool",
+      "first_frame": 462,
+      "last_frame": 462
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "ra:CA02_builder"
+      ],
+      "writer_pc": "0x800b7528",
+      "sampled_ra": "0x800c7328",
+      "count": 16,
+      "region": "main_pool",
+      "first_frame": 605,
+      "last_frame": 607
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "ra:CA02_builder"
+      ],
+      "writer_pc": "0x800b75c4",
+      "sampled_ra": "0x800c7328",
+      "count": 16,
+      "region": "main_pool",
+      "first_frame": 605,
+      "last_frame": 607
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "ra:CA02_builder"
+      ],
+      "writer_pc": "0x800b7608",
+      "sampled_ra": "0x800c7328",
+      "count": 16,
+      "region": "main_pool",
+      "first_frame": 605,
+      "last_frame": 607
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "ra:CA02_builder"
+      ],
+      "writer_pc": "0x800b7620",
+      "sampled_ra": "0x800c7328",
+      "count": 16,
+      "region": "main_pool",
+      "first_frame": 605,
+      "last_frame": 607
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "pc:CA01",
+        "ra:CA01"
+      ],
+      "writer_pc": "0x800c61ec",
+      "sampled_ra": "0x800c61f0",
+      "count": 9,
+      "region": "main_pool",
+      "first_frame": 887,
+      "last_frame": 888
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "pc:CA01",
+        "ra:CA01"
+      ],
+      "writer_pc": "0x800c6234",
+      "sampled_ra": "0x800c61f0",
+      "count": 1,
+      "region": "main_pool",
+      "first_frame": 887,
+      "last_frame": 887
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "pc:CA02_builder",
+        "ra:CA02_builder"
+      ],
+      "writer_pc": "0x800c73ac",
+      "sampled_ra": "0x800c73b0",
+      "count": 16,
+      "region": "main_pool",
+      "first_frame": 605,
+      "last_frame": 607
+    },
+    {
+      "source": "05-map-arrival.json",
+      "match": [
+        "pc:CA01_existing",
+        "ra:CA01_existing"
+      ],
+      "writer_pc": "0x800c75bc",
+      "sampled_ra": "0x800c7570",
+      "count": 1,
+      "region": "main_pool",
+      "first_frame": 887,
+      "last_frame": 887
+    }
+  ],
+  "stronger_evidence": "Writer PCs inside C7 pair-builder and CA01/CA02 builder spans establish routine reachability in these existing slices.",
+  "count_comparison": {
+    "C7_pair_builder_writes_each": 11,
+    "CA02_builder_writes": 16,
+    "CA01_writes": 9,
+    "CA01_mode_80_writes": 1
+  },
+  "limits": [
+    "Only PC inside a routine is direct writer-routine evidence; sampled RA alone is not necessarily a direct caller",
+    "Write counts are not deduplicated command invocations or independent unit identities",
+    "No VM script PC or operands were retained per writer; no individual candidate C7 record or placement ID is proved executed",
+    "No new run, save or memory mutation"
+  ]
+}

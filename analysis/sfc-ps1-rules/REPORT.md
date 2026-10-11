@@ -35,6 +35,8 @@ PS1以外を必須とする案は除外した。PS1上のA 個別変更、B 表�
 
 続く[自然phaseのwriter観測](ps1/phase-trace/REPORT.md)では、原ディスクから第1話の操作phaseへ進み、新規cardへのゲーム内saveとContinue後の操作復帰まで確認した。導入中からsave候補2範囲にCPU copyがあり、map遷移ではGPU→RAM転送がその間のgapも横断した。これらを既存契約のまま追加常駐RAMへ使う案は成立しない。selectorは1のままで、別scenario切替や通常戦闘enqueue、全phaseの寿命を確認したものではない。
 
+追加の[第1場面比較](integration/FIRST_SCENARIO_REPORT.md)では、map/地形、人物・機体登録、配置、event継続の4つの変換単位を分離した。3人の宣言座標は一律平行移動で一致しない。PS1 C7候補の到達、通常root→entry4、地形対応は未証明のまま残し、全scene解析には広げていない。
+
 ## 1. 改造の差は数値・段階・価格・menuの4層にある
 
 両版で可能な最初の5段を比較した。能力上限に達しない人工条件での合計であり、特定の同一機体を比較した表ではない。

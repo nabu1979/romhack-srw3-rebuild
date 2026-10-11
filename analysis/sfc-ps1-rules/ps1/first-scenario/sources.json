@@ -1,0 +1,47 @@
+{
+  "repository": "nabu1979/romhack-srw3-rebuild",
+  "commit": "ba21c5f3e4dbc7838f7eacfd639a3c78d197323e",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/flag68-entry/REPORT.md",
+      "git_blob_sha": "4292f52989ea893c89af35acc3dd1223ee6c2bf5",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/flag68-entry/REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/flag68-entry/scripts/inspect_loader.py",
+      "git_blob_sha": "333fead46ec0842666e78c4ffa1d10df09f18678",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/flag68-entry/scripts/inspect_loader.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/flag68-entry/scripts/inspect_entry_selector.py",
+      "git_blob_sha": "887fa4c93853e96a8d061995c7be3097741b71ee",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/flag68-entry/scripts/inspect_entry_selector.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "git_blob_sha": "6e4da61236f4b9abb6d459f2ba08792cc509f07f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/scripts/inspect_names.py",
+      "git_blob_sha": "8d30a5387570859fb70a785c6508944c1b9d6db4",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/name-mapping/scripts/inspect_names.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/memory-layout/effective_address.py",
+      "git_blob_sha": "2028438086c8704946f424bd676662a4067c5ad7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/memory-layout/effective_address.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/state-lifetime/REPORT.md",
+      "git_blob_sha": "5368a54e95e0b6c2cd0e29c310648a1b7a0462a6",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/state-lifetime/REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md",
+      "git_blob_sha": "4d97742ca22bd6147203a7c9a271171d10a58cf9",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/ba21c5f3e4dbc7838f7eacfd639a3c78d197323e/analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md"
+    }
+  ],
+  "raw_inputs": "Exact user-supplied recovered local inputs; only identities appear in evidence. Not fetched from a ROM distribution site."
+}

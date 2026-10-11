@@ -6,6 +6,9 @@
 
 ## ファイル
 
+- [第1場面の配置・event・ID比較](integration/FIRST_SCENARIO_REPORT.md): SFC初期index 0とPS1 selector 1。4つの変換単位、3人の宣言配置、未確定のVM到達条件。
+- `sfc/first-scenario/`, `ps1/first-scenario/`, `integration/first-scenario/`: read-only解析器、38追加unit tests、静的根拠と既存trace照合。新しいゲーム実行なし。
+
 - `ps1/phase-trace/`: 原ディスクの自然起動→第1話の操作→使い捨てcard save/load→操作復帰。実phaseのwriterと、save候補域を横断するGPU DMA。
 
 - `ps1/result-ownership/`: 二重HP適用の不合格条件と、表示sliceのraw HP不変。7つの計算後入力。

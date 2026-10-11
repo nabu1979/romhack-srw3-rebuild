@@ -1,0 +1,769 @@
+{
+  "source": {
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "bytes": 1572864,
+    "mapping": "headerless LoROM"
+  },
+  "scope": {
+    "internal_scenario_index": 0,
+    "runtime_executed": false,
+    "first_scenario_basis": "Cold reset clears $1000; initial setup increments $1001 to 1; title choice 0 branches to $E139, then $E17C/$F072 and map entry $E2BD. Map/event loaders use $1000=0. Static path; not UI execution.",
+    "first_scenario_identification": "strong static evidence; cold-boot route and selected consumer checked, full title/prologue runtime not executed",
+    "ps1_scene_equivalence": "not asserted by this SFC-only report"
+  },
+  "map": {
+    "metadata_file": "0x30000",
+    "width_tiles": 24,
+    "height_tiles": 24,
+    "tileset_selector": 2,
+    "backing_stride_tiles": 64,
+    "pointer_slot_file": "0x28000",
+    "compressed": {
+      "start": "0x28080",
+      "end_exclusive": "0x2825b",
+      "bytes": 475,
+      "sha256": "f882adb2ba021f078d62606b653dfe9ad801dcfe7d61ae7c3ed3252c9d4da070"
+    },
+    "next_map_pointer_file_offset": "0x28296",
+    "uninterpreted_gap_before_next_map_bytes": 59,
+    "decompressed_bytes": 4096,
+    "decompressed_sha256": "f38faaac42485e914a5fe469f72d7b49b6023909fa966a947fc7c9ccc7e439dd",
+    "decoder_validation": "Static model plus synthetic tests; original decompressor not executed",
+    "active_tiles": 576,
+    "active_sha256": "a18c66a1d8f6e39b6b8f81c342a3eb9744df03042362a0d41725ddcdf28361a2",
+    "active_distinct_tile_codes": 42,
+    "semantic_terrain_labels": "not assigned"
+  },
+  "deployment": {
+    "pointer_slot_file": "0x301c0",
+    "span": {
+      "start": "0x30260",
+      "end_exclusive": "0x3032e",
+      "bytes": 206,
+      "sha256": "81b007f7561fe5f3ea9b79d949153138e9111a50256ca226463244c34a0c199d"
+    },
+    "enemy_count": 16,
+    "neutral_count": 0,
+    "roster_added_count": 11,
+    "explicit_friendly_placement_count": 8,
+    "carrier_coordinate_word": "0x1402",
+    "carrier_placement": {
+      "pilot_id": 18,
+      "unit_id": 176,
+      "stat_record_file": "0x2265f",
+      "flag_field_file": "0x22663",
+      "x": 2,
+      "y": 20
+    },
+    "enemy_list_terminator_file": "0x302e0",
+    "neutral_list_terminator_file": "0x302e2",
+    "roster_list_terminator_file": "0x30310",
+    "enemy_rows": [
+      {
+        "file": "0x30260",
+        "x": 21,
+        "y": 2,
+        "pilot_id": 56,
+        "level_raw": 15,
+        "unit_id": 79,
+        "ai_script_index": 4,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30268",
+        "x": 23,
+        "y": 3,
+        "pilot_id": 161,
+        "level_raw": 8,
+        "unit_id": 78,
+        "ai_script_index": 5,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30270",
+        "x": 21,
+        "y": 5,
+        "pilot_id": 161,
+        "level_raw": 8,
+        "unit_id": 78,
+        "ai_script_index": 5,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30278",
+        "x": 11,
+        "y": 2,
+        "pilot_id": 109,
+        "level_raw": 10,
+        "unit_id": 78,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30280",
+        "x": 12,
+        "y": 3,
+        "pilot_id": 110,
+        "level_raw": 4,
+        "unit_id": 78,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30288",
+        "x": 13,
+        "y": 4,
+        "pilot_id": 111,
+        "level_raw": 9,
+        "unit_id": 78,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30290",
+        "x": 17,
+        "y": 4,
+        "pilot_id": 171,
+        "level_raw": 7,
+        "unit_id": 144,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x30298",
+        "x": 19,
+        "y": 6,
+        "pilot_id": 171,
+        "level_raw": 7,
+        "unit_id": 144,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302a0",
+        "x": 17,
+        "y": 6,
+        "pilot_id": 171,
+        "level_raw": 7,
+        "unit_id": 145,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302a8",
+        "x": 19,
+        "y": 8,
+        "pilot_id": 171,
+        "level_raw": 7,
+        "unit_id": 145,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302b0",
+        "x": 1,
+        "y": 2,
+        "pilot_id": 161,
+        "level_raw": 5,
+        "unit_id": 78,
+        "ai_script_index": 2,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302b8",
+        "x": 2,
+        "y": 1,
+        "pilot_id": 161,
+        "level_raw": 5,
+        "unit_id": 78,
+        "ai_script_index": 2,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302c0",
+        "x": 22,
+        "y": 15,
+        "pilot_id": 161,
+        "level_raw": 4,
+        "unit_id": 135,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302c8",
+        "x": 22,
+        "y": 17,
+        "pilot_id": 161,
+        "level_raw": 4,
+        "unit_id": 135,
+        "ai_script_index": 1,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302d0",
+        "x": 16,
+        "y": 1,
+        "pilot_id": 161,
+        "level_raw": 6,
+        "unit_id": 135,
+        "ai_script_index": 2,
+        "packed_flags": "0x9400"
+      },
+      {
+        "file": "0x302d8",
+        "x": 23,
+        "y": 6,
+        "pilot_id": 161,
+        "level_raw": 6,
+        "unit_id": 135,
+        "ai_script_index": 2,
+        "packed_flags": "0x9400"
+      }
+    ],
+    "roster_additions": [
+      {
+        "file": "0x302e4",
+        "pilot_id": 18,
+        "level_raw": 6,
+        "unit_id": 176,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302e8",
+        "pilot_id": 3,
+        "level_raw": 8,
+        "unit_id": 39,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302ec",
+        "pilot_id": 19,
+        "level_raw": 2,
+        "unit_id": 68,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302f0",
+        "pilot_id": 23,
+        "level_raw": 1,
+        "unit_id": 115,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302f4",
+        "pilot_id": 21,
+        "level_raw": 2,
+        "unit_id": 115,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302f8",
+        "pilot_id": 20,
+        "level_raw": 2,
+        "unit_id": 115,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x302fc",
+        "pilot_id": 45,
+        "level_raw": 6,
+        "unit_id": 36,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x30300",
+        "pilot_id": 41,
+        "level_raw": 3,
+        "unit_id": 58,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x30304",
+        "pilot_id": 8,
+        "level_raw": 6,
+        "unit_id": 8,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x30308",
+        "pilot_id": 9,
+        "level_raw": 6,
+        "unit_id": 9,
+        "unit_flags": "0x40"
+      },
+      {
+        "file": "0x3030c",
+        "pilot_id": 10,
+        "level_raw": 6,
+        "unit_id": 10,
+        "unit_flags": "0x40"
+      }
+    ],
+    "friendly_placements": [
+      {
+        "file": "0x30314",
+        "x": 5,
+        "y": 17,
+        "pilot_id": 3,
+        "unit_id": 39,
+        "level_raw": 8
+      },
+      {
+        "file": "0x30317",
+        "x": 3,
+        "y": 17,
+        "pilot_id": 19,
+        "unit_id": 68,
+        "level_raw": 2
+      },
+      {
+        "file": "0x3031a",
+        "x": 5,
+        "y": 19,
+        "pilot_id": 23,
+        "unit_id": 115,
+        "level_raw": 1
+      },
+      {
+        "file": "0x3031d",
+        "x": 1,
+        "y": 16,
+        "pilot_id": 21,
+        "unit_id": 115,
+        "level_raw": 2
+      },
+      {
+        "file": "0x30320",
+        "x": 6,
+        "y": 21,
+        "pilot_id": 20,
+        "unit_id": 115,
+        "level_raw": 2
+      },
+      {
+        "file": "0x30323",
+        "x": 4,
+        "y": 21,
+        "pilot_id": 45,
+        "unit_id": 36,
+        "level_raw": 6
+      },
+      {
+        "file": "0x30326",
+        "x": 0,
+        "y": 20,
+        "pilot_id": 41,
+        "unit_id": 58,
+        "level_raw": 3
+      },
+      {
+        "file": "0x30329",
+        "x": 2,
+        "y": 22,
+        "pilot_id": 8,
+        "unit_id": 8,
+        "level_raw": 6
+      }
+    ]
+  },
+  "identity_connection": {
+    "pilot_id": 3,
+    "pilot_name": "アムロ レイ",
+    "unit_id": 39,
+    "unit_name": "ガンダム",
+    "roster": {
+      "file": "0x302e8",
+      "pilot_id": 3,
+      "level_raw": 8,
+      "unit_id": 39,
+      "unit_flags": "0x40"
+    },
+    "placement": {
+      "file": "0x30314",
+      "x": 5,
+      "y": 17,
+      "pilot_id": 3,
+      "unit_id": 39,
+      "level_raw": 8
+    },
+    "pilot_stat_file": "0x20182",
+    "unit_stat_file": "0x215dc",
+    "name_basis": "Existing revision-gated name-mapping report; names are not inferred from IDs across platforms"
+  },
+  "additional_selected_names": [
+    {
+      "key": "0x1112",
+      "reading": "ブライト",
+      "pointer_slot_file": "0x35a72",
+      "string": {
+        "start": "0x35c14",
+        "end_exclusive": "0x35c19",
+        "bytes": 5,
+        "sha256": "2eb995f83e59eece495abc35f54d236f034929f4049ac0207542ba237fed7159"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    },
+    {
+      "key": "0x12b0",
+      "reading": "ホワイトベース",
+      "pointer_slot_file": "0x36093",
+      "string": {
+        "start": "0x364c6",
+        "end_exclusive": "0x364ce",
+        "bytes": 8,
+        "sha256": "a13bd2ee683c7d0d80f530863b226232f7e96fb12c7465511e0451721675ee51"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    },
+    {
+      "key": "0x1113",
+      "reading": "カイ",
+      "pointer_slot_file": "0x35a74",
+      "string": {
+        "start": "0x35c19",
+        "end_exclusive": "0x35c1c",
+        "bytes": 3,
+        "sha256": "a52a5e9a0efa63d0eca8359bb8a7ca27f9434bfde5cb746b68d58dfbe7b05aaf"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    },
+    {
+      "key": "0x1244",
+      "reading": "ガンキャノン",
+      "pointer_slot_file": "0x35fbb",
+      "string": {
+        "start": "0x3629c",
+        "end_exclusive": "0x362a3",
+        "bytes": 7,
+        "sha256": "d48be37949340edc3668365a5626a253bd82b5b345f2131ee1b7670d595914af"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    },
+    {
+      "key": "0x1129",
+      "reading": "さやか",
+      "pointer_slot_file": "0x35aa0",
+      "string": {
+        "start": "0x35c74",
+        "end_exclusive": "0x35c78",
+        "bytes": 4,
+        "sha256": "95dc6110f01aca2f6a5c560b5284ba369aa6d83a59c4a83ad3edbcd356453036"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    },
+    {
+      "key": "0x123a",
+      "reading": "アフロダイA",
+      "pointer_slot_file": "0x35fa7",
+      "string": {
+        "start": "0x36257",
+        "end_exclusive": "0x3625e",
+        "bytes": 7,
+        "sha256": "db5df9312ff26e5e59aa08aa39cc0940178bc4291dfb073bc256775af557c2fa"
+      },
+      "basis": "Original 8x16 font, private selected-name render visually inspected; no game UI run"
+    }
+  ],
+  "event": {
+    "resume_refs": [
+      {
+        "resume_word_wram": "0x12f8",
+        "table_pointer_file": "0xb7f3",
+        "table_cpu": "0x79895",
+        "entry_pointer_file": "0x39895",
+        "entry_cpu": "0x79915",
+        "entry_file": "0x39915"
+      },
+      {
+        "resume_word_wram": "0x12fa",
+        "table_pointer_file": "0xb7f6",
+        "table_cpu": "0x7b9b5",
+        "entry_pointer_file": "0x3b9b5",
+        "entry_cpu": null,
+        "entry_file": null
+      },
+      {
+        "resume_word_wram": "0x12fc",
+        "table_pointer_file": "0xb7f9",
+        "table_cpu": "0x7b9b7",
+        "entry_pointer_file": "0x3b9b7",
+        "entry_cpu": "0x7ba37",
+        "entry_file": "0x3ba37"
+      },
+      {
+        "resume_word_wram": "0x12fe",
+        "table_pointer_file": "0xb7fc",
+        "table_cpu": "0x7ce6f",
+        "entry_pointer_file": "0x3ce6f",
+        "entry_cpu": "0x7ceef",
+        "entry_file": "0x3ceef"
+      }
+    ],
+    "opening_flag_id": 128,
+    "opening_flag_wram_byte": "0x102b",
+    "opening_flag_mask": "0x80",
+    "dialogue_refs": [
+      {
+        "file": "0x39918",
+        "pilot_reference": 45,
+        "text_key": "0x20a"
+      },
+      {
+        "file": "0x3991c",
+        "pilot_reference": 41,
+        "text_key": "0x2b6"
+      },
+      {
+        "file": "0x39920",
+        "pilot_reference": 3,
+        "text_key": "0x2b7"
+      },
+      {
+        "file": "0x39924",
+        "pilot_reference": 9,
+        "text_key": "0x2b8"
+      },
+      {
+        "file": "0x39928",
+        "pilot_reference": 111,
+        "text_key": "0x20e"
+      },
+      {
+        "file": "0x3992c",
+        "pilot_reference": 56,
+        "text_key": "0x20f"
+      },
+      {
+        "file": "0x39930",
+        "pilot_reference": 109,
+        "text_key": "0x210"
+      },
+      {
+        "file": "0x39934",
+        "pilot_reference": 56,
+        "text_key": "0x211"
+      },
+      {
+        "file": "0x39938",
+        "pilot_reference": 110,
+        "text_key": "0x212"
+      },
+      {
+        "file": "0x3993c",
+        "pilot_reference": 56,
+        "text_key": "0x213"
+      }
+    ],
+    "yield_file": "0x39940",
+    "resume_after_yield_file": "0x39941",
+    "text_payloads_included": false,
+    "semantic_phase": "first scene-specific script reached from generic setup; player timing unverified"
+  },
+  "spans": {
+    "vm_entry": {
+      "start": "0x325",
+      "end_exclusive": "0x394",
+      "bytes": 111,
+      "sha256": "c3162da1645612f8bf9fed69a3c875f36090b83308d844a6bc501370570fb4a6"
+    },
+    "scene_index_event_refs": {
+      "start": "0xbcda",
+      "end_exclusive": "0xbd57",
+      "bytes": 125,
+      "sha256": "5c97ecb1465f70495d058edcb4c71c55fc460d92ef6dc279f9229c96a3659917"
+    },
+    "scene_index_map_loader": {
+      "start": "0xb87b",
+      "end_exclusive": "0xb907",
+      "bytes": 140,
+      "sha256": "ca164a6e8137c1f145a0c86bf78223091c1588ecb9d3a8462aedb8006451a2e2"
+    },
+    "map_decompressor": {
+      "start": "0x85a",
+      "end_exclusive": "0x8f9",
+      "bytes": 159,
+      "sha256": "4d325da4bf881e9611f247a6deec9012b766b8812b982839a74910924233cec2"
+    },
+    "deployment_table_select": {
+      "start": "0xab34",
+      "end_exclusive": "0xab4f",
+      "bytes": 27,
+      "sha256": "ab5811828b64a9fb3c4a7eeba5387338c97927d40e907a7f0c1589efe34311a5"
+    },
+    "enemy_list_consumer": {
+      "start": "0xab4f",
+      "end_exclusive": "0xabbd",
+      "bytes": 110,
+      "sha256": "f91e2867a96d5f9b811cd46e62f8ffdcbdd8a9009a11c2ce4b78cc22a3fbcab4"
+    },
+    "roster_and_carrier_consumer": {
+      "start": "0xac1d",
+      "end_exclusive": "0xacdf",
+      "bytes": 194,
+      "sha256": "bbaa91fcff84c3881f758c8980dab79329632f931078b49ada525aa312b1b0c9"
+    },
+    "pilot_placement_consumer": {
+      "start": "0xacdf",
+      "end_exclusive": "0xad6b",
+      "bytes": 140,
+      "sha256": "33ef923ee5b11c6090e76287b74c23225f5673ff0c31e4f4d1e3436a72e3d04d"
+    },
+    "enemy_field_writer": {
+      "start": "0x2739",
+      "end_exclusive": "0x282b",
+      "bytes": 242,
+      "sha256": "85ff884a004a068b9173236e4e5ba6324c7f25f2d07fc717dbf8cb470b125fc3"
+    },
+    "roster_field_writer": {
+      "start": "0x249f",
+      "end_exclusive": "0x2511",
+      "bytes": 114,
+      "sha256": "e39949d24a97a53792f287b4410d07df8106227da412ef474ef15b9bed655d42"
+    },
+    "friendly_field_writer": {
+      "start": "0x2511",
+      "end_exclusive": "0x2595",
+      "bytes": 132,
+      "sha256": "16375ead901a31c4cdb149666cee556a59055936edd1972a1e510f1b8c6c5fa6"
+    },
+    "event_selector": {
+      "start": "0x1eb1",
+      "end_exclusive": "0x1f34",
+      "bytes": 131,
+      "sha256": "78eba79e9cbd6b0220bd242bc47d06e95d74221fa36bf09b2ee2b341cd6d1bd3"
+    },
+    "event_fetch_dispatch": {
+      "start": "0x9505",
+      "end_exclusive": "0x9531",
+      "bytes": 44,
+      "sha256": "1e5f6352770bb2233961f62470dbb1aa577e1598df9437c0d27657d1ff33e03c"
+    },
+    "event_dialogue_handler": {
+      "start": "0xa7a4",
+      "end_exclusive": "0xa846",
+      "bytes": 162,
+      "sha256": "0410a28d7128ad1e536ce8f90cdd4ca0c83a1f93379ea2f10326b143a688ce05"
+    },
+    "event_bit_set": {
+      "start": "0xa552",
+      "end_exclusive": "0xa560",
+      "bytes": 14,
+      "sha256": "2bf663b18abe64c25cd6e6708af374f2c9235eacc3210c84042a27326b8eea22"
+    },
+    "event_bit_helper": {
+      "start": "0x1fc8",
+      "end_exclusive": "0x1fea",
+      "bytes": 34,
+      "sha256": "e604ecb6236d7498b092ba1ba82d654b19efd9dfec4e2f7576f83550b5786796"
+    },
+    "first_dialogue_phase": {
+      "start": "0x39915",
+      "end_exclusive": "0x39941",
+      "bytes": 44,
+      "sha256": "9edebcd583c106c6031bda81e4c2f616f0354a951204c36c52de463d8c005674"
+    },
+    "generic_deployment_script": {
+      "start": "0x380de",
+      "end_exclusive": "0x3814c",
+      "bytes": 110,
+      "sha256": "3e7ccb8a1f82dad623082e3c572dcbfebce1083eeeb9b40ac879c9aee482623e"
+    },
+    "main_initial_deployment_call": {
+      "start": "0x634b",
+      "end_exclusive": "0x634f",
+      "bytes": 4,
+      "sha256": "4f55f791307706f1167326ffc352364dcb7288c026c623e9c66df586f7c96508"
+    },
+    "main_scene_event_call_and_save": {
+      "start": "0x6369",
+      "end_exclusive": "0x6370",
+      "bytes": 7,
+      "sha256": "0b93a240539ed04acfeed1df88c2c92edd6d6387eb44271bada66908b9c94b7c"
+    },
+    "first_deployment_records": {
+      "start": "0x30260",
+      "end_exclusive": "0x3032e",
+      "bytes": 206,
+      "sha256": "81b007f7561fe5f3ea9b79d949153138e9111a50256ca226463244c34a0c199d"
+    },
+    "reset_wram_clear": {
+      "start": "0x11",
+      "end_exclusive": "0x2f",
+      "bytes": 30,
+      "sha256": "18437e081372718101b0d0be90a7f2e3085d1a89daaf32e74a2fbbfd85fb181e"
+    },
+    "main_script_initialization": {
+      "start": "0x5c6",
+      "end_exclusive": "0x5cd",
+      "bytes": 7,
+      "sha256": "2a7a412cc52499ea76f1977748cadfc8f5cb1c94571b5865a4aeb85cd6b65f23"
+    },
+    "initial_counter_and_state_setup": {
+      "start": "0xb814",
+      "end_exclusive": "0xb852",
+      "bytes": 62,
+      "sha256": "643e99a413630a4f1839b544a2d7fefee87abf82c6e2206ab48bd1c83b353416"
+    },
+    "title_menu_choice_return": {
+      "start": "0xdfaf",
+      "end_exclusive": "0xdfe6",
+      "bytes": 55,
+      "sha256": "e81b4daa6bdc80cc24c4bdc3b777cec2edf9ad491faba20069cdc5af1a8a16ab"
+    },
+    "title_menu_destination_0": {
+      "start": "0x60d0",
+      "end_exclusive": "0x60d2",
+      "bytes": 2,
+      "sha256": "6b7ac4df85bc4a2651c133db7e9e50a35305ffb06263ddbe36f78d714dfa96d5"
+    },
+    "first_choice_branch_to_prologue": {
+      "start": "0x617c",
+      "end_exclusive": "0x6184",
+      "bytes": 8,
+      "sha256": "d006261e5f820c7667bc1842550f7db86ec0b7c32fc71d61669689f4422e38f4"
+    },
+    "prologue_then_map_branch": {
+      "start": "0x7072",
+      "end_exclusive": "0x707b",
+      "bytes": 9,
+      "sha256": "edde676760a4e88fa3f081062d1c2f6101a4176b4e72790af6ea2f41475caac5"
+    },
+    "map_entry_script": {
+      "start": "0x62bd",
+      "end_exclusive": "0x62cc",
+      "bytes": 15,
+      "sha256": "f402e0bff54637cc70608e0602985be080ea10a3f3c25f11538f3508bab9d7b2"
+    },
+    "pilot_id_roster_lookup": {
+      "start": "0x1002",
+      "end_exclusive": "0x101e",
+      "bytes": 28,
+      "sha256": "80e23e2178874a6ddd4aad89721f22dbbd9331d28b2fe450b29588b94507b719"
+    },
+    "unit_id_roster_lookup": {
+      "start": "0x101e",
+      "end_exclusive": "0x1042",
+      "bytes": 36,
+      "sha256": "0cd6e1ea25fb62832ce463ca48979cb14acad2b34d02615674244c9590b916cc"
+    },
+    "coordinate_tile_to_pixel_and_grid": {
+      "start": "0x10df",
+      "end_exclusive": "0x1116",
+      "bytes": 55,
+      "sha256": "8ad697a442565180fff7fbb3a7d4df163376712bfa3913c94e5096dc195c016f"
+    },
+    "coordinate_sprite_consumers": {
+      "start": "0x23f6",
+      "end_exclusive": "0x2426",
+      "bytes": 48,
+      "sha256": "cd4c80f6b0d96b48a8df46fa0da9fe7178e0516e4e5d92a98e7f1a7eabb207c2"
+    }
+  },
+  "limitations": [
+    "Static bounded parser, not an emulator trace",
+    "Only scenario index 0; no full opcode or scenario corpus",
+    "Map topology hash is not a PS1 topology comparison",
+    "No all-name decoding or dialogue text extraction",
+    "AI script index and packed flags are retained numerically, not fully interpreted"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95"
+  },
+  "input_sizes": {
+    "exe": 1230848,
+    "scenario": 684344
+  },
+  "selector": 1,
+  "selector_state_offset": "0x12",
+  "file_id": 14,
+  "block": {
+    "header_slot": "0x8",
+    "start": "0x23bc",
+    "end_exclusive": "0x4e3c",
+    "length": 10880,
+    "sha256": "7811c0b11d723a9d57e691f5090324f36e51883550984e011c236f2fd5d3b5b3",
+    "formula": "slot=8*selector; start=slot+u32(slot); end=slot+4+u32(slot+4)"
+  },
+  "entries": [
+    {
+      "index": 0,
+      "slot_file_offset": "0x23bc",
+      "file_offset": "0x421c",
+      "block_offset": "0x1e60",
+      "loaded_address_if_initial_buffer": "0x8019327c",
+      "extent_to_next_entry": 3104,
+      "extent_sha256": "51d11bce10be876c86d5a38cb311613fb5e6d38c2a35f5fff998964ee42d5c7e",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 1,
+      "slot_file_offset": "0x23c0",
+      "file_offset": "0x23f4",
+      "block_offset": "0x38",
+      "loaded_address_if_initial_buffer": "0x80191454",
+      "extent_to_next_entry": 444,
+      "extent_sha256": "e48adec82e2743003ac9f018df1071b5ecffe2f07979e967c48a8a8253b0b65c",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 2,
+      "slot_file_offset": "0x23c4",
+      "file_offset": "0x3251",
+      "block_offset": "0xe95",
+      "loaded_address_if_initial_buffer": "0x801922b1",
+      "extent_to_next_entry": 319,
+      "extent_sha256": "0bf4243fcb2ac79dee80fa958b3e13b2bbe52748db776e9438451a4e9171c2b7",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 3,
+      "slot_file_offset": "0x23c8",
+      "file_offset": "0x23f4",
+      "block_offset": "0x38",
+      "loaded_address_if_initial_buffer": "0x80191454",
+      "extent_to_next_entry": 444,
+      "extent_sha256": "e48adec82e2743003ac9f018df1071b5ecffe2f07979e967c48a8a8253b0b65c",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 4,
+      "slot_file_offset": "0x23cc",
+      "file_offset": "0x3390",
+      "block_offset": "0xfd4",
+      "loaded_address_if_initial_buffer": "0x801923f0",
+      "extent_to_next_entry": 383,
+      "extent_sha256": "b4ee59dd89cb4032034b0775271cc61cc596c47874f04124e394158b9a81aefd",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 5,
+      "slot_file_offset": "0x23d0",
+      "file_offset": "0x350f",
+      "block_offset": "0x1153",
+      "loaded_address_if_initial_buffer": "0x8019256f",
+      "extent_to_next_entry": 553,
+      "extent_sha256": "12b05115af61ec89172abb6038d864de2f230936e862acc44ce3e2b72dd2d094",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 6,
+      "slot_file_offset": "0x23d4",
+      "file_offset": "0x25b0",
+      "block_offset": "0x1f4",
+      "loaded_address_if_initial_buffer": "0x80191610",
+      "extent_to_next_entry": 3233,
+      "extent_sha256": "fe175c21b67f4636929133ff306ab5eb046c4cf6f3d65c43f8f72903ba01ed24",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 7,
+      "slot_file_offset": "0x23d8",
+      "file_offset": "0x23f4",
+      "block_offset": "0x38",
+      "loaded_address_if_initial_buffer": "0x80191454",
+      "extent_to_next_entry": 444,
+      "extent_sha256": "e48adec82e2743003ac9f018df1071b5ecffe2f07979e967c48a8a8253b0b65c",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 8,
+      "slot_file_offset": "0x23dc",
+      "file_offset": "0x3738",
+      "block_offset": "0x137c",
+      "loaded_address_if_initial_buffer": "0x80192798",
+      "extent_to_next_entry": 93,
+      "extent_sha256": "873980278375ab8ec61951df182fb1a04bcc978cfa0d06fcdc40cc16f714893d",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 9,
+      "slot_file_offset": "0x23e0",
+      "file_offset": "0x3795",
+      "block_offset": "0x13d9",
+      "loaded_address_if_initial_buffer": "0x801927f5",
+      "extent_to_next_entry": 77,
+      "extent_sha256": "18860164a326d099a31cee78bd693814d348ae4bd0de6a87f184f75abb86092a",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 10,
+      "slot_file_offset": "0x23e4",
+      "file_offset": "0x37e2",
+      "block_offset": "0x1426",
+      "loaded_address_if_initial_buffer": "0x80192842",
+      "extent_to_next_entry": 2,
+      "extent_sha256": "b03d0e73ffa55a35f931298ef03be47335e98b71dc87bb67f371128bc11cc027",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 11,
+      "slot_file_offset": "0x23e8",
+      "file_offset": "0x37e4",
+      "block_offset": "0x1428",
+      "loaded_address_if_initial_buffer": "0x80192844",
+      "extent_to_next_entry": 135,
+      "extent_sha256": "e55f22d2483b6af1a61fd451817782af25aac440be6f68c9fafe985cc5472bd1",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 12,
+      "slot_file_offset": "0x23ec",
+      "file_offset": "0x386b",
+      "block_offset": "0x14af",
+      "loaded_address_if_initial_buffer": "0x801928cb",
+      "extent_to_next_entry": 2475,
+      "extent_sha256": "72da41e83195e95cba341640bc6f823491811fecaf3baf4436385867b1f23944",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    },
+    {
+      "index": 13,
+      "slot_file_offset": "0x23f0",
+      "file_offset": "0x4216",
+      "block_offset": "0x1e5a",
+      "loaded_address_if_initial_buffer": "0x80193276",
+      "extent_to_next_entry": 6,
+      "extent_sha256": "7573a9da190f1e220d87078c1b8a6b63587a073b9fe05fb7ed70a3e2746af2b9",
+      "extent_status": "Pointer-bound extent only; not established VM function length"
+    }
+  ],
+  "entry_count_inferred": 14,
+  "entry_count_status": "Inferred from lowest self-relative target; all entries bounds-checked; not an asserted format-wide count",
+  "entry_resolver": {
+    "address": "0x800697bc",
+    "formula": "slot=block_base+4*index; target=slot+u32(slot)"
+  },
+  "instruction_pointer_gate_addresses": [
+    "0x8013bd40",
+    "0x8013bd3c",
+    "0x8011df04",
+    "0x80122b94",
+    "0x800ba2c0",
+    "0x800ba2c4",
+    "0x800b21a0",
+    "0x800b21a4",
+    "0x800b21a8",
+    "0x800b21ac",
+    "0x800c061c",
+    "0x800c0620",
+    "0x800c0624",
+    "0x800c062c",
+    "0x80069d30"
+  ],
+  "limits": [
+    "No new execution or VM reachability claim",
+    "No claim all pointer-bound extents contain only VM code",
+    "Placement and event ID semantics require their original consumers",
+    "Initial scenario buffer is not a full-lifetime capacity assertion"
+  ]
+}

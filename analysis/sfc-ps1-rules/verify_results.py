@@ -110,7 +110,7 @@ def main():
     assert loader['correction']['actual_store_target'] == '0x8015bd40'
     common = (ROOT/'ps1/memory-layout/effective_address.py').read_bytes()
     for copy in ['ps1/result-boundary/effective_address.py','ps1/save-boundary/effective_address.py',
-                 'ps1/flag68-entry/scripts/effective_address.py','ps1/state-lifetime/effective_address.py']:
+                 'ps1/flag68-entry/scripts/effective_address.py','ps1/state-lifetime/effective_address.py', 'ps1/first-scenario/effective_address.py']:
         assert (ROOT/copy).read_bytes() == common, copy
     phase = read('ps1/phase-trace/validation.json')
     assert phase['checks_passed'] and phase['successful_slices'] == 18
@@ -124,11 +124,25 @@ def main():
         subprocess.run([sys.executable, str(ROOT/'ps1/phase-trace/validate_evidence.py'),
             '--output', str(replay)], check=True, stdout=subprocess.DEVNULL)
         assert json.loads(replay.read_text()) == phase
+    with tempfile.TemporaryDirectory() as temp:
+        replay = pathlib.Path(temp)/'first-scene.json'
+        cmd = [sys.executable, '-B', str(ROOT/'integration/first-scenario/compare_scene.py')]
+        for role, name in [('sfc','sfc/first-scenario/evidence.json'),
+                           ('ps1','ps1/first-scenario/scene-evidence.json'),
+                           ('map','ps1/first-scenario/map-header-evidence.json'),
+                           ('trace','ps1/first-scenario/trace-correlation.json')]:
+            cmd += ['--'+role, str(ROOT/name)]
+        subprocess.run(cmd+['--output',str(replay)],check=True,stdout=subprocess.DEVNULL)
+        assert json.loads(replay.read_text()) == read('integration/first-scenario/comparison.json')
+        subprocess.run([sys.executable, '-B', str(ROOT/'ps1/first-scenario/correlate_trace.py'),
+            str(ROOT/'ps1/phase-trace/evidence-runs'), '--output',str(replay)],check=True,stdout=subprocess.DEVNULL)
+        assert json.loads(replay.read_text()) == read('ps1/first-scenario/trace-correlation.json')
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
         sha, path = line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
     print('PASS: saved result integrity, 424 bounded SFC bsnes + 645 bounded PS1 Redux cases; upgrade/name comparisons and scheduler replay regenerated.')
     print('Natural-disc observation: first-map control and one fresh-card save/continue; 18 slices are not extra bounded CPU cases.')
+    print('Representative scene: three named declarations and saved writer correlation replay; no new game execution.')
     print('Scope: distinct-scenario transitions, full-game compatibility and complete battle execution remain untested.')
 
 if __name__ == '__main__':
