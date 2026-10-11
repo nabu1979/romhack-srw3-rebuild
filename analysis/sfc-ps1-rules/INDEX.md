@@ -1,6 +1,6 @@
 # 比較の入口
 
-最初に [方式候補・未決事項・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)、次に [REPORT.md](REPORT.md) を読む。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
+最初に [現在の戦闘移植範囲・依存項目・未決点](integration/COMBAT_PORT_SCOPE.md)、次に [REPORT.md](REPORT.md) を読む。[以前の方式比較](integration/IMPLEMENTATION_COST_AND_GATES.md)は調査履歴として残す。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
 
 追加の入口は[同一対象と境界](integration/NAME_AND_BOUNDARY_REPORT.md)、[戦闘境界](integration/COMBAT_BOUNDARY_REPORT.md)。
 
