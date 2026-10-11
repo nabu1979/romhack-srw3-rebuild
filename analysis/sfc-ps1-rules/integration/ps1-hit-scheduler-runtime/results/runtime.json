@@ -1,0 +1,2415 @@
+{
+  "scope": "Original MIPS scheduler/init + unmodified OpenBIOS rand, synthetic army/rate inputs and initialized state; not whole-game combat",
+  "observed_sha256": "28e7e03a325ad64587efdfb67a666382d55c77d8f612e528f867e33229a1aed4",
+  "cases": 128,
+  "passed": 128,
+  "all_pass": true,
+  "random_return_count": 562,
+  "history_range_calls_without_random": 61,
+  "groups": [
+    {
+      "army": 0,
+      "rate": 40,
+      "calls": 8
+    },
+    {
+      "army": 0,
+      "rate": 50,
+      "calls": 32
+    },
+    {
+      "army": 1,
+      "rate": 50,
+      "calls": 16
+    },
+    {
+      "army": 2,
+      "rate": 0,
+      "calls": 4
+    },
+    {
+      "army": 2,
+      "rate": 5,
+      "calls": 8
+    },
+    {
+      "army": 2,
+      "rate": 6,
+      "calls": 24
+    },
+    {
+      "army": 2,
+      "rate": 95,
+      "calls": 24
+    },
+    {
+      "army": 2,
+      "rate": 96,
+      "calls": 8
+    },
+    {
+      "army": 2,
+      "rate": 100,
+      "calls": 4
+    }
+  ],
+  "rows": [
+    {
+      "index": 1,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        48,
+        50,
+        52,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 2,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        143,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        153
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 3,
+      "army": 0,
+      "rate": 40,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        33,
+        36,
+        37,
+        38,
+        40,
+        42,
+        43
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 4,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 5,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 6,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 7,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 8,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 9,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 10,
+      "army": 0,
+      "rate": 40,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        33
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 11,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 12,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 13,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 14,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 15,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 11,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        50,
+        51,
+        53,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 16,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 17,
+      "army": 0,
+      "rate": 40,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        33
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 18,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 19,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 9,
+      "changed_matrix_byte_offsets": [
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 20,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        143,
+        146,
+        147,
+        149,
+        151
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 21,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 22,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 23,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 24,
+      "army": 0,
+      "rate": 40,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        33,
+        35,
+        36,
+        37,
+        39,
+        40,
+        43
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 25,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 11,
+      "changed_matrix_byte_offsets": [
+        44,
+        49,
+        51,
+        52,
+        53,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 26,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 27,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 11,
+      "changed_matrix_byte_offsets": [
+        143,
+        145,
+        146,
+        147,
+        148,
+        150,
+        151,
+        152,
+        153
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 28,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 29,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 11,
+      "changed_matrix_byte_offsets": [
+        44,
+        46,
+        47,
+        49
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 30,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 31,
+      "army": 0,
+      "rate": 40,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 32,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 33,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 34,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 35,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 36,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 37,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 38,
+      "army": 0,
+      "rate": 40,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        33
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 39,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        44,
+        46,
+        47,
+        49,
+        50,
+        51,
+        53,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 40,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 41,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        143,
+        147,
+        149,
+        151,
+        152,
+        153
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 42,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 8,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 43,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 44,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 45,
+      "army": 0,
+      "rate": 40,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        33
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 46,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 47,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 48,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 49,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 50,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 9,
+      "changed_matrix_byte_offsets": [
+        44,
+        47,
+        49,
+        50,
+        51,
+        52,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 51,
+      "army": 1,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        143
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 52,
+      "army": 0,
+      "rate": 40,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 9,
+      "changed_matrix_byte_offsets": [
+        33,
+        36,
+        38,
+        39,
+        40,
+        41,
+        43
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 53,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 54,
+      "army": 0,
+      "rate": 50,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 9,
+      "changed_matrix_byte_offsets": [
+        44,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 55,
+      "army": 1,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 10,
+      "changed_matrix_byte_offsets": [
+        143,
+        146,
+        148,
+        150,
+        151,
+        152,
+        153
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 56,
+      "army": 0,
+      "rate": 50,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        44
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 57,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 58,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 59,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 60,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 61,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 62,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 63,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 64,
+      "army": 2,
+      "rate": 5,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 65,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        200,
+        202,
+        206,
+        207
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 66,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        200,
+        201,
+        202,
+        203,
+        206
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 67,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 68,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 9,
+      "changed_matrix_byte_offsets": [
+        198,
+        204,
+        207
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 69,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 70,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        201,
+        204,
+        205,
+        206
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 71,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 72,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 73,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 74,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        202,
+        203,
+        204,
+        205
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 75,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 76,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 77,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        200,
+        202,
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 78,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 7,
+      "changed_matrix_byte_offsets": [
+        200,
+        201,
+        202,
+        205,
+        208
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 79,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 80,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        200,
+        202,
+        203,
+        205,
+        207
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 81,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        200,
+        203,
+        204,
+        207
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 82,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 83,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 5,
+      "changed_matrix_byte_offsets": [
+        198,
+        200,
+        201,
+        203,
+        204,
+        205,
+        207
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 84,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 6,
+      "changed_matrix_byte_offsets": [
+        200,
+        205,
+        206,
+        208
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 85,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 86,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 87,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        198
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 88,
+      "army": 2,
+      "rate": 6,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 6,
+      "changed_matrix_byte_offsets": [
+        198,
+        201,
+        203,
+        207,
+        208
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 89,
+      "army": 2,
+      "rate": 95,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 66,
+      "changed_matrix_byte_offsets": [
+        286,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 90,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 91,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 25,
+      "changed_matrix_byte_offsets": [
+        286,
+        292,
+        295
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 92,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 93,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 17,
+      "changed_matrix_byte_offsets": [
+        286,
+        288,
+        289,
+        291,
+        292,
+        295
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 94,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 17,
+      "changed_matrix_byte_offsets": [
+        288,
+        289,
+        290,
+        291,
+        292,
+        294,
+        295
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 95,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 96,
+      "army": 2,
+      "rate": 95,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 97,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 23,
+      "changed_matrix_byte_offsets": [
+        286,
+        288,
+        289,
+        290,
+        291,
+        292,
+        295,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 98,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 21,
+      "changed_matrix_byte_offsets": [
+        292,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 99,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 18,
+      "changed_matrix_byte_offsets": [
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 100,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 101,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 30,
+      "changed_matrix_byte_offsets": [
+        286,
+        289,
+        292,
+        294,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 102,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 103,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 104,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 21,
+      "changed_matrix_byte_offsets": [
+        286,
+        290,
+        292,
+        295,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 105,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 106,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 107,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 108,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 109,
+      "army": 2,
+      "rate": 95,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 110,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 39,
+      "changed_matrix_byte_offsets": [
+        286,
+        289,
+        290,
+        292,
+        293,
+        295
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 111,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [
+        286
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 112,
+      "army": 2,
+      "rate": 95,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 13,
+      "changed_matrix_byte_offsets": [
+        286,
+        289,
+        290,
+        293,
+        296
+      ],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 113,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 114,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 115,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 116,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 117,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 118,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 119,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 120,
+      "army": 2,
+      "rate": 96,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 1,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 121,
+      "army": 2,
+      "rate": 0,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 122,
+      "army": 2,
+      "rate": 0,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 123,
+      "army": 2,
+      "rate": 0,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 124,
+      "army": 2,
+      "rate": 0,
+      "observed": 0,
+      "expected": 0,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 125,
+      "army": 2,
+      "rate": 100,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 126,
+      "army": 2,
+      "rate": 100,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 127,
+      "army": 2,
+      "rate": 100,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    },
+    {
+      "index": 128,
+      "army": 2,
+      "rate": 100,
+      "observed": 1,
+      "expected": 1,
+      "random_calls": 0,
+      "changed_matrix_byte_offsets": [],
+      "model_state_equal": true,
+      "all_random_returns_consumed": true,
+      "matrix_continuity": true,
+      "other_armies_and_buckets_unchanged": true,
+      "guard_bytes_unchanged": true,
+      "pass": true
+    }
+  ],
+  "limits": [
+    "One fixed BIOS srand seed (1); no empirical probability distribution claim",
+    "Only specified rates/armies and state sequences",
+    "No retail BIOS comparison, original retail entry, full battle, or SFC behavior equivalence claim"
+  ]
+}

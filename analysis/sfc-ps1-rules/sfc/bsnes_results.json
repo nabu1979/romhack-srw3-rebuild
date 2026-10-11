@@ -1,0 +1,942 @@
+{
+  "case_count": 35,
+  "bootstrap_bytes": 1522,
+  "input_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "private_fixture_sha256": "94efbc8eb2c05e2c57565d23f1dbd72f4b9d64a9709565f36ef8780646b9496c",
+  "frontend": "existing game-probe; SFC_OBSERVER_OFF=1",
+  "private_fixture_changes": {
+    "reset_trampoline": [
+      0,
+      4
+    ],
+    "synthetic_pointer_slot": [
+      135520,
+      135522
+    ],
+    "self_authored_bootstrap": [
+      1572864,
+      1574386
+    ],
+    "append_fill": [
+      1572864,
+      2097152
+    ]
+  },
+  "routine_spans_unchanged": {
+    "upgrade_formula": true,
+    "upgrade_u8_helper": true,
+    "multiply8": true,
+    "multiply16by8": true,
+    "upgrade_menu": true,
+    "upgrade_menu_tables": true,
+    "upgrade_commit": true,
+    "pilot_growth": true,
+    "pilot_growth_dispatch": true,
+    "growth_pointer_table": true,
+    "attacker_prepare": true,
+    "defender_prepare": true,
+    "weapon_prepare": true,
+    "combat_core": true,
+    "divide100": true,
+    "pilot_terrain_decode": true,
+    "unit_terrain_decode": true,
+    "joint_terrain_coefficients": true,
+    "weapon_terrain_coefficients": true,
+    "size_coefficients": true
+  },
+  "cases": [
+    {
+      "kind": "real_unit",
+      "unit_id": 1,
+      "base": {
+        "unit_id": 1,
+        "rom_offset": "0x21162",
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 1,
+      "base": {
+        "unit_id": 1,
+        "rom_offset": "0x21162",
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 3800,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3800,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 1,
+      "base": {
+        "unit_id": 1,
+        "rom_offset": "0x21162",
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "packed": 7,
+      "expected": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 1,
+      "base": {
+        "unit_id": 1,
+        "rom_offset": "0x21162",
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 210,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 210,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 1,
+      "base": {
+        "unit_id": 1,
+        "rom_offset": "0x21162",
+        "hp": 3500,
+        "en": 255,
+        "limit": 140,
+        "armor_raw": 30
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 210,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5600,
+        "en": 255,
+        "limit": 210,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 2,
+      "base": {
+        "unit_id": 2,
+        "rom_offset": "0x2119a",
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "actual_bsnes": {
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 2,
+      "base": {
+        "unit_id": 2,
+        "rom_offset": "0x2119a",
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 1100,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "actual_bsnes": {
+        "hp": 1100,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 2,
+      "base": {
+        "unit_id": 2,
+        "rom_offset": "0x2119a",
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "packed": 7,
+      "expected": {
+        "hp": 2900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "actual_bsnes": {
+        "hp": 2900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 2,
+      "base": {
+        "unit_id": 2,
+        "rom_offset": "0x2119a",
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 2900,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 42
+      },
+      "actual_bsnes": {
+        "hp": 2900,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 42
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 2,
+      "base": {
+        "unit_id": 2,
+        "rom_offset": "0x2119a",
+        "hp": 800,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 7
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 2900,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 42
+      },
+      "actual_bsnes": {
+        "hp": 2900,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 42
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 3,
+      "base": {
+        "unit_id": 3,
+        "rom_offset": "0x211ba",
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "actual_bsnes": {
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 3,
+      "base": {
+        "unit_id": 3,
+        "rom_offset": "0x211ba",
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 1200,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "actual_bsnes": {
+        "hp": 1200,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 3,
+      "base": {
+        "unit_id": 3,
+        "rom_offset": "0x211ba",
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "packed": 7,
+      "expected": {
+        "hp": 3000,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "actual_bsnes": {
+        "hp": 3000,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 3,
+      "base": {
+        "unit_id": 3,
+        "rom_offset": "0x211ba",
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 3000,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 43
+      },
+      "actual_bsnes": {
+        "hp": 3000,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 43
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 3,
+      "base": {
+        "unit_id": 3,
+        "rom_offset": "0x211ba",
+        "hp": 900,
+        "en": 200,
+        "limit": 160,
+        "armor_raw": 8
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 3000,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 43
+      },
+      "actual_bsnes": {
+        "hp": 3000,
+        "en": 255,
+        "limit": 230,
+        "armor_raw": 43
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 31,
+      "base": {
+        "unit_id": 31,
+        "rom_offset": "0x214b0",
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 31,
+      "base": {
+        "unit_id": 31,
+        "rom_offset": "0x214b0",
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 3300,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3300,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 31,
+      "base": {
+        "unit_id": 31,
+        "rom_offset": "0x214b0",
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "packed": 7,
+      "expected": {
+        "hp": 5100,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 31,
+      "base": {
+        "unit_id": 31,
+        "rom_offset": "0x214b0",
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 250,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 250,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 31,
+      "base": {
+        "unit_id": 31,
+        "rom_offset": "0x214b0",
+        "hp": 3000,
+        "en": 230,
+        "limit": 180,
+        "armor_raw": 30
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 250,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 250,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 32,
+      "base": {
+        "unit_id": 32,
+        "rom_offset": "0x214cc",
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 32,
+      "base": {
+        "unit_id": 32,
+        "rom_offset": "0x214cc",
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 3300,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 3300,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 32,
+      "base": {
+        "unit_id": 32,
+        "rom_offset": "0x214cc",
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "packed": 7,
+      "expected": {
+        "hp": 5100,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 32,
+      "base": {
+        "unit_id": 32,
+        "rom_offset": "0x214cc",
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "real_unit",
+      "unit_id": 32,
+      "base": {
+        "unit_id": 32,
+        "rom_offset": "0x214cc",
+        "hp": 3000,
+        "en": 230,
+        "limit": 185,
+        "armor_raw": 30
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 65
+      },
+      "actual_bsnes": {
+        "hp": 5100,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 65
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 64000,
+        "en": 250,
+        "limit": 254,
+        "armor_raw": 253
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "actual_bsnes": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "actual_bsnes": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 0,
+        "en": 0,
+        "limit": 0,
+        "armor_raw": 0
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 0,
+        "en": 0,
+        "limit": 0,
+        "armor_raw": 0
+      },
+      "actual_bsnes": {
+        "hp": 0,
+        "en": 0,
+        "limit": 0,
+        "armor_raw": 0
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 0,
+        "en": 0,
+        "limit": 0,
+        "armor_raw": 0
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 2100,
+        "en": 70,
+        "limit": 70,
+        "armor_raw": 35
+      },
+      "actual_bsnes": {
+        "hp": 2100,
+        "en": 70,
+        "limit": 70,
+        "armor_raw": 35
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 9900,
+        "en": 250,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "packed": 1,
+      "expected": {
+        "hp": 10200,
+        "en": 250,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "actual_bsnes": {
+        "hp": 10200,
+        "en": 250,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 63435,
+        "en": 185,
+        "limit": 185,
+        "armor_raw": 220
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "actual_bsnes": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 63436,
+        "en": 186,
+        "limit": 186,
+        "armor_raw": 221
+      },
+      "packed": 4095,
+      "expected": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "actual_bsnes": {
+        "hp": 65535,
+        "en": 255,
+        "limit": 255,
+        "armor_raw": 255
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 65534,
+        "en": 254,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "packed": 0,
+      "expected": {
+        "hp": 65534,
+        "en": 254,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "actual_bsnes": {
+        "hp": 65534,
+        "en": 254,
+        "limit": 254,
+        "armor_raw": 254
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 1000,
+        "en": 100,
+        "limit": 100,
+        "armor_raw": 10
+      },
+      "packed": 61440,
+      "expected": {
+        "hp": 1000,
+        "en": 100,
+        "limit": 100,
+        "armor_raw": 10
+      },
+      "actual_bsnes": {
+        "hp": 1000,
+        "en": 100,
+        "limit": 100,
+        "armor_raw": 10
+      },
+      "passed": true
+    },
+    {
+      "kind": "synthetic_WRAM_record",
+      "unit_id": 207,
+      "base": {
+        "hp": 1000,
+        "en": 100,
+        "limit": 100,
+        "armor_raw": 10
+      },
+      "packed": 65535,
+      "expected": {
+        "hp": 3100,
+        "en": 170,
+        "limit": 170,
+        "armor_raw": 45
+      },
+      "actual_bsnes": {
+        "hp": 3100,
+        "en": 170,
+        "limit": 170,
+        "armor_raw": 45
+      },
+      "passed": true
+    }
+  ],
+  "result": "PASS",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 4
+}

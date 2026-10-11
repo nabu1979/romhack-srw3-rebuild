@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "load_address": "0x80010000",
+  "ram_to_file": "RAM - 0x80010000 + 0x800",
+  "tables": {
+    "robot": {
+      "pointer": "0x80021458",
+      "base": "0x8002145c",
+      "file_offset": "0x11c5c",
+      "slot_count": 408,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 408,
+      "monotone": true,
+      "first_record": "0x80021abc",
+      "last_record": "0x80027e36",
+      "pointer_table_sha256": "965466b01ec6f65c1fbba548e297a3ce42f1ad56e882898960010867018c1b0e"
+    },
+    "pilot": {
+      "pointer": "0x80027e6c",
+      "base": "0x80027e70",
+      "file_offset": "0x18670",
+      "slot_count": 400,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 399,
+      "monotone": true,
+      "first_record": "0x800284b0",
+      "last_record": "0x8002bd3c",
+      "pointer_table_sha256": "05c3e85ccdf4d3ba323b6ae29d2e43c50ba9abd00b64eb3333617c05e7e35715"
+    },
+    "weapon": {
+      "pointer": "0x8002bd58",
+      "base": "0x8002bd5c",
+      "file_offset": "0x1c55c",
+      "slot_count": 1331,
+      "count_status": "inferred from gap to first record, all entries bounds-checked",
+      "unique_records": 1330,
+      "monotone": true,
+      "first_record": "0x8002d228",
+      "last_record": "0x80032a69",
+      "pointer_table_sha256": "aad9f005b16d1d4490fbbf0340451fd92c78b787f1d63a06b7e1f3ed9ca4c5cd"
+    }
+  },
+  "robot_samples": [
+    {
+      "id": 1,
+      "name_status": "not decoded",
+      "address": "0x80021af2",
+      "file_offset": "0x122f2",
+      "move": 6,
+      "limit": 185,
+      "armor": 120,
+      "en": 100,
+      "hp": 1500,
+      "dex": 32
+    },
+    {
+      "id": 2,
+      "name_status": "not decoded",
+      "address": "0x80021b38",
+      "file_offset": "0x12338",
+      "move": 10,
+      "limit": 228,
+      "armor": 130,
+      "en": 180,
+      "hp": 2000,
+      "dex": 39
+    },
+    {
+      "id": 3,
+      "name_status": "not decoded",
+      "address": "0x80021b86",
+      "file_offset": "0x12386",
+      "move": 7,
+      "limit": 210,
+      "armor": 130,
+      "en": 130,
+      "hp": 1800,
+      "dex": 38
+    }
+  ],
+  "pilot_samples": [
+    {
+      "id": 2,
+      "name_status": "not decoded",
+      "address": "0x800284cb",
+      "file_offset": "0x18ccb",
+      "selector_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base": [
+        85,
+        87,
+        114,
+        121,
+        129,
+        152,
+        40
+      ],
+      "growth_modes": [
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        2
+      ],
+      "levels": {
+        "1": {
+          "gains": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_plus_growth_capped": [
+            85,
+            87,
+            114,
+            121,
+            129,
+            152,
+            40
+          ]
+        },
+        "2": {
+          "gains": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "base_plus_growth_capped": [
+            87,
+            89,
+            115,
+            122,
+            130,
+            153,
+            42
+          ]
+        },
+        "10": {
+          "gains": [
+            18,
+            18,
+            12,
+            9,
+            12,
+            8,
+            14
+          ],
+          "base_plus_growth_capped": [
+            103,
+            105,
+            126,
+            130,
+            141,
+            160,
+            54
+          ]
+        },
+        "50": {
+          "gains": [
+            83,
+            83,
+            72,
+            49,
+            72,
+            45,
+            83
+          ],
+          "base_plus_growth_capped": [
+            168,
+            170,
+            186,
+            170,
+            201,
+            197,
+            123
+          ]
+        }
+      },
+      "caveat": "Base plus level growth only; later special-ability bonuses are excluded"
+    }
+  ],
+  "weapon_samples": [
+    {
+      "id": 1,
+      "name_status": "not decoded",
+      "address": "0x8002d228",
+      "file_offset": "0x1da28",
+      "base_power": 400,
+      "upgrade_type": 1
+    }
+  ],
+  "upgrades": {
+    "increments_address": "0x80033d80",
+    "costs_address": "0x80033de4",
+    "stage_storage_bits": 4,
+    "menu_cap": {
+      "flag_68_clear": 5,
+      "flag_68_set": 10,
+      "flag_meaning": "not established"
+    },
+    "summary": {
+      "limit": {
+        "gain_1": 5,
+        "gain_total_5": 30,
+        "gain_total_10": 80,
+        "cost_1": 1000,
+        "cost_total_5": 9000,
+        "cost_total_10": 38000
+      },
+      "armor": {
+        "gain_1": 50,
+        "gain_total_5": 250,
+        "gain_total_10": 500,
+        "cost_1": 3000,
+        "cost_total_5": 53000,
+        "cost_total_10": 203000
+      },
+      "en": {
+        "gain_1": 5,
+        "gain_total_5": 30,
+        "gain_total_10": 80,
+        "cost_1": 1000,
+        "cost_total_5": 9000,
+        "cost_total_10": 50000
+      },
+      "hp": {
+        "gain_1": 200,
+        "gain_total_5": 1000,
+        "gain_total_10": 2000,
+        "cost_1": 3000,
+        "cost_total_5": 36000,
+        "cost_total_10": 116000
+      },
+      "dex": {
+        "gain_1": 3,
+        "gain_total_5": 15,
+        "gain_total_10": 30,
+        "cost_1": 3000,
+        "cost_total_5": 36000,
+        "cost_total_10": 136000
+      }
+    },
+    "increments_sha256": "144ab198f23fb32b632caaf3d504131d75ccf50d41991c0ae64cbda75abbc195",
+    "costs_sha256": "ebee7e6283a1e58041010aafd8270684b2dc45e5735c4d2593b27b547c5fff27"
+  }
+}

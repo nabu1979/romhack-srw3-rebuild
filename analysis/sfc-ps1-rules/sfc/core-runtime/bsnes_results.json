@@ -1,0 +1,1077 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "20bef07673ef5216551546fc87b1fd42fc27e5d625ed0acd05a22cac8d8699e0",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "bootstrap_bytes": 3467,
+  "frames": 20,
+  "counts": {
+    "growth": 18,
+    "combat_core": 18
+  },
+  "case_count": 36,
+  "passed": 36,
+  "spans": {
+    "growth_routine": {
+      "start": "0x2669",
+      "end_exclusive": "0x26be",
+      "source_sha256": "7d653c54aba2d8407c86f901fec64b2f9417423c8a45b464dc3f38707aa709b3",
+      "fixture_sha256": "7d653c54aba2d8407c86f901fec64b2f9417423c8a45b464dc3f38707aa709b3",
+      "unchanged": true
+    },
+    "growth_pointers_and_series": {
+      "start": "0x22ab7",
+      "end_exclusive": "0x22f21",
+      "source_sha256": "08789ca0a01a1f431d6e39dfcac6d0915cbb19d3a2d50ddca33bfbb6e2899752",
+      "fixture_sha256": "08789ca0a01a1f431d6e39dfcac6d0915cbb19d3a2d50ddca33bfbb6e2899752",
+      "unchanged": true
+    },
+    "combat_core": {
+      "start": "0x1d1e",
+      "end_exclusive": "0x1e1b",
+      "source_sha256": "dd934e2372991e242de78aa3f833cd84841e791cc818af56af0799f32104fd18",
+      "fixture_sha256": "dd934e2372991e242de78aa3f833cd84841e791cc818af56af0799f32104fd18",
+      "unchanged": true
+    },
+    "multiply8": {
+      "start": "0x31b7",
+      "end_exclusive": "0x31d1",
+      "source_sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f",
+      "fixture_sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f",
+      "unchanged": true
+    },
+    "multiply16x8": {
+      "start": "0x31d1",
+      "end_exclusive": "0x31ff",
+      "source_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "fixture_sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde",
+      "unchanged": true
+    },
+    "multiply16x16": {
+      "start": "0x3241",
+      "end_exclusive": "0x32a5",
+      "source_sha256": "6664ce0ef734f71afc78856b5ef1ece951eab86853146bc774247b1bb94efd40",
+      "fixture_sha256": "6664ce0ef734f71afc78856b5ef1ece951eab86853146bc774247b1bb94efd40",
+      "unchanged": true
+    },
+    "divide32x16": {
+      "start": "0x3410",
+      "end_exclusive": "0x3444",
+      "source_sha256": "51b43e3287d96b73de35ba64d10bdfa1801c5f76f12039199c89ebc361f52566",
+      "fixture_sha256": "51b43e3287d96b73de35ba64d10bdfa1801c5f76f12039199c89ebc361f52566",
+      "unchanged": true
+    },
+    "divide100": {
+      "start": "0x3444",
+      "end_exclusive": "0x3476",
+      "source_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "fixture_sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6",
+      "unchanged": true
+    }
+  },
+  "private_patch_ranges": {
+    "trampoline": [
+      0,
+      4
+    ],
+    "growth_rts_adapter": [
+      32512,
+      32516
+    ],
+    "appended_bootstrap": [
+      1572864,
+      1576331
+    ]
+  },
+  "cases": [
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 0
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 1
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 2
+      },
+      "expected": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 7
+      },
+      "expected": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 8
+      },
+      "expected": [
+        9,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        9,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 250,
+        "group": 0,
+        "pattern": 0,
+        "steps": 3
+      },
+      "expected": [
+        253,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        253,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 250,
+        "group": 0,
+        "pattern": 0,
+        "steps": 4
+      },
+      "expected": [
+        254,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        254,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 250,
+        "group": 0,
+        "pattern": 0,
+        "steps": 5
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 250,
+        "group": 0,
+        "pattern": 0,
+        "steps": 6
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 99
+      },
+      "expected": [
+        134,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        134,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 0,
+        "pattern": 0,
+        "steps": 100
+      },
+      "expected": [
+        135,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        135,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 56,
+        "group": 1,
+        "pattern": 1,
+        "steps": 1
+      },
+      "expected": [
+        59,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        59,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 16,
+        "group": 2,
+        "pattern": 2,
+        "steps": 1
+      },
+      "expected": [
+        18,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        18,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 60,
+        "group": 3,
+        "pattern": 1,
+        "steps": 1
+      },
+      "expected": [
+        62,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        62,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 70,
+        "group": 4,
+        "pattern": 1,
+        "steps": 1
+      },
+      "expected": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 70,
+        "group": 4,
+        "pattern": 1,
+        "steps": 99
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 0,
+        "group": 1,
+        "pattern": 7,
+        "steps": 100
+      },
+      "expected": [
+        175,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        175,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "growth",
+      "input": {
+        "base": 255,
+        "group": 4,
+        "pattern": 0,
+        "steps": 0
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "ordinary",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        884,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "negative_damage",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 0,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 3060,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "exact_cancel",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 1000,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "maximum_products",
+      "input": {
+        "pilot_attack_scaled": 2550,
+        "weapon_power": 2550,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 200,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        10200,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        10200,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "minimum_nonzero_damage",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 1,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        1,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        1,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "damage_floor_below_one",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 1,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 95,
+        "attack_morale": 100,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "tile_damage_round_down",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 1,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 90,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "weapon_component_round_down",
+      "input": {
+        "pilot_attack_scaled": 0,
+        "weapon_power": 11,
+        "weapon_terrain_percent": 40,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        4,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        4,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "negative_hit",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 0,
+        "attacker_accuracy": 0,
+        "defender_evasion": 765,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_size_round_down",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 1,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 80,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_two_roundings",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 2,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 80,
+        "tile_hit_percent": 50
+      },
+      "expected": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_one_after_roundings",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 3,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 80,
+        "tile_hit_percent": 50
+      },
+      "expected": [
+        884,
+        1,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_below_cap",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 200,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 140,
+        "tile_hit_percent": 90
+      },
+      "expected": [
+        884,
+        252,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        252,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_exact_cap",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 255,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_above_cap",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 205,
+        "attacker_accuracy": 0,
+        "defender_evasion": 0,
+        "size_percent": 140,
+        "tile_hit_percent": 90
+      },
+      "expected": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "hit_maximum",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 296,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 255,
+        "attacker_accuracy": 510,
+        "defender_evasion": 0,
+        "size_percent": 140,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        884,
+        255,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "mixed_terrain_morale",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1230,
+        "weapon_terrain_percent": 70,
+        "attack_terrain_percent": 85,
+        "attack_morale": 137,
+        "defense_value": 501,
+        "defense_terrain_percent": 65,
+        "defense_morale": 113,
+        "tile_damage_percent": 90,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 80,
+        "tile_hit_percent": 90
+      },
+      "expected": [
+        759,
+        45,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        759,
+        45,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "combat_core",
+      "name": "zero_weapon_terrain",
+      "input": {
+        "pilot_attack_scaled": 180,
+        "weapon_power": 1000,
+        "weapon_terrain_percent": 0,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 0,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 259,
+        "defender_evasion": 296,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "expected": [
+        180,
+        63,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        180,
+        63,
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ]
+}

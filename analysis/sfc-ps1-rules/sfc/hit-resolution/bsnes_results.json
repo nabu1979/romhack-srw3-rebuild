@@ -1,0 +1,4865 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "fixture_sha256": "bbd16384ecbad5904f17c8ccd904be4f6e8e09c59d498a1a23f44032d53aa3f3",
+  "frontend_sha256": "98d355b4dc7e7eb65ed0d7a05de098477aa9d849b3d2eced8e247f64108b2a9a",
+  "frames": 30,
+  "bootstrap_bytes": 23981,
+  "case_count": 240,
+  "passed": 240,
+  "spans": {
+    "normal_before_hit_branch": {
+      "start": "0x15a6c",
+      "end_exclusive": "0x15ad4",
+      "source_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "fixture_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "unchanged": true
+    },
+    "counter_before_hit_branch": {
+      "start": "0x15be2",
+      "end_exclusive": "0x15c4a",
+      "source_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "fixture_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "unchanged": true
+    },
+    "rng_step": {
+      "start": "0x2dcf",
+      "end_exclusive": "0x2e06",
+      "source_sha256": "8f4f9b92d5dbdc4fb05b98f2035c4ffd75f07879ab0b5b6ef205328fc7e0d69d",
+      "fixture_sha256": "8f4f9b92d5dbdc4fb05b98f2035c4ffd75f07879ab0b5b6ef205328fc7e0d69d",
+      "unchanged": true
+    },
+    "rng_mod100": {
+      "start": "0x2e2f",
+      "end_exclusive": "0x2e5a",
+      "source_sha256": "51cd73da0658de54ea4ad6ef0dbb9c8f05a8332338c1819a69bd3e10130f9bf5",
+      "fixture_sha256": "51cd73da0658de54ea4ad6ef0dbb9c8f05a8332338c1819a69bd3e10130f9bf5",
+      "unchanged": true
+    },
+    "caller_to_normal_hit": {
+      "start": "0x1510c",
+      "end_exclusive": "0x1515d",
+      "source_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "fixture_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "unchanged": true
+    },
+    "caller_to_counter_hit": {
+      "start": "0x1516f",
+      "end_exclusive": "0x151af",
+      "source_sha256": "954ce93e6e03437e89a59385714390a47bb898ccd47cef4b55d612c7891572ac",
+      "fixture_sha256": "954ce93e6e03437e89a59385714390a47bb898ccd47cef4b55d612c7891572ac",
+      "unchanged": true
+    }
+  },
+  "synthetic_patch_ranges": {
+    "reset_trampoline": [
+      0,
+      4
+    ],
+    "new_bootstrap": [
+      1572864,
+      1596845
+    ],
+    "call_adapters": [
+      98048,
+      98056
+    ],
+    "stop_after_normal_hit": [
+      88788,
+      88791
+    ],
+    "stop_after_counter_hit": [
+      89162,
+      89165
+    ]
+  },
+  "cases": [
+    {
+      "kind": "direct_mod100",
+      "raw": 0,
+      "pointer": 0,
+      "expected": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direct_mod100",
+      "raw": 1,
+      "pointer": 126,
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direct_mod100",
+      "raw": 99,
+      "pointer": 0,
+      "expected": [
+        99,
+        99,
+        2,
+        0
+      ],
+      "actual_bsnes": [
+        99,
+        99,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direct_mod100",
+      "raw": 100,
+      "pointer": 126,
+      "expected": [
+        0,
+        100,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        100,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direct_mod100",
+      "raw": 101,
+      "pointer": 0,
+      "expected": [
+        1,
+        101,
+        2,
+        0
+      ],
+      "actual_bsnes": [
+        1,
+        101,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "direct_mod100",
+      "raw": 65535,
+      "pointer": 126,
+      "expected": [
+        35,
+        65535,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        35,
+        65535,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "normal",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        1234,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 0,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 1,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 5,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 5,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 6,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 6,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 50,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 95,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": false,
+      "expected": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        32,
+        0,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 99,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        49,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        49,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        50,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        50,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        94,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        94,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        95,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        95,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        98,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        98,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        99,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        99,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 126,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 0,
+      "adjusted_hit": 100,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        65535,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        65535,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 0,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 1,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 4,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        4,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 5,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        5,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 49,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        49,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 50,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        50,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        50,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 94,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        94,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        94,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 95,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        95,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        95,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 98,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        98,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        98,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 99,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        99,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        99,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 100,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        100,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 101,
+      "pointer": 0,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        101,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "kind": "counter",
+      "raw": 65535,
+      "pointer": 126,
+      "adjusted_hit": 255,
+      "expected_hit": true,
+      "expected": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "actual_bsnes": [
+        0,
+        5678,
+        65535,
+        0
+      ],
+      "passed": true
+    }
+  ]
+}

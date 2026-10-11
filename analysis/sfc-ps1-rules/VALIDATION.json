@@ -1,0 +1,44 @@
+{
+  "date_utc": "2026-10-11",
+  "input_readback": {
+    "sfc": {
+      "expected_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "post_validation_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "unchanged": true
+    },
+    "ps1": {
+      "expected_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "post_validation_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "unchanged": true
+    }
+  },
+  "python_test_counts": {
+    "sfc_rules": 8,
+    "sfc_hit": 4,
+    "sfc_core_results": 3,
+    "ps1_parser": 7,
+    "ps1_arithmetic_model": 10
+  },
+  "independent_execution": {
+    "sfc_bsnes": {
+      "upgrade": 35,
+      "hit_resolution": 240,
+      "growth": 18,
+      "battle_core": 18
+    },
+    "ps1_redux_openbios": {
+      "stat_helpers": 54,
+      "terrain_helper": 100,
+      "hit_scheduler": 128
+    }
+  },
+  "self_authored_interpreter_cases": {
+    "sfc_upgrade": 147,
+    "sfc_growth": 1120,
+    "sfc_battle_core": 100
+  },
+  "full_gameplay_verified": false,
+  "named_entity_cross_version_mapping_verified": false,
+  "ci_workflow": "none in repository at parent commit 267bdd5e670a163b197e1204eb0cdefd0726e316",
+  "publication_policy": "only source, offsets/hashes, bounded numeric results and documentation; no game/BIOS payload, derived fixture or save"
+}

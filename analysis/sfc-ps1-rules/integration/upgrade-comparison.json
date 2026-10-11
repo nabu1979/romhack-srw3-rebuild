@@ -1,0 +1,101 @@
+{
+  "scope": "Five shared upgrade stages, below numeric/menu caps; original input versions only",
+  "source_hashes": {
+    "sfc_rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_boot_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "identity_policy": "No cross-version identity is inferred from equal unit or pilot IDs.",
+  "common_stages": 5,
+  "rows": [
+    {
+      "field": "HP",
+      "sfc_gain_5": 1500,
+      "ps1_gain_5": 1000,
+      "sfc_cost_5": 55000,
+      "ps1_cost_5": 36000,
+      "sfc_gain_7": 2100,
+      "sfc_cost_7": 95000,
+      "same_gain_5": false,
+      "same_cost_5": false
+    },
+    {
+      "field": "EN",
+      "sfc_gain_5": 50,
+      "ps1_gain_5": 30,
+      "sfc_cost_5": 10000,
+      "ps1_cost_5": 9000,
+      "sfc_gain_7": 70,
+      "sfc_cost_7": 14000,
+      "same_gain_5": false,
+      "same_cost_5": false
+    },
+    {
+      "field": "limit",
+      "sfc_gain_5": 50,
+      "ps1_gain_5": 30,
+      "sfc_cost_5": 15000,
+      "ps1_cost_5": 9000,
+      "sfc_gain_7": 70,
+      "sfc_cost_7": 25000,
+      "same_gain_5": false,
+      "same_cost_5": false
+    },
+    {
+      "field": "armor",
+      "sfc_gain_5": 250,
+      "ps1_gain_5": 250,
+      "sfc_cost_5": 71000,
+      "ps1_cost_5": 53000,
+      "sfc_gain_7": 350,
+      "sfc_cost_7": 151000,
+      "same_gain_5": true,
+      "same_cost_5": false
+    }
+  ],
+  "storage": {
+    "sfc": {
+      "stage_bits": 3,
+      "fields": [
+        "hp",
+        "en",
+        "limit",
+        "armor_raw"
+      ],
+      "menu_stage_cap": 7
+    },
+    "ps1": {
+      "stage_bits": 4,
+      "fields": [
+        "hp",
+        "en",
+        "limit",
+        "armor",
+        "mobility"
+      ],
+      "menu_cap": {
+        "flag_68_clear": 5,
+        "flag_68_set": 10,
+        "flag_meaning": "not established"
+      }
+    }
+  },
+  "armor_scale": "SFC raw armor is multiplied by 10 in battle preparation; raw +5 gives battle-scale +50. UI display separately unverified.",
+  "additional_ps1_field": {
+    "field": "mobility",
+    "gain_5": 15,
+    "cost_5": 36000,
+    "sfc_counterpart_in_upgrade_menu": null
+  },
+  "sfc_cap_distinction": {
+    "arithmetic_hp_saturation": 65535,
+    "menu_rejects_pre_upgrade_hp_at_or_above": 9999,
+    "arithmetic_en_limit_armor_raw_saturation": 255
+  },
+  "status": {
+    "table_and_consumer_linked": true,
+    "full_gameplay_verified": false,
+    "ps1_cap_flag_scenario_meaning_known": false,
+    "named_units_matched_across_versions": false
+  },
+  "consequence": "Preserving SFC progression requires stage encoding, gains, costs and menu eligibility together; replacing base stats alone is insufficient."
+}

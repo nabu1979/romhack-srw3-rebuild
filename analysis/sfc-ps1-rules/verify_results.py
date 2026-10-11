@@ -1,0 +1,63 @@
+# SPDX-License-Identifier: MIT
+"""Verify saved narrow-scope evidence, not a replacement for emulator reruns."""
+import hashlib, json, pathlib, subprocess, sys, tempfile
+ROOT = pathlib.Path(__file__).resolve().parent
+
+def read(path):
+    return json.loads((ROOT / path).read_text())
+
+def main():
+    sfc = read('sfc/evidence.json')
+    ps1 = read('ps1/rule-evidence.json')
+    assert sfc['rom_sha256'] == '1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34'
+    assert ps1['exe_sha256'] == 'c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7'
+    assert sfc['header']['mirrored_sum'] == sfc['header']['checksum']
+    upgrades = read('sfc/bsnes_results.json')
+    assert upgrades['case_count'] == 35 and len(upgrades['cases']) == 35
+    assert all(upgrades['routine_spans_unchanged'].values())
+    assert all(c['passed'] for c in upgrades['cases'])
+    core = read('sfc/core-runtime/bsnes_results.json')
+    assert core['case_count'] == core['passed'] == len(core['cases']) == 36
+    assert all(c['passed'] for c in core['cases'])
+    assert all(v['unchanged'] for v in core['spans'].values())
+    hit = read('sfc/hit-resolution/bsnes_results.json')
+    assert hit['case_count'] == hit['passed'] == len(hit['cases']) == 240
+    assert all(v['unchanged'] for v in hit['spans'].values())
+    assert all(c['passed'] for c in hit['cases'])
+    for name, count in [('helper', 54), ('terrain', 100)]:
+        base = f'integration/ps1-{name}-runtime/'
+        runtime, run = read(base+'results/runtime.json'), read(base+'results/run.json')
+        assert runtime['all_pass'] and len(runtime['cases']) == count
+        assert all(c['pass'] for c in runtime['cases'])
+        assert run['returncode'] == 0 and not run['timed_out'] and not run['retail_bios_used']
+        assert not run['original_file_modified']
+        assert read(base+'results/probe-manifest.json')['source_sha256'] == ps1['exe_sha256']
+    scheduler_base = 'integration/ps1-hit-scheduler-runtime/'
+    scheduler = read(scheduler_base+'results/runtime.json')
+    assert scheduler['cases'] == scheduler['passed'] == 128 and scheduler['all_pass']
+    assert scheduler['random_return_count'] == 562
+    assert scheduler['history_range_calls_without_random'] == 61
+    integrity = read(scheduler_base+'results/source-integrity.json')
+    assert integrity['original_payload_unchanged'] and integrity['all_target_regions_unchanged']
+    assert not integrity['rand_function_patched'] and not integrity['retail_game_entry_executed']
+    with tempfile.TemporaryDirectory() as temp:
+        replay = pathlib.Path(temp)/'scheduler.json'
+        subprocess.run([sys.executable,str(ROOT/scheduler_base/'verify_observations.py'),
+            str(ROOT/scheduler_base/'results/observed.json'),'--output',str(replay)],
+            check=True,stdout=subprocess.DEVNULL)
+        assert json.loads(replay.read_text()) == scheduler
+
+        output = pathlib.Path(temp)/'comparison.json'
+        subprocess.run([sys.executable,str(ROOT/'integration/compare_upgrades.py'),
+            '--sfc-evidence',str(ROOT/'sfc/evidence.json'),
+            '--ps1-evidence',str(ROOT/'ps1/rule-evidence.json'),
+            '--output',str(output)], check=True, stdout=subprocess.DEVNULL)
+        assert json.loads(output.read_text()) == read('integration/upgrade-comparison.json')
+    for line in (ROOT/'SHA256SUMS').read_text().splitlines():
+        sha, path = line.split('  ',1)
+        assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == sha, path
+    print('PASS: saved result integrity, 35 SFC upgrade + 36 SFC growth/core + 240 SFC hit + 54 PS1 helper + 100 PS1 terrain + 128 PS1 scheduler calls; comparison and scheduler replay regenerated.')
+    print('Scope: full-game compatibility and complete battle execution remain untested.')
+
+if __name__ == '__main__':
+    main()

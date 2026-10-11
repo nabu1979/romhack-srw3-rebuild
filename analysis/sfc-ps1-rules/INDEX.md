@@ -1,0 +1,57 @@
+# 比較の入口
+
+最初に [REPORT.md](REPORT.md) を読む。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
+
+## ファイル
+
+- `sfc/`: input identification、改造・成長・戦闘core parser/model、限定65816 interpreter、tests、bsnes改造35件の結果。
+- `sfc/core-runtime/`: 成長18件・戦闘core18件の独立bsnes照合。[対象と再現](sfc/core-runtime/REPORT_ja.md)。
+- `sfc/hit-resolution/`: 共有PRNG・mod100・通常/反撃当否のmodel、bsnes240件の結果。
+- `ps1/`: self-relative data parser、能力/改造/成長/戦闘coreの静的調査、限定Ghidra script、Python tests、scenario flag候補。
+- `integration/compare_upgrades.py` と `upgrade-comparison.json`: 同じ5段での増分・費用差。ID一致による機体対応はしない。
+- `integration/ps1-helper-runtime/`: 6つの能力加算helper、54境界ケース。
+- `integration/ps1-terrain-runtime/`: 地形合成helper、100ケース。
+- `integration/ps1-hit-scheduler-runtime/`: 当否scheduler、128回の原命令実行と状態/乱数観測replay。[専用の再現手順](integration/ps1-hit-scheduler-runtime/README.md)。
+- `verify_results.py`: 保存済みresultの件数・整合性・比較再生成・公開ファイルhashを検査する。エミュレータの再実行ではない。
+- [SOURCES.md](SOURCES.md): 公開解析資料の役割と未採用部分。
+
+ゲーム本体、派生fixture、SMP loop binary、BIOS、セーブ、メモリdump、tool binaryは収録しない。fixture generatorにはゲーム命令を埋め込まず、hash gateを通った所有者の入力から必要な派生物をローカル生成する。生成先の `private/`, `private-*/` は公開しない。
+
+## 保存結果の検査
+
+このディレクトリで:
+
+```sh
+python verify_results.py
+(cd ps1/scripts && python -m unittest -v test_rule_inspector test_battle_arithmetic)
+(cd sfc/hit-resolution && python -m unittest -v test_hit_rules)
+(cd sfc/core-runtime && python -m unittest -v test_runtime_results)
+```
+
+## 実入力でparser/モデル検査を再現
+
+```sh
+python sfc/sfc_rules.py /path/to/owned_exact.sfc --output /tmp/sfc-evidence.json
+SFC_ROM=/path/to/owned_exact.sfc python -m unittest discover -s sfc -p 'test_sfc_rules.py' -v
+python ps1/scripts/inspect_srw3_rules.py /path/to/owned_exact_boot.exe --output /tmp/ps1-evidence.json
+python integration/compare_upgrades.py --sfc-evidence /tmp/sfc-evidence.json --ps1-evidence /tmp/ps1-evidence.json --output /tmp/upgrade-comparison.json
+```
+
+入力hashが異なる版へaddressを流用しない。対象ISO内 `THIRD/3_SCE.BIN` のflag候補検査は `ps1/scripts/inspect_scenario_flag.py --help` を参照。byte一致はVM命令境界・到達条件の証明ではない。
+
+## 原命令の独立実行
+
+SFCは [REPRODUCTION.md](sfc/REPRODUCTION.md) を参照。
+
+PS1のhelper/terrainは、既に導入・実行が許可されたPCSX-Redux build396 (commit `9272f4405b38affe1cf0a866691f43e628cb4a99`) と付属OpenBIOSを使う。工具の版・sourceは [既存工具検証](../../validation/ps1-tools/INDEX.md)。新しい外部softwareの実行をこの文書が承認するものではない。
+
+```sh
+python integration/ps1-helper-runtime/build_probe.py /path/to/owned_exact_boot.exe integration/ps1-helper-runtime/private
+python integration/ps1-helper-runtime/run_probe.py --redux-root /path/to/redux/squashfs-root
+python integration/ps1-terrain-runtime/build_probe.py /path/to/owned_exact_boot.exe integration/ps1-terrain-runtime/private
+python integration/ps1-terrain-runtime/run_probe.py --redux-root /path/to/redux/squashfs-root
+```
+
+`run_probe.py` は古い `results/runtime.json` があると停止する。保存済み結果は消さず、**別の作業コピー**を作り、そのコピー内のresultを別名へ移してから実行する。観測logとprivate EXEは公開しない。GDB/HTTP serverなし、更新checkなし、1CPU、memory/time limitあり。フルゲームboot/互換性検査や市販BIOSは必要としない。
+
+`build_probe.py` が作る数値manifest（元/派生hash、helper位置、人工入力）だけを `results/probe-manifest.json` に保存した。生の派生EXEは保存対象ではない。

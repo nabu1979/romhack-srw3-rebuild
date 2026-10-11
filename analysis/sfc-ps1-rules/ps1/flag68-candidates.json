@@ -1,0 +1,21 @@
+{
+  "input_sha256": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+  "bytes": 684344,
+  "block_count_inferred": 71,
+  "candidate_instruction_encoding": "D0 00 44 00",
+  "matches": [
+    {
+      "file_offset": "0x32e7",
+      "block": 1,
+      "block_start": "0x23bc",
+      "relative_offset": "0xf2b"
+    },
+    {
+      "file_offset": "0x99c99",
+      "block": 64,
+      "block_start": "0x98dd0",
+      "relative_offset": "0xec9"
+    }
+  ],
+  "confidence": "pattern candidates only; VM boundary, scenario name and reachability not proven"
+}

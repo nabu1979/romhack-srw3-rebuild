@@ -1,0 +1,64 @@
+{
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "result": "PASS",
+  "independent_bsnes_cases": 240,
+  "formula": "hit iff (raw_u16 % 100) < adjusted_hit_u8",
+  "normal_cmp_cpu": "0x02DAB8",
+  "normal_bcc_cpu": "0x02DABB",
+  "counter_cmp_cpu": "0x02DC2E",
+  "counter_bcc_cpu": "0x02DC31",
+  "rng_cpu": "0x00ADCF",
+  "rng_mod_cpu": "0x00AE2F",
+  "ring_wram": "0x7E1F00..0x7E1F7F",
+  "pointer_wram": "0x7E0083..0x7E0084",
+  "lag_words": [
+    55,
+    24
+  ],
+  "ring_words": 64,
+  "scope": "final ordinary/counterattack hit comparator before critical handling; stateful shared PRNG, no statistical independence claim",
+  "spans": {
+    "normal_before_hit_branch": {
+      "start": "0x15a6c",
+      "end_exclusive": "0x15ad4",
+      "source_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "fixture_sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d",
+      "unchanged": true
+    },
+    "counter_before_hit_branch": {
+      "start": "0x15be2",
+      "end_exclusive": "0x15c4a",
+      "source_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "fixture_sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab",
+      "unchanged": true
+    },
+    "rng_step": {
+      "start": "0x2dcf",
+      "end_exclusive": "0x2e06",
+      "source_sha256": "8f4f9b92d5dbdc4fb05b98f2035c4ffd75f07879ab0b5b6ef205328fc7e0d69d",
+      "fixture_sha256": "8f4f9b92d5dbdc4fb05b98f2035c4ffd75f07879ab0b5b6ef205328fc7e0d69d",
+      "unchanged": true
+    },
+    "rng_mod100": {
+      "start": "0x2e2f",
+      "end_exclusive": "0x2e5a",
+      "source_sha256": "51cd73da0658de54ea4ad6ef0dbb9c8f05a8332338c1819a69bd3e10130f9bf5",
+      "fixture_sha256": "51cd73da0658de54ea4ad6ef0dbb9c8f05a8332338c1819a69bd3e10130f9bf5",
+      "unchanged": true
+    },
+    "caller_to_normal_hit": {
+      "start": "0x1510c",
+      "end_exclusive": "0x1515d",
+      "source_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "fixture_sha256": "e95b1f9790c29b993c5f78ed86dedc450cf64e7a6f7096822c5fc656854f4608",
+      "unchanged": true
+    },
+    "caller_to_counter_hit": {
+      "start": "0x1516f",
+      "end_exclusive": "0x151af",
+      "source_sha256": "954ce93e6e03437e89a59385714390a47bb898ccd47cef4b55d612c7891572ac",
+      "fixture_sha256": "954ce93e6e03437e89a59385714390a47bb898ccd47cef4b55d612c7891572ac",
+      "unchanged": true
+    }
+  }
+}

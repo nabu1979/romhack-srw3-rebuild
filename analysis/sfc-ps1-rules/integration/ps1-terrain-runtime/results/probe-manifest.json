@@ -1,0 +1,1013 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "2dc66c20bb1a659f68724d4e31ff7ceca3f4b4ef0bd9cd765bd62c538ce237c1",
+  "entry": "0x80160000",
+  "target": "0x8007bc0c",
+  "done": "0x80165614",
+  "results_address": "0x801e0000",
+  "original_entry_executed": false,
+  "mode_field_address": "0x80150391",
+  "mode_parameter": 0,
+  "cases": [
+    {
+      "mode": 0,
+      "robot_rank": 0,
+      "pilot_rank": 0,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 2,
+      "robot_word": 2097152,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 0,
+      "pilot_rank": 1,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 3,
+      "robot_word": 2097152,
+      "pilot_word": 1600,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 0,
+      "pilot_rank": 2,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 4,
+      "robot_word": 2097152,
+      "pilot_word": 2176,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 0,
+      "pilot_rank": 3,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 0,
+      "robot_word": 2097152,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 0,
+      "pilot_rank": 4,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 1,
+      "robot_word": 2097152,
+      "pilot_word": 768,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 1,
+      "pilot_rank": 0,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 2,
+      "robot_word": 4456448,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 1,
+      "pilot_rank": 1,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 3,
+      "robot_word": 4456448,
+      "pilot_word": 1600,
+      "expected": 60
+    },
+    {
+      "mode": 0,
+      "robot_rank": 1,
+      "pilot_rank": 2,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 4,
+      "robot_word": 4456448,
+      "pilot_word": 2176,
+      "expected": 60
+    },
+    {
+      "mode": 0,
+      "robot_rank": 1,
+      "pilot_rank": 3,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 0,
+      "robot_word": 4456448,
+      "pilot_word": 192,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 1,
+      "pilot_rank": 4,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 1,
+      "robot_word": 4456448,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 2,
+      "pilot_rank": 0,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 2,
+      "robot_word": 6815744,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 2,
+      "pilot_rank": 1,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 3,
+      "robot_word": 6815744,
+      "pilot_word": 1600,
+      "expected": 60
+    },
+    {
+      "mode": 0,
+      "robot_rank": 2,
+      "pilot_rank": 2,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 4,
+      "robot_word": 6815744,
+      "pilot_word": 2176,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 2,
+      "pilot_rank": 3,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 0,
+      "robot_word": 6815744,
+      "pilot_word": 192,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 2,
+      "pilot_rank": 4,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 1,
+      "robot_word": 6815744,
+      "pilot_word": 768,
+      "expected": 100
+    },
+    {
+      "mode": 0,
+      "robot_rank": 3,
+      "pilot_rank": 0,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 2,
+      "robot_word": 9175040,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 3,
+      "pilot_rank": 1,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 3,
+      "robot_word": 9175040,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 3,
+      "pilot_rank": 2,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 4,
+      "robot_word": 9175040,
+      "pilot_word": 2176,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 3,
+      "pilot_rank": 3,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 0,
+      "robot_word": 9175040,
+      "pilot_word": 192,
+      "expected": 100
+    },
+    {
+      "mode": 0,
+      "robot_rank": 3,
+      "pilot_rank": 4,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 1,
+      "robot_word": 9175040,
+      "pilot_word": 768,
+      "expected": 100
+    },
+    {
+      "mode": 0,
+      "robot_rank": 4,
+      "pilot_rank": 0,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 2,
+      "robot_word": 1048576,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 0,
+      "robot_rank": 4,
+      "pilot_rank": 1,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 3,
+      "robot_word": 1048576,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 0,
+      "robot_rank": 4,
+      "pilot_rank": 2,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 4,
+      "robot_word": 1048576,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 0,
+      "robot_rank": 4,
+      "pilot_rank": 3,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 0,
+      "robot_word": 1048576,
+      "pilot_word": 192,
+      "expected": 100
+    },
+    {
+      "mode": 0,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 1,
+      "robot_word": 1048576,
+      "pilot_word": 768,
+      "expected": 120
+    },
+    {
+      "mode": 7,
+      "robot_rank": 0,
+      "pilot_rank": 0,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 2,
+      "robot_word": 2097152,
+      "pilot_word": 1024,
+      "expected": 60
+    },
+    {
+      "mode": 7,
+      "robot_rank": 0,
+      "pilot_rank": 1,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 3,
+      "robot_word": 2097152,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 0,
+      "pilot_rank": 2,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 4,
+      "robot_word": 2097152,
+      "pilot_word": 2176,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 0,
+      "pilot_rank": 3,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 0,
+      "robot_word": 2097152,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 0,
+      "pilot_rank": 4,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 1,
+      "robot_word": 2097152,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 7,
+      "robot_rank": 1,
+      "pilot_rank": 0,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 2,
+      "robot_word": 4456448,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 1,
+      "pilot_rank": 1,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 3,
+      "robot_word": 4456448,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 1,
+      "pilot_rank": 2,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 4,
+      "robot_word": 4456448,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 7,
+      "robot_rank": 1,
+      "pilot_rank": 3,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 0,
+      "robot_word": 4456448,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 1,
+      "pilot_rank": 4,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 1,
+      "robot_word": 4456448,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 7,
+      "robot_rank": 2,
+      "pilot_rank": 0,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 2,
+      "robot_word": 6815744,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 2,
+      "pilot_rank": 1,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 3,
+      "robot_word": 6815744,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 7,
+      "robot_rank": 2,
+      "pilot_rank": 2,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 4,
+      "robot_word": 6815744,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 7,
+      "robot_rank": 2,
+      "pilot_rank": 3,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 0,
+      "robot_word": 6815744,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 2,
+      "pilot_rank": 4,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 1,
+      "robot_word": 6815744,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 3,
+      "pilot_rank": 0,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 2,
+      "robot_word": 9175040,
+      "pilot_word": 1024,
+      "expected": 100
+    },
+    {
+      "mode": 7,
+      "robot_rank": 3,
+      "pilot_rank": 1,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 3,
+      "robot_word": 9175040,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 7,
+      "robot_rank": 3,
+      "pilot_rank": 2,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 4,
+      "robot_word": 9175040,
+      "pilot_word": 2176,
+      "expected": 120
+    },
+    {
+      "mode": 7,
+      "robot_rank": 3,
+      "pilot_rank": 3,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 0,
+      "robot_word": 9175040,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 3,
+      "pilot_rank": 4,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 1,
+      "robot_word": 9175040,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 7,
+      "robot_rank": 4,
+      "pilot_rank": 0,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 2,
+      "robot_word": 1048576,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 4,
+      "pilot_rank": 1,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 3,
+      "robot_word": 1048576,
+      "pilot_word": 1600,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 4,
+      "pilot_rank": 2,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 4,
+      "robot_word": 1048576,
+      "pilot_word": 2176,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 4,
+      "pilot_rank": 3,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 0,
+      "robot_word": 1048576,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 7,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 1,
+      "robot_word": 1048576,
+      "pilot_word": 768,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 0,
+      "pilot_rank": 0,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 2,
+      "robot_word": 2097152,
+      "pilot_word": 1024,
+      "expected": 60
+    },
+    {
+      "mode": 8,
+      "robot_rank": 0,
+      "pilot_rank": 1,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 3,
+      "robot_word": 2097152,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 0,
+      "pilot_rank": 2,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 4,
+      "robot_word": 2097152,
+      "pilot_word": 2176,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 0,
+      "pilot_rank": 3,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 0,
+      "robot_word": 2097152,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 0,
+      "pilot_rank": 4,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 1,
+      "robot_word": 2097152,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 8,
+      "robot_rank": 1,
+      "pilot_rank": 0,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 2,
+      "robot_word": 4456448,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 1,
+      "pilot_rank": 1,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 3,
+      "robot_word": 4456448,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 1,
+      "pilot_rank": 2,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 4,
+      "robot_word": 4456448,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 8,
+      "robot_rank": 1,
+      "pilot_rank": 3,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 0,
+      "robot_word": 4456448,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 1,
+      "pilot_rank": 4,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 1,
+      "robot_word": 4456448,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 8,
+      "robot_rank": 2,
+      "pilot_rank": 0,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 2,
+      "robot_word": 6815744,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 2,
+      "pilot_rank": 1,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 3,
+      "robot_word": 6815744,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 8,
+      "robot_rank": 2,
+      "pilot_rank": 2,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 4,
+      "robot_word": 6815744,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 8,
+      "robot_rank": 2,
+      "pilot_rank": 3,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 0,
+      "robot_word": 6815744,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 2,
+      "pilot_rank": 4,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 1,
+      "robot_word": 6815744,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 3,
+      "pilot_rank": 0,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 2,
+      "robot_word": 9175040,
+      "pilot_word": 1024,
+      "expected": 100
+    },
+    {
+      "mode": 8,
+      "robot_rank": 3,
+      "pilot_rank": 1,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 3,
+      "robot_word": 9175040,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 8,
+      "robot_rank": 3,
+      "pilot_rank": 2,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 4,
+      "robot_word": 9175040,
+      "pilot_word": 2176,
+      "expected": 120
+    },
+    {
+      "mode": 8,
+      "robot_rank": 3,
+      "pilot_rank": 3,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 0,
+      "robot_word": 9175040,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 3,
+      "pilot_rank": 4,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 1,
+      "robot_word": 9175040,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 8,
+      "robot_rank": 4,
+      "pilot_rank": 0,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 2,
+      "robot_word": 1048576,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 4,
+      "pilot_rank": 1,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 3,
+      "robot_word": 1048576,
+      "pilot_word": 1600,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 4,
+      "pilot_rank": 2,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 4,
+      "robot_word": 1048576,
+      "pilot_word": 2176,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 4,
+      "pilot_rank": 3,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 0,
+      "robot_word": 1048576,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 8,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 1,
+      "robot_word": 1048576,
+      "pilot_word": 768,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 0,
+      "pilot_rank": 0,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 2,
+      "robot_word": 2097152,
+      "pilot_word": 1024,
+      "expected": 60
+    },
+    {
+      "mode": 9,
+      "robot_rank": 0,
+      "pilot_rank": 1,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 3,
+      "robot_word": 2097152,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 0,
+      "pilot_rank": 2,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 4,
+      "robot_word": 2097152,
+      "pilot_word": 2176,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 0,
+      "pilot_rank": 3,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 0,
+      "robot_word": 2097152,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 0,
+      "pilot_rank": 4,
+      "other_robot_rank": 1,
+      "other_pilot_rank": 1,
+      "robot_word": 2097152,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 9,
+      "robot_rank": 1,
+      "pilot_rank": 0,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 2,
+      "robot_word": 4456448,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 1,
+      "pilot_rank": 1,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 3,
+      "robot_word": 4456448,
+      "pilot_word": 1600,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 1,
+      "pilot_rank": 2,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 4,
+      "robot_word": 4456448,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 9,
+      "robot_rank": 1,
+      "pilot_rank": 3,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 0,
+      "robot_word": 4456448,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 1,
+      "pilot_rank": 4,
+      "other_robot_rank": 2,
+      "other_pilot_rank": 1,
+      "robot_word": 4456448,
+      "pilot_word": 768,
+      "expected": 60
+    },
+    {
+      "mode": 9,
+      "robot_rank": 2,
+      "pilot_rank": 0,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 2,
+      "robot_word": 6815744,
+      "pilot_word": 1024,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 2,
+      "pilot_rank": 1,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 3,
+      "robot_word": 6815744,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 9,
+      "robot_rank": 2,
+      "pilot_rank": 2,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 4,
+      "robot_word": 6815744,
+      "pilot_word": 2176,
+      "expected": 100
+    },
+    {
+      "mode": 9,
+      "robot_rank": 2,
+      "pilot_rank": 3,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 0,
+      "robot_word": 6815744,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 2,
+      "pilot_rank": 4,
+      "other_robot_rank": 3,
+      "other_pilot_rank": 1,
+      "robot_word": 6815744,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 3,
+      "pilot_rank": 0,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 2,
+      "robot_word": 9175040,
+      "pilot_word": 1024,
+      "expected": 100
+    },
+    {
+      "mode": 9,
+      "robot_rank": 3,
+      "pilot_rank": 1,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 3,
+      "robot_word": 9175040,
+      "pilot_word": 1600,
+      "expected": 100
+    },
+    {
+      "mode": 9,
+      "robot_rank": 3,
+      "pilot_rank": 2,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 4,
+      "robot_word": 9175040,
+      "pilot_word": 2176,
+      "expected": 120
+    },
+    {
+      "mode": 9,
+      "robot_rank": 3,
+      "pilot_rank": 3,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 0,
+      "robot_word": 9175040,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 3,
+      "pilot_rank": 4,
+      "other_robot_rank": 4,
+      "other_pilot_rank": 1,
+      "robot_word": 9175040,
+      "pilot_word": 768,
+      "expected": 80
+    },
+    {
+      "mode": 9,
+      "robot_rank": 4,
+      "pilot_rank": 0,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 2,
+      "robot_word": 1048576,
+      "pilot_word": 1024,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 4,
+      "pilot_rank": 1,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 3,
+      "robot_word": 1048576,
+      "pilot_word": 1600,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 4,
+      "pilot_rank": 2,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 4,
+      "robot_word": 1048576,
+      "pilot_word": 2176,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 4,
+      "pilot_rank": 3,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 0,
+      "robot_word": 1048576,
+      "pilot_word": 192,
+      "expected": 0
+    },
+    {
+      "mode": 9,
+      "robot_rank": 4,
+      "pilot_rank": 4,
+      "other_robot_rank": 0,
+      "other_pilot_rank": 1,
+      "robot_word": 1048576,
+      "pilot_word": 768,
+      "expected": 0
+    }
+  ]
+}

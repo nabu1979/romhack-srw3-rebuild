@@ -1,0 +1,608 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "02b3f6a960fac692f9c9aab6788dc331777c0dbe46eac81b85950cd1417e8bfc",
+  "source_entry_executed": false,
+  "load": "0x80010000",
+  "entry": "0x80150000",
+  "done": "0x80153cdc",
+  "results_address": "0x801e0000",
+  "case_stride": 64,
+  "helpers": [
+    {
+      "name": "move",
+      "address": "0x800b8a5c",
+      "length": 52,
+      "sha256": "0db4887c6ba2a6a17328498a7ff6d1865ae985b16e49da85f5e36ad0fae7bfad",
+      "field_offset": "0x24",
+      "field_width": 1,
+      "cap": 99
+    },
+    {
+      "name": "mobility",
+      "address": "0x800b8a90",
+      "length": 52,
+      "sha256": "5efea2b855587ee336f670594a48aeabe6eb66021247b1a557a50928175a2b20",
+      "field_offset": "0x22",
+      "field_width": 2,
+      "cap": 999
+    },
+    {
+      "name": "hp",
+      "address": "0x800b8ac4",
+      "length": 56,
+      "sha256": "d0ceda9ed1ba732534d4410a44508a1ba68174b27e9776de4d33f7809e1fc541",
+      "field_offset": "0x1a",
+      "field_width": 2,
+      "cap": 65000
+    },
+    {
+      "name": "en",
+      "address": "0x800b8afc",
+      "length": 52,
+      "sha256": "46088f2e137bd03d5f95c49f4a67e78992ed4b48b33a1db984f3ad879c1c846c",
+      "field_offset": "0x1c",
+      "field_width": 2,
+      "cap": 999
+    },
+    {
+      "name": "armor",
+      "address": "0x800b8b30",
+      "length": 56,
+      "sha256": "b0348727aa86c490a9d7f8027cc3d2b3efedf4669b332a9f419e46d53fcb41c4",
+      "field_offset": "0x1e",
+      "field_width": 2,
+      "cap": 65535
+    },
+    {
+      "name": "limit",
+      "address": "0x800b8b68",
+      "length": 52,
+      "sha256": "4f955ea4f6f5afd6e965dda7386605daefbdf49c30a41167a8e9d00bf59d1a07",
+      "field_offset": "0x20",
+      "field_width": 2,
+      "cap": 999
+    }
+  ],
+  "cases": [
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 98,
+      "delta": 1,
+      "expected": 99
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 98,
+      "delta": 2,
+      "expected": 99
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 99,
+      "delta": 1,
+      "expected": 99
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 99,
+      "delta": 0,
+      "expected": 99
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 255,
+      "delta": 0,
+      "expected": 255
+    },
+    {
+      "name": "move",
+      "pc": 2148239964,
+      "offset": 36,
+      "width": 1,
+      "cap": 99,
+      "base": 255,
+      "delta": 1,
+      "expected": 99
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 2,
+      "expected": 999
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 0,
+      "expected": 999
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "mobility",
+      "pc": 2148240016,
+      "offset": 34,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 64999,
+      "delta": 1,
+      "expected": 65000
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 64999,
+      "delta": 2,
+      "expected": 65000
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 65000,
+      "delta": 1,
+      "expected": 65000
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 65000,
+      "delta": 0,
+      "expected": 65000
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "hp",
+      "pc": 2148240068,
+      "offset": 26,
+      "width": 2,
+      "cap": 65000,
+      "base": 65535,
+      "delta": 1,
+      "expected": 65000
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 2,
+      "expected": 999
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 0,
+      "expected": 999
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "en",
+      "pc": 2148240124,
+      "offset": 28,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65534,
+      "delta": 1,
+      "expected": 65535
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65534,
+      "delta": 2,
+      "expected": 65535
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65535,
+      "delta": 1,
+      "expected": 65535
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "armor",
+      "pc": 2148240176,
+      "offset": 30,
+      "width": 2,
+      "cap": 65535,
+      "base": 65535,
+      "delta": 1,
+      "expected": 65535
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 0,
+      "expected": 0
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 0,
+      "delta": 1,
+      "expected": 1
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 2,
+      "delta": 3,
+      "expected": 5
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 998,
+      "delta": 2,
+      "expected": 999
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 1,
+      "expected": 999
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 999,
+      "delta": 0,
+      "expected": 999
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 0,
+      "expected": 65535
+    },
+    {
+      "name": "limit",
+      "pc": 2148240232,
+      "offset": 32,
+      "width": 2,
+      "cap": 999,
+      "base": 65535,
+      "delta": 1,
+      "expected": 999
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "bytes": 1572864,
+  "header": {
+    "title": "ﾀﾞｲ3ｼﾞｽｰﾊﾟｰﾛﾎﾞｯﾄﾀｲｾﾝ ",
+    "offset": "0x7fc0",
+    "map_mode": "0x20",
+    "cartridge_type": "0x2",
+    "rom_size_exponent": 11,
+    "sram_size_exponent": 3,
+    "destination": 0,
+    "publisher": "0xd9",
+    "version": 0,
+    "checksum": "0xf0b1",
+    "complement": "0xf4e",
+    "linear_sum": "0x5b2f",
+    "mirrored_sum": "0xf0b1"
+  },
+  "vectors": {
+    "native_COP": "0x806b",
+    "native_BRK": "0x806b",
+    "native_ABORT": "0x806b",
+    "native_NMI": "0x828f",
+    "native_IRQ": "0x806c",
+    "emulation_COP": "0xffff",
+    "emulation_ABORT": "0xffff",
+    "emulation_NMI": "0x828f",
+    "emulation_RESET": "0x8000",
+    "emulation_IRQ_BRK": "0x806c"
+  },
+  "spans": {
+    "upgrade_formula": {
+      "start": "0x2a2a",
+      "end_exclusive": "0x2a7e",
+      "sha256": "60eb1af4f1e7bbe50ef6ba218817c796b5694cf6aaaf947a8053d1c0e4d2d76a"
+    },
+    "upgrade_u8_helper": {
+      "start": "0x2642",
+      "end_exclusive": "0x2669",
+      "sha256": "8fe9c01db57848895fcab16da9dddb3c56938b62076706653b13611ef58e7a5d"
+    },
+    "multiply8": {
+      "start": "0x31b7",
+      "end_exclusive": "0x31d1",
+      "sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f"
+    },
+    "multiply16by8": {
+      "start": "0x31d1",
+      "end_exclusive": "0x31ff",
+      "sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde"
+    },
+    "upgrade_menu": {
+      "start": "0xf2bf",
+      "end_exclusive": "0xf332",
+      "sha256": "c4a1bc1653d329424ef1f0f2b7cd59160f62b4185458fbe8e7af32b54ae24f05"
+    },
+    "upgrade_menu_tables": {
+      "start": "0xf332",
+      "end_exclusive": "0xf386",
+      "sha256": "064adecd4d35e740121d3d01bffbf8e0f95c964fea5ef38570a173ea13cb1e78"
+    },
+    "upgrade_commit": {
+      "start": "0xf386",
+      "end_exclusive": "0xf3f8",
+      "sha256": "9b81f976e9697373d302af69c2eb5bef42c525e09aefcd3c1c40a82e0b14b317"
+    },
+    "pilot_growth": {
+      "start": "0x2669",
+      "end_exclusive": "0x26be",
+      "sha256": "7d653c54aba2d8407c86f901fec64b2f9417423c8a45b464dc3f38707aa709b3"
+    },
+    "pilot_growth_dispatch": {
+      "start": "0x26be",
+      "end_exclusive": "0x2739",
+      "sha256": "8b4675007ce08b7263ffe41ad4b640838370116745fc9037c85cc5bf6cf7a89b"
+    },
+    "growth_pointer_table": {
+      "start": "0x22ab7",
+      "end_exclusive": "0x22b07",
+      "sha256": "81a95ae32c7c847522b89c947c93825272be33d9e9f0c8352c4851676965e26e"
+    },
+    "attacker_prepare": {
+      "start": "0x1b18",
+      "end_exclusive": "0x1b98",
+      "sha256": "5b402ab2c8b075e835e40f39133efe74f8e245b80b45635301328b777281cce7"
+    },
+    "defender_prepare": {
+      "start": "0x1ba7",
+      "end_exclusive": "0x1c5e",
+      "sha256": "6dd5d107a605064b411267ab1666d275c37e24cad132fb1fbdd96dd22cc1265d"
+    },
+    "weapon_prepare": {
+      "start": "0x1c66",
+      "end_exclusive": "0x1cc9",
+      "sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024"
+    },
+    "combat_core": {
+      "start": "0x1d1e",
+      "end_exclusive": "0x1e1b",
+      "sha256": "dd934e2372991e242de78aa3f833cd84841e791cc818af56af0799f32104fd18"
+    },
+    "divide100": {
+      "start": "0x3444",
+      "end_exclusive": "0x3476",
+      "sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6"
+    },
+    "pilot_terrain_decode": {
+      "start": "0x16dc",
+      "end_exclusive": "0x1711",
+      "sha256": "e32c780c0029eb26c2a97a94a8504d809070fefe55a43ebafd50dd9a31100eab"
+    },
+    "unit_terrain_decode": {
+      "start": "0x1711",
+      "end_exclusive": "0x1746",
+      "sha256": "272f6b8c09df08a97cf8e3c73226808af9543c9a9b8e1d7a94c26b1b8c021d8d"
+    },
+    "joint_terrain_coefficients": {
+      "start": "0x1b98",
+      "end_exclusive": "0x1ba7",
+      "sha256": "6c7a5ca4ea7cd489b3f1b1cff1e2af195760834710a9a8e98e8a001da1695c38"
+    },
+    "weapon_terrain_coefficients": {
+      "start": "0x1cc9",
+      "end_exclusive": "0x1cd1",
+      "sha256": "2790d0191d9ee3fff488d76b33b842c08bf71b8a897d5dd4139d8396d37eeb7b"
+    },
+    "size_coefficients": {
+      "start": "0x1c5e",
+      "end_exclusive": "0x1c66",
+      "sha256": "3c9248b7ecf3072319df97563490758d80eb5bedcb6837c079cf03adc2879b30"
+    }
+  },
+  "upgrade_costs": {
+    "limit": [
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      5000,
+      5000,
+      0
+    ],
+    "armor_raw": [
+      3000,
+      8000,
+      15000,
+      15000,
+      30000,
+      30000,
+      50000,
+      0
+    ],
+    "en": [
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      0
+    ],
+    "hp": [
+      5000,
+      10000,
+      10000,
+      10000,
+      20000,
+      20000,
+      20000,
+      0
+    ]
+  },
+  "upgrade_bits": {
+    "limit": 6,
+    "armor_raw": 9,
+    "en": 3,
+    "hp": 0
+  },
+  "upgrade_caps": {
+    "limit": 255,
+    "armor_raw": 255,
+    "en": 255,
+    "hp": 9999
+  },
+  "unit_sample": [
+    {
+      "unit_id": 1,
+      "rom_offset": "0x21162",
+      "hp": 3500,
+      "en": 255,
+      "limit": 140,
+      "armor_raw": 30
+    },
+    {
+      "unit_id": 2,
+      "rom_offset": "0x2119a",
+      "hp": 800,
+      "en": 200,
+      "limit": 160,
+      "armor_raw": 7
+    },
+    {
+      "unit_id": 3,
+      "rom_offset": "0x211ba",
+      "hp": 900,
+      "en": 200,
+      "limit": 160,
+      "armor_raw": 8
+    }
+  ],
+  "pilot_sample": {
+    "pilot_id": 3,
+    "record_rom_offset": "0x20182",
+    "growth_descriptor": "0x3289",
+    "fields": [
+      {
+        "record_offset": "0x11",
+        "group": 4,
+        "pattern": 1,
+        "base": 70,
+        "at_steps": {
+          "0": 70,
+          "1": 72,
+          "2": 74,
+          "10": 90,
+          "50": 170,
+          "99": 255
+        }
+      },
+      {
+        "record_offset": "0x10",
+        "group": 3,
+        "pattern": 1,
+        "base": 60,
+        "at_steps": {
+          "0": 60,
+          "1": 62,
+          "2": 63,
+          "10": 77,
+          "50": 156,
+          "99": 255
+        }
+      },
+      {
+        "record_offset": "0xf",
+        "group": 2,
+        "pattern": 2,
+        "base": 16,
+        "at_steps": {
+          "0": 16,
+          "1": 18,
+          "2": 21,
+          "10": 39,
+          "50": 130,
+          "99": 244
+        }
+      },
+      {
+        "record_offset": "0xe",
+        "group": 1,
+        "pattern": 1,
+        "base": 56,
+        "at_steps": {
+          "0": 56,
+          "1": 59,
+          "2": 61,
+          "10": 84,
+          "50": 234,
+          "99": 255
+        }
+      },
+      {
+        "record_offset": "0xd",
+        "group": 0,
+        "pattern": 3,
+        "base": 35,
+        "at_steps": {
+          "0": 35,
+          "1": 36,
+          "2": 38,
+          "10": 49,
+          "50": 106,
+          "99": 198
+        }
+      }
+    ],
+    "note": "steps is the RAM level byte passed directly; visible level correspondence and names not asserted"
+  },
+  "source_notes": {
+    "pilot_3_identity_and_labels": {
+      "url": "https://w.atwiki.jp/kotan2132/pages/13.html",
+      "basis": "Published pointer 0x20006 -> 0x8182 and example bytes exactly match this ROM. Name/field semantics have not been checked against rendered game UI.",
+      "name": "Amuro (external identity match)",
+      "field_labels": {
+        "0x0a": "intuition (static)",
+        "0x0d": "piloting",
+        "0x0e": "accuracy",
+        "0x0f": "attack",
+        "0x10": "reaction",
+        "0x11": "SP"
+      }
+    },
+    "unit_format": {
+      "url": "https://medaka.5ch.io/test/read.cgi/gameurawaza/1383096877",
+      "basis": "2014 author observation used as a locator; offset consumer verified independently in supplied ROM."
+    }
+  },
+  "terrain_coefficients": {
+    "pilot_record_field": "0x07",
+    "unit_record_field": "0x08",
+    "weapon_record_field": "0x0a",
+    "packed_slot_width_bits": 3,
+    "decoded_slot_count": 5,
+    "joint_rank_sum_table": [
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "weapon_rank_table": [
+      0,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "size_table": [
+      80,
+      100,
+      120,
+      140
+    ],
+    "joint_rule": "index=pilot_rank+unit_rank; no averaging; each rank 0..7",
+    "terrain_slot_labels": "not assigned without game UI/position consumer verification"
+  },
+  "combat_core_example": {
+    "damage_core": 884,
+    "hit_core": 63
+  }
+}
