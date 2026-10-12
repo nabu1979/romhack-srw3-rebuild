@@ -1,0 +1,84 @@
+{
+  "schema": "srw3-square-core-public-export-v1",
+  "repo_target": "analysis/ps1-ui/battle-skip/native-build/core",
+  "candidate_payload_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+  "candidate_code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+  "candidate_initialized_state_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03",
+  "all_five_hooks_equal_original_core": true,
+  "candidate_manifest_differences_from_original": [
+    "source_sha256"
+  ],
+  "original_core_artifacts_unchanged": true,
+  "original_generator_difference": "assembler import path fallback only",
+  "original_model_build_provenance_byte_identical": true,
+  "repo_budget_manifest_sha256": "b843884cdc8d79d6b69303123dbf4ce51f12af79a8b633a680415e8fcc3e31b1",
+  "runs": [
+    {
+      "layout": "local_export",
+      "mode": "normal",
+      "private_input": false,
+      "passed": 54,
+      "skipped": 1,
+      "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+    },
+    {
+      "layout": "local_export",
+      "mode": "normal",
+      "private_input": true,
+      "passed": 55,
+      "skipped": 0,
+      "validation_sha256": "7c70133c4168ede7d7efb1c740370959049fb38ac479083be7014cc01b7fdae4"
+    },
+    {
+      "layout": "local_export",
+      "mode": "optimized",
+      "private_input": false,
+      "passed": 54,
+      "skipped": 1,
+      "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+    },
+    {
+      "layout": "local_export",
+      "mode": "optimized",
+      "private_input": true,
+      "passed": 55,
+      "skipped": 0,
+      "validation_sha256": "7c70133c4168ede7d7efb1c740370959049fb38ac479083be7014cc01b7fdae4"
+    },
+    {
+      "layout": "isolated_repo_without_media",
+      "mode": "normal",
+      "private_input": false,
+      "passed": 54,
+      "skipped": 1,
+      "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+    },
+    {
+      "layout": "isolated_repo_without_media",
+      "mode": "optimized",
+      "private_input": false,
+      "passed": 54,
+      "skipped": 1,
+      "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+    }
+  ],
+  "isolated_repo_has_no_media_or_private_inputs": true,
+  "isolated_repo_assembler_resolved": "episode-title/index-cache-native/native_cache.py",
+  "negative_gates": {
+    "explicit_missing_private_boot_fails_not_skips": true,
+    "mismatched_public_budget_manifest_rejected_before_models": true
+  },
+  "new_game_runs": 0,
+  "media_generated": 0,
+  "binary_or_assembly_in_export": false,
+  "placement_safety_validated": false,
+  "public_source_sha256": {
+    "build_core.py": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49",
+    "core_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+    "relocatable_square.py": "de1e87b14e3523fe218a220ca9bdf329c42b61a62fc80ddc5d782fc91037ec6a",
+    "test_core_behavior.py": "a8e169eadd6422772fe4c6089850ae5b98e2964aefd2dd682b4ef019f43c6612",
+    "verify_relocation.py": "3b129636d6f5d2538d89e92704be6482567e431717f60fe9a67b6ec63fba6243"
+  },
+  "public_provenance_sha256": "8ce87da3aca58db2c259898b2fe37135f6cef54eed52fa81f11c6508706da0d4",
+  "original_core_sha256sums_sha256": "182f53f70c6b7e6addd920c7a768b63846dee28c47f13ba41feb755d0d744c88"
+}

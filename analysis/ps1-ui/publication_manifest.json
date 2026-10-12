@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 29080,
-      "sha256": "3f8cfca7871a1d3358e675d31b22e627f601269744f23c330012674b3ef12bea"
+      "bytes": 29201,
+      "sha256": "eeaff56ae48c8173cbada99327b80511a6dfb822aa266ae1e0b38a272f1ccb61"
     },
     {
       "path": "REPORT.md",
-      "bytes": 17986,
-      "sha256": "4d6abb544eee0bdec328be7e7a6237525b3161aefbce6a648f65418b93e49098"
+      "bytes": 18107,
+      "sha256": "fdd86a4aa3a1f11449826ff36e74e65f1977f386fc44229766dbb99289576b6a"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 65102,
-      "sha256": "1480e9361286ec36bd69377d74803fd4f9b11e67d94fba6dc19994c19c2c4c5e"
+      "bytes": 91772,
+      "sha256": "9d51843bde1806768e85ae8c8e82a9aaa73852a1b8a9d862dc9f97b114490053"
     },
     {
       "path": "battle-skip/boundary-prototype/REPORT_ja.md",
@@ -205,6 +205,116 @@
       "path": "battle-skip/initial-review/validation.json",
       "bytes": 2678,
       "sha256": "e7afcc82f68fd5cd41812b282fdbb6bb32071fd9111c8661e59b696ad56d35a7"
+    },
+    {
+      "path": "battle-skip/native-build/core/README_ja.md",
+      "bytes": 7289,
+      "sha256": "c2681030cc26cb035aa61fcc9cb09b605f56677819ca59fe00754cf37bd76133"
+    },
+    {
+      "path": "battle-skip/native-build/core/SHA256SUMS.json",
+      "bytes": 1123,
+      "sha256": "d475239731831d4bebbc8407de56d3b0a8f4b467d7e71fa7c01ced4a9954b729"
+    },
+    {
+      "path": "battle-skip/native-build/core/build_core.py",
+      "bytes": 10328,
+      "sha256": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49"
+    },
+    {
+      "path": "battle-skip/native-build/core/candidate-manifest.json",
+      "bytes": 38121,
+      "sha256": "ed7bfbaab945b394532a29ee475af4db14e9a32ab045622a495c60493872481e"
+    },
+    {
+      "path": "battle-skip/native-build/core/core_model.py",
+      "bytes": 6949,
+      "sha256": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57"
+    },
+    {
+      "path": "battle-skip/native-build/core/provenance.json",
+      "bytes": 512,
+      "sha256": "9861e5a76daad8baad4ecb21684646e86ca4d5212eac711679040cf6a7a3db70"
+    },
+    {
+      "path": "battle-skip/native-build/core/public-export-manifest.json",
+      "bytes": 3401,
+      "sha256": "e752b65f638c569c880ec63079a947c2d6ea8c4bfa4d37a876e1ea2d060b7af1"
+    },
+    {
+      "path": "battle-skip/native-build/core/public-provenance.json",
+      "bytes": 5763,
+      "sha256": "8ce87da3aca58db2c259898b2fe37135f6cef54eed52fa81f11c6508706da0d4"
+    },
+    {
+      "path": "battle-skip/native-build/core/relocatable_square.py",
+      "bytes": 23006,
+      "sha256": "de1e87b14e3523fe218a220ca9bdf329c42b61a62fc80ddc5d782fc91037ec6a"
+    },
+    {
+      "path": "battle-skip/native-build/core/test_core_behavior.py",
+      "bytes": 16320,
+      "sha256": "a8e169eadd6422772fe4c6089850ae5b98e2964aefd2dd682b4ef019f43c6612"
+    },
+    {
+      "path": "battle-skip/native-build/core/validation-private.json",
+      "bytes": 5036,
+      "sha256": "7c70133c4168ede7d7efb1c740370959049fb38ac479083be7014cc01b7fdae4"
+    },
+    {
+      "path": "battle-skip/native-build/core/validation-public.json",
+      "bytes": 5280,
+      "sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+    },
+    {
+      "path": "battle-skip/native-build/core/verify_relocation.py",
+      "bytes": 14541,
+      "sha256": "3b129636d6f5d2538d89e92704be6482567e431717f60fe9a67b6ec63fba6243"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/REPORT_ja.md",
+      "bytes": 11247,
+      "sha256": "3547126daca89cee428bf4c6253c91beed938e5960cec93bf1b3f272f741eeac"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/SHA256SUMS.json",
+      "bytes": 1006,
+      "sha256": "1260d942b636ce59db3ea76e702b84b9f1320fd90437ab5c0d98c04b878813b1"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/evidence.json",
+      "bytes": 21711,
+      "sha256": "638b760d88a5adafa7f598e14e00ce95dbe8b9736a08adcbdc34bac174473f9a"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/fixture.py",
+      "bytes": 5675,
+      "sha256": "4f89a1a9c766d488201231e059e10d19bbd5d6a6f9d06c68b78fcdd3c8c92457"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/loader.py",
+      "bytes": 10115,
+      "sha256": "67984cff2599ceb204202075b3cf2c979509873301028ca95fe719c6fab325b5"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/mips_model.py",
+      "bytes": 6949,
+      "sha256": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/observe.lua",
+      "bytes": 8154,
+      "sha256": "4dde2264df81eb2ff1117259c3de2a5be4c941899d6e12355e3f793f83bf0fc4"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/run_fixture.py",
+      "bytes": 3207,
+      "sha256": "6eb3059630847d0f6f6e5cacc45ce8b89471f8c01af87a4765ed82ba122a6d88"
+    },
+    {
+      "path": "battle-skip/native-build/loader/public/test_loader.py",
+      "bytes": 8913,
+      "sha256": "face61cedb456a4933c2eedaea3abc8ef90314311562b8c473b8a4837a24895a"
     },
     {
       "path": "battle-skip/native-loading/REPORT_ja.md",

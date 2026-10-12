@@ -1855,5 +1855,758 @@
     "native_game_execution_proved": false,
     "full_owner_or_stack_proof": false,
     "private_evidence_in_repo": false
+  },
+  "native_skip_core": {
+    "schema": "srw3-square-core-public-export-v1",
+    "repo_target": "analysis/ps1-ui/battle-skip/native-build/core",
+    "candidate_payload_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+    "candidate_code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+    "candidate_initialized_state_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03",
+    "all_five_hooks_equal_original_core": true,
+    "candidate_manifest_differences_from_original": [
+      "source_sha256"
+    ],
+    "original_core_artifacts_unchanged": true,
+    "original_generator_difference": "assembler import path fallback only",
+    "original_model_build_provenance_byte_identical": true,
+    "repo_budget_manifest_sha256": "b843884cdc8d79d6b69303123dbf4ce51f12af79a8b633a680415e8fcc3e31b1",
+    "runs": [
+      {
+        "layout": "local_export",
+        "mode": "normal",
+        "private_input": false,
+        "passed": 54,
+        "skipped": 1,
+        "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+      },
+      {
+        "layout": "local_export",
+        "mode": "normal",
+        "private_input": true,
+        "passed": 55,
+        "skipped": 0,
+        "validation_sha256": "7c70133c4168ede7d7efb1c740370959049fb38ac479083be7014cc01b7fdae4"
+      },
+      {
+        "layout": "local_export",
+        "mode": "optimized",
+        "private_input": false,
+        "passed": 54,
+        "skipped": 1,
+        "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+      },
+      {
+        "layout": "local_export",
+        "mode": "optimized",
+        "private_input": true,
+        "passed": 55,
+        "skipped": 0,
+        "validation_sha256": "7c70133c4168ede7d7efb1c740370959049fb38ac479083be7014cc01b7fdae4"
+      },
+      {
+        "layout": "isolated_repo_without_media",
+        "mode": "normal",
+        "private_input": false,
+        "passed": 54,
+        "skipped": 1,
+        "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+      },
+      {
+        "layout": "isolated_repo_without_media",
+        "mode": "optimized",
+        "private_input": false,
+        "passed": 54,
+        "skipped": 1,
+        "validation_sha256": "a2ceadc5d950349068a0c0ae3338aebb8c539f394c4d1d45e1c52c4abce8de3c"
+      }
+    ],
+    "isolated_repo_has_no_media_or_private_inputs": true,
+    "isolated_repo_assembler_resolved": "episode-title/index-cache-native/native_cache.py",
+    "negative_gates": {
+      "explicit_missing_private_boot_fails_not_skips": true,
+      "mismatched_public_budget_manifest_rejected_before_models": true
+    },
+    "new_game_runs": 0,
+    "media_generated": 0,
+    "binary_or_assembly_in_export": false,
+    "placement_safety_validated": false,
+    "public_source_sha256": {
+      "build_core.py": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49",
+      "core_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+      "relocatable_square.py": "de1e87b14e3523fe218a220ca9bdf329c42b61a62fc80ddc5d782fc91037ec6a",
+      "test_core_behavior.py": "a8e169eadd6422772fe4c6089850ae5b98e2964aefd2dd682b4ef019f43c6612",
+      "verify_relocation.py": "3b129636d6f5d2538d89e92704be6482567e431717f60fe9a67b6ec63fba6243"
+    },
+    "public_provenance_sha256": "8ce87da3aca58db2c259898b2fe37135f6cef54eed52fa81f11c6508706da0d4",
+    "original_core_sha256sums_sha256": "182f53f70c6b7e6addd920c7a768b63846dee28c47f13ba41feb755d0d744c88"
+  },
+  "native_skip_loader_fixture": {
+    "schema": "self-authored-ps1-wrapper-fixture-validation-v1",
+    "date_utc": "2026-10-12",
+    "scope": "Self-authored tiny disc/target/aux only; no actual game",
+    "code_data_bytes": 1184,
+    "filename_variant_code_data_bytes": 1188,
+    "outer_frame_bytes": 80,
+    "default_wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+    "stages": {
+      "header": {
+        "begin": 2149482716,
+        "end": 2149482736,
+        "bytes": 2048,
+        "crc_function_instructions": 147463
+      },
+      "body": {
+        "begin": 2149482816,
+        "end": 2149482836,
+        "bytes": 4096,
+        "crc_function_instructions": 294919
+      },
+      "aux": {
+        "begin": 2149482952,
+        "end": 2149482972,
+        "bytes": 4096,
+        "crc_function_instructions": 294919
+      }
+    },
+    "source_sha256": {
+      "observe.lua": "4dde2264df81eb2ff1117259c3de2a5be4c941899d6e12355e3f793f83bf0fc4",
+      "fixture.py": "4f89a1a9c766d488201231e059e10d19bbd5d6a6f9d06c68b78fcdd3c8c92457",
+      "mips_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+      "loader.py": "67984cff2599ceb204202075b3cf2c979509873301028ca95fe719c6fab325b5",
+      "test_loader.py": "face61cedb456a4933c2eedaea3abc8ef90314311562b8c473b8a4837a24895a",
+      "run_fixture.py": "6eb3059630847d0f6f6e5cacc45ce8b89471f8c01af87a4765ed82ba122a6d88"
+    },
+    "pre_api_source_sha256": {
+      "fixture.py": "4f89a1a9c766d488201231e059e10d19bbd5d6a6f9d06c68b78fcdd3c8c92457",
+      "mips_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+      "loader.py": "da12cca66f3446d7562d5825b7be7a07374f51a1090eec299561d341a08334f5",
+      "test_loader.py": "2671fe4ccfdfef55bda9efa03470b8029decd12a215f893f38fef108d82604f4"
+    },
+    "default_media_reproduction": [
+      {
+        "case": "success",
+        "sha256": "55916c6beaf9af5bed3109e8323eeddde143ce26142065be022a80ad55f0e072",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "missing_aux",
+        "sha256": "7665ae90065811b75d0a63fb8f4d9436b25199cca469d6bd3a158206c153bc78",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "short_aux",
+        "sha256": "d757cb6f46c968c6193a863ffa3a22adfdc9670e3672d8ebfc5a8e953c6dba51",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "corrupt_aux",
+        "sha256": "aef0e92e7721c36219ac4c959894ab737491d92ff23be2e9f3b3777fc8a4b2c0",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "missing_target",
+        "sha256": "1b23d6d29a4aa74aa4f00f44e4b2891c583e1e64b08c12408ed00e6af25f1603",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "bad_header",
+        "sha256": "80503099d7645471b37b6d73dccefe4d5b77984c7d49607d9122656b67e9270f",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "bad_range",
+        "sha256": "1b3dcd5ced1b507e7ef29f837919f8bf62d30311ab59b733186ec8e2c4aabacd",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "short_header",
+        "sha256": "200cf54a77001c9fd20a78f7662ed9b9aa3a04d09df377adbae01e5118527f8e",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "short_target",
+        "sha256": "fa4c4e8fc04184a8ca2c49f0a58a1252872ab8bdb8e833d62af838a092b731cc",
+        "matches_validated_disc": true
+      },
+      {
+        "case": "corrupt_target",
+        "sha256": "b13a8abf99e556287b27720b3feed76a7503cab3237beb6490284acb04bc128b",
+        "matches_validated_disc": true
+      }
+    ],
+    "model_result_sha256": "77ef9d78d289d57e180c69b4782b50d7e2913736c4b9cdc885c2273a09c396e9",
+    "runtime_attempts": [
+      {
+        "attempt": "run-01-success",
+        "case": "success",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.605661851994228,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": false,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 2,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "70c4959f2fa938d2642fe621a64eebcd56e8d058d049b605b4e08fb30a252981",
+        "disc_sha256": "0796ab83249de31a7f10349d9025ae32b928a0444e899cafac3759ec29ec6558",
+        "observer_sha256": "0a21fecc8dae72a18726051a75c5d6eba40f07445bc8dd87f8bd8cc66079cbca",
+        "initialized": true,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Target final words verified; no individual CPU store counter in this run"
+      },
+      {
+        "attempt": "run-02-success",
+        "case": "success",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.405621482001152,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 2,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "55916c6beaf9af5bed3109e8323eeddde143ce26142065be022a80ad55f0e072",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": true,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Target final words verified; no individual CPU store counter in this run"
+      },
+      {
+        "attempt": "run-03-missing_aux",
+        "case": "missing_aux",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 12.76456498200423,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 1,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "7665ae90065811b75d0a63fb8f4d9436b25199cca469d6bd3a158206c153bc78",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Target final words verified; no individual CPU store counter in this run"
+      },
+      {
+        "attempt": "run-04-short_aux",
+        "case": "short_aux",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.567970935997437,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 1,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 2048,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "d757cb6f46c968c6193a863ffa3a22adfdc9670e3672d8ebfc5a8e953c6dba51",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Target final words verified; no individual CPU store counter in this run"
+      },
+      {
+        "attempt": "run-05-corrupt_aux",
+        "case": "corrupt_aux",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.461861848001718,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 1,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "aef0e92e7721c36219ac4c959894ab737491d92ff23be2e9f3b3777fc8a4b2c0",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Target final words verified; no individual CPU store counter in this run"
+      },
+      {
+        "attempt": "run-06-missing_target",
+        "case": "missing_target",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 10.847634309000568,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 0,
+        "closes": 0,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "1b23d6d29a4aa74aa4f00f44e4b2891c583e1e64b08c12408ed00e6af25f1603",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-07-bad_header",
+        "case": "bad_header",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 11.72849367299932,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "80503099d7645471b37b6d73dccefe4d5b77984c7d49607d9122656b67e9270f",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-08-bad_range",
+        "case": "bad_range",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 11.65686671200092,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "1b3dcd5ced1b507e7ef29f837919f8bf62d30311ab59b733186ec8e2c4aabacd",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-09-short_header",
+        "case": "short_header",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 11.65959923301125,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 1024,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "200cf54a77001c9fd20a78f7662ed9b9aa3a04d09df377adbae01e5118527f8e",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-10-short_target",
+        "case": "short_target",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 12.413624285996775,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 2048,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "fa4c4e8fc04184a8ca2c49f0a58a1252872ab8bdb8e833d62af838a092b731cc",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-11-corrupt_target",
+        "case": "corrupt_target",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 12.465631330996985,
+        "disc_unchanged": true,
+        "target_entered": false,
+        "target_completed": false,
+        "opens": 1,
+        "closes": 1,
+        "flushes": 0,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": null,
+        "sr_preserved": null,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": null,
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "b13a8abf99e556287b27720b3feed76a7503cab3237beb6490284acb04bc128b",
+        "observer_sha256": "f2f517b1263dadf1f75e4d2095ef0f8925ad54a936abfc395dfb7abb01f747bf",
+        "initialized": false,
+        "diagnostic_stop": true,
+        "observed_patch_cpu_store_count": null,
+        "publication_evidence": "Diagnostic stop, init false, flush zero, no target entry; publication unreachable by generated control flow, no individual CPU store counter"
+      },
+      {
+        "attempt": "run-12-success-deep",
+        "case": "success",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.710092204986722,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 2,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": {
+          "post_handoff_wrapper_instructions": 0,
+          "instruction_observations": 7227409,
+          "min_main_sp": 2149580128,
+          "non_main_sp_observations": 29866,
+          "patch_stores": 11,
+          "aux_cpu_stores": 19,
+          "aux_dma_writes": 2,
+          "aux_instructions": 95
+        },
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "55916c6beaf9af5bed3109e8323eeddde143ce26142065be022a80ad55f0e072",
+        "observer_sha256": "625d011d7e3816ae2052889efdfaf46e96ff48604a41b4d746cb400f38dea8b6",
+        "initialized": true,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": 11,
+        "publication_evidence": "CPU stores individually counted by deep observer"
+      },
+      {
+        "attempt": "run-13-corrupt_aux-deep",
+        "case": "corrupt_aux",
+        "passed": true,
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 13.707393720003893,
+        "disc_unchanged": true,
+        "target_entered": true,
+        "target_completed": true,
+        "opens": 2,
+        "closes": 2,
+        "flushes": 1,
+        "initial_sr": 1073741824,
+        "initial_sp": 2149580544,
+        "registers_preserved": true,
+        "sr_preserved": true,
+        "reads": [
+          {
+            "requested": 2048,
+            "returned": 2048,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          },
+          {
+            "requested": 4096,
+            "returned": 4096,
+            "dma3_idle": true
+          }
+        ],
+        "metrics": {
+          "min_main_sp": 2149580128,
+          "non_main_sp_observations": 29866,
+          "non_main_sp_counts": {
+            "00000000": 333,
+            "00008464": 10012,
+            "0000844c": 6820,
+            "00008444": 4895,
+            "00008424": 5507,
+            "0000842c": 2299
+          },
+          "aux_dma_spans": [
+            {
+              "address": 2056196,
+              "bytes": 2048
+            },
+            {
+              "address": 2058244,
+              "bytes": 2048
+            }
+          ],
+          "patch_stores": 0,
+          "aux_cpu_stores": 0,
+          "aux_dma_writes": 2,
+          "aux_instructions": 0,
+          "post_handoff_wrapper_instructions": 0,
+          "instruction_observations": 7226715
+        },
+        "wrapper_sha256": "d9af7029596f584696d17250ab7f3cd965780272cc76c0271fa4028071f0ef23",
+        "disc_sha256": "aef0e92e7721c36219ac4c959894ab737491d92ff23be2e9f3b3777fc8a4b2c0",
+        "observer_sha256": "4dde2264df81eb2ff1117259c3de2a5be4c941899d6e12355e3f793f83bf0fc4",
+        "initialized": false,
+        "diagnostic_stop": false,
+        "observed_patch_cpu_store_count": 0,
+        "publication_evidence": "CPU stores individually counted by deep observer"
+      }
+    ],
+    "failure_or_timeout_attempts": 0,
+    "limits": [
+      "No game media integration or game runtime",
+      "No all-scene heap/stack/resident ownership proof",
+      "CRC32 is transport detection, not authenticity",
+      "Runtime EOF/trailing bytes not checked",
+      "Nonreturning BIOS exceptions not recovered"
+    ],
+    "crc_instruction_model": [
+      {
+        "bytes": 1,
+        "instructions": 79,
+        "expected_instructions": 79,
+        "crc_matches_zlib": true
+      },
+      {
+        "bytes": 3,
+        "instructions": 223,
+        "expected_instructions": 223,
+        "crc_matches_zlib": true
+      },
+      {
+        "bytes": 2048,
+        "instructions": 147463,
+        "expected_instructions": 147463,
+        "crc_matches_zlib": true
+      },
+      {
+        "bytes": 4096,
+        "instructions": 294919,
+        "expected_instructions": 294919,
+        "crc_matches_zlib": true
+      }
+    ],
+    "model_test_groups": 8,
+    "model_execution_scenarios": 24,
+    "model_normal_optimized_identical": true
   }
 }

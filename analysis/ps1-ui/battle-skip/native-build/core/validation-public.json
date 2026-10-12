@@ -1,0 +1,190 @@
+{
+  "schema": "srw3-square-core-relocation-validation-v1",
+  "passed": true,
+  "placements": [
+    {
+      "name": "symbolic",
+      "code_base": 2164260864,
+      "state_base": 2164326400,
+      "code_bytes": 3908,
+      "test_methods": 12,
+      "passed": true,
+      "helper_sha256": "6215e90d4a5fd3225fe56047fa579e52a32ccc07fb98e2e86c0fe36662bee2c0",
+      "relocation_changes": {
+        "jumps": 0,
+        "state_immediates": 0
+      },
+      "control_targets": {
+        "branches": 114,
+        "direct_jumps": 52,
+        "state_materialization_instruction_indices": [
+          10,
+          11,
+          50,
+          51,
+          186,
+          187,
+          292,
+          293,
+          417,
+          418,
+          471,
+          472,
+          602,
+          603,
+          638,
+          639,
+          968,
+          969
+        ]
+      }
+    },
+    {
+      "name": "candidate",
+      "code_base": 2149539844,
+      "state_base": 2149543876,
+      "code_bytes": 3908,
+      "test_methods": 12,
+      "passed": true,
+      "helper_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+      "relocation_changes": {
+        "jumps": 39,
+        "state_immediates": 18
+      },
+      "control_targets": {
+        "branches": 114,
+        "direct_jumps": 52,
+        "state_materialization_instruction_indices": [
+          10,
+          11,
+          50,
+          51,
+          186,
+          187,
+          292,
+          293,
+          417,
+          418,
+          471,
+          472,
+          602,
+          603,
+          638,
+          639,
+          968,
+          969
+        ]
+      }
+    },
+    {
+      "name": "signed_low16_stress",
+      "code_base": 2149480452,
+      "state_base": 2149484484,
+      "code_bytes": 3908,
+      "test_methods": 12,
+      "passed": true,
+      "helper_sha256": "5c9acd63e881007ea852a580498637e2755241c27aed01fd22f1aa33b6c174df",
+      "relocation_changes": {
+        "jumps": 39,
+        "state_immediates": 18
+      },
+      "control_targets": {
+        "branches": 114,
+        "direct_jumps": 52,
+        "state_materialization_instruction_indices": [
+          10,
+          11,
+          50,
+          51,
+          186,
+          187,
+          292,
+          293,
+          417,
+          418,
+          471,
+          472,
+          602,
+          603,
+          638,
+          639,
+          968,
+          969
+        ]
+      }
+    },
+    {
+      "name": "lui_carry_stress",
+      "code_base": 2149513220,
+      "state_base": 2149517252,
+      "code_bytes": 3908,
+      "test_methods": 12,
+      "passed": true,
+      "helper_sha256": "8a3fa555aa6aeda2f22ad8dec252f0ebcf6008fb6ac52c474c41a3c091435d42",
+      "relocation_changes": {
+        "jumps": 39,
+        "state_immediates": 18
+      },
+      "control_targets": {
+        "branches": 114,
+        "direct_jumps": 52,
+        "state_materialization_instruction_indices": [
+          10,
+          11,
+          50,
+          51,
+          186,
+          187,
+          292,
+          293,
+          417,
+          418,
+          471,
+          472,
+          602,
+          603,
+          638,
+          639,
+          968,
+          969
+        ]
+      }
+    }
+  ],
+  "relocation_handoff_test_methods": 7,
+  "test_methods_total": 55,
+  "test_methods_passed": 54,
+  "test_methods_skipped": 1,
+  "skips": [
+    {
+      "test": "test_existing_integrated_boot_hook_gates_readonly (__main__.RelocationTests.test_existing_integrated_boot_hook_gates_readonly)",
+      "reason": "Private BOOT input not supplied; enable only with --private-base"
+    }
+  ],
+  "private_boot_input_supplied": false,
+  "private_boot_readonly_test": "skipped",
+  "candidate_payload_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+  "candidate_code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+  "candidate_initialized_state_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03",
+  "source_sha256": {
+    "relocatable_square.py": "de1e87b14e3523fe218a220ca9bdf329c42b61a62fc80ddc5d782fc91037ec6a",
+    "build_core.py": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49",
+    "core_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+    "test_core_behavior.py": "a8e169eadd6422772fe4c6089850ae5b98e2964aefd2dd682b4ef019f43c6612",
+    "verify_relocation.py": "3b129636d6f5d2538d89e92704be6482567e431717f60fe9a67b6ec63fba6243",
+    "provenance.json": "9861e5a76daad8baad4ecb21684646e86ca4d5212eac711679040cf6a7a3db70",
+    "public-provenance.json": "8ce87da3aca58db2c259898b2fe37135f6cef54eed52fa81f11c6508706da0d4"
+  },
+  "repo_budget_manifest_sha256": "b843884cdc8d79d6b69303123dbf4ce51f12af79a8b633a680415e8fcc3e31b1",
+  "published_budget_artifacts_unchanged": true,
+  "candidate_payload_code_and_all_five_hooks_match_original_core": true,
+  "new_game_runs": 0,
+  "original_game_instruction_execution": false,
+  "media_outputs": 0,
+  "placement_safety_validated": false,
+  "notes": [
+    "Generated instructions run only in the self-authored subset model.",
+    "Original consumer behavior and ABI are synthetic contract stubs.",
+    "RAM/heap/stack ownership and the temporary EXE wrapper remain separate runtime gates."
+  ]
+}

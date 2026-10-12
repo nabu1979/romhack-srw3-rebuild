@@ -1,0 +1,1396 @@
+{
+  "schema": "srw3-square-relocatable-core-handoff-v1",
+  "variant": "partitioned_scheduled",
+  "code_bytes": 3908,
+  "state_bytes": 64,
+  "owner": {
+    "begin": 2149539844,
+    "end_exclusive": 2149543940,
+    "bytes": 4096,
+    "placement_safety_validated": false,
+    "allocator_reservation_performed": false
+  },
+  "code": {
+    "begin": 2149539844,
+    "end_exclusive": 2149543752,
+    "sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+    "immutable_after_loader_copy": true
+  },
+  "state": {
+    "begin": 2149543876,
+    "end_exclusive": 2149543940,
+    "loaded_fill": 0,
+    "initial_zero_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+    "after_init_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03",
+    "fields": [
+      {
+        "offset": 0,
+        "bytes": 4,
+        "name": "magic",
+        "meaning": "SQK1; publication/initialization marker"
+      },
+      {
+        "offset": 4,
+        "bytes": 4,
+        "name": "phase",
+        "meaning": "0 idle,1 prompt,2 decision,3 semantic,4 join,5 await,6 armed,7 active,8 diagnostic fault"
+      },
+      {
+        "offset": 8,
+        "bytes": 4,
+        "name": "armed",
+        "meaning": "Released square was seen in this eligible occurrence"
+      },
+      {
+        "offset": 12,
+        "bytes": 4,
+        "name": "generation",
+        "meaning": "Incremented on original VM root initialization"
+      },
+      {
+        "offset": 16,
+        "bytes": 4,
+        "name": "owner_generation",
+        "meaning": "Generation captured with the six-word prefix"
+      },
+      {
+        "offset": 20,
+        "bytes": 4,
+        "name": "decision_sequence",
+        "meaning": "Increased once for accepted fresh square"
+      },
+      {
+        "offset": 24,
+        "bytes": 24,
+        "name": "owner_prefix",
+        "meaning": "Six original VM return-stack words"
+      },
+      {
+        "offset": 48,
+        "bytes": 4,
+        "name": "request_sequence",
+        "meaning": "Accepted decision token; zeroed at consumption/clear"
+      },
+      {
+        "offset": 52,
+        "bytes": 4,
+        "name": "fault_code",
+        "meaning": "1 at diagnostic post-consumption failure"
+      },
+      {
+        "offset": 56,
+        "bytes": 4,
+        "name": "reserved",
+        "meaning": "Zero; no assigned runtime purpose"
+      },
+      {
+        "offset": 60,
+        "bytes": 4,
+        "name": "canary",
+        "meaning": "Observer-owned integrity check, not a runtime admission gate"
+      }
+    ]
+  },
+  "padding": [
+    {
+      "begin": 2149543752,
+      "end_exclusive": 2149543876,
+      "bytes": 124,
+      "fill": 0
+    }
+  ],
+  "padding_total_bytes": 124,
+  "payload_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+  "immediately_after_init_owner_sha256": "90a48f0b39e8a2d9159ad1e043337bbee7a11264139e698febd2e5b049a14520",
+  "after_init_whole_owner_hash_is_not_a_runtime_constant": true,
+  "entries": {
+    "init_entry": 2149539844,
+    "input_entry": 2149540000,
+    "dispatch_entry": 2149540548,
+    "return_entry": 2149540972,
+    "reset_entry": 2149541472,
+    "adapter_entry": 2149541620,
+    "fault_stop": 2149543740
+  },
+  "all_labels": {
+    "init_entry": 2149539844,
+    "init_loop": 2149539900,
+    "input_entry": 2149540000,
+    "input_new": 2149540124,
+    "capture_prefix": 2149540168,
+    "input_released": 2149540200,
+    "input_admission": 2149540252,
+    "input_clear": 2149540492,
+    "input_end": 2149540500,
+    "dispatch_entry": 2149540548,
+    "dispatch_request": 2149540704,
+    "dispatch_transition": 2149540784,
+    "dispatch_animation": 2149540844,
+    "dispatch_clear": 2149540912,
+    "dispatch_end": 2149540920,
+    "return_entry": 2149540972,
+    "return_semantic": 2149541232,
+    "return_clear": 2149541400,
+    "return_end": 2149541408,
+    "return_zero": 2149541464,
+    "reset_entry": 2149541472,
+    "reset_end": 2149541560,
+    "adapter_entry": 2149541620,
+    "side_start": 2149542008,
+    "side_first_operand": 2149542032,
+    "side_operand_ready": 2149542040,
+    "queue_check": 2149542092,
+    "queue_done": 2149542184,
+    "side_second_done": 2149542224,
+    "adapter_reject": 2149542396,
+    "adapter_original": 2149542412,
+    "state_valid": 2149542544,
+    "clear": 2149542592,
+    "eligible": 2149542624,
+    "identity": 2149542832,
+    "identity_loop": 2149542848,
+    "prefix": 2149542892,
+    "prefix_loop": 2149542968,
+    "preflight": 2149543016,
+    "bool_true": 2149543692,
+    "bool_false": 2149543704,
+    "fault": 2149543716,
+    "fault_stop": 2149543740
+  },
+  "hooks": [
+    {
+      "site": 2147919780,
+      "entry": "input_entry",
+      "words": [
+        134731816,
+        40009765
+      ],
+      "resume": [
+        2147919788
+      ],
+      "expected_original_words": [
+        2753609836,
+        40009765
+      ],
+      "entry_address": 2149540000
+    },
+    {
+      "site": 2147916500,
+      "entry": "dispatch_entry",
+      "words": [
+        134731953,
+        0
+      ],
+      "resume": [
+        2147916508
+      ],
+      "expected_original_words": [
+        2407662220,
+        0
+      ],
+      "entry_address": 2149540548
+    },
+    {
+      "site": 2147916532,
+      "entry": "return_entry",
+      "words": [
+        134732059,
+        4200481
+      ],
+      "resume": [
+        2147916544,
+        2147917128
+      ],
+      "expected_original_words": [
+        4200481,
+        274727059
+      ],
+      "entry_address": 2149540972
+    },
+    {
+      "site": 2148357728,
+      "entry": "adapter_entry",
+      "words": [
+        134732221,
+        0
+      ],
+      "resume": [
+        2148357736,
+        2148353800
+      ],
+      "expected_original_words": [
+        1007058966,
+        885393068
+      ],
+      "entry_address": 2149541620
+    },
+    {
+      "site": 2147915856,
+      "entry": "reset_entry",
+      "words": [
+        134732184,
+        0
+      ],
+      "resume": [
+        2147915864
+      ],
+      "expected_original_words": [
+        1006796801,
+        2353137172
+      ],
+      "entry_address": 2149541472
+    }
+  ],
+  "expected_base_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "must_preserve_existing_hook_sites": [
+    2147917104
+  ],
+  "stack": {
+    "small_frame_bytes": 64,
+    "adapter_frame_bytes": 128,
+    "outgoing_argument_bytes_in_each_frame": 16,
+    "nested_original_callee_bytes": null,
+    "entry_stack_alignment": 8,
+    "own_frame_must_not_overlap_owner": true,
+    "original_nested_callee_stack_must_be_checked_separately": true
+  },
+  "native_store_policy": [
+    {
+      "pc": 2149539848,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539852,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539856,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539860,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539864,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539868,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539872,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539876,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539880,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149539900,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149539928,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149539936,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149539948,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540004,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540008,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540012,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540016,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540020,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540024,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540028,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540032,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540036,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540040,
+      "width": 2,
+      "owner": "original synthetic input consume",
+      "address_kind": "exact",
+      "address": 2148778092,
+      "requires": "Original input hook establishes at=80140000; exactly the replayed clear"
+    },
+    {
+      "pc": 2149540136,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540148,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540176,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540248,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540460,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540464,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540472,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540476,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540552,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540556,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540560,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540564,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540568,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540572,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540576,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540580,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540584,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540832,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540900,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149540976,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540980,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540984,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540988,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540992,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149540996,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541000,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541004,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541008,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541220,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149541388,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149541476,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541480,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541484,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541488,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541492,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541496,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541500,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541504,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541508,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541556,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149541624,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 16,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541628,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 20,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541632,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 24,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541636,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 28,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541640,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 32,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541644,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 36,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541648,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 40,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541652,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 44,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541656,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 48,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541660,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 52,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541664,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 56,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541668,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 60,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541672,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 64,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541676,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 68,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541680,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 72,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541684,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 76,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541688,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 80,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541692,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 84,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541696,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 88,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541700,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 92,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541704,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 96,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541708,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 100,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541716,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 104,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541724,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 108,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541980,
+      "width": 4,
+      "owner": "current helper stack frame",
+      "address_kind": "current_sp_plus_offset",
+      "offset": 112,
+      "must_not_overlap": [
+        2149539844,
+        2149543940
+      ],
+      "requires": "Actual entry SP and matching64/128B frame; no fixed stack address"
+    },
+    {
+      "pc": 2149541984,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149541988,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149541996,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542048,
+      "width": 4,
+      "owner": "original VM argument pointer handoff",
+      "address_kind": "exact",
+      "address": 2148777848,
+      "requires": "Adapter only; original value restored before original subdispatcher return"
+    },
+    {
+      "pc": 2149542248,
+      "width": 4,
+      "owner": "original VM argument pointer handoff",
+      "address_kind": "exact",
+      "address": 2148777848,
+      "requires": "Adapter only; original value restored before original subdispatcher return"
+    },
+    {
+      "pc": 2149542592,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542596,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542600,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542604,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542608,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149542612,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149543728,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    },
+    {
+      "pc": 2149543736,
+      "width": 4,
+      "owner": "dedicated core state",
+      "address_kind": "bounded",
+      "begin": 2149543876,
+      "end_exclusive": 2149543940
+    }
+  ],
+  "external_callees": {
+    "limits": 2148364300,
+    "phase": 2148364652,
+    "attacker_en": 2147894932,
+    "defender_en": 2147894540,
+    "hp": 2147894648,
+    "drain": 2148338584,
+    "side_end": 2148367200
+  },
+  "allowed_core_store_categories": [
+    "dedicated64B state",
+    "current helper ABI stack frame",
+    "original synthetic clear8013C06C,2B",
+    "temporary original VM argument8013BF78,4B"
+  ],
+  "forbidden_direct_core_stores": [
+    "code",
+    "padding",
+    "raw HP",
+    "damage+2",
+    "RNG/seed/clock",
+    "controller banks/remap",
+    "original VM return stack",
+    "callback table"
+  ],
+  "original_callee_stores_are_separate_owners": true,
+  "loader_prerequisites": [
+    "Establish the whole4096B owner against heap allocation, stack high-water, fixed CPU/DMA writers and reset lifetime; not yet proven.",
+    "Load/copy all4096B exactly and verify payload SHA256 before initialization; zero state and padding are part of the loaded contract.",
+    "Verify the original words at all five hook sites and preserve the existing cache hook80069D30.",
+    "Flush the instruction cache after all code/hook writes and before executing the affected instructions.",
+    "Call init_entry with a valid incoming stack and return address; it needs64B of helper stack and preserves incoming GPR/HI/LO.",
+    "No five-hook execution before init_entry returns and the immediate initialized-state/padding/code hashes are verified.",
+    "Later BSS/heap initialization or wrapper teardown must neither overwrite the owner nor leave it allocatable.",
+    "Observe only the supported normal pair first; stop on fault_stop before executing its diagnostic BREAK."
+  ],
+  "source_sha256": {
+    "relocatable_square.py": "de1e87b14e3523fe218a220ca9bdf329c42b61a62fc80ddc5d782fc91037ec6a",
+    "build_core.py": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49"
+  },
+  "frozen_budget_source_sha256": {
+    "native_square.py": "8151a54e20a0bccd4f99b11ac72644684fd4a32c5bc6ac3715849076190cb364",
+    "budget_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+    "test_native_square.py": "10c801ec0ee9f2a0ed33912c3ecda565cdc109046fb23a8092cf0e1614cbe9dc"
+  },
+  "model_execution_only": true,
+  "native_game_execution": false,
+  "media_written": false,
+  "loader_or_wrapper_implemented": false
+}

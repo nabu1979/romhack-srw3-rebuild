@@ -1,0 +1,144 @@
+{
+  "schema": "srw3-square-core-public-provenance-v1",
+  "original_core": {
+    "source_directory": "battle-skip/native-build/core",
+    "sha256sums_sha256": "182f53f70c6b7e6addd920c7a768b63846dee28c47f13ba41feb755d0d744c88",
+    "artifact_sha256": {
+      "README_ja.md": "90a5fe6d43b0016249cad1c9a95fe3696b23a3d661a093d4499db330ef2a61b9",
+      "build_core.py": "98affb5f038916b062bad60655ae593e11ed3bd84eff4c691392d750b320dd49",
+      "candidate-core.asm": "e2f06b391476f0705016fae4c050e2ed72f307ce8714fba9e12293bbf43a0ed3",
+      "candidate-core.bin": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+      "candidate-manifest.json": "28a2e581e89326951f1f9981fdba093be9955b369b94bd16d49307072c9d4cd6",
+      "core_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+      "provenance.json": "9861e5a76daad8baad4ecb21684646e86ca4d5212eac711679040cf6a7a3db70",
+      "relocatable_square.py": "10a0c9881c53373370fe610ccda97ecdc1c373dbf7cf983a83f665dc1940273d",
+      "test_core_behavior.py": "a8e169eadd6422772fe4c6089850ae5b98e2964aefd2dd682b4ef019f43c6612",
+      "tests-normal.txt": "c4769b395c34adcc0ddb7c071cf695ff4998d0c3f8d0df2063f074915b55babb",
+      "tests-optimized.txt": "6f50d97a25bf391ab0ac19b854b566748f24d50be55f053a1c100cb2548dca4f",
+      "validation-optimized.json": "fde3c7cf8bee10675b1ffb5b1c49080c38ef731bf19a5ceafb285896a7a3462c",
+      "validation.json": "fde3c7cf8bee10675b1ffb5b1c49080c38ef731bf19a5ceafb285896a7a3462c",
+      "verify_relocation.py": "bcf0064ab3f532d10feee40f7a749b33606aa6398ef9e19adf5fa3546c69123b"
+    }
+  },
+  "original_core_provenance_copied_unchanged": true,
+  "original_core_provenance_sha256": "9861e5a76daad8baad4ecb21684646e86ca4d5212eac711679040cf6a7a3db70",
+  "repo_budget": {
+    "path": "analysis/ps1-ui/battle-skip/native-plan/budget",
+    "sha256sums_sha256": "b843884cdc8d79d6b69303123dbf4ce51f12af79a8b633a680415e8fcc3e31b1",
+    "artifact_sha256": {
+      "REPORT_ja.md": "2d3052b0a660069bf7dd74a12c79ca884de769d8e8dcdbb46a45dce9b9bb6bcd",
+      "native_square.py": "24e2ed9f00c782c58dbd500c6427c122f1b8e3b6b446403393849b9d5330273a",
+      "budget_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+      "test_native_square.py": "10c801ec0ee9f2a0ed33912c3ecda565cdc109046fb23a8092cf0e1614cbe9dc",
+      "verify_budget.py": "df31f3f9d5f8c5aa5caf20f9219bebc389dce679bdb4d43f2057a3f8db94abc3",
+      "variants.json": "026fcd6bc453ce6a302d6defd25d2c59e4d93c78d115cc05da292ab139bacfee",
+      "budget.json": "4b3b9fee67642eb9f1b45be5b467a374b65b1eb715eec9b14dee42867fc35087"
+    }
+  },
+  "budget_publication_source_changes": {
+    "native_square.py": "Only assembler SOURCE path fallback: repo native_cache.py first, private public/native_cache.py second. Generated code unchanged.",
+    "budget_model.py": "Byte-identical to original frozen budget.",
+    "test_native_square.py": "Byte-identical to original frozen budget.",
+    "verify_budget.py": "Byte-identical to original frozen budget."
+  },
+  "core_publication_source_changes": {
+    "relocatable_square.py": "Only the same assembler SOURCE path fallback; generated code unchanged.",
+    "build_core.py": "Byte-identical to original frozen core.",
+    "core_model.py": "Byte-identical to original frozen core.",
+    "test_core_behavior.py": "Byte-identical to original frozen core.",
+    "verify_relocation.py": "Explicit private input gate, repo budget manifest pin, publication equivalence checks and reproducible pass/skip aggregation."
+  },
+  "expected_candidate_payload_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+  "expected_candidate_code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+  "expected_candidate_hooks": [
+    {
+      "site": 2147919780,
+      "entry": "input_entry",
+      "words": [
+        134731816,
+        40009765
+      ],
+      "resume": [
+        2147919788
+      ],
+      "expected_original_words": [
+        2753609836,
+        40009765
+      ],
+      "entry_address": 2149540000
+    },
+    {
+      "site": 2147916500,
+      "entry": "dispatch_entry",
+      "words": [
+        134731953,
+        0
+      ],
+      "resume": [
+        2147916508
+      ],
+      "expected_original_words": [
+        2407662220,
+        0
+      ],
+      "entry_address": 2149540548
+    },
+    {
+      "site": 2147916532,
+      "entry": "return_entry",
+      "words": [
+        134732059,
+        4200481
+      ],
+      "resume": [
+        2147916544,
+        2147917128
+      ],
+      "expected_original_words": [
+        4200481,
+        274727059
+      ],
+      "entry_address": 2149540972
+    },
+    {
+      "site": 2148357728,
+      "entry": "adapter_entry",
+      "words": [
+        134732221,
+        0
+      ],
+      "resume": [
+        2148357736,
+        2148353800
+      ],
+      "expected_original_words": [
+        1007058966,
+        885393068
+      ],
+      "entry_address": 2149541620
+    },
+    {
+      "site": 2147915856,
+      "entry": "reset_entry",
+      "words": [
+        134732184,
+        0
+      ],
+      "resume": [
+        2147915864
+      ],
+      "expected_original_words": [
+        1006796801,
+        2353137172
+      ],
+      "entry_address": 2149541472
+    }
+  ],
+  "assembler_sha256": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96",
+  "binary_or_assembly_exports": false,
+  "budget_publication_artifact_changes": {
+    "variants.json": "Only native_square.py source hash changed; all four helper hashes are identical.",
+    "REPORT_ja.md": "Public artifact-set/reproduction description and native-loading link updated.",
+    "omissions": "Duplicate optimized outputs, logs, CSV and assembly listings remain in private frozen budget only."
+  }
+}

@@ -181,8 +181,8 @@ producer解析器は顔差の集計のみ、外周良好1枚のみでもpassす�
 
 4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](../analysis/ps1-ui/battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](../analysis/ps1-ui/battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。
 
-### □skip native化: 容量と搬入の限定候補
+### □skip native化: coreと小loaderの有限検証
 
-[自作assemblyの容量検査](../analysis/ps1-ui/battle-skip/native-plan/budget/REPORT_ja.md)で、実行時guardを残した3,908 B code＋64 B stateを得た。反復診断を検証側へ移し、load delay/ABIを保った4変種×12 modelを確認した。既存928 B枠には収まらない。[所有権・搬入比較](../analysis/ps1-ui/battle-skip/native-loading/REPORT_ja.md)ではmalloc直後と単純heap尾利用を既知衝突で除外し、既存BOOTを保持する一時wrapper＋4 KiB aux、heap上端8 KiB縮小を限定fixture候補にした。
+[再配置可能core](../analysis/ps1-ui/battle-skip/native-build/core/README_ja.md)は3,908 B code＋64 B stateで、4 KiB owner候補に収めた。符号/桁上がり境界を含む55 model testsが通常/-Oで合格し、元入力なしでも54 pass＋BOOT確認1 skipを再現できる。[小loader](../analysis/ps1-ui/battle-skip/native-build/loader/public/REPORT_ja.md)は自作ディスク10条件、初回確認と深い観測を含む13自然起動で、完全読込・失敗fallback・entry/IRQ復元・成功時だけの11 words公開を確認した。原gameはこのfixtureに含まない。
 
-これは媒体への実装・自然boot・native戦闘の成功報告ではない。aux失敗時はheap/5hookを未変更で既存BOOTへ、BOOT自体の不完全読込は実行しない契約とする。実stack/IRQ、helper所有権、転送/FlushCache/entry復元の小fixture検査が残る。元入力と詳細traceはprivate保持、repoは自作source・hash・集約のみ。
+[容量・搬入の根拠](../analysis/ps1-ui/battle-skip/native-loading/REPORT_ja.md)に沿った別候補媒体で、既存BOOT/導入/枠/title/cacheを保持する準備段階。実gameのcold boot、常駐4096 Bのwriter/stack安全性、native □戦闘は未実証。起動時の全body CRC32コストはこの小fixtureの評価対象外で、速度改善を主張しない。repoは自作source・hash・集約だけで、原本・個別観測・snapshotを含まない。
