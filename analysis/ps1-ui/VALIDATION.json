@@ -1307,5 +1307,82 @@
       "sfc": 501,
       "ps1": 973
     }
+  },
+  "reserved_index_cache_limited_ab": {
+    "status": "bounded_host_script_ab_pass; native_unbuilt; unexplained_ram_remains",
+    "total_emulator_launches": 4,
+    "failed_controls_retained": 2,
+    "successful_controls": 1,
+    "successful_candidates": 1,
+    "parent_additional_emulator_launches": 0,
+    "reservation_bytes": 64,
+    "cached_original_pair_bytes": 24,
+    "async_hits": 3,
+    "sync_hit_dynamic_validation": false,
+    "black_focus_vsyncs": [
+      377,
+      329
+    ],
+    "black_focus_guest_cycles": [
+      212690496,
+      185603708
+    ],
+    "black_focus_cd_requests": [
+      14,
+      11
+    ],
+    "black_focus_sectors": [
+      93,
+      90
+    ],
+    "post_focus_sound_wait_vsyncs": [
+      162,
+      162
+    ],
+    "full_window_guest_cycle_reduction": 27091077,
+    "native_overhead_included": false,
+    "hardware_seconds_claimed": false,
+    "full_ram_equal": false,
+    "full_ram_differences_min_max": [
+      675,
+      1524
+    ],
+    "unclassified_ram_max": 1443,
+    "mid_event_pad_held_difference": true,
+    "post_setup_final_inputs_neutral": true,
+    "payload_decode_vm_bgm_unit_checks_equal": true,
+    "decode_output_bytes": 277353,
+    "decode_output_count": 12,
+    "checked_gameplay_bytes_each": 7656,
+    "checked_gameplay_boundaries": 4,
+    "original_inputs_cards_unchanged": true,
+    "source_revision": "freeze-03",
+    "tests": {
+      "author_contract_synthetic": 10,
+      "original_parser_synthetic": 18,
+      "host_only_runtime_mock": 51,
+      "lifetime_synthetic": 3,
+      "parent_normal_and_optimized_producer_json_equal": true,
+      "parent_normal_and_optimized_review_json_equal": true,
+      "signed_address_positive_and_negative_checks": 6
+    },
+    "evidence_sha256": {
+      "episode-title/index-cache-prototype/public/evidence.json": "b301a4a79f551e2e862666d8cb8a2c9c6a6932c3a8ed57a8cca5fb1eea31832d",
+      "episode-title/index-cache-review/public/completed-pair-review.json": "de5577996f9832b4030cec46845cd7f847561ffb0c595d8e0cd686cf4ec4e501"
+    },
+    "excluded": [
+      "original media",
+      "raw RAM/assets",
+      "private trace and per-call or per-frame rows",
+      "audio/video/screenshots",
+      "private paths and storage URLs"
+    ],
+    "address_correction": {
+      "old_draft_bss_start": "8014BE70",
+      "correct_bss_start": "8013BE70",
+      "cause": "ADDIU negative immediate sign extension",
+      "existing_main_occurrences": 0,
+      "heap_reservation_or_ab_results_affected": false
+    }
   }
 }

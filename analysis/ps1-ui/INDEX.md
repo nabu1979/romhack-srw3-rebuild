@@ -6,7 +6,9 @@
 
 ## 現在の入口
 
-[長loadの1回読取計測](episode-title/load-boundary-capture/REPORT_ja.md)と[独立監査](episode-title/load-boundary-review/REPORT_ja.md)で、黒に対応する377VSyncのVM区間は14read・93sector、decoder12回は観測guest cyclesの約3.1%と確認した。黒後の音待ち162VSync・120sectorは別集計。[技術候補比較](episode-title/load-options/CANDIDATE_COMPARISON_ja.md)と[非同期索引の照合](episode-title/load-options/ASYNC_INDEX_READS_ja.md)では、EFFECT189で取得する先頭索引sectorを179/180/181でも再取得すると判明。次の最小候補は索引保持だが、安全な保持先・寿命・失効条件を確認してから可逆A/Bへ進む。cache未実装・短縮量未確定で、実機秒への外挿はしない。原本/native/save不変、新RAM書込み0。
+[索引の寿命・既存owner調査](episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。これはhost-script依存の限定成立で、nativeの処理コスト・常設配置・実機での短縮秒数は未確認。原媒体・本人saveは不変。
+
+[長loadの1回読取計測](episode-title/load-boundary-capture/REPORT_ja.md)と[独立監査](episode-title/load-boundary-review/REPORT_ja.md)で、黒に対応する377VSyncのVM区間は14read・93sector、decoder12回は観測guest cyclesの約3.1%と確認した。黒後の音待ち162VSync・120sectorは別集計。[技術候補比較](episode-title/load-options/CANDIDATE_COMPARISON_ja.md)と[非同期索引の照合](episode-title/load-options/ASYNC_INDEX_READS_ja.md)では、EFFECT189で取得する先頭索引sectorを179/180/181でも再取得すると判明。この読取計測時点では索引保持を次候補とし、保持先・寿命・失効条件とA/Bは未検証だった。この時点の原本/native/saveは不変、新RAM書込み0。後続の明示予約A/Bは別段落に示す。実機秒への外挿はしない。
 
 [暗転計測](episode-title/fade-timing/MEASUREMENT_ja.md)で全画面減光4回・完全黒3区間を確認し、[長黒の読取分類](episode-title/black-wait-control/REPORT_ja.md)では同期読込・展開・描画準備を同定した。削れる固定待ちの根拠は得ていない。[短fade3箇所のRAM候補](episode-title/fade-control/REPORT_ja.md)を追加1起動で試し、palette準備と配置・eventを保って再暗転を除いた。[独立監査](episode-title/fade-control-review/REPORT_ja.md)と[実音動画監査](episode-title/fade-video-review/REPORT_ja.md)を通過し、約55秒の確認動画を非公開Driveへ保存・全byte readbackした。初回ロードの黒約6.4秒は残る。本人は短fade改善を受け入れ、次に読込み待ちの改善検討を指定した。候補は常設未完で、45更新の短縮は後続入力待ちに吸収され、動画全体は短くなっていない。
 

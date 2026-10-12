@@ -1,0 +1,78 @@
+{
+  "schema": "srw3-index-cache-prototype-validation-v1",
+  "status": "PASS bounded host-script experiment; native integration remains unimplemented",
+  "total_emulator_launches": 4,
+  "completed_ab_pairs": 1,
+  "preserved_aborted_controls": 2,
+  "run_ledger": [
+    {
+      "role": "control",
+      "revision": 1,
+      "exit_code": 3,
+      "timed_out": false,
+      "inputs_cards_frozen_sources_preserved": true
+    },
+    {
+      "role": "control",
+      "revision": 2,
+      "exit_code": 3,
+      "timed_out": false,
+      "inputs_cards_frozen_sources_preserved": true
+    },
+    {
+      "role": "control",
+      "revision": 3,
+      "exit_code": 0,
+      "timed_out": false,
+      "inputs_cards_frozen_sources_preserved": true
+    },
+    {
+      "role": "candidate",
+      "revision": 3,
+      "exit_code": 0,
+      "timed_out": false,
+      "inputs_cards_frozen_sources_preserved": true
+    }
+  ],
+  "source_instruction_gates": 41,
+  "unit_tests_normal": 10,
+  "unit_tests_optimized": 10,
+  "aggregate_normal_and_optimized_equal": true,
+  "python_sources_compile": true,
+  "frozen_lua_sources_parse": true,
+  "independent_runtime_mock_scenarios": 51,
+  "reviewed_helper_sha256": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69",
+  "protected_input_final_rehashes": {
+    "app": true,
+    "bios": true,
+    "cue": true,
+    "disc": true,
+    "exe": true,
+    "original_disc": true,
+    "original_exe": true,
+    "card1": true,
+    "card2": true,
+    "opening_observer": true,
+    "base_observer": true,
+    "entry_observer": true,
+    "addon": true,
+    "preparer": true,
+    "runner": true,
+    "contract": true
+  },
+  "frozen_source_sha256": {
+    "observe_native.lua": "9113d15776c400e4f9f27b4f7380630cb3f7ed7b020cb4cd6605f8520f067f0c",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_cache.lua": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69"
+  },
+  "executed_public_source_sha256": {
+    "prepare_experiment.py": "3d588b9babfa68619e2d1a44dc8bfbb3a04741fd58fe4d4781aa6a3fde84c94b",
+    "run_experiment.py": "314bbb4af70a5524c63a0aa34fb3ae2c5b3e47afc4328875a36142e674cc6de1",
+    "cache_contract.py": "35ecf7d6db34af16779dbd1d0b3dd87f50d493f3d6ce35074b1e531c1b9d9812",
+    "observe_cache.lua": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69"
+  },
+  "evidence_sha256": "b301a4a79f551e2e862666d8cb8a2c9c6a6932c3a8ed57a8cca5fb1eea31832d",
+  "reporting_policy": "Self-authored code, aggregate counts and hashes only; original binaries, raw traces, per-frame/per-call records and captures remain private.",
+  "reproduction": "Requires original owned inputs, existing workbench layout and private prior baseline fixtures; not standalone from a public clone.",
+  "additional_emulator_launches_during_analysis": 0
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "srw3-index-cache-transaction-source-review-v1",
+  "helper_sha256": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69",
+  "bridge_sha256": "9113d15776c400e4f9f27b4f7380630cb3f7ed7b020cb4cd6605f8520f067f0c",
+  "host_only_mock_scenarios_passed": 51,
+  "reviewer_game_launches": 0,
+  "scope": "Known display initializer, complete fixed-table transactions before cache lifetime",
+  "new_epoch_requires": [
+    "No cache fill and valid mask zero",
+    "Before load window and not ended",
+    "No armed or pending DMA0; DMA0/1 busy bits clear",
+    "Previous epoch has exactly two uploads and two completions",
+    "All prior total uploads completed",
+    "Both original caller return addresses match"
+  ],
+  "per_epoch_contract": "Exact command4 then command6, one 128-byte pinned table each; all prior source/range guards retained",
+  "caller_stack_contract_source_verified": true,
+  "original_caller_spans_sha256": [
+    "575a0f703f4bb3f959edc73777bcef07031f905c301f8b564f23317cdb050889",
+    "df2244e94564c5558ef5d3e4f13080638eb10fd630790cb6214a5ae6323459a2",
+    "e4da41d0fe95add1447a3b7ab4735210950d1f0f77b04dafc5e85768ef5f11fe"
+  ],
+  "dynamic_ab_validation": "Separate terminal evidence required; mocks are not a game-run pass."
+}

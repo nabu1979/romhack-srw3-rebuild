@@ -1,0 +1,194 @@
+{
+  "schema": "srw3-index-cache-independent-completed-pair-review-v1",
+  "verdict": "PASS_BOUNDED_HOST_PROTOTYPE; NATIVE_PERMANENT_INTEGRATION_NOT_IMPLEMENTED",
+  "reviewer_emulator_launches": 0,
+  "total_author_emulator_launches": 4,
+  "retained_prior_attempts": [
+    {
+      "revision": 1,
+      "control_launches": 1,
+      "candidate_launches": 0,
+      "status": "blocked_before_scene"
+    },
+    {
+      "revision": 2,
+      "control_launches": 1,
+      "candidate_launches": 0,
+      "status": "blocked_before_scene"
+    }
+  ],
+  "frozen_helper_sha256": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69",
+  "evidence_sha256": {
+    "control_events": "ecfe95bb4b92c04556d60f4efda87387df6f4313c834284278eccf4403de0d09",
+    "candidate_events": "a79bc6eb83e1382c1ceecfb41c342ff972c10d14fc64e565c6c625d043543faa"
+  },
+  "control": {
+    "load_guest_cycles": 304124422,
+    "load_vsyncs": 539,
+    "read_focused_guest_cycles": 212690496,
+    "read_focused_vsyncs": 377,
+    "read_focused_requests": 14,
+    "read_focused_sectors": 93,
+    "post_focus_vsyncs": 162,
+    "final_frame": 12284,
+    "loop_frame": 12283,
+    "pad_pressed_after_setup": 0,
+    "pad_held_after_setup": 0
+  },
+  "candidate": {
+    "load_guest_cycles": 277033345,
+    "load_vsyncs": 491,
+    "read_focused_guest_cycles": 185603708,
+    "read_focused_vsyncs": 329,
+    "read_focused_requests": 11,
+    "read_focused_sectors": 90,
+    "post_focus_vsyncs": 162,
+    "final_frame": 12204,
+    "loop_frame": 12203,
+    "pad_pressed_after_setup": 0,
+    "pad_held_after_setup": 0
+  },
+  "load_interval_reduction": {
+    "guest_cycles": 27091077,
+    "vsyncs": 48,
+    "read_focused_guest_cycles": 27086788,
+    "read_focused_vsyncs": 48
+  },
+  "downstream_final_frame_reduction": 80,
+  "same_frame_input_events_through_common_interval": true,
+  "common_input_interval_end_frame": 12204,
+  "reads_control": 16,
+  "reads_candidate": 13,
+  "header_requests_removed": 3,
+  "sectors_removed": 3,
+  "remaining_cd_requests_equal": true,
+  "decoded_outputs_equal": 12,
+  "decoded_output_bytes_compared": 277353,
+  "async_hits": 3,
+  "sync_hits_observed": 0,
+  "one_load_pointer_leases_verified": 3,
+  "covered_foreign_arena_writes": 0,
+  "native_numeric_job_copies_match_source": true,
+  "semantic_event_order_equal": true,
+  "unit_placements_equal": 25,
+  "bgm_calls_and_checkpoint_state_equal": true,
+  "gameplay_ram_equal_at_four_checkpoints": true,
+  "ram_differences_all_retained": [
+    {
+      "checkpoint": "background-entry",
+      "different_bytes": 675,
+      "membership_counts": {
+        "loaded_image": 18,
+        "nominal_stack_region": 10,
+        "other_unclassified": 647
+      }
+    },
+    {
+      "checkpoint": "before-title",
+      "different_bytes": 724,
+      "membership_counts": {
+        "loaded_image": 16,
+        "nominal_stack_region": 7,
+        "other_unclassified": 701
+      }
+    },
+    {
+      "checkpoint": "title-return",
+      "different_bytes": 760,
+      "membership_counts": {
+        "loaded_image": 18,
+        "nominal_stack_region": 8,
+        "other_unclassified": 734
+      }
+    },
+    {
+      "checkpoint": "event-call",
+      "different_bytes": 1042,
+      "membership_counts": {
+        "loaded_image": 19,
+        "nominal_stack_region": 12,
+        "other_unclassified": 1010,
+        "pad_held_field": 1
+      }
+    },
+    {
+      "checkpoint": "event-return",
+      "different_bytes": 1484,
+      "membership_counts": {
+        "loaded_image": 75,
+        "nominal_stack_region": 11,
+        "other_unclassified": 1398
+      }
+    },
+    {
+      "checkpoint": "loop-setup",
+      "different_bytes": 1524,
+      "membership_counts": {
+        "loaded_image": 41,
+        "nominal_stack_region": 59,
+        "other_unclassified": 1424
+      }
+    },
+    {
+      "checkpoint": "final",
+      "different_bytes": 1478,
+      "membership_counts": {
+        "loaded_image": 41,
+        "nominal_stack_region": 17,
+        "other_unclassified": 1420
+      }
+    }
+  ],
+  "checkpoint_state_field_differences": [
+    {
+      "checkpoint": "background-entry",
+      "different_field_names": []
+    },
+    {
+      "checkpoint": "before-title",
+      "different_field_names": []
+    },
+    {
+      "checkpoint": "title-return",
+      "different_field_names": []
+    },
+    {
+      "checkpoint": "event-call",
+      "different_field_names": [
+        "pad_held"
+      ]
+    },
+    {
+      "checkpoint": "event-return",
+      "different_field_names": []
+    },
+    {
+      "checkpoint": "loop-setup",
+      "different_field_names": []
+    },
+    {
+      "checkpoint": "final",
+      "different_field_names": []
+    }
+  ],
+  "event_call_held_input_difference_explained_by_fixed_input_phase": true,
+  "other_ram_differences_causally_resolved": false,
+  "private_audio_captures": [
+    {
+      "sample_frames": 10433178,
+      "sha256": "df14ad19c84d1918804208628b387d556bcd9367a888f5d289c39ca51d93b9d9"
+    },
+    {
+      "sample_frames": 10998981,
+      "sha256": "f86135e9a7e2e3f2affc205a52e621cc9215a7699e71bb3156afd5d870a30918"
+    }
+  ],
+  "audio_sample_exact_or_subjective_equivalence_claimed": false,
+  "limits": [
+    "One completed A/B pair after two preserved monitor-definition failures; no statistical speed estimate.",
+    "Host guards and copies consume no guest instructions; measured gain does not include native-helper overhead.",
+    "Frame-periodic inputs can absorb or amplify downstream arrival changes; loader interval is reported separately.",
+    "Difference bins describe address membership, not proof that all transient/unknown RAM differences are harmless.",
+    "Actual emulator interrupts, reset/save-load and whole-game lifetimes are not proven by host mocks or this bounded scene."
+  ]
+}

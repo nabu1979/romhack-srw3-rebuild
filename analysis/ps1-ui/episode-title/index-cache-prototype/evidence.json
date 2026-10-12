@@ -1,0 +1,275 @@
+{
+  "schema": "srw3-cache-ab-comparison-v1",
+  "verdict": "PASS bounded host-script experiment; native implementation remains unbuilt",
+  "control": {
+    "cd_reads": 16,
+    "sectors": 213,
+    "effect_headers": 4,
+    "window_guest_cycles": 304124422,
+    "window_vsyncs": 539,
+    "black_focus_guest_cycles": 212690496,
+    "black_focus_vsyncs": 377,
+    "black_focus_read_calls": 14,
+    "black_focus_read_sectors": 93,
+    "post_focus_sound_wait_guest_cycles": 91433926,
+    "post_focus_sound_wait_vsyncs": 162
+  },
+  "candidate": {
+    "cd_reads": 13,
+    "sectors": 210,
+    "effect_headers": 1,
+    "window_guest_cycles": 277033345,
+    "window_vsyncs": 491,
+    "black_focus_guest_cycles": 185603708,
+    "black_focus_vsyncs": 329,
+    "black_focus_read_calls": 11,
+    "black_focus_read_sectors": 90,
+    "post_focus_sound_wait_guest_cycles": 91429637,
+    "post_focus_sound_wait_vsyncs": 162
+  },
+  "load_interval_reduction": {
+    "guest_cycles": 27091077,
+    "vsyncs": 48,
+    "black_focus_guest_cycles": 27086788,
+    "black_focus_vsyncs": 48,
+    "post_focus_sound_wait_guest_cycles": 4289,
+    "post_focus_sound_wait_vsyncs": 0,
+    "read_requests": 3,
+    "sectors": 3
+  },
+  "safety": {
+    "covered_foreign_arena_writes": 0,
+    "all_three_restorations_verified": true,
+    "control_arena_reads": 0,
+    "candidate_arena_reads": 24,
+    "mdec_table_epochs_equal": true,
+    "control_mdec_epochs": 2,
+    "candidate_mdec_epochs": 2,
+    "pointer_leases": 3,
+    "native_guest_register_writes": 0,
+    "original_inputs_cards_unchanged": true
+  },
+  "equivalence": {
+    "all_nonremoved_cd_reads_equal": true,
+    "decode_output_count": 12,
+    "decode_output_total_bytes": 277353,
+    "decode_outputs_equal": true,
+    "original_vm_order_equal": true,
+    "sound_and_bgm_dispatch_equal": true,
+    "bgm_state_equal_at_all_semantic_checkpoints": true,
+    "unit_placements_equal": 25,
+    "gameplay_ram_bytes_per_checkpoint": 7656,
+    "gameplay_checkpoint_count": 4,
+    "gameplay_hashes": [
+      "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+      "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+      "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9"
+    ],
+    "restored_instruction_and_pointer_checkpoint_count": 7,
+    "full_ram_equal": false,
+    "full_ram_different_bytes_min": 675,
+    "full_ram_different_bytes_max": 1524,
+    "full_ram_difference_classifications": [
+      {
+        "boundary": "background-entry",
+        "different_bytes": 675,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 10,
+          "registered_heap_remainder_owner_unclassified": 0,
+          "other_unclassified": 665
+        }
+      },
+      {
+        "boundary": "before-title",
+        "different_bytes": 724,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 7,
+          "registered_heap_remainder_owner_unclassified": 0,
+          "other_unclassified": 717
+        }
+      },
+      {
+        "boundary": "title-return",
+        "different_bytes": 760,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 8,
+          "registered_heap_remainder_owner_unclassified": 0,
+          "other_unclassified": 752
+        }
+      },
+      {
+        "boundary": "event-call",
+        "different_bytes": 1042,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 12,
+          "registered_heap_remainder_owner_unclassified": 0,
+          "other_unclassified": 1030
+        }
+      },
+      {
+        "boundary": "event-return",
+        "different_bytes": 1484,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 11,
+          "registered_heap_remainder_owner_unclassified": 30,
+          "other_unclassified": 1443
+        }
+      },
+      {
+        "boundary": "loop-setup",
+        "different_bytes": 1524,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 59,
+          "registered_heap_remainder_owner_unclassified": 30,
+          "other_unclassified": 1435
+        }
+      },
+      {
+        "boundary": "final",
+        "different_bytes": 1478,
+        "classification": {
+          "reserved_cache_arena": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 0,
+          "observed_decoder_outputs": 0,
+          "prior_observed_main_stack_extent": 17,
+          "registered_heap_remainder_owner_unclassified": 30,
+          "other_unclassified": 1431
+        }
+      }
+    ],
+    "heap_metadata_layout_identified": false,
+    "classification_is_not_a_mask_or_safety_exemption": true
+  },
+  "audio": {
+    "captures": [
+      {
+        "bytes": 83465424,
+        "sha256": "df14ad19c84d1918804208628b387d556bcd9367a888f5d289c39ca51d93b9d9",
+        "pcm_frames": 10433178
+      },
+      {
+        "bytes": 87991848,
+        "sha256": "f86135e9a7e2e3f2affc205a52e621cc9215a7699e71bb3156afd5d870a30918",
+        "pcm_frames": 10998981
+      }
+    ],
+    "format": "44100Hz f32le stereo",
+    "subjective_listening_claimed": false,
+    "sample_exact_equivalence_claimed": false
+  },
+  "observation": {
+    "same_frame_input_events_through_common_interval": true,
+    "only_cache_hit_enable_differs": true,
+    "checkpoint_state_field_differences": [
+      {
+        "boundary": "background-entry",
+        "different_field_names": []
+      },
+      {
+        "boundary": "before-title",
+        "different_field_names": []
+      },
+      {
+        "boundary": "title-return",
+        "different_field_names": []
+      },
+      {
+        "boundary": "event-call",
+        "different_field_names": [
+          "pad_held"
+        ]
+      },
+      {
+        "boundary": "event-return",
+        "different_field_names": []
+      },
+      {
+        "boundary": "loop-setup",
+        "different_field_names": []
+      },
+      {
+        "boundary": "final",
+        "different_field_names": []
+      }
+    ],
+    "private_vram_captures": [
+      {
+        "capture_count": 1643,
+        "total_pixel_bytes": 243952640
+      },
+      {
+        "capture_count": 1603,
+        "total_pixel_bytes": 238013440
+      }
+    ]
+  },
+  "runtime_accounting": {
+    "control_host_word_writes": 52,
+    "candidate_host_word_writes": 58,
+    "control_fallback_counts": {
+      "control": 10
+    },
+    "candidate_fallback_counts": {
+      "invalid": 1,
+      "outside-window": 6
+    },
+    "control_dma_starts_by_channel": {
+      "0": 4,
+      "2": 30036,
+      "3": 2478,
+      "4": 138,
+      "6": 6667
+    },
+    "candidate_dma_starts_by_channel": {
+      "0": 4,
+      "2": 29796,
+      "3": 2472,
+      "4": 138,
+      "6": 6667
+    },
+    "control_checked_gpu_chain_nodes": 7764176,
+    "candidate_checked_gpu_chain_nodes": 7683808,
+    "maximum_gpu_chain_nodes_per_transfer": 2122
+  },
+  "source_sha256": {
+    "observe_native.lua": "9113d15776c400e4f9f27b4f7380630cb3f7ed7b020cb4cd6605f8520f067f0c",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_cache.lua": "a9402615912ed4b27de6d666a653b2e62b69b87f7465b3bc81a1d35a9c564b69"
+  },
+  "trace_sha256": {
+    "control": "ecfe95bb4b92c04556d60f4efda87387df6f4313c834284278eccf4403de0d09",
+    "candidate": "a79bc6eb83e1382c1ceecfb41c342ff972c10d14fc64e565c6c625d043543faa"
+  },
+  "limits": [
+    "Host guard/copy bookkeeping costs zero guest instructions; this is not native helper timing.",
+    "Frame-periodic input can change downstream arrival times; the speed metric is the loader interval only.",
+    "No all-game DMA/ownership, save-load/reset/scene compatibility or real-hardware claim.",
+    "Full RAM/transient rendering state may differ with timing; gameplay regions and semantic events are separately checked."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "srw3-index-cache-lifetime-v1",
+  "verdict": "No existing safe cache allocation owner is established; implementation blocked on ownership.",
+  "inputs": {
+    "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "observed_payload_sha256": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55",
+    "existing_trace_sha256": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891"
+  },
+  "validation": {
+    "original_native_code_spans_equal": [
+      {
+        "name": "startup_heap_and_stack",
+        "start": 2147828340,
+        "end_exclusive": 2147828528,
+        "bytes": 188,
+        "sha256": "7b1a161a205e8b1792e8d1e8afa5d14feaa6bdca750b71de7ebbff390707452a"
+      },
+      {
+        "name": "async_index_wrapper",
+        "start": 2147847564,
+        "end_exclusive": 2147848168,
+        "bytes": 604,
+        "sha256": "379b95b2ca86055bec8d84bbed4c249aa7064f5b19bf241ab0706c306af56491"
+      },
+      {
+        "name": "sync_index_wrapper",
+        "start": 2147848168,
+        "end_exclusive": 2147848548,
+        "bytes": 380,
+        "sha256": "d68b8a5700c411f9d1b37de1da0ddd09f82a57cfa32e8d1c71c99df680602427"
+      },
+      {
+        "name": "async_header_selection_and_parser",
+        "start": 2147853044,
+        "end_exclusive": 2147854344,
+        "bytes": 1300,
+        "sha256": "f91d4682d54059740fb5654ad7e1268ea7b9946a3b2d16c7d600ad48a5639d4d"
+      },
+      {
+        "name": "sync_archive_reader",
+        "start": 2147845924,
+        "end_exclusive": 2147847112,
+        "bytes": 1188,
+        "sha256": "70a562bf315991d724146a30af98b15a759a1294b20f22e9168b57eda4309e81"
+      },
+      {
+        "name": "large_stack_temporary",
+        "start": 2147977432,
+        "end_exclusive": 2147978128,
+        "bytes": 696,
+        "sha256": "26d8aeb1490b586299150862db67059d75eac9c2737200cbac18c5c6edb22ff8"
+      },
+      {
+        "name": "long_lived_main_frame",
+        "start": 2147911888,
+        "end_exclusive": 2147912596,
+        "bytes": 708,
+        "sha256": "138d6efa2f56b5faa1bae5f4d6f7654a45b141f71b53599d8967024df74fce30"
+      },
+      {
+        "name": "heap_init_abi_stub",
+        "start": 2148577584,
+        "end_exclusive": 2148577600,
+        "bytes": 16,
+        "sha256": "b2a341cca7698a1f246a9a4f43bed1f46d59a771f52cdb1602bbbbbb5ebadb5b"
+      }
+    ],
+    "instruction_gates_passed": 18,
+    "inputs_unchanged": true,
+    "new_game_runs": 0,
+    "game_ram_writes": 0,
+    "cache_implemented": false
+  },
+  "sync_and_async_share_index_table": true,
+  "resource_identity_limit": "Synchronous 189 is directly captured. Async 179/180/181 names are established by the companion source-index/payload-range audit, not an index-register trap in this trace.",
+  "resource_lifetime_summary": {
+    "checked_entries": 4,
+    "indices": [
+      189,
+      179,
+      180,
+      181
+    ],
+    "individual_call_rows_published": false
+  },
+  "lifetime": {
+    "safe_fill_hook": 2147846588,
+    "start_cycles": 5418850323,
+    "start_frame": 9601,
+    "last_parser_end_by_cycles": 5536755987,
+    "last_parser_end_by_frame": 9810,
+    "conservative_guest_cycle_span": 117905664,
+    "vsync_span": 209,
+    "last_parser_exact_instruction_clock_observed": false
+  },
+  "retention_payload_bytes": {
+    "whole_header_sector": 2048,
+    "three_original_offset_pairs": 24,
+    "three_normalized_offset_size_pairs": 24,
+    "includes_owner_flags_generation_alignment": false
+  },
+  "observed_conflicting_cd_destinations": [
+    {
+      "destination": 2149318656,
+      "read_count": 3,
+      "maximum_read_bytes": 55296
+    },
+    {
+      "destination": 2149269504,
+      "read_count": 5,
+      "maximum_read_bytes": 26624
+    }
+  ],
+  "observed_decoder_lifetime_summary": {
+    "calls": 6,
+    "consumed_bytes": 75752,
+    "produced_bytes": 189577,
+    "destinations": [
+      2149384192,
+      2149384194
+    ],
+    "largest_output_bytes": 81106,
+    "individual_call_rows_published": false
+  },
+  "stack": {
+    "nominal_reserve_bytes": 32768,
+    "nominal_lower_boundary": 2149548032,
+    "minimum_observed_main_region_sp_during_retention": 2149547816,
+    "minimum_observed_irq_region_sp_during_retention": 2148684832,
+    "known_single_large_frame_bytes": 32808,
+    "complete_stack_high_water_proved": false
+  },
+  "allocation": {
+    "startup_heap_begin": 2148915572,
+    "startup_heap_size_argument": 632464,
+    "registered_heap_includes_observed_fixed_cd_and_decoder_buffers": true,
+    "game_resource_allocator_safe_alloc_free_pair_identified": false,
+    "canonical_a0_allocator_stubs_33_34_37_38_found": false,
+    "noncanonical_or_indirect_allocator_absence_proved": false
+  },
+  "limits": [
+    "Only source and a bounded pre-existing trace were inspected.",
+    "The trace does not cover all CPU writers, allocator actions, resets, or DMA completion.",
+    "No zero-filled or unobserved RAM is declared free.",
+    "Parser end is bounded by successful wait and following payload Setloc, not directly trapped.",
+    "Guest-cycle interval is not retail hardware time or predicted speedup.",
+    "A partial index cache must guard file, index, format, generation, validity and range, with original-path fallback."
+  ]
+}

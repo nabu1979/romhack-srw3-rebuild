@@ -1,0 +1,40 @@
+{
+  "schema": "srw3-cache-aborted-control-v1",
+  "verdict": "Stopped before cache fill by single-display-reset count contract; no A/B result",
+  "emulator_launches": 1,
+  "candidate_launches": 0,
+  "returncode": 3,
+  "timed_out": false,
+  "stop_reason": "Repeated original display initialization outside initial one-reset constraint",
+  "reserved_heap_arguments_verified": true,
+  "heap_initialization_return_verified": true,
+  "cache_fill_count": 0,
+  "cache_hits": 0,
+  "covered_arena_guest_reads": 0,
+  "covered_arena_guest_writes": 0,
+  "mdec_constant_table_uploads": 2,
+  "mdec_constant_table_completions": 2,
+  "mdec_armed_or_pending": false,
+  "restoration": {
+    "startup_restored": true,
+    "pointer_restored": true,
+    "arena_restored": true,
+    "arena_intact_before_cleanup": true
+  },
+  "inputs_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "frozen_source_sha256": {
+    "observe_native.lua": "9113d15776c400e4f9f27b4f7380630cb3f7ed7b020cb4cd6605f8520f067f0c",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_cache.lua": "c5ef8843be07b3d8ac8f945f2da8ff0e47c7aa66d0d3c3cbbda297e57614d571"
+  },
+  "events_sha256": "1be21f5fc2848f28527af9aa5f559bb331dd6c6d9aa9d309517fa3ef9b4762aa",
+  "limits": [
+    "No header-cache runtime hit, semantic comparison or speed result.",
+    "Zero covered arena accesses only describes the shortened interval.",
+    "Subsequent static audit identifies the captured repeated reset as display initialization."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "srw3-cache-aborted-control-v1",
+  "verdict": "Stopped before cache fill by MDEC exclusion; no A/B result",
+  "emulator_launches": 1,
+  "candidate_launches": 0,
+  "returncode": 3,
+  "timed_out": false,
+  "stop_reason": "MDEC DMA0 outside original bounded monitoring contract",
+  "reserved_heap_arguments_verified": true,
+  "heap_initialization_return_verified": true,
+  "cache_fill_count": 0,
+  "cache_hits": 0,
+  "covered_arena_guest_reads": 0,
+  "covered_arena_guest_writes": 0,
+  "restoration": {
+    "startup_restored": true,
+    "pointer_restored": true,
+    "arena_restored": true,
+    "arena_intact_before_cleanup": true
+  },
+  "inputs_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "frozen_source_sha256": {
+    "observe_native.lua": "a0e14faddcaeb71e5fc0666eaff33335db21c8199566df16bf67a35ecf1a51d8",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_cache.lua": "25b56ca4285aee1921646260072ad2fb8a41a5d3e1b8f4e266cf52e3b5f162ec"
+  },
+  "events_sha256": "33903d9c8c68695920b60eff513e26e0dc94bdbcc108dcba0fd6bd2b1f96c6df",
+  "limits": [
+    "No header-cache runtime hit, semantic comparison or speed result.",
+    "Zero covered arena accesses only describes the shortened interval.",
+    "Blocked DMA command/source diagnosis uses original code and captured RAM, not a live source-register record at the failed trap."
+  ]
+}

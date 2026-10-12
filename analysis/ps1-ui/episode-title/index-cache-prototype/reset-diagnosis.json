@@ -1,0 +1,41 @@
+{
+  "schema": "srw3-repeated-display-reset-v1",
+  "verdict": "Repeated original display initialization; the captured caller is not the separate movie-reset caller",
+  "source_gates": 16,
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "stopped_ram_sha256": "31b07ea72fae0a95644374f46f6fbf7a898470565b438026f80a8f3c2dfd6fd4",
+  "dispatch": {
+    "opcode": 13,
+    "subopcode": 2,
+    "handler": 2147925424,
+    "display_initialization": 2147914876,
+    "mdec_reset": 2148571440,
+    "observed_saved_caller_matches_display_init": true,
+    "separate_movie_reset_caller": 2147911648
+  },
+  "following_subopcode_30_only_clears_display_flag_and_returns": true,
+  "constant_table_sources": [
+    {
+      "command": 1073741825,
+      "source": 2148707092,
+      "bytes": 128,
+      "sha256": "09cd1578bb59e1ed3968b2043278174f0eb74ecaab3b400ea048cbdab9a80328",
+      "stopped_ram_equals_original": true
+    },
+    {
+      "command": 1610612736,
+      "source": 2148707224,
+      "bytes": 128,
+      "sha256": "b128878a4faf48a10681b904435430150bc932b420b87a5b4cf42ae2da5a0e63",
+      "stopped_ram_equals_original": true
+    }
+  ],
+  "minimal_unimplemented_alternative": "Replace the single-reset counter with a transaction state machine: prior pair complete, armed/pending absent and DMA0/1 idle; verified display-init caller; original reset; exact quant+scale table pair; idle. Dynamic decode and DMA1 remain rejected.",
+  "limits": [
+    "The future transaction guard is proposed, not implemented or run.",
+    "This proves the captured reset path, not that every later reset or scene is safe.",
+    "No generalized MDEC decoder or emulator modification is proposed."
+  ],
+  "new_emulator_runs": 0,
+  "input_modified": false
+}

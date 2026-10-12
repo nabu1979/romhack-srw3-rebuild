@@ -1,0 +1,55 @@
+{
+  "schema": "srw3-index-cache-existing-owners-v1",
+  "input_sha256": {
+    "hook": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+    "frame_builder": "d2c69fd72e7253fd3748db495e7b8b481508a505c1613bc3d5ddf4f5a61183cf",
+    "recipe": "42037e421e42f99cc07618cafab71dbea6297440516e4070a87ae758ce149a69",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "payload": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55"
+  },
+  "opening_hook": {
+    "start": 2148439980,
+    "end_exclusive": 2148440396,
+    "owner_bytes": 416,
+    "generated_instruction_bytes": 416,
+    "reserved_persistent_data_bytes": 0,
+    "stack_frame_bytes": 32,
+    "stack_state_survives_return": false,
+    "captured_code_matches_generator": true
+  },
+  "relocated_ui_tail": {
+    "start": 2147813036,
+    "end_exclusive": 2147813103,
+    "bytes": 67,
+    "current_contract_requires_original_bytes": true,
+    "captured_original_tail_preserved": true,
+    "cache_reservation_already_authorized_by_contract": false,
+    "enough_arithmetic_capacity_for_24_bytes_plus_up_to_43_bytes": true,
+    "all_aliases_and_writers_excluded": false
+  },
+  "new_heap_head_reservation_option": {
+    "existing_bss_clear_start": 2148777584,
+    "existing_bss_clear_end_exclusive": 2148915568,
+    "existing_heap_start": 2148915572,
+    "existing_heap_size_argument": 632464,
+    "proposed_contract": "For an aligned N, initialize a new owned arena; pass old_base+N and old_size-N to heap initialization; preserve their sum.",
+    "proposal_not_implemented": true,
+    "original_loaded_image_end_exclusive": 2148777984,
+    "head_arena_loaded_by_original_exe": false,
+    "head_arena_cleared_by_original_bss_loop": false,
+    "nearby_known_fixed_copy_destination": 2148918956,
+    "nearby_known_fixed_copy_bytes": 8192,
+    "distance_from_heap_head_to_that_destination": 3384,
+    "nearest_possible_writer_boundary_proved": false,
+    "all_indirect_writers_or_scene_lifetimes_excluded": false,
+    "helper_code_loading_requires_separate_design": true
+  },
+  "verdict": "No existing explicit persistent cache reservation. UI tail is a bounded capacity candidate requiring a new owner contract and alias/writer verification.",
+  "validation": {
+    "signed_address_self_checks": 6,
+    "inputs_unchanged": true,
+    "game_runs": 0,
+    "game_ram_writes": 0,
+    "game_binary_outputs": 0
+  }
+}

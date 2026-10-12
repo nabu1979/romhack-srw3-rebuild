@@ -1,0 +1,72 @@
+{
+  "schema": "srw3-index-cache-reservation-design-v1",
+  "reservation": {
+    "arena_begin": 2148915572,
+    "arena_end_exclusive": 2148915636,
+    "arena_bytes": 64,
+    "heap_original_base": 2148915572,
+    "heap_original_size_argument": 632464,
+    "heap_reserved_base": 2148915636,
+    "heap_reserved_size_argument": 632400,
+    "unchanged_upper_argument_endpoint": 2149548036,
+    "base_alignment_residue_preserved_up_to": 64,
+    "payload_offset": 36,
+    "payload_bytes": 24,
+    "wrapper_biased_pointer": 2148914176,
+    "startup_instruction_address": 2147828424,
+    "coupled_change_uses_existing_subtraction": true,
+    "bss_end_unchanged": true,
+    "explicit_initialization_required": true,
+    "helper_code_reserved": false
+  },
+  "instruction_gates": 41,
+  "source_gates_equal_original_and_observed": true,
+  "input_sha256": {
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "observed_native_payload": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55"
+  },
+  "mdec_constant_tables": [
+    {
+      "command": 1073741825,
+      "source": 2148707092,
+      "bytes": 128,
+      "sha256": "09cd1578bb59e1ed3968b2043278174f0eb74ecaab3b400ea048cbdab9a80328"
+    },
+    {
+      "command": 1610612736,
+      "source": 2148707224,
+      "bytes": 128,
+      "sha256": "b128878a4faf48a10681b904435430150bc932b420b87a5b4cf42ae2da5a0e63"
+    }
+  ],
+  "first_fill": {
+    "pc": 2147846588,
+    "file_and_format": 17,
+    "index": 189,
+    "expected_work": 2149318656,
+    "wait_result_required": 0,
+    "copied_header_interval": [
+      1432,
+      1456
+    ],
+    "copy_before_next_payload_request": true
+  },
+  "scope": {
+    "file": 17,
+    "indices": [
+      179,
+      180,
+      181
+    ],
+    "format": "stride8 little-endian; exact mode17",
+    "initial_generation": 1,
+    "reset_or_directory_identity_change": "invalidate before use"
+  },
+  "validation": {
+    "emulator_launches": 0,
+    "ram_writes": 0,
+    "media_writes": 0,
+    "native_helper_implemented": false,
+    "host_experiment_executed": false
+  }
+}

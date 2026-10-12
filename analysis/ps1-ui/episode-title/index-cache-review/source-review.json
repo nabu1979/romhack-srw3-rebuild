@@ -1,0 +1,23 @@
+{
+  "schema": "srw3-index-cache-independent-source-review-v1",
+  "input_hashes": {
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "observed_native": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55"
+  },
+  "source_spans_verified": 3,
+  "heap_variants_checked": 2,
+  "heap_base_delta": 64,
+  "heap_size_delta": -64,
+  "upper_argument_endpoint_unchanged": true,
+  "alignment_residue_preserved_through": 64,
+  "synthetic_original_consumer_cases_passed": 18,
+  "both_wrapper_formulas_match": true,
+  "selected_pair_only_eight_byte_loads": true,
+  "game_emulator_launches": 0,
+  "external_writes": 0,
+  "limits": [
+    "Synthetic source snippets do not execute a game, BIOS allocator, interrupt, or DMA.",
+    "Runtime initialization, leases, abort cleanup and A/B semantics require separate review.",
+    "Only the current 64-byte arena and three entries are in scope; native permanent integration is unproved."
+  ]
+}
