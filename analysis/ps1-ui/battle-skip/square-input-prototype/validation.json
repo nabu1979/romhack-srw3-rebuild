@@ -1,0 +1,43 @@
+{
+  "schema": "square-input-validation-v1",
+  "game_runs": 4,
+  "failed_game_runs": 0,
+  "fixed_runtime_host_cases_before_game": 18,
+  "guest_cycles_host_test": [
+    0,
+    0
+  ],
+  "independent_host_model_cases": 23,
+  "independent_host_model_is_cpu_evidence": false,
+  "prior_design_model_tests": {
+    "normal": 8,
+    "optimized": 8
+  },
+  "runtime_evidence_tests": {
+    "normal": 17,
+    "optimized": 17,
+    "skipped_with_private_inputs": 0,
+    "no_private_input_tests_passed": 3,
+    "no_private_evidence_class_skipped": 1
+  },
+  "test_log_sha256": {
+    "tests-normal.txt": "c6833840ffe28186ef99797fcb4b2573e3e1cb8d167462aca6fb59dcb5d2f33c",
+    "tests-optimized.txt": "70b250e8bdb44976fb3924933e472628d0a31dd25d0ccba0bfa7f0ed15811c3e",
+    "tests-without-private.txt": "0021839d3a751b8f2004efdafe12ce858b73d69815cefe2f516e2402e0edec1e"
+  },
+  "executed_observer_sha256": "787938446b02eb2b782f05e8965fad10e6792e40fb8af6fee6e277aff213876c",
+  "executed_contract_sha256": "1d0fe2335874055d4889a609fc8196b4d7775635b5cb32b3e2a211205b806608",
+  "scope": "Known final counter row; single circle/square pair and two bounded negative cases",
+  "native": false,
+  "all_original_inputs_unchanged": true,
+  "external_writes": 0,
+  "unverified": [
+    "other menu/row/remapping",
+    "player attack prompt",
+    "runtime cancellation/repress/restore/reset or next battle reuse",
+    "physical repeat emission",
+    "special battle types",
+    "SPU waveform and full RAM equivalence"
+  ],
+  "independent_host_model_provenance": "Pre-existing system Lua 5.4; package origin unestablished; historical supplementary result only, not fixed-runtime acceptance evidence"
+}

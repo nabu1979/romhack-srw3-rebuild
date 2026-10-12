@@ -30,7 +30,7 @@
 - 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
 - 各話タイトル: [180更新のnative限定統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)で、map上題字・title専用voice除外・25配置/開始event接続を第1話1起動で確認。全話・実機・非標本frameは未検証。
 - 顔/会話フレーム: 元UI pool内の再配置でF風の上下枠をnative化し、代表1場面を導入テロップ版と統合した。[独立監査](integrated/opening-frames-review/REPORT_ja.md)で顔/文字/全対象外周を照合。全画面と未知consumerの所有は未証明。
-- 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。後続の通常1往復consumer試作は下記を参照。□入力接続・native常設・特殊境界は未実装。
+- 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。後続の通常1往復consumer試作は下記を参照。□入力は後続試作で最終反撃行だけ接続した。native常設・特殊境界は未実装。
 
 ## 読み方と再現上の制約
 
@@ -152,8 +152,8 @@ native1起動と原版RAM対照では開始方法と会話入力scheduleが異�
 再現配置は保存`episode-title/native-map-overlay`と`native-map-overlay-review`をworkbenchの同名directory内`public/`へ戻し、固定hashのprivate入力と既存helperを配置する。producer14 testsはpure5＋private9、review17 testsはpure3＋private14。正常/-Oの実入力reportはbyte一致し、追加CPU fixtureや追加game runはない。
 
 
-### 戦闘アニメ省略: 通常1往復の処理境界を確認
+### □戦闘省略: 最終反撃行へ一回入力を接続
 
-[限定runtime試作](battle-skip/boundary-prototype/REPORT_ja.md)は、同じ○入力から通常攻撃＋反撃1往復の演出消費だけを短縮し、原計算1回・結果2件・原HP確定1回を保ってmapへ戻った。8回の乱数呼出列、結果record、HP/EN、調査したunit・scenario領域、復帰後の通常VM列が一致した。原版2,379更新に対して候補986更新。これはhost側PC/GPR操作による境界検証で、□入力接続・native常設は未完了。
+[限定runtime試作](battle-skip/square-input-prototype/REPORT_ja.md)で、同じ反撃開始行の○は従来演出・変更書込み0、□単押しは一回だけ省略要求を受け、map帰還時に残留なしを確認した。○2,379更新／□986更新。8回の乱数呼出列、結果、HP/EN、主要状態7,656 B、音声管理36 B、原commit1回が一致した。持越し□保持と□＋上の各120更新は未受理で、計算・commit・変更書込み0だった。
 
-原版は操作前の待機中にもcounter由来の再seedを行うため、短縮後の将来seed差は既存時間仕様として分離する。seed固定や独自streamは追加しない。演出履歴bitと全RAM差は残り、音声は管理slot36 Bとcallback解除の限定照合まで。旧初期報告の80011E61→8001385Eはmap再構成callで、演出rootは直前の80011E5C→800183ECだったと訂正した。撃墜・特殊効果・全入力・全SPUの合格ではない。[乱数の根拠と検査範囲](battle-skip/random-contract/REPORT.md)も参照。
+4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。

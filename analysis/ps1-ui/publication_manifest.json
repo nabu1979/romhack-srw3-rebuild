@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 28122,
-      "sha256": "07ccb30cf2a0b3613f6cc16f605605b5ce8b4e0038aa2f6ed770e38e6df0b30a"
+      "bytes": 28112,
+      "sha256": "55f12aff9113cbf8fb46d7e22376a36caccea384ee1e7ee1f9e56f106d55d288"
     },
     {
       "path": "REPORT.md",
-      "bytes": 17073,
-      "sha256": "ca7122b1c8551d70562937fd9ad742873281d63d4fecc406325baa88aa61e288"
+      "bytes": 17018,
+      "sha256": "e20aeb59d50f785d6faac33476e55a04ea7bd82578bda0e62649085f0a48574b"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 62814,
-      "sha256": "d1a6b1e1e1f1dcbc5c1b13da1ddc2f849bd75c23a578026b067f98b9c8ce74bc"
+      "bytes": 64600,
+      "sha256": "7474ba76bb1bf3de5f648a51fde2fa2597695530996f89387e6ec2a6bbb94fb1"
     },
     {
       "path": "battle-skip/boundary-prototype/REPORT_ja.md",
@@ -265,6 +265,56 @@
       "path": "battle-skip/random-contract/validation.json",
       "bytes": 1118,
       "sha256": "f005fc6115cee9b52746ad173bfb5c257a854e3f250b6f1c8622558733c7a0a5"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/REPORT_ja.md",
+      "bytes": 5777,
+      "sha256": "2c33f142db88ed2fae790cb5d7fc338a91d8a947a4e6df1f864d81a6bee9b89a"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/evidence.json",
+      "bytes": 17568,
+      "sha256": "fdac21042488bc6d892a243e228c2b22bbded7e830620b8d09044a154fa9b5b0"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/input_contract.lua",
+      "bytes": 4394,
+      "sha256": "1d0fe2335874055d4889a609fc8196b4d7775635b5cb32b3e2a211205b806608"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/observe_battle.lua",
+      "bytes": 24217,
+      "sha256": "787938446b02eb2b782f05e8965fad10e6792e40fb8af6fee6e277aff213876c"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/publication_manifest.json",
+      "bytes": 1431,
+      "sha256": "ac133d7f90d5b61fcbcb079261607f8784cfc88c1ab6e700af2364f37be02d7b"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/run_battle.py",
+      "bytes": 7538,
+      "sha256": "adc1a97e653902d96c06101539de6cbeea6bd800447ab92dc61677ce754ee4ae"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/test_input_contract.lua",
+      "bytes": 4188,
+      "sha256": "7d07e470fb7f1b5dbf34398b7f307e0551b61f4c3a68df5625f0d1a12a32f55f"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/test_verify_square.py",
+      "bytes": 3220,
+      "sha256": "84fab6f4c5d9fb1d2b8c7ba2dea387e3e68c18238d7401b232b30de3af7810a7"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/validation.json",
+      "bytes": 1665,
+      "sha256": "d1771ee3356c05a9925883bc8de027bdf8618ae716ffff50e29e791d1b71ae86"
+    },
+    {
+      "path": "battle-skip/square-input-prototype/verify_square.py",
+      "bytes": 11795,
+      "sha256": "07b32b6e2f3403920de28245a745ab49e73648b48c82872b2d9396497129701c"
     },
     {
       "path": "episode-title/black-wait-control/REPORT_ja.md",

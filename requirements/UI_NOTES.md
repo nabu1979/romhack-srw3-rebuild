@@ -175,8 +175,8 @@ producer解析器は顔差の集計のみ、外周良好1枚のみでもpassす�
 初期入力検査時点では省略処理未実装だった。保存済み最初の反撃開始行で、無入力と□単押しを各120frame比較した。□は同じ行に戻り、監視した結果store/HP確定地点へ到達せず、終端画像と戦闘stateは一致した。RAM差は入力repeat counterの2byteだけ。このstateの単押しで既存機能競合は観測されなかったが、player側攻撃確認や全入力組合せは未検証。当時のcall同定は下記の後続試作で訂正した。演出rootの後のmap再構成callを保つ必要がある。
 
 
-### 戦闘アニメ省略: 通常1往復の処理境界を確認
+### □戦闘省略: 最終反撃行へ一回入力を接続
 
-[限定runtime試作](../analysis/ps1-ui/battle-skip/boundary-prototype/REPORT_ja.md)は、同じ○入力から通常攻撃＋反撃1往復の演出消費だけを短縮し、原計算1回・結果2件・原HP確定1回を保ってmapへ戻った。8回の乱数呼出列、結果record、HP/EN、調査したunit・scenario領域、復帰後の通常VM列が一致した。原版2,379更新に対して候補986更新。これはhost側PC/GPR操作による境界検証で、□入力接続・native常設は未完了。
+[限定runtime試作](../analysis/ps1-ui/battle-skip/square-input-prototype/REPORT_ja.md)で、同じ反撃開始行の○は従来演出・変更書込み0、□単押しは一回だけ省略要求を受け、map帰還時に残留なしを確認した。○2,379更新／□986更新。8回の乱数呼出列、結果、HP/EN、主要状態7,656 B、音声管理36 B、原commit1回が一致した。持越し□保持と□＋上の各120更新は未受理で、計算・commit・変更書込み0だった。
 
-原版は操作前の待機中にもcounter由来の再seedを行うため、短縮後の将来seed差は既存時間仕様として分離する。seed固定や独自streamは追加しない。演出履歴bitと全RAM差は残り、音声は管理slot36 Bとcallback解除の限定照合まで。旧初期報告の80011E61→8001385Eはmap再構成callで、演出rootは直前の80011E5C→800183ECだったと訂正した。撃墜・特殊効果・全入力・全SPUの合格ではない。[乱数の根拠と検査範囲](../analysis/ps1-ui/battle-skip/random-contract/REPORT.md)も参照。
+4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](../analysis/ps1-ui/battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](../analysis/ps1-ui/battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。

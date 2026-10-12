@@ -1,0 +1,430 @@
+{
+  "schema": "square-input-bounded-runtime-v1",
+  "game_runs": 4,
+  "failed_runs": 0,
+  "same_initial_ram_sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+  "cases": [
+    {
+      "case": "circle",
+      "frames": 2379,
+      "request_accepted": 0,
+      "request_consumed": 0,
+      "request_completed": 0,
+      "empty_at_end": true,
+      "host_writes": {
+        "input_local_s0": 0,
+        "adapter_gpr_and_pc": 0,
+        "vm_argument": 0
+      },
+      "adapter_calls": 0,
+      "prompt_samples": 31,
+      "calculation_commands": 1,
+      "commit_commands": 1,
+      "rng_draws": 8,
+      "rng_sequence_sha256": "2c927d21fa6f5914403f199061fef67ca16e9780ea709fcd158744718c50729b",
+      "srand_entries": 1301,
+      "final_seed": 35847,
+      "events_sha256": "2ef14d7e7a951f930a9520b650070b90d57fe795c5ea2479da9ee22c9cfb157a"
+    },
+    {
+      "case": "square",
+      "frames": 986,
+      "request_accepted": 1,
+      "request_consumed": 1,
+      "request_completed": 1,
+      "empty_at_end": true,
+      "host_writes": {
+        "input_local_s0": 1,
+        "adapter_gpr_and_pc": 144,
+        "vm_argument": 3
+      },
+      "adapter_calls": 54,
+      "prompt_samples": 31,
+      "calculation_commands": 1,
+      "commit_commands": 1,
+      "rng_draws": 8,
+      "rng_sequence_sha256": "2c927d21fa6f5914403f199061fef67ca16e9780ea709fcd158744718c50729b",
+      "srand_entries": 618,
+      "final_seed": 34454,
+      "events_sha256": "90fd1c5f67f014c43ae6f66c3dd494bd8d6a1155cf66bac95cc7cd3ab109b7d1"
+    },
+    {
+      "case": "preheld",
+      "frames": 120,
+      "request_accepted": 0,
+      "request_consumed": 0,
+      "request_completed": 0,
+      "empty_at_end": true,
+      "host_writes": {
+        "input_local_s0": 0,
+        "adapter_gpr_and_pc": 0,
+        "vm_argument": 0
+      },
+      "adapter_calls": 0,
+      "prompt_samples": 120,
+      "calculation_commands": 0,
+      "commit_commands": 0,
+      "rng_draws": 0,
+      "rng_sequence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "srand_entries": 120,
+      "final_seed": 33587,
+      "events_sha256": "2bd467d03f1be96b6dc30d9dccb3031ffe6b4f973753b455a75ab186e1b0b3f8"
+    },
+    {
+      "case": "chord",
+      "frames": 120,
+      "request_accepted": 0,
+      "request_consumed": 0,
+      "request_completed": 0,
+      "empty_at_end": true,
+      "host_writes": {
+        "input_local_s0": 0,
+        "adapter_gpr_and_pc": 0,
+        "vm_argument": 0
+      },
+      "adapter_calls": 0,
+      "prompt_samples": 120,
+      "calculation_commands": 0,
+      "commit_commands": 0,
+      "rng_draws": 0,
+      "rng_sequence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "srand_entries": 120,
+      "final_seed": 33587,
+      "events_sha256": "2c4a43186f65f3879e2a979b702c799f1ff93897dd715632363b6f29532f9b2b"
+    }
+  ],
+  "comparisons": {
+    "before-animation-1": {
+      "full_ram_different_bytes": 4,
+      "circle_full_ram_sha256": "7bc1ee1906f64dcb0c49b5a4479e22051c6b6ad8c726bca88ca4c0bb2d23c492",
+      "square_full_ram_sha256": "83528513f5e9eb013d21e3c0e150db79cf82baaf1968ab9463f517521bd346d9",
+      "regions": {
+        "scenario": {
+          "bytes": 12664,
+          "equal": true,
+          "circle_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073",
+          "square_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073"
+        },
+        "unit": {
+          "bytes": 1184,
+          "equal": true,
+          "circle_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0",
+          "square_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0"
+        },
+        "pilot": {
+          "bytes": 1392,
+          "equal": true,
+          "circle_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c",
+          "square_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c"
+        },
+        "raw_robot": {
+          "bytes": 3480,
+          "equal": true,
+          "circle_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f",
+          "square_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f"
+        },
+        "state": {
+          "bytes": 1600,
+          "equal": true,
+          "circle_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594",
+          "square_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594"
+        },
+        "contiguous_persistent": {
+          "bytes": 7656,
+          "equal": true,
+          "circle_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5",
+          "square_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5"
+        },
+        "results": {
+          "bytes": 16,
+          "equal": true,
+          "circle_sha256": "94d9784c3097c9d56998e532715195f55e5d5b431d75fd40ca72db68b9f9a695",
+          "square_sha256": "94d9784c3097c9d56998e532715195f55e5d5b431d75fd40ca72db68b9f9a695"
+        },
+        "display_queue": {
+          "bytes": 12,
+          "equal": true,
+          "circle_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b",
+          "square_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b"
+        },
+        "sound_slots": {
+          "bytes": 36,
+          "equal": true,
+          "circle_sha256": "0a5eacb50f8314c716630d02f7d323b56e82c3bec68a8c99ac59e3297e69cb0a",
+          "square_sha256": "0a5eacb50f8314c716630d02f7d323b56e82c3bec68a8c99ac59e3297e69cb0a"
+        }
+      }
+    },
+    "animation-return-1": {
+      "full_ram_different_bytes": 94561,
+      "circle_full_ram_sha256": "1b7f5c7a7bb01976c15464f39df5576befe638ec1f584b816c6acc1abe8c8bf8",
+      "square_full_ram_sha256": "ccbc4edc4532fe40afe091028a58612f2ef38005fa889c186205b4848d69c2d1",
+      "regions": {
+        "scenario": {
+          "bytes": 12664,
+          "equal": true,
+          "circle_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073",
+          "square_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073"
+        },
+        "unit": {
+          "bytes": 1184,
+          "equal": true,
+          "circle_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0",
+          "square_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0"
+        },
+        "pilot": {
+          "bytes": 1392,
+          "equal": true,
+          "circle_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c",
+          "square_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c"
+        },
+        "raw_robot": {
+          "bytes": 3480,
+          "equal": true,
+          "circle_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f",
+          "square_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f"
+        },
+        "state": {
+          "bytes": 1600,
+          "equal": true,
+          "circle_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594",
+          "square_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594"
+        },
+        "contiguous_persistent": {
+          "bytes": 7656,
+          "equal": true,
+          "circle_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5",
+          "square_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5"
+        },
+        "results": {
+          "bytes": 16,
+          "equal": true,
+          "circle_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243",
+          "square_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243"
+        },
+        "display_queue": {
+          "bytes": 12,
+          "equal": true,
+          "circle_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7",
+          "square_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7"
+        },
+        "sound_slots": {
+          "bytes": 36,
+          "equal": true,
+          "circle_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+          "square_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5"
+        }
+      }
+    },
+    "before-commit-1": {
+      "full_ram_different_bytes": 31058,
+      "circle_full_ram_sha256": "dc4854182e0d2a0a31493e259831fb73e61bb84fe6bf8306ccb8ef7e6a8ba877",
+      "square_full_ram_sha256": "a51692c335974449ae1c57bdcf8eeef85f91542a1af4ecbb17dd3bce1adb9f3e",
+      "regions": {
+        "scenario": {
+          "bytes": 12664,
+          "equal": true,
+          "circle_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073",
+          "square_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073"
+        },
+        "unit": {
+          "bytes": 1184,
+          "equal": true,
+          "circle_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0",
+          "square_sha256": "ada114ec9d4e3ad5cf117e2f056f797f680f38800f86292a017ed0d1c31c22c0"
+        },
+        "pilot": {
+          "bytes": 1392,
+          "equal": true,
+          "circle_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c",
+          "square_sha256": "c8b85fe95027b06c97bcd7da02e36197db3ee04c247b69b452c58c20d39b071c"
+        },
+        "raw_robot": {
+          "bytes": 3480,
+          "equal": true,
+          "circle_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f",
+          "square_sha256": "baa5f37aced3c55d3f8d3e6ec97cef8107e7ced32ea818d19912060bc28a080f"
+        },
+        "state": {
+          "bytes": 1600,
+          "equal": true,
+          "circle_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594",
+          "square_sha256": "06e3fd194a64ab9a1bd861219d28a1c53559ab760af45ede85f95059153b3594"
+        },
+        "contiguous_persistent": {
+          "bytes": 7656,
+          "equal": true,
+          "circle_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5",
+          "square_sha256": "552577198b7854e5454824c92cd33d17853b70766a77892fb9cdb119499217f5"
+        },
+        "results": {
+          "bytes": 16,
+          "equal": true,
+          "circle_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243",
+          "square_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243"
+        },
+        "display_queue": {
+          "bytes": 12,
+          "equal": true,
+          "circle_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7",
+          "square_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7"
+        },
+        "sound_slots": {
+          "bytes": 36,
+          "equal": true,
+          "circle_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+          "square_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5"
+        }
+      }
+    },
+    "after-commit-1": {
+      "full_ram_different_bytes": 31042,
+      "circle_full_ram_sha256": "42c1a122eb71e75371d647069424910a8e516bcdab2529cc376eb9a97949c81d",
+      "square_full_ram_sha256": "c5b243e5cfb32674d43de326627067bb3cad2fdee37bfd3b53700570a90f45ac",
+      "regions": {
+        "scenario": {
+          "bytes": 12664,
+          "equal": true,
+          "circle_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073",
+          "square_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073"
+        },
+        "unit": {
+          "bytes": 1184,
+          "equal": true,
+          "circle_sha256": "2e4dd901e889e7faf5c4ad2da35161554c1da9e9f521d7e99deb041464b1dee4",
+          "square_sha256": "2e4dd901e889e7faf5c4ad2da35161554c1da9e9f521d7e99deb041464b1dee4"
+        },
+        "pilot": {
+          "bytes": 1392,
+          "equal": true,
+          "circle_sha256": "914b7737c5d5f51437558eb55901d600d0703662c06ae150c3763c0e8e321433",
+          "square_sha256": "914b7737c5d5f51437558eb55901d600d0703662c06ae150c3763c0e8e321433"
+        },
+        "raw_robot": {
+          "bytes": 3480,
+          "equal": true,
+          "circle_sha256": "b0da14e7c5f572198dbeb48b0ad0ccbe284510a5ad1d5bb21f1e5e3bd923a476",
+          "square_sha256": "b0da14e7c5f572198dbeb48b0ad0ccbe284510a5ad1d5bb21f1e5e3bd923a476"
+        },
+        "state": {
+          "bytes": 1600,
+          "equal": true,
+          "circle_sha256": "34325c37ae5f1279f0451c60129754cb8e92e59ace8cd7999face7c02d558e5b",
+          "square_sha256": "34325c37ae5f1279f0451c60129754cb8e92e59ace8cd7999face7c02d558e5b"
+        },
+        "contiguous_persistent": {
+          "bytes": 7656,
+          "equal": true,
+          "circle_sha256": "1174010b6f5d6984b5a68995a0fb129066033e95994149808ebf2d72f2c2d693",
+          "square_sha256": "1174010b6f5d6984b5a68995a0fb129066033e95994149808ebf2d72f2c2d693"
+        },
+        "results": {
+          "bytes": 16,
+          "equal": true,
+          "circle_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243",
+          "square_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243"
+        },
+        "display_queue": {
+          "bytes": 12,
+          "equal": true,
+          "circle_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7",
+          "square_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7"
+        },
+        "sound_slots": {
+          "bytes": 36,
+          "equal": true,
+          "circle_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+          "square_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5"
+        }
+      }
+    },
+    "final": {
+      "full_ram_different_bytes": 31263,
+      "circle_full_ram_sha256": "ab04e30bebbcb5493cf0535f4c2e733b00a2f196367a34d3417385300edb1053",
+      "square_full_ram_sha256": "44a177004865badcbd5be81128dbcfc9fb55b3bbc1c7c1ddcdcdeb57da55fb87",
+      "regions": {
+        "scenario": {
+          "bytes": 12664,
+          "equal": true,
+          "circle_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073",
+          "square_sha256": "d40ab2ad7aec9cba04e243892ba51f0eaef98c5dcacd0223f822b71e8993e073"
+        },
+        "unit": {
+          "bytes": 1184,
+          "equal": true,
+          "circle_sha256": "2e4dd901e889e7faf5c4ad2da35161554c1da9e9f521d7e99deb041464b1dee4",
+          "square_sha256": "2e4dd901e889e7faf5c4ad2da35161554c1da9e9f521d7e99deb041464b1dee4"
+        },
+        "pilot": {
+          "bytes": 1392,
+          "equal": true,
+          "circle_sha256": "f7df0464df990746cb86b796b144ca50bf1736bb86f26f3b79dd1a35c27e5442",
+          "square_sha256": "f7df0464df990746cb86b796b144ca50bf1736bb86f26f3b79dd1a35c27e5442"
+        },
+        "raw_robot": {
+          "bytes": 3480,
+          "equal": true,
+          "circle_sha256": "b0da14e7c5f572198dbeb48b0ad0ccbe284510a5ad1d5bb21f1e5e3bd923a476",
+          "square_sha256": "b0da14e7c5f572198dbeb48b0ad0ccbe284510a5ad1d5bb21f1e5e3bd923a476"
+        },
+        "state": {
+          "bytes": 1600,
+          "equal": true,
+          "circle_sha256": "d54ebf3b6d10eef29702f4fccee762e7f7d511cf150b2417a542026af97190ab",
+          "square_sha256": "d54ebf3b6d10eef29702f4fccee762e7f7d511cf150b2417a542026af97190ab"
+        },
+        "contiguous_persistent": {
+          "bytes": 7656,
+          "equal": true,
+          "circle_sha256": "1a8ea0d3549ef46abc8e86c1b7f214689c0c19e47bee6cec0e1e42892182d5c1",
+          "square_sha256": "1a8ea0d3549ef46abc8e86c1b7f214689c0c19e47bee6cec0e1e42892182d5c1"
+        },
+        "results": {
+          "bytes": 16,
+          "equal": true,
+          "circle_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243",
+          "square_sha256": "ec894a7fdf6bd8146b9da54e44e81a52ebddafd49c83acf3c0268f8b21156243"
+        },
+        "display_queue": {
+          "bytes": 12,
+          "equal": true,
+          "circle_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7",
+          "square_sha256": "f766501bc6f10fd63872cc26224bbc65ada1171910ab7371443b4bb9cc0c6ba7"
+        },
+        "sound_slots": {
+          "bytes": 36,
+          "equal": true,
+          "circle_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+          "square_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5"
+        }
+      }
+    }
+  },
+  "battle_rng_draw_sequence_identical": true,
+  "post_animation_observed_vm_route": {
+    "commands": 430,
+    "identical": true,
+    "sha256": "15ab20cca1e2eec6905094b0c7f342dadea49ec180cbb3c10341ed48b4c0f7d2",
+    "all_vm_variants_observed": false
+  },
+  "selected_terminal_differences": {
+    "other_flags": {
+      "circle": 6180,
+      "square": 4132
+    },
+    "rng_seed": {
+      "circle": 35847,
+      "square": 34454
+    }
+  },
+  "original_inputs_unchanged": true,
+  "native_implementation": false,
+  "scope": "Single saved counter-confirmation row; circle/square pair plus two 120-frame negative cases",
+  "limits": [
+    "other menus/player attack prompt",
+    "physical controller repeat emission not seen in the preheld negative run",
+    "runtime restore/reset/cancel/repress and second-battle reuse",
+    "special battle types",
+    "complete SPU or full RAM equivalence"
+  ]
+}
