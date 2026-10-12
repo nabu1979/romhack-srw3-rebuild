@@ -1,0 +1,13 @@
+{
+  "status": "PASS_WITH_BOUNDED_LIMITS",
+  "independent_audit_normal_and_optimized_identical": true,
+  "independent_audit_sha256": "ec8a2fd91a81b5aa085b14d237997c538b755ff9e4421fdd8ea03365a5b1b8ef",
+  "synthetic_tests_each_mode": 6,
+  "actual_in_memory_negative_controls_each_mode": 7,
+  "new_game_runs": 0,
+  "producer_tests_private_input_dependent": true,
+  "test_logs_sha256": {
+    "tests-normal.log": "dcd2147edfda2291b456dfb6d9f3021f0fed07760d5a1c8869fc5446f30e28fe",
+    "tests-optimized.log": "dcd2147edfda2291b456dfb6d9f3021f0fed07760d5a1c8869fc5446f30e28fe"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "self-authored-code-tests-report-numeric-hash-only",
+  "game_assets_or_trace_or_patch_bytes_included": false,
+  "new_game_runs": 0,
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 4960,
+      "sha256": "d36d4547c182bbef305929e5b1ff845ca06dfa96b1b398b81fbff54a500b0471"
+    },
+    {
+      "path": "audit.json",
+      "bytes": 31826,
+      "sha256": "ec8a2fd91a81b5aa085b14d237997c538b755ff9e4421fdd8ea03365a5b1b8ef"
+    },
+    {
+      "path": "audit_integrated.py",
+      "bytes": 25312,
+      "sha256": "1252bffccf34d4eac7d7363f62818cbd69d78865b4ec7187473060115cc76683"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 1144,
+      "sha256": "03b623db0dd4b520b63ca294d8428cea4ef2d816cc394bee38f37ceac4cc78a7"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 575,
+      "sha256": "e5b4252c68137bc3e660e15b5ef851ad9a6ea2f0e7c1bdd0eb92b4705ea2e326"
+    }
+  ]
+}

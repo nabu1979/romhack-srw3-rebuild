@@ -285,6 +285,8 @@
     "frames/repack-assessment/publication_manifest.json": "7ba874cf9c735b1c3373d74af48bf9892974175838ff4ecf608052769db2b959",
     "frames/runtime-prototype/publication_manifest.json": "c05b0eac0807fff1539b07fd590228995e9cb8b1a75a3a57e855bcbb4e433cac",
     "frames/runtime-review/publication_manifest.json": "920af57fbf18629aa1beaa406e501d5ac868653ef541654de2ea74c049c97893",
+    "integrated/opening-frames/publication_manifest.json": "e89a5b2239bb38dbb9a32386a39db488fac8f8183fc33ff8177d6b74f1d37885",
+    "integrated/opening-frames-review/publication_manifest.json": "81f971398b22bfd2c828488f9bffbcdc8f1c03061a03649cb6a8f7dd5bc6d375",
     "opening-telop/fastforward-prototype/publication_manifest.json": "26b8fb5bb7aef471e2a6c58ecb3642aa7109119ed2345a61707761754ed92d5b",
     "opening-telop/fastforward-review/publication_manifest.json": "dd0b6a0d2587acb0dfec26c472b8d8760edc579be3b6f71dc5abd8a8d7870185",
     "opening-telop/native-disc-patch/distribution-patch/publication_manifest.json": "42636f05c7802150c4033ac88e7c9780ceb55f281cb08edfb0e414808f34089c",
@@ -760,6 +762,163 @@
         "raw_disc_negative_controls": 9,
         "saved_audit_and_disc_reports_equal": true,
         "new_game_runs": 0
+      }
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
+  },
+  "opening_dialogue_frame_integrated_trial": {
+    "status": "PASS_WITH_BOUNDED_LIMITS",
+    "producer": "integrated/opening-frames/REPORT_ja.md",
+    "independent_review": "integrated/opening-frames-review/REPORT_ja.md",
+    "natural_boot_runs": 1,
+    "runtime_pc_gpr_ram_writes": 0,
+    "component_change_intersection_bytes": 0,
+    "exe_changed_bytes": 70005,
+    "scenario_changed_bytes": 6,
+    "disc_changed_sectors": 52,
+    "opening_r1_hold_release_and_start_priority_observed": true,
+    "circle_retested_in_integrated_run": false,
+    "opening_narration_requests": 0,
+    "cleanup_frame": 8495,
+    "next_vm_frame": 8496,
+    "dialogue_close_frame": 10202,
+    "final_frame": 10322,
+    "postclear_capture_pairs_equal": 111,
+    "postclear_primitive_count_equal": 34380,
+    "active_frame_borders": 182,
+    "f_border_opaque_pixels_equal": 1070524,
+    "face_pixels_equal": 291200,
+    "font_color_classified_pixels_equal": 182005,
+    "intentionally_time_shifted_intro_capture_pairs": 8,
+    "inactive_raster_differences": [
+      {
+        "frame": 8535,
+        "changed_bytes": 8156,
+        "whole_screen_equal": true
+      }
+    ],
+    "clut_transfer_count_before_after": [
+      8027,
+      7999
+    ],
+    "clut_transfers_after_boundary_both": 1560,
+    "asynchronous_pc_differences": 645,
+    "all_state_or_instruction_lockstep_claimed": false,
+    "other_features_integrated": false,
+    "all_scene_hardware_verified": false,
+    "source_revalidation": [
+      {
+        "optimized": false,
+        "private_input_test_methods": 15,
+        "skipped": 0,
+        "public_source_only_syntax_checked": true,
+        "private_inputs_required_for_all_test_methods": true,
+        "saved_analysis_core_equal": true,
+        "separate_evidence_metadata": [
+          "build",
+          "patch",
+          "tests"
+        ],
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "private_input_test_methods": 15,
+        "skipped": 0,
+        "public_source_only_syntax_checked": true,
+        "private_inputs_required_for_all_test_methods": true,
+        "saved_analysis_core_equal": true,
+        "separate_evidence_metadata": [
+          "build",
+          "patch",
+          "tests"
+        ],
+        "new_game_runs": 0
+      }
+    ],
+    "review_revalidation": [
+      {
+        "optimized": false,
+        "synthetic_test_methods": 6,
+        "skipped": 0,
+        "private_input_actual_negatives": 7,
+        "public_source_copy_syntax_checked": true,
+        "saved_independent_audit_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "synthetic_test_methods": 6,
+        "skipped": 0,
+        "private_input_actual_negatives": 7,
+        "public_source_copy_syntax_checked": true,
+        "saved_independent_audit_equal": true,
+        "new_game_runs": 0
+      }
+    ],
+    "packaging": {
+      "tool": {
+        "version": "chdman 0.276",
+        "sha256": "85f0dbb1d75ab10c64291c2481e7370103b956a9e795f4278e47421e306a6c18",
+        "createcd_np": 2
+      },
+      "source_inputs_unchanged": true,
+      "fresh_patch_replay_byte_equal": true,
+      "chd_verify": true,
+      "chd_roundtrip_bin_byte_equal": true,
+      "cue_track_index_equal": true,
+      "chd_direct_boot_test": false,
+      "split_bytes": 104857600,
+      "split_reassembly_sha256_equal": true,
+      "image_zip_single_chd_crc_and_hash_pass": true,
+      "patch_zip_allowlist_crc_and_bytes_pass": true
+    },
+    "chd": {
+      "bytes": 347568175,
+      "sha256": "e4e4f63c4902798cf42bf9079bfdcf775b202faaed867e012ea2fda2ac2bf0e5"
+    },
+    "image_zip": {
+      "bytes": 347568361,
+      "sha256": "f30e6032eb211061cf4db6935f276851f9f18f2899d4bc454948a4d6beaa574d"
+    },
+    "delivery_files": [
+      {
+        "name": "srw3-opening-frames-native-test-20261012-README.txt",
+        "bytes": 2414,
+        "sha256": "7f0f710fb41e36ece94811ad66a56c3e918f240fd519f50a5c0212045709d8d3"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-image.zip.001",
+        "bytes": 104857600,
+        "sha256": "95de945fad2ae2ee7947af974f2215b2ab07ac759bbce6bcc019238d73116ca7"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-image.zip.002",
+        "bytes": 104857600,
+        "sha256": "e0b7240d9b1430cca5a7170e5442ec72fbc6a476dd1d6d2febdb7f3e8c75eb32"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-image.zip.003",
+        "bytes": 104857600,
+        "sha256": "ded8d133a24f65a2c29c722b3bd6ebd6787a6363b2e76c69410335af7698f350"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-image.zip.004",
+        "bytes": 32995561,
+        "sha256": "0cfe5f675227b44df96cf8adb15ce06518b189e5eed808d64f06ee75a7b78077"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-patch.zip",
+        "bytes": 126703,
+        "sha256": "d0f47456a8b642a2f2a4a2c84457b5f5716e90be571519cea8f20eefdd18e187"
+      },
+      {
+        "name": "srw3-opening-frames-native-test-20261012-SHA256SUMS.txt",
+        "bytes": 824,
+        "sha256": "02b0930b6cdef75baea2cd8f3277bccd462f95215533100e71a1f9a3274f8709"
       }
     ],
     "cpu_fixture_totals_unchanged": {

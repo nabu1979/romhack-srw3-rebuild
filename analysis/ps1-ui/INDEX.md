@@ -6,9 +6,9 @@
 
 ## 現在の入口
 
-- 冒頭テロップ: 6ナレーション呼出し、別BGM経路、既存の早期終了とsignal寿命を同定。早送りの独立runtime試作は下記で限定確認。常設化と音源内の混在確認は未完了。
+- 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
 - 各話タイトル: 第3次第1話のmap背景→独立title→音声要求/共用idle待ち→map復帰→配置を900frame自然再開で観測。F第1話も自然観測し、配置済みmap上のtitleから開始会話・操作loopへ進む順を確認した。
-- 顔/会話フレーム: 共通40×8枠とFとの差を同定。F枠mapに加え必要tile/CLUTの選択移植が必要。共有資源の安全な割当は未確定。
+- 顔/会話フレーム: 元UI pool内の再配置でF風の上下枠をnative化し、代表1場面を導入テロップ版と統合した。[独立監査](integrated/opening-frames-review/REPORT_ja.md)で顔/文字/全対象外周を照合。全画面と未知consumerの所有は未証明。
 - 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。演出省略本体と特殊境界は未実装。
 
 ## 読み方と再現上の制約
@@ -101,3 +101,11 @@ RAM試作のmap dispatchはtemplate4/5限定だが、pool案は共通resource0�
 意図したfont/record住所の移動は名前付きfieldだけ正規化。11,806共通eventの非同期PC差685（入力8、state_change673、progress3、map_change1）は開示し、それ以外fieldは一致。命令lockstepとはしない。初回atlasも変わり、menu3枚は候補側観測のみ、既知AddPrimのmenu捕捉0を安全性証明にしない。
 
 公開only host検査はproducer18・review12、実データ負対照はproducer9・review32を通常/-Oで確認。保存再解析・EXE再構築と公開evidence一致、追加game runなし。従来SFC501/PS1973 CPU fixtureへ加算しない。resource0/bank7のglobal置換、dedup pointer identity、未知consumer、全話・実機・導入テロップとの統合は別条件として残す。次は承認済み導入nativeとの代表統合1本で、全画面探索へは広げない。
+
+## 導入テロップとF風枠の統合試遊候補
+
+[統合code・1回の自然起動](integrated/opening-frames/REPORT_ja.md) / [最小独立監査](integrated/opening-frames-review/REPORT_ja.md)。導入323B＋枠69,682BのEXE実変更・所有範囲は衝突0。導入callback、font90,112B、非対象70UI mapsを保持。52sectorだけの変更媒体を自然ロードし、注入なしでR1保持/解除・START優先・ナレーション0と代表会話を確認した。
+
+cleanup8495→次VM8496を実測し、同じ絶対frame以降111標本全画素、34,380primitive、182枠のF外周1,070,524画素、顔291,200画素、文字色182,005画素を照合。導入中8標本は時間変化の対象として別扱い。非activeのf8535 raster8156B差、前半CLUT転送−28、後半非同期PC645差を開示し、全state同一とはしない。15testsはprivate入力依存で、公開only synthetic15という集計にはしない。
+
+別名のprivate試遊包装はCHD verify・全BIN roundtrip・track/index・ZIP CRC/分割再結合・原本からの差分再生を確認。CHD自体の直接起動、全話/全画面/実機は未確認。先行の「導入との統合未確認」は各単体段階の履歴であり、この1起動が限定的な後続根拠となる。4要件すべての完成や戦闘移植の組込みを意味しない。

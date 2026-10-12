@@ -1,0 +1,62 @@
+{
+  "schema": "self-authored-source-numeric-evidence-only-v1",
+  "private_payloads_included": false,
+  "emulator_launches": 1,
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 4927,
+      "sha256": "683abf770936b2833a5b5f7f180167f565aaf503868623b0cc3970f4a2f5f7cb"
+    },
+    {
+      "path": "analyze_integrated.py",
+      "bytes": 15720,
+      "sha256": "dbe63f80a8c15bbdd9186fd332ff2a08121651da30650d30a200ecfebd340142"
+    },
+    {
+      "path": "apply_patch.py",
+      "bytes": 11602,
+      "sha256": "710e5bff8deff1a43581ed45c0b020981011d8a227d2fed6ba05f18b53ab0709"
+    },
+    {
+      "path": "build_integrated.py",
+      "bytes": 8229,
+      "sha256": "38a355596bbcdb4c4feb9e83c79db739c53f3561da52f35022d59989439eb9cf"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 9126,
+      "sha256": "5eceddf5975caad1dd1623d96880a043e48b54f2ba95d4846a511ba82b94f570"
+    },
+    {
+      "path": "observe_frames.lua",
+      "bytes": 11442,
+      "sha256": "57eb280529f56c085e3936ec2ff940aa1c32df823712940315a06324b10134ae"
+    },
+    {
+      "path": "observe_integrated.lua",
+      "bytes": 239,
+      "sha256": "beebfc9ac1ff692b66200ec61004936f6586d54fde2ad99b6e58d91458060134"
+    },
+    {
+      "path": "observe_opening.lua",
+      "bytes": 13138,
+      "sha256": "6fdfb2cd74bbd9ff29d19e1cb9e38b919bd2c97563c60d475f45cc83a5e2056e"
+    },
+    {
+      "path": "prepare_patch.py",
+      "bytes": 4070,
+      "sha256": "de23f04fc67b9717b2044dfd19438b4060b7c7b81c24b549ce86656379287c7a"
+    },
+    {
+      "path": "run_integrated.py",
+      "bytes": 6301,
+      "sha256": "5aafa021509653066c4dedc8cd6dfa73b2e6b4ca1f0a15ecddcb2a658c353582"
+    },
+    {
+      "path": "test_integrated.py",
+      "bytes": 3987,
+      "sha256": "72417ed914c542ebd6f4d9128ba75c36883522bf61a481cf3ba3a860348338a4"
+    }
+  ]
+}

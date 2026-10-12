@@ -166,6 +166,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [枠native限定試作](analysis/ps1-ui/frames/native-prototype/REPORT_ja.md)と[独立監査](analysis/ps1-ui/frames/native-review/REPORT_ja.md)では、再配置した媒体からRAM注入なしで自然起動し、代表上下会話close後120framesまで確認した。119標本画面がRAM試作と一致し、原版の顔・文字色画素も保持した。枠のみの別候補で、冒頭テロップとの統合・全画面・menu原版比較は未確認。
 
+[導入テロップ＋F風会話枠の統合試遊候補](analysis/ps1-ui/integrated/opening-frames/REPORT_ja.md)を1回自然起動し、R1保持/解除・START優先・ナレーション除外から代表上下会話まで確認した。[独立監査](analysis/ps1-ui/integrated/opening-frames-review/REPORT_ja.md)でも会話以降111標本画面の一致を確認。各話タイトル・□戦闘skip・戦闘移植・武器改造除外はこの媒体へ未組込。全話/全画面/実機、CHD直接起動は未確認で、BIN起動とCHDからの全byte復元一致までの限定試遊版である。
+
 ## リポジトリ上の扱い
 
 市販ゲームのROM、ディスクイメージ、BIOS、その他権利者のゲームデータそのものはリポジトリに保存しない。解析結果、ツール、パッチ、ドキュメント等を管理対象とする。

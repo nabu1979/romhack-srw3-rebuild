@@ -1,20 +1,20 @@
 {
-  "scope": "UI comparison, opening native and separate bounded frame native candidate; no original assets",
+  "scope": "UI comparison and bounded opening/dialogue-frame native integration; no original assets",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 15147,
-      "sha256": "7ecbeae36f7c5ada92f8624387b67dcd80350397bc3d97749248750b79474e99"
+      "bytes": 16718,
+      "sha256": "565c798e92d8c322bbb3c07414340cd6692cd7ae7f5d268a1c8d023bc1c331fe"
     },
     {
       "path": "REPORT.md",
-      "bytes": 7798,
-      "sha256": "6b638296d75be8e71ce2ed96204df3cbd1b33bf6713813f8c91d010d0a91a5e9"
+      "bytes": 8169,
+      "sha256": "48cedf39e7859770df1a32eab3ed236959f0954f95dbff9bdff468d86b8b75d5"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 25074,
-      "sha256": "a564ad8e41aebacf4e773c23503a85b8f11b9e225c0d275fa47b65f722a1da2a"
+      "bytes": 30590,
+      "sha256": "8e8245501b5c56310d90c0b4b7b4b830c860f10483c541b3d024b35dc4ae04e4"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -635,6 +635,106 @@
       "path": "frames/runtime-review/validation.json",
       "bytes": 1870,
       "sha256": "5a5fb9f4703647436bd1c0bd2b416b44b5059b39c3aa3782674b10957d2798f6"
+    },
+    {
+      "path": "integrated/opening-frames/REPORT_ja.md",
+      "bytes": 4927,
+      "sha256": "683abf770936b2833a5b5f7f180167f565aaf503868623b0cc3970f4a2f5f7cb"
+    },
+    {
+      "path": "integrated/opening-frames/SHA256SUMS.json",
+      "bytes": 1105,
+      "sha256": "98de73c4c66b9dbb14525a2a70e9af4d37b9c54aa9de8ea81927284b12b503b0"
+    },
+    {
+      "path": "integrated/opening-frames/analyze_integrated.py",
+      "bytes": 15720,
+      "sha256": "dbe63f80a8c15bbdd9186fd332ff2a08121651da30650d30a200ecfebd340142"
+    },
+    {
+      "path": "integrated/opening-frames/apply_patch.py",
+      "bytes": 11602,
+      "sha256": "710e5bff8deff1a43581ed45c0b020981011d8a227d2fed6ba05f18b53ab0709"
+    },
+    {
+      "path": "integrated/opening-frames/build_integrated.py",
+      "bytes": 8229,
+      "sha256": "38a355596bbcdb4c4feb9e83c79db739c53f3561da52f35022d59989439eb9cf"
+    },
+    {
+      "path": "integrated/opening-frames/evidence.json",
+      "bytes": 9126,
+      "sha256": "5eceddf5975caad1dd1623d96880a043e48b54f2ba95d4846a511ba82b94f570"
+    },
+    {
+      "path": "integrated/opening-frames/observe_frames.lua",
+      "bytes": 11442,
+      "sha256": "57eb280529f56c085e3936ec2ff940aa1c32df823712940315a06324b10134ae"
+    },
+    {
+      "path": "integrated/opening-frames/observe_integrated.lua",
+      "bytes": 239,
+      "sha256": "beebfc9ac1ff692b66200ec61004936f6586d54fde2ad99b6e58d91458060134"
+    },
+    {
+      "path": "integrated/opening-frames/observe_opening.lua",
+      "bytes": 13138,
+      "sha256": "6fdfb2cd74bbd9ff29d19e1cb9e38b919bd2c97563c60d475f45cc83a5e2056e"
+    },
+    {
+      "path": "integrated/opening-frames/prepare_patch.py",
+      "bytes": 4070,
+      "sha256": "de23f04fc67b9717b2044dfd19438b4060b7c7b81c24b549ce86656379287c7a"
+    },
+    {
+      "path": "integrated/opening-frames/publication_manifest.json",
+      "bytes": 1822,
+      "sha256": "e89a5b2239bb38dbb9a32386a39db488fac8f8183fc33ff8177d6b74f1d37885"
+    },
+    {
+      "path": "integrated/opening-frames/run_integrated.py",
+      "bytes": 6301,
+      "sha256": "5aafa021509653066c4dedc8cd6dfa73b2e6b4ca1f0a15ecddcb2a658c353582"
+    },
+    {
+      "path": "integrated/opening-frames/test_integrated.py",
+      "bytes": 3987,
+      "sha256": "72417ed914c542ebd6f4d9128ba75c36883522bf61a481cf3ba3a860348338a4"
+    },
+    {
+      "path": "integrated/opening-frames-review/REPORT_ja.md",
+      "bytes": 4960,
+      "sha256": "d36d4547c182bbef305929e5b1ff845ca06dfa96b1b398b81fbff54a500b0471"
+    },
+    {
+      "path": "integrated/opening-frames-review/SHA256SUMS.json",
+      "bytes": 541,
+      "sha256": "2df11f55142011e7bb629e8ccdbe70e86c514e81c2858a33825e5ebecd5bd8ba"
+    },
+    {
+      "path": "integrated/opening-frames-review/audit.json",
+      "bytes": 31826,
+      "sha256": "ec8a2fd91a81b5aa085b14d237997c538b755ff9e4421fdd8ea03365a5b1b8ef"
+    },
+    {
+      "path": "integrated/opening-frames-review/audit_integrated.py",
+      "bytes": 25312,
+      "sha256": "1252bffccf34d4eac7d7363f62818cbd69d78865b4ec7187473060115cc76683"
+    },
+    {
+      "path": "integrated/opening-frames-review/publication_manifest.json",
+      "bytes": 909,
+      "sha256": "81f971398b22bfd2c828488f9bffbcdc8f1c03061a03649cb6a8f7dd5bc6d375"
+    },
+    {
+      "path": "integrated/opening-frames-review/test_audit.py",
+      "bytes": 1144,
+      "sha256": "03b623db0dd4b520b63ca294d8428cea4ef2d816cc394bee38f37ceac4cc78a7"
+    },
+    {
+      "path": "integrated/opening-frames-review/validation.json",
+      "bytes": 575,
+      "sha256": "e5b4252c68137bc3e660e15b5ef851ad9a6ea2f0e7c1bdd0eb92b4705ea2e326"
     },
     {
       "path": "opening-telop/fastforward-prototype/README.md",

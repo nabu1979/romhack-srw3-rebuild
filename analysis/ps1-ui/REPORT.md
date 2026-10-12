@@ -2,6 +2,8 @@
 
 ## 結論
 
+最新は[導入テロップ＋F風枠の統合試遊候補](integrated/opening-frames/REPORT_ja.md)。変更媒体の1起動と[独立監査](integrated/opening-frames-review/REPORT_ja.md)で代表会話まで限定確認した。以前の未統合表現は各単体試作時点を示す。タイトル・戦闘アニメ省略・戦闘移植の組込みは未完了。
+
 会話枠の後続: [native限定候補](frames/native-prototype/REPORT_ja.md)は変更媒体からの自然起動1回を[独立監査](frames/native-review/REPORT_ja.md)で確認。先行RAM/容量段階の未native表現を更新する根拠で、全画面や導入テロップとの統合成功ではない。
 
 会話枠の最新限定結果: [1場面RAM表示](frames/runtime-prototype/REPORT_ja.md)と[全capture独立監査](frames/runtime-review/REPORT_ja.md)は合格。[既存poolの静的再配置](frames/repack-assessment/REPORT_ja.md)は67bytes余りだが、native自然ロードと恒久所有は別検証。以下の先行段階の未実装表現は履歴として読む。
