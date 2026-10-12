@@ -181,8 +181,8 @@ producer解析器は顔差の集計のみ、外周良好1枚のみでもpassす�
 
 4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](../analysis/ps1-ui/battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](../analysis/ps1-ui/battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。
 
-### □skip native化: 起動比較後、実ゲームの配置衝突を特定
+### □skip native化: 再配置後の読取り診断で保留
 
-[有限診断](../analysis/ps1-ui/battle-skip/native-build/runtime-diagnostic/REPORT_ja.md)では、最初のmap前に元ゲームの背景展開がhelper末尾ではなく先頭380 Bへ重なることを検出し、書込み前に停止した。旧4096 B配置は不採用。原入力98件は不変で、native戦闘の○／□比較はまだ成立していない。失敗した監視条件と修正も保存した。
+[新配置媒体](../analysis/ps1-ui/battle-skip/native-build/shifted-layout/public/README_ja.md)は原BOOT・素材を保ち、旧版との差3sectorで生成・監査した。[実行診断](../analysis/ps1-ui/battle-skip/native-build/shifted-runtime/REPORT_ja.md)では、最初のmap前に背景画像列の次header候補とhelper先頭が一致し、原処理が4 B読もうとする地点で停止した。書込み衝突とは区別し、読取りの安全性・新配置の採用は未認定。101入力pinは不変。
 
-[起動比較と現状](../analysis/ps1-ui/battle-skip/native-build/STATUS_ja.md)で通常比約6.974 guest秒遅かったwrapperは、引き続き使い捨て検証用に限定する。既知の展開末尾の直後へ380 Bだけ移す候補は同じ予約内に収まり、旧／新各55件の命令モデル検査を通常／-Oで通過したが、実gameでのstack・他writer・寿命は未確認。repoは自作source・hash・集約のみ。
+残る戻り分岐・caller継続の解析が環境側の内容審査で中断したため、同解析と後続実行は保留。native通常／□戦闘比較は未成立で、未知Readを許可して先へ進めていない。完了済みsource・集約のみ保存した。約6.974 guest秒の起動増があるwrapperは製品搬入に不採用のまま。

@@ -1,0 +1,18 @@
+{
+  "schema": "srw3-square-shifted-source-lineage-v1",
+  "frozen_sources": {
+    "battle-skip/native-build/boot-guard/public/v2/loader.py": "f104d2e9f1f9f14043b2f3eb92580d4e023e8affcceea7ca168d88620115400d",
+    "battle-skip/native-build/boot-guard/public/v2/fixture.py": "7161a0e7600efd4a905aba48399debda336d97b5800884a8b183c6bdee8ffbef",
+    "battle-skip/native-build/boot-guard/public/v2/mips_model.py": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57",
+    "battle-skip/native-build/boot-guard/public/v2/test_loader.py": "80c1f842d2b202c2d728b87de7a9cfb6f2fb4ede81fbdb7b8d0d384f81742bc7",
+    "battle-skip/native-build/boot-guard/public/v2/test_reduced.py": "69b89939ae714cef4f580bf826431f731c6438221f3de24d08d47823b95a6291",
+    "battle-skip/native-build/loader/public/loader.py": "67984cff2599ceb204202075b3cf2c979509873301028ca95fe719c6fab325b5",
+    "battle-skip/native-build/boot-guard/public/loader.py": "650d8699ee106d95a5986b1fb8ad4b99b2dd9fa01d315e7cbd4a8f1d6dab5e4f",
+    "battle-skip/native-build/media/public/build_reduced_media.py": "3fa8799b57f48da8070669b294844fd16e3398594749b304fa483ee68d42914c",
+    "battle-skip/native-build/media/public/test_media.py": "808c7b0cf217af15038e1c7ab9eebe701a1d93c236de0a1b86aa061b28efc20b"
+  },
+  "loader_only_source_change": "AUX 801F6004 to 801F6180; STATE 801F6FC4 to 801F7140",
+  "builder_derivation": "Frozen reduced builder; new helper pins/owner/path and old-vs-new exact difference audit; frozen prior pins retained separately.",
+  "original_source_files_changed": false,
+  "source_tree_only": true
+}

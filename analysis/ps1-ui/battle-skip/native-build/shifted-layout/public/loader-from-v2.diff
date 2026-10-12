@@ -1,0 +1,11 @@
+--- frozen-v2/loader.py
++++ shifted/loader.py
+@@ -17,7 +17,7 @@
+ import struct
+ import zlib
+ 
+-BASE, SCRATCH, AUX, STATE = 0x801e8000, 0x801e8800, 0x801f6004, 0x801f6fc4
++BASE, SCRATCH, AUX, STATE = 0x801e8000, 0x801e8800, 0x801f6180, 0x801f7140
+ REG='zero at v0 v1 a0 a1 a2 a3 t0 t1 t2 t3 t4 t5 t6 t7 s0 s1 s2 s3 s4 s5 s6 s7 t8 t9 k0 k1 gp sp fp ra'.split()
+ R={r:i for i,r in enumerate(REG)}
+ PRESERVE=['ra','gp','a0','a1']+[f's{i}' for i in range(8)]+['fp']
