@@ -1,0 +1,55 @@
+test_modes_rejected (test_analysis.ComparisonTests.test_modes_rejected) ... ok
+test_same_run_rejected_before_io (test_analysis.ComparisonTests.test_same_run_rejected_before_io) ... ok
+test_duplicate (test_analysis.DrawTests.test_duplicate) ... ok
+test_empty (test_analysis.DrawTests.test_empty) ... ok
+test_hidden_drawn (test_analysis.DrawTests.test_hidden_drawn) ... ok
+test_partial (test_analysis.DrawTests.test_partial) ... ok
+test_renderer_cache_difference_allowed (test_analysis.DrawTests.test_renderer_cache_difference_allowed) ... ok
+test_valid (test_analysis.DrawTests.test_valid) ... ok
+test_wrong_callback (test_analysis.DrawTests.test_wrong_callback) ... ok
+test_wrong_logical (test_analysis.DrawTests.test_wrong_logical) ... ok
+test_wrong_shape (test_analysis.DrawTests.test_wrong_shape) ... ok
+test_empty (test_analysis.FlowTests.test_empty) ... ok
+test_logical_reorder (test_analysis.FlowTests.test_logical_reorder) ... ok
+test_missing_logical (test_analysis.FlowTests.test_missing_logical) ... ok
+test_missing_thread (test_analysis.FlowTests.test_missing_thread) ... ok
+test_partial (test_analysis.FlowTests.test_partial) ... ok
+test_thread_reorder (test_analysis.FlowTests.test_thread_reorder) ... ok
+test_unknown_opcode (test_analysis.FlowTests.test_unknown_opcode) ... ok
+test_valid (test_analysis.FlowTests.test_valid) ... ok
+test_duplicate (test_analysis.VisualTests.test_duplicate) ... ok
+test_empty (test_analysis.VisualTests.test_empty) ... ok
+test_truncated (test_analysis.VisualTests.test_truncated) ... ok
+test_valid (test_analysis.VisualTests.test_valid) ... ok
+test_baseline_never_accelerates (test_policy.TestPolicy.test_baseline_never_accelerates) ... ok
+test_default_normal (test_policy.TestPolicy.test_default_normal) ... ok
+test_every_signal_blocks (test_policy.TestPolicy.test_every_signal_blocks) ... ok
+test_held_doubles (test_policy.TestPolicy.test_held_doubles) ... ok
+test_pressed_alone_does_not_latch (test_policy.TestPolicy.test_pressed_alone_does_not_latch) ... ok
+test_reject_invalid (test_policy.TestPolicy.test_reject_invalid) ... ok
+test_release_returns_normal (test_policy.TestPolicy.test_release_returns_normal) ... ok
+test_second_update_cannot_recur (test_policy.TestPolicy.test_second_update_cannot_recur) ... ok
+test_skip_latch_stays_normal (test_policy.TestPolicy.test_skip_latch_stays_normal) ... ok
+test_start_and_circle_win (test_policy.TestPolicy.test_start_and_circle_win) ... ok
+test_body_missing (test_saved.SavedTests.test_body_missing) ... ok
+test_body_offscreen (test_saved.SavedTests.test_body_offscreen) ... ok
+test_body_transformed (test_saved.SavedTests.test_body_transformed) ... ok
+test_double_renderer (test_saved.SavedTests.test_double_renderer) ... ok
+test_empty_checks (test_saved.SavedTests.test_empty_checks) ... ok
+test_false_check (test_saved.SavedTests.test_false_check) ... ok
+test_false_comparison (test_saved.SavedTests.test_false_comparison) ... ok
+test_missing_comparison (test_saved.SavedTests.test_missing_comparison) ... ok
+test_missing_run (test_saved.SavedTests.test_missing_run) ... ok
+test_missing_signal (test_saved.SavedTests.test_missing_signal) ... ok
+test_no_acceleration (test_saved.SavedTests.test_no_acceleration) ... ok
+test_original_changed (test_saved.SavedTests.test_original_changed) ... ok
+test_progression_hash_drift (test_saved.SavedTests.test_progression_hash_drift) ... ok
+test_relabel (test_saved.SavedTests.test_relabel) ... ok
+test_short_post_observation (test_saved.SavedTests.test_short_post_observation) ... ok
+test_valid (test_saved.SavedTests.test_valid) ... ok
+test_wrong_mode (test_saved.SavedTests.test_wrong_mode) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.005s
+
+OK

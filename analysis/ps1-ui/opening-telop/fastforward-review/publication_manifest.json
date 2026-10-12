@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "status": "frozen_public_allowlist",
+  "scope": "Independent audit source, synthetic tests, numerical/hash evidence and short report; no game payloads",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "bytes": 5246,
+      "sha256": "c6034c9095c4c39e5c60403d04191aca7cf3c2c8a2289788ec1ac52ad391fc7d"
+    },
+    {
+      "path": "audit_fastforward.py",
+      "bytes": 32685,
+      "sha256": "63e48564692fd5b3ec832c8d856e0d94769f6b8e0d225cd8d55ee9f61897e522"
+    },
+    {
+      "path": "verify_public.py",
+      "bytes": 3415,
+      "sha256": "3ed9875b67b271e0b41a5a04b63de54766544bb546b0c259c753e69e5ec106a1"
+    },
+    {
+      "path": "test_review.py",
+      "bytes": 1485,
+      "sha256": "841d63ef22ba98cda6d07bfd694d3868ea8fd21a16ab34b98a2275d621e6cd74"
+    },
+    {
+      "path": "body-geometry.json",
+      "bytes": 11000,
+      "sha256": "3c17f72e384a5e00d6476c170f544955910d0447d70ff4724bfff8765b88264c"
+    },
+    {
+      "path": "audit-normal.json",
+      "bytes": 27106,
+      "sha256": "e6e306a970dd5bf99ec6ae702960f86903f3cc8420dee31586cbcc44186150e9"
+    },
+    {
+      "path": "audit-optimized.json",
+      "bytes": 27106,
+      "sha256": "e6e306a970dd5bf99ec6ae702960f86903f3cc8420dee31586cbcc44186150e9"
+    },
+    {
+      "path": "host-normal.txt",
+      "bytes": 557,
+      "sha256": "b1b6fc663204d08d172e94720ea0defd157a8788b6fe71a8a56235acf068d552"
+    },
+    {
+      "path": "host-optimized.txt",
+      "bytes": 557,
+      "sha256": "b1b6fc663204d08d172e94720ea0defd157a8788b6fe71a8a56235acf068d552"
+    },
+    {
+      "path": "relocation-validation.json",
+      "bytes": 2652,
+      "sha256": "bfdcba8f8d3b25cebf3389b4967f259d686e3233150401cf51ea46464ba04112"
+    }
+  ]
+}

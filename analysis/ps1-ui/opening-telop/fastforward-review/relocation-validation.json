@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "producer_allowlist_files": 19,
+  "producer_files_with_manifests": 21,
+  "review_sources_and_reports_staged": 9,
+  "private_or_archive_files_in_public_stage": false,
+  "public_only_verify_passed": true,
+  "host_tests_normal_passed": true,
+  "host_tests_optimized_passed": true,
+  "checks": {
+    "producer_host_normal": {
+      "passed": true,
+      "output_sha256": "4f37b23f2065cfacce05ed375cbdfae412691b8f58ec18bb9c3a33baf8470b0b",
+      "test_count": 50
+    },
+    "producer_host_optimized": {
+      "passed": true,
+      "output_sha256": "4f37b23f2065cfacce05ed375cbdfae412691b8f58ec18bb9c3a33baf8470b0b",
+      "test_count": 50
+    },
+    "review_host_normal": {
+      "passed": true,
+      "output_sha256": "36fc17423f80abb613db68238228096661727341a2b2c673eb691a4e26ae73da",
+      "test_count": 5
+    },
+    "review_host_optimized": {
+      "passed": true,
+      "output_sha256": "b1b6fc663204d08d172e94720ea0defd157a8788b6fe71a8a56235acf068d552",
+      "test_count": 5
+    },
+    "producer_saved_normal": {
+      "passed": true,
+      "result": {
+        "status": "PASS",
+        "public_files": 19,
+        "runtime_reexecuted": false,
+        "private_data_required": false
+      }
+    },
+    "producer_saved_optimized": {
+      "passed": true,
+      "result": {
+        "status": "PASS",
+        "public_files": 19,
+        "runtime_reexecuted": false,
+        "private_data_required": false
+      }
+    }
+  },
+  "runtime_reexecuted": false,
+  "original_inputs_modified": false,
+  "existing_record_revalidation": {
+    "status": "PASS",
+    "new_game_execution": false,
+    "private_requirements": {
+      "run_directories": 8,
+      "original_files": [
+        "boot.exe",
+        "3_SCE.BIN"
+      ],
+      "disc_bios_app_required": false,
+      "old_archives_or_intermediate_json_required": false
+    },
+    "checks": {
+      "producer_normal": {
+        "status": "PASS",
+        "exact_result_reproduced": true,
+        "stdout_sha256": "9628f6dbe91ca5d9cf0b8f5447e1cea1397a869624393bf5aa246d44a8dd587e"
+      },
+      "producer_optimized": {
+        "status": "PASS",
+        "exact_result_reproduced": true,
+        "stdout_sha256": "9628f6dbe91ca5d9cf0b8f5447e1cea1397a869624393bf5aa246d44a8dd587e"
+      },
+      "review_normal": {
+        "status": "PASS",
+        "exact_result_reproduced": true,
+        "stdout_sha256": "e6e306a970dd5bf99ec6ae702960f86903f3cc8420dee31586cbcc44186150e9"
+      },
+      "review_optimized": {
+        "status": "PASS",
+        "exact_result_reproduced": true,
+        "stdout_sha256": "e6e306a970dd5bf99ec6ae702960f86903f3cc8420dee31586cbcc44186150e9"
+      }
+    }
+  }
+}

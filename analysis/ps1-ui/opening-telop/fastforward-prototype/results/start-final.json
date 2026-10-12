@@ -1,0 +1,183 @@
+{
+  "passed": true,
+  "checks": {
+    "same_fixed_inputs": true,
+    "same_bgm_api": true,
+    "same_sound_commands": true,
+    "same_final_bgm": true,
+    "baseline_skip_64_logical_updates": true,
+    "candidate_skip_64_logical_updates": true,
+    "pre_skip_common_logical_states_equal": true
+  },
+  "baseline": {
+    "label": "baseline-start-conflict",
+    "mode": "baseline",
+    "case": "start-conflict",
+    "callbacks": 865,
+    "logical_updates": 865,
+    "cleanup_frame": 865,
+    "final_frame": 1465,
+    "extra_updates": 0,
+    "signal_pairs": [
+      [
+        119,
+        1
+      ],
+      [
+        865,
+        7
+      ]
+    ],
+    "input_matches": [
+      {
+        "frame": 800,
+        "tick": 801,
+        "logical": 800,
+        "mask": 2080,
+        "effective_input": 2048
+      }
+    ],
+    "input_consumers": {
+      "6:15:2080:pressed": 801
+    },
+    "renderer_calls": 865,
+    "single_cleanup_chain": true,
+    "inputs_unchanged": true,
+    "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+    "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+    "final_full_pixels_match_old": true,
+    "source_sha256": {
+      "observer": "42ec3d6d6d8dd05cf5babc3b0e4d5da621eab44e14c94035f226af4c3f800626",
+      "runner": "d870217b1b91ec563854b8ace65b4bcd4852964fa727cfa5ee0b10d3e5bd03f0",
+      "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+    },
+    "raw_sha256": {
+      "events.jsonl": "094b0514e8b625310811ecb542f02c996802be3d9190a4de029451791db5a788",
+      "logical.bin": "755f937eec9c9ff3176055fef7dbb0ad8d6da636b10b4a1a5e0a8ea57aaa66e8",
+      "objects.bin": "de867c62f1753b297fd07a03496e47f02195d06b220af4ba33a14b31f2a337a6",
+      "flow.bin": "02aa8cd391699a6d719ca5fcc8e91fa55e54649800e46b16e7fea7632531fdec",
+      "draws.bin": "fedf59cb47bc4772310216f6553705eefc8a87e156687133f1582440cce918d2"
+    },
+    "logical_state_sequence_sha256": "24e31705013b5e3976ddabeb9616e5985b456dc3bf806cafccf7e38202b46363",
+    "object_state_sequence_sha256": "929694b24cc45711f784c54a141e25029b3699396c1e45c347d8cb81b0f80a3d",
+    "flow_sequence_sha256": "02aa8cd391699a6d719ca5fcc8e91fa55e54649800e46b16e7fea7632531fdec",
+    "rendered_object_shape_changes_sha256": "543bf66e5d8b817efa44404a0ee7f4f8cd592313495318ae9ff9ec07cfafde62",
+    "bgm_api": [
+      {
+        "kind": "sequence_play",
+        "a0": 0,
+        "a1": 1,
+        "a2": 0
+      },
+      {
+        "kind": "sequence_volume",
+        "a0": 0,
+        "a1": 88,
+        "a2": 88,
+        "a3": 32
+      }
+    ],
+    "sound_commands": [
+      234881024,
+      83951743,
+      3473408,
+      16777216,
+      33554432,
+      50354264
+    ],
+    "final_bgm": {
+      "bank": 53,
+      "left": 88,
+      "right": 88,
+      "sequence": 0,
+      "soundbank": 1,
+      "state": 129
+    }
+  },
+  "candidate": {
+    "label": "candidate-start-conflict",
+    "mode": "candidate",
+    "case": "start-conflict",
+    "callbacks": 754,
+    "logical_updates": 1412,
+    "cleanup_frame": 865,
+    "final_frame": 1465,
+    "extra_updates": 658,
+    "signal_pairs": [
+      [
+        119,
+        1
+      ],
+      [
+        1412,
+        7
+      ]
+    ],
+    "input_matches": [
+      {
+        "frame": 800,
+        "tick": 690,
+        "logical": 1347,
+        "mask": 2080,
+        "effective_input": 2048
+      }
+    ],
+    "input_consumers": {
+      "6:15:2080:pressed": 1348
+    },
+    "renderer_calls": 754,
+    "single_cleanup_chain": true,
+    "inputs_unchanged": true,
+    "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+    "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+    "final_full_pixels_match_old": true,
+    "source_sha256": {
+      "observer": "42ec3d6d6d8dd05cf5babc3b0e4d5da621eab44e14c94035f226af4c3f800626",
+      "runner": "d870217b1b91ec563854b8ace65b4bcd4852964fa727cfa5ee0b10d3e5bd03f0",
+      "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+    },
+    "raw_sha256": {
+      "events.jsonl": "da90b56bc16adcb37f5cb7407b763538808fa866365183d266b4ec5082883fa1",
+      "logical.bin": "1c78559f24954bc68fee686415dda94a673da1c2e777ee8990d3310b1ef5503b",
+      "objects.bin": "aa5b83e9b273baf4684baf6165d081fe5ab245dfe14347e281fca172f806de8d",
+      "flow.bin": "f7199c3f4748d4a228d554b54285404a323c5ff491412e8a390b2b10256bce1d",
+      "draws.bin": "5c0a4d213ed1067012e12a7ed6dd35c468fd1856b08fd59b1e324d8644f1bec1"
+    },
+    "logical_state_sequence_sha256": "4ceb45b566d3f8a4531fd2518ed3c9d2e2e0e8c820d3d919e1e89ce5c1502fab",
+    "object_state_sequence_sha256": "c95e5bc153e4976ecc406dc962e2256b042b806c98f08e2ddc7c769d1716731c",
+    "flow_sequence_sha256": "f7199c3f4748d4a228d554b54285404a323c5ff491412e8a390b2b10256bce1d",
+    "rendered_object_shape_changes_sha256": "1334fd54a46c165abbb0d14fd1519c3465d329929087456e820a85c55c7db339",
+    "bgm_api": [
+      {
+        "kind": "sequence_play",
+        "a0": 0,
+        "a1": 1,
+        "a2": 0
+      },
+      {
+        "kind": "sequence_volume",
+        "a0": 0,
+        "a1": 88,
+        "a2": 88,
+        "a3": 32
+      }
+    ],
+    "sound_commands": [
+      234881024,
+      83951743,
+      3473408,
+      16777216,
+      33554432,
+      50354264
+    ],
+    "final_bgm": {
+      "bank": 53,
+      "left": 88,
+      "right": 88,
+      "sequence": 0,
+      "soundbank": 1,
+      "state": 129
+    }
+  },
+  "scope": "Limited runtime debugger prototype. Logical visual/object/script equivalence is not a full-pixel or readable-body audit."
+}

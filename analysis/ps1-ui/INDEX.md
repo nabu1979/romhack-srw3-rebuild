@@ -6,7 +6,7 @@
 
 ## 現在の入口
 
-- 冒頭テロップ: 6ナレーション呼出し、別BGM経路、既存の早期終了とsignal寿命を同定。早送りと音源内の混在確認は未完了。
+- 冒頭テロップ: 6ナレーション呼出し、別BGM経路、既存の早期終了とsignal寿命を同定。早送りの独立runtime試作は下記で限定確認。常設化と音源内の混在確認は未完了。
 - 各話タイトル: 第3次第1話のmap背景→独立title→音声要求/共用idle待ち→map復帰→配置を900frame自然再開で観測。F第1話も自然観測し、配置済みmap上のtitleから開始会話・操作loopへ進む順を確認した。
 - 顔/会話フレーム: 共通40×8枠とFとの差を同定。F枠mapに加え必要tile/CLUTの選択移植が必要。共有資源の安全な割当は未確定。
 - 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。演出省略本体と特殊境界は未実装。
@@ -50,4 +50,14 @@
 
 この追加段階は11run（入口1＋5対10）、host42 tests各mode、独立8負対照各mode。比較段階の117 testsとは別集計で、SFC/PS1 CPU fixture数へ加算しない。source版は各run hashに結び付け、公開sourceだけを再現配置へ移して再検査する。元入力付きの再検査には上のworking tree配置へ `opening-telop/prototype-minimal` と `prototype-review` を加え、対応する私有traceを別途用意する。
 
-一致したのは全0xA2C-byte表示stateで、全画素/全文の連続目視ではない。BGM制御の保全は音響的同一性の証明ではない。6番caseの自然発火、全入力時刻/保持、常設パッチ、早送りは未確認。
+一致したのは全0xA2C-byte表示stateで、全画素/全文の連続目視ではない。BGM制御の保全は音響的同一性の証明ではない。6番caseの自然発火、全入力時刻/保持、常設パッチは未確認。早送りはこの段階では未確認で、次の独立試作へ続く。
+
+## R1保持中の早送り（独立runtime試作）
+
+[仕様・8run/5比較・再現入口](opening-telop/fastforward-prototype/README.md) / [独立監査](opening-telop/fastforward-review/AUDIT.md)。R1保持中は専用表示の内部更新を最大2回、離すと1回。START/○による全文skipとsignalを優先し、rendererは1callbackに1回のまま。
+
+保持候補は5,495論理更新を維持してcallbackを5,495→2,763、終端Vsyncを5,495→2,905へ短縮した。通常/保持/解除で論理visual-stateと副VM呼出し列が一致し、5本文ブロックは保存画面の独立目視と画面内矩形でも確認した。全画素一致や正確な実時間2倍は主張しない。object比較から除いた10byteは、原rendererが再生成するshape cacheだけと独立確認した。
+
+今回のhost50 tests各mode、review host5 tests各mode、private rawへの独立16負対照各modeは別集計。公開allowlistだけで動くtests/保存検査と、私有trace付きの数値再計算を区別する。原SFC/PS1 CPU fixture数は変わらない。
+
+常設化にはMIPS hook、コード/状態の配置と容量、常設実行物による同じ受入れ・他場面への統合回帰が必要。BGM制御を保持するが音楽の実時間位置は早送り前と変わり、音響試聴は未実施。今回のゲーム実行は既定8runのみで、保存再検査のための追加実行はない。

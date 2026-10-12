@@ -1,0 +1,486 @@
+{
+  "cases": {
+    "baseline-r1-held": [
+      {
+        "shape": 53,
+        "object_index": 16,
+        "dimensions": [
+          224,
+          63
+        ],
+        "candidate_draw_records": 1566,
+        "fully_inside_records": 1190,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 630,
+        "first_fully_inside": {
+          "frame": 187,
+          "tick": 188,
+          "logical": 188,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            169,
+            224,
+            63
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 1376,
+          "tick": 1377,
+          "logical": 1377,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            0,
+            224,
+            63
+          ]
+        }
+      },
+      {
+        "shape": 54,
+        "object_index": 17,
+        "dimensions": [
+          192,
+          80
+        ],
+        "candidate_draw_records": 2464,
+        "fully_inside_records": 1071,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 511,
+        "first_fully_inside": {
+          "frame": 1874,
+          "tick": 1875,
+          "logical": 1875,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            152,
+            192,
+            80
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 2944,
+          "tick": 2945,
+          "logical": 2945,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            0,
+            192,
+            80
+          ]
+        }
+      },
+      {
+        "shape": 55,
+        "object_index": 18,
+        "dimensions": [
+          192,
+          64
+        ],
+        "candidate_draw_records": 3145,
+        "fully_inside_records": 1183,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 623,
+        "first_fully_inside": {
+          "frame": 2546,
+          "tick": 2547,
+          "logical": 2547,
+          "object_index": 18,
+          "rectangle": [
+            32,
+            168,
+            192,
+            64
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 3728,
+          "tick": 3729,
+          "logical": 3729,
+          "object_index": 18,
+          "rectangle": [
+            32,
+            0,
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "shape": 56,
+        "object_index": 16,
+        "dimensions": [
+          256,
+          112
+        ],
+        "candidate_draw_records": 2473,
+        "fully_inside_records": 847,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 287,
+        "first_fully_inside": {
+          "frame": 3554,
+          "tick": 3555,
+          "logical": 3555,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            120,
+            256,
+            112
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 4400,
+          "tick": 4401,
+          "logical": 4401,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            0,
+            256,
+            112
+          ]
+        }
+      },
+      {
+        "shape": 57,
+        "object_index": 17,
+        "dimensions": [
+          208,
+          48
+        ],
+        "candidate_draw_records": 1465,
+        "fully_inside_records": 1295,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 735,
+        "first_fully_inside": {
+          "frame": 4114,
+          "tick": 4115,
+          "logical": 4115,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            184,
+            208,
+            48
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 5408,
+          "tick": 5409,
+          "logical": 5409,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            0,
+            208,
+            48
+          ]
+        }
+      }
+    ],
+    "candidate-r1-held": [
+      {
+        "shape": 53,
+        "object_index": 16,
+        "dimensions": [
+          224,
+          63
+        ],
+        "candidate_draw_records": 798,
+        "fully_inside_records": 595,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 315,
+        "first_fully_inside": {
+          "frame": 188,
+          "tick": 110,
+          "logical": 189,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            169,
+            224,
+            63
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 814,
+          "tick": 704,
+          "logical": 1377,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            0,
+            224,
+            63
+          ]
+        },
+        "reviewed_capture": {
+          "capture_frame": 591,
+          "capture_tick": 480,
+          "logical": 929,
+          "rectangle": [
+            32,
+            64,
+            224,
+            63
+          ],
+          "pixel_sha256": "4a11018c87cde8063663a8d446c7c8f93d99ad157ad9606e71f891a812f68032",
+          "independently_visually_confirmed": true
+        }
+      },
+      {
+        "shape": 54,
+        "object_index": 17,
+        "dimensions": [
+          192,
+          80
+        ],
+        "candidate_draw_records": 1232,
+        "fully_inside_records": 536,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 256,
+        "first_fully_inside": {
+          "frame": 1063,
+          "tick": 953,
+          "logical": 1875,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            152,
+            192,
+            80
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 1598,
+          "tick": 1488,
+          "logical": 2945,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            0,
+            192,
+            80
+          ]
+        },
+        "reviewed_capture": {
+          "capture_frame": 1311,
+          "capture_tick": 1200,
+          "logical": 2369,
+          "rectangle": [
+            32,
+            82,
+            192,
+            80
+          ],
+          "pixel_sha256": "bd02f0e23d5d77dec8ad12bdacb3d708df57e1120c6e5a0759610fc09f51022e",
+          "independently_visually_confirmed": true
+        }
+      },
+      {
+        "shape": 55,
+        "object_index": 18,
+        "dimensions": [
+          192,
+          64
+        ],
+        "candidate_draw_records": 1573,
+        "fully_inside_records": 592,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 312,
+        "first_fully_inside": {
+          "frame": 1399,
+          "tick": 1289,
+          "logical": 2547,
+          "object_index": 18,
+          "rectangle": [
+            32,
+            168,
+            192,
+            64
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 1990,
+          "tick": 1880,
+          "logical": 3729,
+          "object_index": 18,
+          "rectangle": [
+            32,
+            0,
+            192,
+            64
+          ]
+        },
+        "reviewed_capture": {
+          "capture_frame": 1791,
+          "capture_tick": 1680,
+          "logical": 3329,
+          "rectangle": [
+            32,
+            57,
+            192,
+            64
+          ],
+          "pixel_sha256": "edaa868be35ee68703318902f9f8760ba717ca8fbc63de7f1b68edaa1112a4db",
+          "independently_visually_confirmed": true
+        }
+      },
+      {
+        "shape": 56,
+        "object_index": 16,
+        "dimensions": [
+          256,
+          112
+        ],
+        "candidate_draw_records": 1237,
+        "fully_inside_records": 424,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 144,
+        "first_fully_inside": {
+          "frame": 1903,
+          "tick": 1793,
+          "logical": 3555,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            120,
+            256,
+            112
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 2326,
+          "tick": 2216,
+          "logical": 4401,
+          "object_index": 16,
+          "rectangle": [
+            32,
+            0,
+            256,
+            112
+          ]
+        },
+        "reviewed_capture": {
+          "capture_frame": 2031,
+          "capture_tick": 1920,
+          "logical": 3809,
+          "rectangle": [
+            32,
+            84,
+            256,
+            112
+          ],
+          "pixel_sha256": "cce64da0e544968b3af32c39e59ebc710d958d54b98563a200eb231ccd376a40",
+          "independently_visually_confirmed": true
+        }
+      },
+      {
+        "shape": 57,
+        "object_index": 17,
+        "dimensions": [
+          208,
+          48
+        ],
+        "candidate_draw_records": 733,
+        "fully_inside_records": 648,
+        "conservative_central_rectangle": [
+          32,
+          44,
+          256,
+          152
+        ],
+        "conservative_central_records": 368,
+        "first_fully_inside": {
+          "frame": 2183,
+          "tick": 2073,
+          "logical": 4115,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            184,
+            208,
+            48
+          ]
+        },
+        "last_fully_inside": {
+          "frame": 2830,
+          "tick": 2720,
+          "logical": 5409,
+          "object_index": 17,
+          "rectangle": [
+            32,
+            0,
+            208,
+            48
+          ]
+        },
+        "reviewed_capture": {
+          "capture_frame": 2631,
+          "capture_tick": 2520,
+          "logical": 5009,
+          "rectangle": [
+            32,
+            57,
+            208,
+            48
+          ],
+          "pixel_sha256": "5ed12d16ee279436f6ec8746951c5d2916f8968e25afdbe60d2490efd915d057",
+          "independently_visually_confirmed": true
+        }
+      }
+    ]
+  },
+  "primitive_path": "Zero flags and width at most 256 select direct sprite assembly and the unconditional call at 0x800EE3E4 to 0x800EEACC; OT links are written at 0x800EEB50 and 0x800EEB60.",
+  "coverage": "All five body-block representatives are visible in the pre-existing held-candidate captures; this is not exhaustive GPU-output or every-frame readability coverage.",
+  "exported_game_payload": false
+}
