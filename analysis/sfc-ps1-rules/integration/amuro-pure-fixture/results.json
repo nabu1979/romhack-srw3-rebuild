@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "scope": "New host arithmetic checks against existing stored evidence; no new CPU/game observation",
+  "saved_source_files": 7,
+  "saved_core_cases_rechecked": 18,
+  "saved_final_cases_rechecked": 77,
+  "critical_selection_cases_within_final_77": 10,
+  "named_connections_within_final_77": 4,
+  "prepared_input_matches_saved": true,
+  "new_game_runs": 0,
+  "rng_engine_executed": false,
+  "natural_input_or_integration_proven": false,
+  "named_resolved_hit_cases": [
+    {
+      "name": "paired_original_core_def0_heat0",
+      "resolved": {
+        "hit": true,
+        "defend": false,
+        "heat": false,
+        "natural_critical": false
+      },
+      "core": {
+        "damage_core": 650,
+        "hit_core": 57
+      },
+      "damage": 650,
+      "flags": 0
+    },
+    {
+      "name": "paired_original_core_def1_heat0",
+      "resolved": {
+        "hit": true,
+        "defend": true,
+        "heat": false,
+        "natural_critical": false
+      },
+      "core": {
+        "damage_core": 650,
+        "hit_core": 57
+      },
+      "damage": 325,
+      "flags": 256
+    },
+    {
+      "name": "paired_original_core_def0_heat1",
+      "resolved": {
+        "hit": true,
+        "defend": false,
+        "heat": true,
+        "natural_critical": false
+      },
+      "core": {
+        "damage_core": 650,
+        "hit_core": 57
+      },
+      "damage": 1300,
+      "flags": 16
+    },
+    {
+      "name": "paired_original_core_def1_heat1",
+      "resolved": {
+        "hit": true,
+        "defend": true,
+        "heat": true,
+        "natural_critical": false
+      },
+      "core": {
+        "damage_core": 650,
+        "hit_core": 57
+      },
+      "damage": 650,
+      "flags": 272
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Host-only pure arithmetic; no new original-code analysis, CPU execution or live game input",
+  "tests": [
+    {
+      "command": "python -B -m unittest -v test_fixture",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "command": "python -B -O -m unittest -v test_fixture",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "saved_core_cases": 18,
+  "saved_final_cases": 77,
+  "critical_cases_within_final": 10,
+  "named_cases_within_final": 4,
+  "source_files_pinned": 7,
+  "new_cpu_observations": 0,
+  "history": [
+    "Initial host reader treated the optional critical input as required and raised KeyError. The existing ordinary_final default false was retained; all saved stage and actual values then matched."
+  ],
+  "natural_integration_proven": false
+}

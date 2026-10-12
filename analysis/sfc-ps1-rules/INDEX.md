@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [アムロL8の独立純計算fixture](integration/amuro-pure-fixture/README.md): 既得準備値と丸め/最終補正を固定。保存18 core/77最終ケースと照合、後者にcritical10・接続4を含む。新規host23 tests、原入力解析・実行なし。
+
 - [アムロ／ガンダム／先頭3武器の入力資料](integration/amuro-input/README.md): 11保存資料から64項目と10未確認・未決欄を整理。人工L8と自然入力を分離。資料schema17 tests（通常・最適化実行とも成功）、ゲーム実行なし。
 
 - [戦闘能力入力の有限作業表](integration/COMBAT_INPUT_WORKLIST.md): 6領域の既得対応・技術未確認・本人判断を分離。アムロ／ガンダム／既存3武器を最初の資料単位とする。新解析・ゲーム実行なし。

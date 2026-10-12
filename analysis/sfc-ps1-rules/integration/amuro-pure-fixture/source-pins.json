@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "base_commit": "8545decaa7bb55b86535f5b71cddab36e393ed57",
+  "sources": {
+    "core_model": {
+      "path": "sfc/sfc_rules.py",
+      "sha256": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522"
+    },
+    "final_model": {
+      "path": "integration/combat-boundary/sfc-final/final_damage.py",
+      "sha256": "2645f8315e026d5b7d4747f786d46bbda09e3406efcf52b928469c29a45c92ec",
+      "git_blob_sha": "3d978260ce812f42b89dcdf42f6b577259429d42"
+    },
+    "input_sheet": {
+      "path": "integration/amuro-input/input-contract.json",
+      "sha256": "fbbf9c3e47104eb82de5d3f8e54bf33a633f76fda7aaea4759e8ae071b1a6a75",
+      "git_blob_sha": "a3b533c74bc77faba120c1f16f200e295aab6201"
+    },
+    "core_results": {
+      "path": "sfc/core-runtime/bsnes_results.json",
+      "sha256": "e11277f1d39d8a953c86105512e4917caff94944fa588b1a81731f2c8c86a527",
+      "git_blob_sha": "709a20dc53105a78b9b0fead8c90b73ba6462c6f"
+    },
+    "final_results": {
+      "path": "integration/combat-boundary/sfc-final/final-runtime-results.json",
+      "sha256": "56560336565989cb864c0c73fe736bbb320306f3ad87840f38eea8655070cb02",
+      "git_blob_sha": "51c0bca502014a655961f624499c06f00cd26387"
+    },
+    "preparation_report": {
+      "path": "integration/combat-port/input-review/REVIEW.md",
+      "sha256": "19b22cdd165ea5a808c9728b8574686763c0af7a3108ea4bef2402d4d4b5ac86",
+      "git_blob_sha": "928ec9301d1b5997b6ae09c32084de66e744729e"
+    },
+    "resolution_report": {
+      "path": "integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "sha256": "b186eaa28dd66a85a8c90923bf3e1ef65a09612e483ccb728aec9402b7742c2a",
+      "git_blob_sha": "e251bb5ae61377946af1ded9b584c017dc552aff"
+    }
+  },
+  "frozen_functions": {
+    "core_model": [
+      "combat_core"
+    ],
+    "final_model": [
+      "uint",
+      "boolean",
+      "critical_outcome",
+      "ordinary_final"
+    ]
+  },
+  "scope": "Existing self-authored functions, saved numeric input sheet, and historical aggregate results only; no original game bytes or execution."
+}
