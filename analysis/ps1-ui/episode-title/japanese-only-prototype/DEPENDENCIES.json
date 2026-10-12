@@ -1,0 +1,38 @@
+{
+  "scope": "Reuses existing native boot/observer/renderer implementation; no new executable or installer",
+  "sources": [
+    {
+      "file": "episode-title/native-map-overlay/public/run_native.py",
+      "sha256": "fab77d1bcaca402343b6eea55da525e04d1fee2b436e1d2fe0fc5b358ba0e079",
+      "derived_file": "run_preview.py",
+      "derived_sha256": "3b43989b4f13bba3a5f052e8306cc422dadd5a2f937e6712eaffef8ec803d1cb"
+    },
+    {
+      "file": "episode-title/native-map-overlay/public/observe_native.lua",
+      "sha256": "fee715f9d765f70b7748545bfa98b2e8e48d20ce7ea13c4c1f9438a3203e642e",
+      "derived_file": "observe_native.lua",
+      "derived_sha256": "9f3190a92838f216cffd7c44468e2dade00992d20eeda4f985076d32d66f8d72"
+    },
+    {
+      "file": "episode-title/native-map-overlay/public/observe_entry.lua",
+      "sha256": "71c0e664882ad44f7f327a5fc7baf1cf12e2ef3e5f07ad383772fdeed01dcc81",
+      "derived_file": "observe_entry.lua",
+      "derived_sha256": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+    },
+    {
+      "file": "episode-title/native-map-overlay/public/render_preview.py",
+      "sha256": "9e3450f0355d7e86baba5915ca21304363ba1fb6029273dc4076e6493c2636fd",
+      "derived_file": "render_preview.py",
+      "derived_sha256": "06f00733a1f1fa4099cdeb3ea0634ca8b035c00fbcdd5ca2c71b346f1b4f6a65"
+    }
+  ],
+  "runtime_inputs": [
+    "episode-title/native-map-overlay/private/build-01",
+    "frames/asset-capacity/private/generated-normal",
+    "ui-integrated/opening-frames/public/observe_opening.lua",
+    "private/tools/redux/squashfs-root/AppRun"
+  ],
+  "private_historical_failed_source": "private/executed-source-01",
+  "snapshot_restore": false,
+  "media_changes": false
+}

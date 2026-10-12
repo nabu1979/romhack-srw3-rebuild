@@ -6,6 +6,7 @@
 
 ## 現在の入口
 
+- タイトルの最新比較: [左上英語だけを除くRAM候補](episode-title/japanese-only-prototype/REPORT_ja.md)。日本語と復帰を第1話で維持し、[独立監査](episode-title/japanese-only-review/REPORT_ja.md)済み。現時点は本人の採用判断待ち。SFC中央titleの画像は[未取得](episode-title/sfc-reference/REPORT_ja.md)として残す。
 - 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
 - 各話タイトル: [180更新のnative限定統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)で、map上題字・title専用voice除外・25配置/開始event接続を第1話1起動で確認。全話・実機・非標本frameは未検証。
 - 顔/会話フレーム: 元UI pool内の再配置でF風の上下枠をnative化し、代表1場面を導入テロップ版と統合した。[独立監査](integrated/opening-frames-review/REPORT_ja.md)で顔/文字/全対象外周を照合。全画面と未知consumerの所有は未証明。

@@ -1,0 +1,10 @@
+{
+  "tests": 11,
+  "normal": "PASS",
+  "optimized": "PASS",
+  "real_trace_validator": "PASS",
+  "real_trace_optimized_validator": "PASS",
+  "real_trace_outputs_identical": true,
+  "tests_normal_sha256": "a6cad42847b98bca1c052ad2ef47703b0577f984f3413cfa0bdd78935e25e3df",
+  "tests_optimized_sha256": "b2f2b62f046632d431d013c4e899e312ab5950b50f853be77c8704b6c806c045"
+}

@@ -1,0 +1,122 @@
+--- native-map-overlay/public/run_native.py
++++ japanese-only-prototype/public/run_preview.py
+@@ -1,20 +1,20 @@
+ #!/usr/bin/env python3
+ # SPDX-License-Identifier: MIT
+-"""One bounded natural cold boot of the verified native title/opening/frames disc."""
++"""One bounded cold boot of native media, with six RAM geometry writes at title entry."""
+ import argparse,json,os,re,resource,shutil,subprocess,sys,time
+ from pathlib import Path
+-from build_native import HERE,ROOT,PRIVATE,digest,need,fresh,load,at,word
++from preview_contract import HERE,ROOT,PRIVATE,BASE,digest,need,fresh,load,at,word
+ 
+ def run(label,timeout=540):
+  need(label and all(c.isalnum()or c in '-_'for c in label),'Label');need(1<=timeout<=600,'Timeout bound')
+- app=ROOT/'private/tools/redux/squashfs-root/AppRun';build=PRIVATE/'build-01';art=ROOT/'frames/asset-capacity/private/generated-normal'
++ app=ROOT/'private/tools/redux/squashfs-root/AppRun';build=BASE;art=ROOT/'frames/asset-capacity/private/generated-normal'
+  paths={'app':app,'bios':app.parent/'usr/share/pcsx-redux/resources/openbios.bin','cue':build/'srw3.cue','disc':build/'srw3.bin','exe':build/'boot.exe','job':build/'MAP_EFF.BIN','sce':build/'3_SCE.BIN','build':build/'build.json','original_disc':ROOT/'private/inputs/disc/srw3.bin','original_exe':ROOT/'private/inputs/ps1-extracted/boot.exe','base_disc':ROOT/'ui-integrated/opening-frames/private/build-01/srw3.bin','card1':ROOT/'battle-handoff/private/replay/run01/new-card1.mcd','card2':ROOT/'battle-handoff/private/replay/run01/new-card2.mcd','atlas':art/'replace_bank7_atlas.decoded','observer':HERE/'observe_native.lua','entry_observer':HERE/'observe_entry.lua','opening_observer':ROOT/'ui-integrated/opening-frames/public/observe_opening.lua','runner':Path(__file__),'opening_serializer':ROOT/'opening-telop/native-fastforward/run_probe.py','opening_contract':ROOT/'opening-telop/native-fastforward/contract.py','opening_hook':ROOT/'opening-telop/native-fastforward/build_hook.py','decoder':ROOT/'ui-review/title-frames/review_boundaries.py'}
+  before={k:digest(p)for k,p in paths.items()};m=json.loads(paths['build'].read_text());old=json.loads((ROOT/'ui-integrated/opening-frames/private/integrated-01/run.json').read_text())
+  for k in ['app','bios','card1','card2','original_disc','original_exe']:need(before[k]==old['input_sha256'][k],'Pinned run input '+k)
+  need(before['atlas']==old['input_sha256']['candidate_atlas'],'Atlas identity')
+  need(before['disc']==m['disc_verification']['output_sha256']and before['exe']==m['output_exe_sha256']and before['job']==m['output_job_sha256']and before['sce']==m['output_sce_sha256'],'Verified build')
+  need(before['base_disc']==m['input_sha256']['base_disc'],'Protected integrated base')
+- for k in ['observer','entry_observer','opening_observer']:
++ for k in ['entry_observer','opening_observer']:
+   s=paths[k].read_text();need(all(x not in s for x in ['writeU8','writeU16','writeU32','loadSaveState','loadExe','regs.pc=']),'Read-only observer '+k);need(not re.search(r'regs\.(?:pc|GPR\.n\[[^]]+\])\s*=',s),'Register assignment')
+  work=fresh(PRIVATE/label);work.mkdir()
+  for n in [1,2]:shutil.copyfile(paths['card'+str(n)],work/('card'+str(n)+'.mcd'))
+@@ -48,7 +48,7 @@
+     except subprocess.TimeoutExpired:proc.kill();rc=proc.wait()
+    finally:proc.stdin.close()
+  finally:
+-  after={k:digest(v)for k,v in paths.items()};r={'mode':'native','start':'natural integrated opening/frames/title disc cold boot','returncode':rc,'timed_out':timed,'wall_seconds':time.monotonic()-start,'input_sha256':before,'after_sha256':after,'inputs_unchanged':before==after,'ram_injection':False,'pc_or_register_writes':0,'snapshot_restore':False,'external_executable':False,'emulator_launch_count':1,'frame_bound':18000,'title_video_sampling_vsyncs':2,'video_playback_assumption_hz':60,'opening_r1_intervals':[[6200,6260],[8400,8450]],'opening_start_interval':[8430,8445],'circle_policy':'After frame8700, held at frame%80=30 through39, released at40; cleared at first loop setup','stop':'First map-loop setup plus one VSync; no battle'}
++  after={k:digest(v)for k,v in paths.items()};r={'mode':'native','start':'natural native-media cold boot; six sprite-geometry RAM writes at title job entry','returncode':rc,'timed_out':timed,'wall_seconds':time.monotonic()-start,'input_sha256':before,'after_sha256':after,'inputs_unchanged':before==after,'ram_injection':True,'ram_write_bytes':6,'native_media_unchanged':True,'prototype_only':True,'pc_or_register_writes':0,'snapshot_restore':False,'external_executable':False,'emulator_launch_count':1,'frame_bound':18000,'title_video_sampling_vsyncs':2,'video_playback_assumption_hz':60,'opening_r1_intervals':[[6200,6260],[8400,8450]],'opening_start_interval':[8430,8445],'circle_policy':'After frame8700, held at frame%80=30 through39, released at40; cleared at first loop setup','stop':'First map-loop setup plus one VSync; no battle'}
+   (work/'run.json').write_text(json.dumps(r,indent=2)+'\n');need(r['inputs_unchanged'],'Protected input changed')
+  print(json.dumps(r,indent=2));return r
+ if __name__=='__main__':
+--- native-map-overlay/public/observe_native.lua
++++ japanese-only-prototype/public/observe_native.lua
+@@ -1,5 +1,5 @@
+ -- SPDX-License-Identifier: MIT
+--- Native first-scene title candidate; no RAM, PC/GPR, GPU, EXE, or snapshot injection.
++-- First-scene comparison preview: exactly six sprite-geometry RAM writes; no PC/GPR, EXE, GPU, or snapshot injection.
+ local root=assert(os.getenv('PS1_NATIVE_TITLE_RUN'));local cfg=dofile(root..'/config.lua')
+ local ffi=require('ffi');local bit=require('bit');local regs=PCSX.getRegisters();local mem=PCSX.getMemoryAsFile()
+ local ram=ffi.cast('const uint8_t*',PCSX.getMemPtr());local pad=PCSX.SIO0.slots[1].pads[1];local B=PCSX.CONSTS.PAD.BUTTON
+@@ -46,6 +46,30 @@
+ local function read(n)local f=assert(io.open(root..'/'..n,'rb'));local b=f:read('*a');f:close();return b end
+ expectedExe=read('expected-exe.payload');expectedJob=read('expected-job.bin');expectedAtlas=read('expected-atlas.bin');expectedMaps={};for k,v in pairs(cfg.records)do expectedMaps[k]=read(v.file)end
+ local function hit(n,x)counts[n]=(counts[n]or 0)+1;x=x or {};x.ordinal=counts[n];emit(n,x)end
++local titleJobEnded=false
++local englishResourceReleased=false
++local englishPatched=false
++local englishDefinitions=nil
++local function hideEnglishSprites()
++ assert(not englishPatched,'Duplicate English patch')
++ assert(u16(0x801533ae)==199 and u16(0x801533ee)==65,'Title sprite group identity')
++ local base=u32(0x8015336c)+199*14
++ assert(valid(base,65*14),'Title sprite definitions range')
++ local before=bytes(base,65*14);local allowed={};local definitions={}
++ for _,d in ipairs({{13,16,24},{22,80,24},{24,112,24}})do
++  local a=base+d[1]*14
++  assert(u16(a+2)==2 and u8(a+6)==d[2] and u8(a+7)==d[3],'English sprite geometry/palette gate')
++  definitions[#definitions+1]={index=d[1],address=a,width=d[2],height=d[3]}
++  for n=6,7 do mem:writeU8At(0,a+n);writes=writes+1;allowed[d[1]*14+n]=true end
++ end
++ local after=bytes(base,65*14);local difference=0
++ for i=1,#before do if before:byte(i)~=after:byte(i)then assert(allowed[i-1],'Unexpected resource edit');difference=difference+1 end end
++ assert(difference==6 and writes==6,'Exact six English geometry bytes')
++ save('sprite-definitions-before.bin',before);save('sprite-definitions-after.bin',after)
++ englishPatched=true;englishDefinitions={base=base,expected=after}
++ hit('english_sprite_patch',{sprite_base=base,definitions=definitions,changed_bytes=difference,job_program_changed=false})
++end
++
+ local selected={[0x80010c77]=true,[0x80010c7a]=true,[0x80010c87]=true,[0x80010c8c]=true,[0x80010cc8]=true,[0x80010ccd]=true,[0x8001710f]=true,[0x80010d02]=true,[0x801c1818]=true,[0x801c1824]=true,[0x801c1826]=true,[0x801c1828]=true,[0x801c182a]=true,[0x801c182c]=true,[0x801c182e]=true,[0x801c1831]=true}
+ bp(0x80069d30,'VM fetch',function()
+  local p=g('v0');if not valid(p,1)then return end
+@@ -62,7 +86,7 @@
+ bp(0x800a578c,'fullscreen background loader',function()if beforePalette and not titleReturn then error('Unexpected standalone title background')end end)
+ bp(0x80087898,'map visibility handler',function()hit('map_visibility_handler',{gpr=gprs()})end)
+ bp(0x80086244,'map loader',function()hit('map_loader',{gpr=gprs()})end)
+-bp(0x800dd214,'title job enqueue handler',function()if u32(0x8013bf78)==0x801c1819 then assert(bytes(cfg.job_base,#expectedJob)==expectedJob,'Naturally loaded whole title job asset differs');fullJob=true;save('loaded-job.bin',bytes(cfg.job_base,#expectedJob));assert(u8(0x801c1ac5)==180,'Native title hold180');hit('title_job_handler',{gpr=gprs(),whole_job_bytes=#expectedJob,hold=180})end end)
++bp(0x800dd214,'title job enqueue handler',function()if u32(0x8013bf78)==0x801c1819 then assert(bytes(cfg.job_base,#expectedJob)==expectedJob,'Naturally loaded whole title job asset differs');fullJob=true;save('loaded-job.bin',bytes(cfg.job_base,#expectedJob));assert(u8(0x801c1ac5)==180,'Native title hold180');hit('title_job_handler',{gpr=gprs(),whole_job_bytes=#expectedJob,hold=180});hideEnglishSprites()end end)
+ bp(0x8005f2b4,'job enqueue',function()if titleStart and not titleReturn then hit('job_enqueue',{gpr=gprs()})end end)
+ bp(0x80060004,'title delay counter load',function()
+  if g('a1')==0x801c1ac5 then assert(not holdRoot,'Duplicate title hold');assert(g('v1')==180 and g('v0')==179,'180-delay decode');holdRoot=g('s0');holdActive=true;holdLoadedFrame=frame;hit('title_hold_loaded',{object=holdRoot,delay_operand=g('v1'),counter_value=g('v0'),script_pc=g('a1')})end
+@@ -73,7 +97,7 @@
+ end)
+ bp(0x8005c5f8,'title countdown committed',function()if pendingHold~=nil then assert(u8(holdRoot+25)==pendingHold,'Countdown commit');pendingHold=nil end end)
+ bp(0x80060028,'job dispatch',function()
+- local p=g('a1');if p==0x801c1ac6 and holdActive then assert(g('s0')==holdRoot and holdSteps==179 and u8(holdRoot+25)==0,'180-update hold completion');hit('title_hold_complete',{object=holdRoot,decrement_steps=holdSteps,loaded_frame=holdLoadedFrame,elapsed_vsyncs=frame-holdLoadedFrame});holdActive=false end;if p>=0x801c1832 and p<=0x801c1b09 then
++ local p=g('a1');if p==0x801c1adc then assert(not titleJobEnded,'Duplicate title root end');titleJobEnded=true;hit('title_root_ended',{job_pc=p})end;if p==0x801c1ac6 and holdActive then assert(g('s0')==holdRoot and holdSteps==179 and u8(holdRoot+25)==0,'180-update hold completion');hit('title_hold_complete',{object=holdRoot,decrement_steps=holdSteps,loaded_frame=holdLoadedFrame,elapsed_vsyncs=frame-holdLoadedFrame});holdActive=false end;if p>=0x801c1832 and p<=0x801c1b09 then
+   local o=g('s0');local key=o..':'..p;if not lastJob[key]then lastJob[key]=true;hit('title_job_node',{job_pc=p,opcode=u8(p),argument=u8(p+1),object=o,object_script=u32(o+0x10),gpr=gprs()})end
+  end
+ end)
+@@ -107,7 +131,7 @@
+  if loopFrame and frame>=loopFrame+1 then emit('post_setup_input_sample',{host_circle_override_cleared=true,circle_override_constant=tonumber(B.CIRCLE),pad_pressed=u16(0x801557e2),pad_held=u16(0x801557e4)});finish('first map-loop setup plus one VSync',0);return end
+  for _,a in ipairs(fixed)do if frame==a[1]then if a[3]then pad.setOverride(B[a[2]])else pad.clearOverride(B[a[2]])end;emit('controller',{button=a[2],down=a[3]})end end
+  if frame>=8700 then if frame%80==30 then pad.setOverride(B.CIRCLE);emit('controller',{button='CIRCLE',down=true})elseif frame%80==40 then pad.clearOverride(B.CIRCLE);emit('controller',{button='CIRCLE',down=false})end end
+- if titleStart and not titleReturn and(frame-titleStart)%2==0 then if cfg.mode=='native'then assert(bit.band(u32(0x801503d8),1)==1 and bit.band(u8(0x80157b23),1)==0 and bit.band(u8(0x80157c4f),1)==0,'Map/title visibility gate')end;assert(beforePalette==bytes(0x8019c000,512),'Map palette during title');videoIndex=videoIndex+1;capture(string.format('video-%04d',videoIndex),false);if(frame-titleStart)%30==0 then capture(string.format('title-%04d',frame-titleStart),false)end end
++ if titleStart and not titleReturn and(frame-titleStart)%2==0 then if englishPatched and not titleJobEnded then assert(bytes(englishDefinitions.base,65*14)==englishDefinitions.expected,'English resource geometry changed before root cleanup')elseif titleJobEnded and not englishResourceReleased and u16(0x801533ee)==0 then assert(u16(0x801533ae)==65535,'Unexpected released resource marker');englishResourceReleased=true;hit('english_resource_released',{group=2,first=u16(0x801533ae),count=u16(0x801533ee),after_root_end=true})end; if cfg.mode=='native'then assert(bit.band(u32(0x801503d8),1)==1 and bit.band(u8(0x80157b23),1)==0 and bit.band(u8(0x80157c4f),1)==0,'Map/title visibility gate')end;assert(beforePalette==bytes(0x8019c000,512),'Map palette during title');videoIndex=videoIndex+1;capture(string.format('video-%04d',videoIndex),false);if(frame-titleStart)%30==0 then capture(string.format('title-%04d',frame-titleStart),false)end end
+  if ready and frame%600==0 then emit('sample');if frame>=8400 and(not titleStart or titleReturn)then capture(string.format('frame-%04d',frame),false)end end
+  if frame>=cfg.frames then finish('frame bound before requested boundary',2)end
+  end)
+--- native-map-overlay/public/observe_entry.lua
++++ japanese-only-prototype/public/observe_entry.lua
+@@ -1,4 +1,4 @@
+ -- SPDX-License-Identifier: MIT
+--- Both observers are read-only. Only the native-title observer owns controller input and exit.
++-- The opening observer is read-only; the title preview changes six sprite-geometry RAM bytes. Only the native-title observer owns controller input and exit.
+ dofile(assert(os.getenv('PS1_OPENING_OBSERVER')))
+ dofile(assert(os.getenv('PS1_TITLE_SOURCE'))..'/observe_native.lua')
+--- native-map-overlay/public/render_preview.py
++++ japanese-only-prototype/public/render_preview.py
+@@ -5,7 +5,7 @@
+ from pathlib import Path
+ import numpy as np
+ from PIL import Image
+-from build_native import need,digest
++from preview_contract import need,digest
+ 
+ def rgb(stem):
+  meta=json.loads(stem.with_suffix('.json').read_text());raw=stem.with_suffix('.pixels').read_bytes();w,h,bpp=meta['width'],meta['height'],meta['bpp'];need(w>0 and h>0,'Capture dimensions')

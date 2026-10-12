@@ -156,7 +156,7 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 本人指定の4項目を [UI要件記録](requirements/UI_NOTES.md) にまとめた。
 
 - 新規開始直後・第1話前の世界情勢説明: ナレーション除外、全文スキップ、文字送り早送り。本文/BGMを保つ。
-- 各話タイトル: 独立画面/読み上げを除外し、ブリーフィング後のマップ上に表示するF準拠の遷移。本文・分岐・配置を保つ。
+- 各話タイトル: 独立画面/読み上げを除外し、ブリーフィング後のマップ上に表示する。現案の左上英語blockだけを省く最小候補を優先比較中。F/SFC風中央日本語の配置案は未決で、SFCの回転map登場は採用しない。本文・分岐・配置を保つ。
 - 顔・会話枠: まずブリーフィングの枠をF準拠にし、可能な範囲で他画面にも適用。顔や台詞の変更ではない。
 - 戦闘アニメ省略: 開始決定時の□を候補にし、既存機能との競合を確認する。計算・乱数・消費・報酬・eventの同値を保つ。
 
@@ -173,6 +173,10 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 [第1話タイトルのマップ重畳RAM試作](analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)を原版と1回ずつ比較し、独立背景だけの省略、マップ描画維持、専用voice要求除外の8byte案を確認した。[独立監査](analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)でも配置25件と開始event境界のstateを照合。これはsnapshotへの限定注入で、配布済み媒体への組込みではない。全文可視の標本は30frames離れた2点にあり、内部signalからcleanupまでの2framesを全文の可読時間と解釈しない。F原処理の180更新待ちを使う後続native候補の結果は次段落を参照する。
 
 [各話タイトルのnative限定統合](analysis/ps1-ui/episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/native-map-overlay-review/REPORT_ja.md)で、既存導入／F風枠版から9 payload bytesだけを変更し、第1話の自然起動1回を確認した。タイトルはmap上に表示し専用voice要求を除外、Fと同じ待ち値180を第3次consumerで実測。25配置・開始event・対象unit/stateを保ってmap setupまで進む。確認用の無音短動画と比較PNGを非公開Driveへ保存済み。全話・実機・Fと同じ可読時間・他parityの全frame検査は未確認で、今回はゲームimageを再納品していない。
+
+2026-10-12の本人確認では、最初のmap重畳titleは英語表示を再検討することになった。会話枠の見た目採用とは別で、タイトルの最終採用は未決。まず左上の英語2行だけを除く比較を行い、日本語・待ち・状態接続を保つ。SFCの回転map表示は採用しない。
+
+左上英語blockだけを除く[最小RAM比較](analysis/ps1-ui/episode-title/japanese-only-prototype/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/japanese-only-review/REPORT_ja.md)で、日本語の位置・字体・180更新待ちを保った。英語3spriteの寸法6byteだけを変更し、212標本の英語帯外画素、既存semantic event、25配置・開始event・map復帰を照合した。初回は表示後の正規資産解放を監視guardが異常扱いして停止し、所有寿命に合わせた修正後1起動で正常終了した。計2起動であり、英語除去の常設媒体や全話の合格ではない。 確認用の実描画PNGを非公開Driveへ保存した。本人追加指定の音付き連続動画は別単位で収録し、先行無音映像を音声検証の根拠にはしない。
 
 ## リポジトリ上の扱い
 

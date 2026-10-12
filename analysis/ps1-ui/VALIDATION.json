@@ -1147,7 +1147,7 @@
       ],
       "game_image_upload": false
     },
-    "user_visual_acceptance": "pending",
+    "user_visual_acceptance": "not_adopted_as_final; English block removal requested for comparison",
     "limits": [
       "No new emulator execution by auditor; one producer cold boot only.",
       "No CPU fixture, all-scenario, cancel/skip/save-load, real-hardware, or unique hardware input-enable claim.",
@@ -1156,6 +1156,45 @@
       "180 is the F delay operand, measured in the Third consumer; not equal full-title readable duration.",
       "Whole RAM is not equal; 7656-byte state window equality and six known SCE redirects in the larger window are separately reported."
     ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
+  },
+  "title_visual_feedback_20261012": {
+    "prior_english_title": "user considers unnecessary",
+    "current_priority": "remove only top-left English block; preserve Japanese title and timing",
+    "SFC_rotating_map_entry": "not adopted",
+    "alternative_layouts": [
+      "F transition/title",
+      "map first, then SFC-style centered Japanese title"
+    ],
+    "alternative_adopted": false,
+    "dialogue_frame_acceptance_is_separate": true,
+    "source_message_ids": [
+      "1791781767.512129",
+      "1791781944.144929",
+      "1791781986.080159"
+    ]
+  },
+  "japanese_only_title_ram_preview": {
+    "status": "PASS_BOUNDED_RAM_PREVIEW",
+    "report": "episode-title/japanese-only-prototype/REPORT_ja.md",
+    "review": "episode-title/japanese-only-review/REPORT_ja.md",
+    "emulator_launches": 2,
+    "first_run": "observer guard exceeded asset lifetime; stopped before title main return",
+    "second_run": "normal map setup plus one VSync",
+    "ram_bytes": 6,
+    "snapshot_restore": false,
+    "media_changed": false,
+    "native_english_removal": false,
+    "video_samples": 212,
+    "same_existing_semantic_events": 730,
+    "placement_commits": 25,
+    "same_sound_commands": 48,
+    "user_visual_adoption": "pending",
+    "sfc_reference_image": "not acquired",
+    "audio_video_request": "separate capture pending",
     "cpu_fixture_totals_unchanged": {
       "sfc": 501,
       "ps1": 973

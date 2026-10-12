@@ -1,0 +1,27 @@
+{
+  "scope": "SFC episode 1 centered Japanese title reference",
+  "status": "reference_image_not_acquired",
+  "source": {
+    "bytes": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "existing_sfc_reference": {
+    "type": "static_analysis_only",
+    "game_boot_or_title_screen_observation": false
+  },
+  "natural_boot_path_restored": false,
+  "blockers": [
+    "Available runner is limited to S-CPU routine fixtures.",
+    "Authorization evidence for the alternate runner was not confirmed."
+  ],
+  "rom_executed": false,
+  "rom_modified": false,
+  "source_unchanged_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "not_established": [
+    "SFC on-screen episode 1 title spelling",
+    "SFC title pixel coordinates",
+    "SFC title font appearance",
+    "SFC title entry/exit timing",
+    "SFC briefing-to-map transition timing"
+  ]
+}

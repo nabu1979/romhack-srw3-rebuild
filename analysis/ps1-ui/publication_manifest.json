@@ -1,20 +1,20 @@
 {
-  "scope": "Bounded UI integration including one native map-title episode; original assets excluded",
+  "scope": "Bounded UI trials; latest Japanese-only title RAM comparison and pending real-audio preview",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 20321,
-      "sha256": "d213ccc5bca83f48546b1b01caf2080e62bd8b2659bf8bc6b10366ac3d7eefef"
+      "bytes": 20700,
+      "sha256": "9f000c49d0fede01ab2caa0becc44d1cf8c8666fe174ddf6bd316980d72e0435"
     },
     {
       "path": "REPORT.md",
-      "bytes": 9164,
-      "sha256": "2d8b27880f21439278f763fa58c7beccdfad0bd48f9dffbae8b3cd4920860491"
+      "bytes": 9790,
+      "sha256": "a867dad94aba2ebced48ba419701852ab429a032a1b7a9eeb24120643600a102"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 38825,
-      "sha256": "f75b016d9f9176de9d2ad1e6f9217b74a32b46edf8c1c57f38bee1f2abf63ed4"
+      "bytes": 40303,
+      "sha256": "6c98d54151d5f704a7e841aff6c7156f97b0fa7ea95ec2c7cebc339961b58a71"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -257,6 +257,101 @@
       "sha256": "44f1d2b035fe340384c2049eeee672192acfe7571ca809a560284675acbfec16"
     },
     {
+      "path": "episode-title/japanese-only-prototype/DEPENDENCIES.json",
+      "bytes": 1719,
+      "sha256": "8bdece2744c84ecdd79cbb8fbe00f1438141b2e1fd5fc0eda5bd687b65b71819"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/REPORT_ja.md",
+      "bytes": 3544,
+      "sha256": "6cbf181a74e45d00138735f2b3559912ae72796dd5cb47646b6e82dab1a2fbef"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/SHA256SUMS.json",
+      "bytes": 1175,
+      "sha256": "ef8edde4b564b3939fb3b9f35a762834ad60fcfa6c78b74c2293975cc98387fa"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/analyze_preview.py",
+      "bytes": 7534,
+      "sha256": "b0a26780f1d5c7d7f706ea69581a4058475916b5954cee0fb9917f4653a254bf"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/check_runtime.py",
+      "bytes": 5893,
+      "sha256": "a0dc43923fe74e46bdbd564660789b7c0eae166bc69d1fb411c33ef4a813f5a9"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/evidence.json",
+      "bytes": 7885,
+      "sha256": "c164104b2f1b94170586cfc54d103e7b4eb65bda1c733dc1b304ab8aec70f8a9"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/observe_entry.lua",
+      "bytes": 309,
+      "sha256": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/observe_native.lua",
+      "bytes": 16670,
+      "sha256": "9f3190a92838f216cffd7c44468e2dade00992d20eeda4f985076d32d66f8d72"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/preview_contract.py",
+      "bytes": 983,
+      "sha256": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/preview_delta.patch",
+      "bytes": 14201,
+      "sha256": "f2c40b74a565cdc3c0baa0af8a5b719e70a658595471b55f0ae55c0c07177471"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/render_preview.py",
+      "bytes": 3124,
+      "sha256": "06f00733a1f1fa4099cdeb3ea0634ca8b035c00fbcdd5ca2c71b346f1b4f6a65"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/run_preview.py",
+      "bytes": 6775,
+      "sha256": "3b43989b4f13bba3a5f052e8306cc422dadd5a2f937e6712eaffef8ec803d1cb"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/test_preview.py",
+      "bytes": 2365,
+      "sha256": "5cc3b788b307bafb98e809d7b864c18a60406c6e80d0e745177d4596896791ec"
+    },
+    {
+      "path": "episode-title/japanese-only-prototype/validation.json",
+      "bytes": 368,
+      "sha256": "52ea31e74886b3a69acfdd755f519934572e6ec41eb80599a3ce5431c6351930"
+    },
+    {
+      "path": "episode-title/japanese-only-review/REPORT_ja.md",
+      "bytes": 5063,
+      "sha256": "70b18027aa5815dd152d2deff8e1181e7707fed7a64b3d3f8beb5390ec1269ab"
+    },
+    {
+      "path": "episode-title/japanese-only-review/audit_japanese_title.py",
+      "bytes": 15613,
+      "sha256": "35b26a5d42c86f2b2b5219c2b1d1be8027d8882cb34a7f1809f209dc4b3c6bb3"
+    },
+    {
+      "path": "episode-title/japanese-only-review/evidence.json",
+      "bytes": 6489,
+      "sha256": "0ef6a14c2c2f4cafb720ca2697aafb20442350784e0bf1701265d850effafa66"
+    },
+    {
+      "path": "episode-title/japanese-only-review/test_japanese_title.py",
+      "bytes": 2515,
+      "sha256": "b8e3b00b40383f016a4fd6d364fa1ac75c02ad87f5cc970fb60133ffd9aec24c"
+    },
+    {
+      "path": "episode-title/japanese-only-review/validation.json",
+      "bytes": 1048,
+      "sha256": "f75625b5874c474cc139027254d33e964be9764dff442fabca82eaf938815f49"
+    },
+    {
       "path": "episode-title/map-overlay-prototype/REPORT_ja.md",
       "bytes": 5506,
       "sha256": "c4cc9efbf8d594256d0ced9a5e286d143bd9d7b216f21282bbe7638e94dabc31"
@@ -495,6 +590,16 @@
       "path": "episode-title/render-assets/validation.json",
       "bytes": 486,
       "sha256": "26bcd2b2f4e6dc3362d770f04c7c0035bd93d573e6d4dea49607ca89b9bff42a"
+    },
+    {
+      "path": "episode-title/sfc-reference/REPORT_ja.md",
+      "bytes": 752,
+      "sha256": "9efd0146a45a2a5590135d9e76ce48495064c2516e7d9938a487f4c277e7a9e6"
+    },
+    {
+      "path": "episode-title/sfc-reference/evidence.json",
+      "bytes": 916,
+      "sha256": "5ca2edda7a77420a51768839f30c78f81578fe871a590274d489bec42870bfd0"
     },
     {
       "path": "frames/asset-capacity/REPORT_ja.md",

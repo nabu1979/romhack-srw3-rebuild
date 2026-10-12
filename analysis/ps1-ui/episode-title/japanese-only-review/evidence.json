@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "result": "PASS for completed first-episode RAM preview; initial observer-lifetime failure retained",
+  "auditor_game_launches": 0,
+  "producer_game_launches": 2,
+  "first_attempt": {
+    "result": "stopped by overlong resource guard after normal root cleanup",
+    "stop_frame": 10553,
+    "injected_bytes": 6,
+    "frozen_source_sha256": "177ae7ac6d3acb703d40f52af04a114290898532f8a596f45ba5e43333ebdc08"
+  },
+  "resource_lifetime": {
+    "root_end_frame": 10534,
+    "release_observed_frame": 10553,
+    "group2_first_after_release": "0xffff",
+    "group2_count_after_release": 0,
+    "guard_scope": "table equality while root job remains active; release markers observed afterward"
+  },
+  "media_mutations": 0,
+  "source_sha256": "35b26a5d42c86f2b2b5219c2b1d1be8027d8882cb34a7f1809f209dc4b3c6bb3",
+  "run_sha256": "52316896bff057e6a99ab1e282c95e314d5b4688cb0252bcc7177fad410982b0",
+  "events_sha256": "e6a4e1df32494de0a891beaa05dc1380ec24afe18b6e6de003ccd6ea0da426c3",
+  "sprite_patch": {
+    "bytes": 6,
+    "group": 2,
+    "indices": [
+      13,
+      22,
+      24
+    ],
+    "base": "0x8018eefe",
+    "changes": [
+      {
+        "ram_address": "0x8018efba",
+        "before": 16,
+        "after": 0
+      },
+      {
+        "ram_address": "0x8018efbb",
+        "before": 24,
+        "after": 0
+      },
+      {
+        "ram_address": "0x8018f038",
+        "before": 80,
+        "after": 0
+      },
+      {
+        "ram_address": "0x8018f039",
+        "before": 24,
+        "after": 0
+      },
+      {
+        "ram_address": "0x8018f054",
+        "before": 112,
+        "after": 0
+      },
+      {
+        "ram_address": "0x8018f055",
+        "before": 24,
+        "after": 0
+      }
+    ]
+  },
+  "runtime": {
+    "baseline_semantic_events_matched": 730,
+    "new_observer_events": 3,
+    "hold": {
+      "operand": 180,
+      "stored_counter": 179,
+      "decrements": 179,
+      "elapsed_vsyncs": 180,
+      "load_frame": 10302,
+      "resume_frame": 10482
+    },
+    "sync_order": [
+      "14",
+      "15",
+      "cleanup4",
+      "0",
+      "VM return"
+    ],
+    "frames": {
+      "0x80010c87": 10139,
+      "0x80010c8c": 10562,
+      "0x80010cc8": 10852,
+      "0x8001710f": 10852,
+      "0x80010ccd": 12272
+    },
+    "map_setup_frame": 12283,
+    "stop_frame": 12284,
+    "generated_placements": 16,
+    "existing_placements": 9,
+    "committed_stores": 25,
+    "all_sound_commands_matched": 48,
+    "dedicated_title_voice_commands": 0,
+    "audio_waveform_checked": false
+  },
+  "visual": {
+    "samples": 212,
+    "interval_vsyncs": 2,
+    "english_roi_half_open": [
+      0,
+      0,
+      320,
+      64
+    ],
+    "japanese_roi_half_open": [
+      160,
+      112,
+      320,
+      208
+    ],
+    "all_pixels_outside_english_roi_equal": true,
+    "all_japanese_roi_pixels_equal": true,
+    "right_half_full_height_equal_from_relative_vsync": 132,
+    "right_half_full_height_equal_sample_count": 146,
+    "aggregate_difference_bbox": [
+      8,
+      5,
+      320,
+      51
+    ],
+    "samples_with_difference": 160,
+    "first_difference_frame": 10243,
+    "last_difference_frame": 10561,
+    "boundary_images_exactly_equal": 7,
+    "initial_preview_png_matches_completed_run_full_screen": true,
+    "initial_preview_png_sha256": "fb221056dfd9e00bfdbe88c76a530dad5e8ff04cd88dca7d7de52d475105f738",
+    "representative_samples": [
+      {
+        "different_pixels": 0,
+        "bbox": null,
+        "sample": "video-0000",
+        "frame": 10139
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0090",
+        "frame": 10319
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0120",
+        "frame": 10379
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0150",
+        "frame": 10439
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0165",
+        "frame": 10469
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0195",
+        "frame": 10529
+      },
+      {
+        "different_pixels": 2946,
+        "bbox": [
+          8,
+          5,
+          119,
+          51
+        ],
+        "sample": "video-0211",
+        "frame": 10561
+      }
+    ],
+    "all_sample_comparison_sha256": "54d00dfcd80f17fa341a8bbd11798d622c8a5e2c151a74880edbfa1d542706ad"
+  },
+  "ram_comparisons": [
+    {
+      "checkpoint": "title-return",
+      "unit_state_equal_bytes": 7656,
+      "unit_state_sha256": "a6b45cfe1406dd9751530444a97c0870eb6671ea5eaa8959aee8278dd121a38f",
+      "whole_ram_differing_bytes": 30
+    },
+    {
+      "checkpoint": "event-call",
+      "unit_state_equal_bytes": 7656,
+      "unit_state_sha256": "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+      "whole_ram_differing_bytes": 30
+    },
+    {
+      "checkpoint": "event-return",
+      "unit_state_equal_bytes": 7656,
+      "unit_state_sha256": "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+      "whole_ram_differing_bytes": 2
+    },
+    {
+      "checkpoint": "loop-setup",
+      "unit_state_equal_bytes": 7656,
+      "unit_state_sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "whole_ram_differing_bytes": 2
+    },
+    {
+      "checkpoint": "final",
+      "unit_state_equal_bytes": 7656,
+      "unit_state_sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "whole_ram_differing_bytes": 2
+    }
+  ],
+  "opening": {
+    "all_events_byte_equal": true,
+    "callbacks": 2387,
+    "logical_updates": 2447
+  },
+  "limits": [
+    "RAM-only comparison, not a native-media patch or adoption decision",
+    "One proposal and controller schedule; two cold boots, with the first stopped by an observer guard; no all-episode, cancel/skip, save/load, or hardware proof",
+    "Every-second-VSync captures; unsampled parity not inspected",
+    "Audio command path and BGM arguments only; video is silent, no waveform/listening validation",
+    "Full RAM differs; only declared sprite edits and selected gameplay state equality are established"
+  ]
+}

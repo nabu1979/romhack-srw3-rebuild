@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "scope": "First episode only; six-byte English-sprite geometry RAM preview on unchanged native media",
+  "result": "PASS for bounded comparison; not a persistent/native media patch",
+  "emulator_launches": 2,
+  "attempts": [
+    {
+      "name": "preview-01",
+      "returncode": 3,
+      "stop_frame": 10553,
+      "wall_seconds": 191.48619205199793,
+      "reason": "Observer geometry-lifetime guard continued past normal group2 release; retained as failed run; no gameplay-completion claim"
+    },
+    {
+      "name": "preview-02",
+      "returncode": 0,
+      "stop_frame": 12284,
+      "wall_seconds": 223.0130505920024,
+      "reason": "First map-loop setup plus one VSync"
+    }
+  ],
+  "snapshot_restore": false,
+  "media_changed": false,
+  "ram_patch_bytes": 6,
+  "original_inputs_unchanged": true,
+  "english_resources": {
+    "group": 2,
+    "indices": [
+      13,
+      22,
+      24
+    ],
+    "labels": [
+      "Scenario number 1",
+      "Scenario label",
+      "English episode title THE OMEN"
+    ],
+    "definition_stride": 14,
+    "changes": {
+      "relative_offsets": [
+        188,
+        189,
+        314,
+        315,
+        342,
+        343
+      ],
+      "replacement_value": 0
+    },
+    "all_other_62_definitions_unchanged": true,
+    "before_sha256": "d48fb4696c0a059b56f80f6e36061b3dabd1b4a287336deae4f23bae24a4285d",
+    "after_sha256": "fc1a396bc9ddc9be52e9eb75b7ac21cab92f70fb43536f38952d41c020ce696d"
+  },
+  "timeline": {
+    "title_start": 10139,
+    "title_return": 10562,
+    "hold_loaded": 10302,
+    "hold_complete": 10482,
+    "hold_elapsed_vsyncs": 180,
+    "hold_subsequent_decrements": 179,
+    "signals": {
+      "20": 10482,
+      "21": 10483,
+      "0": 10534
+    },
+    "cleanup4": 10533,
+    "event_call": 10852,
+    "event_return": 12272,
+    "loop_setup": 12283,
+    "complete": 12284,
+    "post_setup_input": {
+      "host_circle_override_cleared": true,
+      "pad_pressed": 0,
+      "pad_held": 0,
+      "circle_override_constant": 13
+    },
+    "counts": {
+      "bgm_sequence_play": 7,
+      "bgm_sequence_volume": 7,
+      "english_resource_released": 1,
+      "english_sprite_patch": 1,
+      "existing_placement": 9,
+      "first_map_loop_setup": 1,
+      "generated_placement": 16,
+      "job_enqueue": 36,
+      "map_loader": 1,
+      "map_visibility_handler": 3,
+      "native_atlas_verified": 6,
+      "native_ui_map_verified": 27,
+      "selected_vm_fetch": 16,
+      "signal_clear": 26,
+      "signal_set": 38,
+      "sound_enqueue": 48,
+      "title_audio_wait_pass": 1,
+      "title_hold_complete": 1,
+      "title_hold_load_committed": 1,
+      "title_hold_loaded": 1,
+      "title_job_handler": 1,
+      "title_job_node": 95,
+      "title_root_ended": 1,
+      "title_voice_handler": 1,
+      "title_voice_return": 1
+    }
+  },
+  "resource_lifetime": {
+    "root_ended_frame": 10534,
+    "group_released_frame": 10553,
+    "first_after_release": 65535,
+    "count_after_release": 0,
+    "guard_active_until_root_end": true
+  },
+  "matching_root_cleanup_job_nodes": 95,
+  "matching_job_enqueues": 36,
+  "state_comparisons": [
+    {
+      "boundary": "event-call",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+      "equal": true
+    },
+    {
+      "boundary": "event-return",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+      "equal": true
+    },
+    {
+      "boundary": "loop-setup",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "equal": true
+    },
+    {
+      "boundary": "final",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "equal": true
+    }
+  ],
+  "pixel_comparison": {
+    "frame_aligned_captures": 212,
+    "changed_bounds_all_frames": [
+      8,
+      5,
+      320,
+      51
+    ],
+    "below_y64_equal_every_frame": true,
+    "boundary_screens_equal": [
+      "before-title",
+      "title-return",
+      "event-return",
+      "final"
+    ]
+  },
+  "capture_png_sha256": {
+    "title-0120": "8eb38288aeb3ec6e81c6a23265bec0fcb7892c1aff63114c890661701e3ba735",
+    "title-0180": "b7ba765ab1276cf46dbce10b4726efb45e1e0b19cecab15ba4b80669bffa22cf",
+    "title-0240": "5afb10f05b714e3bee5096b5296ed81ce30c6104eecdac787987e734d7cdb0f8",
+    "title-0300": "fb221056dfd9e00bfdbe88c76a530dad5e8ff04cd88dca7d7de52d475105f738",
+    "title-0390": "8c3a0910428cfc7469368ae6f9360ae913a878b56ae4eacb5c5aa32e1d507bae",
+    "title-return": "be028f5eb7e009ff7220dbdb611888caa4737049cd6ab2f438549ff020147346",
+    "event-call": "6c52f57df9056d0746b54f5eb31b7b3132b344c403689975c5465d3a3f949360",
+    "event-return": "78a41c9f93e4c6c2469af81a954b2a4d78f3917051fd949c09a8707b437fd9a0"
+  },
+  "preview_video": {
+    "video": "title-preview.mp4",
+    "sha256": "f677494846c69725d74920478bbdf5ef69133b8be194f8c61fb7f5a5ac48b6ce",
+    "frames": 212,
+    "width": 320,
+    "height": 232,
+    "vsync_sample_interval": 2,
+    "first_vsync": 10139,
+    "last_vsync": 10561,
+    "playback_fps": 30,
+    "duration_seconds": 7.066666666666666,
+    "timing_assumption": "60 emulated VSync updates per playback second; every second actual capture; no real-hardware timing claim",
+    "synthetic_or_interpolated_frames": false,
+    "audio": false,
+    "png_previews": [
+      {
+        "file": "background-entry.png",
+        "frame": 10122,
+        "sha256": "2c3037471fb3a4e42a84615f5df9d6c8fd95a668644b1fbc4f8ee510499fc1bf"
+      },
+      {
+        "file": "before-title.png",
+        "frame": 10139,
+        "sha256": "5058156dc102cda67e20c23dee3a24e673a7130a3ed6e8618ecb30d50bd347f1"
+      },
+      {
+        "file": "title-0240.png",
+        "frame": 10379,
+        "sha256": "5afb10f05b714e3bee5096b5296ed81ce30c6104eecdac787987e734d7cdb0f8"
+      },
+      {
+        "file": "title-0300.png",
+        "frame": 10439,
+        "sha256": "fb221056dfd9e00bfdbe88c76a530dad5e8ff04cd88dca7d7de52d475105f738"
+      },
+      {
+        "file": "title-0330.png",
+        "frame": 10469,
+        "sha256": "d475d7eade420793444ec47523c616a1cbde08872fc7e33d6590ea4242236fca"
+      },
+      {
+        "file": "title-return.png",
+        "frame": 10562,
+        "sha256": "be028f5eb7e009ff7220dbdb611888caa4737049cd6ab2f438549ff020147346"
+      },
+      {
+        "file": "event-return.png",
+        "frame": 12272,
+        "sha256": "78a41c9f93e4c6c2469af81a954b2a4d78f3917051fd949c09a8707b437fd9a0"
+      },
+      {
+        "file": "final.png",
+        "frame": 12284,
+        "sha256": "89d0ea4e27e59627d6799d953ce3a195b8d80d2218451a1199a3e8eb458e0d95"
+      }
+    ],
+    "ffmpeg_sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+  },
+  "sound": "Compared command path only; preview video contains no audio. New requested continuous audio capture is a separate task.",
+  "limits": [
+    "Preview modifies runtime sprite dimensions, not media; must not be described as an adopted native patch",
+    "One episode, one controller schedule, no all-stage/skip/cancel/save/load/hardware coverage",
+    "Pixel equality outside the upper animation band is verified; readability remains a user decision",
+    "The existing 180-update delay and title/event scheduling are retained; no claim of exact F readable duration",
+    "Sound command path comparison only, no recorded sound or listening verification"
+  ],
+  "private_evidence_sha256": "a1043bc85819314f994827fa370afa5659c6f859152f729288752bff74a41246",
+  "events_sha256": "e6a4e1df32494de0a891beaa05dc1380ec24afe18b6e6de003ccd6ea0da426c3"
+}
