@@ -280,6 +280,8 @@
     "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
     "frames/lifetime-check/publication_manifest.json": "49e06d130d040d5ec3880a6d4007a812f4d3ba6d4fb2ea44261adaf4b037b22b",
     "frames/lifetime-review/publication_manifest.json": "ad169eb7886d5aa60eaf3656360cf5e0b19a1d2f42388d75e16378186eea3860",
+    "frames/native-prototype/publication_manifest.json": "67eb170ec1a6b815fd18c45b2f009eda77783c138d7087812601353e5d773c8a",
+    "frames/native-review/publication_manifest.json": "6e4fa63f42098e814d774b413b340bbd2b8d81f46aa560dd36f7a03f75d6426f",
     "frames/repack-assessment/publication_manifest.json": "7ba874cf9c735b1c3373d74af48bf9892974175838ff4ecf608052769db2b959",
     "frames/runtime-prototype/publication_manifest.json": "c05b0eac0807fff1539b07fd590228995e9cb8b1a75a3a57e855bcbb4e433cac",
     "frames/runtime-review/publication_manifest.json": "920af57fbf18629aa1beaa406e501d5ac868653ef541654de2ea74c049c97893",
@@ -669,6 +671,94 @@
         "raw_negative_controls": 20,
         "saved_audit_equal": true,
         "producer_weak_guard_probes_reproduced": 3,
+        "new_game_runs": 0
+      }
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
+  },
+  "dialog_frame_native": {
+    "status": "SINGLE_NATIVE_BOOT_PASS_WITH_LIMITS",
+    "producer": "frames/native-prototype/REPORT_ja.md",
+    "independent_review": "frames/native-review/REPORT_ja.md",
+    "natural_boot_runs": 1,
+    "runtime_pc_gpr_ram_write_bytes": 0,
+    "external_exe_or_snapshot": false,
+    "close_frame": 10202,
+    "final_frame": 10322,
+    "native_payload_loaded_equal": true,
+    "captured_frame_pairs": 119,
+    "pixels_equal_to_ram_reference": 8834560,
+    "primitives_equal_to_ram_reference": 34760,
+    "independent_f_border_pixels": 1070524,
+    "face_pixels_checked": 291200,
+    "font_color_classified_pixels_checked": 182005,
+    "text_sprites_equal": 5348,
+    "font_buffer_zero_nonzero_pairs": [
+      62,
+      57
+    ],
+    "rawfont_bytes_preserved": 90112,
+    "other_ui_logical_maps_decoded_preserved": 70,
+    "all_disc_sectors_compared": 246255,
+    "changed_raw_sectors": 49,
+    "independent_original_and_candidate_sector_edc_ecc_checks": 98,
+    "exe_changed_bytes_including_relocation": 69682,
+    "common_events": 11806,
+    "asynchronous_pc_differences": 685,
+    "asynchronous_pc_differences_by_kind": {
+      "controller": 8,
+      "state_change": 673,
+      "progress": 3,
+      "map_change": 1
+    },
+    "other_event_fields_equal_after_declared_address_relocation": true,
+    "instruction_lockstep_claimed": false,
+    "paired_original_menu_images_available": false,
+    "global_resource0_bank7_replacement": true,
+    "opening_native_integrated_in_this_candidate": false,
+    "all_scenes_hardware_ownership_verified": false,
+    "source_revalidation": [
+      {
+        "optimized": false,
+        "public_only_host_methods": 18,
+        "skipped": 0,
+        "original_private_data_available_to_synthetic_tests": false,
+        "read_only_reanalysis_matches_saved_runtime": true,
+        "final_source_reconstruction_matches_executed_exe": true,
+        "actual_data_negatives_rejected": 9,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "public_only_host_methods": 18,
+        "skipped": 0,
+        "original_private_data_available_to_synthetic_tests": false,
+        "read_only_reanalysis_matches_saved_runtime": true,
+        "final_source_reconstruction_matches_executed_exe": true,
+        "actual_data_negatives_rejected": 9,
+        "new_game_runs": 0
+      }
+    ],
+    "review_revalidation": [
+      {
+        "optimized": false,
+        "public_only_host_methods": 12,
+        "skipped": 0,
+        "raw_native_negative_controls": 23,
+        "raw_disc_negative_controls": 9,
+        "saved_audit_and_disc_reports_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "public_only_host_methods": 12,
+        "skipped": 0,
+        "raw_native_negative_controls": 23,
+        "raw_disc_negative_controls": 9,
+        "saved_audit_and_disc_reports_equal": true,
         "new_game_runs": 0
       }
     ],

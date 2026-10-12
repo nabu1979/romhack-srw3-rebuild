@@ -2,6 +2,8 @@
 
 ## 結論
 
+会話枠の後続: [native限定候補](frames/native-prototype/REPORT_ja.md)は変更媒体からの自然起動1回を[独立監査](frames/native-review/REPORT_ja.md)で確認。先行RAM/容量段階の未native表現を更新する根拠で、全画面や導入テロップとの統合成功ではない。
+
 会話枠の最新限定結果: [1場面RAM表示](frames/runtime-prototype/REPORT_ja.md)と[全capture独立監査](frames/runtime-review/REPORT_ja.md)は合格。[既存poolの静的再配置](frames/repack-assessment/REPORT_ja.md)は67bytes余りだが、native自然ロードと恒久所有は別検証。以下の先行段階の未実装表現は履歴として読む。
 
 会話枠の後続根拠: [共有・寿命](frames/lifetime-check/REPORT_ja.md)、[独立監査](frames/lifetime-review/REPORT_ja.md)、[固定配置の容量/renderer契約](frames/asset-capacity/REPORT_ja.md)。初期比較で未確認だった共有と1場面の寿命を限定確認し、単純同index置換とbank11追加の問題を具体化した。

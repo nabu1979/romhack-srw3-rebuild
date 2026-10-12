@@ -91,3 +91,13 @@
 固定poolはmap再圧縮315＋同一16/17 record dedup85＋resource0置換87＝487 bytes削減、atlas/font増加420を吸収して67bytes余る。旧font90,112bytesと非対象70logical mapsのdecodedを保持し、外側の元所有spanを超えない。font slotは80038144へ移り、LUI carryも更新する。low即値だけなら80028144を誤参照する負対照を含む。元resource0 fallback追加は111bytes不足し、prefix省略案は不採用。
 
 RAM試作のmap dispatchはtemplate4/5限定だが、pool案は共通resource0自体を置換する。bank7/zero slotsの恒久専有、未知dynamic consumer、dedup後pointer identity依存、全話・実機・他変更との統合は未確認。次は候補1本の自然loader実行を観測し、別案の無期限探索へは広げない。
+
+## 会話枠native候補の1起動
+
+[実装・媒体・自然起動](frames/native-prototype/REPORT_ja.md) / [独立監査](frames/native-review/REPORT_ja.md)。枠のみ、元UI pool内67byte余りの固定1案。元font・非対象UI map decodedを保持し、EXE69,682byteの差は主に再圧縮と住所移動を含む。全246,255 sectors中49だけ変わり、header/subheader・他file・音track不変、元/候補98sectorのEDC/P/Qを独立照合した。
+
+自然coldboot1回で全EXE・atlas・map・fontをロードし、同じf10202でclose→f10322終了。119定期/端点標本の全8,834,560画素と34,760primitiveがRAM試作と同一。元版との顔・文字色画素・枠外差0、F外周1,070,524画素一致。font bufferは62zero/57nonzeroで、同一だけを全文字の証明にせず、元font・5,348文字sprite・182,005文字色画素を併用した。
+
+意図したfont/record住所の移動は名前付きfieldだけ正規化。11,806共通eventの非同期PC差685（入力8、state_change673、progress3、map_change1）は開示し、それ以外fieldは一致。命令lockstepとはしない。初回atlasも変わり、menu3枚は候補側観測のみ、既知AddPrimのmenu捕捉0を安全性証明にしない。
+
+公開only host検査はproducer18・review12、実データ負対照はproducer9・review32を通常/-Oで確認。保存再解析・EXE再構築と公開evidence一致、追加game runなし。従来SFC501/PS1973 CPU fixtureへ加算しない。resource0/bank7のglobal置換、dedup pointer identity、未知consumer、全話・実機・導入テロップとの統合は別条件として残す。次は承認済み導入nativeとの代表統合1本で、全画面探索へは広げない。

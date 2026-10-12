@@ -1,0 +1,595 @@
+{
+  "build": {
+    "scope": "One fixed frames-only native private disc copy; opening changes not integrated",
+    "input_sha256": {
+      "third_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "f_exe": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+      "codec_source": "629cf33933c1788e8121c9bab4c82e13d256d4c8781b3a85222c6527427d5558",
+      "independent_review_source": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e",
+      "repack_source": "86dc900e12323b20a925fb378df4280c4f51f704085a3278e0a808878a1a5ea6",
+      "reference_scan_source": "054da91716f2b32b9fc2ab9940fad29d471a0003900eaeff84e0326efae196f3",
+      "recipe": "42037e421e42f99cc07618cafab71dbea6297440516e4070a87ae758ce149a69",
+      "pool": "ff45ce1ef138ca3e56510ddb9a2eaaa5711044ec698382835d5f397fa01c32d8",
+      "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+      "disc_source": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+      "disc_test_source": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42"
+    },
+    "recipe_sha256": "42037e421e42f99cc07618cafab71dbea6297440516e4070a87ae758ce149a69",
+    "output_exe_sha256": "b47a154ec02b8098fee1c12a8982e4f25ebfe7d4b0344168c55e97504dcb07c4",
+    "output_exe_bytes": 1230848,
+    "changed_exe_bytes": 69682,
+    "changed_table_words": 70,
+    "changed_code_words": 4,
+    "owned_exe_spans": [
+      [
+        161852,
+        265967
+      ],
+      [
+        161448,
+        161452
+      ],
+      [
+        161452,
+        161456
+      ],
+      [
+        161456,
+        161460
+      ],
+      [
+        161460,
+        161464
+      ],
+      [
+        161464,
+        161468
+      ],
+      [
+        161468,
+        161472
+      ],
+      [
+        161472,
+        161476
+      ],
+      [
+        161476,
+        161480
+      ],
+      [
+        161480,
+        161484
+      ],
+      [
+        161484,
+        161488
+      ],
+      [
+        161488,
+        161492
+      ],
+      [
+        161492,
+        161496
+      ],
+      [
+        161496,
+        161500
+      ],
+      [
+        161500,
+        161504
+      ],
+      [
+        161504,
+        161508
+      ],
+      [
+        161508,
+        161512
+      ],
+      [
+        161512,
+        161516
+      ],
+      [
+        161516,
+        161520
+      ],
+      [
+        161520,
+        161524
+      ],
+      [
+        161524,
+        161528
+      ],
+      [
+        161528,
+        161532
+      ],
+      [
+        161532,
+        161536
+      ],
+      [
+        161536,
+        161540
+      ],
+      [
+        161540,
+        161544
+      ],
+      [
+        161544,
+        161548
+      ],
+      [
+        161548,
+        161552
+      ],
+      [
+        161552,
+        161556
+      ],
+      [
+        161556,
+        161560
+      ],
+      [
+        161560,
+        161564
+      ],
+      [
+        161564,
+        161568
+      ],
+      [
+        161568,
+        161572
+      ],
+      [
+        161572,
+        161576
+      ],
+      [
+        161576,
+        161580
+      ],
+      [
+        161580,
+        161584
+      ],
+      [
+        161584,
+        161588
+      ],
+      [
+        161588,
+        161592
+      ],
+      [
+        161592,
+        161596
+      ],
+      [
+        161596,
+        161600
+      ],
+      [
+        161600,
+        161604
+      ],
+      [
+        161604,
+        161608
+      ],
+      [
+        161608,
+        161612
+      ],
+      [
+        161612,
+        161616
+      ],
+      [
+        161616,
+        161620
+      ],
+      [
+        161620,
+        161624
+      ],
+      [
+        161628,
+        161632
+      ],
+      [
+        161632,
+        161636
+      ],
+      [
+        161636,
+        161640
+      ],
+      [
+        161640,
+        161644
+      ],
+      [
+        161644,
+        161648
+      ],
+      [
+        161648,
+        161652
+      ],
+      [
+        161652,
+        161656
+      ],
+      [
+        161656,
+        161660
+      ],
+      [
+        161660,
+        161664
+      ],
+      [
+        161664,
+        161668
+      ],
+      [
+        161668,
+        161672
+      ],
+      [
+        161672,
+        161676
+      ],
+      [
+        161676,
+        161680
+      ],
+      [
+        161680,
+        161684
+      ],
+      [
+        161684,
+        161688
+      ],
+      [
+        161688,
+        161692
+      ],
+      [
+        161692,
+        161696
+      ],
+      [
+        161696,
+        161700
+      ],
+      [
+        161700,
+        161704
+      ],
+      [
+        161704,
+        161708
+      ],
+      [
+        161708,
+        161712
+      ],
+      [
+        161712,
+        161716
+      ],
+      [
+        161716,
+        161720
+      ],
+      [
+        161720,
+        161724
+      ],
+      [
+        161724,
+        161728
+      ],
+      [
+        161728,
+        161732
+      ],
+      [
+        489364,
+        489368
+      ],
+      [
+        489368,
+        489372
+      ],
+      [
+        615968,
+        615972
+      ],
+      [
+        615972,
+        615976
+      ]
+    ],
+    "font_bytes_preserved": 90112,
+    "logical_maps_verified": 71,
+    "logical_maps_unchanged": 70,
+    "all_decoded_maps_independently_verified": true,
+    "aliases_verified": [
+      [
+        16,
+        17
+      ],
+      [
+        63,
+        69
+      ]
+    ],
+    "pool_tail_preserved_bytes": 67,
+    "iso_entries": 25,
+    "disc_verification": {
+      "original_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "output_sha256": "fb54a8bb0980ef589ee3bbb5fcebd6e630ddcada051e0bc1f16ae227ded76160",
+      "all_sector_comparison_passed": true,
+      "compared_sectors": 246255,
+      "changed_sectors": [
+        230120,
+        230121,
+        230122,
+        230123,
+        230124,
+        230125,
+        230126,
+        230127,
+        230128,
+        230129,
+        230130,
+        230131,
+        230132,
+        230133,
+        230134,
+        230135,
+        230136,
+        230137,
+        230138,
+        230139,
+        230140,
+        230141,
+        230142,
+        230143,
+        230144,
+        230145,
+        230146,
+        230147,
+        230148,
+        230149,
+        230150,
+        230151,
+        230157,
+        230158,
+        230159,
+        230160,
+        230161,
+        230162,
+        230163,
+        230164,
+        230165,
+        230166,
+        230167,
+        230168,
+        230169,
+        230170,
+        230171,
+        230280,
+        230342
+      ],
+      "all_undeclared_bytes_identical": true
+    },
+    "sector_headers_and_subheaders_unchanged": true,
+    "independent_edc_p_q_verified": true,
+    "all_other_files_unchanged": true,
+    "audio_and_pregap_sha256": "2fbf5a94ffc8b475741529c4a95d580c937ca37db31db227e0d6c7a917a1e95f",
+    "audio_and_pregap_bytes": 32104800,
+    "inputs_unchanged": true
+  },
+  "runtime": {
+    "scope": "Frames-only fixed native private disc, one natural cold boot; opening native changes not integrated",
+    "run": {
+      "mode": "native",
+      "start": "natural frames-only private-disc cold boot",
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 184.58136371699948,
+      "inputs_unchanged": true,
+      "ram_injection": false,
+      "disc_patch": true,
+      "pc_or_register_writes": 0,
+      "snapshot_restore": false,
+      "external_executable": false,
+      "emulator_launch_count": 1
+    },
+    "completion": {
+      "frames": 10322,
+      "both_closed": 10202,
+      "close_tail": 120,
+      "atlas_loads": 2,
+      "target_map_loads": 16,
+      "portrait_calls": 10,
+      "runtime_ram_write_bytes": 0
+    },
+    "comparisons": {
+      "control_events_equal_after_declared_address_normalization": 10091,
+      "normalizations": {
+        "font_pointer": 43,
+        "compressed_map_record": 16
+      },
+      "game_state_difference_count": 0,
+      "common_event_records_after_explicit_metadata_normalization": 11806,
+      "all_common_event_other_fields_equal": true,
+      "all_common_asynchronous_pc_differences": 685,
+      "asynchronous_pc_differences_by_kind": {
+        "progress": 3,
+        "controller": 8,
+        "state_change": 673,
+        "map_change": 1
+      },
+      "instruction_lockstep_claimed": false,
+      "asynchronous_controller_vsync_pc_differences": [
+        {
+          "frame": 3900,
+          "old_pc": "0x800fd058",
+          "new_pc": "0x800fd010"
+        },
+        {
+          "frame": 8715,
+          "old_pc": "0x800fce70",
+          "new_pc": "0x800fcfd4"
+        },
+        {
+          "frame": 8850,
+          "old_pc": "0x800fd010",
+          "new_pc": "0x800fd058"
+        },
+        {
+          "frame": 9015,
+          "old_pc": "0x800fd010",
+          "new_pc": "0x800fd058"
+        },
+        {
+          "frame": 9150,
+          "old_pc": "0x800fd058",
+          "new_pc": "0x800fd010"
+        },
+        {
+          "frame": 9450,
+          "old_pc": "0x800fd058",
+          "new_pc": "0x800fd010"
+        },
+        {
+          "frame": 9465,
+          "old_pc": "0x800fd010",
+          "new_pc": "0x800fd058"
+        },
+        {
+          "frame": 9765,
+          "old_pc": "0x800fd058",
+          "new_pc": "0x800fd010"
+        }
+      ],
+      "all_primitive_count": 34760,
+      "identical_primitives_to_original": 24520,
+      "frame_uv_clut_only_differences": 10240,
+      "native_primitives_identical_to_ram_reference": true,
+      "capture_pairs": 119,
+      "all_native_capture_pixels_identical_to_ram_reference": true,
+      "all_captured_raster_buffers_equal": true,
+      "captured_raster_pairs_all_zero": 62,
+      "font_color_classified_text_pixels_checked": 182005,
+      "text_pixel_mismatches": 0,
+      "all_non_bank7_palette_bytes_equal": true,
+      "face_pixels_checked": 291200,
+      "face_pixel_differences": 0,
+      "outside_active_frames_pixel_differences": 0,
+      "all_active_frame_borders_hard_checked": 182,
+      "active_layer_captures": {
+        "1": 93,
+        "0": 89
+      },
+      "independent_F_opaque_border_pixels_checked": 1070524,
+      "border_mismatches": 0,
+      "all_71_maps_statically_verified": true,
+      "native_map_load_verifications": 16,
+      "non_target_map_conflicts": 0,
+      "initial_boot_atlas_changed": true,
+      "both_natural_uploads_equal_candidate_all448tiles": true
+    },
+    "menu": {
+      "sampled_captures": [
+        {
+          "frame": 4800,
+          "width": 320,
+          "height": 232,
+          "pixel_sha256": "1fb1db28efd7638acd09374fe9ed38d1fed546d2fc044811665129dcd96806a4",
+          "font_pointer": 2147713352
+        },
+        {
+          "frame": 5355,
+          "width": 320,
+          "height": 232,
+          "pixel_sha256": "4e040b2b10b169c821caf5b16ea5b23e4fcc169fdbb2fc1b6cdf092f45c0bbda",
+          "font_pointer": 2147713352
+        },
+        {
+          "frame": 5390,
+          "width": 320,
+          "height": 232,
+          "pixel_sha256": "57ab73393293b0f599dfe61c8066f04f2be9166be4da4ad42e7dfa827a4ba702",
+          "font_pointer": 2147713352
+        }
+      ],
+      "startup_primitive_count": 10638,
+      "menu_window_primitives": 0,
+      "menu_window_bank7_sprites": 0,
+      "matched_original_menu_screenshot_available": false,
+      "known_AddPrim_menu_coverage_absent": true,
+      "bank7_sprite_zero_is_not_safety_evidence": true,
+      "visual_inspection": "Three title-menu captures show coherent logo and menu text; candidate-side observation only"
+    },
+    "hashes": {
+      "candidate_events": "9a7a2c85a956c13e4cc6af0a5ae5cc2a968ecb5c4cf7884f284291a919362c56",
+      "candidate_primitives": "41226c16ccb47cd61e4f8bcc1afbcd97ff96cb0918d906d7e2d55cf7fac71d6e",
+      "candidate_loaded_payload": "052b5f98e3f2f72c49e97f0599fb0bc40b8d2b475c06ec35c68c9dc7e826b294",
+      "baseline_events": "29fdbe87dcd66a0924a18456cb9648d654519be949d178bf614c5b1353646421",
+      "reference_ram_events": "eb4615aab243b405ce8fd86917f64c383ccd2073456e58691c35b06fa2ba86bc",
+      "F_atlas": "faa360de135d1197e55cc6c68df362268bc9944946d1771a12f50733cac93d2e",
+      "F_map": "33557d43cde52f1bc3cdc5dcbf7aef69e2e8aa8ef1ba096c520ab33a9386d0a3"
+    },
+    "limits": [
+      "Original resource0 and bank7 are replaced globally; no conditional fallback.",
+      "Font and record addresses are intentionally relocated; named font/record fields are normalized. Input callbacks sample CPU PC asynchronously at VSync: their eight PC differences are separately disclosed. Across all 11806 common records, asynchronous PC differences total 685 (controller 8, state_change 673, progress 3, map_change 1); all other fields match. No instruction lockstep claim.",
+      "Startup atlas changes on first boot; three menu images were visually inspected without paired original captures. Known AddPrim has no menu-window packets, so zero observed bank7 sprites is not proof of menu resource safety.",
+      "One cold-boot scene only; no original-hardware, all-episode, battle-skip, title-skip, integrated-opening or publication-runtime regression.",
+      "The 8192-byte U+28 capture buffers include 62 all-zero and 57 nonzero pairs, so equality alone does not establish all rendered text. Text validation also compares nonzero font-bank3 color pixels in both screenshot directions, rawfont bytes/pointer, non-frame primitives, and all native pixels against the RAM reference.",
+      "No user save or original disc changed. Raw assets/screens/trace remain private."
+    ]
+  },
+  "final_source_reconstruction": {
+    "reconstructed_exe_sha256": "b47a154ec02b8098fee1c12a8982e4f25ebfe7d4b0344168c55e97504dcb07c4",
+    "reconstructed_exe_bytes": 1230848,
+    "changed_bytes": 69682,
+    "matches_already_executed_native_exe": true,
+    "actual_data_negative_controls_rejected": [
+      "input_hash_one_byte",
+      "pool_hash_one_byte",
+      "table_old_word",
+      "signed_lui_carry_omitted",
+      "output_outside_owner_one_byte",
+      "last_lower_border_pixel",
+      "face_pixel",
+      "outside_pixel",
+      "font_color_pixel"
+    ],
+    "emulator_launches": 0
+  },
+  "validation": {
+    "synthetic_tests_normal": 18,
+    "synthetic_tests_optimized": 18,
+    "actual_negative_controls": 9,
+    "normal_optimized_runtime_json_identical": true,
+    "normal_optimized_reconstruction_json_identical": true,
+    "observer_and_runner_match_executed_source_hashes": true,
+    "emulator_launches_total": 1
+  }
+}

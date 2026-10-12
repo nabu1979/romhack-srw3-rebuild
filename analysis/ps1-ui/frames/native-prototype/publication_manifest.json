@@ -1,0 +1,58 @@
+{
+  "scope": "Fixed frames-only native trial; not integrated release",
+  "allowlist": [
+    "REPORT_ja.md",
+    "analyze_native.py",
+    "build_native.py",
+    "evidence.json",
+    "observe_native.lua",
+    "run_native.py",
+    "test_native.py",
+    "verify_existing.py",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "excluded": "All private files including disc/EXE/patch/assets/map/font/palettes/RAM/images/cards/events/primitives",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 6893,
+      "sha256": "853dfc5cbc1f78ac92ad726504f0199f5864aa62bbfc7a1192de06b953d48cf0"
+    },
+    {
+      "path": "analyze_native.py",
+      "bytes": 13922,
+      "sha256": "d19b562aa5a91a9afaea496044f50810c302aaf558c585e8fc58576507ba5d4a"
+    },
+    {
+      "path": "build_native.py",
+      "bytes": 9590,
+      "sha256": "d2c69fd72e7253fd3748db495e7b8b481508a505c1613bc3d5ddf4f5a61183cf"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 14445,
+      "sha256": "f3395bc7bcb1e4e4f002b4a9ebba17ba421d72d6f3b943563c4e7d7aa25448b0"
+    },
+    {
+      "path": "observe_native.lua",
+      "bytes": 11365,
+      "sha256": "f0b01538b2b98823d27e13d18a3602050357b8016700d35660c2e59f17288f6d"
+    },
+    {
+      "path": "run_native.py",
+      "bytes": 5034,
+      "sha256": "439520b94c208d23a82072deb6756b0457a382886237736e9e0a1a27683e0b17"
+    },
+    {
+      "path": "test_native.py",
+      "bytes": 3498,
+      "sha256": "f703aaeb241bc62164b617524ac1d44fed1c6253678d80009e9a9408d18f60be"
+    },
+    {
+      "path": "verify_existing.py",
+      "bytes": 3549,
+      "sha256": "111af19cee2bac7fd63a6bfb39e7c8064d4a5823960c1de3398d08162ca08efb"
+    }
+  ]
+}

@@ -1,20 +1,20 @@
 {
-  "scope": "UI comparison, opening native and bounded frame RAM display with static pool fit; no original assets",
+  "scope": "UI comparison, opening native and separate bounded frame native candidate; no original assets",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 13393,
-      "sha256": "62e4387c7f27170d3ea24faaaeb53d0c9d95c42bdd61a69034dd74a0b0a1a066"
+      "bytes": 15147,
+      "sha256": "7ecbeae36f7c5ada92f8624387b67dcd80350397bc3d97749248750b79474e99"
     },
     {
       "path": "REPORT.md",
-      "bytes": 7484,
-      "sha256": "d2b8cd526f1cd495eac5766f421a6394185ae94b992c21ef47bd835790f7d53c"
+      "bytes": 7798,
+      "sha256": "6b638296d75be8e71ce2ed96204df3cbd1b33bf6713813f8c91d010d0a91a5e9"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 21808,
-      "sha256": "2ee7086a3bc3de9fcccc906e44eb90723a8fea16a5fefbb5f24e9c35aab15039"
+      "bytes": 25074,
+      "sha256": "a564ad8e41aebacf4e773c23503a85b8f11b9e225c0d275fa47b65f722a1da2a"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -410,6 +410,101 @@
       "path": "frames/lifetime-review/test_audit.py",
       "bytes": 3126,
       "sha256": "942138beaa5b18cb81aceab35c8555697e79b727eca88d53c923592a750b0a26"
+    },
+    {
+      "path": "frames/native-prototype/REPORT_ja.md",
+      "bytes": 6893,
+      "sha256": "853dfc5cbc1f78ac92ad726504f0199f5864aa62bbfc7a1192de06b953d48cf0"
+    },
+    {
+      "path": "frames/native-prototype/SHA256SUMS.json",
+      "bytes": 814,
+      "sha256": "960916b3a404446e33f6f6aa3eb07e477c12a78c670944f4ca3dee1ca646cdf6"
+    },
+    {
+      "path": "frames/native-prototype/analyze_native.py",
+      "bytes": 13922,
+      "sha256": "d19b562aa5a91a9afaea496044f50810c302aaf558c585e8fc58576507ba5d4a"
+    },
+    {
+      "path": "frames/native-prototype/build_native.py",
+      "bytes": 9590,
+      "sha256": "d2c69fd72e7253fd3748db495e7b8b481508a505c1613bc3d5ddf4f5a61183cf"
+    },
+    {
+      "path": "frames/native-prototype/evidence.json",
+      "bytes": 14445,
+      "sha256": "f3395bc7bcb1e4e4f002b4a9ebba17ba421d72d6f3b943563c4e7d7aa25448b0"
+    },
+    {
+      "path": "frames/native-prototype/observe_native.lua",
+      "bytes": 11365,
+      "sha256": "f0b01538b2b98823d27e13d18a3602050357b8016700d35660c2e59f17288f6d"
+    },
+    {
+      "path": "frames/native-prototype/publication_manifest.json",
+      "bytes": 1673,
+      "sha256": "67eb170ec1a6b815fd18c45b2f009eda77783c138d7087812601353e5d773c8a"
+    },
+    {
+      "path": "frames/native-prototype/run_native.py",
+      "bytes": 5034,
+      "sha256": "439520b94c208d23a82072deb6756b0457a382886237736e9e0a1a27683e0b17"
+    },
+    {
+      "path": "frames/native-prototype/test_native.py",
+      "bytes": 3498,
+      "sha256": "f703aaeb241bc62164b617524ac1d44fed1c6253678d80009e9a9408d18f60be"
+    },
+    {
+      "path": "frames/native-prototype/verify_existing.py",
+      "bytes": 3549,
+      "sha256": "111af19cee2bac7fd63a6bfb39e7c8064d4a5823960c1de3398d08162ca08efb"
+    },
+    {
+      "path": "frames/native-review/REPORT_ja.md",
+      "bytes": 8630,
+      "sha256": "d8c8cbe3447f1df408aaca85480466eb324b608d96de288d94c77915971088df"
+    },
+    {
+      "path": "frames/native-review/SHA256SUMS.json",
+      "bytes": 716,
+      "sha256": "c06e45ec1c96834157076657e3f5a5208f2b60a4b339c542399922b02fa4d90e"
+    },
+    {
+      "path": "frames/native-review/audit.json",
+      "bytes": 21996,
+      "sha256": "4ace9350e8a3437dbc83f63632d8198b189e163452dc8b3cafa5d47282e8a089"
+    },
+    {
+      "path": "frames/native-review/audit_disc.py",
+      "bytes": 21120,
+      "sha256": "e9650509dc4fff02734cf246c8ec9b38c1d21ee76d47fa2a70deee941eee6db0"
+    },
+    {
+      "path": "frames/native-review/audit_native.py",
+      "bytes": 22729,
+      "sha256": "1771604cf45362159040686597aaeab41f80769f13df9410cb22b0c6c6c607a0"
+    },
+    {
+      "path": "frames/native-review/disc-evidence.json",
+      "bytes": 52123,
+      "sha256": "814f2e53b83c9727f702d5e6c39d360e13d265c9fdcf112db20cc369164e9a26"
+    },
+    {
+      "path": "frames/native-review/publication_manifest.json",
+      "bytes": 1484,
+      "sha256": "6e4fa63f42098e814d774b413b340bbd2b8d81f46aa560dd36f7a03f75d6426f"
+    },
+    {
+      "path": "frames/native-review/test_audit.py",
+      "bytes": 2520,
+      "sha256": "0a2180a0b6cf7be276fcc8fd9dc876904249b87ba1f4c9348c439906b50388cc"
+    },
+    {
+      "path": "frames/native-review/validation.json",
+      "bytes": 1100,
+      "sha256": "436d479143b5653efe2b44e6aeb5b33f39a110adb57d1d536eec43125321f0c1"
     },
     {
       "path": "frames/repack-assessment/REPORT_ja.md",

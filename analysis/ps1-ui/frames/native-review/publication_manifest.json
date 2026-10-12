@@ -1,0 +1,52 @@
+{
+  "scope": "Independent offline audit of one saved frames-only native candidate; no new game run",
+  "allowlist": [
+    "REPORT_ja.md",
+    "SHA256SUMS.json",
+    "audit.json",
+    "audit_disc.py",
+    "audit_native.py",
+    "disc-evidence.json",
+    "publication_manifest.json",
+    "test_audit.py",
+    "validation.json"
+  ],
+  "excluded": "All private ROM/EXE/patch/raw pixels/font/map/palette/RAM/card/trace data",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 8630,
+      "sha256": "d8c8cbe3447f1df408aaca85480466eb324b608d96de288d94c77915971088df"
+    },
+    {
+      "path": "audit.json",
+      "bytes": 21996,
+      "sha256": "4ace9350e8a3437dbc83f63632d8198b189e163452dc8b3cafa5d47282e8a089"
+    },
+    {
+      "path": "audit_disc.py",
+      "bytes": 21120,
+      "sha256": "e9650509dc4fff02734cf246c8ec9b38c1d21ee76d47fa2a70deee941eee6db0"
+    },
+    {
+      "path": "audit_native.py",
+      "bytes": 22729,
+      "sha256": "1771604cf45362159040686597aaeab41f80769f13df9410cb22b0c6c6c607a0"
+    },
+    {
+      "path": "disc-evidence.json",
+      "bytes": 52123,
+      "sha256": "814f2e53b83c9727f702d5e6c39d360e13d265c9fdcf112db20cc369164e9a26"
+    },
+    {
+      "path": "test_audit.py",
+      "bytes": 2520,
+      "sha256": "0a2180a0b6cf7be276fcc8fd9dc876904249b87ba1f4c9348c439906b50388cc"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1100,
+      "sha256": "436d479143b5653efe2b44e6aeb5b33f39a110adb57d1d536eec43125321f0c1"
+    }
+  ]
+}

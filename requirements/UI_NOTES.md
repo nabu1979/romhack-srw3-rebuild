@@ -77,6 +77,10 @@ producer解析器は顔差の集計のみ、外周良好1枚のみでもpassす�
 
 [固定pool再配置](../analysis/ps1-ui/frames/repack-assessment/REPORT_ja.md)は旧record形式を保ち67bytes余る。font90,112bytesとresource1..70はdecoded不変。resource0とbank7のテーマ置換、70table words、font参照のLUI/LW符号carry更新を必要とする。元resource0を別途保持する余裕はなく、RAM試作のtemplate限定dispatchと同一契約ではない。次はこの1案の自然ロード/表示を限定確認する。
 
+### 固定pool案のnative限定確認
+
+[枠native](../analysis/ps1-ui/frames/native-prototype/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/frames/native-review/REPORT_ja.md)で、枠だけを反映した媒体の自然起動1回が成立。RAM/PC/GPR注入・外部EXE・snapshotなし。元font90,112bytesと他70logical UI mapsを保持し、119標本画面はRAM候補と全画素一致、F外周1,070,524画素・顔291,200画素・文字色分類182,005画素に差なし。VSync非同期PCの685差を開示し、住所移動以外の入力frame/VM/BGM/state等は一致した。初回bootからresource0/bank7を置換するので元map fallbackはない。menu3枚は候補側観測だけで、全画面/恒久所有/他native変更との統合はこの単位では未確認。次は既存導入テロップ版との衝突検査と代表1起動の統合確認を行う。
+
 ## UI-004 戦闘開始決定時の□によるアニメ省略
 
 2026-10-11 本人指定の独自UI機能。戦闘シーンをスキップする機能を加える。メニュー新設を避け、戦闘開始を別ボタンで決定した場合に省略する案。最初の「y」表記は本人の追加回答でPS1の**□（square）**に明確化された。
