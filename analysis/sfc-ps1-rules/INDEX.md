@@ -6,9 +6,11 @@
 
 ## ファイル
 
+- [武器改造の除外境界と限定実行](integration/weapon-upgrade/REPORT.md): 静的reader/menu/支払い/previewの同定、8人工CPU case、機体入力/支払いとVM復帰の非回帰。新規host102 tests。全除去や自然UIは未完了。
+
 - [武器改造の全除外計画](integration/WEAPON_UPGRADE_EXCLUSION.md): 本人決定、独立adapter反映済み部分と本体menu/支払い/表示/save互換の未実装を分離。
 
-- [最終damageとlive能力変換](integration/combat-boundary/REPORT.md): SFC原命令77件、PS1原slice94件、自作MIPS最終関数183件。自然1戦闘の入力再構成と武器改造の判断gate。
+- [最終damageとlive能力変換](integration/combat-boundary/REPORT.md): SFC原命令77件、PS1原slice94件、自作MIPS最終関数183件。自然1戦闘の入力再構成、確定した武器改造除外と残る接続gate。
 
 - [限定戦闘移植](integration/combat-port/REPORT.md): 5共有consumerの監査、42 MIPS算術/tail入力と1人工HP接続。公開JSON再検証と元入力による再現を分離。
 

@@ -1,0 +1,19 @@
+test_anchor_failure_is_not_python_assert (test_routes.Models.test_anchor_failure_is_not_python_assert) ... ok
+test_currency_is_24bit_and_other_bytes_are_preserved (test_routes.Models.test_currency_is_24bit_and_other_bytes_are_preserved) ... ok
+test_every_slot_preserves_machine_and_neighbour (test_routes.Models.test_every_slot_preserves_machine_and_neighbour) ... ok
+test_hash_gate_rejects_synthetic_exe (test_routes.Models.test_hash_gate_rejects_synthetic_exe) ... ok
+test_invalid_slots_or_stages_fail_closed (test_routes.Models.test_invalid_slots_or_stages_fail_closed) ... ok
+test_signed_low_half_is_not_unsigned (test_routes.Models.test_signed_low_half_is_not_unsigned) ... ok
+test_whole_row_zeroing_is_bad_negative_control (test_routes.Models.test_whole_row_zeroing_is_bad_negative_control) ... ok
+test_all_selected_anchor_mutations_are_rejected (test_routes.OriginalInput.test_all_selected_anchor_mutations_are_rejected) ... ok
+test_exact_inspection (test_routes.OriginalInput.test_exact_inspection) ... ok
+test_wrong_cost_stride_negative_control (test_routes.OriginalInput.test_wrong_cost_stride_negative_control) ... ok
+test_exclusive_create_prevents_race_overwrite (test_routes.OutputSafety.test_exclusive_create_prevents_race_overwrite) ... ok
+test_existing_and_same_input_refused_before_read (test_routes.OutputSafety.test_existing_and_same_input_refused_before_read) ... ok
+test_new_output_created_and_input_unchanged (test_routes.OutputSafety.test_new_output_created_and_input_unchanged) ... ok
+test_regular_and_dangling_symlinks_refused (test_routes.OutputSafety.test_regular_and_dangling_symlinks_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.174s
+
+OK

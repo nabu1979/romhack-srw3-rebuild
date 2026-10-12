@@ -65,7 +65,7 @@ Complete Boxは必要に応じた追加比較対象とし、現時点のベー�
 - 単なるバランス改善より、SFC版の戦闘・育成構造を保つことを採否基準にする。PS1の追加要素を残すためにSFC側の報酬等を調整するのではなく、その追加要素の持込みを見直す。
 - 武器改造は敵味方とも除外する。計算上の威力加算だけでなく、改造menu・費用支払い・関連表示も対象。機体改造とは区別し、武器改造維持のための報酬調整はしない（2026-10-11決定）。
 - 戦闘の規則と数値の正本はSFC版『第3次』とする。配置が持つ初期条件や、戦闘外の仕様は未決点を分離する。
-- F/F完結編のUI・演出は比較候補として残すが、今回の戦闘移植の先行必須作業や採用済み仕様にしない。
+- F/F完結編のUI・演出は比較候補として残す。追加指定された冒頭テロップと各話タイトル遷移は下記要件に従い、F全体のUIを一括採用しない。
 - 完成物がPS1上で動くことを必須とする。
 - 実装方式は解析結果から決める。
 
@@ -149,6 +149,10 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 必要になった時点で、生成物用 `generated/` や参考資料用 `reference/` を追加する。フォルダ構成は実際の運用に合わせて拡張し、不要な先行細分化はしない。
 
+## 追加のUI要件
+
+新規開始直後・第1話前の世界情勢説明テロップに限り、ナレーション除外、全文スキップ、文字送り早送りを追加する。本文と音楽を保ち、他場面や戦闘音声の全削除にはしない。[要件と検証条件の記録](requirements/UI_NOTES.md)。各話タイトルは独立画面と読み上げを除外し、ブリーフィング後のマップ上に表示してそのまま操作へ移るF準拠の遷移にする。ブリーフィング本文・分岐と配置を保つ。入力割当と具体的実装は調査中。
+
 ## リポジトリ上の扱い
 
 市販ゲームのROM、ディスクイメージ、BIOS、その他権利者のゲームデータそのものはリポジトリに保存しない。解析結果、ツール、パッチ、ドキュメント等を管理対象とする。
@@ -176,7 +180,8 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [ガンダム・アムロ・武器の対応と、反撃AI/改造flagの境界](analysis/sfc-ps1-rules/integration/NAME_AND_BOUNDARY_REPORT.md)
 - [防御/回避の選択核と命中値の表現差](analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md)
 - [限定戦闘移植: SFC damage coreのPS1実行と共有consumer](analysis/sfc-ps1-rules/integration/combat-port/REPORT.md)
-- [最終damageとlive能力変換: 原命令照合・MIPS候補・未決の武器改造](analysis/sfc-ps1-rules/integration/combat-boundary/REPORT.md)
+- [最終damageとlive能力変換: 原命令照合・MIPS候補・武器改造除外](analysis/sfc-ps1-rules/integration/combat-boundary/REPORT.md)
+- [武器改造の除外境界と購入/VM復帰の限定実行](analysis/sfc-ps1-rules/integration/weapon-upgrade/REPORT.md)
 - [通常戦闘1回の結果・表示・実HP handoff](analysis/sfc-ps1-rules/ps1/battle-handoff/REPORT.md)
 - [第1場面の配置・event・ID参照と変換単位](analysis/sfc-ps1-rules/integration/FIRST_SCENARIO_REPORT.md)
 - [第1話の自然起動・使い捨てcard保存復帰と状態寿命](analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md)

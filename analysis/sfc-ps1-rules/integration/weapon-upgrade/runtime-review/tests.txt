@@ -1,0 +1,21 @@
+test_24_bit_subtraction_boundary_grid (test_review.SelfAuthoredContracts.test_24_bit_subtraction_boundary_grid) ... ok
+test_builder_rejects_occupied_or_symlink_directory_without_reading_source (test_review.SelfAuthoredContracts.test_builder_rejects_occupied_or_symlink_directory_without_reading_source) ... ok
+test_candidate_delay_slot_and_abi_256_register_patterns (test_review.SelfAuthoredContracts.test_candidate_delay_slot_and_abi_256_register_patterns) ... ok
+test_reject_aliases_same_hardlink_and_symlink (test_review.SelfAuthoredContracts.test_reject_aliases_same_hardlink_and_symlink) ... ok
+test_runner_rejects_occupied_output_before_launch (test_review.SelfAuthoredContracts.test_runner_rejects_occupied_output_before_launch) ... ok
+test_stage_replacement_keeps_other_nibble (test_review.SelfAuthoredContracts.test_stage_replacement_keeps_other_nibble) ... ok
+test_wrong_synthetic_source_rejected_without_output (test_review.SelfAuthoredContracts.test_wrong_synthetic_source_rejected_without_output) ... ok
+test_all_108_saved_cpu_fields_reject_single_bit_change (test_review.SnapshotMutationControls.test_all_108_saved_cpu_fields_reject_single_bit_change) ... ok
+test_all_five_guard_words_at_all_checkpoints_reject_changes (test_review.SnapshotMutationControls.test_all_five_guard_words_at_all_checkpoints_reject_changes) ... ok
+test_each_of_3480_excluded_raw_bytes_rejects_single_bit_change (test_review.SnapshotMutationControls.test_each_of_3480_excluded_raw_bytes_rejects_single_bit_change) ... ok
+test_each_of_64_boundary_guard_bytes_rejects_single_bit_change (test_review.SnapshotMutationControls.test_each_of_64_boundary_guard_bytes_rejects_single_bit_change) ... ok
+test_each_of_64_currency_state_bytes_rejects_single_bit_change (test_review.SnapshotMutationControls.test_each_of_64_currency_state_bytes_rejects_single_bit_change) ... ok
+test_full_independent_audit (test_review.SnapshotMutationControls.test_full_independent_audit) ... ok
+test_manifest_range_adapter_binding_mutations_rejected_in_memory (test_review.SnapshotMutationControls.test_manifest_range_adapter_binding_mutations_rejected_in_memory) ... ok
+test_missing_duplicate_reordered_checkpoints_rejected (test_review.SnapshotMutationControls.test_missing_duplicate_reordered_checkpoints_rejected) ... ok
+test_worker_verifier_baseline (test_review.SnapshotMutationControls.test_worker_verifier_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.516s
+
+OK

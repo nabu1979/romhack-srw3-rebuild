@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "scope": "One bounded independent artificial-state fixture; no permanent patch or natural UI claim",
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "0e870d7afa8b2a6bd54b438ad6ad03c6ef358892e6bb0d84e4756dd5b6166b00",
+  "build_sha256": "9706834975c41cad2ceb6719c5aaf2453c04ecc973cc7cc6118a6322801893ca",
+  "observe_sha256": "83e688a4ea95111db99da8a9bdb3b18b0a8b75ff119fc75cab341360e53ea2d7",
+  "runner_sha256": "3641939ec76c1318204f4cb744edffe0b89145fa23b6c01d10ff7e0beed1ebb5",
+  "source_ranges": [
+    {
+      "name": "vm_return_table",
+      "start": "0x80010490",
+      "end_exclusive": "0x800104d0",
+      "bytes": 64,
+      "sha256": "0facd9a21750c643a3679ce744e73af5d2f2399afe56d7ebe0bead11686bc9be",
+      "kind": "data"
+    },
+    {
+      "name": "local_weapon_script",
+      "start": "0x800141e4",
+      "end_exclusive": "0x80014382",
+      "bytes": 414,
+      "sha256": "0c893d0384deada8315adbbbb1ccaef2d32b44ea1bce1764ea8cd9db928f348c",
+      "kind": "data"
+    },
+    {
+      "name": "machine_cost_pointer",
+      "start": "0x80033d74",
+      "end_exclusive": "0x80033d78",
+      "bytes": 4,
+      "sha256": "9fc0753f461fe5b40770af474c9d8c295e22bd7fa051a950835afcde01775054",
+      "kind": "data"
+    },
+    {
+      "name": "machine_cost_table",
+      "start": "0x80033de4",
+      "end_exclusive": "0x80033e48",
+      "bytes": 100,
+      "sha256": "ebee7e6283a1e58041010aafd8270684b2dc45e5735c4d2593b27b547c5fff27",
+      "kind": "data"
+    },
+    {
+      "name": "a9_table",
+      "start": "0x8005290c",
+      "end_exclusive": "0x800529cc",
+      "bytes": 192,
+      "sha256": "83e9452dc4c3c6a02d10676e36b7bfb06bf7ed063bd2d32bb3142d43236c39aa",
+      "kind": "mutable_data"
+    },
+    {
+      "name": "machine_cost_jump_table",
+      "start": "0x80052a1c",
+      "end_exclusive": "0x80052a30",
+      "bytes": 20,
+      "sha256": "e3666b410c3976cd83a6f56d35d3c3f9c94e3951c3ff4432dc3cb3cd4ec48386",
+      "kind": "data"
+    },
+    {
+      "name": "machine_input_jump_table",
+      "start": "0x80052a34",
+      "end_exclusive": "0x80052a48",
+      "bytes": 20,
+      "sha256": "66a0a9a19a3e7adc4f862f6c9476a188456d6bcf28683bdd2998feb4e84e45d8",
+      "kind": "data"
+    },
+    {
+      "name": "vm_interpreter_call_jump_return",
+      "start": "0x80069aac",
+      "end_exclusive": "0x80069f50",
+      "bytes": 1188,
+      "sha256": "ca6680655362cbb227433cfdd99912808f6ae9496014f87dc357b22ede2e7d48",
+      "kind": "code"
+    },
+    {
+      "name": "window_dispatch",
+      "start": "0x8006a2e0",
+      "end_exclusive": "0x8006a324",
+      "bytes": 68,
+      "sha256": "ca30d1e8bfbac262f1ab354e7249a8f573d08b1240fa0da1e9824d2ffb2f902e",
+      "kind": "code"
+    },
+    {
+      "name": "window_hide",
+      "start": "0x8006a4b8",
+      "end_exclusive": "0x8006a5cc",
+      "bytes": 276,
+      "sha256": "fc8230b57eb6b31104e0ab4c3b692ca486c475490e22bc741d63ee33c01e045c",
+      "kind": "code"
+    },
+    {
+      "name": "menu_dispatch_and_reset",
+      "start": "0x8006a5cc",
+      "end_exclusive": "0x8006a72c",
+      "bytes": 352,
+      "sha256": "c7f9d106a70b77d7ecac1b7a245ead8fc99f073762576181e0c98592790c1b70",
+      "kind": "code"
+    },
+    {
+      "name": "menu_choice",
+      "start": "0x8006ae90",
+      "end_exclusive": "0x8006aec8",
+      "bytes": 56,
+      "sha256": "1e7b19c3647beb55816056db7cc986b79a4faf0568a53dc8bec34abcacc51cd2",
+      "kind": "code"
+    },
+    {
+      "name": "menu_visibility",
+      "start": "0x8006b31c",
+      "end_exclusive": "0x8006b430",
+      "bytes": 276,
+      "sha256": "c4e0b8fc00ee4dade41a701f294ad4acc120c3f49fb8fe97c1c5e0e4475e3e95",
+      "kind": "code"
+    },
+    {
+      "name": "a9_dispatch",
+      "start": "0x800a5d84",
+      "end_exclusive": "0x800a5e04",
+      "bytes": 128,
+      "sha256": "52796440b9f18585555b2ac66f309cb86495e19deb722e7beee2bfc7d1859ca4",
+      "kind": "code"
+    },
+    {
+      "name": "machine_commit_cost_predicate",
+      "start": "0x800a7e60",
+      "end_exclusive": "0x800a868c",
+      "bytes": 2092,
+      "sha256": "8297cf677dd4af74c0e35041674846fb84448f43332ff637ddb67dc6460f5258",
+      "kind": "code"
+    },
+    {
+      "name": "machine_stage_input",
+      "start": "0x800a868c",
+      "end_exclusive": "0x800a8aa0",
+      "bytes": 1044,
+      "sha256": "af3331b23c4d09ff1d667d8d1aac9251a0124944502366706a7d2a1e0a26a9b2",
+      "kind": "code"
+    },
+    {
+      "name": "weapon_commit",
+      "start": "0x800a9adc",
+      "end_exclusive": "0x800a9e6c",
+      "bytes": 912,
+      "sha256": "0a431f8c9297f94e8982d2f9215b2014545f46521963e5d33f307e90d5cf256d",
+      "kind": "code"
+    },
+    {
+      "name": "linked_row_lookup",
+      "start": "0x800ab684",
+      "end_exclusive": "0x800ab6e0",
+      "bytes": 92,
+      "sha256": "cb2a63b64944cab30521454c4f7c3778d627cebc001989f278b52a1ae3708163",
+      "kind": "code"
+    },
+    {
+      "name": "weapon_stage_getter",
+      "start": "0x800b8a14",
+      "end_exclusive": "0x800b8a5c",
+      "bytes": 72,
+      "sha256": "2588792e0f0a62ca61b7c51060b9247157a934b6ff7227ad26df092e7673ae9a",
+      "kind": "code"
+    },
+    {
+      "name": "fade_dispatch",
+      "start": "0x800d46d4",
+      "end_exclusive": "0x800d4718",
+      "bytes": 68,
+      "sha256": "c7324f450871189b84e3553a5522a931b6eabba4bfff6e039458fcd55fae376e",
+      "kind": "code"
+    },
+    {
+      "name": "fade_command",
+      "start": "0x800d9b48",
+      "end_exclusive": "0x800d9d00",
+      "bytes": 440,
+      "sha256": "ad8b53e4c42290ce6f4fcb319ac74870477ebea3e6fa24f7308b43c7451b9471",
+      "kind": "code"
+    },
+    {
+      "name": "sound_dispatch",
+      "start": "0x800dcce8",
+      "end_exclusive": "0x800dcd2c",
+      "bytes": 68,
+      "sha256": "f20ec1c3671ac8e3e1023c803c3c82c99b3e060adfe8ac00b262365f14cd5278",
+      "kind": "code"
+    },
+    {
+      "name": "sound_commands_4_5",
+      "start": "0x800dce64",
+      "end_exclusive": "0x800dced4",
+      "bytes": 112,
+      "sha256": "b2989d4f7d806cc59e15a5c21ad6e33e654e0ec25f6c1e33675f63a4db7ed5f1",
+      "kind": "code"
+    }
+  ],
+  "source_bytes_copied": 8058,
+  "adapters": [
+    {
+      "name": "excluded_commit_6001",
+      "address": "0x80161000",
+      "bytes": 8,
+      "sha256": "e3dfbfa17f95d6bee420fa0e9c43cc44bdf815136901f2607d581220cacbe1eb"
+    },
+    {
+      "name": "bounded_stop",
+      "address": "0x80161020",
+      "bytes": 8,
+      "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43"
+    },
+    {
+      "name": "artificial_raw_effective_builder",
+      "address": "0x800b627c",
+      "bytes": 168,
+      "sha256": "d0ea983f36eafc95bcb980d6802426da003c4ac89499303a8d393a16ebacbad2"
+    },
+    {
+      "name": "sound_hardware_neutral",
+      "address": "0x80056db8",
+      "bytes": 8,
+      "sha256": "207819bf4ebe30789debac4affc1a07c833e14f530eef04dc87a6cf369209b43"
+    }
+  ],
+  "bindings": {
+    "0x8011dc14": "0x80069d60",
+    "0x8011dc1c": "0x80069de0",
+    "0x8011dc28": "0x80069f18",
+    "0x8011deac": "0x800a5d84",
+    "0x8011dd48": "0x8006a2e0",
+    "0x8011dd4c": "0x8006a5cc",
+    "0x8011dd8c": "0x800dcce8",
+    "0x8011ddc8": "0x800d46d4",
+    "0x8011e000": "0x80161020",
+    "0x8011e020": "0x8006a4b8",
+    "0x8011e024": "0x8006a610",
+    "0x8011e02c": "0x8006ae90",
+    "0x8011e04c": "0x8006b31c",
+    "0x8012329c": "0x800d9b48",
+    "0x80123554": "0x800dce64",
+    "0x80123558": "0x800dce84",
+    "0x8005297c": "0x80161020"
+  },
+  "cases": [
+    {
+      "name": "original_weapon_even_linked",
+      "kind": "weapon",
+      "excluded": false,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 20000,
+      "cost": 8000
+    },
+    {
+      "name": "excluded_weapon_even_linked",
+      "kind": "weapon",
+      "excluded": true,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 20000,
+      "cost": 8000
+    },
+    {
+      "name": "original_weapon_odd_stage10_artificial",
+      "kind": "weapon",
+      "excluded": false,
+      "slot": 1,
+      "stage": 10,
+      "neighbor": 11,
+      "money": 100000,
+      "cost": 90000
+    },
+    {
+      "name": "excluded_weapon_odd_stage10_artificial",
+      "kind": "weapon",
+      "excluded": true,
+      "slot": 1,
+      "stage": 10,
+      "neighbor": 11,
+      "money": 100000,
+      "cost": 90000
+    },
+    {
+      "name": "original_weapon_insufficient_direct_commit",
+      "kind": "weapon",
+      "excluded": false,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 50,
+      "cost": 8000
+    },
+    {
+      "name": "excluded_weapon_insufficient",
+      "kind": "weapon",
+      "excluded": true,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 50,
+      "cost": 8000
+    },
+    {
+      "name": "retained_machine_purchase_native_cost",
+      "kind": "machine",
+      "excluded": true,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 20000,
+      "cost": 8000
+    },
+    {
+      "name": "native_nonpurchase_exit_artificial_idle_display",
+      "kind": "exit",
+      "excluded": true,
+      "slot": 0,
+      "stage": 3,
+      "neighbor": 7,
+      "money": 20000,
+      "cost": 8000
+    }
+  ],
+  "checkpoints": [
+    {
+      "pc": 2149011864,
+      "index": 0,
+      "phase": "final"
+    },
+    {
+      "pc": 2149032744,
+      "index": 1,
+      "phase": "final"
+    },
+    {
+      "pc": 2149053624,
+      "index": 2,
+      "phase": "final"
+    },
+    {
+      "pc": 2149074504,
+      "index": 3,
+      "phase": "final"
+    },
+    {
+      "pc": 2149095384,
+      "index": 4,
+      "phase": "final"
+    },
+    {
+      "pc": 2149116264,
+      "index": 5,
+      "phase": "final"
+    },
+    {
+      "pc": 2149137144,
+      "index": 6,
+      "phase": "final"
+    },
+    {
+      "pc": 2149158024,
+      "index": 7,
+      "phase": "yield"
+    },
+    {
+      "pc": 2149158036,
+      "index": 7,
+      "phase": "final"
+    }
+  ],
+  "entry": 2148990976,
+  "done": 2149158040,
+  "index": 2149449728,
+  "identity_ranges": [
+    [
+      2147916460,
+      2147917648
+    ],
+    [
+      2147918560,
+      2147918628
+    ],
+    [
+      2147919032,
+      2147919308
+    ],
+    [
+      2147919308,
+      2147919660
+    ],
+    [
+      2147921552,
+      2147921608
+    ],
+    [
+      2147922716,
+      2147922992
+    ],
+    [
+      2148162948,
+      2148163076
+    ],
+    [
+      2148171360,
+      2148173452
+    ],
+    [
+      2148173452,
+      2148174496
+    ],
+    [
+      2148178652,
+      2148179564
+    ],
+    [
+      2148185732,
+      2148185824
+    ],
+    [
+      2148239892,
+      2148239964
+    ],
+    [
+      2148353748,
+      2148353816
+    ],
+    [
+      2148375368,
+      2148375808
+    ],
+    [
+      2148388072,
+      2148388140
+    ],
+    [
+      2148388452,
+      2148388564
+    ],
+    [
+      2148929536,
+      2148929544
+    ],
+    [
+      2148929568,
+      2148929576
+    ],
+    [
+      2148229756,
+      2148229924
+    ],
+    [
+      2147839416,
+      2147839424
+    ],
+    [
+      2148990976,
+      2149158048
+    ]
+  ],
+  "raw": 2149384192,
+  "state": 2149396480,
+  "effect": 2149392384,
+  "frame": 2149572608,
+  "gp": 2148777200,
+  "bootstrap_bytes": 167072,
+  "saved_inputs_loaded": false,
+  "retail_entry_executed": false,
+  "retail_bios_used": false,
+  "normal_exit_uses_artificial_idle_fade": true,
+  "source_slice_mutations": {
+    "code_slices_patched": false,
+    "all_source_delay_slots_preserved": true,
+    "fixture_only_copied_data_edits": [
+      {
+        "address": "0x8005297c",
+        "bytes": 4,
+        "purpose": "stop after observed next eligibility opcode"
+      },
+      {
+        "address": "0x80052984",
+        "bytes": 4,
+        "purpose": "bootstrap selects original weapon commit or 8-byte exclusion candidate"
+      }
+    ]
+  },
+  "candidate_cost": {
+    "code_bytes": 8,
+    "dispatch_pointer_bytes_changed": 4,
+    "additional_persistent_data_bytes": 0,
+    "additional_stack_bytes": 0,
+    "placement": "0x80161000 in artificial fixture only; no real-game free-space allocation proved"
+  },
+  "fixture_memory": {
+    "loaded_payload_bytes": 1609728,
+    "bootstrap_bytes": 167072,
+    "self_authored_adapter_bytes": 192,
+    "raw_rows_bytes": 3480,
+    "effective_builder_scratch_bytes": 432,
+    "currency_state_bytes": 64,
+    "selection_list_bytes": 2,
+    "case_index_bytes": 4,
+    "guarded_stack_reservation_bytes": 4096,
+    "maximum_expected_tested_native_stack_use_bytes": 1160,
+    "warning": "Harness reservations and loaded payload are not the RAM cost of a finished game patch."
+  },
+  "side_effect_observation": {
+    "raw_rows": {
+      "address": "0x801d0000",
+      "bytes": 3480,
+      "comparison": "all 116 rows, byte-for-byte"
+    },
+    "currency_state": {
+      "address": "0x801d3000",
+      "bytes": 64,
+      "comparison": "entire artificial state; money is bytes 22..24"
+    },
+    "boundary_guards": {
+      "raw_and_state_bytes_each_side": 16,
+      "vm_stack_neighbor_cells": 3
+    },
+    "vm": [
+      "argument pointer",
+      "current opcode",
+      "depth",
+      "state",
+      "first return slot",
+      "previous slot guard",
+      "next two slot guards"
+    ],
+    "cpu": [
+      "s0..s7",
+      "fp",
+      "gp",
+      "sp",
+      "return address",
+      "stack reservation guards"
+    ],
+    "ui_state": [
+      "window visibility flags",
+      "fade flags",
+      "menu/selection first entries"
+    ],
+    "write_site_execution": [
+      "weapon money",
+      "selected weapon nibble",
+      "ID-linked weapon nibble",
+      "machine money"
+    ],
+    "not_observed": [
+      "all RAM writes",
+      "natural rendering",
+      "save/load",
+      "map/deployment",
+      "top menu reachability",
+      "classification-linked synchronization"
+    ]
+  }
+}

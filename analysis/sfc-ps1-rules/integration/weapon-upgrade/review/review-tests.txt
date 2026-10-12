@@ -1,0 +1,19 @@
+test_all_byte_nibbles_and_raw_effective_offsets (test_review.HostContracts.test_all_byte_nibbles_and_raw_effective_offsets) ... ok
+test_lui_addiu_and_load_offsets_are_signed_not_ori (test_review.HostContracts.test_lui_addiu_and_load_offsets_are_signed_not_ori) ... ok
+test_nonzero_aggregate_can_become_zero_argument (test_review.HostContracts.test_nonzero_aggregate_can_become_zero_argument) ... ok
+test_power_boundaries_against_independent_arithmetic (test_review.HostContracts.test_power_boundaries_against_independent_arithmetic) ... ok
+test_stage11_is_outside_normal_power_model (test_review.HostContracts.test_stage11_is_outside_normal_power_model) ... ok
+test_whole_row_zeroing_differs_from_weapon_only_zeroing (test_review.HostContracts.test_whole_row_zeroing_differs_from_weapon_only_zeroing) ... ok
+test_routes_rejects_occupied_and_symlink_outputs (test_review.OutputSafety.test_routes_rejects_occupied_and_symlink_outputs) ... ok
+test_routes_rejects_same_input_output (test_review.OutputSafety.test_routes_rejects_same_input_output) ... ok
+test_fixed_table_entry_counts_and_alias (test_review.StaticSource.test_fixed_table_entry_counts_and_alias) ... ok
+test_raw_to_effective_nine_byte_copy_and_getter (test_review.StaticSource.test_raw_to_effective_nine_byte_copy_and_getter) ... ok
+test_robot_survey_terminators_slots_and_flags (test_review.StaticSource.test_robot_survey_terminators_slots_and_flags) ... ok
+test_selected_cost_stride_is_twenty_two (test_review.StaticSource.test_selected_cost_stride_is_twenty_two) ... ok
+test_stage_gate_uses_cached_last_observation (test_review.StaticSource.test_stage_gate_uses_cached_last_observation) ... ok
+test_u16_argument_and_distinct_power_damage_caps (test_review.StaticSource.test_u16_argument_and_distinct_power_damage_caps) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.016s
+
+OK

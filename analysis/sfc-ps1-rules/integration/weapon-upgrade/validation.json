@@ -1,0 +1,128 @@
+{
+  "distinct_new_host_methods": 102,
+  "normal_and_optimized": true,
+  "suites": [
+    {
+      "folder": "consumers",
+      "module": "test_consumers",
+      "optimized": false,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "routes",
+      "module": "test_routes",
+      "optimized": false,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "review",
+      "module": "test_review",
+      "optimized": false,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "runtime-contracts",
+      "module": "test_contracts",
+      "optimized": false,
+      "tests": 23,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "runtime-review",
+      "module": "test_review",
+      "optimized": false,
+      "tests": 16,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": ".",
+      "module": "test_static",
+      "optimized": false,
+      "tests": 11,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": ".",
+      "module": "test_saved",
+      "optimized": false,
+      "tests": 10,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "consumers",
+      "module": "test_consumers",
+      "optimized": true,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "routes",
+      "module": "test_routes",
+      "optimized": true,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "review",
+      "module": "test_review",
+      "optimized": true,
+      "tests": 14,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "runtime-contracts",
+      "module": "test_contracts",
+      "optimized": true,
+      "tests": 23,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": "runtime-review",
+      "module": "test_review",
+      "optimized": true,
+      "tests": 16,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": ".",
+      "module": "test_static",
+      "optimized": true,
+      "tests": 11,
+      "passed": true,
+      "skipped": 0
+    },
+    {
+      "folder": ".",
+      "module": "test_saved",
+      "optimized": true,
+      "tests": 10,
+      "passed": true,
+      "skipped": 0
+    }
+  ],
+  "source_sha256_before": {
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "source_sha256_after": {
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "no_emulator_rerun_for_host_tests": true,
+  "publication_layout_test_input_configured": true
+}

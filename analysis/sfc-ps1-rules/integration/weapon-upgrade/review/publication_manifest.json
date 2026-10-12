@@ -1,0 +1,30 @@
+{
+  "scope": "Independent static review and self-authored host tests only; no executable, ROM, RAM, save, private path or URL.",
+  "files": [
+    {
+      "path": "REVIEW.md",
+      "bytes": 4301,
+      "sha256": "e60adcc4b0c9538c22ce72d3de231d79a1d928184edd3082671cf52a8cbc3336"
+    },
+    {
+      "path": "test_review.py",
+      "bytes": 8554,
+      "sha256": "66ecd7955e77b855d9ccc9a34b1949d86e87b1b3eaa5ce3aad4426142abf33b4"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1829,
+      "sha256": "4dfcd697267438d5dd1634f799f906ee055f4d3165683795242776e25ae9433c"
+    },
+    {
+      "path": "review-tests.txt",
+      "bytes": 1889,
+      "sha256": "87f507b75c6064438d52645f819d4cd57ca5748772ddef01576fe84aa15ea8f3"
+    },
+    {
+      "path": "review-tests-optimized.txt",
+      "bytes": 1889,
+      "sha256": "4dae85b9ae38806e836e7ac2a3efc3bcbe59509ff57b2d43e7d5270b2557185f"
+    }
+  ]
+}

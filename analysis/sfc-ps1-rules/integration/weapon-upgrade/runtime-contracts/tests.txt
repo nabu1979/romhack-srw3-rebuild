@@ -1,0 +1,28 @@
+test_callee_save_corruption (test_contracts.Contracts.test_callee_save_corruption) ... ok
+test_complete_real_observation (test_contracts.Contracts.test_complete_real_observation) ... ok
+test_cpu_stack_corruption (test_contracts.Contracts.test_cpu_stack_corruption) ... ok
+test_currency_unrelated_byte_corruption (test_contracts.Contracts.test_currency_unrelated_byte_corruption) ... ok
+test_empty_checkpoints (test_contracts.Contracts.test_empty_checkpoints) ... ok
+test_exclusion_money_mutation (test_contracts.Contracts.test_exclusion_money_mutation) ... ok
+test_exclusion_raw_mutation (test_contracts.Contracts.test_exclusion_raw_mutation) ... ok
+test_existing_output_rejected (test_contracts.Contracts.test_existing_output_rejected) ... ok
+test_fixture_corruption_even_rehashed (test_contracts.Contracts.test_fixture_corruption_even_rehashed) ... ok
+test_linked_row_loss (test_contracts.Contracts.test_linked_row_loss) ... ok
+test_machine_input_early_payment (test_contracts.Contracts.test_machine_input_early_payment) ... ok
+test_machine_payment_only_is_failure (test_contracts.Contracts.test_machine_payment_only_is_failure) ... ok
+test_manifest_tampering (test_contracts.Contracts.test_manifest_tampering) ... ok
+test_missing_machine_stage_increment (test_contracts.Contracts.test_missing_machine_stage_increment) ... ok
+test_missing_stack_pop (test_contracts.Contracts.test_missing_stack_pop) ... ok
+test_noop_still_calls_original_writer (test_contracts.Contracts.test_noop_still_calls_original_writer) ... ok
+test_source_instruction_corruption (test_contracts.Contracts.test_source_instruction_corruption) ... ok
+test_source_still_immutable (test_contracts.Contracts.test_source_still_immutable) ... ok
+test_state_guard_corruption (test_contracts.Contracts.test_state_guard_corruption) ... ok
+test_unrelated_row_corruption (test_contracts.Contracts.test_unrelated_row_corruption) ... ok
+test_vm_stack_neighbor_corruption (test_contracts.Contracts.test_vm_stack_neighbor_corruption) ... ok
+test_window_cleanup_missing (test_contracts.Contracts.test_window_cleanup_missing) ... ok
+test_wrong_vm_next_pointer (test_contracts.Contracts.test_wrong_vm_next_pointer) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.197s
+
+OK

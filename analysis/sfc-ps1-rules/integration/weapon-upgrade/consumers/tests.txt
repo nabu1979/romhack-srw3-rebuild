@@ -1,0 +1,19 @@
+test_all_packed_stage_readers (test_consumers.ConsumerTests.test_all_packed_stage_readers) ... ok
+test_builder_narrows_sum_to_u16 (test_consumers.ConsumerTests.test_builder_narrows_sum_to_u16) ... ok
+test_direct_reference_count (test_consumers.ConsumerTests.test_direct_reference_count) ... ok
+test_excluded_power_does_not_depend_on_raw_stage (test_consumers.ConsumerTests.test_excluded_power_does_not_depend_on_raw_stage) ... ok
+test_existing_and_dangling_output_rejected (test_consumers.ConsumerTests.test_existing_and_dangling_output_rejected) ... ok
+test_native_cap_is_65535_not_later_damage_cap (test_consumers.ConsumerTests.test_native_cap_is_65535_not_later_damage_cap) ... ok
+test_packed_stage_invalid_domain (test_consumers.ConsumerTests.test_packed_stage_invalid_domain) ... ok
+test_power_input_rejections (test_consumers.ConsumerTests.test_power_input_rejections) ... ok
+test_read_only_scope (test_consumers.ConsumerTests.test_read_only_scope) ... ok
+test_signed_lui_offset_and_unsigned_negative_control (test_consumers.ConsumerTests.test_signed_lui_offset_and_unsigned_negative_control) ... ok
+test_source_table_surveys (test_consumers.ConsumerTests.test_source_table_surveys) ... ok
+test_special_entry_threshold_is_separate_from_normal_stage10 (test_consumers.ConsumerTests.test_special_entry_threshold_is_separate_from_normal_stage10) ... ok
+test_wrong_image_rejected (test_consumers.ConsumerTests.test_wrong_image_rejected) ... ok
+test_zero_gain_preserves_u16_base (test_consumers.ConsumerTests.test_zero_gain_preserves_u16_base) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.618s
+
+OK

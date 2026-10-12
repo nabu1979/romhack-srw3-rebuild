@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "scope": "Self-authored source, hashes, addresses, narrow instruction anchors and selected numerical evidence only. No game/ROM/save/RAM/fixture/asset files.",
+  "files": {
+    "inspect_routes.py": "ca725b25d2c7400c67d207390d0698d76d721da69375dc317cde1e540c55e63f",
+    "test_routes.py": "98a5c884550706c82485bf7d7c66769dc92582961170508768689190d9074f6d",
+    "evidence.json": "dccf08be1c20a26e88676f09f35485b045ac128f9ff7faa8b911fc240755e4be",
+    "REPORT.md": "73faaa190358317ab2095c70de5020cec26c1670e83519a0fe0af61cf64ee8ab",
+    "tests.txt": "39b22e38461ceacbd066bf56692440555f9da57a70f21dc1ac3a51b527f56717",
+    "tests-optimized.txt": "3009991490bf50bf836d9e8fb3d4076f1f06e646f72988b35bd5d30ba1c0db12"
+  },
+  "validation": {
+    "read_only_exact_input_regeneration": "identical_in_normal_and_optimized_python",
+    "tests": 14,
+    "optimized_tests": 14,
+    "synthetic_nibble_updates": 23040,
+    "anchor_mutation_rejections": 54,
+    "original_cpu_executed": false,
+    "game_patch_created": false,
+    "return_and_existing_exit_contract": "statically_checked_not_executed",
+    "output_guard": "before_input_read_and_before_exclusive_create",
+    "output_negative_controls": [
+      "same_input",
+      "existing_file",
+      "regular_symlink",
+      "dangling_symlink",
+      "concurrent_file_creation"
+    ],
+    "real_executable_used_for_overwrite_tests": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4437,
+      "sha256": "a2b2c688cf16d54c91d7a6ed9e137266c909f29554598bbf37ffad35ef1f4e63"
+    },
+    {
+      "path": "audit_consumers.py",
+      "bytes": 8749,
+      "sha256": "75c7131562a720a24611cd65c35bc6d49fd84e24b95faa0717f51a13e0111f89"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 4796,
+      "sha256": "b195d7fc161c02c024f74ccab8f323d8b5d9c21fd9bfe2c2c0abc0bdc3385e3f"
+    },
+    {
+      "path": "test_consumers.py",
+      "bytes": 4184,
+      "sha256": "5f97d4359c678496a8a4c548eaae2d57bc312796d914c5a4d4c703e81924689c"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 1651,
+      "sha256": "d947639c15f7e44d03a05fbc5d62760677be4c23caf69de24d73a01be8f787d7"
+    },
+    {
+      "path": "tests-optimized.txt",
+      "bytes": 1651,
+      "sha256": "1bb69e2f8be0bb67cee0592a388c8ef8fd8e7c92a8e4b9e0a4250be6a078ba32"
+    }
+  ],
+  "scope": "Read-only original inspection and self-authored host models; no game patch/emulation or private binary inputs."
+}

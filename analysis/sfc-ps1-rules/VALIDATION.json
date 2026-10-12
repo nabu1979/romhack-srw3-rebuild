@@ -50,7 +50,14 @@
     "live_space_terrain_contract": 4,
     "independent_final_boundary_review": 15,
     "same_core_final_comparison": 10,
-    "combat_boundary_public_replay": 11
+    "combat_boundary_public_replay": 11,
+    "weapon_upgrade_consumers": 14,
+    "weapon_upgrade_routes": 14,
+    "weapon_upgrade_static_review": 14,
+    "weapon_upgrade_static_saved": 11,
+    "weapon_upgrade_runtime_contracts": 23,
+    "weapon_upgrade_runtime_review": 16,
+    "weapon_upgrade_public_replay": 10
   },
   "independent_execution": {
     "sfc_bsnes": {
@@ -86,7 +93,8 @@
       "experimental_sfc_damage_core_tail": 42,
       "experimental_sfc_damage_to_hp_flow": 1,
       "native_damage_tail_and_outer": 94,
-      "experimental_sfc_final_candidate": 183
+      "experimental_sfc_final_candidate": 183,
+      "weapon_purchase_and_vm_isolated_contracts": 8
     }
   },
   "self_authored_interpreter_cases": {
@@ -256,5 +264,56 @@
     "source_inputs_unchanged": true,
     "new_distinct_python_unit_methods": 94,
     "scope": "Prepared numeric inputs and original/synthetic bounded execution; no permanent game splice."
+  },
+  "weapon_upgrade_exclusion": {
+    "report": "integration/weapon-upgrade/REPORT.md",
+    "bounded_cpu_cases": 8,
+    "return_checkpoints": 9,
+    "machine_input_probes": 2,
+    "machine_stage_change": [
+      0,
+      1
+    ],
+    "candidate_code_bytes": 8,
+    "dispatch_pointer_bytes": 4,
+    "candidate_additional_data_bytes": 0,
+    "candidate_additional_stack_bytes": 0,
+    "raw_rows_checked": 116,
+    "raw_bytes_per_checkpoint": 3480,
+    "currency_state_bytes_per_checkpoint": 64,
+    "boundary_guard_bytes_per_checkpoint": 64,
+    "vm_stack_neighbor_cells": 3,
+    "native_code_bytes_unchanged": 7244,
+    "candidate_is_cancellation": false,
+    "natural_ui_tested": false,
+    "all_weapon_upgrade_removed": false,
+    "modified_save_load_tested": false,
+    "new_distinct_host_methods": 102,
+    "original_inputs_unchanged": true,
+    "scope": "Purchase-only independent no-op candidate plus separate native machine/cleanup controls. No permanent patch."
+  },
+  "opening_telop_ui_requirement": {
+    "requirements": "../../requirements/UI_NOTES.md",
+    "scope": "New Game world-situation explanatory telop before episode1 only",
+    "narration_exclusion": true,
+    "full_skip": true,
+    "fast_text_forward": true,
+    "preserve_text_and_music": true,
+    "other_voice_excluded": false,
+    "implementation_started": false
+  },
+  "episode_title_ui_requirement": {
+    "requirements": "../../requirements/UI_NOTES.md",
+    "scope": "Episode title transition after briefing",
+    "standalone_title_screen_excluded": true,
+    "title_narration_excluded": true,
+    "requested_flow": [
+      "briefing",
+      "map_with_title",
+      "same_map_simulation_control"
+    ],
+    "f_internal_flow_verified": false,
+    "preserve_briefing_branch_and_map_deployment": true,
+    "implementation_started": false
   }
 }

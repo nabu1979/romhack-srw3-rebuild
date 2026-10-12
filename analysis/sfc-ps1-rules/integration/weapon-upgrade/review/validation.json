@@ -1,0 +1,37 @@
+{
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "scope": "Independent static and self-authored host-model review only; no CPU execution or patches",
+  "evidence_regeneration": {
+    "consumer": "identical",
+    "routes": "identical"
+  },
+  "upstream_test_counts": {
+    "consumer_normal": 14,
+    "consumer_optimized": 14,
+    "route_normal": 14,
+    "route_optimized": 14
+  },
+  "independent_review_tests": {
+    "normal": 14,
+    "optimized": 14
+  },
+  "reviewed_source_hashes": {
+    "consumers/audit_consumers.py": "75c7131562a720a24611cd65c35bc6d49fd84e24b95faa0717f51a13e0111f89",
+    "consumers/test_consumers.py": "5f97d4359c678496a8a4c548eaae2d57bc312796d914c5a4d4c703e81924689c",
+    "consumers/README.md": "a2b2c688cf16d54c91d7a6ed9e137266c909f29554598bbf37ffad35ef1f4e63",
+    "routes/inspect_routes.py": "ca725b25d2c7400c67d207390d0698d76d721da69375dc317cde1e540c55e63f",
+    "routes/test_routes.py": "98a5c884550706c82485bf7d7c66769dc92582961170508768689190d9074f6d",
+    "routes/REPORT.md": "73faaa190358317ab2095c70de5020cec26c1670e83519a0fe0af61cf64ee8ab"
+  },
+  "resolved_findings": [
+    "Exclusive output creation and existing/symlink rejection protect original inputs.",
+    "1331 indexed weapon entries are distinguished from 1330 unique records.",
+    "Stage11 threshold uses last getter observation, not necessarily immediately preceding raw entry.",
+    "Whole-row zeroing is distinguished from exact weapon-only nine-byte zeroing."
+  ],
+  "remaining_limits": [
+    "No proof of all runtime/overlay/constructed consumers or natural stage11 reachability.",
+    "No safe patch return or complete UI exit behavior is certified.",
+    "Ordinary power helper is bounded to levels0..10; source normal-stage maximum does not establish arbitrary-input behavior."
+  ]
+}

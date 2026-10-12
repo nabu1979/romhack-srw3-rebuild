@@ -1,0 +1,660 @@
+{
+  "scope": "Static, bounded local menu/payment/render path; not full UI reachability, emulation, or a removal patch.",
+  "source": {
+    "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "length": 1230848,
+    "load_address": "0x80010000"
+  },
+  "source_changed": false,
+  "gp": "0x8013bcf0",
+  "helper_reused": true,
+  "globals": {
+    "selected_weapon_slot": "0x8013bf41",
+    "selected_robot_row": "0x8013bf3d",
+    "weapon_cap": "0x8013bf40",
+    "machine_cap": "0x8013bf3f",
+    "shared_cost_cache": "0x8013bf34",
+    "state_pointer": "0x8013bd3c",
+    "robot_pointer": "0x8013bd34"
+  },
+  "handlers": [
+    {
+      "index": "0x1b",
+      "purpose": "weapon slot selection",
+      "pointer_slot": "0x80052978",
+      "target": "0x800a99a0"
+    },
+    {
+      "index": "0x1c",
+      "purpose": "weapon eligibility",
+      "pointer_slot": "0x8005297c",
+      "target": "0x800a9a08"
+    },
+    {
+      "index": "0x1d",
+      "purpose": "weapon affordability",
+      "pointer_slot": "0x80052980",
+      "target": "0x800a9aa8"
+    },
+    {
+      "index": "0x1e",
+      "purpose": "weapon payment and stage commit",
+      "pointer_slot": "0x80052984",
+      "target": "0x800a9adc"
+    },
+    {
+      "index": "0x6",
+      "purpose": "machine payment and commit",
+      "pointer_slot": "0x80052924",
+      "target": "0x800a7e60"
+    },
+    {
+      "index": "0x7",
+      "purpose": "machine stage input",
+      "pointer_slot": "0x80052928",
+      "target": "0x800a868c"
+    },
+    {
+      "index": "0x8",
+      "purpose": "machine affordability",
+      "pointer_slot": "0x8005292c",
+      "target": "0x800a8aa0"
+    }
+  ],
+  "pointers": {
+    "0x80033d70": "0x80033d80",
+    "0x80033d74": "0x80033de4",
+    "0x80033d78": "0x80033e48",
+    "0x80033d7c": "0x80033e98"
+  },
+  "renderer_callbacks": [
+    {
+      "selector": "0x58",
+      "slot": "0x8015c7a0",
+      "target": "0x800ae944",
+      "registration": "0x800a62b4"
+    },
+    {
+      "selector": "0x59",
+      "slot": "0x8015c7a4",
+      "target": "0x800aed20",
+      "registration": "0x800a62c0"
+    }
+  ],
+  "cost_rule": {
+    "stride_bytes": 22,
+    "entry_count_per_type": 11,
+    "multiplier": 10,
+    "type_source": "weapon record +8 &15",
+    "normal_index": "current stage",
+    "special_index": 10,
+    "type1_selected_costs": {
+      "0": 4000,
+      "3": 8000,
+      "9": 60000,
+      "10": 90000
+    }
+  },
+  "command_sites": [
+    {
+      "address": "0x800141e4",
+      "opcode": "0xa9",
+      "subcommand": "0x1b"
+    },
+    {
+      "address": "0x800141e6",
+      "opcode": "0xa9",
+      "subcommand": "0x1c"
+    },
+    {
+      "address": "0x800142ae",
+      "opcode": "0xa9",
+      "subcommand": "0x1d"
+    },
+    {
+      "address": "0x800142d3",
+      "opcode": "0xa9",
+      "subcommand": "0x1e"
+    },
+    {
+      "address": "0x800142d5",
+      "opcode": "0xa9",
+      "subcommand": "0x1c"
+    },
+    {
+      "address": "0x80014348",
+      "opcode": "0xa9",
+      "subcommand": "0x1d"
+    },
+    {
+      "address": "0x80014354",
+      "opcode": "0xa9",
+      "subcommand": "0x1e"
+    }
+  ],
+  "renderer_command_sites": [
+    {
+      "opcode_address": "0x80014266",
+      "selector": "0x58"
+    },
+    {
+      "opcode_address": "0x80014276",
+      "selector": "0x58"
+    },
+    {
+      "opcode_address": "0x80014300",
+      "selector": "0x59"
+    },
+    {
+      "opcode_address": "0x80014310",
+      "selector": "0x59"
+    }
+  ],
+  "relative_calls": [
+    {
+      "opcode_address": "0x80014200",
+      "target": "0x80014266"
+    },
+    {
+      "opcode_address": "0x80014218",
+      "target": "0x80014300"
+    }
+  ],
+  "non_purchase_exit": {
+    "commit_normal_return": "0x6001",
+    "consumed_subcommand_bytes": 1,
+    "return5_handler": "0x80069bfc",
+    "return6_handler": "0x80069c48",
+    "choices": [
+      {
+        "return_code": "0x5001",
+        "relative_operand": "0x800142aa",
+        "target": "0x800142ae"
+      },
+      {
+        "return_code": "0x5003",
+        "relative_operand": "0x800142ac",
+        "target": "0x800142ea"
+      }
+    ],
+    "input_mask_0x40": {
+      "return_code": "0x5004",
+      "relative_operand": "0x80014288",
+      "target": "0x8001428c"
+    },
+    "cleanup_entry": "0x800142f3",
+    "existing_return_opcode": "0x800142ff",
+    "cleanup_jumps": [
+      "0x80014292",
+      "0x800142f0"
+    ],
+    "limitations": [
+      "Plain jr ra leaves v0 unspecified; not a safe replacement.",
+      "Returning 0x5003 at the commit command interprets non-branch script bytes as a relative target.",
+      "A no-op returning 0x6001 continues the success path; it is not cancellation.",
+      "Existing non-purchase cleanup is identified, but redirect safety requires VM call-stack and display-state execution tests.",
+      "Physical controller-button labels are not established."
+    ]
+  },
+  "branches": {
+    "0x800141e6": [
+      {
+        "return_code": "0x5001",
+        "relative_operand": "0x800141e8",
+        "target": "0x800141ee"
+      },
+      {
+        "return_code": "0x5003",
+        "relative_operand": "0x800141ea",
+        "target": "0x80014206"
+      },
+      {
+        "return_code": "0x5005",
+        "relative_operand": "0x800141ec",
+        "target": "0x80014224"
+      }
+    ],
+    "0x800142ae": [
+      {
+        "return_code": "0x5001",
+        "relative_operand": "0x800142b0",
+        "target": "0x800142c7"
+      },
+      {
+        "return_code": "0x5003",
+        "relative_operand": "0x800142b2",
+        "target": "0x800142b4"
+      }
+    ],
+    "0x800142d5": [
+      {
+        "return_code": "0x5001",
+        "relative_operand": "0x800142d7",
+        "target": "0x80014266"
+      },
+      {
+        "return_code": "0x5003",
+        "relative_operand": "0x800142d9",
+        "target": "0x800142dd"
+      },
+      {
+        "return_code": "0x5005",
+        "relative_operand": "0x800142db",
+        "target": "0x800142f9"
+      }
+    ],
+    "0x80014348": [
+      {
+        "return_code": "0x5001",
+        "relative_operand": "0x8001434a",
+        "target": "0x8001434e"
+      },
+      {
+        "return_code": "0x5003",
+        "relative_operand": "0x8001434c",
+        "target": "0x80014359"
+      }
+    ]
+  },
+  "ranges": {
+    "weapon_select": {
+      "start": "0x800a99a0",
+      "stop_exclusive": "0x800a9a08",
+      "file_offset": "0x9a1a0",
+      "length": 104,
+      "sha256": "8d75b5b1ff3a73ef59dadf144d40d069d7ed6a13ef9182f30c2c774981182a57"
+    },
+    "weapon_eligibility": {
+      "start": "0x800a9a08",
+      "stop_exclusive": "0x800a9aa8",
+      "file_offset": "0x9a208",
+      "length": 160,
+      "sha256": "6bde5191f4f298eb5429c76bb41a098f120e782b81b4e10b204f7fa57511539e"
+    },
+    "weapon_affordability": {
+      "start": "0x800a9aa8",
+      "stop_exclusive": "0x800a9adc",
+      "file_offset": "0x9a2a8",
+      "length": 52,
+      "sha256": "bbffc459f49811576aa434b4fa9e931c00efc484c5e546f15da90df72549bd34"
+    },
+    "weapon_commit": {
+      "start": "0x800a9adc",
+      "stop_exclusive": "0x800a9e6c",
+      "file_offset": "0x9a2dc",
+      "length": 912,
+      "sha256": "0a431f8c9297f94e8982d2f9215b2014545f46521963e5d33f307e90d5cf256d"
+    },
+    "normal_preview": {
+      "start": "0x800ae944",
+      "stop_exclusive": "0x800aed20",
+      "file_offset": "0x9f144",
+      "length": 988,
+      "sha256": "cae5571bcbef508f2149e91de390be17b447b59224f9a7e19435b905b8a3b7c4"
+    },
+    "special_preview": {
+      "start": "0x800aed20",
+      "stop_exclusive": "0x800af1f0",
+      "file_offset": "0x9f520",
+      "length": 1232,
+      "sha256": "5330df7ab8ee3a2269665d141b9aa72a58fa1fdaef36f53d5eefdc194e3b97ee"
+    },
+    "machine_commit": {
+      "start": "0x800a7e60",
+      "stop_exclusive": "0x800a831c",
+      "file_offset": "0x98660",
+      "length": 1212,
+      "sha256": "eab56d46483956de6f7b84a04d4836ed048bdcfe9b12cd0d08d6f7ac6c06f12f"
+    },
+    "machine_cost": {
+      "start": "0x800a83bc",
+      "stop_exclusive": "0x800a868c",
+      "file_offset": "0x98bbc",
+      "length": 720,
+      "sha256": "907b6f885204d4eb8db6b3428a4fd325238be27f0fc678e5577a2c38c5dff892"
+    },
+    "local_script": {
+      "start": "0x800141e4",
+      "stop_exclusive": "0x80014382",
+      "file_offset": "0x49e4",
+      "length": 414,
+      "sha256": "0c893d0384deada8315adbbbb1ccaef2d32b44ea1bce1764ea8cd9db928f348c"
+    }
+  },
+  "anchors": [
+    {
+      "address": "0x80069bfc",
+      "file_offset": "0x5a3fc",
+      "word": "0x8f840288",
+      "decoded": "lw a0, 648(gp)"
+    },
+    {
+      "address": "0x80069c28",
+      "file_offset": "0x5a428",
+      "word": "0x822021",
+      "decoded": "addu a0, a0, v0"
+    },
+    {
+      "address": "0x8006a7c0",
+      "file_offset": "0x5afc0",
+      "word": "0x32020040",
+      "decoded": "andi v0, s0, 0x40"
+    },
+    {
+      "address": "0x8006a7c8",
+      "file_offset": "0x5afc8",
+      "word": "0x24025004",
+      "decoded": "addiu v0, zero, 20484"
+    },
+    {
+      "address": "0x8006aec0",
+      "file_offset": "0x5b6c0",
+      "word": "0x3e00008",
+      "decoded": "jr ra"
+    },
+    {
+      "address": "0x8006aec4",
+      "file_offset": "0x5b6c4",
+      "word": "0x34425001",
+      "decoded": "ori v0, v0, 0x5001"
+    },
+    {
+      "address": "0x8006b8f8",
+      "file_offset": "0x5c0f8",
+      "word": "0x2463c640",
+      "decoded": "addiu v1, v1, -14784"
+    },
+    {
+      "address": "0x8006b90c",
+      "file_offset": "0x5c10c",
+      "word": "0x40f809",
+      "decoded": "jalr ra, v0"
+    },
+    {
+      "address": "0x800a5d94",
+      "file_offset": "0x96594",
+      "word": "0x2446290c",
+      "decoded": "addiu a2, v0, 10508"
+    },
+    {
+      "address": "0x800a5ddc",
+      "file_offset": "0x965dc",
+      "word": "0x21080",
+      "decoded": "sll v0, v0, 2"
+    },
+    {
+      "address": "0x800a5dec",
+      "file_offset": "0x965ec",
+      "word": "0x40f809",
+      "decoded": "jalr ra, v0"
+    },
+    {
+      "address": "0x800a62ac",
+      "file_offset": "0x96aac",
+      "word": "0x3c02800b",
+      "decoded": "lui v0, 0x800b"
+    },
+    {
+      "address": "0x800a62b0",
+      "file_offset": "0x96ab0",
+      "word": "0x2442e944",
+      "decoded": "addiu v0, v0, -5820"
+    },
+    {
+      "address": "0x800a62b4",
+      "file_offset": "0x96ab4",
+      "word": "0xac620160",
+      "decoded": "sw v0, 352(v1)"
+    },
+    {
+      "address": "0x800a62b8",
+      "file_offset": "0x96ab8",
+      "word": "0x3c02800b",
+      "decoded": "lui v0, 0x800b"
+    },
+    {
+      "address": "0x800a62bc",
+      "file_offset": "0x96abc",
+      "word": "0x2442ed20",
+      "decoded": "addiu v0, v0, -4832"
+    },
+    {
+      "address": "0x800a62c0",
+      "file_offset": "0x96ac0",
+      "word": "0xac620164",
+      "decoded": "sw v0, 356(v1)"
+    },
+    {
+      "address": "0x800a63b0",
+      "file_offset": "0x96bb0",
+      "word": "0xa382024f",
+      "decoded": "sb v0, 591(gp)"
+    },
+    {
+      "address": "0x800a63d8",
+      "file_offset": "0x96bd8",
+      "word": "0xa3820250",
+      "decoded": "sb v0, 592(gp)"
+    },
+    {
+      "address": "0x800a7ec0",
+      "file_offset": "0x986c0",
+      "word": "0xc02a0ef",
+      "decoded": "jal 0x800a83bc"
+    },
+    {
+      "address": "0x800a7ef0",
+      "file_offset": "0x986f0",
+      "word": "0x621823",
+      "decoded": "subu v1, v1, v0"
+    },
+    {
+      "address": "0x800a7f00",
+      "file_offset": "0x98700",
+      "word": "0xa4c30016",
+      "decoded": "sh v1, 22(a2)"
+    },
+    {
+      "address": "0x800a7f08",
+      "file_offset": "0x98708",
+      "word": "0xacc50018",
+      "decoded": "sw a1, 24(a2)"
+    },
+    {
+      "address": "0x800a83f0",
+      "file_offset": "0x98bf0",
+      "word": "0x8c633d74",
+      "decoded": "lw v1, 15732(v1)"
+    },
+    {
+      "address": "0x800a99fc",
+      "file_offset": "0x9a1fc",
+      "word": "0xa3820251",
+      "decoded": "sb v0, 593(gp)"
+    },
+    {
+      "address": "0x800a9a34",
+      "file_offset": "0x9a234",
+      "word": "0x2c42270f",
+      "decoded": "sltiu v0, v0, 9999"
+    },
+    {
+      "address": "0x800a9a40",
+      "file_offset": "0x9a240",
+      "word": "0xc02e285",
+      "decoded": "jal 0x800b8a14"
+    },
+    {
+      "address": "0x800a9a48",
+      "file_offset": "0x9a248",
+      "word": "0x93830250",
+      "decoded": "lbu v1, 592(gp)"
+    },
+    {
+      "address": "0x800a9a7c",
+      "file_offset": "0x9a27c",
+      "word": "0xc02e222",
+      "decoded": "jal 0x800b8888"
+    },
+    {
+      "address": "0x800a9ab0",
+      "file_offset": "0x9a2b0",
+      "word": "0x8f850244",
+      "decoded": "lw a1, 580(gp)"
+    },
+    {
+      "address": "0x800a9ac4",
+      "file_offset": "0x9a2c4",
+      "word": "0x65182b",
+      "decoded": "sltu v1, v1, a1"
+    },
+    {
+      "address": "0x800a9afc",
+      "file_offset": "0x9a2fc",
+      "word": "0x8f870244",
+      "decoded": "lw a3, 580(gp)"
+    },
+    {
+      "address": "0x800a9b4c",
+      "file_offset": "0x9a34c",
+      "word": "0x671823",
+      "decoded": "subu v1, v1, a3"
+    },
+    {
+      "address": "0x800a9b5c",
+      "file_offset": "0x9a35c",
+      "word": "0xa5230016",
+      "decoded": "sh v1, 22(t1)"
+    },
+    {
+      "address": "0x800a9b64",
+      "file_offset": "0x9a364",
+      "word": "0xad280018",
+      "decoded": "sw t0, 24(t1)"
+    },
+    {
+      "address": "0x800a9b74",
+      "file_offset": "0x9a374",
+      "word": "0xc02e285",
+      "decoded": "jal 0x800b8a14"
+    },
+    {
+      "address": "0x800a9bf8",
+      "file_offset": "0x9a3f8",
+      "word": "0xa0830007",
+      "decoded": "sb v1, 7(a0)"
+    },
+    {
+      "address": "0x800a9d74",
+      "file_offset": "0x9a574",
+      "word": "0xa0820007",
+      "decoded": "sb v0, 7(a0)"
+    },
+    {
+      "address": "0x800a9db4",
+      "file_offset": "0x9a5b4",
+      "word": "0x24026001",
+      "decoded": "addiu v0, zero, 24577"
+    },
+    {
+      "address": "0x800a9e30",
+      "file_offset": "0x9a630",
+      "word": "0xa0830007",
+      "decoded": "sb v1, 7(a0)"
+    },
+    {
+      "address": "0x800a9e34",
+      "file_offset": "0x9a634",
+      "word": "0x24026001",
+      "decoded": "addiu v0, zero, 24577"
+    },
+    {
+      "address": "0x800ae9d4",
+      "file_offset": "0x9f1d4",
+      "word": "0xc02e285",
+      "decoded": "jal 0x800b8a14"
+    },
+    {
+      "address": "0x800aeadc",
+      "file_offset": "0x9f2dc",
+      "word": "0xa0830007",
+      "decoded": "sb v1, 7(a0)"
+    },
+    {
+      "address": "0x800aeb14",
+      "file_offset": "0x9f314",
+      "word": "0xc02d89f",
+      "decoded": "jal 0x800b627c"
+    },
+    {
+      "address": "0x800aeb50",
+      "file_offset": "0x9f350",
+      "word": "0xa0750007",
+      "decoded": "sb s5, 7(v1)"
+    },
+    {
+      "address": "0x800aeb8c",
+      "file_offset": "0x9f38c",
+      "word": "0xc01c710",
+      "decoded": "jal 0x80071c40"
+    },
+    {
+      "address": "0x800aebc4",
+      "file_offset": "0x9f3c4",
+      "word": "0xc01c710",
+      "decoded": "jal 0x80071c40"
+    },
+    {
+      "address": "0x800aec54",
+      "file_offset": "0x9f454",
+      "word": "0x8c633d7c",
+      "decoded": "lw v1, 15740(v1)"
+    },
+    {
+      "address": "0x800aec84",
+      "file_offset": "0x9f484",
+      "word": "0xaf860244",
+      "decoded": "sw a2, 580(gp)"
+    },
+    {
+      "address": "0x800aeda8",
+      "file_offset": "0x9f5a8",
+      "word": "0x8c633d7c",
+      "decoded": "lw v1, 15740(v1)"
+    },
+    {
+      "address": "0x800aedd0",
+      "file_offset": "0x9f5d0",
+      "word": "0xaf860244",
+      "decoded": "sw a2, 580(gp)"
+    },
+    {
+      "address": "0x800aee24",
+      "file_offset": "0x9f624",
+      "word": "0x2402000b",
+      "decoded": "addiu v0, zero, 11"
+    },
+    {
+      "address": "0x800aee84",
+      "file_offset": "0x9f684",
+      "word": "0xc02e222",
+      "decoded": "jal 0x800b8888"
+    },
+    {
+      "address": "0x800aef58",
+      "file_offset": "0x9f758",
+      "word": "0xa0930007",
+      "decoded": "sb s3, 7(a0)"
+    }
+  ],
+  "limitations": [
+    "No original executable, save, ROM, RAM, or external state was changed.",
+    "No full menu/root entry reachability, prompt text, button semantic, or runtime rendering claim.",
+    "Script sites are locally checked operands and dispatch/branch targets; they are not a full unknown-opcode walk.",
+    "Stage11 special route is identified in code, not proven available for any source-table weapon.",
+    "Special preview has an early B8888==255 return before the restoration block; no blanket restore safety claim.",
+    "Payment routine itself has no funds/cap recheck before its deduction; callers and cached cost matter.",
+    "Shared cost cache, currency storage, robot builder and cap flag must not be globally disabled.",
+    "Alternate list synchronization after commit is included in the weapon-specific routine but not semantically named."
+  ]
+}

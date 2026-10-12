@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "fixture_sha256": "0e870d7afa8b2a6bd54b438ad6ad03c6ef358892e6bb0d84e4756dd5b6166b00",
+  "manifest_sha256": "957246ea03ba93cd5feb26a149684b82ea6c697ae6c75d43c1ebcb477dea6941",
+  "observations_sha256": "c1ede8bf08d1917c83fc492166c2463085284f0ee983fd99aef9205800ec1ce4",
+  "run_sha256": "ff4d26f9e1137acf2edada2dca604f3f37e76d95e88434864db5906853c03d75",
+  "case_count": 8,
+  "checkpoint_count": 9,
+  "source_slice_count": 23,
+  "source_slice_bytes": 8058,
+  "source_code_bytes": 7244,
+  "static_injection_regions_checked": 46,
+  "nonoverlapping_artificial_memory_reservations": 6,
+  "candidate_bytes": 8,
+  "candidate_sha256": "e3dfbfa17f95d6bee420fa0e9c43cc44bdf815136901f2607d581220cacbe1eb",
+  "candidate_disassembly": [
+    "jr ra",
+    "addiu v0, zero, 0x6001 (return delay slot)"
+  ],
+  "raw_bytes_compared_per_checkpoint": 3480,
+  "state_bytes_compared_per_checkpoint": 64,
+  "boundary_guard_bytes_per_checkpoint": 64,
+  "vm_stack_neighbor_guard_cells": 3,
+  "cpu_stack_guard_words": 2,
+  "machine_probe_count": 2,
+  "machine_stage_change": [
+    0,
+    1
+  ],
+  "bootstrap_native_calls": 9,
+  "bootstrap_stores": 8312,
+  "emulator_rerun_by_reviewer": false,
+  "cases": [
+    {
+      "index": 0,
+      "phase": "final",
+      "money": 12000,
+      "changed_raw_offsets": [
+        7,
+        37
+      ],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 1,
+      "phase": "final",
+      "money": 20000,
+      "changed_raw_offsets": [],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 2,
+      "phase": "final",
+      "money": 10000,
+      "changed_raw_offsets": [
+        7,
+        37
+      ],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 3,
+      "phase": "final",
+      "money": 100000,
+      "changed_raw_offsets": [],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 4,
+      "phase": "final",
+      "money": 16769266,
+      "changed_raw_offsets": [
+        7,
+        37
+      ],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 5,
+      "phase": "final",
+      "money": 50,
+      "changed_raw_offsets": [],
+      "vm_argument_pointer": "0x800142d6",
+      "vm_opcode": "0xa9",
+      "vm_depth": 0
+    },
+    {
+      "index": 6,
+      "phase": "final",
+      "money": 17000,
+      "changed_raw_offsets": [
+        3
+      ],
+      "vm_argument_pointer": "0x8001401e",
+      "vm_opcode": "0xfe",
+      "vm_depth": 0
+    },
+    {
+      "index": 7,
+      "phase": "yield",
+      "money": 20000,
+      "changed_raw_offsets": [],
+      "vm_argument_pointer": "0x80014300",
+      "vm_opcode": "0x8",
+      "vm_depth": 1
+    },
+    {
+      "index": 7,
+      "phase": "final",
+      "money": 20000,
+      "changed_raw_offsets": [],
+      "vm_argument_pointer": "0x80014004",
+      "vm_opcode": "0xfe",
+      "vm_depth": 0
+    }
+  ],
+  "limits": [
+    "Snapshot replay audit is not a fresh emulator run or cryptographic proof of execution.",
+    "The candidate continues success-flow ABI; the separate cleanup case does not establish a purchase-to-exit redirect.",
+    "Endpoint guards are not a trace of all memory writes. Unknown paths and natural UI are outside scope."
+  ]
+}

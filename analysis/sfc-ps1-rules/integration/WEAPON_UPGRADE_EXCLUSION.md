@@ -18,6 +18,10 @@
 
 これは既存ゲームへ常設したpatchではない。menu/支払い/関連表示の除去、modified save/load、自然result producerとの接続は未実装であり、全除外の完了とは呼ばない。
 
+## 追加で確認した除外境界
+
+[静的経路と独立runtime契約](weapon-upgrade/REPORT.md)では、武器固有のreader6箇所、A9/1B〜1E、renderer58/59と費用/段階/関連row同期を同定した。8人工caseで購入commit無操作候補の全row/通貨保持、元機体入力0→1と支払い、別の既存非購入cleanupのVM復帰を確認した。これは購入側の局所候補で、全reader/入口/表示の除去や自然UI・save/loadは未完了。以下の全体合否条件は引き続き残る。
+
 ## 次の実装単位と合否条件
 
 1. **全consumerで加算をなくす。** 実damageだけでなく、共有予測・反撃/武器選択AI・status表示にも同じbase入力を使う。古い予測cacheの再生成も確認する。原PS1の加算helperを1箇所変更しただけで全読者を覆ったと推測しない。
