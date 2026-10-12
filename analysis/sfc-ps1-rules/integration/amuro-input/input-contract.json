@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "kind": "saved_evidence_input_sheet",
+  "evidence_commit": "4c2c3b0df65ab6a5f0bdcd49f17260503627611a",
+  "scope": {
+    "pilot": "アムロ",
+    "unit": "ガンダム",
+    "weapons": [
+      "ビームサーベル",
+      "ビームライフル",
+      "バルカン"
+    ],
+    "new_original_analysis": false,
+    "new_game_execution": false,
+    "natural_integration_proven": false
+  },
+  "sources": {
+    "named": {
+      "path": "integration/named-unit-comparison.json",
+      "sha256": "505d62ca2f89ba5afe59521541aaea2d54a7d3474ed91b81ee2db22ad6ba2072",
+      "git_blob_sha": "a421cf80e27a442f24dd04f4e1e994e1cf1ea775"
+    },
+    "sfc_stats": {
+      "path": "sfc/evidence.json",
+      "sha256": "765dee821a6479b71c38019fed0c4e0ae38c833dd49d030870d6e835843943a0",
+      "git_blob_sha": "6af638f292d61d00d9e0f659a27bf45cb0935805"
+    },
+    "ps1_names": {
+      "path": "ps1/name-mapping/name-evidence.json",
+      "sha256": "b0e4c2ed9d4b3ecc816ad640a5af672fe56bf8e6721effe10d97f70ccc35fbc9",
+      "git_blob_sha": "5aeda3f01880631b87955d3b1e8a5409ed92e0ec"
+    },
+    "hit": {
+      "path": "integration/weapon-hit-encoding/evidence.json",
+      "sha256": "fa09d47500c050537ffc732296ba66cc2ac0eae0825ace592763666b8b6c6d91",
+      "git_blob_sha": "ce4c8214439f0ae0f6901395f6ceec8ef530812d"
+    },
+    "pair": {
+      "path": "integration/combat-port/dependencies/paired-input.json",
+      "sha256": "19421b65b1ee6f87861bdec03612b1fbf3b6af57905770b35c77088437a98a8a",
+      "git_blob_sha": "d8f826e15d9dedf66046432d04c28b404605756a"
+    },
+    "sfc_names_report": {
+      "path": "sfc/name-mapping/REPORT_ja.md",
+      "sha256": "9b8972e8cfef482049d9b8108ca0999f76bae21d3186d773cc60c514a58269f5",
+      "git_blob_sha": "71e73c041c0aa777c1a7dd301a98f9fdf6308983"
+    },
+    "sfc_final_report": {
+      "path": "integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "sha256": "b186eaa28dd66a85a8c90923bf3e1ef65a09612e483ccb728aec9402b7742c2a",
+      "git_blob_sha": "e251bb5ae61377946af1ded9b584c017dc552aff"
+    },
+    "input_review": {
+      "path": "integration/combat-port/input-review/REVIEW.md",
+      "sha256": "19b22cdd165ea5a808c9728b8574686763c0af7a3108ea4bef2402d4d4b5ac86",
+      "git_blob_sha": "928ec9301d1b5997b6ae09c32084de66e744729e"
+    },
+    "level_report": {
+      "path": "integration/LEVEL_BASELINE_REPORT.md",
+      "sha256": "3193856262f999e7384b3eaa3b15455f4e3506fdff7c108f02030b1412a90365",
+      "git_blob_sha": "7c03b567188cc8a2e373d0302969f2a2925af274"
+    },
+    "final_report": {
+      "path": "integration/combat-boundary/REPORT.md",
+      "sha256": "3682dce704cdc3379863341124ccfb813d5f104304ad7ec9f3b8507e19e48a25",
+      "git_blob_sha": "a905d2c04d9bd18dbc1fc9d17c1ad18cfd81c1ba"
+    },
+    "scope": {
+      "path": "integration/COMBAT_PORT_SCOPE.md",
+      "sha256": "346141d4909a1c18c3f5361bc046d5538bb2ead445a5767718aad25217a09059",
+      "git_blob_sha": "9c78e13ad7c138c8a28b52e3d3a8f12dee4bf70e"
+    }
+  },
+  "facts": [
+    {
+      "id": "sfc_pilot_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 3,
+      "meaning": "SFC stat ID; not a PS1 roster slot",
+      "source": "named",
+      "json_pointer": "/amuro/sfc_id"
+    },
+    {
+      "id": "ps1_named_candidates",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": [
+        {
+          "id": 151,
+          "name": "アムロ＝レイ"
+        },
+        {
+          "id": 181,
+          "name": "アムロ＝レイ"
+        }
+      ],
+      "meaning": "Keep 151 and 181 as distinct records with the same displayed name",
+      "source": "named",
+      "json_pointer": "/amuro/ps1_named_candidates"
+    },
+    {
+      "id": "ps1_zero_base_candidate",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 10,
+      "meaning": "Same-name record with all seven base values zero; do not merge",
+      "source": "named",
+      "json_pointer": "/amuro/ps1_zero_base_same_name_slot"
+    },
+    {
+      "id": "global_variant_mapping_selected",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": false,
+      "meaning": "False remains false; a scene declaration does not establish a global one-to-one mapping",
+      "source": "named",
+      "json_pointer": "/amuro/one_to_one_scenario_variant_selected"
+    },
+    {
+      "id": "scene1_pilot_and_robot_basis",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": "Selector 1 deployment explicitly names pilot key 181. Robot 1 registration is a statically consumer-matched C7 candidate; natural execution of that candidate is not proven.",
+      "meaning": "181 is the declaration key; robot 1 registration is a static candidate, not demonstrated live arrival",
+      "source": "pair",
+      "json_pointer": "/identity/ps1_variant_basis"
+    },
+    {
+      "id": "sfc_robot_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 39,
+      "meaning": "SFC Gundam stat ID",
+      "source": "named",
+      "json_pointer": "/gundam/sfc_id"
+    },
+    {
+      "id": "ps1_robot_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 1,
+      "meaning": "PS1 Gundam stat ID, not map/roster slot",
+      "source": "named",
+      "json_pointer": "/gundam/ps1_id"
+    },
+    {
+      "id": "sfc_pilot_base_0d",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 35,
+      "meaning": "SFC pilot3 record +0d; step-zero base, not displayed level1; use consumer role rather than assuming a verified UI label",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/fields/4/base"
+    },
+    {
+      "id": "sfc_pilot_base_0e",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 56,
+      "meaning": "SFC pilot3 record +0e; step-zero base, not displayed level1; use consumer role rather than assuming a verified UI label",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/fields/3/base"
+    },
+    {
+      "id": "sfc_pilot_base_0f",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 16,
+      "meaning": "SFC pilot3 record +0f; step-zero base, not displayed level1; use consumer role rather than assuming a verified UI label",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/fields/2/base"
+    },
+    {
+      "id": "sfc_pilot_base_10",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 60,
+      "meaning": "SFC pilot3 record +10; step-zero base, not displayed level1; use consumer role rather than assuming a verified UI label",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/fields/1/base"
+    },
+    {
+      "id": "sfc_pilot_base_11",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 70,
+      "meaning": "SFC pilot3 record +11; step-zero base, not displayed level1; use consumer role rather than assuming a verified UI label",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/fields/0/base"
+    },
+    {
+      "id": "sfc_growth_descriptor",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": "0x3289",
+      "meaning": "Descriptor only; no new growth-series extraction",
+      "source": "sfc_stats",
+      "json_pointer": "/pilot_sample/growth_descriptor"
+    },
+    {
+      "id": "ps1_pilot_151_base",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": [
+        80,
+        86,
+        117,
+        118,
+        130,
+        167,
+        50
+      ],
+      "meaning": "Selector order 0..6; no SFC five-field one-to-one mapping; later special bonuses excluded",
+      "source": "ps1_names",
+      "json_pointer": "/pilot_samples/0/base"
+    },
+    {
+      "id": "ps1_pilot_151_growth_modes",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": [
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        2
+      ],
+      "meaning": "Selector order 0..6; no SFC five-field one-to-one mapping; later special bonuses excluded",
+      "source": "ps1_names",
+      "json_pointer": "/pilot_samples/0/growth_modes"
+    },
+    {
+      "id": "ps1_pilot_181_base",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": [
+        80,
+        86,
+        117,
+        118,
+        130,
+        167,
+        50
+      ],
+      "meaning": "Selector order 0..6; no SFC five-field one-to-one mapping; later special bonuses excluded",
+      "source": "ps1_names",
+      "json_pointer": "/pilot_samples/1/base"
+    },
+    {
+      "id": "ps1_pilot_181_growth_modes",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": [
+        5,
+        5,
+        5,
+        0,
+        5,
+        0,
+        2
+      ],
+      "meaning": "Selector order 0..6; no SFC five-field one-to-one mapping; later special bonuses excluded",
+      "source": "ps1_names",
+      "json_pointer": "/pilot_samples/1/growth_modes"
+    },
+    {
+      "id": "sfc_gundam_HP",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 1500,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/0/sfc_base"
+    },
+    {
+      "id": "ps1_gundam_HP",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 1500,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/0/ps1_base"
+    },
+    {
+      "id": "sfc_gundam_EN",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 100,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/1/sfc_base"
+    },
+    {
+      "id": "ps1_gundam_EN",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 100,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/1/ps1_base"
+    },
+    {
+      "id": "sfc_gundam_limit",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 145,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/2/sfc_base"
+    },
+    {
+      "id": "ps1_gundam_limit",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 185,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/2/ps1_base"
+    },
+    {
+      "id": "sfc_gundam_armor",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 120,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/3/sfc_base"
+    },
+    {
+      "id": "ps1_gundam_armor",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 120,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/3/ps1_base"
+    },
+    {
+      "id": "sfc_gundam_move",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 6,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/4/sfc_base"
+    },
+    {
+      "id": "ps1_gundam_move",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 6,
+      "meaning": "Base only; armor is battle scale, not raw SFC byte; movement adoption not decided",
+      "source": "named",
+      "json_pointer": "/gundam/fields/4/ps1_base"
+    },
+    {
+      "id": "ps1_gundam_dex",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 32,
+      "meaning": "PS1 independent mobility field; no equivalent independent SFC field adopted",
+      "source": "ps1_names",
+      "json_pointer": "/robot_sample/dex"
+    },
+    {
+      "id": "beam_saber_name",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": "ビームサーベル",
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/0/name"
+    },
+    {
+      "id": "beam_saber_sfc_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 52,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/0/sfc_stat_id"
+    },
+    {
+      "id": "beam_saber_ps1_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 1,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/0/ps1_stat_id"
+    },
+    {
+      "id": "beam_saber_sfc_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 400,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/0/sfc_base_power"
+    },
+    {
+      "id": "beam_saber_ps1_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 400,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/0/ps1_base_power"
+    },
+    {
+      "id": "beam_saber_sfc_unsigned_accuracy",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 130,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/0/sfc_unsigned_accuracy"
+    },
+    {
+      "id": "beam_saber_ps1_signed_correction",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 30,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/0/ps1_signed_correction"
+    },
+    {
+      "id": "beam_saber_ps1_weapon_term_with_constant_100",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 130,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/0/ps1_weapon_term_with_constant_100"
+    },
+    {
+      "id": "beam_rifle_name",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": "ビームライフル",
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/1/name"
+    },
+    {
+      "id": "beam_rifle_sfc_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 56,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/1/sfc_stat_id"
+    },
+    {
+      "id": "beam_rifle_ps1_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 2,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/1/ps1_stat_id"
+    },
+    {
+      "id": "beam_rifle_sfc_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 550,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/1/sfc_base_power"
+    },
+    {
+      "id": "beam_rifle_ps1_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 550,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/1/ps1_base_power"
+    },
+    {
+      "id": "beam_rifle_sfc_unsigned_accuracy",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 100,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/1/sfc_unsigned_accuracy"
+    },
+    {
+      "id": "beam_rifle_ps1_signed_correction",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 0,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/1/ps1_signed_correction"
+    },
+    {
+      "id": "beam_rifle_ps1_weapon_term_with_constant_100",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 100,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/1/ps1_weapon_term_with_constant_100"
+    },
+    {
+      "id": "vulcan_name",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": "バルカン",
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/2/name"
+    },
+    {
+      "id": "vulcan_sfc_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 362,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/2/sfc_stat_id"
+    },
+    {
+      "id": "vulcan_ps1_stat_id",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 3,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/2/ps1_stat_id"
+    },
+    {
+      "id": "vulcan_sfc_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 300,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/2/sfc_base_power"
+    },
+    {
+      "id": "vulcan_ps1_base_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 300,
+      "meaning": "First three entries linked through Gundam weapon lists; base power is not final damage",
+      "source": "named",
+      "json_pointer": "/weapons/2/ps1_base_power"
+    },
+    {
+      "id": "vulcan_sfc_unsigned_accuracy",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 145,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/2/sfc_unsigned_accuracy"
+    },
+    {
+      "id": "vulcan_ps1_signed_correction",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 45,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/2/ps1_signed_correction"
+    },
+    {
+      "id": "vulcan_ps1_weapon_term_with_constant_100",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_static_result",
+      "value": 145,
+      "meaning": "Weapon-only hit term; not final hit probability. Raw byte copying is invalid",
+      "source": "hit",
+      "json_pointer": "/samples/2/ps1_weapon_term_with_constant_100"
+    },
+    {
+      "id": "sfc_weapon_raw_power",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_explanation",
+      "value": "前3武器のraw攻撃40/55/30。",
+      "meaning": "Raw power needs the already documented x10 scale; this quote does not prove all weapon semantics",
+      "source": "sfc_names_report",
+      "text_anchor": "前3武器のraw攻撃40/55/30。"
+    },
+    {
+      "id": "sfc_weapon_peripheral_fields",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_explanation",
+      "value": "前3武器の射程1/4/1、命中raw130/100/145、弾数raw0/10/5。",
+      "meaning": "Saved SFC raw fields only; zero is not interpreted as unlimited; PS1 correspondence and gameplay/adoption remain open",
+      "source": "sfc_names_report",
+      "text_anchor": "前3武器の射程1/4/1、命中raw130/100/145、弾数raw0/10/5。"
+    },
+    {
+      "id": "sfc_armor_scale",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_explanation",
+      "value": "装甲raw12、戦闘consumerの10倍scaleで120。",
+      "meaning": "Raw value and battle scale separated; numeric UI rendering not established by this fact",
+      "source": "sfc_names_report",
+      "text_anchor": "装甲raw12、戦闘consumerの10倍scaleで120。"
+    },
+    {
+      "id": "level1_sfc_sample",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_explanation",
+      "value": "原Amuro ID3のlevel1は、操縦36/命中59/攻撃18/反応62/SP72となり、数字「1」を出力する。",
+      "meaning": "Historical level1 sample; Japanese labels retain the earlier source-label caveat",
+      "source": "level_report",
+      "text_anchor": "原Amuro ID3のlevel1は、操縦36/命中59/攻撃18/反応62/SP72となり、数字「1」を出力する。"
+    },
+    {
+      "id": "L8_synthetic_controls",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_synthetic_fixture",
+      "value": {
+        "attacker_and_defender": "Same selected pilot/unit at level 8; separate test-side input records",
+        "upgrade_stages": 0,
+        "parts_bonus": 0,
+        "morale_both": 100,
+        "weapon_terrain_percent": 100,
+        "unit_pilot_terrain_percent_both": 100,
+        "tile_damage_percent": 100,
+        "tile_hit_percent": 100,
+        "size_percent": 100,
+        "terrain_warning": "These are injected prepared coefficients; no PS1 tile, movement mode, or SFC terrain slot is assigned.",
+        "spirits_specials_critical_counter_ai": "Excluded at the model boundary, not disabled in a running game",
+        "rng": "Not used; the output is rate/core damage, not actual hit/miss or final damage"
+      },
+      "meaning": "Historical synthetic L8 mirror fixture, not natural gameplay, selected campaign levels or terrain decoding",
+      "source": "pair",
+      "json_pointer": "/synthetic_controls"
+    },
+    {
+      "id": "L8_sfc_data_for_both_sides",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_synthetic_fixture",
+      "value": {
+        "pilot_id": 3,
+        "unit_id": 39,
+        "weapon_id": 56,
+        "level_input": 8,
+        "growth_terms": 8,
+        "piloting": 47,
+        "accuracy": 77,
+        "attack": 34,
+        "reaction": 73,
+        "sp": 86,
+        "intuition_raw": 200,
+        "hp_max": 1500,
+        "en_max": 100,
+        "limit": 145,
+        "armor_raw": 12,
+        "armor_battle_scale": 120,
+        "weapon_power": 550,
+        "weapon_accuracy_unsigned": 100
+      },
+      "meaning": "Historical synthetic L8 mirror fixture, not natural gameplay, selected campaign levels or terrain decoding",
+      "source": "pair",
+      "json_pointer": "/sfc_data_for_both_sides"
+    },
+    {
+      "id": "L8_sfc_prepared_core_input",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_synthetic_fixture",
+      "value": {
+        "pilot_attack_scaled": 340,
+        "weapon_power": 550,
+        "weapon_terrain_percent": 100,
+        "attack_terrain_percent": 100,
+        "attack_morale": 100,
+        "defense_value": 240,
+        "defense_terrain_percent": 100,
+        "defense_morale": 100,
+        "tile_damage_percent": 100,
+        "weapon_accuracy": 100,
+        "attacker_accuracy": 277,
+        "defender_evasion": 320,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "meaning": "Historical synthetic L8 mirror fixture, not natural gameplay, selected campaign levels or terrain decoding",
+      "source": "pair",
+      "json_pointer": "/sfc_prepared_core_input"
+    },
+    {
+      "id": "L8_expected_sfc_core",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_synthetic_fixture",
+      "value": {
+        "damage_core": 650,
+        "hit_core": 57
+      },
+      "meaning": "Historical synthetic L8 mirror fixture, not natural gameplay, selected campaign levels or terrain decoding",
+      "source": "pair",
+      "json_pointer": "/expected_sfc_core"
+    },
+    {
+      "id": "L8_original_ps1_stripped_diagnostic",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_synthetic_fixture",
+      "value": {
+        "pilot_id": 181,
+        "unit_id": 1,
+        "weapon_id": 2,
+        "level_input": 8,
+        "growth_terms": 7,
+        "pilot_values_by_selector": [
+          94,
+          100,
+          126,
+          125,
+          139,
+          174,
+          61
+        ],
+        "weapon_attack_selector": 1,
+        "weapon_power": 550,
+        "weapon_hit_signed": 0,
+        "unit": {
+          "hp": 1500,
+          "en": 100,
+          "armor": 120,
+          "dex": 32,
+          "limit": 185
+        },
+        "stripped_core_damage": 430,
+        "stripped_core_hit": 87,
+        "status": "Diagnostic base-plus-growth input with all later special-ability bonuses omitted; not a natural PS1 battle expectation."
+      },
+      "meaning": "Historical synthetic L8 mirror fixture, not natural gameplay, selected campaign levels or terrain decoding",
+      "source": "pair",
+      "json_pointer": "/original_ps1_stripped_diagnostic"
+    },
+    {
+      "id": "L8_original_sfc_execution",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_cpu_result",
+      "value": "|中立|650 / 57|650|\n|防御|650 / 57|325|\n|熱血|650 / 57|1300|\n|防御＋熱血|650 / 57|650|",
+      "meaning": "Historical original-SFC core-to-resolution result under a hit-producing limited draw condition and neutralized special abilities. Not every core hit57 produces damage650. No rerun in this document task.",
+      "source": "sfc_final_report",
+      "text_anchor": "|中立|650 / 57|650|\n|防御|650 / 57|325|\n|熱血|650 / 57|1300|\n|防御＋熱血|650 / 57|650|"
+    },
+    {
+      "id": "weapon_upgrade_exclusion",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "user_decision",
+      "value": "本人は武器改造に関わる部分を全て除外すると決定",
+      "meaning": "Settled policy includes calculation/menu/payment/display; it is not an assertion of completed implementation",
+      "source": "scope",
+      "text_anchor": "本人は武器改造に関わる部分を全て除外すると決定"
+    },
+    {
+      "id": "field_label_limit",
+      "status": "confirmed_in_saved_evidence",
+      "evidence_class": "saved_explanation",
+      "value": "Existing sources explicitly distinguish semantic ability names from fully verified UI labels;",
+      "meaning": "Offsets and consumer roles remain primary; no new UI label validation",
+      "source": "input_review",
+      "text_anchor": "Existing sources explicitly distinguish semantic ability names from fully verified UI labels;"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "amuro_live_identity",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "Live pilot/robot/map slot, selected weapon slot and scenario variant have not been established for this Amuro unit. Static declaration181 is insufficient."
+    },
+    {
+      "id": "pilot_role_crosswalk",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "SFC five grown fields plus static intuition must map by role, not name, onto the PS1 interface. Seven PS1 selectors and later bonuses are not interchangeable."
+    },
+    {
+      "id": "amuro_real_terrain",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "The neutral100 L8 coefficients are injected. Gundam/Amuro/each weapon ratings, movement state, tile class and applicable coefficients are not completed here."
+    },
+    {
+      "id": "saber_vulcan_prepared_inputs",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "No complete selected attacker/defender prepared input or final result is asserted for the other two weapons. Replacing550 by400/300 would not establish their flags or coefficients."
+    },
+    {
+      "id": "status_rng_and_result",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "Applicable spirits/specials, resolved hit/critical, RNG ownership, result flags and resource/reward side effects remain outside this named-input sheet."
+    },
+    {
+      "id": "effective_storage_save",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "Safe persistent placement, live builder adapter, single result/HP ownership and changed-field save/load are not demonstrated by these documents."
+    },
+    {
+      "id": "weapon_exclusion_implementation",
+      "status": "unconfirmed",
+      "value": null,
+      "reason": "All relevant consumers, preview/AI/status, menu/payment/display and save-stage compatibility still need implementation checks; exclusion itself is settled."
+    },
+    {
+      "id": "initial_level_machine_stage",
+      "status": "decision_pending",
+      "value": null,
+      "reason": "Campaign initial levels and machine-upgrade stages are not selected by this L8 fixture."
+    },
+    {
+      "id": "machine_upgrade_policy",
+      "status": "decision_pending",
+      "value": null,
+      "reason": "Machine-upgrade items/costs/inheritance and PS1 mobility are separate from abolished weapon upgrades."
+    },
+    {
+      "id": "peripheral_and_unmatched_policy",
+      "status": "decision_pending",
+      "value": null,
+      "reason": "Range/movement/action limits, spirit consumption/rewards and truly unmatched PS1 elements are not silently adopted or deleted."
+    }
+  ]
+}

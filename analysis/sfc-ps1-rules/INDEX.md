@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [アムロ／ガンダム／先頭3武器の入力資料](integration/amuro-input/README.md): 11保存資料から64項目と10未確認・未決欄を整理。人工L8と自然入力を分離。資料schema17 tests（通常・最適化実行とも成功）、ゲーム実行なし。
+
 - [戦闘能力入力の有限作業表](integration/COMBAT_INPUT_WORKLIST.md): 6領域の既得対応・技術未確認・本人判断を分離。アムロ／ガンダム／既存3武器を最初の資料単位とする。新解析・ゲーム実行なし。
 
 - [武器改造の除外境界と限定実行](integration/weapon-upgrade/REPORT.md): 静的reader/menu/支払い/previewの同定、8人工CPU case、機体入力/支払いとVM復帰の非回帰。新規host102 tests。全除去や自然UIは未完了。

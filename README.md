@@ -220,6 +220,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 - [現在の戦闘移植範囲・依存項目・未決点](analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)
 - [戦闘能力入力の確定対応・技術未確認・次の有限作業](analysis/sfc-ps1-rules/integration/COMBAT_INPUT_WORKLIST.md)
+- [アムロ／ガンダム／先頭3武器の入力資料](analysis/sfc-ps1-rules/integration/amuro-input/README.md): 保存済み64項目と10未確認・未決欄を出典付きで整理。新解析・ゲーム実行なし。
 - [方式候補・未決事項・判断に必要な比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)
 - [確認済みの差分と根拠](analysis/sfc-ps1-rules/REPORT.md)
 - [解析コード・実行結果・再現入口](analysis/sfc-ps1-rules/INDEX.md)
