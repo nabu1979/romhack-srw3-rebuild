@@ -1,0 +1,103 @@
+{
+  "scope": "HP-only host shadow contract; no native adapter, new original analysis or game execution",
+  "synthetic_exchanges": [
+    {
+      "resolved_defend": false,
+      "resolved_heat": false,
+      "damage_each": 650,
+      "display_steps_each": [
+        23,
+        23
+      ],
+      "shadow_hp_after": [
+        850,
+        850
+      ],
+      "shadow_commit_count": 1
+    },
+    {
+      "resolved_defend": true,
+      "resolved_heat": false,
+      "damage_each": 325,
+      "display_steps_each": [
+        21,
+        21
+      ],
+      "shadow_hp_after": [
+        1175,
+        1175
+      ],
+      "shadow_commit_count": 1
+    },
+    {
+      "resolved_defend": false,
+      "resolved_heat": true,
+      "damage_each": 1300,
+      "display_steps_each": [
+        26,
+        26
+      ],
+      "shadow_hp_after": [
+        200,
+        200
+      ],
+      "shadow_commit_count": 1
+    },
+    {
+      "resolved_defend": true,
+      "resolved_heat": true,
+      "damage_each": 650,
+      "display_steps_each": [
+        23,
+        23
+      ],
+      "shadow_hp_after": [
+        850,
+        850
+      ],
+      "shadow_commit_count": 1
+    }
+  ],
+  "historical_ps1_hp_projection": {
+    "damage": [
+      336,
+      326
+    ],
+    "shadow_hp_after": [
+      474,
+      564
+    ],
+    "display_steps": [
+      21,
+      21
+    ],
+    "new_observation": false
+  },
+  "saved_sfc_natural_candidates": [
+    {
+      "core_damage": 325,
+      "core_hit": 99,
+      "final_damage": null,
+      "hit_miss": null,
+      "admitted": false
+    },
+    {
+      "core_damage": 357,
+      "core_hit": 86,
+      "final_damage": null,
+      "hit_miss": null,
+      "admitted": false
+    }
+  ],
+  "native_output_rejected": true,
+  "unresolved_native_domains": [
+    "sfc_to_ps1_result_flags",
+    "live_input_and_special_rules",
+    "hit_critical_rng_ownership",
+    "en_ammo_sp_morale_consumption",
+    "experience_funds_and_other_unit_pilot_updates",
+    "event_and_save_connection",
+    "native_writer_and_storage_contract"
+  ],
+  "new_game_runs": 0
+}

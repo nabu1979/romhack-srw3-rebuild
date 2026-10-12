@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [HP表示・1回確定のshadow契約](integration/shadow-handoff/README.md): 4人工2対象caseと旧PS1の別HP投影、33 host tests。未知final/flags・重複・表示未完了・stale stateを拒否。自然adapterは未成立。
+
 - [アムロL8の独立純計算fixture](integration/amuro-pure-fixture/README.md): 既得準備値と丸め/最終補正を固定。保存18 core/77最終ケースと照合、後者にcritical10・接続4を含む。新規host23 tests、原入力解析・実行なし。
 
 - [アムロ／ガンダム／先頭3武器の入力資料](integration/amuro-input/README.md): 11保存資料から64項目と10未確認・未決欄を整理。人工L8と自然入力を分離。資料schema17 tests（通常・最適化実行とも成功）、ゲーム実行なし。

@@ -1,0 +1,31 @@
+{
+  "scope": "HP-only host state contract; no original analysis or new game execution",
+  "tests": [
+    {
+      "command": "python -B -m unittest -v test_handoff",
+      "tests": 33,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "command": "python -B -O -m unittest -v test_handoff",
+      "tests": 33,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "synthetic_two_target_cases": 4,
+  "saved_ps1_hp_projection_cases": 1,
+  "native_output": "always rejected; seven unresolved domains are not replaced by zero",
+  "final_damage_null_candidates_rejected": [
+    325,
+    357
+  ],
+  "new_game_runs": 0,
+  "native_adapter_complete": false,
+  "review_fixes": [
+    "Queue now requires exact HPResult and strict numeric validation before equality comparison",
+    "Constructor fixes right/left attack-counter order",
+    "Public result/state/exchange bindings are read-only; private Python internals are not a security boundary"
+  ]
+}

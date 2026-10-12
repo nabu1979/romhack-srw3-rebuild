@@ -1,0 +1,40 @@
+{
+  "base_commit": "6818f7f09d9cf2b4223ddcd40084c69405cbe6b7",
+  "sources": {
+    "hp_model": {
+      "path": "ps1/battle-handoff/battle_contract.py",
+      "sha256": "e0e73d30863a7efdb16107f4849d43a6db854b06269b183045f77f735c0d375a",
+      "git_blob_sha": "bf179dacde41ffc0df24b70aaaef1053d989438a"
+    },
+    "handoff_report": {
+      "path": "ps1/battle-handoff/REPORT.md",
+      "sha256": "0d4086d09a7a8b05113b82e6425f57b4fb1700850bf75ff377a2806bf6f3fdfe",
+      "git_blob_sha": "8ee3c8bd5c18dde4a170f5180030bb6777de7531"
+    },
+    "adapter_evidence": {
+      "path": "integration/combat-boundary/live-adapter/evidence.json",
+      "sha256": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a",
+      "git_blob_sha": "8d76893c146fc4c900e4fab72e137e7c3723dc8c"
+    },
+    "ownership_proposal": {
+      "path": "integration/AB_PROTOTYPE_PROPOSAL.md",
+      "sha256": "129fd51eba862d1daebcc18a31ee19cc395622a1ff9954670667c1b6239a690a",
+      "git_blob_sha": "7afb2e8515ec27279b62726bc0d876e556fe627f"
+    },
+    "pure_results": {
+      "path": "integration/amuro-pure-fixture/results.json",
+      "sha256": "2334c298d2d7634133b9c7b54bc95d18666d415369e423be017263e61112e0bc",
+      "git_blob_sha": "18cfc6da9ee579a5b0b7f6449fcd56a165e7bafd"
+    },
+    "pure_fixture": {
+      "path": "integration/amuro-pure-fixture/fixture.py",
+      "sha256": "1df2f682f8b2ae541eb9cafe349b24f0dfdc58e0e7e142fc28f976805e92c53b",
+      "git_blob_sha": "7c3ad4601b390a3c20b69fadae2c8703121020d4"
+    },
+    "pure_model": {
+      "path": "integration/amuro-pure-fixture/pure_model.py",
+      "sha256": "4cd6d2fe2ec79daf625c9cf3b610e3741c33071f0245367481c6c76bb3390c77",
+      "git_blob_sha": "26c25392a21971bb0936bbcfcaa5fae815817a07"
+    }
+  }
+}
