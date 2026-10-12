@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "producer_allowlist_count": 14,
+  "producer_tests_normal": 12,
+  "producer_tests_optimized": 12,
+  "independent_negative_controls_normal": 67,
+  "independent_negative_controls_optimized": 67,
+  "producer_and_independent_reports_normal_optimized_byte_equal": true,
+  "producer_evidence_reproduced_byte_equal": true,
+  "relocated_cli_evidence_byte_equal": true,
+  "relocated_synthetic_tests": 12,
+  "additional_game_runs": 0,
+  "producer_changes_requested": true,
+  "final_report": "REVIEW_ja.md",
+  "final_audit": "sealed-audit-normal.json",
+  "recommended_review_files": [
+    "REVIEW_ja.md",
+    "audit_f_reference.py",
+    "sealed-audit-normal.json",
+    "review-summary.json",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "producer_frozen_manifest_sha256": "31781f2a1f57c05a614dde53ffc7b6f21cabe1512ade7db3af3fc77ec0a783f3",
+  "producer_changes_resolved": "Negative-control label wording only; all code and captures unchanged",
+  "review_publication_allowlist_count": 6,
+  "publication_status": "Reviewed candidate only; not published by this review"
+}

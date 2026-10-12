@@ -1,0 +1,45 @@
+{
+  "observer_versions": {
+    "observe_phase_v1.lua": {
+      "sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "runs": [
+        "run01",
+        "run02",
+        "run03",
+        "run04",
+        "run05",
+        "run06",
+        "run07"
+      ]
+    },
+    "observe_phase_v2.lua": {
+      "sha256": "2e677732f00b8b3b1416f76954bc16df005f3568ae04cc572dba942780dd3c4f",
+      "runs": [
+        "run08"
+      ]
+    },
+    "observe_phase_v3.lua": {
+      "sha256": "ff96ad277498467b7f879f4720fc8d565e87ea9f50f5dd7ec65c4e3a40f40de6",
+      "runs": [
+        "run09"
+      ]
+    },
+    "observe_phase_v4.lua": {
+      "sha256": "9a20ec620e7dead7a2b60c42fbee39575f690d20411bb3b7521a7cc95f30d70c",
+      "runs": [
+        "run10"
+      ]
+    },
+    "observe_phase.lua": {
+      "sha256": "f6b4280fe1268f84013cddc1a5f65e64ff7325eb557df4899b96221de07c11e2",
+      "runs": [
+        "run11"
+      ]
+    }
+  },
+  "runner": {
+    "file": "run_phase.py",
+    "sha256": "58632fcbd4f4951620dbc9140ead29f2e3c89e3fdd9595c8b0995913a416255b",
+    "status": "Unmodified byte-identical copy of established runner; observer source hash is captured per run"
+  }
+}

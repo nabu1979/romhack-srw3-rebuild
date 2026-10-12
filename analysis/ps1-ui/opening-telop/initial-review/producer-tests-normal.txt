@@ -1,0 +1,12 @@
+test_bad_reference_rejected (test_inspector.PrefixTests.test_bad_reference_rejected) ... ok
+test_early_terminator_rejected (test_inspector.PrefixTests.test_early_terminator_rejected) ... ok
+test_literal_stops_at_bound (test_inspector.PrefixTests.test_literal_stops_at_bound) ... ok
+test_negative_length_rejected (test_inspector.PrefixTests.test_negative_length_rejected) ... ok
+test_require_survives_optimized_python (test_inspector.PrefixTests.test_require_survives_optimized_python) ... ok
+test_short_overlapping_reference (test_inspector.PrefixTests.test_short_overlapping_reference) ... ok
+test_truncated_control_rejected (test_inspector.PrefixTests.test_truncated_control_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

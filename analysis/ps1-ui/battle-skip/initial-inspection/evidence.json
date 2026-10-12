@@ -1,0 +1,551 @@
+{
+  "format_version": 1,
+  "scope": "saved enemy-attack counterattack prompt and one ordinary exchange",
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "new_dynamic_runs": 0,
+  "input_integrity_count": 37,
+  "inputs_unchanged": true,
+  "instruction_shape_gate_count": 32,
+  "pointer_gate_count": 7,
+  "gated_addresses": [
+    "80054a1c",
+    "80054a2c",
+    "80054af4",
+    "80054b68",
+    "80054b78",
+    "8006a788",
+    "8006a78c",
+    "8006a7ac",
+    "8006a7bc",
+    "8006a7c0",
+    "8006a7c8",
+    "8006a7cc",
+    "8006a7d4",
+    "8006b6b0",
+    "8006b6c0",
+    "8006b6ec",
+    "8006b6f4",
+    "8006b700",
+    "8006b7cc",
+    "8006b7d4",
+    "80069c00",
+    "80069c10",
+    "80069c14",
+    "80069c30",
+    "80069c34",
+    "80069fe8",
+    "8006a018",
+    "8006a02c",
+    "8006a03c",
+    "80054a24",
+    "80054a34",
+    "80069c28"
+  ],
+  "spans": [
+    {
+      "start": "8005499c",
+      "end_exclusive": "80054bf0",
+      "sha256": "5ee273afef779c62a62bf7e59fb7af95f56761557381235078ffd50150667393"
+    },
+    {
+      "start": "80069aac",
+      "end_exclusive": "80069d60",
+      "sha256": "259becb156c5642e1c56ce80423466b0b34a2f68bdc0deb363122b93d3b8825f"
+    },
+    {
+      "start": "8006a72c",
+      "end_exclusive": "8006ae90",
+      "sha256": "0e4e2a13d182f4d25e879b7ee99ad510d60a8f35b9931a4bfc7d099e5e3dea4a"
+    },
+    {
+      "start": "8006b64c",
+      "end_exclusive": "8006b7d8",
+      "sha256": "694f1edd34c49eff2397d03a9a2fbc29067d26d2605f03ce73877b76f6cdb498"
+    },
+    {
+      "start": "8009426c",
+      "end_exclusive": "80094c70",
+      "sha256": "79d049a94afc6e47bba9425ebee7a92f7c4100d36771c5982a88d587f87ec7ff"
+    },
+    {
+      "start": "800957a8",
+      "end_exclusive": "80095c00",
+      "sha256": "310d06835808faf72ea747f55cc67ffc5b629c72dec1b7deeeb1f72f354215e6"
+    },
+    {
+      "start": "80011d45",
+      "end_exclusive": "80011efa",
+      "sha256": "524780566a4533f5179bb4b2d6ec0407577ec70e5519e7e42c1c9d704dd6d165"
+    }
+  ],
+  "source_hashes": {
+    "private/inputs/ps1-extracted/boot.exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "battle-handoff/private/battle23-first-attack-prompt/initial.ram": "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+    "battle-handoff/private/battle23-first-attack-prompt/final.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "battle-handoff/private/battle23-first-attack-prompt/events.jsonl": "d3d3db613b1bfbc05ffa8d4dc1cba43afd160b3ed91dfbd74e6e68ebbf834c48",
+    "battle-handoff/private/battle23-first-attack-prompt/run.json": "e15de5aa49846e53b3ae4729c6cbf727500547195e3edaf5ad8b5648b754156e",
+    "battle-handoff/private/battle24-start-one-battle/initial.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "battle-handoff/private/battle24-start-one-battle/final.ram": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+    "battle-handoff/private/battle24-start-one-battle/events.jsonl": "0aaf942b28e99b2cf68021893b95d73b32769edd59a6404522f558fe98a98d96",
+    "battle-handoff/private/battle24-start-one-battle/run.json": "f8677858f28c606a56c572547f446d2d8759bab7b65b9e087196bcc26186f7cd",
+    "battle-handoff/private/battle25-animation/initial.ram": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+    "battle-handoff/private/battle25-animation/final.ram": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+    "battle-handoff/private/battle25-animation/events.jsonl": "ad2ef464cf08ea75c04832beadc99b8a840d8ce602b7ff6de60a7a0960445427",
+    "battle-handoff/private/battle25-animation/run.json": "760d3f3cbee67a450c759153190575a5a0c9439628e07e60f88cd3e1be05a246",
+    "battle-handoff/private/battle26-animation/initial.ram": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+    "battle-handoff/private/battle26-animation/final.ram": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+    "battle-handoff/private/battle26-animation/events.jsonl": "a3bc80399dc39977448b5f2ac1dcc2487cb68908b74f814d77320e89f31a67f8",
+    "battle-handoff/private/battle26-animation/run.json": "a50a96e75acc3b272dd89406c06f6faa37cea2fc80a62b5e585a7fbdac4c1943",
+    "battle-handoff/private/battle27-counter-animation/initial.ram": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+    "battle-handoff/private/battle27-counter-animation/final.ram": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+    "battle-handoff/private/battle27-counter-animation/events.jsonl": "12f48a1277ecf4c6652d1629153e4606d5df800dfde97b6eb925ac781c71639c",
+    "battle-handoff/private/battle27-counter-animation/run.json": "55f6844e3f655a493248c3ded006a98e4a2aceda426f783568596db9997fbace",
+    "battle-handoff/private/battle28-counter-animation/initial.ram": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+    "battle-handoff/private/battle28-counter-animation/final.ram": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+    "battle-handoff/private/battle28-counter-animation/events.jsonl": "11efd3ac0f8900d4be9f69261e113501656b1450b7102618d9b4e649ad2c3e5d",
+    "battle-handoff/private/battle28-counter-animation/run.json": "c25adf670c90f5f5fad2da555ed1e425f5156591062d00e54a6af07233ebe281",
+    "battle-handoff/private/battle29-counter-hit/initial.ram": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+    "battle-handoff/private/battle29-counter-hit/final.ram": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+    "battle-handoff/private/battle29-counter-hit/events.jsonl": "3492e53daed82bcaacbf4b3cf1bd10f358804b5299ee281c32ed9de509602801",
+    "battle-handoff/private/battle29-counter-hit/run.json": "185934ff32b2601c3e25d1c6460c99f07b53b2c134474f12f7702d6962af72fa",
+    "battle-handoff/private/battle30-battle-return/initial.ram": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+    "battle-handoff/private/battle30-battle-return/final.ram": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+    "battle-handoff/private/battle30-battle-return/events.jsonl": "b92651f2ae377bc425d01920019da250a1210cadf791f10d640de5c3b076b3a1",
+    "battle-handoff/private/battle30-battle-return/run.json": "f370a9a68d65c3ef62856343b780eb16dd6929df0001372b76c7be784cc0b6c7",
+    "battle-handoff/private/battle31-map-return/initial.ram": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+    "battle-handoff/private/battle31-map-return/final.ram": "2d13bf7eb5ca8db420a9635293e23b85403d9b78a13d32e3742f26420eb6725b",
+    "battle-handoff/private/battle31-map-return/events.jsonl": "238a25cee251634e1b999c9063c5cbde1642dc851aa1300009c6ec77b61a6085",
+    "battle-handoff/private/battle31-map-return/run.json": "92fde6e7d278ad78ff7232ca6fdc4f7a2ea699ab5640c154772ad0a084d005d6"
+  },
+  "input_contract": {
+    "native_square_bit": 15,
+    "native_square_mask": 32768,
+    "game_square_mask": 128,
+    "game_circle_mask": 32,
+    "raw_packet_buffer": "80156440",
+    "pad_raw_edge_repeat": "801557e2",
+    "pad_raw_held": "801557e4",
+    "pad_mapped_edge_repeat": "801557f2",
+    "pad_mapped_held": "801557f4",
+    "prompt_uses_mapped": true
+  },
+  "square_static_route": [
+    "80011d55",
+    "80011da7",
+    "80011d52",
+    "80011d55"
+  ],
+  "square_dynamic_conflict_verdict": "not observed; only local static no-action loop established",
+  "calculation_script": "80011e4f",
+  "commit_script": "80011eee",
+  "presentation_containing_call_site": "80011e61",
+  "presentation_containing_call_target": "8001385e",
+  "render_skip_boundary": "not validated; retain original calculation and original commit owners",
+  "runs": [
+    {
+      "run": "battle23-first-attack-prompt",
+      "initial": {
+        "script_parameter_pointer": "80011ce0",
+        "opcode": 96,
+        "menu_id": 0,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          0,
+          0
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "80011d56",
+        "opcode": 81,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          0,
+          0
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {},
+      "selected_points": []
+    },
+    {
+      "run": "battle24-start-one-battle",
+      "initial": {
+        "script_parameter_pointer": "80011d56",
+        "opcode": 81,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          0,
+          0
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "80018417",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "point_counts": {
+        "descriptor_initial_hp_copy": 2,
+        "descriptor_initial_maxhp_copy": 2,
+        "calculation_store": 2
+      },
+      "selected_points": [
+        {
+          "frame": 32,
+          "seq": 44,
+          "label": "calculation_store"
+        },
+        {
+          "frame": 32,
+          "seq": 87,
+          "label": "calculation_store"
+        }
+      ]
+    },
+    {
+      "run": "battle25-animation",
+      "initial": {
+        "script_parameter_pointer": "80018417",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "80160716",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 55
+      },
+      "selected_points": []
+    },
+    {
+      "run": "battle26-animation",
+      "initial": {
+        "script_parameter_pointer": "80160716",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "801607ca",
+        "opcode": 105,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 150,
+        "absorption_enqueue": 1,
+        "normal_enqueue_entry": 1,
+        "enqueue_result0_decrement": 1,
+        "normal_queue_add": 1,
+        "normal_enqueue_return": 1,
+        "display_queue_consume": 8,
+        "display_hp_store": 8
+      },
+      "selected_points": [
+        {
+          "frame": 284,
+          "seq": 199,
+          "label": "normal_enqueue_entry"
+        }
+      ]
+    },
+    {
+      "run": "battle27-counter-animation",
+      "initial": {
+        "script_parameter_pointer": "801607ca",
+        "opcode": 105,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "80018c02",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 148,
+        "display_queue_consume": 13,
+        "display_hp_store": 13
+      },
+      "selected_points": []
+    },
+    {
+      "run": "battle28-counter-animation",
+      "initial": {
+        "script_parameter_pointer": "80018c02",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "80163778",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 149
+      },
+      "selected_points": []
+    },
+    {
+      "run": "battle29-counter-hit",
+      "initial": {
+        "script_parameter_pointer": "80163778",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "800187db",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 150,
+        "normal_enqueue_entry": 1,
+        "enqueue_result1_decrement": 1,
+        "normal_queue_add": 1,
+        "normal_enqueue_return": 1,
+        "display_queue_consume": 21,
+        "display_hp_store": 21,
+        "absorption_enqueue": 1
+      },
+      "selected_points": [
+        {
+          "frame": 116,
+          "seq": 108,
+          "label": "normal_enqueue_entry"
+        }
+      ]
+    },
+    {
+      "run": "battle30-battle-return",
+      "initial": {
+        "script_parameter_pointer": "800187db",
+        "opcode": 112,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "8001388d",
+        "opcode": 145,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "display_step_entry": 33
+      },
+      "selected_points": []
+    },
+    {
+      "run": "battle31-map-return",
+      "initial": {
+        "script_parameter_pointer": "8001388d",
+        "opcode": 145,
+        "menu_id": 11,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          900,
+          800
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "final": {
+        "script_parameter_pointer": "800171e3",
+        "opcode": 146,
+        "menu_id": 0,
+        "pad_remap_identity": true,
+        "raw_hp": [
+          564,
+          474
+        ],
+        "result_damage": [
+          336,
+          326
+        ],
+        "all_inspected_spans_match_original": true
+      },
+      "controller": [],
+      "point_counts": {
+        "commit_damage_read": 2,
+        "raw_index_read": 2,
+        "raw_hp_store": 2
+      },
+      "selected_points": [
+        {
+          "frame": 185,
+          "seq": 8,
+          "label": "raw_hp_store"
+        },
+        {
+          "frame": 185,
+          "seq": 13,
+          "label": "raw_hp_store"
+        }
+      ]
+    }
+  ]
+}

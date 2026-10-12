@@ -1,0 +1,258 @@
+{
+  "scope": "menu 11, row 0, semantic choice 0, saved first enemy attack prompt; square press/release only",
+  "new_dynamic_runs": 2,
+  "frames_per_run": 120,
+  "modified_game_state_artificially": false,
+  "original_inputs_and_source_snapshot_cards_unchanged": true,
+  "same_initial_state": true,
+  "same_observed_final_state": true,
+  "same_final_capture_pixels": true,
+  "full_ram_difference_bytes": 2,
+  "ram_differences": [
+    {
+      "address": "8015d6e7",
+      "no_input": 36,
+      "square_once": 30
+    },
+    {
+      "address": "8015d707",
+      "no_input": 36,
+      "square_once": 30
+    }
+  ],
+  "difference_interpretation": "raw and mapped input repeat timer for bit 7, within 8005499C pad routine",
+  "verdict": "No existing action conflict observed for this one prompt row and isolated short square press",
+  "runs": {
+    "no-input": {
+      "manifest": {
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 3.773173012999905,
+        "input_sha256": {
+          "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+          "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+          "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+          "snapshot": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+          "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+          "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "inputs_unchanged": true,
+        "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "observer_sha256": "681da5bdf3e7b245338e05fa093902d255bcf93a38456a395ba78671eaafc140",
+        "frames_bound": 120,
+        "snapshot_restore": true,
+        "actions": []
+      },
+      "point_counts": {
+        "prompt_input_entry": 120,
+        "prompt_input_return": 120,
+        "vm_handler_return": 120
+      },
+      "frame30_vm_returns": [
+        {
+          "frame": 30,
+          "script_parameter": "80011d56",
+          "return": "0000",
+          "raw_edge": 0,
+          "raw_held": 0,
+          "mapped_edge": 0,
+          "mapped_held": 0
+        }
+      ],
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "loop_flags": 73,
+        "menu_id": 11,
+        "menu_row": 0,
+        "opcode": 81,
+        "other_flags": 512,
+        "pad_mapped_edge": 0,
+        "pad_mapped_held": 0,
+        "pad_raw_edge": 0,
+        "pad_raw_held": 0,
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_hp0": 900,
+        "raw_hp1": 800,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "script_parameter": 2147556694,
+        "selector": 1,
+        "semantic_choice": 0,
+        "side_flag": 0,
+        "state_pointer": 2149169600,
+        "synthetic_input": 0
+      },
+      "hashes": {
+        "initial.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+        "initial.snapshot": "1f27048e7948208530cc24a28abcebb351382aa95846e82c95a7c6ef675eb368",
+        "initial.pixels": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8",
+        "final.ram": "cb925d22831faa466f00f70af3cc44ddacdfb8d37b01162a44982960bb89f833",
+        "final.pixels": "dda1324d50a148026c0f145ce062552b8e945c118135c177dbadb1bff9bab9fe",
+        "events.jsonl": "9dc6c1739c0d71ea16e3816000ccf59fc2a3160c7199991762d3656fc896e576"
+      }
+    },
+    "square-once": {
+      "manifest": {
+        "returncode": 0,
+        "timed_out": false,
+        "wall_seconds": 3.1077072560001398,
+        "input_sha256": {
+          "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+          "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+          "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+          "snapshot": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+          "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+          "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "inputs_unchanged": true,
+        "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "observer_sha256": "681da5bdf3e7b245338e05fa093902d255bcf93a38456a395ba78671eaafc140",
+        "frames_bound": 120,
+        "snapshot_restore": true,
+        "actions": [
+          {
+            "frame": 30,
+            "button": "SQUARE",
+            "down": true
+          },
+          {
+            "frame": 32,
+            "button": "SQUARE",
+            "down": false
+          }
+        ]
+      },
+      "point_counts": {
+        "prompt_input_entry": 120,
+        "prompt_input_return": 120,
+        "vm_handler_return": 122,
+        "button_filter_entry": 1,
+        "button_filter_return": 1
+      },
+      "frame30_vm_returns": [
+        {
+          "frame": 30,
+          "script_parameter": "80011d56",
+          "return": "5006",
+          "raw_edge": 128,
+          "raw_held": 128,
+          "mapped_edge": 128,
+          "mapped_held": 128
+        },
+        {
+          "frame": 30,
+          "script_parameter": "80011da8",
+          "return": "5007",
+          "raw_edge": 128,
+          "raw_held": 128,
+          "mapped_edge": 128,
+          "mapped_held": 128
+        },
+        {
+          "frame": 30,
+          "script_parameter": "80011d53",
+          "return": "d002",
+          "raw_edge": 128,
+          "raw_held": 128,
+          "mapped_edge": 128,
+          "mapped_held": 128
+        }
+      ],
+      "final_state": {
+        "descriptor_hp": {
+          "801557c0": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "80156278": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015a428": {
+            "hp": 0,
+            "max_hp": 0
+          },
+          "8015d948": {
+            "hp": 0,
+            "max_hp": 0
+          }
+        },
+        "loop_flags": 73,
+        "menu_id": 11,
+        "menu_row": 0,
+        "opcode": 81,
+        "other_flags": 512,
+        "pad_mapped_edge": 0,
+        "pad_mapped_held": 0,
+        "pad_raw_edge": 0,
+        "pad_raw_held": 0,
+        "queue": 0,
+        "queue_done": 0,
+        "queue_n": 0,
+        "raw_hp0": 900,
+        "raw_hp1": 800,
+        "raw_pointer": 2149166120,
+        "result0": {
+          "base": 2148778256,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "result1": {
+          "base": 2148778248,
+          "d2": 0,
+          "d4": 0,
+          "flags": 0,
+          "tail": 0
+        },
+        "script_parameter": 2147556694,
+        "selector": 1,
+        "semantic_choice": 0,
+        "side_flag": 0,
+        "state_pointer": 2149169600,
+        "synthetic_input": 0
+      },
+      "hashes": {
+        "initial.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+        "initial.snapshot": "1f27048e7948208530cc24a28abcebb351382aa95846e82c95a7c6ef675eb368",
+        "initial.pixels": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8",
+        "final.ram": "2f3fd307ed234c3efee248e560b512d3040462a22b1ba1d214ab74742b5b7bd9",
+        "final.pixels": "dda1324d50a148026c0f145ce062552b8e945c118135c177dbadb1bff9bab9fe",
+        "events.jsonl": "6b3c5fa3bb16dc607fd7f587230be66c1dd4e99cb126a7208e43b885b1d8737c"
+      }
+    }
+  }
+}

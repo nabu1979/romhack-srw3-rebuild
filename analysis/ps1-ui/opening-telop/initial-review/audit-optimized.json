@@ -1,0 +1,93 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "producer_files_sha256": {
+    "REPORT.md": "494b2dc0f2499c3f1e3001fe154fb6a1f613c13e8885426429613231fe6fa9ee",
+    "SHA256SUMS.json": "ae29a0d2b2b769aede2812d07dc12253c2e19092d7e0eeb976d0e5965b7ad724",
+    "evidence.json": "b7ec1b7e4f67e5a21d98ecdeff4a7a8305f64d5cf2805dd2e4f1eece7c859153",
+    "inspect_opening.py": "1d4614ee023480e291d609a9af2e92e2726b04cf311eb1a426570f1164c0eb47",
+    "test_inspector.py": "f8d2814b4df5738670188a34327bc419b1700217e1b18aaea0be4ca1ced8541e",
+    "validation.json": "13dba1d186a973e759fd2db979092d9cfd4c1d64166885e4fae2b20778c1fa7a"
+  },
+  "producer_manifest_entries_verified": 5,
+  "producer_in_memory_regeneration_equal": true,
+  "producer_files_unchanged": true,
+  "original_inputs_unchanged": true,
+  "independent_instruction_pointer_gates": 54,
+  "new_game_runs": 0,
+  "installs": 0,
+  "patches": 0,
+  "address_validation": {
+    "gp": "0x8013bcf0",
+    "signal_pointer_slot": "0x8013c064",
+    "group_table": "0x8010c304",
+    "record_table": "0x8010c610",
+    "branch_operand_signed_bits": 16
+  },
+  "decoder": {
+    "packed_bytes": 24848,
+    "prefix_bytes": 8192,
+    "consumed_bytes": 2691,
+    "reference_matches_producer": true,
+    "packed_sha256": "4065f8e59a87ea4ba198ac0719e2cc9aac015c725c231ce202f4aa7fd2ac9b05",
+    "prefix_sha256": "79fa3ee106f2677d750b74158c4402d409afc03e89ba7a4decebe8440bb2c8b5",
+    "full_asset_decoded": false,
+    "payload_saved": false
+  },
+  "parallel_threads": {
+    "count": 16,
+    "all_starts_within_prefix": true,
+    "reviewed_thread_start_offsets": {
+      "11": "0xb73",
+      "12": "0xb8f",
+      "14": "0xd66",
+      "15": "0x110c"
+    },
+    "tick_loop_stride_bytes": 16,
+    "signal_is_single_overwritten_field": true,
+    "thread11_timed_signals": [
+      {
+        "signal": 1,
+        "cumulative_wait_operands": 120
+      },
+      {
+        "signal": 2,
+        "cumulative_wait_operands": 1560
+      },
+      {
+        "signal": 3,
+        "cumulative_wait_operands": 2400
+      },
+      {
+        "signal": 4,
+        "cumulative_wait_operands": 3060
+      },
+      {
+        "signal": 5,
+        "cumulative_wait_operands": 4320
+      }
+    ],
+    "time_units_limit": "Static cumulative wait operands, not guaranteed elapsed frames",
+    "thread15_poll_back_target": "0x110c",
+    "zero_wait_is_indefinite": true
+  },
+  "existing_run03": {
+    "provenance_sha256": "ec81040282191d3ea8f142c77b87cc6321660b364e45229b24d9a3022c4482d9",
+    "snapshot_restore": true,
+    "start_frames": [
+      30,
+      45
+    ],
+    "first_circle_down_frame": 300,
+    "start_only_general_guarantee": false
+  },
+  "limits": [
+    "Static path and unchanged-input reproducibility are not runtime modification acceptance.",
+    "Voice/BGM separate resources do not prove absence of music inside voice audio.",
+    "Only the first sector of each encoded voice span is checked; no audition.",
+    "No fast-forward implementation or accelerated-tick runtime validation.",
+    "Existing frame300 coincides with first CIRCLE action; timing alone is not a START-only general proof.",
+    "The initially reproduced negative-length acceptance was corrected by the producer; the independent negative control now requires rejection.",
+    "Producer source has no general contract for malformed EXE/scenario structures; complete original hashes gate this use.",
+    "A held-input 0x090f equality branch can clear task15 directly; do not generalize signal7 cleanup to every input combination."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "unit_test_methods_normal": 7,
+  "unit_test_methods_optimized": 7,
+  "integration_normal": "passed",
+  "integration_optimized": "passed",
+  "normal_optimized_evidence_identical": true,
+  "input_hashes_rechecked_unchanged": true,
+  "existing_ram_map_equal_cells": 320,
+  "existing_ram_palette_equal_words": 176,
+  "original_border_equal_opaque_pixels": 5888,
+  "original_border_different_opaque_pixels": 0,
+  "f_reference_tiles_compared": 23,
+  "f_reference_tiles_different": 23,
+  "f_used_opaque_palette_entries_different": 15,
+  "new_game_run": false,
+  "f_runtime_test": false,
+  "rom_patch": false,
+  "new_install": false,
+  "public_original_binary_or_image": false
+}

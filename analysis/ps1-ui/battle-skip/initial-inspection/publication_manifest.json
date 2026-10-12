@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scope": "Explicit allowlist only; never recursively publish this directory",
+  "excludes": [
+    "private/**"
+  ],
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "size": 11146,
+      "sha256": "269a6e0acf02213a180e0901654dfb995be6dc39d980cc447e73a4ca5db5ad50"
+    },
+    {
+      "path": "inspect_initial.py",
+      "size": 9773,
+      "sha256": "53bece3705ee935b1bce02a413a736ff02c797247a009bf1fb8eacf282c90f28"
+    },
+    {
+      "path": "test_inspect_initial.py",
+      "size": 1518,
+      "sha256": "dbfdfaa1e6bf8440dd1073adfc918e70e96bb325d3f2ea18c3711eeca9a7d3d1"
+    },
+    {
+      "path": "test_probe_validator.py",
+      "size": 2524,
+      "sha256": "9870243094e44e91ca331f6745ec8e82ea80724577f95dd8cad0f6f393fefecf"
+    },
+    {
+      "path": "test_complete_probe_contract.py",
+      "size": 6510,
+      "sha256": "e36ed4370df68740aaf82880720cb42809aa923cce29f19d3ea6b4553a4f321b"
+    },
+    {
+      "path": "evidence.json",
+      "size": 16810,
+      "sha256": "b70ea23ac1420dabb906a15443de7fa226125929b454ad3c15609ef8d2fbb7bb"
+    },
+    {
+      "path": "run_battle.py",
+      "size": 7153,
+      "sha256": "d9c17c0037c7c9fbfe1e90cb5f12c22e994e01f62a829a8258e87e2f920d5924"
+    },
+    {
+      "path": "observe_battle.lua",
+      "size": 8821,
+      "sha256": "681da5bdf3e7b245338e05fa093902d255bcf93a38456a395ba78671eaafc140"
+    },
+    {
+      "path": "summarize_probe.py",
+      "size": 16037,
+      "sha256": "22a1a26c495e4a4ea777da1a9a9ad9b12a72d2da41149d4989016c9f617f523e"
+    },
+    {
+      "path": "input-probe.json",
+      "size": 8066,
+      "sha256": "c500f694c288a2e853b20e4fea7294e5a1e97adaea0bb1fa2ff7ea62821d30c8"
+    },
+    {
+      "path": "sources.json",
+      "size": 1998,
+      "sha256": "ef57cc429bc6b3479e90ef1286b6442fa068f6e078c03fd82ca762eb585bdb87"
+    },
+    {
+      "path": "validation.json",
+      "size": 806,
+      "sha256": "d3c5b5c09020d6956d648038dc1523662efceb126f3d557c1e27e53a640562a6"
+    }
+  ]
+}

@@ -312,8 +312,22 @@
       "map_with_title",
       "same_map_simulation_control"
     ],
-    "f_internal_flow_verified": false,
     "preserve_briefing_branch_and_map_deployment": true,
-    "implementation_started": false
+    "implementation_started": false,
+    "initial_requirement_capture_f_internal_flow_verified": false,
+    "representative_episode1_f_flow_verified": true,
+    "latest_ui_evidence": "../ps1-ui/INDEX.md",
+    "all_episode_flow_verified": false
+  },
+  "ui_requirements_record": {
+    "requirements": [
+      "UI-001",
+      "UI-002",
+      "UI-003",
+      "UI-004"
+    ],
+    "bounded_comparison": "../ps1-ui/INDEX.md",
+    "implementation_completed": false,
+    "ui_observations_not_added_to_cpu_fixture_case_counts": true
   }
 }

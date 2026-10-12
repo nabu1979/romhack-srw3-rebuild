@@ -1,0 +1,187 @@
+{
+  "status": "passed",
+  "scope": "Independent read-only audit; no new emulator run, installation, patch or repository write",
+  "input_sha256": {
+    "third_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "f_exe": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+    "map_ram": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318",
+    "map_pixels": "559269dd98087461db07608d4b3dbbfced0a650a49a1d03366012c0d38a6ef7f",
+    "raw_disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "f_scenario": "eedef2c4db11c52c638f22f4e8292117175ec701b8feffb7a2f28acc24ae23aa"
+  },
+  "inputs_unchanged": true,
+  "title": {
+    "snapshots": {
+      "run03": {
+        "sha256": "05e307abc3f75be17e2278b9c9c7280aaf2365f458ad91eaf782e50ad165dc22",
+        "ram_slice_matches": 9,
+        "vm_pc": "0x80016507",
+        "opcode": "0xd0",
+        "return_stack": [
+          "0x80010be9",
+          "0x80016ffb",
+          "0x80192364",
+          "0x800163a3"
+        ]
+      },
+      "run04": {
+        "sha256": "cdbd88321e89468fc80eb8a7a16b487a1bb750e725840cc0ab3b9e8ac040db17",
+        "ram_slice_matches": 9,
+        "vm_pc": "0x801c1825",
+        "opcode": "0x69",
+        "return_stack": [
+          "0x80010c8c",
+          "0x801c02ce",
+          "0x801c0756"
+        ]
+      },
+      "run05": {
+        "sha256": "1a6c5545b11f2871de7f29e0c5e283117094db8577468a6c2614ac2dcd8335fe",
+        "ram_slice_matches": 9,
+        "vm_pc": "0x80016507",
+        "opcode": "0xd0",
+        "return_stack": [
+          "0x80010ccd",
+          "0x80017115",
+          "0x8019251e",
+          "0x800163dd",
+          "0x800163a3"
+        ]
+      },
+      "run07": {
+        "sha256": "823e3727f9ffcdacc240091203536d8a90524c100c3f59afd86254b419063c2f",
+        "ram_slice_matches": 9,
+        "vm_pc": "0x800119f6",
+        "opcode": "0x84",
+        "return_stack": [
+          "0x800111f4",
+          "0x80011a99"
+        ]
+      },
+      "run08": {
+        "sha256": "5e65f1b83f65e4e154a85b5b880f591d1b82e030e8b8df6a559a1a05bc0e248b",
+        "ram_slice_matches": 9,
+        "vm_pc": "0x8001161f",
+        "opcode": "0x51",
+        "return_stack": [
+          "0x80010db6"
+        ]
+      }
+    },
+    "snapshot_slice_matches": 45,
+    "signed_transfers": [
+      {
+        "pc": "0x80010c87",
+        "signed_width": 4,
+        "target": "0x80010b6c"
+      },
+      {
+        "pc": "0x80010b6e",
+        "signed_width": 2,
+        "target": "0x80010b76"
+      },
+      {
+        "pc": "0x80010b79",
+        "signed_width": 4,
+        "target": "0x801c0000"
+      }
+    ],
+    "runtime": {
+      "event_count": 69,
+      "voice_request_frame": 140,
+      "shared_idle_frame": 223,
+      "display_wait_exit_frame": 274,
+      "overlay_return_opcode_frame": 290,
+      "original_vm_resume_frame": 301,
+      "complete_frame": 900,
+      "placement": {
+        "placement_builder": {
+          "count": 16,
+          "frames": [
+            605,
+            607
+          ]
+        },
+        "existing_placement": {
+          "count": 9,
+          "frames": [
+            887,
+            888
+          ]
+        }
+      }
+    },
+    "events_sha256": "6ef6966c1343c244113413a421fea9d35a55ca14f4d7bc55020ee34cd3ac27dd",
+    "static_word_gates": 27,
+    "observer_identity_match": true,
+    "prior_replay_pixel_matches": [
+      300,
+      600,
+      900
+    ]
+  },
+  "frames": {
+    "corresponding_template_pairs_equal": 2,
+    "source_hashes": {
+      "srw3": {
+        "atlas": "e674abac46766183392abf14bcd642f17f82cfa00c154e6148f881ced71c64ad",
+        "map": "54653b25dd1bd9eaab743d442f1403692984d6867dc65b4c887e5aea578a7f66"
+      },
+      "f": {
+        "atlas": "faa360de135d1197e55cc6c68df362268bc9944946d1771a12f50733cac93d2e",
+        "map": "33557d43cde52f1bc3cdc5dcbf7aef69e2e8aa8ef1ba096c520ab33a9386d0a3"
+      }
+    },
+    "map_cells_changed": 290,
+    "ram_map_cells_equal": 320,
+    "ram_palette_words_equal": 176,
+    "original_border_pixels_equal": 5888,
+    "f_referenced_tiles": 23,
+    "same_index_tile_differences": 23,
+    "used_opaque_palette_differences": 15,
+    "map_only_pixel_differences": 20480,
+    "map_only_border_pixel_differences": 5888,
+    "f_transparent_pixels_in_comparison": 6,
+    "comparison_representation": "RGB555 low 15 bits; transparent pixels use a distinct None sentinel",
+    "static_word_gates": 34,
+    "vram_upload_rectangle_static": [
+      960,
+      256,
+      64,
+      112
+    ],
+    "dynamic_vram_capture_checked": false
+  },
+  "reviewed_public_files": {
+    "title": {
+      "REPORT.md": "00d6512f3452c6857f816591a6aa13a07ff532cbd1e644e4c3b95acdaae42783",
+      "SHA256SUMS.json": "b431c9e74c118c4e3c9fa5257a4b6690d91708df58a27caeafd3fed8d3bed7a6",
+      "evidence.json": "792b009e7bcadca2f35017c6034b6da9ed235a114d922cfb9688a925c17f4815",
+      "inspect_episode_title.py": "37c09e3ad731b6c28b2f3d50f02c2ffd2d1af0bacab54cf2e2cd5cd92f3ae11b",
+      "observe_phase.lua": "5e5846d4002783b5652c46b8cca36d4e17c0600b7dcd6f71984fb7eb2311d2a8",
+      "run_phase.py": "58632fcbd4f4951620dbc9140ead29f2e3c89e3fdd9595c8b0995913a416255b",
+      "test_episode_title.py": "303806086c1a98f140ab5dbd4b4c8466599ffaccf3936786b63388c9924023d9",
+      "validation.json": "44f1d2b035fe340384c2049eeee672192acfe7571ca809a560284675acbfec16"
+    },
+    "frames": {
+      "REPORT_ja.md": "2de5cc52dfa80fea35d54f3b3dabaf980327649d8c7699d6403db73f54c57451",
+      "SHA256SUMS": "be8e68f039f49329bc2557a3ac98ab5a2fd0093d9672966a696b0079eaa34620",
+      "SOURCES.json": "b1416940d9b721af0d9a851ddd45f2b60ad4d66f134457f64751c22fcc6a082d",
+      "frame-evidence.json": "d855ab9920479f96f0b4ba7c22fc53b52c44f1fe409c489135b690c0bc912279",
+      "inspect_frames.py": "f1fb0de8fc9cfa9b5c889ccc6872208694d6368722d398288f6a81b56ab369a3",
+      "publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
+      "test_frames.py": "e36a0f13093fbafb26c6fe07b7d2d22b4adae89faf9e87c6b0618a2763b06d42",
+      "validation.json": "fcbdabd06b9af0334b24e494b9445fc3a4c41b9a5a692f606951a3603f61a704"
+    }
+  },
+  "limits": [
+    "Visual sequence was manually checked against private existing contact sheets; images are not output",
+    "Sound request and shared idle do not verify waveform or spoken contents",
+    "Exact input-release write/frame and F internal event ordering remain unverified",
+    "Map-only comparison is a static RGB555/transparent-sentinel rendering, not an F runtime screenshot",
+    "Upper-template execution and shared atlas users/lifetime outside the captured frame remain unverified",
+    "Runtime before/after immutability uses the recorded safety result; current originals independently match its hashes"
+  ]
+}

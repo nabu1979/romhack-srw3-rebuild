@@ -1,0 +1,33 @@
+{
+  "repository": "grumpycoders/pcsx-redux",
+  "commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+  "path": "src/core/pad.cc",
+  "git_blob_sha": "948f11f170811a3ab79fdc2c7c349d19aa25e7dc",
+  "retrieved_independently_via": "GitHub read-only fetch_file",
+  "sections": [
+    {
+      "lines": [
+        1012,
+        1032
+      ],
+      "fact": "Digital packet low native byte is packet byte 2; high native byte is packet byte 3."
+    },
+    {
+      "lines": [
+        1458,
+        1480
+      ],
+      "fact": "Lua BUTTON constants: CIRCLE=13, SQUARE=15; these are bit numbers."
+    },
+    {
+      "lines": [
+        1515,
+        1558
+      ],
+      "fact": "setOverride clears active-low bit 1 << button; clearOverride sets it."
+    }
+  ],
+  "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/pad.cc",
+  "source_text_redistributed": false,
+  "runtime_enum_emission_claimed": false
+}

@@ -1,0 +1,1924 @@
+{
+  "schema": 1,
+  "scope": "One natural first-episode route, SLPS-01727; read-only observation",
+  "input_hashes": {
+    "exe": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+    "scedata": "eedef2c4db11c52c638f22f4e8292117175ec701b8feffb7a2f28acc24ae23aa",
+    "disc": "4cba0996b97c40d0602019dfb1730697b0461388946d2270603c4efd2e385b25",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "runtime": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec"
+  },
+  "scenario": {
+    "selector": 1,
+    "block_start": "0x2544",
+    "block_end": "0x5e67",
+    "entry4": "0x322e",
+    "map_field": 27,
+    "map_archive_index": 26,
+    "map_loader": "0x80085330",
+    "placement_command": "0x3243",
+    "roster_records_before_title": 9
+  },
+  "map_display": {
+    "flags_address": "0x8014a610",
+    "flags_during_title": "0x81b",
+    "bit0_setter": "80/0A -> 80086958",
+    "static_draw_gate": "80073574 tests bit0, then calls 80073868",
+    "limit": "Draw gate is static; this observer did not install a breakpoint inside the GPU map renderer",
+    "preserved_regions": [
+      {
+        "rectangle": [
+          0,
+          0,
+          50,
+          232
+        ],
+        "pixels": 11600,
+        "rgb555_sha256": "ab13b7784b7b15008ad2df73a3653e816b1d21bca08db486e5bcda38fe20c4a9"
+      },
+      {
+        "rectangle": [
+          0,
+          160,
+          280,
+          72
+        ],
+        "pixels": 20160,
+        "rgb555_sha256": "35762666e2d1a5ea750744b7dced4c63faa64c4e8ea0ba6df85962e7033cda02"
+      }
+    ]
+  },
+  "title": {
+    "transfers": [
+      {
+        "opcode_address": "0x80010a0f",
+        "target": "0x800108fc",
+        "opcode": 6
+      },
+      {
+        "opcode_address": "0x800108fe",
+        "target": "0x80010906",
+        "opcode": 3
+      },
+      {
+        "opcode_address": "0x80010909",
+        "target": "0x801c0000",
+        "opcode": 4
+      }
+    ],
+    "checkpoint_argument_pointer": "0x801c178b",
+    "return_stack": [
+      "0x80010a14",
+      "0x801c02aa",
+      "0x801c0714"
+    ],
+    "control_span_sha256": "09c8a5c88a316c41c12388578931eb23bbbf30677559dd50de2501c706b03a79",
+    "commands": [
+      {
+        "opcode_address": "0x801c1774",
+        "opcode": 123,
+        "argument": 2
+      },
+      {
+        "opcode_address": "0x801c1776",
+        "opcode": 124,
+        "argument": 0
+      },
+      {
+        "opcode_address": "0x801c177e",
+        "opcode": 118,
+        "argument": 0
+      },
+      {
+        "opcode_address": "0x801c178a",
+        "opcode": 105,
+        "argument": 0
+      },
+      {
+        "opcode_address": "0x801c178c",
+        "opcode": 10,
+        "argument": 20
+      },
+      {
+        "opcode_address": "0x801c178f",
+        "opcode": 8,
+        "argument": null
+      }
+    ],
+    "display_job": "76/00 -> 800E4174 -> 8005E258 allocates job; data pointer 801C1790",
+    "wait": "69/00 tests and clears indexed signal0; then 0A/0014 delays before return",
+    "voice_limit": "No 81/1F in this observed title interval; no waveform or comprehensive audio-path analysis"
+  },
+  "title_milestones": [
+    {
+      "seq": 6,
+      "frame": 44,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2149129704,
+      "vm_opcode": 202,
+      "selector": 1,
+      "map": 27,
+      "label": "roster_placement",
+      "map_flags": 2048,
+      "event_continuation": 2149129679
+    },
+    {
+      "seq": 140,
+      "frame": 103,
+      "kind": "scenario_yield",
+      "vm_argument_pc": 2149129752,
+      "vm_opcode": 233,
+      "selector": 1,
+      "map": 27,
+      "label": "first_event_yield",
+      "map_flags": 2052,
+      "event_continuation": 2149129679
+    },
+    {
+      "seq": 191,
+      "frame": 266,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2147551760,
+      "vm_opcode": 6,
+      "selector": 1,
+      "map": 27,
+      "label": "title_call",
+      "map_flags": 2075,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 221,
+      "frame": 322,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2149324671,
+      "vm_opcode": 118,
+      "selector": 1,
+      "map": 27,
+      "label": "title_display_job",
+      "map_flags": 2075,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 222,
+      "frame": 322,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2149324683,
+      "vm_opcode": 105,
+      "selector": 1,
+      "map": 27,
+      "label": "title_signal_wait",
+      "map_flags": 2075,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 223,
+      "frame": 601,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2149324685,
+      "vm_opcode": 10,
+      "selector": 1,
+      "map": 27,
+      "label": "post_signal_delay",
+      "map_flags": 2075,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 224,
+      "frame": 621,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2149324688,
+      "vm_opcode": 8,
+      "selector": 1,
+      "map": 27,
+      "label": "title_local_return",
+      "map_flags": 2075,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 239,
+      "frame": 631,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2147551765,
+      "vm_opcode": 128,
+      "selector": 1,
+      "map": 27,
+      "label": "root_return",
+      "map_flags": 2079,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 242,
+      "frame": 791,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2147551772,
+      "vm_opcode": 6,
+      "selector": 1,
+      "map": 27,
+      "label": "opening_event_continue",
+      "map_flags": 2079,
+      "event_continuation": 2149130921
+    }
+  ],
+  "opening_and_control_milestones": [
+    {
+      "seq": 1261,
+      "frame": 942,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2147551777,
+      "vm_opcode": 208,
+      "selector": 1,
+      "map": 27,
+      "label": "opening_event_return",
+      "map_flags": 2079,
+      "event_continuation": 2149130921
+    },
+    {
+      "seq": 1315,
+      "frame": 953,
+      "kind": "vm_dispatch",
+      "vm_argument_pc": 2147551830,
+      "vm_opcode": 132,
+      "selector": 1,
+      "map": 27,
+      "label": "map_command_loop_setup",
+      "map_flags": 2079,
+      "event_continuation": 2149130921
+    }
+  ],
+  "visual_checks": [
+    {
+      "run": "run07",
+      "capture": "frame-1050",
+      "description": "Briefing before map loading",
+      "sha256": "c4245ceb863ef3ca7d5ec05a21783f22239c0e9fa9248d0665142b2b6cbc7b37"
+    },
+    {
+      "run": "run08",
+      "capture": "frame-0150",
+      "description": "Map with placed units, before title",
+      "sha256": "d4c1551d25cb2e63d4d0745425b2eedba583d2dce2fea10daa88a8a229f6e76b"
+    },
+    {
+      "run": "run08",
+      "capture": "frame-0450",
+      "description": "Title over the same map and units",
+      "sha256": "d258f3f47cafd054253ac716996bac7e9ce2349b7f661866478492e70be24deb"
+    },
+    {
+      "run": "run08",
+      "capture": "frame-0600",
+      "description": "Same map, title no longer visible",
+      "sha256": "3e28809104cf6c625f313042543f87f7687a85594b8d54dbd999de512a848345"
+    },
+    {
+      "run": "run08",
+      "capture": "final",
+      "description": "Opening dialogue on map",
+      "sha256": "981056f1750d18ecb70571e96fad8aa811137533251ad79d65c7b722e4e4da89"
+    },
+    {
+      "run": "run09",
+      "capture": "final",
+      "description": "Movement range visible after ordinary controller input",
+      "sha256": "90640f2f6957c9f9f138254a79bb88f009cdf3671d396e12f83c27c25cec6411"
+    },
+    {
+      "run": "run11",
+      "capture": "final",
+      "description": "Map command-loop checkpoint, before unit action",
+      "sha256": "8cd4bc1885052b55efd6ff0f57b526505318bfd0410dcef05a07cac6fd858370"
+    }
+  ],
+  "runs": {
+    "run01": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "2ae9fc60fa03fa4f28ffb7c9e17fc64585451af6923c3858e155bd8c28440541",
+      "snapshot_sha256": "b7a5c1e544581573e986499859fd98fd85b9acb88cb22272b426ae0114d7934e",
+      "final_pixel_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8",
+      "frames_bound": 1200,
+      "actual_frames": 1200,
+      "wall_seconds": 21.327492794000136,
+      "parent": null,
+      "controller_actions": [],
+      "inputs_unchanged": true
+    },
+    "run02": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "3b7bf87ac863994a701120f1537a4d29b3f6ef1b2bf02c76a1feb387de554f8c",
+      "snapshot_sha256": "2aadfb8af52698cd7aa8d767fd98825a7e381fe7d451dfe6c517a9d4f9ef0872",
+      "final_pixel_sha256": "493fc3a263f160740d1d596f42b3b4e68333838743742b40de6b4eb6cb5cdd57",
+      "frames_bound": 1500,
+      "actual_frames": 1500,
+      "wall_seconds": 27.472666456000297,
+      "parent": "run01",
+      "controller_actions": [
+        {
+          "frame": 900,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 903,
+          "button": "START",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run03": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "6adc7f99082b1e76729f4f2111181b2d7823b09f069f075f70169c9e80d89bd3",
+      "snapshot_sha256": "7968c26bf0bef159073be54cc22427fdd4c04afd97a4b5836b14020842594851",
+      "final_pixel_sha256": "3510438c9194644f6894dfa4f0b5c4471365c39d7e4fbf8ca9da9b7e012f99ef",
+      "frames_bound": 300,
+      "actual_frames": 300,
+      "wall_seconds": 6.337710529001924,
+      "parent": "run02",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "START",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run04": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "31cd894606d6815120ed2d441f4899081fd7cae4579f506111edd0b1daab52ea",
+      "snapshot_sha256": "3a9252ad792c59bb212197fe1f2a3194b85784bb2d7e3b274ef594fbb0ea660d",
+      "final_pixel_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8",
+      "frames_bound": 600,
+      "actual_frames": 600,
+      "wall_seconds": 11.563151064998237,
+      "parent": "run03",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run05": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "e0cd6e0d8ade361300e5e7169ad210730c44479b28b4ca5439045f3486b9e360",
+      "snapshot_sha256": "8a3cd14320f7061ae0a9cfa7c415a1e78ed10ae804fae59923414c1bbf1e1840",
+      "final_pixel_sha256": "ea094197d3e6f167538d6aa60692ed18a8b8efa22ddbf3f29d956c998dce22ac",
+      "frames_bound": 1500,
+      "actual_frames": 1500,
+      "wall_seconds": 27.711175324002397,
+      "parent": "run04",
+      "controller_actions": [],
+      "inputs_unchanged": true
+    },
+    "run06": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "1475556dcf63023906455f7e71fdec810824bde66e5395ca2f0c703cad3f7de6",
+      "snapshot_sha256": "3e3456f38a7b1774d56396d2ecd6c05caab37afa32d3f8d3c018d49942338b20",
+      "final_pixel_sha256": "b08892c9b9634ad436e74ea362d7ddf799884ddbd32c68141654c704a383df0f",
+      "frames_bound": 1500,
+      "actual_frames": 1500,
+      "wall_seconds": 27.745592377999856,
+      "parent": "run05",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 73,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 133,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 193,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 250,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 253,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 310,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 313,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 370,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 373,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 430,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 433,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 490,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 493,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 550,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 553,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 610,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 613,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 670,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 673,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 730,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 733,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 790,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 793,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 850,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 853,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 913,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 970,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 973,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1030,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1033,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1090,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1093,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1153,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1210,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1213,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1270,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1273,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1330,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1333,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1390,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1393,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1450,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1453,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run07": {
+      "observer": "observe_phase_v1.lua",
+      "observer_sha256": "b1d73a2daa9b4bbe066b707410a405a777f5686c55a3a26c2607b25dd4aeec95",
+      "event_sha256": "fe6775c3337ecd4ea7512cd39f75d49b2a27eda9bfa2ba545473431de3d9b230",
+      "snapshot_sha256": "961fe66fd9f2b72e8f354f1cac88aacdbf8d173ea64eced8c29239a2df694b47",
+      "final_pixel_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8",
+      "frames_bound": 1500,
+      "actual_frames": 1500,
+      "wall_seconds": 27.97770068200043,
+      "parent": "run06",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 55,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 58,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 100,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 103,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 145,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 148,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 193,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 235,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 238,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 280,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 283,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 325,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 328,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 370,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 373,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 415,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 418,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 460,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 463,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 505,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 508,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 550,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 553,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 595,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 598,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 640,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 643,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 685,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 688,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 730,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 733,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 775,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 778,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 820,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 823,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 865,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 868,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 913,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 955,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 958,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1000,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1003,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1045,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1048,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1090,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1093,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1135,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1138,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1180,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1183,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1225,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1228,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1270,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1273,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1315,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1318,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1360,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1363,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1405,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1408,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1450,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1453,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1495,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1498,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run08": {
+      "observer": "observe_phase_v2.lua",
+      "observer_sha256": "2e677732f00b8b3b1416f76954bc16df005f3568ae04cc572dba942780dd3c4f",
+      "event_sha256": "26b1ceff1a283cae321279b52f4534b26dcbe18b45b0da0e964f73140e810df6",
+      "snapshot_sha256": "71f6de7527f41689fe5f077ec2791a83ab7829ac1ce9e34cd44bd32ad2adf3fb",
+      "final_pixel_sha256": "981056f1750d18ecb70571e96fad8aa811137533251ad79d65c7b722e4e4da89",
+      "frames_bound": 1200,
+      "actual_frames": 1200,
+      "wall_seconds": 22.651761732999148,
+      "parent": "run07",
+      "controller_actions": [],
+      "inputs_unchanged": true
+    },
+    "run09": {
+      "observer": "observe_phase_v3.lua",
+      "observer_sha256": "ff96ad277498467b7f879f4720fc8d565e87ea9f50f5dd7ec65c4e3a40f40de6",
+      "event_sha256": "2d19528dc9e8a6bc17a275f793e432ae9749fad23b3c8beac909d905db36f64d",
+      "snapshot_sha256": "e08e2e5810304ec5491d5159614f526db43774b048cc171e82e6646c18b925d9",
+      "final_pixel_sha256": "90640f2f6957c9f9f138254a79bb88f009cdf3671d396e12f83c27c25cec6411",
+      "frames_bound": 1500,
+      "actual_frames": 1500,
+      "wall_seconds": 28.015411593001772,
+      "parent": "run08",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 43,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 73,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 100,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 103,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 133,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 160,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 163,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 193,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 220,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 223,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 250,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 253,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 280,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 283,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 310,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 313,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 340,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 343,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 370,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 373,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 400,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 403,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 430,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 433,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 460,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 463,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 490,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 493,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 520,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 523,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 550,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 553,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 580,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 583,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 610,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 613,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 640,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 643,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 670,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 673,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 700,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 703,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 730,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 733,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 760,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 763,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 790,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 793,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 820,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 823,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 850,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 853,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 880,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 883,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 913,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 940,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 943,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 970,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 973,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1000,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1003,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1030,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1033,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1060,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1063,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1090,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1093,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1120,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1123,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1153,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1180,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1183,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1210,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1213,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1240,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1243,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1270,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1273,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1300,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1303,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1330,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1333,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1360,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1363,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1390,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1393,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1420,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1423,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1450,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1453,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1480,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1483,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    },
+    "run10": {
+      "observer": "observe_phase_v4.lua",
+      "observer_sha256": "9a20ec620e7dead7a2b60c42fbee39575f690d20411bb3b7521a7cc95f30d70c",
+      "event_sha256": "e5cb2c1847c17fd88f35ddd374c304f06d80df29c8646ea1b6327bc42a2c4894",
+      "snapshot_sha256": "22c2d9d94ef34a5c92ddc3e4d146db43f5dad45a731bc93866186bd3b07b724d",
+      "final_pixel_sha256": "d258f3f47cafd054253ac716996bac7e9ce2349b7f661866478492e70be24deb",
+      "frames_bound": 450,
+      "actual_frames": 450,
+      "wall_seconds": 8.963302028001635,
+      "parent": "run07",
+      "controller_actions": [],
+      "inputs_unchanged": true
+    },
+    "run11": {
+      "observer": "observe_phase.lua",
+      "observer_sha256": "f6b4280fe1268f84013cddc1a5f65e64ff7325eb557df4899b96221de07c11e2",
+      "event_sha256": "587262ffdd7d34294ef2f622f506fa7ecb35587e562b8d6e1e898b403098d960",
+      "snapshot_sha256": "74fd0b08e47ea00e5b12fc223517cdb07d87dca8583c08f04cc65bd4b84c2e1d",
+      "final_pixel_sha256": "8cd4bc1885052b55efd6ff0f57b526505318bfd0410dcef05a07cac6fd858370",
+      "frames_bound": 1050,
+      "actual_frames": 954,
+      "wall_seconds": 18.37509649599815,
+      "parent": "run08",
+      "controller_actions": [
+        {
+          "frame": 10,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 13,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 43,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 73,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 100,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 103,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 133,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 160,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 163,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 193,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 220,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 223,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 250,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 253,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 280,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 283,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 310,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 313,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 340,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 343,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 370,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 373,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 400,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 403,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 430,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 433,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 460,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 463,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 490,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 493,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 520,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 523,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 550,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 553,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 580,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 583,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 610,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 613,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 640,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 643,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 670,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 673,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 700,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 703,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 730,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 733,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 760,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 763,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 790,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 793,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 820,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 823,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 850,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 853,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 880,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 883,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 913,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 940,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 943,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "inputs_unchanged": true
+    }
+  },
+  "observation_totals": {
+    "natural_lineage_frames": 10800,
+    "checkpoint_replay_frames": 1404,
+    "all_frames": 12204,
+    "natural_runtime_seconds": 200.8026625540042,
+    "replay_runtime_seconds": 27.338398523999786,
+    "all_runtime_seconds": 228.141061078004,
+    "coverage": "One first-episode path, not eleven independent cases"
+  },
+  "replay_matches": {
+    "title_pixels": true,
+    "map_loop_vm_prefix": true
+  },
+  "instruction_gates": {
+    "0x80127dc0": "0x800845f8",
+    "0x8012bba4": "0x80085330",
+    "0x801451d8": "0x8019ba54",
+    "0x801451dc": "0x801910e8",
+    "0x80085384": "0x90460010",
+    "0x80085398": "0x24c6ffff",
+    "0x800c93dc": "0xa0620010",
+    "0x800869a0": "0x34420001",
+    "0x80073574": "0x30620001",
+    "0x80073580": "0xc01ce1a",
+    "0x80127d98": "0x800e4130",
+    "0x8012cc30": "0x800e4174",
+    "0x800e420c": "0xc017896",
+    "0x800e404c": "0xc016d3d",
+    "0x800e406c": "0xc016d23",
+    "0x800c8c84": "0xac6276f8",
+    "0x8012bc60": "0x80087e78"
+  },
+  "limits": [
+    "No game modification, original save access, new installation, battle or save command",
+    "No all-scenario, branch, skip, load/resume compatibility claim",
+    "Controller acceptance is established by command-loop entry and movement-range response; no unique input-enable write is claimed",
+    "v3 early-stop address was incorrect and did not fire; run09 ended at its frame bound. Its movement-range state is retained transparently",
+    "v4 historical event label said input_poll, but no such event fired in its title-only run. Final source calls it map_command_loop",
+    "Public evidence excludes ROM, script payload, dialogue, pictures, sound, RAM and snapshots"
+  ]
+}

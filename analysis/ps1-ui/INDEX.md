@@ -1,0 +1,45 @@
+# PS1 UI・演出の限定比較
+
+本人指定の4項目を、第3次単品版 SLPS-02530 とF SLPS-01727の原素材・代表観測から調べる。SFC戦闘数値の移植とは別のUI要件である。
+
+要件の正本は [UI要件記録](../../requirements/UI_NOTES.md)。ここにある解析コード・数値・hashは調査の成果で、完成版ゲームへ適用済みのpatchではない。
+
+## 現在の入口
+
+- 冒頭テロップ: 6ナレーション呼出し、別BGM経路、既存の早期終了とsignal寿命を同定。早送りと音源内の混在確認は未完了。
+- 各話タイトル: 第3次第1話のmap背景→独立title→音声要求/共用idle待ち→map復帰→配置を900frame自然再開で観測。F第1話も自然観測し、配置済みmap上のtitleから開始会話・操作loopへ進む順を確認した。
+- 顔/会話フレーム: 共通40×8枠とFとの差を同定。F枠mapに加え必要tile/CLUTの選択移植が必要。共有資源の安全な割当は未確定。
+- 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。演出省略本体と特殊境界は未実装。
+
+## 読み方と再現上の制約
+
+固定版の原入力と私有snapshot/captureは含めない。各報告のhash・CLI・再現配置条件を満たす入力を別途用意する。公開結果の整合性検査、host負対照、原ゲーム命令の観測、ゲーム改変後の受入れ検証を区別する。
+
+「通常/-O各N tests」は同じhost test methodを二方式で走らせたもの。自然観測のrun/frame数は武器fixture等のCPU case数に加算しない。
+
+今回の代表例が成立しても、全話・全入力・全画面・特殊戦闘や改変後save/loadの互換性を保証しない。原本・本人saveは保全し、実装前に対象state・描画・音声・入力の所有者と終了順を決める。
+
+## 個別の根拠
+
+- [冒頭テロップ](opening-telop/initial-inspection/REPORT.md) / [独立監査](opening-telop/initial-review/AUDIT.md)
+- [第3次の各話タイトル](episode-title/initial-inspection/REPORT.md) / [F第1話](episode-title/f-reference/REPORT_ja.md)
+- [F準拠の会話フレーム](frames/initial-inspection/REPORT_ja.md) / [title・frame独立監査](review-title-frames/REPORT_ja.md)
+- [□決定候補と演出省略の境界](battle-skip/initial-inspection/REPORT_ja.md)
+
+## 保存内容の検査と再現配置
+
+`python -B verify_saved.py` で本文・hash・代表結果を検査できる。`python -B -m unittest -v test_saved` と `python -O -B -m unittest -v test_saved` は各9 test。元入力付きの8 suiteは各108 test、合計は通常/−O各117 method。F独立監査67負対照は別集計。10種類の実入力reportを各modeで再生成し、保存本文と20件すべて一致した。[集計](VALIDATION.json)を参照する。
+
+個別報告のCLIが例示する移設先名と、この保存先名は異なる場合がある。F producerの実際の保存先は `episode-title/f-reference`、独立監査は `episode-title/f-review`。明示pathを取るCLIにはこれらの保存先と、hashが一致する私有入力/captureを渡す。
+
+冒頭テロップと□検査の一部は既存作業treeへの相対参照を持つ。このまま任意directoryから起動できる保証ではない。再検証では公開sourceを次の配置へ複製し、既存入力を読取参照した。原入力やRAM/captureは本repoには含めない。
+
+- `opening-telop/initial-inspection` / `opening-telop/initial-review`: 同名の保存directory
+- `episode-title/initial-inspection/public`: 保存 `episode-title/initial-inspection`
+- `ui-frames/initial-inspection/public`: 保存 `frames/initial-inspection`
+- `ui-review/title-frames`: 保存 `review-title-frames`
+- `episode-title/f-reference/public`: 保存 `episode-title/f-reference`
+- `episode-title/f-review` / `battle-skip/initial-inspection` / `battle-skip/initial-review`: 同名の保存directory
+- 入力側は `private/inputs`、`private/tools`、`private/f-ui-reference`、既存 `battle-handoff/private`、各報告で指定する `private-title-resume`/F・□ capture treeを必要とする。実行時のhash照合と各CLIの説明に従う。
+
+[F独立監査](episode-title/f-review/REVIEW_ja.md)、[□独立監査](battle-skip/initial-review/REPORT_ja.md)、[比較結論](REPORT.md)も参照。入力がない場合は保存本文検査までで、実入力再現やゲーム動作を実行したことにはならない。

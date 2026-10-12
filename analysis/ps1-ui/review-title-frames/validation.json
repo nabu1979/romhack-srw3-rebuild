@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "review_new_game_runs": 0,
+  "review_installations": 0,
+  "review_rom_or_repository_writes": 0,
+  "unit_tests": {
+    "title": {
+      "normal": 10,
+      "optimized": 10,
+      "status": "passed"
+    },
+    "frames": {
+      "normal": 7,
+      "optimized": 7,
+      "status": "passed"
+    },
+    "independent": {
+      "normal": 11,
+      "optimized": 11,
+      "status": "passed"
+    }
+  },
+  "producer_integration": {
+    "title_normal_matches_public": true,
+    "title_normal_optimized_byte_equal": true,
+    "frame_normal_matches_public": true,
+    "frame_normal_optimized_byte_equal": true
+  },
+  "independent_normal_optimized_byte_equal": true,
+  "actual_private_event_mutations_rejected": [
+    "idle_queue_count",
+    "idle_pending",
+    "idle_state",
+    "idle_missing",
+    "return_missing",
+    "return_frame",
+    "complete_missing",
+    "complete_frame",
+    "observer_hash"
+  ],
+  "public_counts": {
+    "title": 8,
+    "frames": 8
+  },
+  "visual_review": {
+    "existing_contact_sheet_viewed": true,
+    "resume_contact_sheet_viewed": true,
+    "sample_source_pixel_binding": [
+      {
+        "sample": "old map before title",
+        "matched_rgb5_pixels": 74240
+      },
+      {
+        "sample": "old title",
+        "matched_rgb5_pixels": 74240
+      },
+      {
+        "sample": "resume title frame120",
+        "matched_rgb5_pixels": 74240
+      }
+    ],
+    "private_images_published": false
+  },
+  "resolved_findings": [
+    "Duplicate optimized title evidence removed from public allowlist by producer",
+    "Title verifier now rejects modified or missing shared-idle fields, original-VM return, final completion and observer identity"
+  ],
+  "remaining_publication_blockers": []
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "producer_files": 6,
+  "independent_tests_normal": 30,
+  "independent_tests_optimized": 30,
+  "producer_tests_normal": 7,
+  "producer_tests_optimized": 7,
+  "total_test_executions": 74,
+  "synthetic_differential_streams_per_mode": 100,
+  "synthetic_differential_comparisons_per_mode": 200,
+  "independent_gates": 54,
+  "producer_reports_identical_normal_optimized": true,
+  "producer_manifest_sha256": "ae29a0d2b2b769aede2812d07dc12253c2e19092d7e0eeb976d0e5965b7ad724",
+  "original_inputs_unchanged": true,
+  "producer_files_unchanged_during_final_audits": true,
+  "new_game_runs": 0,
+  "patches": 0,
+  "installs": 0,
+  "asset_files_saved": 0,
+  "writes_confined_to": "opening-telop/initial-review",
+  "resolved_findings": [
+    "negative length rejection",
+    "explicit limitation for separate held-mask0x090f task cancellation"
+  ],
+  "remaining_limits": [
+    "START-only general guarantee not established",
+    "voice/BGM separation does not prove no mixed music",
+    "fast-forward not implemented or tested"
+  ]
+}

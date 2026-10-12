@@ -1,0 +1,228 @@
+{
+  "scope": "Two dialogue templates and their shared frame resource only; static originals plus pre-existing captures",
+  "games": {
+    "srw3": {
+      "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "exe_bytes": 1230848,
+      "resource_table": "0x80036ea8",
+      "resource_index": 0,
+      "map": {
+        "record_address": "0x8004dfa4",
+        "compressed_address": "0x8004dfa8",
+        "compressed_bytes_consumed": 174,
+        "decoded_bytes": 656,
+        "decoded_sha256": "54653b25dd1bd9eaab743d442f1403692984d6867dc65b4c887e5aea578a7f66",
+        "width_tiles": 40,
+        "height_tiles": 8,
+        "tile_size_pixels": [
+          8,
+          8
+        ],
+        "unique_tile_count": 57,
+        "palette_banks": [
+          0,
+          2,
+          4
+        ]
+      },
+      "atlas": {
+        "record_address": "0x8003703c",
+        "compressed_address": "0x80037040",
+        "compressed_bytes_consumed": 3932,
+        "decoded_bytes": 17252,
+        "decoded_sha256": "e674abac46766183392abf14bcd642f17f82cfa00c154e6148f881ced71c64ad",
+        "palette_words": 176,
+        "auxiliary_bytes_before_pixels": 512,
+        "packed_pixel_bytes": 16384,
+        "loader": "0x8006a324",
+        "decoder": "0x80054538",
+        "upload_rectangle_vram_words": [
+          960,
+          256,
+          64,
+          112
+        ]
+      },
+      "templates": [
+        {
+          "address": "0x80035370",
+          "sha256": "8c2e9350748d9803e7c7ae40085a73d7a097dde2f5a5220d80cca9dceb9c26d5",
+          "resource_index": 0,
+          "origin_tiles": [
+            0,
+            19
+          ],
+          "text_origin_tiles": [
+            7,
+            20
+          ],
+          "layer": 0
+        },
+        {
+          "address": "0x8003538e",
+          "sha256": "9bba6ce1fa991d8121ff31cb91dcff7661fb07b4677c3ed26d92785f2c3c5bcb",
+          "resource_index": 0,
+          "origin_tiles": [
+            0,
+            1
+          ],
+          "text_origin_tiles": [
+            7,
+            2
+          ],
+          "layer": 1
+        }
+      ]
+    },
+    "f": {
+      "exe_sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+      "exe_bytes": 1269760,
+      "resource_table": "0x80036a18",
+      "resource_index": 0,
+      "map": {
+        "record_address": "0x8004d8b4",
+        "compressed_address": "0x8004d8b8",
+        "compressed_bytes_consumed": 86,
+        "decoded_bytes": 656,
+        "decoded_sha256": "33557d43cde52f1bc3cdc5dcbf7aef69e2e8aa8ef1ba096c520ab33a9386d0a3",
+        "width_tiles": 40,
+        "height_tiles": 8,
+        "tile_size_pixels": [
+          8,
+          8
+        ],
+        "unique_tile_count": 23,
+        "palette_banks": [
+          0
+        ]
+      },
+      "atlas": {
+        "record_address": "0x80036bac",
+        "compressed_address": "0x80036bb0",
+        "compressed_bytes_consumed": 3323,
+        "decoded_bytes": 17060,
+        "decoded_sha256": "faa360de135d1197e55cc6c68df362268bc9944946d1771a12f50733cac93d2e",
+        "palette_words": 80,
+        "auxiliary_bytes_before_pixels": 512,
+        "packed_pixel_bytes": 16384,
+        "loader": "0x80068ab4",
+        "decoder": "0x800533a8",
+        "upload_rectangle_vram_words": [
+          960,
+          256,
+          64,
+          112
+        ]
+      },
+      "templates": [
+        {
+          "address": "0x80034f0b",
+          "sha256": "8c2e9350748d9803e7c7ae40085a73d7a097dde2f5a5220d80cca9dceb9c26d5",
+          "resource_index": 0,
+          "origin_tiles": [
+            0,
+            19
+          ],
+          "text_origin_tiles": [
+            7,
+            20
+          ],
+          "layer": 0
+        },
+        {
+          "address": "0x80034f29",
+          "sha256": "9bba6ce1fa991d8121ff31cb91dcff7661fb07b4677c3ed26d92785f2c3c5bcb",
+          "resource_index": 0,
+          "origin_tiles": [
+            0,
+            1
+          ],
+          "text_origin_tiles": [
+            7,
+            2
+          ],
+          "layer": 1
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "template_pairs_byte_identical": 2,
+    "map_different_cells": 290,
+    "f_referenced_tile_count": 23,
+    "same_index_equal_tiles": 0,
+    "same_index_different_tiles": 23,
+    "f_used_palette_bank": 0,
+    "f_used_palette_index_count": 16,
+    "different_used_opaque_palette_entries": 15,
+    "equal_transparent_slot": true,
+    "map_only_transplant_recreates_f_frame": false
+  },
+  "existing_capture_validation": {
+    "ram_sha256": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318",
+    "pixels_sha256": "559269dd98087461db07608d4b3dbbfced0a650a49a1d03366012c0d38a6ef7f",
+    "map_ram_address": "0x801545f8",
+    "map_cells_equal": 320,
+    "atlas_palette_ram_address": "0x8019d200",
+    "atlas_palette_words_equal": 176,
+    "frame_pixel_comparison": {
+      "matched_opaque_pixels": 5888,
+      "mismatched_opaque_pixels": 0,
+      "excluded_transparent_pixels": 0,
+      "checked_region": "outer 8-pixel frame band",
+      "capture_origin": [
+        0,
+        152
+      ],
+      "capture_dimensions": [
+        320,
+        232
+      ],
+      "comparison": "RGB555 low 15 bits"
+    },
+    "portrait_primitive": {
+      "address": "0x80153d84",
+      "command": "0x65",
+      "xy": [
+        8,
+        164
+      ],
+      "wh": [
+        40,
+        40
+      ],
+      "clut": "0x7a80"
+    },
+    "font_pointer_at_ui_base_plus_24": "0x80037fa4",
+    "text_raster_buffer_pointer": "0x801d4a80"
+  },
+  "static_connection": {
+    "template_interpreter": "0x80071720",
+    "map_control_f5": "0x8007043c",
+    "map_resolve_and_decompress": "0x80070724..0x80070738",
+    "map_copy": "0x800707f8..0x80070880",
+    "frame_sprite_build": "0x8007124c",
+    "tile_index_and_palette_decode": "0x8007155c..0x800715d0",
+    "frame_submit": "0x8006e41c",
+    "dialogue_setup_candidate": "0x80074818",
+    "portrait_loader_candidate": "0x8006eac8",
+    "ui_state_base": "0x80153798",
+    "layer_stride_bytes": 3796,
+    "tilemap_base_offset": 2160,
+    "layer_count": 2,
+    "tilemap_capacity": [
+      40,
+      28
+    ],
+    "tile_index_mask": "0x0fff",
+    "palette_bank_shift": 12
+  },
+  "limits": [
+    "No new game run or ROM patch; no F runtime capture",
+    "Upper briefing is supported by existing visual observation and identical upper-template geometry; no new upper-handler trace",
+    "No proof that all windows or other screen-specific frames use resource 0",
+    "No spare tile/CLUT allocation or full atlas-user census; do not replace the entire shared atlas",
+    "No save compatibility, hardware compatibility or phase-lifetime proof",
+    "Portrait/text content and data files are not replacement targets"
+  ]
+}

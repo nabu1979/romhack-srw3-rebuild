@@ -1,0 +1,29 @@
+{
+  "allowlist": [
+    "REPORT_ja.md",
+    "SOURCE_VERSIONS.json",
+    "evidence.json",
+    "inspect_f_title.py",
+    "observe_phase.lua",
+    "observe_phase_v1.lua",
+    "observe_phase_v2.lua",
+    "observe_phase_v3.lua",
+    "observe_phase_v4.lua",
+    "run_phase.py",
+    "test_f_title.py",
+    "validation.json",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "excluded": [
+    "ROM and disc data",
+    "Raw event stream",
+    "Screenshots and pixels",
+    "Dialogue and title glyph payload",
+    "Audio",
+    "RAM and snapshots",
+    "Memory cards",
+    "Private paths"
+  ],
+  "publication_status": "Candidate only; not published by this task"
+}

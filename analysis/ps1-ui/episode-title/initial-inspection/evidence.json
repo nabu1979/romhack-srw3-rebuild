@@ -1,0 +1,780 @@
+{
+  "schema": 1,
+  "scope": "SLPS-02530 selector1, episode title boundary only",
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "snapshot_evidence": {
+    "run03": {
+      "snapshot_sha256": "05e307abc3f75be17e2278b9c9c7280aaf2365f458ad91eaf782e50ad165dc22",
+      "memory_layout": "protobuf field 3 / child 1, 8388608-byte memory backing; observed mapping independently checked",
+      "verified_ram_captures": [
+        "pointer_unit",
+        "pointer_state",
+        "pointer_scenario",
+        "main_pool",
+        "save_input",
+        "save_output",
+        "result_side0_d4",
+        "result_side1_d4",
+        "result_special"
+      ],
+      "vm_argument_pc": "0x80016507",
+      "current_opcode": "0xd0",
+      "return_stack": [
+        "0x80010be9",
+        "0x80016ffb",
+        "0x80192364",
+        "0x800163a3"
+      ],
+      "selector": 1,
+      "map_field": 255
+    },
+    "run04": {
+      "snapshot_sha256": "cdbd88321e89468fc80eb8a7a16b487a1bb750e725840cc0ab3b9e8ac040db17",
+      "memory_layout": "protobuf field 3 / child 1, 8388608-byte memory backing; observed mapping independently checked",
+      "verified_ram_captures": [
+        "pointer_unit",
+        "pointer_state",
+        "pointer_scenario",
+        "main_pool",
+        "save_input",
+        "save_output",
+        "result_side0_d4",
+        "result_side1_d4",
+        "result_special"
+      ],
+      "vm_argument_pc": "0x801c1825",
+      "current_opcode": "0x69",
+      "return_stack": [
+        "0x80010c8c",
+        "0x801c02ce",
+        "0x801c0756"
+      ],
+      "selector": 1,
+      "map_field": 1
+    },
+    "run05": {
+      "snapshot_sha256": "1a6c5545b11f2871de7f29e0c5e283117094db8577468a6c2614ac2dcd8335fe",
+      "memory_layout": "protobuf field 3 / child 1, 8388608-byte memory backing; observed mapping independently checked",
+      "verified_ram_captures": [
+        "pointer_unit",
+        "pointer_state",
+        "pointer_scenario",
+        "main_pool",
+        "save_input",
+        "save_output",
+        "result_side0_d4",
+        "result_side1_d4",
+        "result_special"
+      ],
+      "vm_argument_pc": "0x80016507",
+      "current_opcode": "0xd0",
+      "return_stack": [
+        "0x80010ccd",
+        "0x80017115",
+        "0x8019251e",
+        "0x800163dd",
+        "0x800163a3"
+      ],
+      "selector": 1,
+      "map_field": 1
+    },
+    "run07": {
+      "snapshot_sha256": "823e3727f9ffcdacc240091203536d8a90524c100c3f59afd86254b419063c2f",
+      "memory_layout": "protobuf field 3 / child 1, 8388608-byte memory backing; observed mapping independently checked",
+      "verified_ram_captures": [
+        "pointer_unit",
+        "pointer_state",
+        "pointer_scenario",
+        "main_pool",
+        "save_input",
+        "save_output",
+        "result_side0_d4",
+        "result_side1_d4",
+        "result_special"
+      ],
+      "vm_argument_pc": "0x800119f6",
+      "current_opcode": "0x84",
+      "return_stack": [
+        "0x800111f4",
+        "0x80011a99"
+      ],
+      "selector": 1,
+      "map_field": 1
+    },
+    "run08": {
+      "snapshot_sha256": "5e65f1b83f65e4e154a85b5b880f591d1b82e030e8b8df6a559a1a05bc0e248b",
+      "memory_layout": "protobuf field 3 / child 1, 8388608-byte memory backing; observed mapping independently checked",
+      "verified_ram_captures": [
+        "pointer_unit",
+        "pointer_state",
+        "pointer_scenario",
+        "main_pool",
+        "save_input",
+        "save_output",
+        "result_side0_d4",
+        "result_side1_d4",
+        "result_special"
+      ],
+      "vm_argument_pc": "0x8001161f",
+      "current_opcode": "0x51",
+      "return_stack": [
+        "0x80010db6"
+      ],
+      "selector": 1,
+      "map_field": 1
+    }
+  },
+  "visual_timeline": [
+    {
+      "run": "run03",
+      "frame": 600,
+      "pixels_sha256": "d234f1c1efb65d8c93b2cc91fbd58cb949ef0673f0ae9787e59088d678dd6fc7",
+      "description": "Briefing conversation on space background",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run04",
+      "frame": 300,
+      "pixels_sha256": "5b9d15c9c8b7bc9e3ece6225f6025efd77d61bb747fe9fb1ee846cb3fc1e834e",
+      "description": "Briefing conversation continues",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run04",
+      "frame": 600,
+      "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8",
+      "description": "Black transitional frame",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run04",
+      "frame": 900,
+      "pixels_sha256": "de04da0219a480ab5187a3cfeddd2088dd5fafda10b95c260f5593a40d7f4884",
+      "description": "Map background already visible, before standalone title",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run04",
+      "frame": 1200,
+      "pixels_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea",
+      "description": "Standalone episode-title presentation; transitional overdraw visible",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run05",
+      "frame": 300,
+      "pixels_sha256": "5c4e7db603beee6b3c8a434ff631a228ed6a6e2c194d11c2f30ae341cd90233c",
+      "description": "Standalone title background remains, text no longer visible",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run05",
+      "frame": 600,
+      "pixels_sha256": "d8deec066a446c8ba96289da9e3030a84663a82e5c76642f76589b67387ecdb5",
+      "description": "Map background visible again",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run05",
+      "frame": 900,
+      "pixels_sha256": "29d0fe4fcb42abe1e9e8a0551b1dd06ac3a5a06b0f2ccb77c7429ea16cb4628b",
+      "description": "Enemy units visible",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run05",
+      "frame": 1200,
+      "pixels_sha256": "3fba4bf88200ed944faaa1c23f01de4b24d296955a41d57e70ca295ac475d3c6",
+      "description": "Map opening dialogue",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run07",
+      "frame": 600,
+      "pixels_sha256": "a7beb9460e0c02eba345eebc1077905f3373a58315108d56a8e9f543b1c8d135",
+      "description": "Map opening dialogue continues",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run07",
+      "frame": 900,
+      "pixels_sha256": "eb97ac459ae3bcad7569a7f4350f515fdf5a522acaac98dd0987829d0843375a",
+      "description": "Map without dialogue",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run07",
+      "frame": 1200,
+      "pixels_sha256": "d7885d2325447e64e44cd11a6cc363b4dc1bdd6663360bd4161a105fec3e7280",
+      "description": "Map move-range highlight",
+      "size": [
+        320,
+        232
+      ]
+    },
+    {
+      "run": "run08",
+      "frame": 300,
+      "pixels_sha256": "826285468a0ee6ab7ccc3230e2b8389c4bb5e8d023845044b3ef2ec2cf1e179f",
+      "description": "Map system menu, turn 1",
+      "size": [
+        320,
+        232
+      ]
+    }
+  ],
+  "static_control": {
+    "title_call_chain": [
+      {
+        "opcode_pc": "0x80010c87",
+        "opcode": "0x6",
+        "target": "0x80010b6c"
+      },
+      {
+        "opcode_pc": "0x80010b6e",
+        "opcode": "0x3",
+        "target": "0x80010b76"
+      },
+      {
+        "opcode_pc": "0x80010b79",
+        "opcode": "0x4",
+        "target": "0x801c0000"
+      }
+    ],
+    "overlay_span": {
+      "start": "0x801c1824",
+      "end_exclusive": "0x801c1832",
+      "sha256": "6d5b2f8fd525d38a8664ceed47ac9ac86659c7ba65b7b37ae5774d016db037d5"
+    },
+    "sequence": [
+      {
+        "opcode_pc": "0x801c1824",
+        "opcode": "0x69",
+        "argument_or_subopcode": 20
+      },
+      {
+        "opcode_pc": "0x801c1826",
+        "opcode": "0x81",
+        "argument_or_subopcode": 31
+      },
+      {
+        "opcode_pc": "0x801c1828",
+        "opcode": "0x62",
+        "argument_or_subopcode": 1
+      },
+      {
+        "opcode_pc": "0x801c182a",
+        "opcode": "0x6a",
+        "argument_or_subopcode": 21
+      },
+      {
+        "opcode_pc": "0x801c182c",
+        "opcode": "0x69",
+        "argument_or_subopcode": 0
+      },
+      {
+        "opcode_pc": "0x801c182e",
+        "opcode": "0x70",
+        "argument_or_subopcode": 71
+      },
+      {
+        "opcode_pc": "0x801c1831",
+        "opcode": "0x8",
+        "argument_or_subopcode": null
+      }
+    ],
+    "selector_voice": {
+      "selector_state_offset": "0x12",
+      "table": "0x80122874",
+      "selector": 1,
+      "table_value": 1,
+      "enqueue_function": "0x80055410",
+      "command": "0x0d017001",
+      "group": "0x170",
+      "clip": 1,
+      "resource": "VOICE2.STR",
+      "dispatch": "shared queue 0D -> 80056B94 -> 80058BC8 -> CD job type2 -> file29 VOICE2.STR"
+    },
+    "audio_wait": "62/01 waits for shared sound queue count 801565F9==0, CD pending u32(80150D54)==0, CD state u32(80150D50)==2; not a voice-only completion flag",
+    "signal_wait": "69 tests then clears one indexed bit in 80153554; 6A sets an indexed bit",
+    "instruction_gates": {
+      "0x800a5be0": "0x3c050d01",
+      "0x800a5bf4": "0x90630012",
+      "0x800a5bf8": "0x24422874",
+      "0x800a5c00": "0x90640000",
+      "0x800a5c04": "0x34a57000",
+      "0x800a5c08": "0xc015504",
+      "0x800a5c0c": "0x852025",
+      "0x800dd0ec": "0xc017154",
+      "0x800dd0f4": "0x10400008",
+      "0x800dd10c": "0xc01713a",
+      "0x800dcf74": "0x904265f9",
+      "0x800dcf7c": "0x1440000c",
+      "0x800dcf8c": "0x8c420004",
+      "0x800dcf94": "0x14400006",
+      "0x800dcfa4": "0x14620002",
+      "0x800dcfac": "0x24026001",
+      "0x800c03dc": "0xac830090",
+      "0x800c0410": "0xac830098"
+    }
+  },
+  "resume": {
+    "run": {
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 17.117172435999237,
+      "input_sha256": {
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+        "snapshot": "cdbd88321e89468fc80eb8a7a16b487a1bb750e725840cc0ab3b9e8ac040db17",
+        "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+        "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "inputs_unchanged": true,
+      "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer_sha256": "5e5846d4002783b5652c46b8cca36d4e17c0600b7dcd6f71984fb7eb2311d2a8",
+      "frames_bound": 900,
+      "snapshot_restore": true,
+      "actions": []
+    },
+    "boundary_checks": {
+      "executed_observer_matches_public_source": true,
+      "shared_idle_frame": 223,
+      "shared_idle_predicate": {
+        "sound_queue_count": 0,
+        "cd_pending": 0,
+        "cd_state": 2
+      },
+      "original_vm_return": {
+        "frame": 301,
+        "fetch_pc": "0x80010c8c",
+        "fetch_opcode": "0x80"
+      },
+      "terminal_complete_frame": 900,
+      "event_order_verified": true
+    },
+    "events_sha256": "6ef6966c1343c244113413a421fea9d35a55ca14f4d7bc55020ee34cd3ac27dd",
+    "observer_field_names": {
+      "audio_flag": "shared sound queue count at 801565F9, not a boolean voice-end flag",
+      "audio_state": "CD state at 80150D50",
+      "audio_pending": "CD pending at 80150D54"
+    },
+    "selected_events": [
+      {
+        "seq": 4,
+        "frame": 140,
+        "cycles": 6851801326,
+        "kind": "title_voice_handler",
+        "cpu_pc": 2148162524,
+        "vm_argument_pc": 2149324839,
+        "vm_opcode": 129,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0
+      },
+      {
+        "seq": 5,
+        "frame": 140,
+        "cycles": 6851801356,
+        "kind": "title_sound_enqueue",
+        "cpu_pc": 2147832848,
+        "vm_argument_pc": 2149324839,
+        "vm_opcode": 129,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "command": 218198017
+      },
+      {
+        "seq": 8,
+        "frame": 223,
+        "cycles": 6898646226,
+        "kind": "title_audio_wait_pass",
+        "cpu_pc": 2148388780,
+        "vm_argument_pc": 2149324841,
+        "vm_opcode": 98,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0
+      },
+      {
+        "seq": 9,
+        "frame": 223,
+        "cycles": 6898646281,
+        "kind": "selected_vm_fetch",
+        "cpu_pc": 2147917104,
+        "vm_argument_pc": 2149324842,
+        "vm_opcode": 98,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "fetch_pc": 2149324842,
+        "fetch_opcode": 106
+      },
+      {
+        "seq": 12,
+        "frame": 274,
+        "cycles": 6927430580,
+        "kind": "selected_vm_fetch",
+        "cpu_pc": 2147917104,
+        "vm_argument_pc": 2149324846,
+        "vm_opcode": 105,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "fetch_pc": 2149324846,
+        "fetch_opcode": 112
+      },
+      {
+        "seq": 13,
+        "frame": 290,
+        "cycles": 6936461148,
+        "kind": "selected_vm_fetch",
+        "cpu_pc": 2147917104,
+        "vm_argument_pc": 2149324849,
+        "vm_opcode": 112,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "fetch_pc": 2149324849,
+        "fetch_opcode": 8
+      },
+      {
+        "seq": 14,
+        "frame": 301,
+        "cycles": 6942670086,
+        "kind": "selected_vm_fetch",
+        "cpu_pc": 2147917104,
+        "vm_argument_pc": 2147552396,
+        "vm_opcode": 8,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "fetch_pc": 2147552396,
+        "fetch_opcode": 128
+      },
+      {
+        "seq": 15,
+        "frame": 605,
+        "cycles": 7114246848,
+        "kind": "selected_vm_fetch",
+        "cpu_pc": 2147917104,
+        "vm_argument_pc": 2147552456,
+        "vm_opcode": 96,
+        "audio_flag": 0,
+        "audio_state": 2,
+        "audio_pending": 0,
+        "fetch_pc": 2147552456,
+        "fetch_opcode": 6
+      }
+    ],
+    "exec_summaries": [
+      {
+        "label": "title_audio_wait",
+        "argument_pc": 2149324841,
+        "first_frame": 140,
+        "last_frame": 223,
+        "count": 84
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131399,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131411,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131423,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131435,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131528,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131447,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131524,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131459,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "title_signal_wait",
+        "argument_pc": 2149324845,
+        "first_frame": 223,
+        "last_frame": 274,
+        "count": 52
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131291,
+        "first_frame": 605,
+        "last_frame": 605,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131520,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131496,
+        "first_frame": 887,
+        "last_frame": 887,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131303,
+        "first_frame": 605,
+        "last_frame": 605,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131516,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131315,
+        "first_frame": 605,
+        "last_frame": 605,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131500,
+        "first_frame": 887,
+        "last_frame": 887,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131327,
+        "first_frame": 605,
+        "last_frame": 605,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131508,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131339,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131504,
+        "first_frame": 887,
+        "last_frame": 887,
+        "count": 1
+      },
+      {
+        "label": "existing_placement",
+        "argument_pc": 2149131512,
+        "first_frame": 888,
+        "last_frame": 888,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131351,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131471,
+        "first_frame": 607,
+        "last_frame": 607,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131363,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      },
+      {
+        "label": "title_signal_wait",
+        "argument_pc": 2149324837,
+        "first_frame": 0,
+        "last_frame": 140,
+        "count": 141
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131375,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      },
+      {
+        "label": "placement_builder",
+        "argument_pc": 2149131387,
+        "first_frame": 606,
+        "last_frame": 606,
+        "count": 1
+      }
+    ],
+    "visuals": [
+      {
+        "frame": 120,
+        "description": "Standalone title fully visible",
+        "pixels_sha256": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc"
+      },
+      {
+        "frame": 180,
+        "description": "Standalone title remains during audio wait",
+        "pixels_sha256": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc"
+      },
+      {
+        "frame": 240,
+        "description": "Standalone title remains after audio-wait completion",
+        "pixels_sha256": "9dd696e4186b0950e7e484d4d4f19f0203f7361d209dc23e04e9e057074e4dc1"
+      },
+      {
+        "frame": 300,
+        "description": "Title background, no text",
+        "pixels_sha256": "5c4e7db603beee6b3c8a434ff631a228ed6a6e2c194d11c2f30ae341cd90233c"
+      },
+      {
+        "frame": 450,
+        "description": "Map background visible",
+        "pixels_sha256": "09635d0438dfd2694bd3599e9e6a89ac8e9c3dcab316c1f14f89011cdc60f6cb"
+      },
+      {
+        "frame": 600,
+        "description": "Map background visible",
+        "pixels_sha256": "d8deec066a446c8ba96289da9e3030a84663a82e5c76642f76589b67387ecdb5"
+      },
+      {
+        "frame": 900,
+        "description": "Enemy units visible",
+        "pixels_sha256": "29d0fe4fcb42abe1e9e8a0551b1dd06ac3a5a06b0f2ccb77c7429ea16cb4628b"
+      }
+    ],
+    "prior_replay_matching_pixels": [
+      {
+        "frame": 300,
+        "pixels_sha256": "5c4e7db603beee6b3c8a434ff631a228ed6a6e2c194d11c2f30ae341cd90233c"
+      },
+      {
+        "frame": 600,
+        "pixels_sha256": "d8deec066a446c8ba96289da9e3030a84663a82e5c76642f76589b67387ecdb5"
+      },
+      {
+        "frame": 900,
+        "pixels_sha256": "29d0fe4fcb42abe1e9e8a0551b1dd06ac3a5a06b0f2ccb77c7429ea16cb4628b"
+      }
+    ],
+    "no_map_loader_hits": true,
+    "no_input_actions": true
+  },
+  "f_inputs": {
+    "exe": {
+      "file": "boot.exe",
+      "bytes": 1269760,
+      "sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d"
+    },
+    "scenario": {
+      "file": "SCEDATA.BIN",
+      "bytes": 705784,
+      "sha256": "eedef2c4db11c52c638f22f4e8292117175ec701b8feffb7a2f28acc24ae23aa"
+    },
+    "serial_from_iso": "SLPS_01727",
+    "previous_identity_source": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/d831a4143bc46a79e1f0616ccc7d49b4e5cae904/validation/ps1-tools/real-inputs/disc-inventory.json",
+    "status": "Inputs available and identified; no F execution or briefing/title control-flow established in this inspection"
+  },
+  "limits": [
+    "Independent title is observed in OpenBIOS/software-renderer captures; timing is emulator-frame timing, not hardware performance",
+    "Sound enqueue and completion predicate are observed, not waveform or spoken-content verification",
+    "900-frame replay does not reach input release and uses no controller input",
+    "Existing run07/run08 place the end of opening events before visible move-range/system menu; exact input-enable write is unidentified",
+    "F executable/scenario presence and hashes do not establish F internal UI order",
+    "No all-stage coverage, game modification, or UI transplant is attempted"
+  ]
+}

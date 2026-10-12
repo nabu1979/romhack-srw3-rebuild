@@ -1,0 +1,59 @@
+{
+  "unit_tests_normal": {
+    "tests": 10,
+    "status": "passed"
+  },
+  "unit_tests_optimized": {
+    "tests": 10,
+    "status": "passed"
+  },
+  "evidence_normal_optimized_byte_equal": true,
+  "ram_snapshot_capture_comparisons": 45,
+  "restore_initial_pixels_equal": true,
+  "prior_natural_replay_matching_frames": [
+    300,
+    600,
+    900
+  ],
+  "new_emulator_runs": 1,
+  "new_run_frame_bound": 900,
+  "controller_actions": 0,
+  "runtime_inputs_unchanged": true,
+  "runtime_returncode": 0,
+  "f_game_runs": 0,
+  "instruction_gates": 18,
+  "unverified": [
+    "spoken-content/waveform",
+    "input-release instruction or frame",
+    "F internal UI flow",
+    "other episodes or branching"
+  ],
+  "runtime_boundary_fixture_negative_subcases": 21,
+  "runtime_boundary_actual_events_negative_controls_rejected": [
+    "idle_queue_count",
+    "idle_pending",
+    "idle_state",
+    "idle_missing",
+    "return_missing",
+    "return_frame",
+    "complete_missing",
+    "complete_frame",
+    "observer_hash"
+  ],
+  "runtime_boundary_checks": {
+    "executed_observer_matches_public_source": true,
+    "shared_idle_frame": 223,
+    "shared_idle_predicate": {
+      "sound_queue_count": 0,
+      "cd_pending": 0,
+      "cd_state": 2
+    },
+    "original_vm_return": {
+      "frame": 301,
+      "fetch_pc": "0x80010c8c",
+      "fetch_opcode": "0x80"
+    },
+    "terminal_complete_frame": 900,
+    "event_order_verified": true
+  }
+}

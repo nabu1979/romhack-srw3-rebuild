@@ -1,0 +1,96 @@
+{
+  "primary_inputs": [
+    {
+      "role": "srw3_original_exe",
+      "bytes": 1230848,
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    {
+      "role": "f_original_exe",
+      "bytes": 1269760,
+      "sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d"
+    },
+    {
+      "role": "existing_map_dialogue_ram",
+      "bytes": 2097152,
+      "sha256": "ad124fc3ab53973489ad653182848f57c36126b6ecf0fcc92b4929ba218b1318"
+    },
+    {
+      "role": "existing_map_dialogue_pixels",
+      "bytes": 148480,
+      "sha256": "559269dd98087461db07608d4b3dbbfced0a650a49a1d03366012c0d38a6ef7f"
+    },
+    {
+      "role": "existing_upper_briefing_pixels",
+      "bytes": 148480,
+      "sha256": "d234f1c1efb65d8c93b2cc91fbd58cb949ef0673f0ae9787e59088d678dd6fc7"
+    }
+  ],
+  "upstream_analysis": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/phase-trace/REPORT.md",
+      "purpose": "Existing natural-run/capture context; not new execution"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/battle-handoff/REPORT.md",
+      "purpose": "Pre-existing map-dialogue capture context"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/inspect_map_header.py",
+      "purpose": "Previously byte-checked MSB-first LZ decoder semantics"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/scripts/mips_scan.py",
+      "purpose": "Existing read-only MIPS word inspection tool"
+    }
+  ],
+  "static_code_spans": [
+    {
+      "start": "0x8006a324",
+      "end_exclusive": "0x8006a4b8",
+      "sha256": "46d1066b5abbc4f903e753ce583c48477f6c4de631ebdd7c4b9623b348db4705",
+      "purpose": "atlas and palette initialization"
+    },
+    {
+      "start": "0x8007043c",
+      "end_exclusive": "0x800708cc",
+      "sha256": "1b187439d8162ccd1c5ddae4128f1ea0ad38b527eec771fe335a962a752e3c21",
+      "purpose": "F5 tilemap selection and bounded copy"
+    },
+    {
+      "start": "0x8007124c",
+      "end_exclusive": "0x80071720",
+      "sha256": "a12ed8cc34b8a5bde1e21fd7116753c4770885fa70e7230aad91b2cde2dd8c3f",
+      "purpose": "8x8 tile sprite construction"
+    },
+    {
+      "start": "0x80071720",
+      "end_exclusive": "0x800718fc",
+      "sha256": "1e8f7e164a673c80b781b9d97ddb4f1284a2c7393eab0e5c8b672afb930ab336",
+      "purpose": "UI template interpreter"
+    },
+    {
+      "start": "0x80074818",
+      "end_exclusive": "0x80074b08",
+      "sha256": "2329a7af16046fff70cfb77bcf12347c58166b28fb6250926082a4a64ad59ca6",
+      "purpose": "dialogue setup candidate"
+    },
+    {
+      "start": "0x8007884c",
+      "end_exclusive": "0x800788d8",
+      "sha256": "63754ddbbccbc776161e62cd161c4c347e38e8aac2a2427af6172378e2667b81",
+      "purpose": "palette endian conversion, bit15 and transparent entry"
+    },
+    {
+      "start": "0x80078994",
+      "end_exclusive": "0x80078a4c",
+      "sha256": "14675d1cc94970370a7b390f1e5efbc6352bc613820043ec9702a8e68a2b4510",
+      "purpose": "tile-row conversion and nibble order"
+    }
+  ],
+  "visual_observation": {
+    "upper": "320x232 existing capture, upper frame at (0,8), 320x64; viewed locally only",
+    "lower": "320x232 existing capture, lower frame at (0,152), 320x64; frame outer-band reconstruction verified",
+    "f": "No runtime screenshot viewed or claimed"
+  }
+}

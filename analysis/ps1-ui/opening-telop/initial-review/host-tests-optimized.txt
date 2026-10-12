@@ -1,0 +1,35 @@
+test_empty_history_match_rejected (test_review.DecoderControls.test_empty_history_match_rejected) ... ok
+test_every_truncation_of_extended_reference (test_review.DecoderControls.test_every_truncation_of_extended_reference) ... ok
+test_every_truncation_of_literal_stream (test_review.DecoderControls.test_every_truncation_of_literal_stream) ... ok
+test_literal_control_boundary (test_review.DecoderControls.test_literal_control_boundary) ... ok
+test_long_counts_all_inline_lengths_overlap (test_review.DecoderControls.test_long_counts_all_inline_lengths_overlap) ... ok
+test_long_distance8192_is_valid (test_review.DecoderControls.test_long_distance8192_is_valid) ... ok
+test_long_distance8192_requires_history (test_review.DecoderControls.test_long_distance8192_requires_history) ... ok
+test_long_extended_lengths (test_review.DecoderControls.test_long_extended_lengths) ... ok
+test_negative_length_now_rejected (test_review.DecoderControls.test_negative_length_now_rejected) ... ok
+test_prefix_ends_inside_match (test_review.DecoderControls.test_prefix_ends_inside_match) ... ok
+test_seeded_differential_100_streams (test_review.DecoderControls.test_seeded_differential_100_streams) ... ok
+test_short_counts_all_lengths_overlap (test_review.DecoderControls.test_short_counts_all_lengths_overlap) ... ok
+test_short_distance256_is_valid (test_review.DecoderControls.test_short_distance256_is_valid) ... ok
+test_short_distance256_requires_history (test_review.DecoderControls.test_short_distance256_requires_history) ... ok
+test_terminator_after_prefix_not_needed (test_review.DecoderControls.test_terminator_after_prefix_not_needed) ... ok
+test_terminator_before_prefix_rejected (test_review.DecoderControls.test_terminator_before_prefix_rejected) ... ok
+test_unused_malformed_tail_not_required (test_review.DecoderControls.test_unused_malformed_tail_not_required) ... ok
+test_zero_length_consumes_nothing (test_review.DecoderControls.test_zero_length_consumes_nothing) ... ok
+test_input_mask_is_any_bit_not_all_bits (test_review.GuardControls.test_input_mask_is_any_bit_not_all_bits) ... ok
+test_one_field_last_writer_overwrites_previous (test_review.GuardControls.test_one_field_last_writer_overwrites_previous) ... ok
+test_relative_branch_uses_operand_position (test_review.GuardControls.test_relative_branch_uses_operand_position) ... ok
+test_require_survives_optimization (test_review.GuardControls.test_require_survives_optimization) ... ok
+test_signed16_extremes (test_review.GuardControls.test_signed16_extremes) ... ok
+test_signed_address_low_halves (test_review.GuardControls.test_signed_address_low_halves) ... ok
+test_unestablished_exe_rejected_before_read (test_review.GuardControls.test_unestablished_exe_rejected_before_read) ... ok
+test_wrong_output_root_rejected_without_write (test_review.GuardControls.test_wrong_output_root_rejected_without_write) ... ok
+test_case_table_corruption_rejected (test_review.SemanticMutationControls.test_case_table_corruption_rejected) ... ok
+test_cleanup_corruption_rejected (test_review.SemanticMutationControls.test_cleanup_corruption_rejected) ... ok
+test_signal_writer_corruption_rejected (test_review.SemanticMutationControls.test_signal_writer_corruption_rejected) ... ok
+test_voice_operand_corruption_rejected (test_review.SemanticMutationControls.test_voice_operand_corruption_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.118s
+
+OK

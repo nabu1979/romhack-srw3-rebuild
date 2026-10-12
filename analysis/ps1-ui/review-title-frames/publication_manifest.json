@@ -1,0 +1,48 @@
+{
+  "allowlist": [
+    "review_boundaries.py",
+    "test_review_boundaries.py",
+    "review-evidence.json",
+    "validation.json",
+    "REPORT_ja.md",
+    "SHA256SUMS.json",
+    "publication_manifest.json"
+  ],
+  "files": [
+    {
+      "path": "review_boundaries.py",
+      "bytes": 23406,
+      "sha256": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e"
+    },
+    {
+      "path": "test_review_boundaries.py",
+      "bytes": 5815,
+      "sha256": "47fb7a462c9efe9b37c70f9fbbf4d408a88ca483e03b781d9904c55c97e9c4fc"
+    },
+    {
+      "path": "review-evidence.json",
+      "bytes": 6911,
+      "sha256": "c549fc5aa5990cedfbb99f9e4c71379dfda0c587052876a840cfd5016328ee2c"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1734,
+      "sha256": "4d698176d81a6698042329c9371a187fc9d144a44d16ad7ef948bbea19137ac7"
+    },
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 4938,
+      "sha256": "e7257e9ea24aef0d8d7413c55e2da96766eb695df0f132442318ed32761dcb17"
+    },
+    {
+      "path": "SHA256SUMS.json",
+      "bytes": 465,
+      "sha256": "a707cf7ed14bb1badcebd3de58c1e5d24786a331ced64a2ef30d8ac793b7a78e"
+    }
+  ],
+  "exclusions": [
+    "private-work/ and intermediate generated evidence",
+    "Original discs, EXEs, BIOS, RAM, snapshots, cards, captures, tilemaps, atlas pixels, palettes, waveforms, private absolute paths"
+  ],
+  "publication_status": "Local independently reviewed candidates only; publication is not performed by this review"
+}

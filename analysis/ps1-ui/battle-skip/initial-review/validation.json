@@ -1,0 +1,110 @@
+{
+  "verdict": "PASS",
+  "producer_frozen_manifest_sha256": "497652b973a27469c402a3451218f6cf33aef9aa5e742b2b2bacffeefa41f839",
+  "producer_allowlist_files": 12,
+  "review_normal_and_optimized_test_methods": 9,
+  "review_synthetic_negative_variants": 17,
+  "producer_normal_and_optimized_test_methods": 22,
+  "producer_synthetic_negative_variants": 42,
+  "repaired_actual_event_negative_cases": [
+    {
+      "case": "completion_frame_119",
+      "rejected": true
+    },
+    {
+      "case": "completion_writes_1",
+      "rejected": true
+    },
+    {
+      "case": "completion_pending_store",
+      "rejected": true
+    },
+    {
+      "case": "completion_false_point_counts",
+      "rejected": true
+    },
+    {
+      "case": "restore_frame_119",
+      "rejected": true
+    },
+    {
+      "case": "square_return_zero",
+      "rejected": true
+    },
+    {
+      "case": "square_raw_edge_zero",
+      "rejected": true
+    },
+    {
+      "case": "samples_missing",
+      "rejected": true
+    }
+  ],
+  "all_cli_checks": [
+    {
+      "check": "producer_tests",
+      "optimized": false,
+      "methods": 22,
+      "pass_": true
+    },
+    {
+      "check": "review_tests",
+      "optimized": false,
+      "methods": 9,
+      "pass_": true
+    },
+    {
+      "check": "evidence_CLI",
+      "optimized": false,
+      "byte_identical": true
+    },
+    {
+      "check": "input-probe_CLI",
+      "optimized": false,
+      "byte_identical": true
+    },
+    {
+      "check": "review_CLI",
+      "optimized": false,
+      "byte_identical": true
+    },
+    {
+      "check": "producer_tests",
+      "optimized": true,
+      "methods": 22,
+      "pass_": true
+    },
+    {
+      "check": "review_tests",
+      "optimized": true,
+      "methods": 9,
+      "pass_": true
+    },
+    {
+      "check": "evidence_CLI",
+      "optimized": true,
+      "byte_identical": true
+    },
+    {
+      "check": "input-probe_CLI",
+      "optimized": true,
+      "byte_identical": true
+    },
+    {
+      "check": "review_CLI",
+      "optimized": true,
+      "byte_identical": true
+    },
+    {
+      "check": "missing_required_CLI_arguments",
+      "scripts": 3,
+      "rejected": true
+    }
+  ],
+  "prior_first_pass_manifest_sha256": "e897f483ccef810b11d6c2d630c269f6729952d69504479e850bd93d2b907722",
+  "original_observation_inputs_modified": false,
+  "new_review_emulator_runs": 0,
+  "new_review_CPU_fixture_cases": 0,
+  "public_source_review": "Only self-written tooling, bounded facts, and hashes; no original binary/code dump/image/dialogue/audio/snapshot.",
+  "scope": "Saved first enemy attack counterattack-start row only; isolated two-frame square press; no global conflict or safe skip-join claim."
+}

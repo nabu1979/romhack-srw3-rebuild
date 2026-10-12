@@ -1,0 +1,136 @@
+{
+  "verdict": "PASS for the one saved prompt and isolated short press; no skip implementation approval",
+  "producer_manifest_sha256": "497652b973a27469c402a3451218f6cf33aef9aa5e742b2b2bacffeefa41f839",
+  "public_files_verified": 12,
+  "original_inputs_rehashed": {
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "snapshot": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+    "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  },
+  "private_observation_files_rehashed": 52,
+  "protected_inputs_unchanged": true,
+  "new_emulator_runs": 0,
+  "new_CPU_fixture_cases": 0,
+  "square_and_no_input_from_same_snapshot": true,
+  "final_pixel_hashes_equal": true,
+  "full_RAM_difference_bytes": 2,
+  "RAM_differences": [
+    {
+      "address": "8015d6e7",
+      "no_input": 36,
+      "square_once": 30
+    },
+    {
+      "address": "8015d707",
+      "no_input": 36,
+      "square_once": 30
+    }
+  ],
+  "static": {
+    "independent_instruction_gates": 28,
+    "identity_remap_entries": 16,
+    "square_game_mask": 128,
+    "circle_game_mask": 32,
+    "signed_VM_branch_verified": true,
+    "filter_breakpoint_is_before_delay_slot": true,
+    "repeat_counter_addresses": [
+      "8015d6e7",
+      "8015d707"
+    ],
+    "calculation_and_commit_distinct": true,
+    "safe_skip_join_not_established": true
+  },
+  "runs": {
+    "no-input": {
+      "event_count": 368,
+      "frames": 120,
+      "point_counts": {
+        "prompt_input_entry": 120,
+        "prompt_input_return": 120,
+        "vm_handler_return": 120
+      },
+      "absent_monitored_points": {
+        "system_reset_entry": 0,
+        "descriptor_initial_hp_copy": 0,
+        "descriptor_initial_maxhp_copy": 0,
+        "calculation_store": 0,
+        "commit_damage_read": 0,
+        "raw_index_read": 0,
+        "raw_hp_store": 0,
+        "normal_enqueue_entry": 0,
+        "enqueue_result1_decrement": 0,
+        "enqueue_result0_decrement": 0,
+        "normal_queue_add": 0,
+        "normal_enqueue_return": 0,
+        "display_step_entry": 0,
+        "display_queue_consume": 0,
+        "display_hp_store": 0,
+        "display_hp_floor": 0,
+        "kill_hp_zero": 0,
+        "absorption_enqueue": 0
+      },
+      "writes": 0,
+      "completion_frame": 120,
+      "state_matches_capture_boundaries": true,
+      "route_and_input_timing_match": true,
+      "state_matches_both_RAM_boundaries": true,
+      "hashes": {
+        "run.json": "2f5de7daa826870acf5d59fcde64f5281947ee342bacda85b8b564f19380bff0",
+        "events.jsonl": "9dc6c1739c0d71ea16e3816000ccf59fc2a3160c7199991762d3656fc896e576",
+        "initial.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+        "final.ram": "cb925d22831faa466f00f70af3cc44ddacdfb8d37b01162a44982960bb89f833",
+        "initial.snapshot": "1f27048e7948208530cc24a28abcebb351382aa95846e82c95a7c6ef675eb368",
+        "initial.pixels": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8",
+        "final.pixels": "dda1324d50a148026c0f145ce062552b8e945c118135c177dbadb1bff9bab9fe"
+      }
+    },
+    "square-once": {
+      "event_count": 374,
+      "frames": 120,
+      "point_counts": {
+        "prompt_input_entry": 120,
+        "prompt_input_return": 120,
+        "vm_handler_return": 122,
+        "button_filter_entry": 1,
+        "button_filter_return": 1
+      },
+      "absent_monitored_points": {
+        "system_reset_entry": 0,
+        "descriptor_initial_hp_copy": 0,
+        "descriptor_initial_maxhp_copy": 0,
+        "calculation_store": 0,
+        "commit_damage_read": 0,
+        "raw_index_read": 0,
+        "raw_hp_store": 0,
+        "normal_enqueue_entry": 0,
+        "enqueue_result1_decrement": 0,
+        "enqueue_result0_decrement": 0,
+        "normal_queue_add": 0,
+        "normal_enqueue_return": 0,
+        "display_step_entry": 0,
+        "display_queue_consume": 0,
+        "display_hp_store": 0,
+        "display_hp_floor": 0,
+        "kill_hp_zero": 0,
+        "absorption_enqueue": 0
+      },
+      "writes": 0,
+      "completion_frame": 120,
+      "state_matches_capture_boundaries": true,
+      "route_and_input_timing_match": true,
+      "state_matches_both_RAM_boundaries": true,
+      "hashes": {
+        "run.json": "e9aea8187b1fd1ab0b56e52c13fd65e40cb30e86159528639f1ba447e014c6f7",
+        "events.jsonl": "6b3c5fa3bb16dc607fd7f587230be66c1dd4e99cb126a7208e43b885b1d8737c",
+        "initial.ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+        "final.ram": "2f3fd307ed234c3efee248e560b512d3040462a22b1ba1d214ab74742b5b7bd9",
+        "initial.snapshot": "1f27048e7948208530cc24a28abcebb351382aa95846e82c95a7c6ef675eb368",
+        "initial.pixels": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8",
+        "final.pixels": "dda1324d50a148026c0f145ce062552b8e945c118135c177dbadb1bff9bab9fe"
+      }
+    }
+  }
+}

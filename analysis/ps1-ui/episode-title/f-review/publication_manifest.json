@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "scope": "Independent review artifacts only; producer keeps its separate 14-file allowlist",
+  "allowlist": [
+    "REVIEW_ja.md",
+    "audit_f_reference.py",
+    "sealed-audit-normal.json",
+    "review-summary.json",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "excluded": [
+    "ROM and disc data",
+    "Images and pixels",
+    "Dialogue and title glyph payload",
+    "Audio",
+    "RAM and snapshots",
+    "Raw event streams",
+    "Memory cards",
+    "Actual absolute private paths",
+    "Intermediate relocation copies",
+    "Superseded reports and duplicate optimized output",
+    "Test logs"
+  ],
+  "publication_status": "Reviewed candidate only; no upload or repository publication performed",
+  "producer_manifest_sha256": "31781f2a1f57c05a614dde53ffc7b6f21cabe1512ade7db3af3fc77ec0a783f3"
+}

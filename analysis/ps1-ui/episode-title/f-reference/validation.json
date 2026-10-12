@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "normal_tests": 12,
+  "optimized_tests": 12,
+  "actual_input_validator_normal": "PASS",
+  "actual_input_validator_optimized": "PASS",
+  "normal_optimized_report_byte_equal": true,
+  "replay_matches": {
+    "title_pixels": true,
+    "map_loop_vm_prefix": true
+  },
+  "observation_totals": {
+    "natural_lineage_frames": 10800,
+    "checkpoint_replay_frames": 1404,
+    "all_frames": 12204,
+    "natural_runtime_seconds": 200.8026625540042,
+    "replay_runtime_seconds": 27.338398523999786,
+    "all_runtime_seconds": 228.141061078004,
+    "coverage": "One first-episode path, not eleven independent cases"
+  },
+  "no_new_runs_after_checkpoints": true,
+  "negative_controls": [
+    "Changed observer source",
+    "Wrong claimed observer SHA",
+    "Empty events",
+    "Missing terminal marker",
+    "Duplicate terminal marker / missing or incorrect initial restore marker",
+    "Frame order reversal",
+    "Same-frame milestone order reversal",
+    "Missing/duplicated milestone",
+    "Missing/invalid memory container",
+    "Truncated/unsupported protobuf",
+    "Explicit gate survives optimization"
+  ],
+  "output_protection_observed": "An attempted optimized-report destination inside the protected capture root was rejected; a new sibling validation directory was used successfully"
+}

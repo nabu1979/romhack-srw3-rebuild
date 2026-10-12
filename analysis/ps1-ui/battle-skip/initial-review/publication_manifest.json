@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "scope": "Explicit public-candidate allowlist only; never publish this directory recursively.",
+  "producer_manifest_sha256": "497652b973a27469c402a3451218f6cf33aef9aa5e742b2b2bacffeefa41f839",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "size": 5197,
+      "sha256": "87cfc86fc839fcaefc96c8261f4f448a18f2dbfe92df9368d06efd1a11032c78"
+    },
+    {
+      "path": "review_initial.py",
+      "size": 17787,
+      "sha256": "877b4dbf5f2f5f31295b22c29861ef1ffff741f615cee79a25370b7d731b20da"
+    },
+    {
+      "path": "test_review_initial.py",
+      "size": 5143,
+      "sha256": "08d4a4e9e601dc01c7ebf73ff2d16dc1a2f0508da97c9f7e16cf1d2d3994d921"
+    },
+    {
+      "path": "review-evidence.json",
+      "size": 5155,
+      "sha256": "6228ba89b4ad961e69c3121bcb5f7fb4c0aee2166cae57f8069042fc94e73362"
+    },
+    {
+      "path": "validation.json",
+      "size": 2678,
+      "sha256": "e7afcc82f68fd5cd41812b282fdbb6bb32071fd9111c8661e59b696ad56d35a7"
+    },
+    {
+      "path": "source-verification.json",
+      "size": 941,
+      "sha256": "c22920142c0d782756ff73e932f4fe5d31feb3bdbbff5ff1c8ca98dba7eeb3c7"
+    }
+  ]
+}

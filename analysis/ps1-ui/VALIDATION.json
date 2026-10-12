@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "stage": "Four UI requirements: bounded observations and reproducible evidence, before implementation",
+  "host_test_methods_per_mode": 117,
+  "component_methods_per_mode": 108,
+  "saved_package_methods_per_mode": 9,
+  "modes": [
+    "normal",
+    "python -O"
+  ],
+  "skipped_tests": 0,
+  "component_unit_runs": [
+    {
+      "suite": "opening-telop/initial-inspection",
+      "optimized": false,
+      "expected_methods": 7,
+      "actual_methods": 7,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "opening-telop/initial-inspection",
+      "optimized": true,
+      "expected_methods": 7,
+      "actual_methods": 7,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "opening-telop/initial-review",
+      "optimized": false,
+      "expected_methods": 30,
+      "actual_methods": 30,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "opening-telop/initial-review",
+      "optimized": true,
+      "expected_methods": 30,
+      "actual_methods": 30,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "episode-title/initial-inspection/public",
+      "optimized": false,
+      "expected_methods": 10,
+      "actual_methods": 10,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "episode-title/initial-inspection/public",
+      "optimized": true,
+      "expected_methods": 10,
+      "actual_methods": 10,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "ui-frames/initial-inspection/public",
+      "optimized": false,
+      "expected_methods": 7,
+      "actual_methods": 7,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "ui-frames/initial-inspection/public",
+      "optimized": true,
+      "expected_methods": 7,
+      "actual_methods": 7,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "ui-review/title-frames",
+      "optimized": false,
+      "expected_methods": 11,
+      "actual_methods": 11,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "ui-review/title-frames",
+      "optimized": true,
+      "expected_methods": 11,
+      "actual_methods": 11,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "battle-skip/initial-inspection",
+      "optimized": false,
+      "expected_methods": 22,
+      "actual_methods": 22,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "battle-skip/initial-inspection",
+      "optimized": true,
+      "expected_methods": 22,
+      "actual_methods": 22,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "battle-skip/initial-review",
+      "optimized": false,
+      "expected_methods": 9,
+      "actual_methods": 9,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "battle-skip/initial-review",
+      "optimized": true,
+      "expected_methods": 9,
+      "actual_methods": 9,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "episode-title/f-reference/public",
+      "optimized": false,
+      "expected_methods": 12,
+      "actual_methods": 12,
+      "exit": 0,
+      "skipped": false
+    },
+    {
+      "suite": "episode-title/f-reference/public",
+      "optimized": true,
+      "expected_methods": 12,
+      "actual_methods": 12,
+      "exit": 0,
+      "skipped": false
+    }
+  ],
+  "report_byte_reproduction_checks": [
+    {
+      "check": "opening",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "opening",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "opening-review",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "opening-review",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "title",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "title",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "frames",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "frames",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "title-frame-review",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "title-frame-review",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "f-title",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "f-title",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-static",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-static",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-probe",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-probe",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-review",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "square-review",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "f-review",
+      "optimized": false,
+      "report_byte_equal": true,
+      "new_game_run": false
+    },
+    {
+      "check": "f-review",
+      "optimized": true,
+      "report_byte_equal": true,
+      "new_game_run": false
+    }
+  ],
+  "f_independent_negative_controls_per_mode": 67,
+  "new_emulator_runs_for_publication_revalidation": 0,
+  "ui_original_observations": {
+    "third_title_frames": 900,
+    "square_control_frames": 240,
+    "f_natural_lineage_frames": 10800,
+    "f_checkpoint_replay_frames": 1404,
+    "total_frames": 13344,
+    "process_runs": 14,
+    "scope": "Representative episode1 path and one counter-confirm prompt; process runs are not independent scenarios or CPU fixture cases"
+  },
+  "source_component_manifests_sha256": {
+    "publication_manifest.json": "8312efba944feaf5488051c8b7347f1af56d54ec74d11b052bd912caebe4366f",
+    "review-title-frames/publication_manifest.json": "ec1eaf9f38d538e56d4ac36a354315191158c27e60496a43154af574ef929e70",
+    "episode-title/f-review/publication_manifest.json": "db64b95fdb513fc02ae1979fadba89aaec021253ade509cb0f125179ad3b7d49",
+    "episode-title/f-reference/publication_manifest.json": "7f9fc877d33d92a397281e4c73e08d99bfd1888201d3e5dfb45cf8806a63e6a9",
+    "battle-skip/initial-inspection/publication_manifest.json": "497652b973a27469c402a3451218f6cf33aef9aa5e742b2b2bacffeefa41f839",
+    "battle-skip/initial-review/publication_manifest.json": "5a9b59704e081e771990337c42d404bb5cebdd06e055c548e22f7ee15d4daabc",
+    "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27"
+  },
+  "original_inputs_and_user_saves_changed": false,
+  "game_patch_implemented": false,
+  "original_binaries_audio_images_snapshots_included": false,
+  "sfc_ps1_fixture_counts_unchanged": {
+    "sfc": 501,
+    "ps1": 973
+  }
+}

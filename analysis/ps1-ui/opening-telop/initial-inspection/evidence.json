@@ -1,0 +1,273 @@
+{
+  "status": "PASS",
+  "scope": "Opening world-situation telop, static and existing-capture inspection only",
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+    "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7"
+  },
+  "original_inputs_unchanged": true,
+  "new_emulator_runs": 0,
+  "instruction_gates": {
+    "0x8011de90": "0x800ef7a0",
+    "0x8011dd90": "0x800dcee4",
+    "0x8011dd88": "0x800dbd50",
+    "0x80123974": "0x800e97ac",
+    "0x80053334": "0x800e8634",
+    "0x8011d178": "0x800101e4",
+    "0x8011d1ac": "0x80010158",
+    "0x8011d150": "0x8001025c",
+    "0x800ef868": "0x8c620a28",
+    "0x800ef874": "0x24026007",
+    "0x800ef87c": "0x24026001",
+    "0x800ef888": "0xa023c0fd",
+    "0x800eaed8": "0x8f830374",
+    "0x800eaee4": "0xac620a28",
+    "0x800ea770": "0x944257e2",
+    "0x800ea778": "0x441024",
+    "0x800ea7b4": "0xa32821",
+    "0x800e97fc": "0x8f840374",
+    "0x800e9804": "0xac800a28",
+    "0x800dcf50": "0x3c020d00",
+    "0x800dcf64": "0x24026004",
+    "0x800dd07c": "0x3c040e00",
+    "0x800ef850": "0x3402d001",
+    "0x800e8870": "0x24040026",
+    "0x800e887c": "0xc03a653",
+    "0x800e9aa0": "0xc03a86c",
+    "0x800ea2d4": "0x9442a818",
+    "0x800ea310": "0x491021",
+    "0x80054a1c": "0x91820002",
+    "0x80054a24": "0x21200",
+    "0x80054a2c": "0x91840003",
+    "0x80054a34": "0x441021",
+    "0x80059e04": "0x8c820074",
+    "0x80059f84": "0x2404000d",
+    "0x80059f98": "0xc03f797",
+    "0x80059fa0": "0x24040002",
+    "0x800572f8": "0x24056006",
+    "0x800e9810": "0x3042090f",
+    "0x800e9814": "0x14430006",
+    "0x800e981c": "0x2404000f",
+    "0x800e9820": "0xc01a5d6",
+    "0x800e9824": "0x2821"
+  },
+  "scenario": {
+    "selector": 1,
+    "entry": 2,
+    "entry_offset": "0x3251",
+    "signal_poll": "0x326b",
+    "signal_case_targets": [
+      "0x32b4",
+      "0x3284",
+      "0x328c",
+      "0x3294",
+      "0x329c",
+      "0x32a4",
+      "0x32ac",
+      "0x32b4"
+    ],
+    "voice_triggers": [
+      {
+        "signal": 1,
+        "scenario_offset": "0x3284",
+        "group": 378,
+        "clip": 1,
+        "polling_return": "0x3268"
+      },
+      {
+        "signal": 2,
+        "scenario_offset": "0x328c",
+        "group": 378,
+        "clip": 2,
+        "polling_return": "0x3268"
+      },
+      {
+        "signal": 3,
+        "scenario_offset": "0x3294",
+        "group": 378,
+        "clip": 3,
+        "polling_return": "0x3268"
+      },
+      {
+        "signal": 4,
+        "scenario_offset": "0x329c",
+        "group": 378,
+        "clip": 4,
+        "polling_return": "0x3268"
+      },
+      {
+        "signal": 5,
+        "scenario_offset": "0x32a4",
+        "group": 378,
+        "clip": 5,
+        "polling_return": "0x3268"
+      },
+      {
+        "signal": 6,
+        "scenario_offset": "0x32ac",
+        "group": 378,
+        "clip": 6,
+        "polling_return": "0x3268"
+      }
+    ],
+    "cleanup": "0x32b4: voice stop; 0x32b6: remove visual task15",
+    "after_cleanup": "0x32b8 continues episode-1 introductory setup, not direct map/battle entry"
+  },
+  "visual_controller": {
+    "file_id": 16,
+    "file": "Z_SMAP.BIN",
+    "archive_index": 38,
+    "start": "0x16ce03",
+    "end_exclusive": "0x172f13",
+    "packed_sha256": "4065f8e59a87ea4ba198ac0719e2cc9aac015c725c231ce202f4aa7fd2ac9b05",
+    "decoded_prefix_bytes": 8192,
+    "compressed_bytes_consumed_for_prefix": 2691,
+    "decoded_prefix_sha256": "79fa3ee106f2677d750b74158c4402d409afc03e89ba7a4decebe8440bb2c8b5",
+    "script_offset_in_decoded_asset": "0x800",
+    "thread_count": 16,
+    "initializer": "0x800e811c(mode10)",
+    "per_tick": "0x800e97ac(task15)",
+    "subvm": "0x800ea350",
+    "signal_writer": "0x800eaee4",
+    "signal_field": "visual-state pointer 0x8013c064 + 0xA28"
+  },
+  "existing_early_exit": {
+    "subthread_index": 15,
+    "script_offset": "0x110c",
+    "input_opcode": 6,
+    "handler": "0x800ea724",
+    "input_source": "0x801557e2; optional OR with second pad +8 when state+0xA7 bit0x40",
+    "mask": "0x0820",
+    "target_offset": "0x1117",
+    "wait_ticks_before_signal": 64,
+    "completion_signal": 7,
+    "button_assignment": "Not newly assigned; START actuation supported by existing capture; other named-bit interpretation not certified here",
+    "limit": "No dedicated fresh button matrix, initial-held-input test, or speed test"
+  },
+  "separate_task_cancellation": {
+    "check": "0x800e9808..0x800e9814",
+    "input_source": "0x801557e4",
+    "condition": "(held_mask & 0x090f) == 0x090f",
+    "action": "0x800e981c..0x800e9824 calls 0x80069758(task15, null)",
+    "limit": "Separate direct task removal; no dynamic confirmation or guarantee of signal7 cleanup for arbitrary input combinations"
+  },
+  "audio": {
+    "voice_file": "VOICE2.STR",
+    "voice_file_id": 29,
+    "voice_group": 378,
+    "voice_clips": [
+      {
+        "clip": 1,
+        "relative_lba": 138113,
+        "start_lba": 138136,
+        "span_sectors": 2272,
+        "xa_file": 1,
+        "xa_channel": 1,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "8c638388da35171606c1b0fe498acd435240e62f2397a7b6a739b2a453131322",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      },
+      {
+        "clip": 2,
+        "relative_lba": 138119,
+        "start_lba": 138142,
+        "span_sectors": 2112,
+        "xa_file": 1,
+        "xa_channel": 7,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "561be2552a3e0dc7ad6408f0bac8ab5c988877c6995a5dc81d198f97a975e7c8",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      },
+      {
+        "clip": 3,
+        "relative_lba": 138123,
+        "start_lba": 138146,
+        "span_sectors": 1792,
+        "xa_file": 1,
+        "xa_channel": 11,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "dbfa1ff3d64bc6c12e2643d0c5076d08d95e9ac66e3a1856a1db8b749b7e5711",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      },
+      {
+        "clip": 4,
+        "relative_lba": 138157,
+        "start_lba": 138180,
+        "span_sectors": 3232,
+        "xa_file": 1,
+        "xa_channel": 13,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "0482775ceeb34042b8c889e17db1813fd8ffa9eab6f66e83a7d96218c1304e3e",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      },
+      {
+        "clip": 5,
+        "relative_lba": 138162,
+        "start_lba": 138185,
+        "span_sectors": 1568,
+        "xa_file": 1,
+        "xa_channel": 18,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "2deb22dfdac7a6712ea426544fd6dfe349004e6685851f9f43e076f5ea5cac98",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      },
+      {
+        "clip": 6,
+        "relative_lba": 138168,
+        "start_lba": 138191,
+        "span_sectors": 8384,
+        "xa_file": 1,
+        "xa_channel": 24,
+        "submode": "0x64",
+        "coding": "0x04",
+        "first_sector_sha256": "de92a9f2ba0f865734f68bbf54da0c2d4492bc7d38919d2d2bf2ceaded61fa38",
+        "limit": "First sector verified; span is encoded bound, not payload audition"
+      }
+    ],
+    "voice_dispatch": "scenario62/00 -> 800DCF28 -> queue0D -> 80056B94 -> 80058BC8 -> CD job type2 -> VOICE2.STR",
+    "bgm_dispatch": "scenario60/00 at3254 -> 800DBD94 -> separate queue commands -> file6 F_BGM.BIN",
+    "bgm_bank_operand": 51,
+    "bgm_lookup_index": 47,
+    "separation": "Separate command and resource paths established; no audition proving voice clips contain no baked-in music",
+    "unsafe_scope": "Do not disable the shared queue, all62 commands, all XA/CD audio, or SPU output"
+  },
+  "visual_observations": [
+    {
+      "run": 1,
+      "capture": "final",
+      "description": "World-situation explanatory text and space backdrop",
+      "pixels_sha256": "4f80ed86cb28097fe8ed979af4c68baa4886db82ecc2b38ab5e96fe728cb6b1b"
+    },
+    {
+      "run": 2,
+      "capture": "final",
+      "description": "World-situation explanatory text and map backdrop",
+      "pixels_sha256": "516a86e0e433c50da33b7d8e2bd4e254b7d67f9004ee8dbe4ea5970361919eed"
+    },
+    {
+      "run": 3,
+      "capture": "frame-0300",
+      "description": "Black transition frame after START at frame30",
+      "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+    },
+    {
+      "run": 3,
+      "capture": "frame-0600",
+      "description": "Bright speaks in the episode-1 introduction",
+      "pixels_sha256": "d234f1c1efb65d8c93b2cc91fbd58cb949ef0673f0ae9787e59088d678dd6fc7"
+    }
+  ],
+  "limits": [
+    "Owner reports narration; this inspection does not audition audio",
+    "No patch, repository write, ROM/EXE/BIOS/save mutation or new external acquisition",
+    "No F input conventions inferred from filenames shared within this game",
+    "No claim of complete scenario root reachability or exact live instruction sequence",
+    "No file input is missing; targeted dynamic telemetry and audio-content verification remain"
+  ]
+}

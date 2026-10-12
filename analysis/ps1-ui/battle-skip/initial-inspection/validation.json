@@ -1,0 +1,23 @@
+{
+  "python_unit_test_methods": 22,
+  "normal_pass": true,
+  "optimized_pass": true,
+  "model_is_original_cpu_execution": false,
+  "native_model_swap_inputs": 65536,
+  "saved_evidence_inspector_pass": true,
+  "input_probe_summarizer_pass": true,
+  "unchanged_existing_runner_copy": true,
+  "new_read_only_probe_runs": 2,
+  "new_battle_exchange_runs": 0,
+  "game_patch_created": false,
+  "private_files_excluded_from_publication": true,
+  "model_test_methods": 10,
+  "probe_validator_methods": 12,
+  "negative_control_variants": 42,
+  "new_cpu_fixture_cases": 0,
+  "existing_battle_slices_reinspected": 9,
+  "existing_battle_slices_total": 31,
+  "review_actual_event_mutation_regressions_rejected": 8,
+  "new_emulator_runs_after_review": 0,
+  "complete_lifecycle_route_masks_capture_ram_validation": true
+}
