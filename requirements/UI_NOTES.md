@@ -112,6 +112,8 @@ SFCの「ブリーフィング→暗転→タイトル→回転しながらmap�
 
 [索引の寿命・既存owner調査](../analysis/ps1-ui/episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](../analysis/ps1-ui/episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](../analysis/ps1-ui/episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。これはhost-script依存の限定成立で、nativeの処理コスト・常設配置・実機での短縮秒数は未確認。原媒体・本人saveは不変。
 
+[残るRAM差の分類](../analysis/ps1-ui/episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](../analysis/ps1-ui/episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
+
 ## UI-003 顔・会話枠をF準拠に置換
 
 2026-10-11 本人指定。まずブリーフィングの顔・会話を囲むフレームをFのものへ置き換え、可能な範囲で他画面のフレームも置換する。顔グラフィック本体や台詞の変更ではない。

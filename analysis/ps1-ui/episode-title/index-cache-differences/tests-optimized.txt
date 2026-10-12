@@ -1,0 +1,13 @@
+test_all_differences_retained (test_classify_differences.ClassificationTests.test_all_differences_retained) ... ok
+test_duplicate_category_rejected (test_classify_differences.ClassificationTests.test_duplicate_category_rejected) ... ok
+test_frozen_private_pair_if_present (test_classify_differences.ClassificationTests.test_frozen_private_pair_if_present) ... ok
+test_length_mismatch_rejected (test_classify_differences.ClassificationTests.test_length_mismatch_rejected) ... ok
+test_no_difference (test_classify_differences.ClassificationTests.test_no_difference) ... ok
+test_out_of_bounds_rejected (test_classify_differences.ClassificationTests.test_out_of_bounds_rejected) ... ok
+test_overlap_rejected (test_classify_differences.ClassificationTests.test_overlap_rejected) ... ok
+test_rotation_is_order_sensitive (test_classify_differences.ClassificationTests.test_rotation_is_order_sensitive) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.677s
+
+OK

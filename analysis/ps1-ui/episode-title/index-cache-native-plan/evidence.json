@@ -1,0 +1,83 @@
+{
+  "schema": "srw3-native-index-cache-plan-v1",
+  "verdict": "BLOCKED: preferred one-sector EXE carrier has no EXE-only contiguous placement in the existing data track",
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "native": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55",
+    "disc": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a"
+  },
+  "source_gate_count": 28,
+  "bss_correction": {
+    "start_inclusive": 2148777584,
+    "end_exclusive": 2148915568,
+    "prior_8014BE70_start_is_wrong": true,
+    "reason": "ADDIU sign-extends BE70",
+    "original_loaded_end": 2148777984,
+    "loaded_overlap_with_bss_bytes": 400
+  },
+  "reservation": {
+    "base": 2148915572,
+    "bytes": 2048,
+    "metadata_and_pairs_bytes": 64,
+    "helper_begin": 2148915636,
+    "helper_max_bytes": 1920,
+    "helper_max_end": 2148917556,
+    "remaining_reserved_tail_bytes": 64,
+    "new_heap_base": 2148917620,
+    "new_heap_size_argument": 630416,
+    "unchanged_upper_argument_endpoint": 2149548036,
+    "startup_immediate_before": "D970",
+    "startup_immediate_after": "E170",
+    "nearest_known_fixed_copy_gap_bytes": 1336,
+    "all_writers_excluded": false
+  },
+  "carrier": {
+    "original_file_bytes": 1230848,
+    "new_file_bytes": 1232896,
+    "new_file_sectors": 602,
+    "additional_boot_payload_sectors": 1,
+    "new_exe_load_size": 1230848,
+    "temporary_begin": 2148777984,
+    "temporary_end_exclusive": 2148780032,
+    "bootstrap_max_bytes": 128,
+    "native_helper_assembled": false,
+    "must_copy_then_flush_instruction_cache_before_original_startup": true,
+    "original_bss_clear_will_erase_only_temporary_carrier": true,
+    "root_file_entry_lba_and_size_need_update_for_relocation": true,
+    "no_change_to_other_file_lbas_permitted_in_this_assessment": true
+  },
+  "media_capacity": {
+    "volume_sectors": 246255,
+    "data_track_end_exclusive": 232605,
+    "audio_index00": 232605,
+    "audio_index01": 232755,
+    "largest_directory_unassigned_data_track_run_sectors": 150,
+    "required_new_contiguous_extent_sectors": 602,
+    "shortfall_sectors": 452,
+    "in_place_extension_first_collision": "SYSTEM.CNF",
+    "unassigned_sectors_are_not_proven_available": true,
+    "audio_pregap_and_audio_track_not_available": true
+  },
+  "native_connection": {
+    "global_table_writes": 0,
+    "global_table_slot": 2148651260,
+    "async_site": 2147847676,
+    "async_resume": 2147847684,
+    "sync_site": 2147848260,
+    "sync_resume": 2147848268,
+    "fill_site": 2147846588,
+    "vm_scope_site": 2147917104,
+    "startup_init_site": 2147828488,
+    "one_shot_fill_per_boot": true,
+    "pairs_immutable_after_publish": true
+  },
+  "validation": {
+    "protected_inputs_unchanged": true,
+    "game_runs": 0,
+    "native_game_binaries_built": 0,
+    "game_ram_writes": 0,
+    "disc_writes": 0,
+    "installed_or_downloaded_tools": 0,
+    "all_scene_compatibility_claimed": false
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "srw3-index-cache-difference-classification-v1",
+  "verdict": "OWNERSHIP_PARTLY_RESOLVED; NO_BLANKET_RAM_SAFETY_OR_FULL_EQUIVALENCE_CLAIM",
+  "emulator_launches": 0,
+  "input_mutations": 0,
+  "classification_is_not_a_safety_mask": true,
+  "checkpoints": [
+    {
+      "checkpoint": "background-entry",
+      "different_bytes": 675,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 509,
+        "sound_voice_records_and_register_shadows": 100,
+        "sound_working_state": 35,
+        "source_identified_clocks_and_profiling": 12,
+        "low_ram_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 0,
+        "known_animated_palette_exact_group_rotation": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 6,
+        "prior_main_stack_storage_effect_unresolved": 10,
+        "unclassified": 2
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 48,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "before-title",
+      "different_bytes": 724,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 567,
+        "sound_voice_records_and_register_shadows": 100,
+        "sound_working_state": 31,
+        "source_identified_clocks_and_profiling": 12,
+        "low_ram_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 0,
+        "known_animated_palette_exact_group_rotation": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 6,
+        "prior_main_stack_storage_effect_unresolved": 7,
+        "unclassified": 0
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 48,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "title-return",
+      "different_bytes": 760,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 633,
+        "sound_voice_records_and_register_shadows": 96,
+        "sound_working_state": 1,
+        "source_identified_clocks_and_profiling": 14,
+        "low_ram_clock_correlated_producer_untraced": 2,
+        "random_times_frame_accumulator_effect_unresolved": 0,
+        "known_animated_palette_exact_group_rotation": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 4,
+        "prior_main_stack_storage_effect_unresolved": 8,
+        "unclassified": 2
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 48,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "event-call",
+      "different_bytes": 1042,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 904,
+        "sound_voice_records_and_register_shadows": 96,
+        "sound_working_state": 1,
+        "source_identified_clocks_and_profiling": 16,
+        "low_ram_clock_correlated_producer_untraced": 2,
+        "random_times_frame_accumulator_effect_unresolved": 0,
+        "known_animated_palette_exact_group_rotation": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 4,
+        "prior_main_stack_storage_effect_unresolved": 12,
+        "unclassified": 7
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 48,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "event-return",
+      "different_bytes": 1484,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 994,
+        "sound_voice_records_and_register_shadows": 339,
+        "sound_working_state": 23,
+        "source_identified_clocks_and_profiling": 14,
+        "low_ram_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_exact_group_rotation": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 58,
+        "prior_main_stack_storage_effect_unresolved": 11,
+        "unclassified": 12
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 80,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "loop-setup",
+      "different_bytes": 1524,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 1014,
+        "sound_voice_records_and_register_shadows": 329,
+        "sound_working_state": 34,
+        "source_identified_clocks_and_profiling": 15,
+        "low_ram_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_exact_group_rotation": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 25,
+        "prior_main_stack_storage_effect_unresolved": 59,
+        "unclassified": 15
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 80,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "checkpoint": "final",
+      "different_bytes": 1478,
+      "counts": {
+        "gpu_drained_software_queue_and_cursors": 1014,
+        "sound_voice_records_and_register_shadows": 329,
+        "sound_working_state": 34,
+        "source_identified_clocks_and_profiling": 15,
+        "low_ram_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_exact_group_rotation": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 25,
+        "prior_main_stack_storage_effect_unresolved": 17,
+        "unclassified": 11
+      },
+      "gpu_software_queue_empty_in_both": true,
+      "only_two_source_identified_gpu_callback_types": true,
+      "frame_and_vblank_delta": 80,
+      "three_palette_groups_are_cyclic_permutations": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "source_witnesses": [
+    {
+      "name": "gpu_queue_enqueue",
+      "sha256": "0c82a120163921284e1789ea0bfda2d926868f1266ccc3998f043c889ccad3e7"
+    },
+    {
+      "name": "gpu_queue_consume",
+      "sha256": "4c4ec3d9dc65111e05d517baf4a3a4ea853786c29a6ae45e0f86f506b2d3f0c5"
+    },
+    {
+      "name": "gpu_queue_reset_extent",
+      "sha256": "7d992cea5e68028df7151c248e9dbab336d3ef396aec64153548cfc40d1ee5b3"
+    },
+    {
+      "name": "gpu_linked_list_dispatch",
+      "sha256": "2b7a23a0213cd9edc205dd6c19510c9e71f9513e0589ab5f29d619b2ce527b5a"
+    },
+    {
+      "name": "gpu_copy_dispatch",
+      "sha256": "be0a28d2b430dcdc1956da2af8d39e12ccc9240cdaf5c45be471cbdc25b5b8bd"
+    },
+    {
+      "name": "gpu_vblank_timeout",
+      "sha256": "aae43880b689edfad39022c81ecfa19fe7cc17fd5b8da4365b91628963c6dfed"
+    },
+    {
+      "name": "vblank_query_and_root_counter",
+      "sha256": "c37eb3ce5df20d35b3b7cca7b1dfb6abff1d42cb990e9032a1ac44b7cb593ea1"
+    },
+    {
+      "name": "vblank_increment",
+      "sha256": "ec551341257576c144fe05f84bbb8f51d3af1f42ec0f2c243d4d6e134f6a606a"
+    },
+    {
+      "name": "main_vblank_sample_and_iteration",
+      "sha256": "b48202a471634bb2ed668a1afc7f989ebd5b5e9a2eb9a4e12cba2dbda7e1e936"
+    },
+    {
+      "name": "main_vblank_profiling",
+      "sha256": "56cfe12352045a7dd8b74e1b5b02fad0fab63175a7d795eb63c6e9ee6a515c6e"
+    },
+    {
+      "name": "cd_vblank_timeout",
+      "sha256": "de8ff4bb230c76753f0e079809387712723b378ede29ba04c1e0f7d53d64f17a"
+    },
+    {
+      "name": "cd_read_timestamps",
+      "sha256": "a88e4770092a28ad8b3700f3909930abda49cc8f8e3b1d6a600e933719da0054"
+    },
+    {
+      "name": "cd_timestamp_consumers",
+      "sha256": "3f7eeee02c07a874b842cc764653dbbb394237734ccb040df876463628e53ad1"
+    },
+    {
+      "name": "sound_record_initialization",
+      "sha256": "5af719aef1f10b8e097e3d57a8a5d39430ea30f6c41698f59aba639d438f0577"
+    },
+    {
+      "name": "sound_voice_tick",
+      "sha256": "dbb7ba1c64c5fabfd9bfb1948c54bd8c6dbcb2d93e14b94559a4f9619b0ee56e"
+    },
+    {
+      "name": "sound_spu_register_get",
+      "sha256": "02458e8a56223836f2dd5cc1c3729b43afd01b6886e64f930ced13a8c93c24e9"
+    },
+    {
+      "name": "sound_shadow_flush_and_masks",
+      "sha256": "83b60ea657c8277b0c4b667fdbfc680c0d3c1b97a8cf4ebe5183710fba8f4434"
+    },
+    {
+      "name": "sound_scratch_arguments",
+      "sha256": "ef28b5b5115778475784463fad900e921531d9ec88ab6efd094bee6d93269e4b"
+    },
+    {
+      "name": "sound_spu_register_set",
+      "sha256": "7954737e7bd81f331ce1e13e251f8e9901e1c48c30fbf30de649f9dbd56b26d0"
+    },
+    {
+      "name": "interrupt_buffer_register_and_stack_top",
+      "sha256": "37a71fcb9380495d4ce33b939082b6f0fcce879d5f7bb73c266cb8c7ac188cf7"
+    },
+    {
+      "name": "context_capture_stub",
+      "sha256": "0428ca0065f41fa0156f03a0626338006565f78c83f051dd0bcea81252136e5e"
+    },
+    {
+      "name": "interrupt_registration_stub",
+      "sha256": "38790d1aeb4d336da0f746d61d8da4152afc210c2c260c98ac350db6321e05cd"
+    },
+    {
+      "name": "random_frame_accumulator",
+      "sha256": "01268519476e9ec41ee6aab6d590727c853eb0554bb6c54ca9e32174dc3e08da"
+    },
+    {
+      "name": "random_bios_stub",
+      "sha256": "db6da1122438031261cce8eaabe41b8050249f6a6fe2133f8447ea15eba6cffa"
+    }
+  ],
+  "checkpoint_sha256": [
+    {
+      "checkpoint": "background-entry",
+      "control": "10f6a48af28f4952cd50934f9a86e0b31ac767a8bdd12b54437e9780b8fb27ea",
+      "candidate": "6ec4320076ac87d75e142866002609494c0cfeb46fb2bbddcf8334581995038e"
+    },
+    {
+      "checkpoint": "before-title",
+      "control": "916a4f505b67d7864212d3c96263e74ef5db398f61a3e73020b59f65a9f0af32",
+      "candidate": "09a38a3ff10ff7b4233aadf78774a24d7e758597a42e9fb69fa1bf68e1a9e8c6"
+    },
+    {
+      "checkpoint": "title-return",
+      "control": "2829a32c50363ba359e4a4b26771232c65c96595f1991ac92cafe8800fb0492c",
+      "candidate": "1b9c17d370d854471b9277f7fb99e0f98ed95278ea38bb0719a0ebd6f4b94e8f"
+    },
+    {
+      "checkpoint": "event-call",
+      "control": "e26b3b964f88d7e0cbc15ad1e332faebcae46c142fa0e29994525dbb79969af1",
+      "candidate": "5e31a94d44c7c73b76e38bca0e27ef4a04ab4fd169ebc86e0015e161345ce4b3"
+    },
+    {
+      "checkpoint": "event-return",
+      "control": "8d81b57375c26f7b39b764e0ab8aef84fabfba317ad9d39889e8df691c9454b4",
+      "candidate": "f886c3c2b9d8ec818438830cc325919fb12c91ce4088b88a3904ed15476623e0"
+    },
+    {
+      "checkpoint": "loop-setup",
+      "control": "2fcc93ec95ca0be63a51b8344403fe085dcd0086bf9fd5c8130f7f48bba2d92d",
+      "candidate": "6ac3360813790d727436145d30e6dfdb7be6d66f24c7e3fb3448cf21766396a5"
+    },
+    {
+      "checkpoint": "final",
+      "control": "fde31cabb66108e8c7b6a262dc5f00d288b193517a42681bab93929ab1d2ad89",
+      "candidate": "a48c332f165bab579e660c8536be3af14d25816eca64c21df6570cda8f1bed2e"
+    }
+  ],
+  "private_spec_sha256": "9a74bf175c315cb8f93cf0339647f3dabf068f1e75f31e2ebec01e6f8951dc07",
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "prior_evidence_sha256": "b301a4a79f551e2e862666d8cb8a2c9c6a6932c3a8ed57a8cca5fb1eea31832d",
+  "limitations": [
+    "One recorded scene and seven semantic checkpoints; no new execution and no whole-game proof.",
+    "Empty software GPU queue means no queued callbacks at that snapshot. It does not establish GPU/DMA idle or pixel equivalence.",
+    "Sound ownership is source-supported, but phase-only causation, PCM equivalence and subjective audio equivalence are not established.",
+    "Alternate-stack and main-stack membership does not establish dead values or harmlessness. Exact runtime writers were not recorded.",
+    "Low-RAM clock correlation has no traced producer. A random-times-frame accumulator differs late; its downstream significance is unresolved.",
+    "The late palette difference is exactly a cyclic permutation within three five-color groups in a previously identified animated bank; this is not full visual equivalence.",
+    "All residual bytes remain counted; no category grants permission to ignore differences in native follow-up acceptance."
+  ]
+}

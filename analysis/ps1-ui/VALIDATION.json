@@ -1384,5 +1384,65 @@
       "existing_main_occurrences": 0,
       "heap_reservation_or_ab_results_affected": false
     }
+  },
+  "cache_ram_classification_and_native_plan": {
+    "status": "read_only_ram_classification_and_native_design; build_pending",
+    "new_emulator_launches": 0,
+    "all_difference_bytes_retained": true,
+    "full_ram_difference_min_max": [
+      675,
+      1524
+    ],
+    "gpu_queue_difference_bytes_min_max": [
+      509,
+      1014
+    ],
+    "all_seven_software_queues_empty_in_each_run": true,
+    "software_queue_empty_proves_hardware_completion": false,
+    "sound_owned_difference_bytes_min_max": [
+      97,
+      363
+    ],
+    "source_identified_clock_difference_bytes_min_max": [
+      12,
+      16
+    ],
+    "late_palette_rotation_difference_bytes": 30,
+    "wholly_unclassified_difference_bytes_min_max": [
+      0,
+      15
+    ],
+    "remaining_semantic_limits": [
+      "sound-state equivalence",
+      "interrupt/main-stack live effects",
+      "random/frame accumulator downstream meaning",
+      "additional unidentified bytes"
+    ],
+    "native_design": {
+      "reserved_bytes": 2048,
+      "helper_upper_budget": 1920,
+      "temporary_carrier_bytes": 2048,
+      "global_table_pointer_store_planned": false,
+      "small_existing_carrier_capacity": 400,
+      "concrete_partial_code_budget": 420,
+      "boot_only_relocation_required_sectors": 602,
+      "largest_iso_unassigned_data_run_sectors": 150,
+      "system_cnf_only_move_candidate": true,
+      "tail_owner_reuse_verified": false,
+      "native_binary_built": false,
+      "native_overhead_measured": false
+    },
+    "parent_revalidation": {
+      "difference_tests_normal": 8,
+      "difference_tests_optimized": 8,
+      "frozen_pair_test_skipped": false,
+      "native_plan_tests_normal": 5,
+      "native_plan_tests_optimized": 5,
+      "plan_aggregate_normal_optimized_saved_equal": true
+    },
+    "evidence_sha256": {
+      "episode-title/index-cache-differences/public/evidence.json": "a9b47709cf48af5018d09f7d2f40b63e51a8ab21d1f1aea7b9f57b2def163074",
+      "episode-title/index-cache-native-plan/public/evidence.json": "a5e0fe35950dbd820b8999936602ced1b9bef69de69ef71de060e8498523834b"
+    }
   }
 }

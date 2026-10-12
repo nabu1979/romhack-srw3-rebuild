@@ -1,0 +1,50 @@
+{
+  "schema": "srw3-existing-carrier-track-evidence-v1",
+  "sources_sha256": {
+    "existing_original_iso_inventory": "a7d47b71c51b6292166d1e9525032aa6e743d2459bd5f34032e2d272ed718848",
+    "existing_independent_disc_audit": "814f2e53b83c9727f702d5e6c39d360e13d265c9fdcf112db20cc369164e9a26",
+    "existing_cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0"
+  },
+  "cue": {
+    "audio_lba": 232755,
+    "audio_sectors": 13500,
+    "identical": true,
+    "pregap_lba": 232605,
+    "pregap_sectors": 150,
+    "tracks": [
+      {
+        "indexes": {
+          "1": 0
+        },
+        "mode": "MODE2/2352",
+        "number": 1
+      },
+      {
+        "indexes": {
+          "0": 232605,
+          "1": 232755
+        },
+        "mode": "AUDIO",
+        "number": 2
+      }
+    ]
+  },
+  "directory_unassigned_tail": {
+    "start_lba": 232455,
+    "end_exclusive_lba": 232605,
+    "sectors": 150,
+    "inside_track_01": true,
+    "inside_pvd_volume": true,
+    "is_audio_pregap": false,
+    "owner_or_padding_reuse_approved": false
+  },
+  "next_layout_question_only": {
+    "extend_boot_in_place_sectors": 1,
+    "move_other_file": "SYSTEM.CNF",
+    "moved_file_bytes": 61,
+    "other_file_lbas_should_remain_unchanged": true,
+    "root_directory_lba": 22,
+    "track_or_volume_growth_required_if_destination_valid": false,
+    "implementation_performed": false
+  }
+}

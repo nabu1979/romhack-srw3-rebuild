@@ -1,0 +1,18 @@
+{
+  "schema": "srw3-index-cache-difference-validation-v1",
+  "standard_python_tests": 8,
+  "optimized_python_tests": 8,
+  "private_pair_test_skipped": false,
+  "emulator_launches": 0,
+  "public_path_and_address_scan_passed": true,
+  "all_difference_totals_retained": true,
+  "original_inputs_unchanged_hash_checks": true,
+  "public_file_sha256": {
+    "REPORT_ja.md": "517f4171a33e56996f267086945f56b82c722c827997cd8739e93c8dbe2848c7",
+    "classify_differences.py": "dad514d9350b0e28204f5f1c05366c2d9e95e4939c65d0d2e548b55a6ba7e9b5",
+    "evidence.json": "a9b47709cf48af5018d09f7d2f40b63e51a8ab21d1f1aea7b9f57b2def163074",
+    "test_classify_differences.py": "fff2035aa551dd3b13ab775717b211bebd136edd11d3b3848d8fd1adba85a5fb",
+    "tests-normal.txt": "9e0c6904e6cacaabba600cbbaa2b7a055b2cd071481f29e539396f8e447fb9aa",
+    "tests-optimized.txt": "16787229e55e10a2b61f2d692f29477df26a78a7b0153eb2165e1aa33c3837cb"
+  }
+}
