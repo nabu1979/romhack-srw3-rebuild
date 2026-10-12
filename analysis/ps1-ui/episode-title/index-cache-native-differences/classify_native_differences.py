@@ -50,6 +50,15 @@ def ranges(categories, length, exclusive=False):
     return spans
 
 
+def physical_stack_interval(first, last_exclusive, length=RAM_BYTES):
+    need(type(first) is type(last_exclusive) is int and 0 <= first < last_exclusive <= 1 << 32, 'Invalid recorded stack interval')
+    need(type(length) is int and length > 0 and length & (length - 1) == 0, 'Power-of-two RAM length required')
+    lo = first & (length - 1)
+    hi = lo + last_exclusive - first
+    need(0 <= lo < hi <= length, 'Recorded stack interval crosses physical RAM boundary')
+    return [lo, hi]
+
+
 def owner(address, spans, fallback):
     return next((name for lo, hi, name in spans if lo <= address < hi), fallback)
 
@@ -112,6 +121,10 @@ def checkpoint_conditions(a, b, ma, mb, spec):
     for offset, count in spec['palette_groups']:
         x, y = [list(struct.unpack_from('<' + str(count) + 'H', r, offset)) for r in (a, b)]
         palette.append(rotations(x, y))
+    derived_palette = []
+    for offset, count in spec.get('derived_palette_groups', []):
+        x, y = [list(struct.unpack_from('<' + str(count) + 'H', r, offset)) for r in (a, b)]
+        derived_palette.append(rotations(x, y))
     public = {'gpu_software_queue_empty_in_both': empty,
               'gpu_residue_callbacks_are_source_identified': known,
               'frame_delta': frame_delta, 'vblank_delta': vblank_delta,
@@ -121,9 +134,10 @@ def checkpoint_conditions(a, b, ma, mb, spec):
               'registered_interrupt_stack_top_unchanged': stack,
               'palette_group_lengths': [n for _, n in spec['palette_groups']],
               'palette_groups_are_exact_cyclic_permutations': all(palette),
+              'derived_palette_groups_are_exact_cyclic_permutations': bool(derived_palette) and all(derived_palette),
               'metadata_different_state_field_names': [k for k in sorted(set(ma.get('state', {})) | set(mb.get('state', {}))) if ma.get('state', {}).get(k) != mb.get('state', {}).get(k)]}
     detail = {'gpu_cursors': cursors, 'gpu_callback_values': callbacks,
-              'palette_rotation_offsets': palette}
+              'palette_rotation_offsets': palette, 'derived_palette_rotation_offsets': derived_palette}
     return public, detail
 
 
@@ -159,7 +173,10 @@ def analyze(exe_path, control, candidate, spec_path, prior_path, build_path):
         for span in spec['source_spans']:
             start = span['start'] - image_base + 2048
             need(sha(data[start:start + span['end'] - span['start']]) == span['sha256'], 'Native built executable changed source witness')
+    for basis in spec.get('additional_owner_evidence', []):
+        need(sha(Path(basis['path']).read_bytes()) == basis['sha256'], 'Additional owner evidence identity mismatch')
     native = spec['native']
+    need([physical_stack_interval(*row) for row in native['raw_native_stack_ranges']] == native['corrected_native_stack_ranges'], 'Recorded stack exclusive end mismatch')
     need(native['reserved_bytes'] == 2048 and native['metadata_bytes'] == native['tail_bytes'] == 64, 'Native reserved owner structure')
     need(native['helper_bytes'] == build['helper']['bytes'] and native['copy_bytes'] == build['helper']['copy_bytes'], 'Native helper structure mismatch')
     need(native['metadata_bytes'] + native['copy_bytes'] + native['tail_bytes'] == native['reserved_bytes'], 'Reserved owner byte total')
@@ -201,7 +218,7 @@ def analyze(exe_path, control, candidate, spec_path, prior_path, build_path):
         private_rows.append({'checkpoint': stem, 'ranges': grouped(changed),
                              'changed_bytes': [{'address': p, 'control': x, 'candidate': y, 'native_category': old, 'owner_category': new} for p, x, y, old, new in changed], **condition_details})
         hashes.append({'checkpoint': stem, 'control': sha(a), 'candidate': sha(b)})
-    summary = {key: native[key] for key in ('reserved_bytes', 'metadata_bytes', 'helper_bytes', 'padding_bytes', 'tail_bytes', 'hook_word_slots', 'hook_word_storage_bytes', 'expected_hook_changed_bytes', 'exe_header_changed_bytes', 'exe_pre_append_changed_bytes')}
+    summary = {key: native[key] for key in ('reserved_bytes', 'metadata_bytes', 'helper_bytes', 'padding_bytes', 'tail_bytes', 'hook_word_slots', 'hook_word_storage_bytes', 'expected_hook_changed_bytes', 'exe_header_changed_bytes', 'exe_pre_append_changed_bytes', 'legacy_native_stack_empty_range_count')}
     summary.update({'heap_base_increase_bytes': native['candidate_heap_base'] - native['control_heap_base'], 'heap_size_decrease_bytes': native['control_heap_size'] - native['candidate_heap_size'], 'heap_end_unchanged': native['control_heap_base'] + native['control_heap_size'] == native['candidate_heap_base'] + native['candidate_heap_size']})
     clock_offsets = sorted({row['frame_delta_minus_vblank_delta'] for row in public_rows})
     result = {'schema': 'srw3-native-index-owner-classification-v1',
@@ -217,6 +234,7 @@ def analyze(exe_path, control, candidate, spec_path, prior_path, build_path):
               'original_exe_sha256': sha(exe), 'private_spec_sha256': sha(spec_bytes),
               'native_comparison_sha256': sha(prior_bytes), 'native_build_sha256': sha(build_bytes),
               'prior_owner_spec_sha256': spec['prior_owner_spec_sha256'],
+              'additional_owner_evidence': [{'name': x['name'], 'sha256': x['sha256']} for x in spec.get('additional_owner_evidence', [])],
               'trace_sha256': spec['trace_sha256'],
               'limitations': spec['public_limitations']}
     return result, {'schema': result['schema'], 'checkpoints': private_rows, 'classification_spec': spec}

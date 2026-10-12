@@ -4,7 +4,7 @@ from pathlib import Path
 import struct
 import unittest
 from classify_native_differences import (CHECKPOINTS, analyze, checkpoint_conditions,
-                                         classify, grouped, ranges, rotations)
+                                         classify, grouped, ranges, rotations, physical_stack_interval)
 
 
 class NativeOwnerTests(unittest.TestCase):
@@ -23,6 +23,24 @@ class NativeOwnerTests(unittest.TestCase):
         old, new, matrix, changes = classify(bytes(4), bytes([1]*4), categories, categories)
         self.assertEqual(new['native'], 2)
         self.assertEqual(new['source'], 2)
+
+    def test_stack_interval_ordinary(self):
+        self.assertEqual(physical_stack_interval(0x1008, 0x1020, 256), [8, 32])
+
+    def test_stack_interval_exact_ram_end(self):
+        self.assertEqual(physical_stack_interval(0x10e8, 0x1100, 256), [232, 256])
+        coarse = [{'name': 'prior_stack', 'ranges': [[224, 256]]}]
+        refined = [{'name': 'native_stack', 'ranges': [physical_stack_interval(0x10e8, 0x1100, 256)]}, *coarse]
+        a, b = bytes(256), bytes(255) + b'X'
+        old, new, matrix, changed = classify(a, b, coarse, refined)
+        self.assertEqual(matrix, {'prior_stack': {'native_stack': 1}})
+        self.assertEqual(sum(old.values()), sum(new.values()))
+        self.assertEqual(len(changed), 1)
+
+    def test_stack_interval_actual_wrap_rejected(self):
+        for first, last in [(0x10e8, 0x1104), (0x10e8, 0x1004), (0x1000, 0x1000)]:
+            with self.subTest(first=first, last=last), self.assertRaises(ValueError):
+                physical_stack_interval(first, last, 256)
 
     def test_empty_diff(self):
         old, new, matrix, changed = classify(b'abc', b'abc', [], [])

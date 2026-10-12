@@ -1446,15 +1446,15 @@
     }
   },
   "native_cache_media_trial": {
-    "schema": "srw3-native-index-result-v1",
-    "verdict": "INCOMPLETE: exact BIOS reader resolved; original fast memory-card return was not instrumented before scope entry",
-    "native_ab_pass": false,
-    "native_speed_result": null,
+    "schema": "srw3-native-index-result-v2",
+    "verdict": "PASS bounded native media A/B observation; whole-RAM/audio/input and all-game equivalence not claimed",
+    "latest_revision": 7,
+    "native_ab_pass": true,
     "control_completed": true,
-    "candidate_completed": false,
-    "trial_processes": 8,
-    "trial_guest_observation_starts": 7,
-    "compiler_only_processes": 4,
+    "candidate_completed": true,
+    "trial_processes": 10,
+    "trial_guest_observation_starts": 9,
+    "compiler_only_processes": 5,
     "compiler_only_guest_cycles_advanced": 0,
     "prior_host_trial_processes_preserved": 4,
     "static_tests": {
@@ -1462,64 +1462,134 @@
       "abi_paths": 860,
       "generated_instructions_covered": 477,
       "build": 4,
-      "observer_checks": 102,
+      "observer_checks": 113,
       "normal_optimized_identical": true,
-      "luajit_host_cases": 71,
+      "luajit_host_cases": 82,
       "luajit_maximum_upvalues": 54
     },
-    "control_measurements": {
-      "cold_boot_to_stop_guest_cycles": 6933022128,
-      "cold_boot_to_stop_vsyncs": 12284,
-      "cd_reads": 16,
-      "sectors": 213,
-      "effect_headers": 4,
-      "window_guest_cycles": 304124422,
-      "window_vsyncs": 539,
-      "black_focus_guest_cycles": 212690496,
-      "black_focus_vsyncs": 377,
-      "post_focus_sound_wait_guest_cycles": 91433926,
-      "post_focus_sound_wait_vsyncs": 162
+    "native_control_minus_candidate": {
+      "cold_boot_to_stop_guest_cycles": 45151839,
+      "cold_boot_to_stop_vsyncs": 80,
+      "window_guest_cycles": 27091986,
+      "window_vsyncs": 48,
+      "black_focus_guest_cycles": 27087720,
+      "black_focus_vsyncs": 48,
+      "post_focus_sound_wait_guest_cycles": 4266,
+      "post_focus_sound_wait_vsyncs": 0,
+      "cd_reads": 3,
+      "sectors": 3
     },
-    "candidate_partial": {
-      "whole_exe_load": true,
-      "bootstrap_copy_hash": true,
-      "copy_word_stores": 480,
-      "flushcache_call_return": true,
-      "bss_preservation": true,
-      "heap_base_and_size": true,
-      "helper_bytes_intact_at_stop": true,
-      "helper_padding_and_tail_zero_at_stop": true,
-      "global_table_at_stop": "0xffffffff",
-      "whole2048_arena_equals_after_init_at_stop": true,
-      "exact_bios_epc_reader_verified": true,
-      "helper_entry_irq_active_helpers": 0,
-      "scope_first_instruction_executed_before_stop": false,
-      "fast_card_return_source_identified": true,
-      "fast_card_return_directly_observed": false
+    "startup_boundary_measurements": {
+      "cache_bios_system_verified": {
+        "control_guest_cycles": 288364563,
+        "candidate_guest_cycles": 288364563,
+        "candidate_minus_control": 0
+      },
+      "cache_bios_boot_header_verified": {
+        "control_guest_cycles": 372459827,
+        "candidate_guest_cycles": 373024308,
+        "candidate_minus_control": 564481
+      },
+      "cache_bios_boot_payload_verified": {
+        "control_guest_cycles": 579593830,
+        "candidate_guest_cycles": 580158260,
+        "candidate_minus_control": 564430
+      },
+      "native_exe_verified": {
+        "control_guest_cycles": 581622908,
+        "candidate_guest_cycles": 582230847,
+        "candidate_minus_control": 607939
+      }
     },
-    "native_target_checks": {
-      "header3_skip": false,
-      "decode277353_bytes": false,
-      "vm_bgm_unit25": false,
-      "gameplay_checkpoints": false,
-      "whole_ram_seven_boundaries": false
+    "native_overhead": {
+      "bootstrap_to_original_entry_guest_cycles": 14559,
+      "copy_guest_cycles": 6720,
+      "flush_guest_cycles": 7815,
+      "post_heap_init_guest_cycles": 426,
+      "helper_calls": {
+        "async": {
+          "calls": 27,
+          "guest_cycles": 2666,
+          "maximum_guest_cycles": 319,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "fill": {
+          "calls": 15,
+          "guest_cycles": 1845,
+          "maximum_guest_cycles": 579,
+          "maximum_stack_bytes": 48,
+          "bios_k0_updates": 0
+        },
+        "init": {
+          "calls": 1,
+          "guest_cycles": 426,
+          "maximum_guest_cycles": 426,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "scope": {
+          "calls": 14945,
+          "guest_cycles": 866884,
+          "maximum_guest_cycles": 120,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "sync": {
+          "calls": 15,
+          "guest_cycles": 984,
+          "maximum_guest_cycles": 72,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        }
+      },
+      "helper_instruction_fetches": 361221,
+      "helper_bytes": 1832,
+      "copy_bytes": 1920,
+      "bootstrap_bytes": 76,
+      "register_contract": "Declared native outputs permitted; remaining GPR/SP/HI/LO checked, with k0 changes restricted to individually observed pinned BIOS resume paths. No-IRQ k0 remains unchanged."
+    },
+    "target_equivalence": {
+      "load_window_nonremoved_payload_ranges_equal": true,
+      "outside_window_sdk_requests_equal": true,
+      "decode_count": 12,
+      "decode_bytes": 277353,
+      "decode_bytes_equal": true,
+      "vm_sound_bgm_unit_order_equal": true,
+      "unit_placements": 25,
+      "semantic_gameplay_bytes_per_checkpoint": 7656,
+      "semantic_gameplay_checkpoints": 4,
+      "bgm_state_equal_at_all_checkpoints": true,
+      "full_ram_equal": false,
+      "private_difference_detail_sha256": "9f70cfd543b0e9123035a726f2a2f70e8a3d13c2b17b8bb9054ce0271892fd60",
+      "classification_is_not_a_mask_or_safety_exemption": true
+    },
+    "actual_irq_coverage": {
+      "reader_count": 32,
+      "all_before_entry_callback": true,
+      "active_helper_count": 0,
+      "normal_return_count": 0,
+      "card_fast_return_count": 32,
+      "active_helper_k0_updates": 0,
+      "real_inside_helper_irq_validated": false
     },
     "protected_inputs_media_cards_unchanged": true,
+    "host_cache_code_or_data_writes": 0,
+    "global_table_writes": 0,
     "unresolved": [
-      "Source-identified fast memory-card IRQ return not directly instrumented",
-      "Complete fixed-BIOS helper preservation/k0 accounting",
-      "Complete reserved-owner and target A/B observation",
+      "Whole-RAM owner/semantic residuals",
       "Non-target XA sector progression",
-      "Whole-RAM/input/audio semantic equivalence"
+      "Audio sample/listening equivalence",
+      "Input-arrival and frame/random effects",
+      "Real IRQ strictly inside helper; all-game/reset/hardware coverage"
     ],
     "private_evidence_sha256": {
-      "observer_checks": "51f6261fd898b27bd5ebd55aa6885c26c9f4871e1bc1a56d949a9d6a40625ee0",
-      "luajit_gate": "64e64dfdfdb9e335d21229cab3f0a6ef4f4f3955095bf6e86d3defa284cd94a9",
+      "observer_checks": "0af07817b89aa0900349c055a6fe3aff62efc788b045e2dddf32fe4a0e92fb60",
+      "luajit_gate": "f6c9164234575756f2cbcd8de1f47af5ae5c0ec05c208644647724923cacc9ee",
       "control_trace": "7a933bc686f69b2aa25236d9f60203ce3df747e6969becd4a8179e6e7ab6063a",
-      "control_run": "35f000abf4f2c9096af9516d4247642e71f7cfa033f5e6fded9a26edf0d1f740",
-      "candidate_trace": "e7e24476d99e79874534fa587848dd9ed63d446a7b17f61c46dd75618c3445f7",
-      "candidate_run": "7ccf23fb5df20d7d3e8752147f17462e1c899d1c5c5396fd2a477e14e6bba05b",
-      "candidate_arena_after_init": "cc241cb596748e0630cdf09bc6badf971f12dc79c02865d353531acd59396293",
+      "control_run": "5cdde1bc6c25c05fc10c5aeb48bdb9eab5d13d9c9b841f0d889d79ad504cc34f",
+      "candidate_trace": "eb642fb75f4a859dca7787b0c52c4042f70f213f7c52d93d61b1e28706dac86a",
+      "candidate_run": "28b734160f82e2fff3692ecd77aa55a059eea75e07bdeb98f628773e157d4ef6",
       "independent_media_review": "27feb277289815c9fb56711258dd779587132699e631efa2c710b414e2119819",
       "freezes": {
         "1": "63384f9ddba54775bcb20a4865fbc1889288b0070df1d216183ac55f37a20b26",
@@ -1527,9 +1597,64 @@
         "3": "d1b24b238e7b11b8b0faed73c75eb08442392253ed7208e552e8843da441b30f",
         "4": "4e9084f65d2b460dc4b34814ca7fe4650f6dd0860a4b4a229b449f80d70041f8",
         "5": "12f229cb5a5fd236e77397e6d93d539407461c091e785198851bd2b8b8936b7a",
-        "6": "3447cd4443b3290064afa9077dd12fbbddb3129ee834b7ccc3bde62d44a7223d"
+        "6": "3447cd4443b3290064afa9077dd12fbbddb3129ee834b7ccc3bde62d44a7223d",
+        "7": "59877eecb402272c5a69eb8ec7a6a6648fa720a1aa067f97ba6e3667304f7f98"
       }
     },
-    "latest_revision": 6
+    "comparison_sha256": "83d8e3fcb934012df07cfee2a70cc9733c03e44cbb60e06cd2886733fa09c393"
+  },
+  "native_cache_ram_classification": {
+    "schema": "srw3-native-owner-classification-validation-v1",
+    "status": "SEVEN_BOUNDARY_RECLASSIFICATION_COMPLETE; ALL_COUNTS_MATCH; NO_FULL_EQUIVALENCE_CLAIM",
+    "emulator_launches": 0,
+    "input_mutations": 0,
+    "input_pair": "native-07",
+    "checkpoints": 7,
+    "source_witnesses": 24,
+    "source_witness_checks_in_fourteen_ram_snapshots": 336,
+    "source_witnesses_verified_in_original_and_both_build_executables": true,
+    "whole_ram_difference_bytes": [
+      1963,
+      2046,
+      2363,
+      2246,
+      2877,
+      2849,
+      2775
+    ],
+    "original_native_category_counts_match": true,
+    "native_to_owner_transition_totals_match": true,
+    "corrected_stack_end_changed_bytes_by_checkpoint": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tests": {
+      "normal": {
+        "run": 15,
+        "passed": 15,
+        "skipped": 0
+      },
+      "optimized": {
+        "run": 15,
+        "passed": 15,
+        "skipped": 0
+      }
+    },
+    "native_comparison_sha256": "83d8e3fcb934012df07cfee2a70cc9733c03e44cbb60e06cd2886733fa09c393",
+    "private_spec_sha256": "3134261e41f2fdca816c9e491f63815c01a5c6772b4fea6be713900f1281ae37",
+    "private_detail_sha256": "274fa5ec5dfe131d96d9fe500ea2000683d5da6783b213b3378f0546cad85312",
+    "file_sha256": {
+      "classify_native_differences.py": "e9d8c883c1bf10bc909c38699276737e3d541dee5519d4c42a794495df1a022c",
+      "test_classify_native_differences.py": "a685921883910c4068e9f2597a7e1d96250d5aef156a340e2fe17200ea1246a7",
+      "evidence.json": "5fb068bfb91a1d3ebe94e8241f42d8032f9debfd5867b5be612a85b59ea166fc",
+      "REPORT_ja.md": "66ea1cf35828bd59a631b98e96e527d26c1812cec9306d10502850638eb649a2",
+      "tests-normal.txt": "0f33178094f5d9e5724edad55f769a53a77c6f621455b6b65fad2ce0e1d43b97",
+      "tests-optimized.txt": "a295c9d3d3d0d4b75df0183479b0a076c4cec593f32acd1a6a8aa68c2ac8629b"
+    }
   }
 }

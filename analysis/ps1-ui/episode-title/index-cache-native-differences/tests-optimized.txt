@@ -1,0 +1,20 @@
+test_all_differences_and_transition_totals (test_classify_native_differences.NativeOwnerTests.test_all_differences_and_transition_totals) ... ok
+test_conditions_do_not_discard_unexplained_differences (test_classify_native_differences.NativeOwnerTests.test_conditions_do_not_discard_unexplained_differences) ... ok
+test_conditions_retested (test_classify_native_differences.NativeOwnerTests.test_conditions_retested) ... ok
+test_duplicate_category_rejected (test_classify_native_differences.NativeOwnerTests.test_duplicate_category_rejected) ... ok
+test_empty_diff (test_classify_native_differences.NativeOwnerTests.test_empty_diff) ... ok
+test_frozen_native_pair_if_present (test_classify_native_differences.NativeOwnerTests.test_frozen_native_pair_if_present) ... ok
+test_grouping_preserves_both_labels_and_gaps (test_classify_native_differences.NativeOwnerTests.test_grouping_preserves_both_labels_and_gaps) ... ok
+test_invalid_ranges_rejected (test_classify_native_differences.NativeOwnerTests.test_invalid_ranges_rejected) ... ok
+test_length_rejected (test_classify_native_differences.NativeOwnerTests.test_length_rejected) ... ok
+test_overlapping_source_owners_rejected (test_classify_native_differences.NativeOwnerTests.test_overlapping_source_owners_rejected) ... ok
+test_priority_preserves_native_region_over_owner (test_classify_native_differences.NativeOwnerTests.test_priority_preserves_native_region_over_owner) ... ok
+test_rotation_order_sensitive (test_classify_native_differences.NativeOwnerTests.test_rotation_order_sensitive) ... ok
+test_stack_interval_actual_wrap_rejected (test_classify_native_differences.NativeOwnerTests.test_stack_interval_actual_wrap_rejected) ... ok
+test_stack_interval_exact_ram_end (test_classify_native_differences.NativeOwnerTests.test_stack_interval_exact_ram_end) ... ok
+test_stack_interval_ordinary (test_classify_native_differences.NativeOwnerTests.test_stack_interval_ordinary) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.745s
+
+OK

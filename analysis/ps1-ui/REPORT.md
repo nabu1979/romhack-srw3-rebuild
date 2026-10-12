@@ -2,13 +2,15 @@
 
 ## 結論
 
-### 索引cacheのnative限定試作：比較は未成立
+### 索引cacheのnative限定A/B：短縮を実測
 
-媒体から1,832 Bのhelperを導入し、2,048 Bを明示予約した。9 sectorsの変更、自然boot、helperコピー/FlushCache、BSS保持、実heap引数まで確認した。対照06は539更新・213 sectorsで完了したが、candidate06は対象読込区間前で監視停止し、native短縮量は未確定。
+同じ第1話への遷移で、媒体から実行するnative cacheの負担込みで主な暗転読込区間が377→329更新（48更新、約12.7%減）。音声待ちを含む観測区間全体は539→491更新、索引読込み4→1、16→13 requests／213→210 sectorsとなった。実機秒数の保証ではない。
 
-helper入口の命令を読む4 BのBIOS割込処理は正確に観測したが、その後の復帰を監視が捉えず停止した。元memory-card fast-trackの別復帰経路をsourceと保存RAMから同定し、元EXE/固定BIOSとの一致と停止時の予約領域不変を確認した。fast-track復帰そのものの直接観測は未完了。破壊やhelperのABI違反が実証された結果ではないが、nativeの7境界RAM比較・状態同等性も未成立。過去のhost実装の48更新短縮をnativeの結果として扱わない。
+12件277,353 Bの展開結果、VM/BGM順、25配置、4境界のゲーム状態は一致した。cacheのhost側code/data書込みは0。短fade・英語削除は両run同一のruntime条件で、nativeへの常設統合は別工程。起動全体の80更新差には入力位相が含まれるため、load単独の短縮値と区別する。
 
-[試作・失敗経緯・次の限定修正](episode-title/index-cache-native/REPORT_ja.md)、[RAM分類の準備と未実測範囲](episode-title/index-cache-native-differences/REPORT_ja.md)。原媒体/本人saveは不変。公開物は自作code・集約・hashのみで、BIOS期待命令列、媒体、RAMと詳細traceは非公開入力として保持する。
+全RAMの1963〜2877 B差は捨てずに分類した。native hook・metadata・helperの意図差を区別したが、未分類heap/other、音声・stack・randomの影響は未証明。実IRQ32件はすべてhelper入口前で、helper内部割込みを実行確認したとは扱わない。
+
+[試作・比較・失敗経緯](episode-title/index-cache-native/REPORT_ja.md)、[全RAM差の内訳と限界](episode-title/index-cache-native-differences/REPORT_ja.md)。原媒体/本人saveは不変。公開は自作code・集約・hashのみ。実機・全話・reset等の保証や配布版への統合は未完了。
 
 [残るRAM差の分類](episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
 

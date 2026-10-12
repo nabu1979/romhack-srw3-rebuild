@@ -7,6 +7,7 @@ return function(C)
  local g,u8,u16,u32,bytes=C.g,C.u8,C.u16,C.u32,C.bytes
  local M=dofile(assert(os.getenv('PS1_NATIVE_CACHE_MANIFEST')))
  local biosPolicy=assert(M.bios_epc_policy);assert(biosPolicy.handler_address==0x26ac and #biosPolicy.handler_words==32 and biosPolicy.return_address==0x28dc and #biosPolicy.return_words==45,'Pinned private BIOS observation metadata')
+ assert(biosPolicy.card_fast_address==0x35b4 and #biosPolicy.card_fast_words==13,'Pinned private card fast-return metadata')
  local candidate=C.cfg.native_cache_candidate
  local ARENA,N,SLOT=0x8015d974,2048,0x8011d0fc
  local HELPER,TAIL,DATA,BIAS=0x8015d9b4,0x8015e134,0x8015d998,0x8015d400
@@ -123,16 +124,30 @@ return function(C)
   if not helperIrq then assert(not next(calls),'Unobserved BIOS return during active helper');return end
   assert(helperIrq.stage=='read'and g('k1')==helperIrq.context and u32(g('k1')+0x80)==helperIrq.epc,'Observed BIOS resume-PC load matches inspected EPC/context')
   for i,word in ipairs(biosPolicy.return_words)do assert(u32(biosPolicy.return_address+(i-1)*4)==word,'Pinned BIOS exception return sequence')end
-  helperIrq.stage='resume_loaded';emit('helper_bios_resume_load',{epc=helperIrq.epc,context=helperIrq.context,resume_pc=u32(g('k1')+0x80)})
+  helperIrq.stage='resume_loaded';helperIrq.return_path='normal';emit('helper_bios_resume_load',{epc=helperIrq.epc,context=helperIrq.context,resume_pc=u32(g('k1')+0x80),return_path='normal'})
  end)
- bp(0x2988,function()
-  if not helperIrq then assert(not next(calls),'Unobserved BIOS jump during active helper');return end
-  assert(helperIrq.stage=='resume_loaded'and u32(0x2988)==0x03400008 and u32(0x298c)==0x42000010 and g('k0')==helperIrq.epc,'Observed BIOS jr k0 agrees with loaded resume PC')
+ local function completeBiosReturn()
   local count=0;for name,t in pairs(helperIrq.owners)do
    assert(calls[name]==t,'Same active helper across individually observed BIOS exception')
    t.registers.k0=helperIrq.epc;metrics[name].bios_k0_updates=metrics[name].bios_k0_updates+1;count=count+1
   end
-  emit('helper_bios_k0_update',{resume_pc=helperIrq.epc,updated_active_helpers=count});helperIrq=nil
+  emit('helper_bios_k0_update',{resume_pc=helperIrq.epc,updated_active_helpers=count,return_path=helperIrq.return_path});helperIrq=nil
+ end
+ bp(0x2988,function()
+  if not helperIrq then assert(not next(calls),'Unobserved BIOS jump during active helper');return end
+  assert(helperIrq.stage=='resume_loaded'and helperIrq.return_path=='normal'and u32(0x2988)==0x03400008 and u32(0x298c)==0x42000010 and g('k0')==helperIrq.epc,'Observed BIOS jr k0 agrees with loaded resume PC')
+  completeBiosReturn()
+ end)
+ bp(0x35d8,function()
+  if not helperIrq then assert(not next(calls),'Unobserved card fast return during active helper');return end
+  assert(helperIrq.stage=='read'and g('k0')+8==helperIrq.context and u32(g('k0')+0x88)==helperIrq.epc,'Observed card fast resume-PC load matches inspected EPC/TCB')
+  for i,word in ipairs(biosPolicy.card_fast_words)do assert(u32(biosPolicy.card_fast_address+(i-1)*4)==word,'Pinned 52-byte card fast-return tail')end
+  helperIrq.stage='resume_loaded';helperIrq.return_path='card_fast';emit('helper_bios_resume_load',{epc=helperIrq.epc,context=helperIrq.context,resume_pc=u32(g('k0')+0x88),return_path='card_fast'})
+ end)
+ bp(0x35e0,function()
+  if not helperIrq then assert(not next(calls),'Unobserved card fast jump during active helper');return end
+  assert(helperIrq.stage=='resume_loaded'and helperIrq.return_path=='card_fast'and u32(0x35e0)==0x03400008 and u32(0x35e4)==0x42000010 and g('k0')==helperIrq.epc,'Observed card fast jr k0 agrees with loaded resume PC')
+  completeBiosReturn()
  end)
  local function arenaAccess(a,n,cause,kind)
   if not ready then return end

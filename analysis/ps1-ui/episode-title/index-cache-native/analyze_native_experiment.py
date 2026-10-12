@@ -24,7 +24,7 @@ def baseline_contract(rows,reference):
 
 def validate_run(directory,candidate):
  directory=Path(directory);manifest=json.loads((directory/'run.json').read_text());rows=read_rows(directory/'events.jsonl')
- need(manifest['schema']=='srw3-native-index-run-v1'and manifest['mode']==('candidate'if candidate else'control')and manifest['revision']in (1,2,3,4,5,6),'Native run identity/revision')
+ need(manifest['schema']=='srw3-native-index-run-v1'and manifest['mode']==('candidate'if candidate else'control')and manifest['revision']in (1,2,3,4,5,6,7),'Native run identity/revision')
  revision=manifest['revision']
  need(manifest['returncode']==0 and not manifest['timed_out']and manifest['emulator_launch_count']==1 and not manifest['launch_error'],'One successful natural cold boot')
  need(manifest['inputs_unchanged']and manifest['source_freeze_unchanged']and all(manifest['card_copies_unchanged'].values()),'Frozen media/source/cards unchanged')
@@ -52,6 +52,9 @@ def validate_run(directory,candidate):
   for entry,read,load,update in zip(irq_entries,bios_reads,resume_loads,k0_updates):
    need(entry['seq']<read['seq']<load['seq']<update['seq']and entry['epc']==read['cp0_epc']==load['epc']==load['resume_pc']==update['resume_pc'],'Individually matched IRQ EPC/resume/k0 stages')
    need(entry['cause']==read['cp0_cause']and entry['active_helper']==bool(read['active_helpers'])and update['updated_active_helpers']==len(read['active_helpers']),'Exact active-helper BIOS k0 accounting')
+   if revision>=7:
+    known_paths={'normal':(0x2900,0x2988),'card_fast':(0x35d8,0x35e0)};path=load.get('return_path')
+    need(path in known_paths and update.get('return_path')==path and(load['cpu_pc'],update['cpu_pc'])==known_paths[path],'Only exact normal or known card fast return path')
   need(sum(x['updated_active_helpers']for x in k0_updates)==sum(m['bios_k0_updates']for m in metrics.values()),'BIOS-owned k0 changes reconstruct from helper metrics')
   for read,admitted in zip(bios_reads,bios_admitted):
    need(read['seq']+1==admitted['seq']and read['reader_pc']==0x2708 and read['reader_word']==0x8c620000 and read['width']==admitted['width']==4,'Exact pinned BIOS reader instruction and word width')
@@ -103,6 +106,7 @@ def validate_run(directory,candidate):
  need(len(tail)==int(candidate)and all(x['inferred_stream_lba']==232455 and x['phase']=='boot_media'for x in tail),'One authorized BIOS tail-sector transfer within verified observations')
  return manifest,rows,summary,{'cold_boot_to_stop_guest_cycles':complete['cycles']-armed['cycles'],'cold_boot_to_stop_vsyncs':complete['frame']-armed['frame'],
   'bios_epc_instruction_reads':len(bios_reads),'bios_epc_reads_with_active_helper':sum(bool(x['active_helpers'])for x in bios_reads),'bios_epc_reads_at_unobserved_helper_entry':sum(bool(x.get('matches_helper_entry'))and not x['matching_entry_callback_active']for x in bios_reads),
+  'bios_return_path_counts':{path:sum(x.get('return_path')==path for x in rows if x['kind']=='cache_helper_bios_k0_update')for path in ['normal','card_fast']},
   'cd_reads':len(reads),'sectors':sum(x['sectors']for x in reads),'effect_headers':len(headers),'window_guest_cycles':end['cycles']-start['cycles'],'window_vsyncs':end['frame']-start['frame'],
   'black_focus_guest_cycles':focus['cycles']-start['cycles'],'black_focus_vsyncs':focus['frame']-start['frame'],'black_focus_read_calls':len(before_focus),'black_focus_read_sectors':sum(x['sectors']for x in before_focus),
   'post_focus_sound_wait_guest_cycles':end['cycles']-focus['cycles'],'post_focus_sound_wait_vsyncs':end['frame']-focus['frame'],'observed_cd_dma_starts':summary['cd_dma_starts'],'requested_cd_dma_byte_upper_bound':sum(x.get('requested_byte_upper_bound',x.get('bytes',0))for x in cdDma),'verified_bios_and_target_payload_sectors':len(payloadDma),'verified_bios_and_target_exact_bytes':sum(x['bytes']for x in exactDma),'target_prefix_bytes':sum(x['bytes']for x in prefixDma),'unverified_non_target_dma_starts':len(unverifiedDma),'non_target_stream_progression_verified':not bool(unverifiedDma)if revision<4 else False,'cd_dma_by_phase':summary['dma_phases'],'cd_commands':summary['cd_commands'],'cd_commands_by_phase':summary['cd_command_phases'],'native_overhead':overhead}

@@ -44,12 +44,12 @@ def syntax(path):
  lib.lua_close.argtypes=[ctypes.c_void_p];state=lib.luaL_newstate()
  try:need(lib.luaL_loadfilex(state,os.fsencode(path),None)==0,'Lua syntax: '+str(lib.lua_tolstring(state,-1,None)))
  finally:lib.lua_close(state)
-def check_compiler_gate(evidence,app,source_bytes,revision=6):
+def check_compiler_gate(evidence,app,source_bytes,revision=7):
  need(evidence.get('schema')=='srw3-native-observer-luajit-gate-v1'and evidence.get('revision')==revision,'Native observer compiler evidence identity')
  need(evidence.get('passed')is True and evidence.get('returncode')==0 and evidence.get('inputs_unchanged')is True,'Same-runtime LuaJIT gate passed')
  need(evidence.get('guest_cycles_before')==evidence.get('guest_cycles_after')==0 and evidence.get('game_trial_launches')==0,'Compiler-only zero guest cycles')
- need(evidence.get('compiler_process_count')==1 and evidence.get('total_revision_compiler_processes')==2,'Separate compiler validation process accounting')
- need(evidence.get('host_callback_cases')==(42 if revision==5 else 71) and evidence.get('closure_upvalue_limit')==55 and evidence.get('archived04_rejection_required')is True,'Same-runtime host callback and negative compiler gates')
+ need(evidence.get('compiler_process_count')==1 and evidence.get('total_revision_compiler_processes')==(1 if revision==7 else 2),'Separate compiler validation process accounting')
+ need(evidence.get('host_callback_cases')==(42 if revision==5 else(71 if revision==6 else 82)) and evidence.get('closure_upvalue_limit')==55 and evidence.get('archived04_rejection_required')is True,'Same-runtime host callback and negative compiler gates')
  need(evidence.get('app_sha256')==digest(app),'Compiler runtime equals trial runtime')
  need(evidence.get('source_sha256')=={name:sha(content)for name,content in source_bytes.items()},'Compiler-tested source identities equal planned runtime')
  need(all(digest(path)==h for path,h in evidence['protected_input_sha256'].items()),'Compiler inputs remain unchanged')
@@ -64,12 +64,15 @@ def lua(value):
  raise ValueError('Unsupported Lua manifest value')
 def word(exe,address):return struct.unpack_from('<I',exe,2048+address-0x80010000)[0]
 
-def bios_epc_policy(bios):
+def bios_epc_policy(bios,revision=7):
  raw=Path(bios).read_bytes();need(sha(raw)=='23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f','Pinned OpenBIOS observer source')
  result={'bios_sha256':sha(raw),'vectors_source_blob':'70367583247abc3782759ab13266350af5b48f23'}
  for name,address,offset,length,expected in [('handler',0x26ac,0x20118,128,'107930187ee7ddd1bb31a42aca5df2a523338b92a8a7d794ff8d5ae5cff0b68a'),('return',0x28dc,0x20348,180,'68f0225533e8ffae4f7bd36e0f660b672f3728fbc3d023a0b10fdd062a811fc0')]:
   section=raw[offset:offset+length];need(len(section)==length and sha(section)==expected,'Pinned BIOS '+name+' sequence hash')
   result[name+'_address']=address;result[name+'_words']=list(struct.unpack('<'+'I'*(length//4),section))
+ if revision>=7:
+  section=raw[0x21020:0x21020+52];need(len(section)==52 and sha(section)=='f0cbd68bfe88f9588ab2d83de94160a4331a94a949bd56641aa0b3c90983516f','Pinned BIOS card fast-return tail hash')
+  result['card_fast_address']=0x35b4;result['card_fast_words']=list(struct.unpack('<13I',section))
  return result
 
 def check_build(manifest):
@@ -143,8 +146,8 @@ def transform(source):
  need(not re.search(r'regs\.(?:pc|GPR\.n\[[^]]+\])\s*=',source),'No PC/GPR assignments')
  return source
 
-def prepare(build_manifest,revision=6):
- need(isinstance(revision,int)and revision in (1,2,3,4,5,6),'Only explicit native revisions1/2/3/4/5/6; prior freezes/runs cannot be overwritten')
+def prepare(build_manifest,revision=7):
+ need(isinstance(revision,int)and revision in (1,2,3,4,5,6,7),'Only explicit native revisions1/2/3/4/5/6/7; prior freezes/runs cannot be overwritten')
  build_manifest=Path(build_manifest).resolve();build=json.loads(build_manifest.read_text());gates=check_build(build)
  frozen=PRIVATE/('frozen-%02d'%revision);need(not os.path.lexists(frozen),'Fresh frozen directory only')
  baseline=ROOT/'episode-title/fade-control/private/short-fades-01'
@@ -165,7 +168,7 @@ def prepare(build_manifest,revision=6):
  conf=dict(build['observer']);conf.update(helper=build['helper'],bootstrap=build['bootstrap'])
  with paths['control_disc'].open('rb')as f:f.seek(230643*2352+24);system=f.read(61)
  need(sha(system)==build['system_cnf_sha256'],'Unchanged SYSTEM.CNF source bytes');conf['system_cnf_hex']=system.hex()
- if revision==6:conf['bios_epc_policy']=bios_epc_policy(paths['bios'])
+ if revision>=6:conf['bios_epc_policy']=bios_epc_policy(paths['bios'],revision)
  manifest_lua='return '+lua(conf)+'\n';compiler_validation=None
  if revision>=5:
   evidence_path=PRIVATE/('observer-notes/luajit-gate-revision%02d.json'%revision)
@@ -197,20 +200,22 @@ def prepare(build_manifest,revision=6):
   before_sources=previous['frozen_source_sha256'];after_sources=manifest['frozen_source_sha256']
   need(set(before_sources)==set(after_sources),'Recovery does not add/remove runtime sources')
   changed=sorted(name for name in before_sources if before_sources[name]!=after_sources[name])
-  need(changed==(['native-manifest.lua','observe_native_cache.lua']if revision==6 else['observe_native_cache.lua']),'Only authorized runtime observer sources may change in recovery')
+  need(changed==(['native-manifest.lua','observe_native_cache.lua']if revision>=6 else['observe_native_cache.lua']),'Only authorized runtime observer sources may change in recovery')
   if revision==6:
    original_conf=dict(conf);original_conf.pop('bios_epc_policy');need(sha(('return '+lua(original_conf)+'\n').encode())==before_sources['native-manifest.lua'],'Only private BIOS observation metadata added to native manifest')
+  if revision==7:
+   original_conf=dict(conf);original_conf['bios_epc_policy']=dict(conf['bios_epc_policy']);original_conf['bios_epc_policy'].pop('card_fast_address');original_conf['bios_epc_policy'].pop('card_fast_words');need(sha(('return '+lua(original_conf)+'\n').encode())==before_sources['native-manifest.lua'],'Only private 52-byte fast-tail metadata added')
   need(previous['runs']==manifest['runs'],'Display/native manifests/assets/cards/input configuration unchanged')
   allowed_source_changes={'addon','preparer','runner','analyzer'}
   need(set(previous['input_sha256'])==set(hashes),'Recovery input inventory unchanged')
   need(all(hashes[k]==v for k,v in previous['input_sha256'].items()if k not in allowed_source_changes),'Native build/media/display/model/environment inputs unchanged')
-  manifest['observer_recovery']={'previous_revision':revision-1,'previous_freeze_sha256':digest(previous_path),'changed_runtime_sources':changed,'all_run_setup_hashes_identical':True,'scope':'Exact pinned BIOS EPC instruction reader and HI/LO preservation observation only; native code/media unchanged'if revision==6 else'Observer CD counter storage consolidation for LuaJIT upvalue limit; media/native code and conditions unchanged'if revision==5 else'Bounded CD observer accounting correction only; media/native code unchanged'}
+  manifest['observer_recovery']={'previous_revision':revision-1,'previous_freeze_sha256':digest(previous_path),'changed_runtime_sources':changed,'all_run_setup_hashes_identical':True,'scope':'Known pinned 52-byte card fast-return tail observation only; native code/media unchanged'if revision==7 else'Exact pinned BIOS EPC instruction reader and HI/LO preservation observation only; native code/media unchanged'if revision==6 else'Observer CD counter storage consolidation for LuaJIT upvalue limit; media/native code and conditions unchanged'if revision==5 else'Bounded CD observer accounting correction only; media/native code unchanged'}
  (frozen/'freeze.json').write_text(json.dumps(manifest,indent=2)+'\n')
  need({k:digest(p)for k,p in paths.items()}==hashes,'Protected inputs unchanged during freeze')
  return manifest
 
 if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--build-manifest',type=Path);p.add_argument('--freeze',action='store_true');p.add_argument('--describe-interface',action='store_true');p.add_argument('--revision',type=int,choices=[1,2,3,4,5,6],default=6);a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--build-manifest',type=Path);p.add_argument('--freeze',action='store_true');p.add_argument('--describe-interface',action='store_true');p.add_argument('--revision',type=int,choices=[1,2,3,4,5,6,7],default=7);a=p.parse_args()
  if a.describe_interface:print(json.dumps(INTERFACE,indent=2))
  else:
   need(a.freeze and a.build_manifest,'Explicit --freeze --build-manifest required');m=prepare(a.build_manifest,a.revision);print(json.dumps({'paired_sources_frozen':True,'launches':0,'contract':m['build_contract']}))

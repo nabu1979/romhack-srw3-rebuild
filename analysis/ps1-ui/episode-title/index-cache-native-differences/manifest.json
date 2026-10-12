@@ -1,0 +1,43 @@
+{
+  "schema": "srw3-native-owner-public-manifest-v1",
+  "files": [
+    {
+      "name": "classify_native_differences.py",
+      "bytes": 16051,
+      "sha256": "e9d8c883c1bf10bc909c38699276737e3d541dee5519d4c42a794495df1a022c"
+    },
+    {
+      "name": "test_classify_native_differences.py",
+      "bytes": 6963,
+      "sha256": "a685921883910c4068e9f2597a7e1d96250d5aef156a340e2fe17200ea1246a7"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 35012,
+      "sha256": "5fb068bfb91a1d3ebe94e8241f42d8032f9debfd5867b5be612a85b59ea166fc"
+    },
+    {
+      "name": "REPORT_ja.md",
+      "bytes": 5382,
+      "sha256": "66ea1cf35828bd59a631b98e96e527d26c1812cec9306d10502850638eb649a2"
+    },
+    {
+      "name": "tests-normal.txt",
+      "bytes": 2034,
+      "sha256": "0f33178094f5d9e5724edad55f769a53a77c6f621455b6b65fad2ce0e1d43b97"
+    },
+    {
+      "name": "tests-optimized.txt",
+      "bytes": 2034,
+      "sha256": "a295c9d3d3d0d4b75df0183479b0a076c4cec593f32acd1a6a8aa68c2ac8629b"
+    },
+    {
+      "name": "validation.json",
+      "bytes": 1809,
+      "sha256": "fe1d1e529613dd50b5ddbaa8ae737348d6ce52f691567a28f6c7106db2e71b5e"
+    }
+  ],
+  "public_content_policy": "Self-authored source, aggregate counts, hashes and prose only; no game bytes, trace rows or per-address values.",
+  "private_outputs_deliberately_excluded": true,
+  "additional_emulator_launches": 0
+}

@@ -1,0 +1,849 @@
+{
+  "schema": "srw3-native-index-owner-classification-v1",
+  "verdict": "ALL_DIFFERENCES_RETAINED; SOURCE_OWNERSHIP_PARTLY_RESOLVED; NO_FULL_EQUIVALENCE",
+  "emulator_launches": 0,
+  "input_mutations": 0,
+  "classification_is_not_a_safety_mask": true,
+  "checkpoints": [
+    {
+      "checkpoint": "background-entry",
+      "different_bytes": 1963,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 44,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 13,
+        "prior_observed_main_stack_extent_unproven_boundary": 6,
+        "registered_heap_remainder_owner_unclassified": 35,
+        "other_unclassified": 654
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 44,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 13,
+        "source_identified_gpu_software_queue_and_cursors": 475,
+        "sound_voice_records_and_register_shadows": 100,
+        "sound_working_state": 39,
+        "source_identified_clocks_and_profiling": 11,
+        "low_ram_previously_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_storage": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 6,
+        "prior_main_stack_storage_effect_unresolved": 6,
+        "existing_fade_model_derived_animated_palette_storage": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 20
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 20,
+          "low_ram_previously_clock_correlated_producer_untraced": 1,
+          "source_identified_clocks_and_profiling": 11,
+          "library_interrupt_stack_storage_effect_unresolved": 6,
+          "source_identified_gpu_software_queue_and_cursors": 475,
+          "random_times_frame_accumulator_effect_unresolved": 2,
+          "sound_working_state": 39,
+          "sound_voice_records_and_register_shadows": 100
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 44
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "known_animated_palette_storage": 30
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 13
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 6
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 48,
+      "vblank_delta": 49,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    },
+    {
+      "checkpoint": "before-title",
+      "different_bytes": 2046,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 13,
+        "prior_observed_main_stack_extent_unproven_boundary": 4,
+        "registered_heap_remainder_owner_unclassified": 65,
+        "other_unclassified": 710
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 13,
+        "source_identified_gpu_software_queue_and_cursors": 533,
+        "sound_voice_records_and_register_shadows": 100,
+        "sound_working_state": 35,
+        "source_identified_clocks_and_profiling": 12,
+        "low_ram_previously_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_storage": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 6,
+        "prior_main_stack_storage_effect_unresolved": 4,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 21
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 21,
+          "low_ram_previously_clock_correlated_producer_untraced": 1,
+          "source_identified_clocks_and_profiling": 12,
+          "library_interrupt_stack_storage_effect_unresolved": 6,
+          "source_identified_gpu_software_queue_and_cursors": 533,
+          "random_times_frame_accumulator_effect_unresolved": 2,
+          "sound_working_state": 35,
+          "sound_voice_records_and_register_shadows": 100
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "known_animated_palette_storage": 30,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 13
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 4
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 48,
+      "vblank_delta": 49,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    },
+    {
+      "checkpoint": "title-return",
+      "different_bytes": 2363,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 61,
+        "prior_observed_main_stack_extent_unproven_boundary": 16,
+        "registered_heap_remainder_owner_unclassified": 65,
+        "other_unclassified": 967
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 61,
+        "source_identified_gpu_software_queue_and_cursors": 822,
+        "sound_voice_records_and_register_shadows": 96,
+        "sound_working_state": 1,
+        "source_identified_clocks_and_profiling": 16,
+        "low_ram_previously_clock_correlated_producer_untraced": 2,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_storage": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 4,
+        "prior_main_stack_storage_effect_unresolved": 16,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 24
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 24,
+          "low_ram_previously_clock_correlated_producer_untraced": 2,
+          "source_identified_clocks_and_profiling": 16,
+          "library_interrupt_stack_storage_effect_unresolved": 4,
+          "source_identified_gpu_software_queue_and_cursors": 822,
+          "random_times_frame_accumulator_effect_unresolved": 2,
+          "sound_working_state": 1,
+          "sound_voice_records_and_register_shadows": 96
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "known_animated_palette_storage": 30,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 61
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 16
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 48,
+      "vblank_delta": 49,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    },
+    {
+      "checkpoint": "event-call",
+      "different_bytes": 2246,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 4,
+        "prior_observed_main_stack_extent_unproven_boundary": 8,
+        "registered_heap_remainder_owner_unclassified": 65,
+        "other_unclassified": 915
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 4,
+        "source_identified_gpu_software_queue_and_cursors": 764,
+        "sound_voice_records_and_register_shadows": 96,
+        "sound_working_state": 3,
+        "source_identified_clocks_and_profiling": 16,
+        "low_ram_previously_clock_correlated_producer_untraced": 2,
+        "random_times_frame_accumulator_effect_unresolved": 2,
+        "known_animated_palette_storage": 30,
+        "library_interrupt_stack_storage_effect_unresolved": 4,
+        "prior_main_stack_storage_effect_unresolved": 8,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 28
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 28,
+          "low_ram_previously_clock_correlated_producer_untraced": 2,
+          "source_identified_clocks_and_profiling": 16,
+          "library_interrupt_stack_storage_effect_unresolved": 4,
+          "source_identified_gpu_software_queue_and_cursors": 764,
+          "random_times_frame_accumulator_effect_unresolved": 2,
+          "sound_working_state": 3,
+          "sound_voice_records_and_register_shadows": 96
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "known_animated_palette_storage": 30,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 4
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 8
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 48,
+      "vblank_delta": 49,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": [
+        "pad_held"
+      ]
+    },
+    {
+      "checkpoint": "event-return",
+      "different_bytes": 2877,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 31,
+        "prior_observed_main_stack_extent_unproven_boundary": 18,
+        "registered_heap_remainder_owner_unclassified": 35,
+        "other_unclassified": 1539
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 31,
+        "source_identified_gpu_software_queue_and_cursors": 1006,
+        "sound_voice_records_and_register_shadows": 339,
+        "sound_working_state": 21,
+        "source_identified_clocks_and_profiling": 14,
+        "low_ram_previously_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 3,
+        "known_animated_palette_storage": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 58,
+        "prior_main_stack_storage_effect_unresolved": 18,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 97
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 97,
+          "low_ram_previously_clock_correlated_producer_untraced": 1,
+          "source_identified_clocks_and_profiling": 14,
+          "library_interrupt_stack_storage_effect_unresolved": 58,
+          "source_identified_gpu_software_queue_and_cursors": 1006,
+          "random_times_frame_accumulator_effect_unresolved": 3,
+          "sound_working_state": 21,
+          "sound_voice_records_and_register_shadows": 339
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 18
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 31
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 80,
+      "vblank_delta": 81,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    },
+    {
+      "checkpoint": "loop-setup",
+      "different_bytes": 2849,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 41,
+        "prior_observed_main_stack_extent_unproven_boundary": 43,
+        "registered_heap_remainder_owner_unclassified": 35,
+        "other_unclassified": 1476
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 41,
+        "source_identified_gpu_software_queue_and_cursors": 988,
+        "sound_voice_records_and_register_shadows": 329,
+        "sound_working_state": 33,
+        "source_identified_clocks_and_profiling": 14,
+        "low_ram_previously_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 3,
+        "known_animated_palette_storage": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 25,
+        "prior_main_stack_storage_effect_unresolved": 43,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 5,
+        "other_owner_unclassified": 83
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 83,
+          "low_ram_previously_clock_correlated_producer_untraced": 1,
+          "source_identified_clocks_and_profiling": 14,
+          "library_interrupt_stack_storage_effect_unresolved": 25,
+          "source_identified_gpu_software_queue_and_cursors": 988,
+          "random_times_frame_accumulator_effect_unresolved": 3,
+          "sound_working_state": 33,
+          "sound_voice_records_and_register_shadows": 329
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 5,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 43
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 41
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 80,
+      "vblank_delta": 81,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    },
+    {
+      "checkpoint": "final",
+      "different_bytes": 2775,
+      "native_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_code_and_padding1920": 1165,
+        "native_tail_guard64": 0,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "observed_native_extra_stack_frames": 12,
+        "prior_observed_main_stack_extent_unproven_boundary": 32,
+        "registered_heap_remainder_owner_unclassified": 41,
+        "other_unclassified": 1436
+      },
+      "owner_category_counts": {
+        "native_media_hook_words": 40,
+        "native_metadata64": 43,
+        "native_helper_code": 1165,
+        "native_helper_padding": 0,
+        "native_tail_guard64": 0,
+        "observed_native_extra_stack_frames_effect_unresolved": 12,
+        "source_identified_gpu_software_queue_and_cursors": 988,
+        "sound_voice_records_and_register_shadows": 329,
+        "sound_working_state": 33,
+        "source_identified_clocks_and_profiling": 14,
+        "low_ram_previously_clock_correlated_producer_untraced": 1,
+        "random_times_frame_accumulator_effect_unresolved": 3,
+        "known_animated_palette_storage": 0,
+        "library_interrupt_stack_storage_effect_unresolved": 25,
+        "prior_main_stack_storage_effect_unresolved": 32,
+        "existing_fade_model_derived_animated_palette_storage": 30,
+        "checked_gameplay_region": 0,
+        "observed_cd_destinations": 6,
+        "observed_decoder_outputs": 0,
+        "registered_heap_remainder_owner_unclassified": 11,
+        "other_owner_unclassified": 43
+      },
+      "native_to_owner_counts": {
+        "other_unclassified": {
+          "other_owner_unclassified": 43,
+          "low_ram_previously_clock_correlated_producer_untraced": 1,
+          "source_identified_clocks_and_profiling": 14,
+          "library_interrupt_stack_storage_effect_unresolved": 25,
+          "source_identified_gpu_software_queue_and_cursors": 988,
+          "random_times_frame_accumulator_effect_unresolved": 3,
+          "sound_working_state": 33,
+          "sound_voice_records_and_register_shadows": 329
+        },
+        "native_media_hook_words": {
+          "native_media_hook_words": 40
+        },
+        "observed_cd_destinations": {
+          "observed_cd_destinations": 6
+        },
+        "native_metadata64": {
+          "native_metadata64": 43
+        },
+        "native_code_and_padding1920": {
+          "native_helper_code": 1165
+        },
+        "registered_heap_remainder_owner_unclassified": {
+          "registered_heap_remainder_owner_unclassified": 11,
+          "existing_fade_model_derived_animated_palette_storage": 30
+        },
+        "prior_observed_main_stack_extent_unproven_boundary": {
+          "prior_main_stack_storage_effect_unresolved": 32
+        },
+        "observed_native_extra_stack_frames": {
+          "observed_native_extra_stack_frames_effect_unresolved": 12
+        }
+      },
+      "source_witnesses_unchanged_in_both_ram": true,
+      "native_hook_actual_changed_bytes": 40,
+      "gpu_software_queue_empty_in_both": true,
+      "gpu_residue_callbacks_are_source_identified": true,
+      "frame_delta": 80,
+      "vblank_delta": 81,
+      "frame_delta_equals_vblank_delta": false,
+      "frame_delta_minus_vblank_delta": -1,
+      "low_ram_word_equals_vblank_in_both": true,
+      "registered_interrupt_stack_top_unchanged": true,
+      "palette_group_lengths": [
+        5,
+        5,
+        5
+      ],
+      "palette_groups_are_exact_cyclic_permutations": true,
+      "derived_palette_groups_are_exact_cyclic_permutations": true,
+      "metadata_different_state_field_names": []
+    }
+  ],
+  "native_storage_summary": {
+    "reserved_bytes": 2048,
+    "metadata_bytes": 64,
+    "helper_bytes": 1832,
+    "padding_bytes": 88,
+    "tail_bytes": 64,
+    "hook_word_slots": 11,
+    "hook_word_storage_bytes": 44,
+    "expected_hook_changed_bytes": 40,
+    "exe_header_changed_bytes": 4,
+    "exe_pre_append_changed_bytes": 44,
+    "legacy_native_stack_empty_range_count": 1,
+    "heap_base_increase_bytes": 2048,
+    "heap_size_decrease_bytes": 2048,
+    "heap_end_unchanged": true
+  },
+  "frame_vblank_relation": {
+    "observed_delta_offsets": [
+      -1
+    ],
+    "same_offset_at_all_seven_checkpoints": true,
+    "initialization_epoch_causation_proven": false,
+    "values_normalized_or_differences_removed": false
+  },
+  "source_witnesses": [
+    {
+      "name": "gpu_queue_enqueue",
+      "sha256": "0c82a120163921284e1789ea0bfda2d926868f1266ccc3998f043c889ccad3e7"
+    },
+    {
+      "name": "gpu_queue_consume",
+      "sha256": "4c4ec3d9dc65111e05d517baf4a3a4ea853786c29a6ae45e0f86f506b2d3f0c5"
+    },
+    {
+      "name": "gpu_queue_reset_extent",
+      "sha256": "7d992cea5e68028df7151c248e9dbab336d3ef396aec64153548cfc40d1ee5b3"
+    },
+    {
+      "name": "gpu_linked_list_dispatch",
+      "sha256": "2b7a23a0213cd9edc205dd6c19510c9e71f9513e0589ab5f29d619b2ce527b5a"
+    },
+    {
+      "name": "gpu_copy_dispatch",
+      "sha256": "be0a28d2b430dcdc1956da2af8d39e12ccc9240cdaf5c45be471cbdc25b5b8bd"
+    },
+    {
+      "name": "gpu_vblank_timeout",
+      "sha256": "aae43880b689edfad39022c81ecfa19fe7cc17fd5b8da4365b91628963c6dfed"
+    },
+    {
+      "name": "vblank_query_and_root_counter",
+      "sha256": "c37eb3ce5df20d35b3b7cca7b1dfb6abff1d42cb990e9032a1ac44b7cb593ea1"
+    },
+    {
+      "name": "vblank_increment",
+      "sha256": "ec551341257576c144fe05f84bbb8f51d3af1f42ec0f2c243d4d6e134f6a606a"
+    },
+    {
+      "name": "main_vblank_sample_and_iteration",
+      "sha256": "b48202a471634bb2ed668a1afc7f989ebd5b5e9a2eb9a4e12cba2dbda7e1e936"
+    },
+    {
+      "name": "main_vblank_profiling",
+      "sha256": "56cfe12352045a7dd8b74e1b5b02fad0fab63175a7d795eb63c6e9ee6a515c6e"
+    },
+    {
+      "name": "cd_vblank_timeout",
+      "sha256": "de8ff4bb230c76753f0e079809387712723b378ede29ba04c1e0f7d53d64f17a"
+    },
+    {
+      "name": "cd_read_timestamps",
+      "sha256": "a88e4770092a28ad8b3700f3909930abda49cc8f8e3b1d6a600e933719da0054"
+    },
+    {
+      "name": "cd_timestamp_consumers",
+      "sha256": "3f7eeee02c07a874b842cc764653dbbb394237734ccb040df876463628e53ad1"
+    },
+    {
+      "name": "sound_record_initialization",
+      "sha256": "5af719aef1f10b8e097e3d57a8a5d39430ea30f6c41698f59aba639d438f0577"
+    },
+    {
+      "name": "sound_voice_tick",
+      "sha256": "dbb7ba1c64c5fabfd9bfb1948c54bd8c6dbcb2d93e14b94559a4f9619b0ee56e"
+    },
+    {
+      "name": "sound_spu_register_get",
+      "sha256": "02458e8a56223836f2dd5cc1c3729b43afd01b6886e64f930ced13a8c93c24e9"
+    },
+    {
+      "name": "sound_shadow_flush_and_masks",
+      "sha256": "83b60ea657c8277b0c4b667fdbfc680c0d3c1b97a8cf4ebe5183710fba8f4434"
+    },
+    {
+      "name": "sound_scratch_arguments",
+      "sha256": "ef28b5b5115778475784463fad900e921531d9ec88ab6efd094bee6d93269e4b"
+    },
+    {
+      "name": "sound_spu_register_set",
+      "sha256": "7954737e7bd81f331ce1e13e251f8e9901e1c48c30fbf30de649f9dbd56b26d0"
+    },
+    {
+      "name": "interrupt_buffer_register_and_stack_top",
+      "sha256": "37a71fcb9380495d4ce33b939082b6f0fcce879d5f7bb73c266cb8c7ac188cf7"
+    },
+    {
+      "name": "context_capture_stub",
+      "sha256": "0428ca0065f41fa0156f03a0626338006565f78c83f051dd0bcea81252136e5e"
+    },
+    {
+      "name": "interrupt_registration_stub",
+      "sha256": "38790d1aeb4d336da0f746d61d8da4152afc210c2c260c98ac350db6321e05cd"
+    },
+    {
+      "name": "random_frame_accumulator",
+      "sha256": "01268519476e9ec41ee6aab6d590727c853eb0554bb6c54ca9e32174dc3e08da"
+    },
+    {
+      "name": "random_bios_stub",
+      "sha256": "db6da1122438031261cce8eaabe41b8050249f6a6fe2133f8447ea15eba6cffa"
+    }
+  ],
+  "checkpoint_sha256": [
+    {
+      "checkpoint": "background-entry",
+      "control": "cf98b171a73d0a1f9ed32274d27c66462377dff2458973cd01cef1a17c668e07",
+      "candidate": "14abd951504ab183b232feceef0fb09efe875080df89201cd01cb90b72d7fd06"
+    },
+    {
+      "checkpoint": "before-title",
+      "control": "c5ead78aa6c1a9e92317e6ec11fa15d1d2999792b3abb4ff81a1ba8ed0b7afaf",
+      "candidate": "679b74626976efa0564cd90a8b748567e08ad3b41408f148271ef6d3c30b4118"
+    },
+    {
+      "checkpoint": "title-return",
+      "control": "fbc8783e55cc6728a2e1fdf1457f6302d3d64c108e534779529cc0aea983bfe6",
+      "candidate": "572496e42803b725e96a88f55cf83141daa9f1d7e7eddb55ee149ad38b3cc7fa"
+    },
+    {
+      "checkpoint": "event-call",
+      "control": "9da2fa04d024fcbb5a52ebe3bfb9b64ca106f8c807efaf09bcc4d3274d8405bf",
+      "candidate": "da4804a2b5b61b1d951f2d3ba3091f6efb0c13755f29e1be4d6a39ed3ffdd017"
+    },
+    {
+      "checkpoint": "event-return",
+      "control": "244a60d57f303e783fb3c18ab30cb71a0daa3a46bb332839a8f4ee86231308c9",
+      "candidate": "7a774f1c51f3517dd9b561d9ebc583cd5f4a0723d502ff9fd113cd114e176b49"
+    },
+    {
+      "checkpoint": "loop-setup",
+      "control": "d242f06b2bf802ef3b38062ba7f4b8d2980980c9946b7e0250120dad4c1f52f6",
+      "candidate": "84f024a3719533ed93050132fb4f6de882ec9ff58e561c5de66af55b1173ed38"
+    },
+    {
+      "checkpoint": "final",
+      "control": "eae52ffd64a94dc34145233eb11a2ff71fcabe867cac4d7c16fa90f535bcca2a",
+      "candidate": "08403cbc98e0c7b2e161d560f7316ef55420ad4ad97e27321e77a26a9d20de89"
+    }
+  ],
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "private_spec_sha256": "3134261e41f2fdca816c9e491f63815c01a5c6772b4fea6be713900f1281ae37",
+  "native_comparison_sha256": "83d8e3fcb934012df07cfee2a70cc9733c03e44cbb60e06cd2886733fa09c393",
+  "native_build_sha256": "5a3d763dcf969818658d1824deba78aeb0296d742d2faedccfe6af5dad2169f0",
+  "prior_owner_spec_sha256": "9a74bf175c315cb8f93cf0339647f3dabf068f1e75f31e2ebec01e6f8951dc07",
+  "additional_owner_evidence": [
+    {
+      "name": "existing_fade_model_derived_palette_plane",
+      "sha256": "ac89217ef71a92b579ccd7cb70118bb207de0b239cbfe31935daac3876d0310b"
+    },
+    {
+      "name": "existing_fade_model_static_validation",
+      "sha256": "007df3269dabf406d872c717fb58941ccc9abb9f524659f067b64e9fecc8dc4c"
+    }
+  ],
+  "trace_sha256": {
+    "control": "7a933bc686f69b2aa25236d9f60203ce3df747e6969becd4a8179e6e7ab6063a",
+    "candidate": "eb642fb75f4a859dca7787b0c52c4042f70f213f7c52d93d61b1e28706dac86a"
+  },
+  "limitations": [
+    "One completed native A/B and the same seven semantic checkpoints; read-only reanalysis, not a new execution or whole-game proof.",
+    "Source ownership is reused only after original EXE, both built EXEs and all fourteen RAM source-span hashes match. Data relationships are tested anew at each checkpoint.",
+    "Empty software GPU queue and known callback residues do not establish GPU/DMA idle, equal rendering history or pixel equivalence.",
+    "Sound state ownership is supported; phase-only causation, output PCM equality and subjective audio equality remain unproved.",
+    "Observed native extra-stack membership and prior main/library-stack storage do not prove values dead or effects harmless. The extra-stack union is observed over the run, not per-checkpoint liveness.",
+    "The low-RAM clock-correlated producer remains untraced. Random-times-frame accumulator downstream significance remains unresolved.",
+    "Exact palette group rotations, where observed, do not establish equal rendering timing or full visual equivalence.",
+    "Heap base rises and size falls by the reserved 2048 bytes. Unclassified heap bytes are not assumed allocator metadata or harmless relocation.",
+    "CD/decode destination-range membership alone is not ownership, liveness, or data-equivalence proof. Input held state can differ at semantic boundaries despite the same absolute-frame schedule.",
+    "The original native stack category masks both endpoints. A recorded span ending exactly at the physical RAM boundary becomes empty there; original categories are reproduced, while refined ownership uses its correct exclusive end. This is not a liveness proof.",
+    "Every changed byte remains counted. No named category is an acceptance mask or safety exemption; unclassified totals are not the whole unresolved-effect total."
+  ]
+}

@@ -4,9 +4,9 @@ import argparse,json,os,resource,subprocess,time
 from pathlib import Path
 from prepare_native_experiment import HERE,ROOT,PRIVATE,digest,need
 
-def run(mode,execute_once=False,timeout=600,revision=6):
+def run(mode,execute_once=False,timeout=600,revision=7):
  need(execute_once,'Explicit --execute-once is required');need(mode in ['control','candidate'],'Paired mode');need(1<=timeout<=1200,'Bounded timeout')
- need(revision in (1,2,3,4,5,6),'Explicit supported revision')
+ need(revision in (1,2,3,4,5,6,7),'Explicit supported revision')
  frozen=PRIVATE/('frozen-%02d'%revision);manifest=json.loads((frozen/'freeze.json').read_text());work=PRIVATE/('%s-%02d'%(mode,revision))
  need(manifest['schema']=='srw3-native-index-paired-freeze-v1'and manifest['revision']==revision,'Reviewed native freeze schema')
  paths={k:Path(v)for k,v in manifest['paths'].items()};before={k:digest(p)for k,p in paths.items()}
@@ -50,5 +50,5 @@ def run(mode,execute_once=False,timeout=600,revision=6):
  return result
 
 if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=['control','candidate']);p.add_argument('--execute-once',action='store_true');p.add_argument('--timeout',type=int,default=600);p.add_argument('--revision',type=int,choices=[1,2,3,4,5,6],default=6);args=p.parse_args();r=run(**vars(args))
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=['control','candidate']);p.add_argument('--execute-once',action='store_true');p.add_argument('--timeout',type=int,default=600);p.add_argument('--revision',type=int,choices=[1,2,3,4,5,6,7],default=7);args=p.parse_args();r=run(**vars(args))
  print(json.dumps({k:r[k]for k in ['mode','returncode','timed_out','launch_error','host_wall_seconds_including_observation_audio','inputs_unchanged','card_copies_unchanged']},indent=2));raise SystemExit(r['returncode']!=0 or r['timed_out'])

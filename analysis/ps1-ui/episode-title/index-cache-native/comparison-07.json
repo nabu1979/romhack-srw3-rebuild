@@ -1,0 +1,554 @@
+{
+  "schema": "srw3-native-index-ab-comparison-v1",
+  "verdict": "PASS bounded native media A/B observation",
+  "control": {
+    "cold_boot_to_stop_guest_cycles": 6933022128,
+    "cold_boot_to_stop_vsyncs": 12284,
+    "bios_epc_instruction_reads": 0,
+    "bios_epc_reads_with_active_helper": 0,
+    "bios_epc_reads_at_unobserved_helper_entry": 0,
+    "bios_return_path_counts": {
+      "normal": 0,
+      "card_fast": 0
+    },
+    "cd_reads": 16,
+    "sectors": 213,
+    "effect_headers": 4,
+    "window_guest_cycles": 304124422,
+    "window_vsyncs": 539,
+    "black_focus_guest_cycles": 212690496,
+    "black_focus_vsyncs": 377,
+    "black_focus_read_calls": 14,
+    "black_focus_read_sectors": 93,
+    "post_focus_sound_wait_guest_cycles": 91433926,
+    "post_focus_sound_wait_vsyncs": 162,
+    "observed_cd_dma_starts": 3092,
+    "requested_cd_dma_byte_upper_bound": 3809812,
+    "verified_bios_and_target_payload_sectors": 825,
+    "verified_bios_and_target_exact_bytes": 1692156,
+    "target_prefix_bytes": 2556,
+    "unverified_non_target_dma_starts": 2054,
+    "non_target_stream_progression_verified": false,
+    "cd_dma_by_phase": {
+      "after_window": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 432600,
+        "starts": 420,
+        "verified_exact_bytes": 0,
+        "verified_payload_sectors": 0
+      },
+      "before_window": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 1680960,
+        "starts": 1632,
+        "verified_exact_bytes": 0,
+        "verified_payload_sectors": 0
+      },
+      "boot_media": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 1257472,
+        "starts": 614,
+        "verified_exact_bytes": 1253376,
+        "verified_payload_sectors": 612
+      },
+      "load_window": {
+        "prefix_bytes": 2556,
+        "requested_byte_upper_bound": 438780,
+        "starts": 426,
+        "verified_exact_bytes": 438780,
+        "verified_payload_sectors": 213
+      }
+    },
+    "cd_commands": {
+      "1": 10,
+      "10": 4,
+      "11": 4,
+      "12": 5,
+      "13": 4,
+      "14": 20,
+      "16": 9,
+      "19": 1,
+      "2": 110,
+      "21": 99,
+      "26": 1,
+      "27": 3,
+      "6": 106,
+      "9": 110
+    },
+    "cd_commands_by_phase": {
+      "after_window": {
+        "2": 22,
+        "21": 22,
+        "6": 22,
+        "9": 22
+      },
+      "before_window": {
+        "1": 5,
+        "10": 1,
+        "11": 4,
+        "12": 5,
+        "13": 4,
+        "14": 6,
+        "16": 9,
+        "2": 57,
+        "21": 48,
+        "27": 3,
+        "6": 53,
+        "9": 57
+      },
+      "boot_media": {
+        "1": 5,
+        "10": 3,
+        "14": 14,
+        "19": 1,
+        "2": 15,
+        "21": 13,
+        "26": 1,
+        "6": 15,
+        "9": 15
+      },
+      "load_window": {
+        "2": 16,
+        "21": 16,
+        "6": 16,
+        "9": 16
+      }
+    },
+    "native_overhead": {}
+  },
+  "candidate": {
+    "cold_boot_to_stop_guest_cycles": 6887870289,
+    "cold_boot_to_stop_vsyncs": 12204,
+    "bios_epc_instruction_reads": 32,
+    "bios_epc_reads_with_active_helper": 0,
+    "bios_epc_reads_at_unobserved_helper_entry": 32,
+    "bios_return_path_counts": {
+      "normal": 0,
+      "card_fast": 32
+    },
+    "cd_reads": 13,
+    "sectors": 210,
+    "effect_headers": 1,
+    "window_guest_cycles": 277032436,
+    "window_vsyncs": 491,
+    "black_focus_guest_cycles": 185602776,
+    "black_focus_vsyncs": 329,
+    "black_focus_read_calls": 11,
+    "black_focus_read_sectors": 90,
+    "post_focus_sound_wait_guest_cycles": 91429660,
+    "post_focus_sound_wait_vsyncs": 162,
+    "observed_cd_dma_starts": 3087,
+    "requested_cd_dma_byte_upper_bound": 3805680,
+    "verified_bios_and_target_payload_sectors": 823,
+    "verified_bios_and_target_exact_bytes": 1688024,
+    "target_prefix_bytes": 2520,
+    "unverified_non_target_dma_starts": 2054,
+    "non_target_stream_progression_verified": false,
+    "cd_dma_by_phase": {
+      "after_window": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 432600,
+        "starts": 420,
+        "verified_exact_bytes": 0,
+        "verified_payload_sectors": 0
+      },
+      "before_window": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 1680960,
+        "starts": 1632,
+        "verified_exact_bytes": 0,
+        "verified_payload_sectors": 0
+      },
+      "boot_media": {
+        "prefix_bytes": 0,
+        "requested_byte_upper_bound": 1259520,
+        "starts": 615,
+        "verified_exact_bytes": 1255424,
+        "verified_payload_sectors": 613
+      },
+      "load_window": {
+        "prefix_bytes": 2520,
+        "requested_byte_upper_bound": 432600,
+        "starts": 420,
+        "verified_exact_bytes": 432600,
+        "verified_payload_sectors": 210
+      }
+    },
+    "cd_commands": {
+      "1": 10,
+      "10": 4,
+      "11": 4,
+      "12": 5,
+      "13": 4,
+      "14": 20,
+      "16": 9,
+      "19": 1,
+      "2": 107,
+      "21": 96,
+      "26": 1,
+      "27": 3,
+      "6": 103,
+      "9": 107
+    },
+    "cd_commands_by_phase": {
+      "after_window": {
+        "2": 22,
+        "21": 22,
+        "6": 22,
+        "9": 22
+      },
+      "before_window": {
+        "1": 5,
+        "10": 1,
+        "11": 4,
+        "12": 5,
+        "13": 4,
+        "14": 6,
+        "16": 9,
+        "2": 57,
+        "21": 48,
+        "27": 3,
+        "6": 53,
+        "9": 57
+      },
+      "boot_media": {
+        "1": 5,
+        "10": 3,
+        "14": 14,
+        "19": 1,
+        "2": 15,
+        "21": 13,
+        "26": 1,
+        "6": 15,
+        "9": 15
+      },
+      "load_window": {
+        "2": 13,
+        "21": 13,
+        "6": 13,
+        "9": 13
+      }
+    },
+    "native_overhead": {
+      "bootstrap_to_original_entry_guest_cycles": 14559,
+      "copy_guest_cycles": 6720,
+      "flush_guest_cycles": 7815,
+      "post_heap_init_guest_cycles": 426,
+      "helper_calls": {
+        "async": {
+          "calls": 27,
+          "guest_cycles": 2666,
+          "maximum_guest_cycles": 319,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "fill": {
+          "calls": 15,
+          "guest_cycles": 1845,
+          "maximum_guest_cycles": 579,
+          "maximum_stack_bytes": 48,
+          "bios_k0_updates": 0
+        },
+        "init": {
+          "calls": 1,
+          "guest_cycles": 426,
+          "maximum_guest_cycles": 426,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "scope": {
+          "calls": 14945,
+          "guest_cycles": 866884,
+          "maximum_guest_cycles": 120,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        },
+        "sync": {
+          "calls": 15,
+          "guest_cycles": 984,
+          "maximum_guest_cycles": 72,
+          "maximum_stack_bytes": 24,
+          "bios_k0_updates": 0
+        }
+      },
+      "helper_instruction_fetches": 361221,
+      "helper_bytes": 1832,
+      "copy_bytes": 1920,
+      "bootstrap_bytes": 76,
+      "register_contract": "Declared native outputs permitted; remaining GPR/SP/HI/LO checked, with k0 changes restricted to individually observed pinned BIOS resume paths. No-IRQ k0 remains unchanged."
+    }
+  },
+  "control_minus_candidate": {
+    "cold_boot_to_stop_guest_cycles": 45151839,
+    "cold_boot_to_stop_vsyncs": 80,
+    "window_guest_cycles": 27091986,
+    "window_vsyncs": 48,
+    "black_focus_guest_cycles": 27087720,
+    "black_focus_vsyncs": 48,
+    "post_focus_sound_wait_guest_cycles": 4266,
+    "post_focus_sound_wait_vsyncs": 0,
+    "cd_reads": 3,
+    "sectors": 3
+  },
+  "observed_end_to_end_guest_cycle_reduction": true,
+  "safety": {
+    "host_cache_code_or_data_writes": 0,
+    "global_table_writes": 0,
+    "native_owner_bytes": 2048,
+    "helper_execution_and_access_whitelist_pass": true,
+    "media_helper_copy_hash_flush_bss_preservation_pass": true,
+    "actual_heap_arguments_pass": true,
+    "tail64_unchanged": true,
+    "exact_two_mdec_epochs_each": true,
+    "source_media_and_cards_unchanged": true,
+    "original_control_region_is_unmodified_heap": true,
+    "no_global_pointer_lease": true
+  },
+  "media_observation": {
+    "system_cnf_text_unchanged": true,
+    "authorized_bios_tail_sector": 232455,
+    "candidate_boot_added_sector": 230643,
+    "no_unknown_tail_in_observed_sdk_requests_or_setloc_starts": true,
+    "non_target_xa_and_stream_continuation_verified": false,
+    "exact_sector_accounting_scope": "Verified BIOS requests and target load-window SDK requests only",
+    "speculative_physical_read_ahead_is_not_counted_as_guest_data": true
+  },
+  "equivalence": {
+    "load_window_nonremoved_payload_ranges_equal": true,
+    "outside_window_sdk_requests_equal": true,
+    "decode_count": 12,
+    "decode_bytes": 277353,
+    "decode_bytes_equal": true,
+    "vm_sound_bgm_unit_order_equal": true,
+    "unit_placements": 25,
+    "semantic_gameplay_bytes_per_checkpoint": 7656,
+    "semantic_gameplay_checkpoints": 4,
+    "gameplay_sha256": [
+      "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+      "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+      "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9"
+    ],
+    "bgm_state_equal_at_all_checkpoints": true,
+    "full_ram_equal": false,
+    "full_ram_differences": [
+      {
+        "boundary": "background-entry",
+        "different_bytes": 1963,
+        "control_sha256": "cf98b171a73d0a1f9ed32274d27c66462377dff2458973cd01cef1a17c668e07",
+        "candidate_sha256": "14abd951504ab183b232feceef0fb09efe875080df89201cd01cb90b72d7fd06",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 44,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 13,
+          "prior_observed_main_stack_extent_unproven_boundary": 6,
+          "registered_heap_remainder_owner_unclassified": 35,
+          "other_unclassified": 654
+        }
+      },
+      {
+        "boundary": "before-title",
+        "different_bytes": 2046,
+        "control_sha256": "c5ead78aa6c1a9e92317e6ec11fa15d1d2999792b3abb4ff81a1ba8ed0b7afaf",
+        "candidate_sha256": "679b74626976efa0564cd90a8b748567e08ad3b41408f148271ef6d3c30b4118",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 13,
+          "prior_observed_main_stack_extent_unproven_boundary": 4,
+          "registered_heap_remainder_owner_unclassified": 65,
+          "other_unclassified": 710
+        }
+      },
+      {
+        "boundary": "title-return",
+        "different_bytes": 2363,
+        "control_sha256": "fbc8783e55cc6728a2e1fdf1457f6302d3d64c108e534779529cc0aea983bfe6",
+        "candidate_sha256": "572496e42803b725e96a88f55cf83141daa9f1d7e7eddb55ee149ad38b3cc7fa",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 61,
+          "prior_observed_main_stack_extent_unproven_boundary": 16,
+          "registered_heap_remainder_owner_unclassified": 65,
+          "other_unclassified": 967
+        }
+      },
+      {
+        "boundary": "event-call",
+        "different_bytes": 2246,
+        "control_sha256": "9da2fa04d024fcbb5a52ebe3bfb9b64ca106f8c807efaf09bcc4d3274d8405bf",
+        "candidate_sha256": "da4804a2b5b61b1d951f2d3ba3091f6efb0c13755f29e1be4d6a39ed3ffdd017",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 4,
+          "prior_observed_main_stack_extent_unproven_boundary": 8,
+          "registered_heap_remainder_owner_unclassified": 65,
+          "other_unclassified": 915
+        }
+      },
+      {
+        "boundary": "event-return",
+        "different_bytes": 2877,
+        "control_sha256": "244a60d57f303e783fb3c18ab30cb71a0daa3a46bb332839a8f4ee86231308c9",
+        "candidate_sha256": "7a774f1c51f3517dd9b561d9ebc583cd5f4a0723d502ff9fd113cd114e176b49",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 31,
+          "prior_observed_main_stack_extent_unproven_boundary": 18,
+          "registered_heap_remainder_owner_unclassified": 35,
+          "other_unclassified": 1539
+        }
+      },
+      {
+        "boundary": "loop-setup",
+        "different_bytes": 2849,
+        "control_sha256": "d242f06b2bf802ef3b38062ba7f4b8d2980980c9946b7e0250120dad4c1f52f6",
+        "candidate_sha256": "84f024a3719533ed93050132fb4f6de882ec9ff58e561c5de66af55b1173ed38",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 41,
+          "prior_observed_main_stack_extent_unproven_boundary": 43,
+          "registered_heap_remainder_owner_unclassified": 35,
+          "other_unclassified": 1476
+        }
+      },
+      {
+        "boundary": "final",
+        "different_bytes": 2775,
+        "control_sha256": "eae52ffd64a94dc34145233eb11a2ff71fcabe867cac4d7c16fa90f535bcca2a",
+        "candidate_sha256": "08403cbc98e0c7b2e161d560f7316ef55420ad4ad97e27321e77a26a9d20de89",
+        "category_counts": {
+          "native_media_hook_words": 40,
+          "native_metadata64": 43,
+          "native_code_and_padding1920": 1165,
+          "native_tail_guard64": 0,
+          "checked_gameplay_region": 0,
+          "observed_cd_destinations": 6,
+          "observed_decoder_outputs": 0,
+          "observed_native_extra_stack_frames": 12,
+          "prior_observed_main_stack_extent_unproven_boundary": 32,
+          "registered_heap_remainder_owner_unclassified": 41,
+          "other_unclassified": 1436
+        }
+      }
+    ],
+    "private_difference_detail_sha256": "9f70cfd543b0e9123035a726f2a2f70e8a3d13c2b17b8bb9054ce0271892fd60",
+    "classification_is_not_a_mask_or_safety_exemption": true
+  },
+  "audio": {
+    "format": "44100Hz f32le stereo",
+    "captures": [
+      {
+        "bytes": 75396888,
+        "sha256": "724403cb3df76c30969b4da97fa7d2d032f87df90dc765a594326e370368bf6e",
+        "pcm_frames": 9424611
+      },
+      {
+        "bytes": 72874368,
+        "sha256": "c3a80ad58fb1ff8994520255ce49a951f61b389da50ba5aa23ddcaa5e4a59169",
+        "pcm_frames": 9109296
+      }
+    ],
+    "sample_exact_equivalence_claimed": false,
+    "subjective_listening_claimed": false
+  },
+  "observation": {
+    "same_display_and_input_configuration": true,
+    "same_frame_inputs_through_common_interval": true,
+    "private_vram_capture_summary": [
+      {
+        "capture_count": 1643,
+        "pixel_bytes": 243952640
+      },
+      {
+        "capture_count": 1603,
+        "pixel_bytes": 238013440
+      }
+    ],
+    "semantic_state_field_differences": [
+      {
+        "boundary": "background-entry",
+        "different_field_names": []
+      },
+      {
+        "boundary": "before-title",
+        "different_field_names": []
+      },
+      {
+        "boundary": "title-return",
+        "different_field_names": []
+      },
+      {
+        "boundary": "event-call",
+        "different_field_names": [
+          "pad_held"
+        ]
+      },
+      {
+        "boundary": "event-return",
+        "different_field_names": []
+      },
+      {
+        "boundary": "loop-setup",
+        "different_field_names": []
+      },
+      {
+        "boundary": "final",
+        "different_field_names": []
+      }
+    ]
+  },
+  "source_sha256": {
+    "observe_native.lua": "a61b316910660f39bae492c4ff17849746f7ea28d45e0d4a0b1abae03686e9e7",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_native_cache.lua": "afb7d1d61af8dba6e033f09bf49d3a22d68ee91f37226daad93039b43f739b23",
+    "native-manifest.lua": "c54604bec72b4b21118214aca32cc37bfa98ae53b3ff0126ae8ba440a6a2a1fb",
+    "native-build.json": "5a3d763dcf969818658d1824deba78aeb0296d742d2faedccfe6af5dad2169f0"
+  },
+  "trace_sha256": {
+    "control": "7a933bc686f69b2aa25236d9f60203ce3df747e6969becd4a8179e6e7ab6063a",
+    "candidate": "eb642fb75f4a859dca7787b0c52c4042f70f213f7c52d93d61b1e28706dac86a"
+  },
+  "limits": [
+    "Guest cycles include native bootstrap, copy, FlushCache, init, guard, fill and invalidation; helper call metrics are inclusive counters, not a substitute for end-to-end difference.",
+    "Scheduled frame inputs can change arrival timing, so loader, black-focus, sound-wait and cold-boot totals remain separate.",
+    "Non-target XA/stream sector continuation and clamped actual DMA byte counts are unverified; requested DMA sizes are owner-check upper bounds, not measured byte savings.",
+    "No all-game/reset/reload/save-state/retail-BIOS/real-hardware guarantee.",
+    "Whole RAM differences are retained and classified, including unclassified heap/other owners; semantic equality is separately bounded.",
+    "Rendered captures and nonzero audio prove capture presence, not subjective audio/visual equivalence."
+  ]
+}
