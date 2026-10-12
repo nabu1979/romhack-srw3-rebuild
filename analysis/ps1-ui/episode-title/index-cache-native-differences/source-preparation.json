@@ -1,0 +1,260 @@
+{
+  "schema": "srw3-native-owner-source-preparation-v1",
+  "source_witness_count": 24,
+  "native_control_candidate_all_witnesses_unchanged": true,
+  "source_checks": [
+    {
+      "image": "control",
+      "witness": "gpu_queue_enqueue",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "gpu_queue_consume",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "gpu_queue_reset_extent",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "gpu_linked_list_dispatch",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "gpu_copy_dispatch",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "gpu_vblank_timeout",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "vblank_query_and_root_counter",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "vblank_increment",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "main_vblank_sample_and_iteration",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "main_vblank_profiling",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "cd_vblank_timeout",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "cd_read_timestamps",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "cd_timestamp_consumers",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_record_initialization",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_voice_tick",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_spu_register_get",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_shadow_flush_and_masks",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_scratch_arguments",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "sound_spu_register_set",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "interrupt_buffer_register_and_stack_top",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "context_capture_stub",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "interrupt_registration_stub",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "random_frame_accumulator",
+      "matches_prior_source": true
+    },
+    {
+      "image": "control",
+      "witness": "random_bios_stub",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_queue_enqueue",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_queue_consume",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_queue_reset_extent",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_linked_list_dispatch",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_copy_dispatch",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "gpu_vblank_timeout",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "vblank_query_and_root_counter",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "vblank_increment",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "main_vblank_sample_and_iteration",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "main_vblank_profiling",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "cd_vblank_timeout",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "cd_read_timestamps",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "cd_timestamp_consumers",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_record_initialization",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_voice_tick",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_spu_register_get",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_shadow_flush_and_masks",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_scratch_arguments",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "sound_spu_register_set",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "interrupt_buffer_register_and_stack_top",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "context_capture_stub",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "interrupt_registration_stub",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "random_frame_accumulator",
+      "matches_prior_source": true
+    },
+    {
+      "image": "candidate",
+      "witness": "random_bios_stub",
+      "matches_prior_source": true
+    }
+  ],
+  "prior_spec_sha256": "9a74bf175c315cb8f93cf0339647f3dabf068f1e75f31e2ebec01e6f8951dc07",
+  "build_sha256": "5a3d763dcf969818658d1824deba78aeb0296d742d2faedccfe6af5dad2169f0",
+  "patch_word_slots": 11,
+  "patch_word_storage_bytes": 44,
+  "source_pre_append_changed_bytes_including_exe_header": 44,
+  "native_reserved_bytes": 2048,
+  "native_helper_bytes": 1832,
+  "native_padding_bytes": 88,
+  "emulator_launches": 0,
+  "input_mutations": 0,
+  "actual_changed_bytes_in_hook_words": 40,
+  "actual_changed_bytes_in_exe_header": 4,
+  "hook_plus_header_equals_pre_append_changed_bytes": true
+}

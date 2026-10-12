@@ -2,6 +2,14 @@
 
 ## 結論
 
+### 索引cacheのnative限定試作：比較は未成立
+
+媒体から1,832 Bのhelperを導入し、2,048 Bを明示予約した。9 sectorsの変更、自然boot、helperコピー/FlushCache、BSS保持、実heap引数まで確認した。対照06は539更新・213 sectorsで完了したが、candidate06は対象読込区間前で監視停止し、native短縮量は未確定。
+
+helper入口の命令を読む4 BのBIOS割込処理は正確に観測したが、その後の復帰を監視が捉えず停止した。元memory-card fast-trackの別復帰経路をsourceと保存RAMから同定し、元EXE/固定BIOSとの一致と停止時の予約領域不変を確認した。fast-track復帰そのものの直接観測は未完了。破壊やhelperのABI違反が実証された結果ではないが、nativeの7境界RAM比較・状態同等性も未成立。過去のhost実装の48更新短縮をnativeの結果として扱わない。
+
+[試作・失敗経緯・次の限定修正](episode-title/index-cache-native/REPORT_ja.md)、[RAM分類の準備と未実測範囲](episode-title/index-cache-native-differences/REPORT_ja.md)。原媒体/本人saveは不変。公開物は自作code・集約・hashのみで、BIOS期待命令列、媒体、RAMと詳細traceは非公開入力として保持する。
+
 [残るRAM差の分類](episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
 
 [索引の寿命・既存owner調査](episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。これはhost-script依存の限定成立で、nativeの処理コスト・常設配置・実機での短縮秒数は未確認。原媒体・本人saveは不変。

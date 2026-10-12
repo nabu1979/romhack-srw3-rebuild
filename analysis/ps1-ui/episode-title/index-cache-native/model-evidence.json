@@ -1,0 +1,75 @@
+{
+  "bootstrap_bytes": 76,
+  "bootstrap_sha256": "bbca16b931c44bf882796fa8ee330b81be8ce61e101f718664a6d157e460ce5e",
+  "carrier_bytes": 2048,
+  "counts": {
+    "abi_paths": 860,
+    "bootstrap_cases": 12,
+    "declared_reserved_accesses": 579,
+    "duplicate_fill_rejections": 12,
+    "fill_header_failures": 17,
+    "fill_invalidation_boundaries": 262,
+    "fill_late_invalidation_stale_valid_safe": 6,
+    "guard_invalidation_boundaries": 290,
+    "guard_late_invalidation_safe_local_pointers": 36,
+    "map_selector_negative_cases": 7,
+    "model_sanity_cases": 3,
+    "observed_scope_lifecycle": 1,
+    "original_branch_shift_extremes": 70,
+    "owned_write_paths": 233,
+    "pair_bound_cases": 36,
+    "published_immutability_phases": 2,
+    "readback_corruption_cases": 6,
+    "scope_cases": 23,
+    "static_contracts": 7,
+    "successful_fills": 12,
+    "wrapper_fallbacks": 70,
+    "wrapper_hits": 72
+  },
+  "coverage": {
+    "conditional_branch_outcomes": 108,
+    "executed_instruction_count": 477,
+    "generated_instruction_count": 477,
+    "unexecuted_addresses": []
+  },
+  "errors": 0,
+  "failures": 0,
+  "helper_bytes": 1832,
+  "helper_limit_bytes": 1920,
+  "helper_sha256": "ec957d5df7b43f71f3fe29193d510a37d0aadc4cc266bcd350b5197a337e9014",
+  "interleaving_contract": {
+    "assumed_register_preservation_by_synthetic_interrupt": true,
+    "invalidate_only": true,
+    "late_valid_publication_with_ended_state_is_safe": true,
+    "no_rearm": true,
+    "pairs_immutable_after_publish": true
+  },
+  "model_source_sha256": "7a71bf0fa68d38e6991b4b166a6fd922acf9edbded6036604b28e08fad97a9be",
+  "native_source_sha256": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96",
+  "normal_optimized_equivalent": true,
+  "original_game_bytes_embedded": false,
+  "passed": true,
+  "schema": 1,
+  "scope": "Synthetic generated-code instruction/ABI contract, not emulator or media evidence",
+  "scope_start_contract": {
+    "initial_state": 0,
+    "map": 255,
+    "map1_start_rejected": true,
+    "script_pointer": "80010be9",
+    "selector": 1,
+    "state_pointer": "8019b9c0"
+  },
+  "test_source_sha256": "01b8565c92f7a3853ab7ddda2d4751f5ed2bbc0ce192f8b242b1b430da997d1a",
+  "tested_optimization_modes": [
+    0,
+    1
+  ],
+  "tests_passed": true,
+  "tests_run": 17,
+  "unproven": [
+    "BIOS FlushCache implementation and hardware cache effects",
+    "Unknown reentry, second heap init, EXE reload and source/owner changes",
+    "All-scene or arbitrary interrupt-handler behavior",
+    "Physical media boot or performance; requires separate runtime observer evidence"
+  ]
+}

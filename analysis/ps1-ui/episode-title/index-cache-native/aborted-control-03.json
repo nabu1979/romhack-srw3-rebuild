@@ -1,0 +1,38 @@
+{
+  "schema": "srw3-native-index-aborted-control-v3",
+  "result": "STOPPED: finite data-stream observer rejects an original mode C8 stream before the window",
+  "native_control_launches_through_this_trial": 3,
+  "native_candidate_launches": 0,
+  "preserved_prior_host_launches": 4,
+  "emulator_returncode": 3,
+  "timed_out": false,
+  "stop_frame": 2793,
+  "stop_guest_cycles": 1576442935,
+  "phase": "before_window",
+  "failed_invariant": "Synchronous SDK2340 stream mode/location",
+  "observed_stream_mode": 200,
+  "observed_setloc_lba": 144119,
+  "completed_data_dma_classes": {
+    "firmware_payload": 2,
+    "bios_payload": 612,
+    "sdk_prefix": 303,
+    "sdk_payload": 303
+  },
+  "verified_sdk_prefixes": 303,
+  "completed_sdk_requests": 25,
+  "inputs_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "source_freeze_unchanged": true,
+  "candidate_was_not_launched": true,
+  "file_sha256": {
+    "events": "fde4927520f5acd2ca4935063712460aa156d6cfb1690136882cab8afb6c300e",
+    "run_manifest": "510b32fd23583d0b8b564ca4c2e5297eaec19f3531df08670bb1b4b4ba99803b",
+    "final_ram": "a0197fa491292cd9add3792f90f7546761e5fb32ce0be8993fae346ff73a813a",
+    "frozen_manifest": "d1b24b238e7b11b8b0faed73c75eb08442392253ed7208e552e8843da441b30f"
+  },
+  "additional_emulator_launch_before_report": false,
+  "diagnosis": "Original caller/stream is being checked read-only; no candidate result or broad transfer support is claimed"
+}

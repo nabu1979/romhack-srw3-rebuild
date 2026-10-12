@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 24765,
-      "sha256": "92e48cfe48e5a2703637c15b30b45b96bfddcb8d9c6bf68fee28954e729d329b"
+      "bytes": 26217,
+      "sha256": "7e1048d2ebcb40792b4248d9f7b1ea62627a1ee67754a6191a26be706e85a706"
     },
     {
       "path": "REPORT.md",
-      "bytes": 13855,
-      "sha256": "73e88a13bf9055f5d4f465a71f47989d2621b4d9a6eeb8c966649742a19d7d17"
+      "bytes": 15171,
+      "sha256": "21444291411d5fe5c090a25e8beaa87506fecf6c59e73a751262b280032ab668"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 49218,
-      "sha256": "ea6524d53a457663f2fa0158e2a3fd04cab7e8073ab5dbed2be1372424169e13"
+      "bytes": 53065,
+      "sha256": "cac862776154d892ade444e89f55ae634d08d6b2b02603ac3bdad0d164e16b33"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -457,14 +457,154 @@
       "sha256": "a146f811eee381284a32a069997fd580f6a3aaed3651d05cca98d797656f02f3"
     },
     {
+      "path": "episode-title/index-cache-native/PUBLIC_SHA256SUMS.json",
+      "bytes": 1957,
+      "sha256": "bbc780c8206a34e608226083f018220d12ea43be0d84b1265d2eddb3a51d7361"
+    },
+    {
+      "path": "episode-title/index-cache-native/REPORT_ja.md",
+      "bytes": 8130,
+      "sha256": "b17df0e1882e2df09e126570c7f1554607c7dde926972f0172f4734ffa4ab9f1"
+    },
+    {
+      "path": "episode-title/index-cache-native/RESULT.json",
+      "bytes": 3644,
+      "sha256": "f6dbfd179225d03f0f54248d414fb9d44798720c942add479f1d6a9a15a69ef4"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-candidate-05.json",
+      "bytes": 2285,
+      "sha256": "9e747d8ac5a6d905b3fde47902a3d2f6448f921dc209997403799a9f36a7c4d0"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-candidate-06.json",
+      "bytes": 2894,
+      "sha256": "840248079a414d64475def3c00663e6a0ca03aeee05659a08c4f9e1117305ff0"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-control-01.json",
+      "bytes": 1544,
+      "sha256": "2d5632ebe3290a98c9d4537afa530313cdf8f04920c120f8d23b89f8b56e03c0"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-control-02.json",
+      "bytes": 1881,
+      "sha256": "9a252b60c6440c064bd37315ee122361ecd1a19a3a70af808d413d98987fc80e"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-control-03.json",
+      "bytes": 1461,
+      "sha256": "585bf097d7f6e102f8a482a82569a49a1800c79582a4ad68a702d14decdf8624"
+    },
+    {
+      "path": "episode-title/index-cache-native/aborted-control-04.json",
+      "bytes": 1144,
+      "sha256": "1139c3c6de0ed040dbb30a82dce52f55599adbf95d12edf161d21bee2ebeeff0"
+    },
+    {
+      "path": "episode-title/index-cache-native/analyze_native_experiment.py",
+      "bytes": 26948,
+      "sha256": "c944df96658f07d5f6ebeacd9724c7b0f3afca741719e0ee40d38ef429938a51"
+    },
+    {
+      "path": "episode-title/index-cache-native/build_native_cache.py",
+      "bytes": 9089,
+      "sha256": "41c7d0ff326269f0908412007b55b87864cefe5e92f38860d09a4f3513b9a79e"
+    },
+    {
+      "path": "episode-title/index-cache-native/media-audit.py",
+      "bytes": 13939,
+      "sha256": "8132a63c830c10820531d914cf4653ebcf085338e7f609c335ef043805184208"
+    },
+    {
+      "path": "episode-title/index-cache-native/media-summary.json",
+      "bytes": 7324,
+      "sha256": "3e273a56d9d315699299bc70562a58bec0414a03c35650a3d666cbf2c55307f0"
+    },
+    {
+      "path": "episode-title/index-cache-native/model-evidence.json",
+      "bytes": 2593,
+      "sha256": "1004359193be5f7bf6719caeb0380ae72981505ef4f205c932d218985a549936"
+    },
+    {
+      "path": "episode-title/index-cache-native/native_cache.py",
+      "bytes": 10234,
+      "sha256": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96"
+    },
+    {
+      "path": "episode-title/index-cache-native/native_model.py",
+      "bytes": 6388,
+      "sha256": "7a71bf0fa68d38e6991b4b166a6fd922acf9edbded6036604b28e08fad97a9be"
+    },
+    {
+      "path": "episode-title/index-cache-native/observe_native_cache.lua",
+      "bytes": 52824,
+      "sha256": "646420ca3e1e2ac5c9a2a93309dff8ee44e4338ba83dfd5a5eef42bf3e6f601a"
+    },
+    {
+      "path": "episode-title/index-cache-native/prepare_native_experiment.py",
+      "bytes": 19622,
+      "sha256": "17096d8b89df5acdb01cdf02d1577572e22c490536dbd05ab2069963f5d55ead"
+    },
+    {
+      "path": "episode-title/index-cache-native/run_native_experiment.py",
+      "bytes": 5521,
+      "sha256": "83fa756b105a98add2623cc6387d0f5048d9e4957cca489fafbf0091fce9ba17"
+    },
+    {
+      "path": "episode-title/index-cache-native/test_build_native_cache.py",
+      "bytes": 1901,
+      "sha256": "54625a0e7ed4bc8835fd3bd5d007e6a99513104cf12a3ac80e6a164dc04e2122"
+    },
+    {
+      "path": "episode-title/index-cache-native/test_native_cache.py",
+      "bytes": 26270,
+      "sha256": "01b8565c92f7a3853ab7ddda2d4751f5ed2bbc0ce192f8b242b1b430da997d1a"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/REPORT_ja.md",
+      "bytes": 2936,
+      "sha256": "de47e7bae6b0cd160ff9615f4935659691a3ad81ef9a5e15ec956b617c3e0d8f"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/classify_native_differences.py",
+      "bytes": 14627,
+      "sha256": "d1c986b689ee17138d7d580fe0b49bada5c5dab913c1635f50211872d2b3954a"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/source-preparation.json",
+      "bytes": 6439,
+      "sha256": "75bc4cffcda9d88e19e93720bc88b832e9314db3bf165693fe4e7cd28f934025"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/test_classify_native_differences.py",
+      "bytes": 5928,
+      "sha256": "10d07bb7dfec3be184ad280f1341262d70376f3c6cd6a5a0dfcfb0eb18a871db"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/tests-preparation-normal.txt",
+      "bytes": 1723,
+      "sha256": "15e43af7b3905ef52ce0b4b83248c0867fdf268827b07ecfb58bf2a1070c61f4"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/tests-preparation-optimized.txt",
+      "bytes": 1723,
+      "sha256": "15e43af7b3905ef52ce0b4b83248c0867fdf268827b07ecfb58bf2a1070c61f4"
+    },
+    {
+      "path": "episode-title/index-cache-native-differences/validation.json",
+      "bytes": 2028,
+      "sha256": "0cebb7cc8ab60ce2d1ec25a2eed765f402a79f1b94b5f8eaeeaf6d090fd4fc42"
+    },
+    {
       "path": "episode-title/index-cache-native-plan/REPORT_ja.md",
-      "bytes": 13119,
-      "sha256": "1c1ae765cfd2b41299069da1f1abcb8d329f0271289c670ca637aa58dcf7ab81"
+      "bytes": 13795,
+      "sha256": "164f2665297413a49eec03da9d45e5572932aea5accaf8043931860310d16102"
     },
     {
       "path": "episode-title/index-cache-native-plan/SHA256SUMS.json",
       "bytes": 462,
-      "sha256": "567897cb23deee19b79eed772f4d3ea56695bc297dd16545baad5aa9e44370d5"
+      "sha256": "fa31dfe8c04c7bde068a3416abc6147e4bd8a6b0ec5891a082bfba96d822bbc8"
     },
     {
       "path": "episode-title/index-cache-native-plan/evidence.json",

@@ -77,7 +77,7 @@ exact mode17、unsigned index179..181、元table=-1、初期化/one-shot epoch/v
 
 - fill site800589BCはbranch命令なので、元branchのdelay slotをそのまま新jumpへ付けてはならない。`j fill_adapter; nop` とし、wait resultを保存して判定した後、元 `beq v0,s3,80058894` の条件を評価し、両経路で元 `sllv v0,s2,s4` 相当のshiftを一度だけ実行する。元word02921004のrs=s4、rt=s2をgateし、表記揺れでoperandを逆転させない。成功側は800589C4、元failure側は80058894へ戻す。
 - 成功した同期EFFECT189のみ。v0=0、s3=-1、s5=17、s2=189、s4/s6=3、s7=801C0000、directory identity、当該windowを要求。24 Bをcopyして全3組のunsigned overflow/archive boundsを検査。書き戻し照合の後にvalid=7を最後のstoreでpublishする。
-- VM fetch80069D30は `j scope_adapter; lbu v1,0(v0)` にする。元v0のscript pointerで80010BE9開始/80010C77終了を判定し、selector/map=1と初回のみを確認。元v0加算を一度だけ再現して80069D38へ戻る。lbuのload delayを保つ。
+- VM fetch80069D30は `j scope_adapter; lbu v1,0(v0)` にする。元v0のscript pointerで80010BE9開始/80010C77終了を判定し、selector=1・開始時map=255と初回のみを確認（旧計画のmap=1は下記訂正）。元v0加算を一度だけ再現して80069D38へ戻る。lbuのload delayを保つ。
 - failed header、directory identity mismatch、window endはvalidを先に0へ。window終了後は同じ起動で再armしない。metadataの元saved-table wordはlease復元には不要になり、origin fingerprint等へ明示的に再定義できる。
 
 ### IRQ・寿命の限定
@@ -103,3 +103,7 @@ partial pointerがglobalへ出ないのでIRQが別indexで読む危険なlease�
 ## 今回の検証
 
 `inspect_native_plan.py`はread-onlyの原/native命令gate、BSS符号計算、heap予約算術、carrier区間、ISO allocation容量を検査する。5 synthetic testsを通常Pythonと`-O`で実行し、両モードのevidence JSONは同一。入力hash不変、emulator起動0、game binary出力0、RAM/media書込0、新規install/download0。公開対象は自作source、設計、集計、hashのみ。
+
+## 後続native実装前の開始条件訂正
+
+当初計画はwindow開始をmap=1と記したが、完了済host A/Bの両traceでは開始とheader取得時はmap=255、selector=1、state pointer=8019B9C0だった。map=1はwindow終端の状態である。旧条件のsynthetic test通過は自然経路成立の証拠にならないため、native開始guardを255へ訂正し、map1開始拒否と開始→fill→map1終端→再arm拒否を追加した。訂正前buildは未実行のまま保持し、次の候補へ混在させない。詳細は[後続native検証](../index-cache-native/REPORT_ja.md)を参照。

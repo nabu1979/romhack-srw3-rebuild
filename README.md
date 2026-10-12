@@ -174,7 +174,7 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [各話タイトルのnative限定統合](analysis/ps1-ui/episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/native-map-overlay-review/REPORT_ja.md)で、既存導入／F風枠版から9 payload bytesだけを変更し、第1話の自然起動1回を確認した。タイトルはmap上に表示し専用voice要求を除外、Fと同じ待ち値180を第3次consumerで実測。25配置・開始event・対象unit/stateを保ってmap setupまで進む。確認用の無音短動画と比較PNGを非公開Driveへ保存済み。全話・実機・Fと同じ可読時間・他parityの全frame検査は未確認で、今回はゲームimageを再納品していない。
 
-2026-10-12の本人確認では、最初のmap重畳titleは英語表示を再検討することになった。会話枠の見た目採用とは別で、タイトルの最終採用は未決。まず左上の英語2行だけを除く比較を行い、日本語・待ち・状態接続を保つ。SFCの回転map表示は採用しない。
+2026-10-12の本人確認では、最初のmap重畳titleは英語表示を再検討することになった。この初案の時点ではタイトルの採用は未決だった。その後、左上の英語2行だけを除き、短fadeを改善した確認動画を本人が受け入れた。日本語・待ち・状態接続の保全と、媒体への常設統合は別に検証する。SFCの回転map表示は採用しない。
 
 左上英語blockだけを除く[最小RAM比較](analysis/ps1-ui/episode-title/japanese-only-prototype/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/japanese-only-review/REPORT_ja.md)で、日本語の位置・字体・180更新待ちを保った。英語3spriteの寸法6byteだけを変更し、212標本の英語帯外画素、既存semantic event、25配置・開始event・map復帰を照合した。初回は表示後の正規資産解放を監視guardが異常扱いして停止し、所有寿命に合わせた修正後1起動で正常終了した。計2起動であり、英語除去の常設媒体や全話の合格ではない。 確認用の実描画PNGを非公開Driveへ保存した。本人追加指定の音付き連続動画は別単位で収録し、先行無音映像を音声検証の根拠にはしない。
 
@@ -187,6 +187,14 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 [索引の寿命・既存owner調査](analysis/ps1-ui/episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](analysis/ps1-ui/episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](analysis/ps1-ui/episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。これはhost-script依存の限定成立で、nativeの処理コスト・常設配置・実機での短縮秒数は未確認。原媒体・本人saveは不変。
 
 [残るRAM差の分類](analysis/ps1-ui/episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](analysis/ps1-ui/episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
+
+### 索引cacheのnative限定試作：比較は未成立
+
+媒体から1,832 Bのhelperを導入し、2,048 Bを明示予約した。9 sectorsの変更、自然boot、helperコピー/FlushCache、BSS保持、実heap引数まで確認した。対照06は539更新・213 sectorsで完了したが、candidate06は対象読込区間前で監視停止し、native短縮量は未確定。
+
+helper入口の命令を読む4 BのBIOS割込処理は正確に観測したが、その後の復帰を監視が捉えず停止した。元memory-card fast-trackの別復帰経路をsourceと保存RAMから同定し、元EXE/固定BIOSとの一致と停止時の予約領域不変を確認した。fast-track復帰そのものの直接観測は未完了。破壊やhelperのABI違反が実証された結果ではないが、nativeの7境界RAM比較・状態同等性も未成立。過去のhost実装の48更新短縮をnativeの結果として扱わない。
+
+[試作・失敗経緯・次の限定修正](analysis/ps1-ui/episode-title/index-cache-native/REPORT_ja.md)、[RAM分類の準備と未実測範囲](analysis/ps1-ui/episode-title/index-cache-native-differences/REPORT_ja.md)。原媒体/本人saveは不変。公開物は自作code・集約・hashのみで、BIOS期待命令列、媒体、RAMと詳細traceは非公開入力として保持する。
 
 ## リポジトリ上の扱い
 

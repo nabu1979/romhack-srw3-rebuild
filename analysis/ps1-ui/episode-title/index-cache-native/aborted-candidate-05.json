@@ -1,0 +1,52 @@
+{
+  "schema": "srw3-native-index-aborted-candidate-v1",
+  "result": "STOPPED: unlisted BIOS interrupt EPC instruction reader intersects reserved2048B owner before target window",
+  "native_control_process_launches": 5,
+  "native_candidate_process_launches": 1,
+  "native_control_guest_observation_starts": 4,
+  "native_candidate_guest_observation_starts": 1,
+  "compiler_only_processes": 2,
+  "compiler_only_guest_cycles_advanced": 0,
+  "preserved_prior_host_launches": 4,
+  "emulator_returncode": 3,
+  "timed_out": false,
+  "stop_frame": 5477,
+  "stop_guest_cycles": 3091266287,
+  "reader_pc": "00002708",
+  "actual_guest_instruction_width": 4,
+  "reported_2048_bytes_are_configured_breakpoint_width": true,
+  "exact_effective_address_preserved": false,
+  "phase": "before_window",
+  "passed_native_startup": {
+    "whole_exe_load": true,
+    "bootstrap_copy_hash": true,
+    "copy_word_stores": 480,
+    "flushcache_call_return": true,
+    "bss_preservation": true,
+    "heap_base_and_size": true,
+    "helper_bytes_intact_at_stop": true,
+    "helper_padding_and_tail_zero_at_stop": true,
+    "global_table_at_stop": "0xffffffff",
+    "whole2048_arena_equals_after_init_at_stop": true
+  },
+  "target_window_started": false,
+  "target_header_skips_measured": false,
+  "native_performance_result_available": false,
+  "inputs_unchanged": true,
+  "source_freeze_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "control_same_freeze_completed": true,
+  "file_sha256": {
+    "events": "8bbf8429d22727c86e67fc729b43a3ff2206534266ce8aa3a06d298bc0692a49",
+    "run_manifest": "5036e9f58cf4464f1517798c0047202e5858cb9e2e6d999934b5232ce6a81c5e",
+    "final_ram": "30e99db2bf9536b3f5f12772cea772fd172710c851eee18f46980bf99f224b76",
+    "runtime_log": "e43bae083e90e544ba1b67bbe9249fc5778f219959d8fbca2121241f0cf41c3e",
+    "frozen_manifest": "12f229cb5a5fd236e77397e6d93d539407461c091e785198851bd2b8b8936b7a"
+  },
+  "unknown_reader_whitelisted": false,
+  "additional_candidate_launches_after_failure": 0,
+  "limit": "Saved error omits effective address/live EPC; the BIOS saves current EPC only after the stopped instruction. BIOS reader identity is established, but exact interrupted helper instruction and IRQ preservation are not established by this run."
+}

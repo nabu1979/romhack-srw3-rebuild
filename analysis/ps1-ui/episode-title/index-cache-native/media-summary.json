@@ -1,0 +1,135 @@
+{
+  "schema": "srw3-native-index-cache-media-summary-v1",
+  "verdict": "Structurally supports the selected bounded native trial; runtime and complete direct-reader ownership verification are separate.",
+  "bounded_relocation_supported": true,
+  "scope": "One additional BOOT payload sector and relocation of unchanged SYSTEM.CNF to one selected ISO-unassigned data-track sector. No general relocation, all-scene, retail-BIOS, or hardware claim.",
+  "full_evidence_sha256": "110890d4056f98160b98ebf22d4c91287fde07ed0909dcffa92db62b0c55c884",
+  "audit_source_sha256": "8132a63c830c10820531d914cf4653ebcf085338e7f609c335ef043805184208",
+  "input_sha256": {
+    "original_disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "native_disc": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a",
+    "native_exe": "02c0839a5ba8fdc6ff7526a8300d379c70161d5b35efd6258418b5fcf46c321d",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "sector_encoder": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+    "independent_encoder": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42",
+    "existing_trace": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891"
+  },
+  "layout": {
+    "BOOT_start_lba": 230042,
+    "BOOT_original_file_bytes": 1230848,
+    "BOOT_expanded_file_bytes": 1232896,
+    "BOOT_original_sectors": 601,
+    "BOOT_expanded_sectors": 602,
+    "BOOT_expanded_end_exclusive_lba": 230644,
+    "added_payload_bytes": 2048,
+    "SYSTEM_original_lba": 230643,
+    "SYSTEM_selected_lba": 232455,
+    "SYSTEM_bytes": 61,
+    "SYSTEM_payload_sha256": "0480f482dba3c8f59f2f570924cb5e7328a35fd99e9c3c04eea46950fba8272c",
+    "root_directory_lba": 22,
+    "root_directory_sectors": 1,
+    "ISO_entries": 25,
+    "root_directory_records": 24,
+    "root_record_fields_changed": 2,
+    "root_payload_bytes_changed": 6,
+    "volume_sectors_unchanged": 246255,
+    "data_track_end_exclusive_lba": 232605,
+    "audio_index01_lba": 232755,
+    "path_tables_other_file_extents_CUE_and_track_boundaries_must_remain_unchanged": true
+  },
+  "selected_sector_format": {
+    "mode": "Mode2/Form1",
+    "user_data_bytes": 2048,
+    "original_payload_all_zero": true,
+    "original_duplicated_subheaders_all_zero": true,
+    "original_edc_ecc_validated_with_independent_polynomial_matrix_encoder": true,
+    "original_raw_sector_sha256": "55b489fdeb5ccf8016adc5d94e01f53e899fc321b9e4273bbae41b2a2834b880",
+    "required_changes": "Mark selected sector as data/end-of-file, copy unchanged SYSTEM.CNF and zero padding, regenerate EDC/P/Q. Move previous BOOT terminal flags to new final sector.",
+    "preserve_all_sector_sync_address_and_mode_fields": true
+  },
+  "tail_aggregate": {
+    "ISO_unassigned_data_track_sectors": 150,
+    "zero_payload_sectors": 150,
+    "zero_subheader_sectors": 150,
+    "existing_valid_form1_edc_ecc_sectors": 149,
+    "existing_parity_anomalous_sectors": 1,
+    "existing_anomaly_lba_to_preserve": 232604,
+    "unselected_sectors_to_preserve": 149,
+    "audio_pregap_or_volume_size_not_treated_as_free_space": true
+  },
+  "direct_reader_audit_aggregate": {
+    "executable_variants_scanned": 2,
+    "selected_or_displaced_sector_packed_reference_hits": 0,
+    "nearby_LUI_immediate_candidates": 0,
+    "SYSTEM_filename_string_occurrences": 0,
+    "other_tail_unaligned_pattern_hits_per_variant": 57,
+    "other_tail_pattern_hits_are_not_direct_reader_or_owner_proof": true,
+    "unchanged_known_SDK_read_spans": 4,
+    "unchanged_known_SDK_read_span_sha256": [
+      "58ddf5a21231e1a90f693ffe000a504fb9fcaa723c7938d35bf67f7b6d61c798",
+      "59f9a9fe874a85b87107dcfb38299d5b14dc5caa64931775763ec4f3386346f0",
+      "f068fd7f0ad906a00d4023fa55f539966b6fab2c44a194a295a4dc28044857f2",
+      "207d41b83bfea5747a6de4b9e2b5d7c704bfb895274b96782e02d4b6e9a2ffd9"
+    ],
+    "prior_bounded_title_window_sector_commit_count": 213,
+    "prior_bounded_title_window_selected_or_displaced_sector_read_count": 0,
+    "complete_control_flow_or_all_scene_owner_exclusion_proven": false
+  },
+  "BIOS_and_CD_source_findings": {
+    "SYSTEM_discovery": "Opened by root-directory filename. Cached ISO record LBA and size determine the data read; the old fixed LBA is not required.",
+    "selected_LBA_representable": true,
+    "read_extent": "Explicit sector counts. The pinned Redux data path does not terminate at end-of-record/end-of-file flags; preserve original file flag conventions regardless.",
+    "BOOT_load": "Read a 2048-byte EXE header, then header-declared text size, followed by instruction-cache flush.",
+    "bootstrap_stack": "Preserve actual incoming SP; BIOS configuration overrides the EXE-header stack setting.",
+    "asynchronous_completion": "Low-level BIOS read acceptance is not completion. Confirm transfer completion and returned file bytes separately.",
+    "physical_read_ahead": "Do not equate speculative controller advancement with guest-transferred file ownership."
+  },
+  "source_revisions": {
+    "redux_commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "nugget_gitlink_commit": "7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30"
+  },
+  "primary_source_references": [
+    {
+      "url": "https://github.com/pcsx-redux/nugget/blob/7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30/openbios/main/main.c",
+      "git_blob": "b44fb54994d505945d7ae7a1b44b064de442107c"
+    },
+    {
+      "url": "https://github.com/pcsx-redux/nugget/blob/7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30/openbios/cdrom/filesystem.c",
+      "git_blob": "d3a990db1ff2ac4be82289c087c54e1b0d4a6a6b"
+    },
+    {
+      "url": "https://github.com/pcsx-redux/nugget/blob/7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30/openbios/cdrom/helpers.c",
+      "git_blob": "53343c9102ed036f8b5e366f6dbfa0f11483528c"
+    },
+    {
+      "url": "https://github.com/pcsx-redux/nugget/blob/7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30/openbios/cdrom/cdrom.c",
+      "git_blob": "6ce570ade6548806f7b6c0f88c2781d3c30bdf61"
+    },
+    {
+      "url": "https://github.com/pcsx-redux/nugget/blob/7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30/openbios/kernel/psxexe.c",
+      "git_blob": "9de1a8630ef33b2d16f4d2ff949a8b1330342d44"
+    },
+    {
+      "url": "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/core/cdrom.cc",
+      "git_blob": "4dac7e10e910cc7014e6591d1e51a6cf3541ab76"
+    }
+  ],
+  "remaining_verification": [
+    "Natural-boot lookup and unchanged SYSTEM.CNF read at the selected extent",
+    "Full expanded BOOT transfer, carrier copy, instruction-cache flush, and retained helper",
+    "Unexpected semantic reads of the selected/displaced extent must fail the bounded trial",
+    "Independent byte-level output comparison and EDC/P/Q validation for every changed sector"
+  ],
+  "audit_validation": {
+    "protected_sources_unchanged": true,
+    "media_outputs": 0,
+    "emulator_launches": 0,
+    "installed_tools": 0,
+    "new_game_ram_writes": 0,
+    "retail_bios_or_hardware_compatibility_proven": false,
+    "all_scene_direct_LBA_owners_excluded": false
+  },
+  "normal_and_optimized_evidence_byte_identical": true,
+  "publication_form": "Aggregate metadata, hashes, and primary-source references only."
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "srw3-native-index-aborted-control-v1",
+  "result": "STOPPED: observer source-location field was not valid for startup SDK PVD read",
+  "native_control_launches": 1,
+  "native_candidate_launches": 0,
+  "preserved_prior_host_launches": 4,
+  "emulator_returncode": 3,
+  "timed_out": false,
+  "stop_frame": 1232,
+  "stop_guest_cycles": 695410850,
+  "phase": "before_window",
+  "failed_invariant": "Bounded data-track sector request",
+  "source_diagnosis": {
+    "window_specific_msf_field_all_zero": true,
+    "incorrect_computed_lba": -150,
+    "most_recent_actual_setloc_lba": 16,
+    "requested_count_inferred_from_original_caller": 1,
+    "count_captured_in_error_gprs": false,
+    "original_caller_role": "ISO PVD read",
+    "outside_data_track_guest_read_demonstrated": false,
+    "native_candidate_code_executed": false
+  },
+  "inputs_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "source_freeze_unchanged": true,
+  "host_cache_writes": 0,
+  "snapshot_or_register_injection": false,
+  "candidate_was_not_launched": true,
+  "elapsed_host_seconds_including_observation": 23.14488939599687,
+  "file_sha256": {
+    "events": "245d72f80fb698131f5b1420635dffbfc3496fa53a4252a8fa0cec662cdc9528",
+    "run_manifest": "d2590fd3d302249702f6d42d81f7274e9537a9e7d1036af3ab1746a18fedad5c",
+    "final_ram": "6b4ef325f83888544a170d4551b454129d437882904631edca84e91242b669db",
+    "frozen_manifest": "63384f9ddba54775bcb20a4865fbc1889288b0070df1d216183ac55f37a20b26"
+  },
+  "recovery_performed": false
+}

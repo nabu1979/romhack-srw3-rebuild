@@ -1,0 +1,44 @@
+{
+  "schema": "srw3-native-index-aborted-control-v2",
+  "result": "STOPPED: full-sector-only observer did not model original synchronous SDK prefix DMA",
+  "native_control_launches_through_this_trial": 2,
+  "native_candidate_launches": 0,
+  "preserved_prior_host_launches": 4,
+  "emulator_returncode": 3,
+  "timed_out": false,
+  "stop_frame": 1272,
+  "stop_guest_cycles": 718424719,
+  "phase": "before_window",
+  "failed_invariant": "Full data sector DMA belongs to explicit CD stream",
+  "source_diagnosis": {
+    "observed_sdk_sectors": 1,
+    "observed_sdk_setloc_lba": 16,
+    "observed_sdk_mode": 128,
+    "stale_zero_file_wrapper_msf_correctly_ignored": true,
+    "sdk_internal_mode": 160,
+    "sdk_fifo_bytes": 2340,
+    "known_sdk_prefix_words": 3,
+    "known_sdk_prefix_dma_bytes": 12,
+    "known_sdk_payload_words": 512,
+    "known_sdk_payload_dma_bytes": 2048,
+    "redux_size_rule": "low16(BCR)*4, zero means all remaining, capped to FIFO remaining; high16 is not multiplied",
+    "sector_count_must_advance_only_on_payload": true,
+    "count_now_observed_not_only_inferred": true,
+    "native_candidate_code_executed": false
+  },
+  "inputs_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "source_freeze_unchanged": true,
+  "candidate_was_not_launched": true,
+  "file_sha256": {
+    "events": "f568f1073de884cd2e78f831e87e79f9c27bac4d765774c63140ef5c7b179985",
+    "run_manifest": "901e108de31085e6f57f87b664cb3152243c5072b6f37ef86ee7574ee6ecdf7b",
+    "final_ram": "f025accd93c87b8dad1f2c0ed4d954ba8abffbf094c69e9cf0718156d24dc2c6",
+    "frozen_manifest": "a890b1e013193607ef2163a4b0d17c89cabd2291934ed7bc523a897b4be8dccd"
+  },
+  "recovery_in_scope": "Known BIOS mode80 single2048 versus synchronous SDK modeA0 prefix12 then payload2048; no arbitrary transfer format expansion",
+  "additional_emulator_launch_before_report": false
+}

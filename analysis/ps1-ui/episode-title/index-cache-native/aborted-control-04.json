@@ -1,0 +1,28 @@
+{
+  "schema": "srw3-native-index-aborted-control-v4",
+  "result": "STOPPED: observer LuaJIT compilation exceeds60-upvalue closure limit before guest observation",
+  "native_control_launches_through_this_trial": 4,
+  "native_candidate_launches": 0,
+  "preserved_prior_host_launches": 4,
+  "emulator_returncode": 255,
+  "timed_out": false,
+  "guest_observer_events": 0,
+  "phase": "observer_initialization",
+  "reason": "Native observer cleanup closure has more than60 upvalues; Lua5.4 tests do not enforce LuaJIT limit",
+  "inputs_unchanged": true,
+  "source_freeze_unchanged": true,
+  "card_copies_unchanged": {
+    "1": true,
+    "2": true
+  },
+  "candidate_was_not_launched": true,
+  "file_sha256": {
+    "runtime_log": "d7ec308bcb0eb51fba717454bce7438ce2ebe15c508f72472be87c51521edfc9",
+    "run_manifest": "52f27f39a14af39871d78be67c6050415dc67569601a4c159ccc5a65ec35f966",
+    "frozen_manifest": "4e9084f65d2b460dc4b34814ca7fe4650f6dd0860a4b4a229b449f80d70041f8"
+  },
+  "additional_emulator_launch_before_report": false,
+  "emulator_process_launches_this_trial": 1,
+  "guest_observation_started": false,
+  "compiler_only_process": false
+}

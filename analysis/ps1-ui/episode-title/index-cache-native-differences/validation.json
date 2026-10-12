@@ -1,0 +1,40 @@
+{
+  "schema": "srw3-native-owner-classification-preparation-status-v1",
+  "status": "PREPARATION_COMPLETE; SEVEN_BOUNDARY_NATIVE_PAIR_UNAVAILABLE; RUNTIME_RECLASSIFICATION_NOT_RUN",
+  "emulator_launches": 0,
+  "input_mutations": 0,
+  "source_witnesses_verified_in_both_built_executables": 24,
+  "runtime_source_witnesses_verified": false,
+  "native_checkpoint_classification_generated": false,
+  "tests": {
+    "normal": {
+      "run": 12,
+      "passed": 11,
+      "skipped": 1
+    },
+    "optimized": {
+      "run": 12,
+      "passed": 11,
+      "skipped": 1
+    },
+    "skipped_reason": "Completed native seven-boundary private pair unavailable",
+    "results_are_existing_not_rerun_for_status_update": true
+  },
+  "file_sha256": {
+    "classify_native_differences.py": "d1c986b689ee17138d7d580fe0b49bada5c5dab913c1635f50211872d2b3954a",
+    "test_classify_native_differences.py": "10d07bb7dfec3be184ad280f1341262d70376f3c6cd6a5a0dfcfb0eb18a871db",
+    "source-preparation.json": "75bc4cffcda9d88e19e93720bc88b832e9314db3bf165693fe4e7cd28f934025",
+    "REPORT_ja.md": "de47e7bae6b0cd160ff9615f4935659691a3ad81ef9a5e15ec956b617c3e0d8f",
+    "tests-preparation-normal.txt": "15e43af7b3905ef52ce0b4b83248c0867fdf268827b07ecfb58bf2a1070c61f4",
+    "tests-preparation-optimized.txt": "15e43af7b3905ef52ce0b4b83248c0867fdf268827b07ecfb58bf2a1070c61f4"
+  },
+  "latest_execution_status": {
+    "source": "Execution coordinator report; runtime inputs not reanalyzed by this classifier",
+    "candidate_05": "STOPPED_BEFORE_TARGET_WINDOW; SEVEN_BOUNDARY_PAIR_UNAVAILABLE",
+    "control_06": "SUCCESS_REPORTED",
+    "candidate_06": "STOPPED_BEFORE_TARGET_WINDOW; SEVEN_BOUNDARY_PAIR_UNAVAILABLE",
+    "candidate_06_stop_frame": 5477,
+    "candidate_06_reason": "After an exact four-byte IRQ read at a helper entry was accepted, reentry occurred without the expected BIOS return path being observed; pending IRQ rejected. Alternate return path under read-only investigation.",
+    "successful_seven_boundary_pair_available": false
+  }
+}

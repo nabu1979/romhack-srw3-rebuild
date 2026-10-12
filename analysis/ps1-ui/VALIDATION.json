@@ -1444,5 +1444,92 @@
       "episode-title/index-cache-differences/public/evidence.json": "a9b47709cf48af5018d09f7d2f40b63e51a8ab21d1f1aea7b9f57b2def163074",
       "episode-title/index-cache-native-plan/public/evidence.json": "a5e0fe35950dbd820b8999936602ced1b9bef69de69ef71de060e8498523834b"
     }
+  },
+  "native_cache_media_trial": {
+    "schema": "srw3-native-index-result-v1",
+    "verdict": "INCOMPLETE: exact BIOS reader resolved; original fast memory-card return was not instrumented before scope entry",
+    "native_ab_pass": false,
+    "native_speed_result": null,
+    "control_completed": true,
+    "candidate_completed": false,
+    "trial_processes": 8,
+    "trial_guest_observation_starts": 7,
+    "compiler_only_processes": 4,
+    "compiler_only_guest_cycles_advanced": 0,
+    "prior_host_trial_processes_preserved": 4,
+    "static_tests": {
+      "model": 17,
+      "abi_paths": 860,
+      "generated_instructions_covered": 477,
+      "build": 4,
+      "observer_checks": 102,
+      "normal_optimized_identical": true,
+      "luajit_host_cases": 71,
+      "luajit_maximum_upvalues": 54
+    },
+    "control_measurements": {
+      "cold_boot_to_stop_guest_cycles": 6933022128,
+      "cold_boot_to_stop_vsyncs": 12284,
+      "cd_reads": 16,
+      "sectors": 213,
+      "effect_headers": 4,
+      "window_guest_cycles": 304124422,
+      "window_vsyncs": 539,
+      "black_focus_guest_cycles": 212690496,
+      "black_focus_vsyncs": 377,
+      "post_focus_sound_wait_guest_cycles": 91433926,
+      "post_focus_sound_wait_vsyncs": 162
+    },
+    "candidate_partial": {
+      "whole_exe_load": true,
+      "bootstrap_copy_hash": true,
+      "copy_word_stores": 480,
+      "flushcache_call_return": true,
+      "bss_preservation": true,
+      "heap_base_and_size": true,
+      "helper_bytes_intact_at_stop": true,
+      "helper_padding_and_tail_zero_at_stop": true,
+      "global_table_at_stop": "0xffffffff",
+      "whole2048_arena_equals_after_init_at_stop": true,
+      "exact_bios_epc_reader_verified": true,
+      "helper_entry_irq_active_helpers": 0,
+      "scope_first_instruction_executed_before_stop": false,
+      "fast_card_return_source_identified": true,
+      "fast_card_return_directly_observed": false
+    },
+    "native_target_checks": {
+      "header3_skip": false,
+      "decode277353_bytes": false,
+      "vm_bgm_unit25": false,
+      "gameplay_checkpoints": false,
+      "whole_ram_seven_boundaries": false
+    },
+    "protected_inputs_media_cards_unchanged": true,
+    "unresolved": [
+      "Source-identified fast memory-card IRQ return not directly instrumented",
+      "Complete fixed-BIOS helper preservation/k0 accounting",
+      "Complete reserved-owner and target A/B observation",
+      "Non-target XA sector progression",
+      "Whole-RAM/input/audio semantic equivalence"
+    ],
+    "private_evidence_sha256": {
+      "observer_checks": "51f6261fd898b27bd5ebd55aa6885c26c9f4871e1bc1a56d949a9d6a40625ee0",
+      "luajit_gate": "64e64dfdfdb9e335d21229cab3f0a6ef4f4f3955095bf6e86d3defa284cd94a9",
+      "control_trace": "7a933bc686f69b2aa25236d9f60203ce3df747e6969becd4a8179e6e7ab6063a",
+      "control_run": "35f000abf4f2c9096af9516d4247642e71f7cfa033f5e6fded9a26edf0d1f740",
+      "candidate_trace": "e7e24476d99e79874534fa587848dd9ed63d446a7b17f61c46dd75618c3445f7",
+      "candidate_run": "7ccf23fb5df20d7d3e8752147f17462e1c899d1c5c5396fd2a477e14e6bba05b",
+      "candidate_arena_after_init": "cc241cb596748e0630cdf09bc6badf971f12dc79c02865d353531acd59396293",
+      "independent_media_review": "27feb277289815c9fb56711258dd779587132699e631efa2c710b414e2119819",
+      "freezes": {
+        "1": "63384f9ddba54775bcb20a4865fbc1889288b0070df1d216183ac55f37a20b26",
+        "2": "a890b1e013193607ef2163a4b0d17c89cabd2291934ed7bc523a897b4be8dccd",
+        "3": "d1b24b238e7b11b8b0faed73c75eb08442392253ed7208e552e8843da441b30f",
+        "4": "4e9084f65d2b460dc4b34814ca7fe4650f6dd0860a4b4a229b449f80d70041f8",
+        "5": "12f229cb5a5fd236e77397e6d93d539407461c091e785198851bd2b8b8936b7a",
+        "6": "3447cd4443b3290064afa9077dd12fbbddb3129ee834b7ccc3bde62d44a7223d"
+      }
+    },
+    "latest_revision": 6
   }
 }
