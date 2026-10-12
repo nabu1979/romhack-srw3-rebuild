@@ -1,0 +1,34 @@
+--- reduced-v1/loader.py
++++ reduced-v2/loader.py
+@@ -5,7 +5,9 @@
+ patch preimages are derived from an explicitly SHA-256-gated caller input.
+ Runtime CRC32 detects transport corruption, not malicious substitutions.
+ Full mode retains the original whole-body CRC and is the default. Reduced mode
+-omits only that CRC call/check; non-hook body corruption is not runtime-detected.
++omits that CRC call/check. It gates all target patch preimages before any helper
++I/O and again before publication; either mismatch stops before target entry.
++Non-hook body corruption is not runtime-detected.
+ The SHA-gated offline contract, exact reads/header, helper CRC and all-word patch
+ gate remain. This relies on offline/media integrity and ordinary PS1 loading
+ assumptions, and makes no malicious-authenticity claim.
+@@ -112,13 +114,19 @@
+     a.mov('a0','s0');a.call('close');a.negative('v0','target_stop');a.ck('s1',c['size'],'target_stop')
+     if guard_mode=='full':
+         a.label('body_crc_begin');a.li('a0',c['load']);a.li('a1',c['size']);a.call('crc32');a.label('body_crc_end');a.ck('v0',c['body_crc'],'target_stop')
++    if guard_mode=='reduced':
++        # Target instructions must be admitted independently of helper I/O.
++        a.label('target_preimage_begin');a.sys(1);a.addr('s1','patches');a.li('s2',11)
++        a.label('target_preimage_loop');a.load('t0',0,'s1');a.load('t1',4,'s1');a.load('t2',0,'t0');a.b(5,'t1','t2','target_stop')
++        a.add('s1','s1',12);a.add('s2','s2',-1);a.b(5,'s2','zero','target_preimage_loop')
++        a.label('target_preimage_verified');a.sys(2)
+     a.label('target_valid');a.addr('a0','aux_name');a.li('a1',1);a.call('open');a.mov('s0','v0');a.negative('v0','fallback')
+     a.mov('a0','s0');a.li('a1',AUX);a.li('a2',4096);a.call('read');a.mov('s1','v0')
+     a.mov('a0','s0');a.call('close');a.negative('v0','target_stop');a.ck('s1',4096,'fallback')
+     a.label('aux_crc_begin');a.li('a0',AUX);a.li('a1',4096);a.call('crc32');a.label('aux_crc_end');a.ck('v0',c['aux_crc'],'fallback');a.label('aux_validated')
+     # No consumer may run until every preimage passed and state is initialized.
+     a.sys(1);a.addr('s1','patches');a.li('s2',11)
+-    a.label('preimage_loop');a.load('t0',0,'s1');a.load('t1',4,'s1');a.load('t2',0,'t0');a.b(5,'t1','t2','handoff')
++    a.label('preimage_loop');a.load('t0',0,'s1');a.load('t1',4,'s1');a.load('t2',0,'t0');a.b(5,'t1','t2','target_stop' if guard_mode=='reduced' else 'handoff')
+     a.add('s1','s1',12);a.add('s2','s2',-1);a.b(5,'s2','zero','preimage_loop')
+     # Aux code arrived through data DMA, so flush BEFORE its first execution.
+     a.label('preimage_verified');a.label('pre_init_flush');a.call('flush');a.label('state_init');a.call(c['init_entry']);a.label('state_init_done')

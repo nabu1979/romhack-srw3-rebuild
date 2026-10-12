@@ -1,0 +1,77 @@
+{
+  "schema": "srw3-square-native-reduced-media-v1",
+  "executed": true,
+  "protected_inputs_unchanged": true,
+  "base_disc_sha256": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+  "base_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "cue_sha256": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+  "core_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+  "wrapper_sha256": "b290fd7faee11de08eedaa6c4bfaa5bf2e04e5cf9135cf9465dcb4d5633fff7b",
+  "wrapper_code_data_bytes": 1244,
+  "wrapper_frame_bytes": 80,
+  "root_original_bytes": 1396,
+  "root_new_bytes": 1484,
+  "system_original_bytes": 61,
+  "system_new_bytes": 58,
+  "new_extents": {
+    "WRAP.EXE": {
+      "lba": 232456,
+      "size": 6144
+    },
+    "SKIP.BIN": {
+      "lba": 232459,
+      "size": 4096
+    }
+  },
+  "runtime_patch_word_count": 11,
+  "candidate_disc_sha256": "ec08e5a826a16582c7faa33c8dbeb55bd4cfa763376c5790aa4fdf144ada9ada",
+  "actual_changed_lbas": [
+    22,
+    232455,
+    232456,
+    232457,
+    232458,
+    232459,
+    232460
+  ],
+  "all_other_246248_raw_sectors_identical": true,
+  "all_existing_file_extents_except_system_identical": true,
+  "root_original_record_bytes_order_preserved": true,
+  "pvd_path_tables_cue_tracks_preserved": true,
+  "independent_modified_sector_parity": true,
+  "full_image_sha_readback": true,
+  "media_boot_tested": false,
+  "all_direct_lba_readers_excluded": false,
+  "ram_lifetime_proven": false,
+  "loader_guard_mode": "reduced",
+  "runtime_non_hook_body_corruption_detection": false,
+  "original_full_disc_sha256": "5202bac6c1bad92f714d5320f1f17f48f13f1e57b5f15a59f48786da5fb462a1",
+  "original_full_wrapper_sha256": "7170034c98b618e92fb81bbc6f631b4d636305047db56424278b79f880dc13bc",
+  "expected_full_to_reduced_changed_lbas": [
+    232457
+  ],
+  "actual_full_to_reduced_changed_lbas": [
+    232457
+  ],
+  "all_other_246254_full_candidate_raw_sectors_identical": true,
+  "omitted_runtime_body_crc_instructions": 88621063,
+  "exact_reads_header_helper_crc_all_preimages_preserved": true,
+  "full_guard_candidate_preserved": true,
+  "loader_revision": "reduced-v2",
+  "early_preimage_mismatch_stops": true,
+  "prepublication_preimage_mismatch_stops": true,
+  "normal_target_helper_failure_fallback_preserved": true,
+  "media_synthetic_tests_per_mode": 28,
+  "normal_and_optimized_tests_passed": true,
+  "normal_and_optimized_dryrun_identical": true,
+  "optimized_candidate_audit_identical": true,
+  "media_worker_game_runs": 0,
+  "new_tools": 0,
+  "remote_writes": 0,
+  "wrapper_binary_differing_bytes_vs_full": 756,
+  "source_sha256": {
+    "build_reduced_media.py": "3fa8799b57f48da8070669b294844fd16e3398594749b304fa483ee68d42914c",
+    "test_reduced_media.py": "9e6927f2c0c0f85997611f5c0cdd135f008396d09f8f4377ee859df1bace1c46",
+    "builder-reduced-source.diff": "e61f7a0233d32865a556e3b655109657c22efaffb2684f26382a27e2784c2676"
+  }
+}

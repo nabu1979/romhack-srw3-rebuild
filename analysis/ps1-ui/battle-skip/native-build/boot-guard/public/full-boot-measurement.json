@@ -1,0 +1,85 @@
+{
+  "schema": "boot-stage-measurement-v1",
+  "passed": true,
+  "target_stop_pc": 2148777984,
+  "stages": {
+    "header": {
+      "guest_cycles": 296984,
+      "guest_seconds_at_33868800_hz": 0.008768660241874528,
+      "host_wall_seconds": 0.02077598299399952
+    },
+    "body": {
+      "guest_cycles": 178472986,
+      "guest_seconds_at_33868800_hz": 5.269539694349962,
+      "host_wall_seconds": 5.590516398995
+    },
+    "aux": {
+      "guest_cycles": 593944,
+      "guest_seconds_at_33868800_hz": 0.01753661186696901,
+      "host_wall_seconds": 0.025591519996002177
+    }
+  },
+  "wrapper_to_entry": {
+    "guest_cycles": 549213334,
+    "guest_seconds_at_33868800_hz": 16.21590767904384,
+    "host_wall_seconds": 16.712257332009
+  },
+  "process_host_wall_seconds": 30.570705196994822,
+  "reads": [
+    {
+      "requested": 2048,
+      "returned": 2048,
+      "dma_idle": true,
+      "guest_cycles": 48766091,
+      "host_wall_seconds": 1.462273825002999
+    },
+    {
+      "requested": 1230848,
+      "returned": 1230848,
+      "dma_idle": true,
+      "guest_cycles": 207628095,
+      "host_wall_seconds": 6.223174017009999
+    },
+    {
+      "requested": 4096,
+      "returned": 4096,
+      "dma_idle": true,
+      "guest_cycles": 49237091,
+      "host_wall_seconds": 1.4665796039910006
+    }
+  ],
+  "patch_stores": 11,
+  "flushes": 2,
+  "incoming_context_preserved": true,
+  "whole_sr_preserved": true,
+  "captures": {
+    "loaded-aux": {
+      "owner_sha256": "9754cb2878f8e34cd28293096d019ca7c9e73f562a17d92a64bebbba141629bf",
+      "code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+      "padding_sha256": "7b8ec8dd836b564f0c85ad088fc744de820345204e154bc1503e04e9d6fdd9f1",
+      "state_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b"
+    },
+    "initialized-aux": {
+      "owner_sha256": "90a48f0b39e8a2d9159ad1e043337bbee7a11264139e698febd2e5b049a14520",
+      "code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+      "padding_sha256": "7b8ec8dd836b564f0c85ad088fc744de820345204e154bc1503e04e9d6fdd9f1",
+      "state_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03"
+    },
+    "handoff-aux": {
+      "owner_sha256": "90a48f0b39e8a2d9159ad1e043337bbee7a11264139e698febd2e5b049a14520",
+      "code_sha256": "10191165f0cc32d8e10f51dfc550f94d5ac82094d98c7221812c317fc3c9e235",
+      "padding_sha256": "7b8ec8dd836b564f0c85ad088fc744de820345204e154bc1503e04e9d6fdd9f1",
+      "state_sha256": "001d386181b371517cbb4ac76241e8128b7eeeada5c04eef29690592099e1f03"
+    }
+  },
+  "disc_unchanged": true,
+  "cue_unchanged": true,
+  "host_ram_or_register_writes": 0,
+  "snapshot_restore": false,
+  "original_bootstrap_executed": false,
+  "limits": [
+    "Timing is fixed Redux interpreter/OpenBIOS, not hardware measurement.",
+    "Wall time includes emulator, debugger and host overhead.",
+    "No gameplay, permanent-owner lifetime or allocator safety has been tested by this stop."
+  ]
+}

@@ -1,0 +1,43 @@
+--- frozen-loader/loader.py
++++ boot-guard/loader.py
+@@ -4,6 +4,11 @@
+ No original executable, media, BIOS, or game opcodes are embedded. Contract
+ patch preimages are derived from an explicitly SHA-256-gated caller input.
+ Runtime CRC32 detects transport corruption, not malicious substitutions.
++Full mode retains the original whole-body CRC and is the default. Reduced mode
++omits only that CRC call/check; non-hook body corruption is not runtime-detected.
++The SHA-gated offline contract, exact reads/header, helper CRC and all-word patch
++gate remain. This relies on offline/media integrity and ordinary PS1 loading
++assumptions, and makes no malicious-authenticity claim.
+ """
+ import hashlib
+ import re
+@@ -89,7 +94,8 @@
+         body_crc=zlib.crc32(target[2048:]),aux_crc=zlib.crc32(aux),target_sha256=sha(target),aux_sha256=sha(aux),
+         header_fields=[word(target,o)for o in range(0x10,0x38,4)],patches=out,init_entry=init_entry)
+ 
+-def generate(c, target_name='TARGET.EXE;1'):
++def generate(c, target_name='TARGET.EXE;1', guard_mode='full'):
++    need(guard_mode in ('full','reduced'), 'Guard mode must be full or reduced')
+     need(isinstance(target_name,str) and re.fullmatch(r'[A-Z0-9_]{1,8}\.[A-Z0-9_]{1,3};1',target_name) is not None, 'Target name must be uppercase ASCII root ISO8.3 with version ;1, without a path')
+     need(target_name not in {'WRAP.EXE;1','SKIP.BIN;1','SYSTEM.CNF;1'}, 'Target must differ from loader, auxiliary and boot control files')
+     a=Asm(BASE);a.label('entry');a.add('sp','sp',-FRAME)
+@@ -104,7 +110,8 @@
+     a.label('header_crc_begin');a.li('a0',SCRATCH);a.li('a1',2048);a.call('crc32');a.label('header_crc_end');a.ck('v0',c['header_crc'],'target_close_stop')
+     a.label('target_body_read');a.mov('a0','s0');a.li('a1',c['load']);a.li('a2',c['size']);a.call('read');a.mov('s1','v0')
+     a.mov('a0','s0');a.call('close');a.negative('v0','target_stop');a.ck('s1',c['size'],'target_stop')
+-    a.label('body_crc_begin');a.li('a0',c['load']);a.li('a1',c['size']);a.call('crc32');a.label('body_crc_end');a.ck('v0',c['body_crc'],'target_stop')
++    if guard_mode=='full':
++        a.label('body_crc_begin');a.li('a0',c['load']);a.li('a1',c['size']);a.call('crc32');a.label('body_crc_end');a.ck('v0',c['body_crc'],'target_stop')
+     a.label('target_valid');a.addr('a0','aux_name');a.li('a1',1);a.call('open');a.mov('s0','v0');a.negative('v0','fallback')
+     a.mov('a0','s0');a.li('a1',AUX);a.li('a2',4096);a.call('read');a.mov('s1','v0')
+     a.mov('a0','s0');a.call('close');a.negative('v0','target_stop');a.ck('s1',4096,'fallback')
+@@ -138,5 +145,6 @@
+     a.label('code_end');a.data('target_name',b'cdrom:\\'+target_name.encode('ascii')+b'\0');a.data('aux_name',b'cdrom:\\SKIP.BIN;1\0')
+     a.data('header_fields',struct.pack('<10I',*c['header_fields']));a.data('patches',b''.join(struct.pack('<III',*p)for p in c['patches']))
+     body=a.finish();need(len(body)<=2048,f'Wrapper code/data exceeds first 2048B: {len(body)}')
+-    stages={name:dict(begin=a.labels[name+'_crc_begin'],end=a.labels[name+'_crc_end'],bytes=size,crc_function_instructions=72*size+7)for name,size in [('header',2048),('body',c['size']),('aux',4096)]}
+-    return dict(exe=exe(body.ljust(4096,b'\0'),BASE,BASE),rows=a.rows,labels=a.labels,contract=c,code_data_bytes=len(body),frame=FRAME,stages=stages,target_name=target_name)
++    if guard_mode=='reduced':a.labels['publication_store']=a.labels['publish']+16
++    stages={name:dict(begin=a.labels[name+'_crc_begin'],end=a.labels[name+'_crc_end'],bytes=size,crc_function_instructions=72*size+7)for name,size in [('header',2048),('body',c['size']),('aux',4096)] if name!='body' or guard_mode=='full'}
++    return dict(exe=exe(body.ljust(4096,b'\0'),BASE,BASE),rows=a.rows,labels=a.labels,contract=c,code_data_bytes=len(body),frame=FRAME,stages=stages,target_name=target_name,guard_mode=guard_mode,runtime_body_crc=guard_mode=='full')

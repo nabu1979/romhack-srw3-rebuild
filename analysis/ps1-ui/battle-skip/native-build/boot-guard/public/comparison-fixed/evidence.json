@@ -1,0 +1,59 @@
+{
+  "schema": "boot-guard-current-comparison-evidence-v1",
+  "passed": true,
+  "accepted_measurements": [
+    "baseline-02",
+    "full-game-01",
+    "reduced-v2-01"
+  ],
+  "excluded_measurements": [
+    "baseline-01"
+  ],
+  "baseline_failure": {
+    "reason": "Unretained handle collected after early return",
+    "original_bootstrap_executed": true,
+    "interrupted": true,
+    "exit_code": 130,
+    "session_closed": true,
+    "never_used_as_timing_evidence": true
+  },
+  "success_stop_before_original_entry": true,
+  "reduced_vs_baseline_guest_cycle_delta": 236188555,
+  "reduced_vs_baseline_guest_seconds_delta": 6.9736322219860165,
+  "product_loader_decision": "Current wrapper retained for validation only; not accepted as a faster-boot product design.",
+  "reduced_wrapper_io_guest_seconds": 10.919511940192743,
+  "reduced_other_wrapper_guest_seconds": 0.02689785289115676,
+  "wrapper_bios_startup_guest_cycles": 447663079,
+  "baseline_direct_boot_extra_over_small_wrapper_guest_seconds": 3.9727775710978825,
+  "read_return_counts": [
+    2048,
+    1230848,
+    4096
+  ],
+  "read_return_dma_idle": true,
+  "loaded_body_matches_expected": true,
+  "body_match_rule": "Baseline unchanged BOOT; reduced same BOOT except planned 11 publication words.",
+  "code_state_padding_checked": true,
+  "all_inputs_unchanged": {
+    "AppRun": true,
+    "OpenBIOS": true,
+    "baseline-02_disc": true,
+    "baseline-02_cue": true,
+    "reduced-v2-01_disc": true,
+    "reduced-v2-01_cue": true,
+    "v1_frozen_files": true,
+    "v2_frozen_files": true
+  },
+  "observer_sha256": "11c4af17bc1eda6ac3410e5a9e6ee0f369efe47672a0bb34d06514844781c097",
+  "runner_sha256": "b67f7d3da1a8b697ed8825ad29bcf44c8c83646e29ba27fc4b19df5333cf6503",
+  "reduced_source_sha256": "f104d2e9f1f9f14043b2f3eb92580d4e023e8affcceea7ca168d88620115400d",
+  "reduced_media_sha256": "ec08e5a826a16582c7faa33c8dbeb55bd4cfa763376c5790aa4fdf144ada9ada",
+  "baseline_media_sha256": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+  "full_media_sha256": "5202bac6c1bad92f714d5320f1f17f48f13f1e57b5f15a59f48786da5fb462a1",
+  "user_saves_used": false,
+  "host_ram_or_register_writes": 0,
+  "snapshot_restore": false,
+  "successful_measurements_executed_original_bootstrap": false,
+  "battle_lifetime_validated": false,
+  "new_loader_designs_implemented": false
+}

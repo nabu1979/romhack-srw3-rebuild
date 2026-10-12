@@ -1,0 +1,308 @@
+{
+  "schema": "native-loader-boot-comparison-v1",
+  "passed": true,
+  "measurements": {
+    "baseline": {
+      "entry_guest_cycles": 582216288,
+      "entry_guest_seconds": 17.19034297052154,
+      "entry_host_wall_seconds": 17.772184414003,
+      "process_host_wall_seconds": 17.985297540013562,
+      "stop_pc": 2148777984,
+      "required_abi_preserved": null,
+      "patch_stores": 0,
+      "flushes": 0,
+      "disc_unchanged": true,
+      "cue_unchanged": true,
+      "direct_bios_context_captured": true,
+      "target_address_dma_overlap": {
+        "writes": 603,
+        "bytes": 1234944,
+        "scope": "All CD DMA writes overlapping the eventual BOOT address range, including earlier BIOS scratch transfers. Not a pure executable transfer duration."
+      },
+      "entry_body_sha256": "a3bb092ce9ca40e6e2df3467d61f429ceff6d639adfbb2826b3a2af3842380f1",
+      "entry_ram_capture_verified": true,
+      "expected_body_match": true
+    },
+    "full": {
+      "entry_guest_cycles": 996876413,
+      "entry_guest_seconds": 29.433473078467497,
+      "entry_host_wall_seconds": 30.428233679006,
+      "process_host_wall_seconds": 30.570705196994822,
+      "stop_pc": 2148777984,
+      "required_abi_preserved": true,
+      "patch_stores": 11,
+      "flushes": 2,
+      "disc_unchanged": true,
+      "cue_unchanged": true,
+      "before_wrapper": {
+        "cycles": 447663079,
+        "wall_seconds": 13.715976346997
+      },
+      "wrapper_to_entry": {
+        "guest_cycles": 549213334,
+        "guest_seconds": 16.21590767904384,
+        "host_wall_seconds": 16.712257332009
+      },
+      "io": [
+        {
+          "kind": "open",
+          "requested": 0,
+          "returned": 2,
+          "guest_cycles": 32192344,
+          "guest_seconds": 0.9505014644746788,
+          "host_wall_seconds": 0.953030799006001,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 2048,
+          "returned": 2048,
+          "guest_cycles": 48766091,
+          "guest_seconds": 1.4398529324924414,
+          "host_wall_seconds": 1.462273825002999,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 1230848,
+          "returned": 1230848,
+          "guest_cycles": 207628095,
+          "guest_seconds": 6.1303646719104306,
+          "host_wall_seconds": 6.223174017009999,
+          "dma_idle": true
+        },
+        {
+          "kind": "close",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 897,
+          "guest_seconds": 2.6484552154195012e-05,
+          "host_wall_seconds": 3.5693010001836e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "open",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 32005351,
+          "guest_seconds": 0.9449803654100529,
+          "host_wall_seconds": 0.9673876450110015,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 4096,
+          "returned": 4096,
+          "guest_cycles": 49237091,
+          "guest_seconds": 1.4537595368008314,
+          "host_wall_seconds": 1.4665796039910006,
+          "dma_idle": true
+        },
+        {
+          "kind": "close",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 897,
+          "guest_seconds": 2.6484552154195012e-05,
+          "host_wall_seconds": 4.013099499999839e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "flush",
+          "requested": 128,
+          "returned": 1,
+          "guest_cycles": 7811,
+          "guest_seconds": 0.00023062523620559334,
+          "host_wall_seconds": 4.5748994999428305e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "flush",
+          "requested": 128,
+          "returned": 1,
+          "guest_cycles": 7811,
+          "guest_seconds": 0.00023062523620559334,
+          "host_wall_seconds": 3.132699900021407e-05,
+          "dma_idle": true
+        }
+      ],
+      "wrapper_io_guest_seconds": 10.919511940192743,
+      "crc": {
+        "header": {
+          "guest_cycles": 296984,
+          "guest_seconds": 0.008768660241874528,
+          "host_wall_seconds": 0.02077598299399952
+        },
+        "body": {
+          "guest_cycles": 178472986,
+          "guest_seconds": 5.269539694349962,
+          "host_wall_seconds": 5.590516398995
+        },
+        "aux": {
+          "guest_cycles": 593944,
+          "guest_seconds": 0.01753661186696901,
+          "host_wall_seconds": 0.025591519996002177
+        }
+      }
+    },
+    "reduced_v2": {
+      "entry_guest_cycles": 818404843,
+      "entry_guest_seconds": 24.163975192507557,
+      "entry_host_wall_seconds": 24.871707211001,
+      "process_host_wall_seconds": 24.99261661300261,
+      "stop_pc": 2148777984,
+      "required_abi_preserved": true,
+      "patch_stores": 11,
+      "flushes": 2,
+      "disc_unchanged": true,
+      "cue_unchanged": true,
+      "before_wrapper": {
+        "cycles": 447663079,
+        "wall_seconds": 13.764520344994
+      },
+      "wrapper_to_entry": {
+        "guest_cycles": 370741764,
+        "guest_seconds": 10.9464097930839,
+        "host_wall_seconds": 11.107186866006998
+      },
+      "io": [
+        {
+          "kind": "open",
+          "requested": 0,
+          "returned": 2,
+          "guest_cycles": 32192344,
+          "guest_seconds": 0.9505014644746788,
+          "host_wall_seconds": 0.9717090280029996,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 2048,
+          "returned": 2048,
+          "guest_cycles": 48766091,
+          "guest_seconds": 1.4398529324924414,
+          "host_wall_seconds": 1.4608613409949989,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 1230848,
+          "returned": 1230848,
+          "guest_cycles": 207628095,
+          "guest_seconds": 6.1303646719104306,
+          "host_wall_seconds": 6.228082744011001,
+          "dma_idle": true
+        },
+        {
+          "kind": "close",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 897,
+          "guest_seconds": 2.6484552154195012e-05,
+          "host_wall_seconds": 3.0776995000536544e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "open",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 32005351,
+          "guest_seconds": 0.9449803654100529,
+          "host_wall_seconds": 0.952334961999,
+          "dma_idle": true
+        },
+        {
+          "kind": "read",
+          "requested": 4096,
+          "returned": 4096,
+          "guest_cycles": 49237091,
+          "guest_seconds": 1.4537595368008314,
+          "host_wall_seconds": 1.4595466399909967,
+          "dma_idle": true
+        },
+        {
+          "kind": "close",
+          "requested": 128,
+          "returned": 2,
+          "guest_cycles": 897,
+          "guest_seconds": 2.6484552154195012e-05,
+          "host_wall_seconds": 3.996999199884499e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "flush",
+          "requested": 128,
+          "returned": 1,
+          "guest_cycles": 7811,
+          "guest_seconds": 0.00023062523620559334,
+          "host_wall_seconds": 5.541300900091528e-05,
+          "dma_idle": true
+        },
+        {
+          "kind": "flush",
+          "requested": 128,
+          "returned": 1,
+          "guest_cycles": 7811,
+          "guest_seconds": 0.00023062523620559334,
+          "host_wall_seconds": 3.473300600020934e-05,
+          "dma_idle": true
+        }
+      ],
+      "wrapper_io_guest_seconds": 10.919511940192743,
+      "crc": {
+        "header": {
+          "guest_cycles": 296984,
+          "guest_seconds": 0.008768660241874528,
+          "host_wall_seconds": 0.005468556991999662
+        },
+        "aux": {
+          "guest_cycles": 593944,
+          "guest_seconds": 0.01753661186696901,
+          "host_wall_seconds": 0.02804404799800153
+        }
+      },
+      "target_address_dma_overlap": {
+        "writes": 603,
+        "bytes": 1234944,
+        "scope": "All CD DMA writes overlapping the eventual BOOT address range, including earlier BIOS scratch transfers. Not a pure executable transfer duration."
+      },
+      "entry_body_sha256": "3f8498b3afe307e12164fce874fc490ebd920c54b8ad59d93e712f9ebb9f70c0",
+      "entry_ram_capture_verified": true,
+      "expected_body_match": true
+    }
+  },
+  "deltas": {
+    "full_minus_baseline": {
+      "entry_guest_cycles": 414660125,
+      "entry_guest_seconds": 12.243130107945955,
+      "entry_host_wall_seconds": 12.656049265002999,
+      "process_host_wall_seconds": 12.58540765698126
+    },
+    "reduced_v2_minus_baseline": {
+      "entry_guest_cycles": 236188555,
+      "entry_guest_seconds": 6.973632221986016,
+      "entry_host_wall_seconds": 7.099522796997999,
+      "process_host_wall_seconds": 7.007319072989048
+    },
+    "full_minus_reduced_v2": {
+      "entry_guest_cycles": 178471570,
+      "entry_guest_seconds": 5.2694978859599395,
+      "entry_host_wall_seconds": 5.556526468005,
+      "process_host_wall_seconds": 5.578088583992212
+    }
+  },
+  "game_bootstrap_executed_in_successful_measurements": false,
+  "excluded_attempts": [
+    {
+      "name": "baseline-01",
+      "reason": "Unretained breakpoint handle collected; original bootstrap executed; interrupted exit130. Never used as timing evidence."
+    }
+  ],
+  "limits": [
+    "One successful cold boot per measured configuration; not a statistical benchmark.",
+    "Fixed Redux interpreter/OpenBIOS timing, not hardware timing.",
+    "Full used earlier stage observer; baseline/reduced use identical repaired observer, including body DMA timestamps and complete RAM/body capture. Host-wall overhead differs slightly from full.",
+    "B0 read/open durations combine seek, BIOS waits and transfer; physical seek time is not independently measured. Target-address DMA overlap includes earlier BIOS scratch transfers and is not a pure target transfer duration.",
+    "No title/map/battle or permanent-owner lifetime validation is implied."
+  ]
+}

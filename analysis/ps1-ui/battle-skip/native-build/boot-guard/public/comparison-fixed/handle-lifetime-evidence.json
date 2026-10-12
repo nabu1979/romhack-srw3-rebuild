@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "production_observer_sha256": "11c4af17bc1eda6ac3410e5a9e6ee0f369efe47672a0bb34d06514844781c097",
+  "runner_sha256": "6b7fae9a38e5ca2023b6e2b4018de0f07683cdb7eaae197736d7e9ef60ba7150",
+  "retained_stops_before_first_guest_store": true,
+  "unretained_negative_loses_entry_callback": true,
+  "forced_gc_after_observer_return": true,
+  "game_inputs": false,
+  "guest_host_ram_or_register_writes": 0,
+  "final_observer_sha256": "11c4af17bc1eda6ac3410e5a9e6ee0f369efe47672a0bb34d06514844781c097",
+  "final_runner_sha256": "b67f7d3da1a8b697ed8825ad29bcf44c8c83646e29ba27fc4b19df5333cf6503",
+  "retained_wrapper_positive": true,
+  "retained_wrapper_positive_fields": {
+    "first_lui_unexecuted": true,
+    "complete_loaded_body_match": true,
+    "patch_stores": 11,
+    "flushes": 2
+  },
+  "final_runner_additional_enabled_gate_host_checked_zero_cycles": true,
+  "baseline_and_reduced_successfully_measured_with_final_enabled_gate": true
+}
