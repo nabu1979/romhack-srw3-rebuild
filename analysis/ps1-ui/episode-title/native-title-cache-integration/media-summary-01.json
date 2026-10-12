@@ -1,0 +1,53 @@
+{
+  "all_iso_records_unchanged": true,
+  "all_other_sectors_identical": true,
+  "appended_bytes": 0,
+  "bootstrap_bytes": 120,
+  "bootstrap_sha256": "1abc190d7f3ade3be23fa798832b8d48fd131e901750dc37b6dd21708782a113",
+  "cache_copy_bytes": 1920,
+  "cache_helper_bytes": 1832,
+  "cache_owner_bytes": 2048,
+  "exe_bytes": 1232896,
+  "exe_changed_bytes": 330,
+  "game_processes": 0,
+  "heap_base": 2148918020,
+  "heap_end": 2149548036,
+  "heap_size": 630016,
+  "independent_edc_p_q": true,
+  "input_sha256": {
+    "base_manifest": "5a3d763dcf969818658d1824deba78aeb0296d742d2faedccfe6af5dad2169f0",
+    "builder": "d77947c01ebb3204d3bb816d98e6490c411317f02865c12d0bec446f275e5a34",
+    "cache_source": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "disc": "d4552dacf004503443ca5d679494c48da752f917f981de0b6a65f3a86207bcc2",
+    "disc_helper": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+    "disc_reference": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42",
+    "exe": "fd5c1f41350d4a80105d60e7f1a1915515f904d83e0da4a400534067635cea90",
+    "fade_model": "7764cd9b3617ea785b06855e88e216f20a5dfc56d4633dadc1bef9d6941cea30",
+    "fade_source": "abc3ea1b255d283df9c6feeecdebbf217f53b8b9c50bf103d6a4839de4357b5e",
+    "iso_helper": "d4fb1cbb3a3f71cf4e78a9a0893b72b26a9add39bcc75bd3307f43c3a2298b31",
+    "job": "c221549fe2bd45003858b33aa56a53c2ca1ac80d19134cc7991de0b1f63bc7a1"
+  },
+  "inputs_unchanged": true,
+  "job_changed_bytes": 2,
+  "media_integrity_pass": true,
+  "output_sha256": {
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "disc": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+    "exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "job": "77adaac8dac57fc89dd36d74dfbdb856a16b45acbc9f7dde3545402d281106b2"
+  },
+  "raw_changed_bytes": 1048,
+  "raw_changed_sectors": [
+    230179,
+    230446,
+    230642,
+    230643,
+    232431
+  ],
+  "runtime_pass": false,
+  "schema": "srw3-native-title-cache-media-summary-v1",
+  "title_helper_bytes": 360,
+  "title_helper_sha256": "c8730c7f7fa19a48ca7ac3e434c4d29fbd15898b2fcbb56f407fcb3883197f6c",
+  "title_owner_bytes": 400
+}

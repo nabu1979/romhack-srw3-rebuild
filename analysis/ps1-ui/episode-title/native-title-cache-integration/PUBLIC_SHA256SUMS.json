@@ -1,0 +1,27 @@
+{
+  "schema": "srw3-native-title-cache-public-allowlist-v1",
+  "files": {
+    "native_fades.py": "abc3ea1b255d283df9c6feeecdebbf217f53b8b9c50bf103d6a4839de4357b5e",
+    "test_native_fades.py": "573a4643f3a9ed5473aa5906ab86f2bf0b79f35d4eb62bb1a58674d0ba84c286",
+    "static-validation-01.json": "7764cd9b3617ea785b06855e88e216f20a5dfc56d4633dadc1bef9d6941cea30",
+    "build_integration.py": "d77947c01ebb3204d3bb816d98e6490c411317f02865c12d0bec446f275e5a34",
+    "test_build_integration.py": "cbbdc1f101eb1e155187419db26967264df1dbcc73ec6fd34fdd18d3c6efaea5",
+    "check_english_jobs.py": "18a237d673f00b03942c1a1f543806926b959901cd53c55b18c41c87bff69417",
+    "prepare_observers.py": "ea52297fe71276898df7ab4ed82aa61069901fd0868ef5a563d7a016bbdd0bf3",
+    "test_observer_callbacks.py": "444d277aa5f9da91875c69e5580fbd716f86cbb2868e3e9101a1f180d8fc0d77",
+    "check_luajit.py": "16d4ddb32d3e81f2ff631b96f0e42ba61a8c603d3fd31d9eb9bfbcba9280ff32",
+    "prepare_integration.py": "9c51bbb9bcd701c2fb3be37526abeb804233a82f127f89cc79755105abb5f2b3",
+    "run_integration.py": "f5066de25bf3330c0a28d88758a8daf8c5e515babdba029870267deb5b8cac25",
+    "analyze_integration.py": "a283667decb9101a940b30208a1702eaef088c0e0dc889919218492f8505635f",
+    "compare_continuous.py": "6dbf939c7798e122d8832118b0042628a40f0abb503ab49c1d1390ded91ca71d",
+    "render_integration.py": "735b009c92448064ca8b010f2e9d5445250b81949aa4d61c74bcb4c19d4e8739",
+    "media-summary-01.json": "d9a82e664c6486377aac5851738c1b95078273a3319015c1b00b26677de566d0",
+    "comparison-summary-02.json": "3a6465cb8bfaff430f40e8d7676e9fb1dcb5f72b82ed0985082bbff4251a65da",
+    "continuous-summary-02.json": "83dc646a7d6cd6c2395857e01c08547107dcb86d34aa793721da492f7b34e940",
+    "av-summary-02.json": "44c3fe1af583dfc30055993e598a4f42239a50e9f6b408156459c4d73530e884",
+    "RESULT.json": "7a7dee3c3bee8a2ca34e230f8e8534ae573931bab099ec5b6585961f4e123e28",
+    "REPORT_ja.md": "cdef7b73a24b1bb89c281e5b3839a4f55ba3b69b521fa5610d071e3c76e51d9c"
+  },
+  "excludes": "Private raw bytes/media/BIOS/RAM/traces/per-frame/per-call/image/audio/path/URLs, obsolete plans and preflight evidence",
+  "total_bytes": 196567
+}

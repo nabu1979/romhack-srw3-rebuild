@@ -1,0 +1,265 @@
+{
+  "schema": "srw3-native-title-cache-integration-comparison-summary-v1",
+  "passed": true,
+  "scope": "One fixed-Redux natural cold boot and continuous first-episode briefing-to-map route",
+  "reference": "immutable native-cache candidate07 with accepted host display patches",
+  "candidate": "native title/cache candidate02 on integration build01",
+  "evidence_sha256": {
+    "reference_freeze": "59877eecb402272c5a69eb8ec7a6a6648fa720a1aa067f97ba6e3667304f7f98",
+    "reference_run": "28b734160f82e2fff3692ecd77aa55a059eea75e07bdeb98f628773e157d4ef6",
+    "reference_events": "eb642fb75f4a859dca7787b0c52c4042f70f213f7c52d93d61b1e28706dac86a",
+    "run": "86f5c17f186901838e930823acaaabd49383bb6a5b66d47f0749c6fcd2a15cd5",
+    "events": "f68e479ed0beadec07c1a98cac77872c931542cb24a0eaa779a86d009591817e",
+    "analysis": "bd119d7ba1dd99e8a59f70c78035ddf7dd6f7c01f99587ace0da0d1b0a044782",
+    "analysis_optimized": "bd119d7ba1dd99e8a59f70c78035ddf7dd6f7c01f99587ace0da0d1b0a044782",
+    "continuous_comparison": "83dc646a7d6cd6c2395857e01c08547107dcb86d34aa793721da492f7b34e940",
+    "freeze": "07f6164ff55e3bd65f866eb3822f6ebba1ca796b1d7e0fe9735c4fdae85dffbe",
+    "compiler": "10e8610e1f4fff2db673595d23351f500a32cf926c0cc01f769699ec97e6b418",
+    "continuous_comparison_optimized": "83dc646a7d6cd6c2395857e01c08547107dcb86d34aa793721da492f7b34e940"
+  },
+  "same_environment_inputs_and_stop": true,
+  "protected_inputs_and_sources_unchanged": true,
+  "normal_optimized_analysis_byte_identical": true,
+  "native": {
+    "cache_owner_final_equal_to_reference": true,
+    "english_c4_commits": 15,
+    "english_creation_count": 15,
+    "english_draw_passes": 0,
+    "english_renderer_decisions": 1503,
+    "fade_sites": [
+      {
+        "calls": 3,
+        "phases": [
+          0,
+          1,
+          2
+        ],
+        "site": 2147552382
+      },
+      {
+        "calls": 2,
+        "phases": [
+          0,
+          2
+        ],
+        "site": 2149324847
+      },
+      {
+        "calls": 3,
+        "phases": [
+          0,
+          1,
+          2
+        ],
+        "site": 2147552400
+      }
+    ],
+    "host_cache_code_or_data_writes": 0,
+    "host_display_write_bytes": 0,
+    "job_patch_bytes": 2,
+    "native_exe_verified": true,
+    "native_job_verified": true,
+    "native_permanent_patch": true,
+    "original_cache_owner_bytes": 2048,
+    "original_sprite_geometry_preserved": true,
+    "pc_or_gpr_writes": 0,
+    "single_flush_after_both_copies": true,
+    "title_bss_clear_words": 100,
+    "title_copy_words": 100,
+    "title_owner_bytes": 400
+  },
+  "media": {
+    "exe_changed_bytes": 330,
+    "job_changed_bytes": 2,
+    "raw_changed_bytes": 1048,
+    "raw_changed_sectors": [
+      230179,
+      230446,
+      230642,
+      230643,
+      232431
+    ],
+    "all_other_sectors_identical": true,
+    "all_iso_records_unchanged": true,
+    "appended_bytes": 0,
+    "bootstrap_bytes": 120,
+    "output_sha256": {
+      "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+      "disc": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+      "exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+      "job": "77adaac8dac57fc89dd36d74dfbdb856a16b45acbc9f7dde3545402d281106b2"
+    }
+  },
+  "equivalence": {
+    "continuous_captures": 1603,
+    "continuous_raw_and_rgb_matches": 1603,
+    "continuous_frame_step_vsyncs": 2,
+    "continuous_vsync_range": [
+      9000,
+      12204
+    ],
+    "title_relative_rgb_matches": 205,
+    "title_relative_captures": 205,
+    "boundary_rgb_matches": 7,
+    "decode_count": 12,
+    "decode_bytes_compared": 277353,
+    "decode_different_bytes": 0,
+    "job_bytes_compared": 53889,
+    "job_different_bytes": 2,
+    "job_expected_changes": "C3 to C4 at file offsets 1BCE and 1CA8 only",
+    "root_job_nodes": 95,
+    "job_enqueues": 36,
+    "hold_updates": 180,
+    "hold_decrements": 179,
+    "unit_placements": 25,
+    "gameplay_boundaries": 4,
+    "gameplay_bytes_per_boundary": 7656,
+    "gameplay_different_bytes": 0,
+    "vm_sound_bgm_unit_order_equal": true,
+    "title_audio_wait_voice_cleanup_and_normal_end_checked": true,
+    "controller_schedule_equal_and_override_cleared": true,
+    "full_ram_equal": false,
+    "whole_ram_boundary_different_bytes": {
+      "background-entry": 297,
+      "before-title": 296,
+      "title-return": 635,
+      "event-call": 632,
+      "event-return": 576,
+      "loop-setup": 578,
+      "final": 577
+    },
+    "whole_ram_difference_limit": "Permanent code/heap/job/geometry representation changes and remaining unclassified bytes are retained; not a whole-RAM safety proof"
+  },
+  "guest_timing": {
+    "cache_window": {
+      "reference_vsyncs": 491,
+      "candidate_vsyncs": 491,
+      "reference_cycles": 277032436,
+      "candidate_cycles": 277032444,
+      "candidate_minus_reference_cycles": 8
+    },
+    "black_focus": {
+      "reference_vsyncs": 329,
+      "candidate_vsyncs": 329,
+      "reference_cycles": 185602776,
+      "candidate_cycles": 185602754,
+      "candidate_minus_reference_cycles": -22
+    },
+    "post_focus_sound_wait": {
+      "reference_vsyncs": 162,
+      "candidate_vsyncs": 162,
+      "reference_cycles": 91429660,
+      "candidate_cycles": 91429690,
+      "candidate_minus_reference_cycles": 30
+    },
+    "title": {
+      "reference_vsyncs": 408,
+      "candidate_vsyncs": 408,
+      "reference_cycles": 230274818,
+      "candidate_cycles": 230274835,
+      "candidate_minus_reference_cycles": 17
+    },
+    "cold_boot_to_stop": {
+      "reference_vsyncs": 12204,
+      "candidate_vsyncs": 12204,
+      "reference_cycles": 6887870289,
+      "candidate_cycles": 6887870274,
+      "candidate_minus_reference_cycles": -15
+    }
+  },
+  "native_extra_cost": {
+    "bootstrap_additional_cycles": 1410,
+    "title_copy_cycles": 1400,
+    "fade_shim46_calls": 2,
+    "fade_shim46_cycles": 282,
+    "fade_shim47_calls": 1,
+    "fade_shim47_cycles": 137,
+    "additional_fade_stack_bytes": 0
+  },
+  "audio": {
+    "candidate": {
+      "continuous_captures": 1603,
+      "duration_seconds": 207.28,
+      "first_capture_vsync": 9000,
+      "last_capture_vsync": 12204,
+      "nonzero_samples": 15859429,
+      "pcm_bytes": 73128384,
+      "pcm_sha256": "9a6542bc93bdf7da412b8dfb7b695cba45833ad0ca8fc7916306b869463c96c7",
+      "peak": 1.0,
+      "rms": 0.096740151825233,
+      "sample_frames": 9141048
+    },
+    "reference": {
+      "continuous_captures": 1603,
+      "duration_seconds": 206.56,
+      "first_capture_vsync": 9000,
+      "last_capture_vsync": 12204,
+      "nonzero_samples": 15796953,
+      "pcm_bytes": 72874368,
+      "pcm_sha256": "c3a80ad58fb1ff8994520255ce49a951f61b389da50ba5aa23ddcaa5e4a59169",
+      "peak": 1.0,
+      "rms": 0.09722646188171354,
+      "sample_frames": 9109296
+    },
+    "sample_exact_equivalence_claimed": false,
+    "subjective_listening_claimed": false,
+    "same_continuous_interval": {
+      "candidate": {
+        "individual_channel_samples": 5000940,
+        "rms": 0.1119692935040317,
+        "sample_end_exclusive": 9141048,
+        "sample_start": 6640578,
+        "sha256": "4bb962dbb35f09b634fe999578f12cd4f3cb6757ce1d71f5ffda6a568d4c3528",
+        "stereo_sample_frames": 2500470
+      },
+      "format": "44100Hz f32le stereo",
+      "interval": "Each run's capture9000 audio_before offset through its PCM EOF",
+      "reference": {
+        "individual_channel_samples": 4921560,
+        "rms": 0.11295778936348896,
+        "sample_end_exclusive": 9109296,
+        "sample_start": 6648516,
+        "sha256": "968a65c80ff1c888cb5a4f85baa97f89afe65690d57b8ea7023e10ee26ff8bf5",
+        "stereo_sample_frames": 2460780
+      },
+      "sample_exact_equivalence_claimed": false,
+      "subjective_audio_equivalence_inferred": false,
+      "waveform_realignment_performed": false
+    }
+  },
+  "recording": {
+    "reference_host_wall_seconds": 222.7538358610036,
+    "candidate_host_wall_seconds": 222.60394707199885,
+    "host_time_is_not_native_performance": true,
+    "pcm_equal_adjacent_pairs": 4,
+    "pcm_reversals": 0,
+    "maximum_equal_pcm_group_captures": 2,
+    "tied_group_images_byte_identical": true,
+    "raw_captures_retained": 1603
+  },
+  "tests": {
+    "fade_branch_load_delay_cases": 42,
+    "bootstrap_cases": 12,
+    "callback_cases": 21,
+    "compiler_only_processes": 3,
+    "compiler_guest_cycles": 0,
+    "new_game_trial_processes": 1,
+    "new_media_builds": 1,
+    "normal_optimized_continuous_aggregate_byte_identical": true
+  },
+  "irq": {
+    "observed_admitted_reads": 32,
+    "active_helper_at_admission": 0,
+    "card_fast_returns": 32,
+    "normal_returns": 0,
+    "helper_internal_irq_exercised": false
+  },
+  "limits": [
+    "Only this fixed Redux/OpenBIOS first-episode route; no whole-game, retail-BIOS, hardware, reset/reload or savestate claim.",
+    "Shared English job bodies beyond this known route are untested.",
+    "Fallback model fixes all guard inputs within each call; IRQ-time mutation of the global argument is unproved.",
+    "Native runtime does not self-modify code; startup copy is followed by verified FlushCache.",
+    "PCM samples, total lengths and hashes differ; sample-exact and subjective audio equivalence are not established.",
+    "The earlier native-cache48 VSync reduction is separate from this native-display comparison."
+  ]
+}

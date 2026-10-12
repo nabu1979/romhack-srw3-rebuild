@@ -6,19 +6,19 @@
 
 ## 現在の入口
 
-### 索引cacheのnative限定A/B：短縮を実測
+### 英語除外・短fade・索引cacheを同一媒体へnative統合
 
-同じ第1話への遷移で、媒体から実行するnative cacheの負担込みで主な暗転読込区間が377→329更新（48更新、約12.7%減）。音声待ちを含む観測区間全体は539→491更新、索引読込み4→1、16→13 requests／213→210 sectorsとなった。実機秒数の保証ではない。
+同じ第1話への自然起動で、採用済みの日本語titleと短fadeを索引cacheと統合した。ホスト側の表示・cache書込みは0。従来のcache＋runtime表示を対照として、連続1,603/1,603観測画像（日本語titleの205枚を含む）と7境界の全画面RGB、VM/BGM順、25配置、4境界のゲーム状態7,656 B、12件277,353 Bの展開結果が一致した。英語15要素は1,503回の描画判定で描画0、通常終端まで通過した。
 
-12件277,353 Bの展開結果、VM/BGM順、25配置、4境界のゲーム状態は一致した。cacheのhost側code/data書込みは0。短fade・英語削除は両run同一のruntime条件で、nativeへの常設統合は別工程。起動全体の80更新差には入力位相が含まれるため、load単独の短縮値と区別する。
+追加RAMは400 B、既存cacheの2,048 Bとheap終端を保持。媒体長・ISO配置は変えず、対照との差はEXE330 Bとjob命令2 B（修正済みEDC/ECCを含むraw5セクタ）。日本語titleの180更新を維持した。統合後も主な暗転読込329更新、観測窓491更新で、従来native cacheと同じ更新数。前段のcache有無A/Bで377→329更新（48更新、約12.7%減）を実測したが、統合でさらに48更新減った意味ではなく、実機秒数の保証でもない。
 
-全RAMの1963〜2877 B差は捨てずに分類した。native hook・metadata・helperの意図差を区別したが、未分類heap/other、音声・stack・randomの影響は未証明。実IRQ32件はすべてhelper入口前で、helper内部割込みを実行確認したとは扱わない。
+全RAMは一致せず、今回対照との差296〜635 Bを全て計数した。意図したcode/命令差に加え、heap5〜346 B・その他7〜10 Bの影響は未証明。実音声のPCMもsample完全同値・聴感同値を主張しない。実機・他話・reset/reload・helper内部IRQは未検証。原媒体/本人saveは不変で、配布用ゲームimageの再包装は行わない。
 
-[試作・比較・失敗経緯](episode-title/index-cache-native/REPORT_ja.md)、[全RAM差の内訳と限界](episode-title/index-cache-native-differences/REPORT_ja.md)。原媒体/本人saveは不変。公開は自作code・集約・hashのみ。実機・全話・reset等の保証や配布版への統合は未完了。
+[統合実装・限定照合・動画検証](episode-title/native-title-cache-integration/REPORT_ja.md)、[前段cache単独A/Bと失敗経緯](episode-title/index-cache-native/REPORT_ja.md)、[前段の全RAM差と限界](episode-title/index-cache-native-differences/REPORT_ja.md)。repoには自作code・集約・hashのみを保存し、原binaryや詳細frame/call記録は含めない。
 
 [残るRAM差の分類](episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
 
-[索引の寿命・既存owner調査](episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。これはhost-script依存の限定成立で、nativeの処理コスト・常設配置・実機での短縮秒数は未確認。原媒体・本人saveは不変。
+[索引の寿命・既存owner調査](episode-title/index-cache-lifetime/REPORT_ja.md)を受け、[64Bの明示予約と局所cache A/B](episode-title/index-cache-prototype/REPORT_ja.md)を実施した。[独立照合](episode-title/index-cache-review/FINAL_REVIEW_ja.md)でも、黒に対応するload区間は377→329VSync、CD要求14→11回・93→90sectorとなり、後段の音待ち162VSyncは同じだった。payload・12展開出力277,353B・BGM・VM順・25配置・4境界の主要状態7,656Bは一致。起動時の監視条件による停止2回も保持し、成功A/Bと合わせて計4起動。途中の入力位相差と全RAM675〜1,524Bの差は残り、未説明部分を安全とは認定しない。この段階はhost-script依存の限定成立だった。nativeの処理コスト・常設配置は後続結果を参照し、実機での短縮秒数は引き続き未確認。原媒体・本人saveは不変。
 
 [長loadの1回読取計測](episode-title/load-boundary-capture/REPORT_ja.md)と[独立監査](episode-title/load-boundary-review/REPORT_ja.md)で、黒に対応する377VSyncのVM区間は14read・93sector、decoder12回は観測guest cyclesの約3.1%と確認した。黒後の音待ち162VSync・120sectorは別集計。[技術候補比較](episode-title/load-options/CANDIDATE_COMPARISON_ja.md)と[非同期索引の照合](episode-title/load-options/ASYNC_INDEX_READS_ja.md)では、EFFECT189で取得する先頭索引sectorを179/180/181でも再取得すると判明。この読取計測時点では索引保持を次候補とし、保持先・寿命・失効条件とA/Bは未検証だった。この時点の原本/native/saveは不変、新RAM書込み0。後続の明示予約A/Bは別段落に示す。実機秒への外挿はしない。
 
@@ -26,7 +26,7 @@
 
 [実音付き連続確認](episode-title/japanese-title-audio/REPORT_ja.md)を追加1起動で収録し、ブリーフィング会話から日本語title、map上の両軍unit表示まで約55秒を確認した。[読み取り監査](episode-title/japanese-title-audio-review/REPORT_ja.md)では1643実captureのPTSと同一実行PCMを照合、映像54.93秒／音声54.92秒、内部cut・後付け音楽なし。完成動画を非公開Driveへ保存して全byteを読み戻した。英語除去は6byte RAM候補で常設未完、末尾は既存版同値のcamera移動中、実機遅延や全話の合格ではない。
 
-- タイトルの最新比較: [左上英語だけを除くRAM候補](episode-title/japanese-only-prototype/REPORT_ja.md)。日本語と復帰を第1話で維持し、[独立監査](episode-title/japanese-only-review/REPORT_ja.md)済み。この単体比較時点では採用判断待ちだった。後続の英語除去＋短fade改善の確認動画は本人受入れ済みで、常設統合は別に確認する。SFC中央titleの画像は[未取得](episode-title/sfc-reference/REPORT_ja.md)として残す。
+- タイトルの最新比較: [左上英語だけを除くRAM候補](episode-title/japanese-only-prototype/REPORT_ja.md)。日本語と復帰を第1話で維持し、[独立監査](episode-title/japanese-only-review/REPORT_ja.md)済み。この単体比較時点では採用判断待ちだった。後続の英語除去＋短fade改善の確認動画は本人受入れ済み。同一媒体へのnative統合は冒頭の最新結果を参照する。SFC中央titleの画像は[未取得](episode-title/sfc-reference/REPORT_ja.md)として残す。
 - 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
 - 各話タイトル: [180更新のnative限定統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)で、map上題字・title専用voice除外・25配置/開始event接続を第1話1起動で確認。全話・実機・非標本frameは未検証。
 - 顔/会話フレーム: 元UI pool内の再配置でF風の上下枠をnative化し、代表1場面を導入テロップ版と統合した。[独立監査](integrated/opening-frames-review/REPORT_ja.md)で顔/文字/全対象外周を照合。全画面と未知consumerの所有は未証明。

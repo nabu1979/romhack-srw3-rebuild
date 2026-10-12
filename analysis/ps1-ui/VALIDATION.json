@@ -1656,5 +1656,51 @@
       "tests-normal.txt": "0f33178094f5d9e5724edad55f769a53a77c6f621455b6b65fad2ce0e1d43b97",
       "tests-optimized.txt": "a295c9d3d3d0d4b75df0183479b0a076c4cec593f32acd1a6a8aa68c2ac8629b"
     }
+  },
+  "native_title_cache_integration": {
+    "schema": "srw3-native-title-cache-integration-result-v1",
+    "result": "PASS_BOUNDED_NATIVE_INTEGRATION",
+    "passed": true,
+    "reference": "immutable native-cache candidate07 + accepted host display",
+    "candidate": "native integration candidate02/build01",
+    "new_game_trial_processes": 1,
+    "new_game_trial_exit_code": 0,
+    "compiler_only_processes": 3,
+    "all_compiler_guest_cycles": 0,
+    "host_display_writes": 0,
+    "continuous_video_exact_matches": 1603,
+    "continuous_video_compared_frames": 1603,
+    "decoded_bytes_equal": 277353,
+    "intentional_job_changed_bytes": 2,
+    "fade_calls": [
+      3,
+      2,
+      3
+    ],
+    "english_draw_passes": 0,
+    "unit_placements": 25,
+    "normal_termination": true,
+    "original_inputs_save_and_previous_runs_unchanged": true,
+    "public_evidence_contains_only_source_aggregates_and_hashes": true,
+    "private_video_bytes": 7652855,
+    "private_video_sha256": "dc03be8b623b70e3d4fb2d7716f12cc0e770180a881ddf85c2f36d19232cf0b8",
+    "pcm_seconds": 56.7,
+    "video_seconds": 56.71,
+    "cross_run_pcm_sample_exact": false,
+    "whole_ram_equal": false,
+    "full_game_safety_proved": false,
+    "runtime_internal_helper_irq_exercised": false,
+    "reports": {
+      "comparison-summary-02.json": "3a6465cb8bfaff430f40e8d7676e9fb1dcb5f72b82ed0985082bbff4251a65da",
+      "continuous-summary-02.json": "83dc646a7d6cd6c2395857e01c08547107dcb86d34aa793721da492f7b34e940",
+      "av-summary-02.json": "44c3fe1af583dfc30055993e598a4f42239a50e9f6b408156459c4d73530e884",
+      "media-summary-01.json": "d9a82e664c6486377aac5851738c1b95078273a3319015c1b00b26677de566d0"
+    },
+    "report": "episode-title/native-title-cache-integration/REPORT_ja.md",
+    "public_manifest_sha256": "686bf0761719a331e76e910e5ca04fd7c80ed4ea7ef2fcd884e921db5a813c29",
+    "independent_normal_optimized_analysis_identical": true,
+    "independent_whole_disc_and_1603_capture_recheck": true,
+    "drive_video_full_download_bytes_verified": true,
+    "drive_video_owner_only_access_verified": true
   }
 }

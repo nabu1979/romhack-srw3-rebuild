@@ -1,0 +1,18 @@
+{
+  "schema": "srw3-native-title-fade-static-validation-v1",
+  "passed": true,
+  "normal_optimized_json_byte_equal": true,
+  "model_cases": 42,
+  "native_source_sha256": "abc3ea1b255d283df9c6feeecdebbf217f53b8b9c50bf103d6a4839de4357b5e",
+  "test_source_sha256": "573a4643f3a9ed5473aa5906ab86f2bf0b79f35d4eb62bb1a58674d0ba84c286",
+  "evidence_sha256": "289b5112dc43a9b1f3af2cd92e5f5113365ac8119020759a959739db7edd45c6",
+  "input_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "input_checkpoint_sha256": "cf98b171a73d0a1f9ed32274d27c66462377dff2458973cd01cef1a17c668e07",
+  "game_processes": 0,
+  "native_media_builds": 0,
+  "english_native_implemented": false,
+  "limits": [
+    "All guard inputs fixed within each handler call; IRQ-time mutation not tested.",
+    "Native boot copy, owner lifetime and continuous audio/video have not been executed."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "actual_continuous_interval_pcm": {
+    "candidate": {
+      "individual_channel_samples": 5000940,
+      "rms": 0.1119692935040317,
+      "sample_end_exclusive": 9141048,
+      "sample_start": 6640578,
+      "sha256": "4bb962dbb35f09b634fe999578f12cd4f3cb6757ce1d71f5ffda6a568d4c3528",
+      "stereo_sample_frames": 2500470
+    },
+    "format": "44100Hz f32le stereo",
+    "interval": "Each run's capture9000 audio_before offset through its PCM EOF",
+    "reference": {
+      "individual_channel_samples": 4921560,
+      "rms": 0.11295778936348896,
+      "sample_end_exclusive": 9109296,
+      "sample_start": 6648516,
+      "sha256": "968a65c80ff1c888cb5a4f85baa97f89afe65690d57b8ea7023e10ee26ff8bf5",
+      "stereo_sample_frames": 2460780
+    },
+    "sample_exact_equivalence_claimed": false,
+    "subjective_audio_equivalence_inferred": false,
+    "waveform_realignment_performed": false
+  },
+  "aggregate_difference_bbox_exclusive": null,
+  "all_capture_inputs_unchanged": true,
+  "analysis_sha256": "bd119d7ba1dd99e8a59f70c78035ddf7dd6f7c01f99587ace0da0d1b0a044782",
+  "candidate_capture_inventory_sha256": "e558305a6db913cae20c3da79f777bbe5196498554d64bf0bcde77fa584ebe69",
+  "candidate_events_sha256": "f68e479ed0beadec07c1a98cac77872c931542cb24a0eaa779a86d009591817e",
+  "candidate_run_sha256": "86f5c17f186901838e930823acaaabd49383bb6a5b66d47f0749c6fcd2a15cd5",
+  "capture_stride_vsyncs": 2,
+  "compared_frames": 1603,
+  "different_frame_ranges_inclusive": [],
+  "dimensions": [
+    320,
+    232
+  ],
+  "every_capture_compared": true,
+  "first_vsync": 9000,
+  "last_vsync": 12204,
+  "limits": [
+    "This compares captured video frames only, not unobserved frames or PCM samples.",
+    "Pixel equality does not turn whole-RAM differences into a safety exemption."
+  ],
+  "maximum_different_pixels_in_one_frame": 0,
+  "no_crops_or_difference_exclusion_masks": true,
+  "passed": true,
+  "per_frame_rows_in_report": false,
+  "raw_different_frames": 0,
+  "raw_exact_matches": 1603,
+  "reference_capture_inventory_sha256": "1c58f003982bf0d286a6bfd69e8aec9ddcf8439fb0e224fa83cf00634a0eb818",
+  "reference_events_sha256": "eb642fb75f4a859dca7787b0c52c4042f70f213f7c52d93d61b1e28706dac86a",
+  "reference_run_sha256": "28b734160f82e2fff3692ecd77aa55a059eea75e07bdeb98f628773e157d4ef6",
+  "rgb_different_frames": 0,
+  "rgb_exact_matches": 1603,
+  "sample_exact_audio_equivalence_claimed": false,
+  "schema": "srw3-native-title-cache-continuous-aggregate-v1",
+  "source_sha256": "6dbf939c7798e122d8832118b0042628a40f0abb503ab49c1d1390ded91ca71d",
+  "total_different_rgb_pixels": 0
+}
