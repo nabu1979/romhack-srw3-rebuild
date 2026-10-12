@@ -1,0 +1,27 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "files": [
+    {
+      "path": "audit_review.py",
+      "bytes": 23444,
+      "sha256": "5bf55bbf58b05de360544f5f0dc36eda7ed770a2e3caa2a39077f6d71a783989"
+    },
+    {
+      "path": "audit-normal.json",
+      "bytes": 13632,
+      "sha256": "36e2f485630c9cd3d68b74d291594e1f441e149308c4ada5f8a06160a9efcf74"
+    },
+    {
+      "path": "AUDIT.md",
+      "bytes": 5259,
+      "sha256": "528b7430896498db681860753447df5be2c59491b6ad55f175fb68cd56d13ce3"
+    }
+  ],
+  "normal_and_optimized_audit_equal": true,
+  "public_only_relocation_audit_equal_in_both_modes": true,
+  "independent_negative_tests_per_mode": 8,
+  "reviewed_recorded_runs": 11,
+  "new_game_runs": 0,
+  "excluded": "Duplicate optimized report; all original or private payloads; all intermediate output",
+  "total_public_files_including_manifests": 5
+}

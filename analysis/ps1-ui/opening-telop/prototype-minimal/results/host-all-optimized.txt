@@ -1,0 +1,47 @@
+test_completed_natural_pair (test_analysis.AnalysisTests.test_completed_natural_pair) ... ok
+test_conflicting_duplicate_tick_bgm (test_analysis.AnalysisTests.test_conflicting_duplicate_tick_bgm) ... ok
+test_duplicate_cleanup (test_analysis.AnalysisTests.test_duplicate_cleanup) ... ok
+test_empty_visual_even_with_updated_hash (test_analysis.AnalysisTests.test_empty_visual_even_with_updated_hash) ... ok
+test_event_sequence_gap (test_analysis.AnalysisTests.test_event_sequence_gap) ... ok
+test_false_termination (test_analysis.AnalysisTests.test_false_termination) ... ok
+test_incorrect_patch_count (test_analysis.AnalysisTests.test_incorrect_patch_count) ... ok
+test_missing_case_returns (test_analysis.AnalysisTests.test_missing_case_returns) ... ok
+test_missing_frame_even_with_updated_hash (test_analysis.AnalysisTests.test_missing_frame_even_with_updated_hash) ... ok
+test_missing_output_manifest_entry (test_analysis.AnalysisTests.test_missing_output_manifest_entry) ... ok
+test_missing_signal_reader (test_analysis.AnalysisTests.test_missing_signal_reader) ... ok
+test_missing_source_version (test_analysis.AnalysisTests.test_missing_source_version) ... ok
+test_missing_visual_even_with_updated_hash (test_analysis.AnalysisTests.test_missing_visual_even_with_updated_hash) ... ok
+test_missing_voice_request (test_analysis.AnalysisTests.test_missing_voice_request) ... ok
+test_observer_error (test_analysis.AnalysisTests.test_observer_error) ... ok
+test_output_hash_tamper_rejected (test_analysis.AnalysisTests.test_output_hash_tamper_rejected) ... ok
+test_result_path_escape_rejected (test_analysis.AnalysisTests.test_result_path_escape_rejected) ... ok
+test_result_symlink_and_existing_rejected (test_analysis.AnalysisTests.test_result_symlink_and_existing_rejected) ... ok
+test_tick_gap (test_analysis.AnalysisTests.test_tick_gap) ... ok
+test_truncated_visual (test_analysis.AnalysisTests.test_truncated_visual) ... ok
+test_wrong_bgm_api (test_analysis.AnalysisTests.test_wrong_bgm_api) ... ok
+test_wrong_case_sp (test_analysis.AnalysisTests.test_wrong_case_sp) ... ok
+test_wrong_cleanup_caller (test_analysis.AnalysisTests.test_wrong_cleanup_caller) ... ok
+test_wrong_mode (test_analysis.AnalysisTests.test_wrong_mode) ... ok
+test_bad_signal_bounds (test_contract.ContractTests.test_bad_signal_bounds) ... ok
+test_cleanup_cases_unchanged (test_contract.ContractTests.test_cleanup_cases_unchanged) ... ok
+test_hash_rejects_every_window_corruption (test_contract.ContractTests.test_hash_rejects_every_window_corruption) ... ok
+test_lua_escaping (test_contract.ContractTests.test_lua_escaping) ... ok
+test_missing_cleanup_model_rejects (test_contract.ContractTests.test_missing_cleanup_model_rejects) ... ok
+test_no_double_patch (test_contract.ContractTests.test_no_double_patch) ... ok
+test_off_by_one_redirect_model_rejects (test_contract.ContractTests.test_off_by_one_redirect_model_rejects) ... ok
+test_original_gates (test_contract.ContractTests.test_original_gates) ... ok
+test_output_guard_existing_and_alias (test_contract.ContractTests.test_output_guard_existing_and_alias) ... ok
+test_output_guard_outside_private (test_contract.ContractTests.test_output_guard_outside_private) ... ok
+test_reject_error_not_assert (test_contract.ContractTests.test_reject_error_not_assert) ... ok
+test_six_byte_allowlist (test_contract.ContractTests.test_six_byte_allowlist) ... ok
+test_six_flow_boundaries (test_contract.ContractTests.test_six_flow_boundaries) ... ok
+test_truncated_windows (test_contract.ContractTests.test_truncated_windows) ... ok
+test_wrong_cleanup_deep_gate (test_contract.ContractTests.test_wrong_cleanup_deep_gate) ... ok
+test_wrong_exe_and_sce_hashes (test_contract.ContractTests.test_wrong_exe_and_sce_hashes) ... ok
+test_wrong_return_landing_deep_gate (test_contract.ContractTests.test_wrong_return_landing_deep_gate) ... ok
+test_wrong_voice_operands_deep_gate (test_contract.ContractTests.test_wrong_voice_operands_deep_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.833s
+
+OK

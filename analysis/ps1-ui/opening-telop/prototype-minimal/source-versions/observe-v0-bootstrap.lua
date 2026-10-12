@@ -1,0 +1,111 @@
+-- SPDX-License-Identifier: MIT
+-- Only candidate writes are six guarded data bytes in this disposable instance.
+local root=assert(os.getenv('PS1_TELOP_ROOT'));local cfg=dofile(root..'/config.lua')
+local ffi=require('ffi');local bit=require('bit');local mem=PCSX.getMemoryAsFile();local regs=PCSX.getRegisters()
+local ram=ffi.cast('uint8_t*',PCSX.getMemPtr());local pad=PCSX.SIO0.slots[1].pads[1];local B=PCSX.CONSTS.PAD.BUTTON
+local frame=0;local tick=0;local seq=0;local ready=cfg.mode=='bootstrap';local scoped=false;local finished=false;local patched=false;local registered=false;local cleared=nil;local voices=0;local input_hits=0
+local base=cfg.base;local events=assert(io.open(root..'/events.jsonl','w'));local visual=assert(io.open(root..'/visual.bin','wb'))
+telop_bps={};telop_listeners={}
+local function u8(a)return tonumber(mem:readU8At(a))end
+local function u16(a)return tonumber(mem:readU16At(a))end
+local function u32(a)return tonumber(mem:readU32At(a))end
+local function g(n)return tonumber(regs.GPR.n[n])end
+local function encode(v)
+ if type(v)=='number' then return string.format('%.0f',v) end
+ if type(v)=='boolean' then return tostring(v) end
+ if type(v)=='string' then return '"'..v:gsub('\\','\\\\'):gsub('"','\\"'):gsub('\n','\\n')..'"' end
+ if type(v)=='table' then local out={};for k,x in pairs(v)do out[#out+1]=encode(tostring(k))..':'..encode(x)end;table.sort(out);return '{'..table.concat(out,',')..'}'end
+ return 'null'
+end
+local function bgm()return {bank=u8(0x801565f8),state=u8(0x801565fb),sequence=u16(0x801565fc),soundbank=u16(0x801565fe),left=u16(0x801565f4),right=u16(0x801565f6)}end
+local function emit(kind,extra)
+ seq=seq+1;local obj={seq=seq,frame=frame,tick=tick,kind=kind,cycles=tonumber(PCSX.getCPUCycles()),cpu_pc=tonumber(regs.pc),vm_argument=u32(0x8013bf78),vm_opcode=u32(0x8013bf7c),vm_depth=u32(0x8013bf98),sp=g('sp'),task15=u32(0x8015bd6c),pad_pressed=u16(0x801557e2),pad_held=u16(0x801557e4),queue_count=u8(0x801565f9),cd_state=u32(0x80150d50),cd_pending=u32(0x80150d54),bgm=bgm()}
+ if extra then for k,v in pairs(extra)do obj[k]=v end end
+ events:write(encode(obj)..'\n');events:flush()
+end
+local function savebytes(name,data)local f=assert(io.open(root..'/'..name,'wb'));f:write(data);f:close()end
+local function capture(name,snapshot)
+ local ss=PCSX.GPU.takeScreenShot();savebytes(name..'.pixels',tostring(ss.data));savebytes(name..'.json',encode({frame=frame,tick=tick,width=tonumber(ss.width),height=tonumber(ss.height),bpp=tonumber(ss.bpp)})..'\n')
+ if snapshot then savebytes(name..'.snapshot',tostring(PCSX.createSaveState()))end
+end
+local function guard_scene(apply)
+ for a,w in pairs(cfg.gates)do if u32(a)~=w then error('Original code gate '..string.format('%08x',a))end end
+ for i,v in ipairs(cfg.expected)do if u8(base+cfg.begin+i-1)~=v then error('Original scene gate at '..string.format('%08x',base+cfg.begin+i-1))end end
+ local before=ffi.string(ram,0x200000)
+ if apply then
+  for _,p in ipairs(cfg.patch)do if u8(base+p[1])~=p[2] then error('Patch slot gate')end end
+  for _,p in ipairs(cfg.patch)do ram[bit.band(base+p[1],0x1fffff)]=p[3]end
+  local wanted={};for _,p in ipairs(cfg.patch)do wanted[bit.band(base+p[1],0x1fffff)+1]=true end
+  local after=ffi.string(ram,0x200000);local changes=0
+  for i=1,#before do if before:byte(i)~=after:byte(i)then if not wanted[i]then error('RAM change outside allowlist')end;changes=changes+1 end end
+  if changes~=6 then error('Expected six changed RAM bytes')end
+  patched=true;emit('patch_applied',{changed_bytes=changes})
+ else emit('original_identity_verified')end
+end
+local function finish(reason,code)
+ if finished then return end;finished=true
+ emit('complete',{reason=reason,patched=patched,voice_requests=voices,input_hits=input_hits})
+ capture('final',false);savebytes('final.ram',ffi.string(ram,0x200000));visual:close();events:close();PCSX.quit(code or 0)
+end
+local function safe(cb)local ok,err=pcall(cb);if not ok then print('TELOP ERROR '..tostring(err));if not finished then emit('observer_error',{error=tostring(err)});finish('observer_error',3)end end end
+local function bp(a,name,cb)telop_bps[#telop_bps+1]=PCSX.addBreakpoint(a,'Exec',4,name,function()if ready and not finished then safe(cb)end;return true end)end
+bp(0x80069d30,'bounded scene fetch',function()
+ local p=g('v0')
+ if p==base+0x3251 and not scoped then scoped=true;guard_scene(false);emit('opening_entry')end
+ if not scoped then return end
+ if (p>=base+0x3284 and p<=base+0x32b8) or p==base+0x3254 or p==base+0x3262 then emit('vm_fetch',{fetch=p,opcode=u8(p)})end
+end)
+bp(0x80069758,'task15 registration',function()
+ if scoped and g('a0')==15 then
+  emit('task15_registration',{callback=g('a1'),ra=g('ra')})
+  if g('a1')==0x800e97ac then registered=true end
+  if registered and g('a1')==0 then cleared=frame end
+ end
+end)
+bp(0x800e97ac,'opening display tick',function()if scoped then tick=tick+1 end end)
+bp(0x800eaee4,'opening signal writer',function()if scoped and not cleared then emit('signal_write',{signal=g('v0'),visual_pointer=g('v1'),subthread_record=u32(0x8013c058)})end end)
+bp(0x800ef868,'opening signal reader',function()if scoped and not cleared then local p=g('v1');local s=u32(p+0xa28);if s~=0 then emit('signal_read',{signal=s})end end end)
+bp(0x800ea778,'opening input match',function()
+ if scoped and not cleared and g('a0')==0x820 and bit.band(g('v0'),0x820)~=0 then input_hits=input_hits+1;emit('input_match',{effective_input=g('v0'),mask=g('a0')})end
+end)
+bp(0x800dcf28,'voice handler',function()if scoped then emit('voice_handler')end end)
+bp(0x800dd070,'voice stop handler',function()if scoped then emit('voice_stop_handler')end end)
+bp(0x80055410,'sound enqueue',function()
+ if scoped then local c=g('a0');if c>=0x0d017a01 and c<=0x0d017a06 then voices=voices+1 end;emit('sound_enqueue',{command=c,ra=g('ra')})end
+end)
+bp(0x80069d60,'shared original return branch',function()
+ if scoped then local p=u32(0x8013bf78);for i=0,5 do if p==base+0x328a+8*i then emit('case_return',{clip=i+1,branch_argument=p,ra=g('ra')})end end end
+end)
+bp(0x80069af4,'local handler return',function()
+ if scoped then local p=u32(0x8013bf78)
+  if (p>=base+0x3285 and p<=base+0x32b7) or (p==base+0x3269 and g('v0')~=0) then emit('vm_handler_return',{value=g('v0')})end
+ end
+end)
+bp(0x80055d20,'sequence play',function()if scoped then emit('sequence_play',{a0=g('a0'),a1=g('a1'),a2=g('a2')})end end)
+bp(0x80055dc4,'sequence volume',function()if scoped then emit('sequence_volume',{a0=g('a0'),a1=g('a1'),a2=g('a2'),a3=g('a3')})end end)
+telop_listeners[#telop_listeners+1]=PCSX.Events.createEventListener('ExecutionFlow::SaveStateLoaded',function()safe(function()
+ ready=true;frame=0;tick=0;scoped=true;registered=u32(0x8015bd6c)==0x800e97ac
+ emit('snapshot_restored');guard_scene(cfg.mode=='candidate');capture('initial',false)
+end)end)
+telop_listeners[#telop_listeners+1]=PCSX.Events.createEventListener('GPU::Vsync',function()if finished then return end;safe(function()
+ if not ready then if not telop_load_requested then telop_load_requested=true;PCSX.loadSaveState(Support.File.open(cfg.snapshot,'READ'))end;return end
+ frame=frame+1
+ for _,a in ipairs(cfg.actions)do if frame==a.frame then if a.down then pad.setOverride(B[a.button])else pad.clearOverride(B[a.button])end;emit('controller',{button=a.button,button_constant=tonumber(B[a.button]),down=a.down})end end
+ if cfg.mode=='bootstrap' and registered and tick>=2 and frame>5430 then
+  if voices~=0 then error('Bootstrap is too late: voice already requested')end
+  capture('entry',true);emit('entry_snapshot',{voice_requests=voices});finish('pre-first-voice entry captured');return
+ end
+ if scoped then
+  if frame%120==0 then capture(string.format('frame-%05d',frame),false)end
+  local vp=u32(0x8013c064)
+  emit('frame_state',{visual_pointer=vp,signal=vp>=0x80000000 and vp<0x801ff000 and u32(vp+0xa28) or -1})
+  if registered and not cleared then
+   if vp<0x80000000 or vp+0xa2c>0x80200000 then error('Visual state bound')end
+   visual:write(string.char(bit.band(frame,255),bit.band(bit.rshift(frame,8),255),bit.band(bit.rshift(frame,16),255),bit.band(bit.rshift(frame,24),255)))
+   visual:write(ffi.string(ram+bit.band(vp,0x1fffff),0xa2c))
+  end
+  if cleared and frame>=cleared+600 then finish('task15 cleared and 600 frames of episode introduction');return end
+ end
+ if frame>=cfg.frames then finish('frame bound reached without completion',2)end
+end)end)
+emit('observer_armed',{mode=cfg.mode,start_constant=tonumber(B.START),circle_constant=tonumber(B.CIRCLE),cross_constant=tonumber(B.CROSS),square_constant=tonumber(B.SQUARE)})

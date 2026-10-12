@@ -1,7 +1,6 @@
 {
   "status": "PASS",
-  "stage": "Four UI requirements: bounded observations and reproducible evidence, before implementation",
-  "host_test_methods_per_mode": 117,
+  "stage": "Four UI requirements: comparison checkpoint plus separate minimal opening runtime prototype",
   "component_methods_per_mode": 108,
   "saved_package_methods_per_mode": 9,
   "modes": [
@@ -273,19 +272,67 @@
     "scope": "Representative episode1 path and one counter-confirm prompt; process runs are not independent scenarios or CPU fixture cases"
   },
   "source_component_manifests_sha256": {
-    "publication_manifest.json": "8312efba944feaf5488051c8b7347f1af56d54ec74d11b052bd912caebe4366f",
-    "review-title-frames/publication_manifest.json": "ec1eaf9f38d538e56d4ac36a354315191158c27e60496a43154af574ef929e70",
-    "episode-title/f-review/publication_manifest.json": "db64b95fdb513fc02ae1979fadba89aaec021253ade509cb0f125179ad3b7d49",
-    "episode-title/f-reference/publication_manifest.json": "7f9fc877d33d92a397281e4c73e08d99bfd1888201d3e5dfb45cf8806a63e6a9",
     "battle-skip/initial-inspection/publication_manifest.json": "497652b973a27469c402a3451218f6cf33aef9aa5e742b2b2bacffeefa41f839",
     "battle-skip/initial-review/publication_manifest.json": "5a9b59704e081e771990337c42d404bb5cebdd06e055c548e22f7ee15d4daabc",
-    "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27"
+    "episode-title/f-reference/publication_manifest.json": "7f9fc877d33d92a397281e4c73e08d99bfd1888201d3e5dfb45cf8806a63e6a9",
+    "episode-title/f-review/publication_manifest.json": "db64b95fdb513fc02ae1979fadba89aaec021253ade509cb0f125179ad3b7d49",
+    "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
+    "opening-telop/prototype-minimal/publication_manifest.json": "a3a7c178336afdfa4464e304a2db83a43b3acf89bff33d89e8a6c2b10e80eb7e",
+    "opening-telop/prototype-review/publication_manifest.json": "cd2cc22072b1e38c71c0d1be70ea518f5dd944207038a84681465283c386a086",
+    "review-title-frames/publication_manifest.json": "ec1eaf9f38d538e56d4ac36a354315191158c27e60496a43154af574ef929e70"
   },
   "original_inputs_and_user_saves_changed": false,
-  "game_patch_implemented": false,
   "original_binaries_audio_images_snapshots_included": false,
   "sfc_ps1_fixture_counts_unchanged": {
     "sfc": 501,
     "ps1": 973
-  }
+  },
+  "host_test_methods_per_mode_comparison_checkpoint": 117,
+  "permanent_game_patch_implemented": false,
+  "minimal_opening_runtime_prototype": {
+    "status": "PASS_WITH_LIMITS",
+    "report": "opening-telop/prototype-minimal/README.md",
+    "independent_review": "opening-telop/prototype-review/AUDIT.md",
+    "runtime_runs": 11,
+    "paired_conditions": 5,
+    "patch_bytes": 6,
+    "host_methods_per_mode": 42,
+    "independent_negatives_per_mode": 8,
+    "public_source_revalidation": "Normal/-O: 42 methods without skips; final report and independent audit reproduced byte-equal",
+    "new_emulator_runs_for_publication_revalidation": 0,
+    "existing_full_skip_buttons": [
+      "START",
+      "CIRCLE"
+    ],
+    "natural_clips_observed": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "fast_forward_implemented": false,
+    "full_audio_equivalence_verified": false,
+    "public_source_revalidation_results": [
+      {
+        "optimized": false,
+        "host_methods": 42,
+        "skipped": 0,
+        "final_report_byte_equal": true,
+        "independent_audit_byte_equal": true,
+        "independent_negatives": 8,
+        "new_emulator_runs": 0
+      },
+      {
+        "optimized": true,
+        "host_methods": 42,
+        "skipped": 0,
+        "final_report_byte_equal": true,
+        "independent_audit_byte_equal": true,
+        "independent_negatives": 8,
+        "new_emulator_runs": 0
+      }
+    ]
+  },
+  "source_component_manifest_scope": "Component manifests only; the aggregate manifest deliberately excludes itself"
 }

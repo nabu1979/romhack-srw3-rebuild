@@ -1,0 +1,327 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "new_game_runs": 0,
+  "external_writes": 0,
+  "producer_public_files_sha256": {
+    "README.md": "be7cae0b79400bb16240a400b79d5f6df82cfcbcccc832b78cc0e5da931aa87b",
+    "SHA256SUMS.json": "ca27280b88ca95ee032fcba681976243c3fb7b5b7f224c99128fbeef6a96167d",
+    "SOURCE_CHANGES.md": "9e60484cd2d93331a955a682fc4cc8a697f45683ac6d74f041511c1a783dd4c2",
+    "analyze.py": "314269c7ec543f247823536b2efb5a24d05c213995ac848b4cbbdea876728189",
+    "contract.py": "a7997fb09911494af0aba8875b45e833612ea605015a1ecf84b2b995c0ec23d4",
+    "finalize.py": "efe0f9f597659d8de420206c5e5814ebba05b146a13d9e4e825b63913886fde0",
+    "observe.lua": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+    "publication_manifest.json": "a3a7c178336afdfa4464e304a2db83a43b3acf89bff33d89e8a6c2b10e80eb7e",
+    "results/host-all-normal.txt": "41fa8c0c82308f09f7a39c0ddbb4bcdafdc60f938513ef5c13006ce188902b5c",
+    "results/host-all-optimized.txt": "15f0b2ce58311ebe247a15090171fe97a40a385ad651981f9e0c7a71062e2bd7",
+    "results/runtime-validation.json": "5ff41f7e93f084a07506f2991c9b0e804b1186a74cc3d6ca2b99cd9238d6aed8",
+    "run_probe.py": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266",
+    "source-versions/observe-v0-bootstrap.lua": "8542d513e081f8bcd2af3b913b67a288a2a610a694d37eb27918d3eb1e33955f",
+    "source-versions/observe-v1-natural.lua": "aaf85efc5f1a25e1411b73a7323bbe17e69e4d8744f8ed11a973c3aac5c4a6fe",
+    "source-versions/run-v1-natural.py": "cfba3fc9db19fc6d75313afa54878aa48b7e42c17bbf1c6191250e349bd81797",
+    "test_analysis.py": "8e613b2ddef81a554babe0e0380b78481846420ab95937be4620331dafdc51ff",
+    "test_contract.py": "6af92ecae8d7596b771b685f6f2293223341dfe7a73c671a7209ae6d986a7ceb"
+  },
+  "producer_files_unchanged_during_review": true,
+  "protected_input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "sce": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+    "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+    "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "snapshot": "2ee429d14c9a9b68c9250ae6bf517e52c7856171d84cb139a600563b55c3d802"
+  },
+  "recorded_runs_verified": 11,
+  "public_allowlist_members": 15,
+  "public_files_including_manifests": 17,
+  "producer_final_validation_regeneration_equal": true,
+  "independent_hook_instruction_gates": 20,
+  "redirect_targets": [
+    12937,
+    12945,
+    12953,
+    12961,
+    12969,
+    12977
+  ],
+  "bootstrap_output_hashes_verified": 16,
+  "runs": [
+    {
+      "label": "original-natural",
+      "event_count": 6157,
+      "output_hashes_verified": 109,
+      "cleanup_frame": 5497,
+      "cleanup_tick": 5495,
+      "final_frame": 6097,
+      "signal_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "voice_requests": 5,
+      "case_return_count": 5,
+      "input_match_count": 0,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "86a1e254e51e7e1b86e8c86fb36c7f7f3ac8066aca85a3542bdb05696720a08a",
+      "visual_sha256": "b003fd012024979dac2b834e8f5fb93fd532dfb43255cf77e490c87b40612cd1",
+      "observer_sha256": "aaf85efc5f1a25e1411b73a7323bbe17e69e4d8744f8ed11a973c3aac5c4a6fe",
+      "runner_sha256": "cfba3fc9db19fc6d75313afa54878aa48b7e42c17bbf1c6191250e349bd81797"
+    },
+    {
+      "label": "candidate-natural",
+      "event_count": 6135,
+      "output_hashes_verified": 109,
+      "cleanup_frame": 5495,
+      "cleanup_tick": 5495,
+      "final_frame": 6095,
+      "signal_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 5,
+      "input_match_count": 0,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "e229f9a03499af4879f5d81dcf82cf8618dfb11f3ecafad2df10e61640aefddc",
+      "visual_sha256": "296bee4821f56e9bef40aafae64240e7983d5d59627d4321533ce85cda8a7235",
+      "observer_sha256": "aaf85efc5f1a25e1411b73a7323bbe17e69e4d8744f8ed11a973c3aac5c4a6fe",
+      "runner_sha256": "cfba3fc9db19fc6d75313afa54878aa48b7e42c17bbf1c6191250e349bd81797"
+    },
+    {
+      "label": "original-start-early",
+      "event_count": 718,
+      "output_hashes_verified": 9,
+      "cleanup_frame": 95,
+      "cleanup_tick": 95,
+      "final_frame": 695,
+      "signal_sequence": [
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 0,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "766db984b21db60b2ca615671d2f7d3aaad9a66732d88500b4ad8475fcf483b0",
+      "visual_sha256": "f9f2e265e4ea1760d2ee3cfea882421fd68c404994695ff37b2ed253d819566a",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "candidate-start-early",
+      "event_count": 718,
+      "output_hashes_verified": 9,
+      "cleanup_frame": 95,
+      "cleanup_tick": 95,
+      "final_frame": 695,
+      "signal_sequence": [
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 0,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "4c06a7f8f20be4464ab23a58bb4cc423c8539ed688a2f9848536f08605b7bd5f",
+      "visual_sha256": "f9f2e265e4ea1760d2ee3cfea882421fd68c404994695ff37b2ed253d819566a",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "original-circle-middle",
+      "event_count": 2506,
+      "output_hashes_verified": 39,
+      "cleanup_frame": 1867,
+      "cleanup_tick": 1865,
+      "final_frame": 2467,
+      "signal_sequence": [
+        1,
+        2,
+        7
+      ],
+      "voice_requests": 2,
+      "case_return_count": 2,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "80403448c3931f3bd228481bfaba70a33b1415ec4c3ea0866c43e23810b4eaaf",
+      "visual_sha256": "e22a11dba9a73897eb9774d3ba8529798a79da81d4b971063a08a3d6005e0539",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "candidate-circle-middle",
+      "event_count": 2496,
+      "output_hashes_verified": 39,
+      "cleanup_frame": 1865,
+      "cleanup_tick": 1865,
+      "final_frame": 2465,
+      "signal_sequence": [
+        1,
+        2,
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 2,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "50422dc741a232a0c7b831e693bb581aef23282c6fc215e12f8cf375f331e7bc",
+      "visual_sha256": "320df5858445ad0470d83c7676223b7fd9f6b94f22533904d67401db08999c51",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "original-circle-held",
+      "event_count": 718,
+      "output_hashes_verified": 9,
+      "cleanup_frame": 95,
+      "cleanup_tick": 95,
+      "final_frame": 695,
+      "signal_sequence": [
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 0,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 405,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "d2e2c088da0c87b91254f31c075f1a90abcc5699fb10a85da890fa2ff030b011",
+      "visual_sha256": "f9f2e265e4ea1760d2ee3cfea882421fd68c404994695ff37b2ed253d819566a",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "candidate-circle-held",
+      "event_count": 718,
+      "output_hashes_verified": 9,
+      "cleanup_frame": 95,
+      "cleanup_tick": 95,
+      "final_frame": 695,
+      "signal_sequence": [
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 0,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 405,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "f74ef71eed31e3a9480fb357c4cef4aa243fcae5969e44d3f3d8e5c650ff72e7",
+      "visual_sha256": "f9f2e265e4ea1760d2ee3cfea882421fd68c404994695ff37b2ed253d819566a",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "original-start-late",
+      "event_count": 6030,
+      "output_hashes_verified": 97,
+      "cleanup_frame": 5367,
+      "cleanup_tick": 5365,
+      "final_frame": 5967,
+      "signal_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "voice_requests": 5,
+      "case_return_count": 5,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "90a9f719ad7c3e4867f07e5b52343d3ace88d71e7672bbfcabdf73197c5bea7d",
+      "visual_sha256": "361ecad206d0426797f65454a3b7863a004026256ad05c2f7de895347f10178b",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "label": "candidate-start-late",
+      "event_count": 6008,
+      "output_hashes_verified": 97,
+      "cleanup_frame": 5365,
+      "cleanup_tick": 5365,
+      "final_frame": 5965,
+      "signal_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "voice_requests": 0,
+      "case_return_count": 5,
+      "input_match_count": 1,
+      "post_cleanup_nonzero_pad_frames": 0,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "event_sha256": "0b9172ea1680fc1d4380ebcb456736eea276a257d00af741d98988c5262b43e1",
+      "visual_sha256": "144723d2b8d7901dc72dc5149a3ee6e80fbadafbac0614c0fc0a5ad624409fce",
+      "observer_sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61",
+      "runner_sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    }
+  ],
+  "pairs": [
+    {
+      "case": "natural",
+      "logical_tick_count": 5495,
+      "logical_visual_sha256": "a772d396ab6fee1bbd41d8f387e97803373fb3792f07acb081ccc171a0f25a62",
+      "vsync_difference": 2
+    },
+    {
+      "case": "start-early",
+      "logical_tick_count": 95,
+      "logical_visual_sha256": "a58e71c7fae89d85ef22e199369d0b411f5072382abdc9616aa92317dbe11837",
+      "vsync_difference": 0
+    },
+    {
+      "case": "circle-middle",
+      "logical_tick_count": 1865,
+      "logical_visual_sha256": "5384dd4f3405200ad4ac7aa707049e9198eb3d08034d914d7520275b682f697e",
+      "vsync_difference": 2
+    },
+    {
+      "case": "circle-held",
+      "logical_tick_count": 95,
+      "logical_visual_sha256": "a58e71c7fae89d85ef22e199369d0b411f5072382abdc9616aa92317dbe11837",
+      "vsync_difference": 0
+    },
+    {
+      "case": "start-late",
+      "logical_tick_count": 5365,
+      "logical_visual_sha256": "a20c08870833962e50dc91decc638344b30f501a6270bece0b862cd53f3d8e07",
+      "vsync_difference": 2
+    }
+  ],
+  "in_memory_negative_rejections": {
+    "hash_mismatch": true,
+    "empty_visual": true,
+    "partial_visual": true,
+    "missing_frame": true,
+    "duplicate_clear": true,
+    "missing_returns": true,
+    "conflicting_BGM_tick": true,
+    "missing_manifest_key": true
+  },
+  "limits": [
+    "Visual equality is the complete 0xA2C-byte visual-state record per logical task tick, not every rendered pixel.",
+    "Case-return stack evidence is VM depth and CPU SP/RA, not full VM stack contents.",
+    "BGM evidence is separate command flow and six state fields, not PCM equality or an audition of XA music content.",
+    "Natural flow exercises voices 1 through 5 only; voice 6 is checked statically and by the host contract.",
+    "The two-Vsync difference correlates with CD activity; causality is an inference.",
+    "Skip coverage is the recorded early START, middle CIRCLE, held CIRCLE, and late START cases only.",
+    "Held CIRCLE intentionally remains nonzero after cleanup; the final neutral pad and first-dialogue image do not prove every hold duration safe."
+  ]
+}

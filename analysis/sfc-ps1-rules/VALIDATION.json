@@ -300,7 +300,11 @@
     "fast_text_forward": true,
     "preserve_text_and_music": true,
     "other_voice_excluded": false,
-    "implementation_started": false
+    "initial_requirement_capture_implementation_started": false,
+    "minimal_runtime_prototype_verified": true,
+    "latest_ui_evidence": "../ps1-ui/opening-telop/prototype-minimal/README.md",
+    "permanent_game_patch_implemented": false,
+    "fast_forward_implemented": false
   },
   "episode_title_ui_requirement": {
     "requirements": "../../requirements/UI_NOTES.md",

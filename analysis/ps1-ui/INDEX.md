@@ -43,3 +43,11 @@
 - 入力側は `private/inputs`、`private/tools`、`private/f-ui-reference`、既存 `battle-handoff/private`、各報告で指定する `private-title-resume`/F・□ capture treeを必要とする。実行時のhash照合と各CLIの説明に従う。
 
 [F独立監査](episode-title/f-review/REVIEW_ja.md)、[□独立監査](battle-skip/initial-review/REPORT_ja.md)、[比較結論](REPORT.md)も参照。入力がない場合は保存本文検査までで、実入力再現やゲーム動作を実行したことにはならない。
+
+## 冒頭テロップの最小試作（比較後の進捗）
+
+[6byte runtime候補と5対の結果](opening-telop/prototype-minimal/README.md) / [独立監査](opening-telop/prototype-review/AUDIT.md)。対象音声caseだけを除外し、START/○の既存全文skipを再利用する。自然終端・早期START・中盤○・○保持・終端近くSTARTで、表示state/BGM制御/終了順/最初の導入会話への復帰が一致した。
+
+この追加段階は11run（入口1＋5対10）、host42 tests各mode、独立8負対照各mode。比較段階の117 testsとは別集計で、SFC/PS1 CPU fixture数へ加算しない。source版は各run hashに結び付け、公開sourceだけを再現配置へ移して再検査する。元入力付きの再検査には上のworking tree配置へ `opening-telop/prototype-minimal` と `prototype-review` を加え、対応する私有traceを別途用意する。
+
+一致したのは全0xA2C-byte表示stateで、全画素/全文の連続目視ではない。BGM制御の保全は音響的同一性の証明ではない。6番caseの自然発火、全入力時刻/保持、常設パッチ、早送りは未確認。

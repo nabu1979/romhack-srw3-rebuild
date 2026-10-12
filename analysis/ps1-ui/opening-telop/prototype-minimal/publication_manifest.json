@@ -1,0 +1,84 @@
+{
+  "status": "frozen_public_allowlist",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6364,
+      "sha256": "be7cae0b79400bb16240a400b79d5f6df82cfcbcccc832b78cc0e5da931aa87b"
+    },
+    {
+      "path": "SOURCE_CHANGES.md",
+      "bytes": 1617,
+      "sha256": "9e60484cd2d93331a955a682fc4cc8a697f45683ac6d74f041511c1a783dd4c2"
+    },
+    {
+      "path": "contract.py",
+      "bytes": 4357,
+      "sha256": "a7997fb09911494af0aba8875b45e833612ea605015a1ecf84b2b995c0ec23d4"
+    },
+    {
+      "path": "run_probe.py",
+      "bytes": 7066,
+      "sha256": "281acbea9f0caaa64196a19e661a3149e05cd812aa7a16d6681daa30f4083266"
+    },
+    {
+      "path": "observe.lua",
+      "bytes": 9182,
+      "sha256": "e920ca9a1374498992b7dfd104085c39bfb5e6a960ba4e4c52da710f9b4b6c61"
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 13063,
+      "sha256": "314269c7ec543f247823536b2efb5a24d05c213995ac848b4cbbdea876728189"
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 6071,
+      "sha256": "efe0f9f597659d8de420206c5e5814ebba05b146a13d9e4e825b63913886fde0"
+    },
+    {
+      "path": "test_contract.py",
+      "bytes": 4453,
+      "sha256": "6af92ecae8d7596b771b685f6f2293223341dfe7a73c671a7209ae6d986a7ceb"
+    },
+    {
+      "path": "test_analysis.py",
+      "bytes": 7804,
+      "sha256": "8e613b2ddef81a554babe0e0380b78481846420ab95937be4620331dafdc51ff"
+    },
+    {
+      "path": "source-versions/observe-v0-bootstrap.lua",
+      "bytes": 8584,
+      "sha256": "8542d513e081f8bcd2af3b913b67a288a2a610a694d37eb27918d3eb1e33955f"
+    },
+    {
+      "path": "source-versions/observe-v1-natural.lua",
+      "bytes": 8736,
+      "sha256": "aaf85efc5f1a25e1411b73a7323bbe17e69e4d8744f8ed11a973c3aac5c4a6fe"
+    },
+    {
+      "path": "source-versions/run-v1-natural.py",
+      "bytes": 6314,
+      "sha256": "cfba3fc9db19fc6d75313afa54878aa48b7e42c17bbf1c6191250e349bd81797"
+    },
+    {
+      "path": "results/runtime-validation.json",
+      "bytes": 76354,
+      "sha256": "5ff41f7e93f084a07506f2991c9b0e804b1186a74cc3d6ca2b99cd9238d6aed8"
+    },
+    {
+      "path": "results/host-all-normal.txt",
+      "bytes": 4061,
+      "sha256": "41fa8c0c82308f09f7a39c0ddbb4bcdafdc60f938513ef5c13006ce188902b5c"
+    },
+    {
+      "path": "results/host-all-optimized.txt",
+      "bytes": 4061,
+      "sha256": "15f0b2ce58311ebe247a15090171fe97a40a385ad651981f9e0c7a71062e2bd7"
+    }
+  ],
+  "excluded": "All private/, intermediate results, duplicated v2 archives, raw payloads, runtime configs, game/disc/BIOS/save/snapshot/pixel/audio files",
+  "runtime_runs": 11,
+  "comparison_pairs": 5,
+  "no_more_runtime_planned": true
+}
