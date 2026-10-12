@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 28112,
-      "sha256": "55f12aff9113cbf8fb46d7e22376a36caccea384ee1e7ee1f9e56f106d55d288"
+      "bytes": 29080,
+      "sha256": "3f8cfca7871a1d3358e675d31b22e627f601269744f23c330012674b3ef12bea"
     },
     {
       "path": "REPORT.md",
-      "bytes": 17018,
-      "sha256": "e20aeb59d50f785d6faac33476e55a04ea7bd82578bda0e62649085f0a48574b"
+      "bytes": 17986,
+      "sha256": "4d6abb544eee0bdec328be7e7a6237525b3161aefbce6a648f65418b93e49098"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 64600,
-      "sha256": "7474ba76bb1bf3de5f648a51fde2fa2597695530996f89387e6ec2a6bbb94fb1"
+      "bytes": 65102,
+      "sha256": "1480e9361286ec36bd69377d74803fd4f9b11e67d94fba6dc19994c19c2c4c5e"
     },
     {
       "path": "battle-skip/boundary-prototype/REPORT_ja.md",
@@ -205,6 +205,86 @@
       "path": "battle-skip/initial-review/validation.json",
       "bytes": 2678,
       "sha256": "e7afcc82f68fd5cd41812b282fdbb6bb32071fd9111c8661e59b696ad56d35a7"
+    },
+    {
+      "path": "battle-skip/native-loading/REPORT_ja.md",
+      "bytes": 15489,
+      "sha256": "36183e583b5fa23b1284810ab73d954b5c3f9a30abd0b85f6fa058def37c288c"
+    },
+    {
+      "path": "battle-skip/native-loading/SHA256SUMS.json",
+      "bytes": 268,
+      "sha256": "7cf82e9e934099b21676d50f3dc3ed8694d3599752cc49dac5b24cf233540df2"
+    },
+    {
+      "path": "battle-skip/native-loading/evidence.json",
+      "bytes": 6985,
+      "sha256": "a6ee6569a0075b412b62a2855939ac3a42f14ef6e4c24cd565eeeb1fe7a2b7d8"
+    },
+    {
+      "path": "battle-skip/native-loading/inspect_loading.py",
+      "bytes": 14408,
+      "sha256": "92d557baca6b4e80d77ecdcf7cecb1a4dbab1b1baa3d3be5f9a5726b7abf3a94"
+    },
+    {
+      "path": "battle-skip/native-plan/REPORT_ja.md",
+      "bytes": 13326,
+      "sha256": "0081323c42376f701f5011ecd96787e706b3e556290a9307df2d6493c5674680"
+    },
+    {
+      "path": "battle-skip/native-plan/SHA256SUMS.json",
+      "bytes": 269,
+      "sha256": "dda2593bbe77b6a081a795360af84978903e3fb5458ed0080dde95bcf3825b38"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/REPORT_ja.md",
+      "bytes": 7960,
+      "sha256": "2d3052b0a660069bf7dd74a12c79ca884de769d8e8dcdbb46a45dce9b9bb6bcd"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/SHA256SUMS.json",
+      "bytes": 625,
+      "sha256": "b843884cdc8d79d6b69303123dbf4ce51f12af79a8b633a680415e8fcc3e31b1"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/budget.json",
+      "bytes": 3160,
+      "sha256": "4b3b9fee67642eb9f1b45be5b467a374b65b1eb715eec9b14dee42867fc35087"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/budget_model.py",
+      "bytes": 6949,
+      "sha256": "531f3ee8572c3146b509169ce35a3094ba38438e7792f41ab235943fc35f6e57"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/native_square.py",
+      "bytes": 22146,
+      "sha256": "24e2ed9f00c782c58dbd500c6427c122f1b8e3b6b446403393849b9d5330273a"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/test_native_square.py",
+      "bytes": 16136,
+      "sha256": "10c801ec0ee9f2a0ed33912c3ecda565cdc109046fb23a8092cf0e1614cbe9dc"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/variants.json",
+      "bytes": 15765,
+      "sha256": "026fcd6bc453ce6a302d6defd25d2c59e4d93c78d115cc05da292ab139bacfee"
+    },
+    {
+      "path": "battle-skip/native-plan/budget/verify_budget.py",
+      "bytes": 1923,
+      "sha256": "df31f3f9d5f8c5aa5caf20f9219bebc389dce679bdb4d43f2057a3f8db94abc3"
+    },
+    {
+      "path": "battle-skip/native-plan/evidence.json",
+      "bytes": 4974,
+      "sha256": "bf57076c873883f73163f8c1c92a1687f03178372589564adee49ef30a20d4a1"
+    },
+    {
+      "path": "battle-skip/native-plan/inspect_capacity.py",
+      "bytes": 10882,
+      "sha256": "4c81ee5de6691ee5ee1f978e76abe61ede5326d29e7e3e8af29ae2e473c6f45f"
     },
     {
       "path": "battle-skip/random-contract/REPORT.md",

@@ -1,0 +1,134 @@
+{
+  "schema": "srw3-native-square-plan-capacity-v1",
+  "verdict": "Native behavior design is feasible in principle; current owned code/carrier contract has no admitted expansion. Size and new owner/loader remain blockers.",
+  "input_sha256": {
+    "private/inputs/ps1-extracted/boot.exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "episode-title/native-title-cache-integration/private/build-01/boot.exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "episode-title/native-title-cache-integration/private/build-01/build.json": "8979019e1551303aecc2af560002f302273883b08588714275667ff0fe7914c8",
+    "episode-title/native-title-cache-integration/public/build_integration.py": "d77947c01ebb3204d3bb816d98e6490c411317f02865c12d0bec446f275e5a34",
+    "episode-title/native-title-cache-integration/public/native_fades.py": "abc3ea1b255d283df9c6feeecdebbf217f53b8b9c50bf103d6a4839de4357b5e",
+    "episode-title/index-cache-native/public/native_cache.py": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96",
+    "episode-title/index-cache-native/public/build_native_cache.py": "41c7d0ff326269f0908412007b55b87864cefe5e92f38860d09a4f3513b9a79e",
+    "episode-title/index-cache-native-plan/public/inspect_native_plan.py": "d4fb1cbb3a3f71cf4e78a9a0893b72b26a9add39bcc75bd3307f43c3a2298b31",
+    "episode-title/index-cache-lifetime/public/inspect_existing_owners.py": "f5fec6ee614c2b2358f84a420782aafdbb341b63bcf75c367108e0d186e8bb98",
+    "battle-skip/square-input-prototype/public/input_contract.lua": "1d0fe2335874055d4889a609fc8196b4d7775635b5cb32b3e2a211205b806608",
+    "battle-skip/square-input-prototype/public/observe_battle.lua": "787938446b02eb2b782f05e8965fad10e6792e40fb8af6fee6e277aff213876c"
+  },
+  "hook_shape_gates": 18,
+  "candidate_code_hook_addresses": [
+    "80069ad4",
+    "80069af4",
+    "8006a7a4",
+    "800d5660",
+    "80069850"
+  ],
+  "existing_80069d30_cache_hook_preserved": true,
+  "bss": {
+    "begin": "8013be70",
+    "end_exclusive": "8015d970",
+    "original_loaded_overlap_bytes": 400
+  },
+  "source_carriers": [
+    {
+      "begin": "8013be70",
+      "end_exclusive": "8013c000",
+      "bytes": 400,
+      "used_code_bytes": 360,
+      "zero_tail_bytes": 40,
+      "owner": "title fade"
+    },
+    {
+      "begin": "8013c000",
+      "end_exclusive": "8013c080",
+      "bytes": 128,
+      "used_code_bytes": 120,
+      "zero_tail_bytes": 8,
+      "owner": "boot copy shim; erased after startup"
+    },
+    {
+      "begin": "8013c080",
+      "end_exclusive": "8013c800",
+      "bytes": 1920,
+      "used_code_bytes": 1832,
+      "zero_tail_bytes": 88,
+      "owner": "cache helper copy source"
+    }
+  ],
+  "persistent_reserved": [
+    {
+      "begin": "8015d974",
+      "end_exclusive": "8015d9b4",
+      "bytes": 64,
+      "owner": "cache metadata"
+    },
+    {
+      "begin": "8015d9b4",
+      "end_exclusive": "8015e0dc",
+      "bytes": 1832,
+      "owner": "cache code"
+    },
+    {
+      "begin": "8015e0dc",
+      "end_exclusive": "8015e134",
+      "bytes": 88,
+      "owner": "cache zero padding"
+    },
+    {
+      "begin": "8015e134",
+      "end_exclusive": "8015e174",
+      "bytes": 64,
+      "owner": "cache zero guard tail"
+    },
+    {
+      "begin": "8015e174",
+      "end_exclusive": "8015e2dc",
+      "bytes": 360,
+      "owner": "title code"
+    },
+    {
+      "begin": "8015e2dc",
+      "end_exclusive": "8015e304",
+      "bytes": 40,
+      "owner": "title zero tail"
+    }
+  ],
+  "extension": {
+    "current_heap_base": "0x8015e304",
+    "current_heap_size": "0x99d00",
+    "heap_end": "0x801f8004",
+    "required_contract": "base += N and size -= N, N multiple of16; explicit code+state owner and initialized lifetime",
+    "distance_to_known_fixed_copy_bytes": 936,
+    "max_16byte_growth_before_that_copy_only": 928,
+    "known_fixed_copy_begin": "0x8015e6ac",
+    "known_fixed_copy_bytes": 8192,
+    "gap_is_not_proven_free": true,
+    "approved_new_reserved_bytes": 0,
+    "full_helper_assembled_bytes": null,
+    "proposed_control_state_bytes": 64
+  },
+  "media": {
+    "current_boot_file_bytes": 1232896,
+    "current_boot_sectors": 602,
+    "current_boot_start": 230042,
+    "current_boot_end_exclusive": 230644,
+    "growth_even_one_byte_needs_next_sector": true,
+    "in_place_growth_first_collision": "Z_SMAP.BIN",
+    "adjacent_file_sectors": 1445,
+    "remaining_unassigned_run_sectors": 149,
+    "whole_boot_plus_one_sector_requirement": 603,
+    "boot_only_relocation_shortfall_sectors": 454,
+    "adjacent_file_only_relocation_shortfall_sectors": 1296,
+    "unassigned_does_not_mean_owner_free": true,
+    "current_builder_allows_general_relayout": false,
+    "metadata_only_disc_read": true
+  },
+  "validation": {
+    "protected_sources_unchanged": true,
+    "new_game_runs": 0,
+    "new_media_outputs": 0,
+    "new_ram_writes": 0,
+    "new_tools_installed": 0,
+    "full_helper_assembled": false,
+    "native_runtime_validated": false
+  }
+}

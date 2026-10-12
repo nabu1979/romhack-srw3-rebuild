@@ -1,0 +1,128 @@
+{
+  "schema": "srw3-square-native-concrete-budget-v1",
+  "code_bytes": 5616,
+  "code_words": 1404,
+  "state_bytes": 64,
+  "owned_code_state_rounded16_bytes": 5680,
+  "hook_replacement_bytes": 40,
+  "shortfall_against928_owner_bytes": 4752,
+  "code_shortfall_against128_fragmented_padding_bytes": 5488,
+  "sections": [
+    {
+      "name": "init_entry",
+      "begin": 2164260864,
+      "end_exclusive": 2164261056,
+      "bytes": 192
+    },
+    {
+      "name": "input_entry",
+      "begin": 2164261056,
+      "end_exclusive": 2164261664,
+      "bytes": 608
+    },
+    {
+      "name": "dispatch_entry",
+      "begin": 2164261664,
+      "end_exclusive": 2164262144,
+      "bytes": 480
+    },
+    {
+      "name": "return_entry",
+      "begin": 2164262144,
+      "end_exclusive": 2164262724,
+      "bytes": 580
+    },
+    {
+      "name": "reset_entry",
+      "begin": 2164262724,
+      "end_exclusive": 2164262912,
+      "bytes": 188
+    },
+    {
+      "name": "adapter_entry",
+      "begin": 2164262912,
+      "end_exclusive": 2164264828,
+      "bytes": 1916
+    },
+    {
+      "name": "state_valid",
+      "begin": 2164264828,
+      "end_exclusive": 2164264904,
+      "bytes": 76
+    },
+    {
+      "name": "clear",
+      "begin": 2164264904,
+      "end_exclusive": 2164264960,
+      "bytes": 56
+    },
+    {
+      "name": "eligible",
+      "begin": 2164264960,
+      "end_exclusive": 2164265200,
+      "bytes": 240
+    },
+    {
+      "name": "identity",
+      "begin": 2164265200,
+      "end_exclusive": 2164265264,
+      "bytes": 64
+    },
+    {
+      "name": "prefix",
+      "begin": 2164265264,
+      "end_exclusive": 2164265396,
+      "bytes": 132
+    },
+    {
+      "name": "preflight",
+      "begin": 2164265396,
+      "end_exclusive": 2164266188,
+      "bytes": 792
+    },
+    {
+      "name": "protected",
+      "begin": 2164266188,
+      "end_exclusive": 2164266420,
+      "bytes": 232
+    },
+    {
+      "name": "bool_true",
+      "begin": 2164266420,
+      "end_exclusive": 2164266432,
+      "bytes": 12
+    },
+    {
+      "name": "bool_false",
+      "begin": 2164266432,
+      "end_exclusive": 2164266444,
+      "bytes": 12
+    },
+    {
+      "name": "fault",
+      "begin": 2164266444,
+      "end_exclusive": 2164266480,
+      "bytes": 36
+    }
+  ],
+  "stack": {
+    "small_frame_bytes": 64,
+    "adapter_frame_bytes": 160,
+    "outgoing_argument_bytes_in_each_frame": 16,
+    "nested_original_callee_bytes": null
+  },
+  "helper_sha256": "26e5b841ecff71b745792899cdde56d9e84b348e7300e88aaa5c791d67b63972",
+  "release_partition": false,
+  "removed_load_nops": 0,
+  "assembler_source_sha256": "4fecb919ca95a50b64ea9d781ea1d181c01c9f1971dd88a6716d088b73bd2e96",
+  "placement_selected": false,
+  "loader_implemented": false,
+  "game_media_generated": false,
+  "native_game_execution": false,
+  "limits": [
+    "Concrete conservative implementation size, not a mathematical optimum.",
+    "Diagnostic BREAK after post-consumption invariant failure is not a shipping recovery policy.",
+    "Original callees are modeled by contract stubs in synthetic tests, not executed.",
+    "External original-callee stack high-water is separate and unmeasured."
+  ]
+}

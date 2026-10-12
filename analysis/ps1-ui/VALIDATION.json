@@ -1841,5 +1841,19 @@
       "SPU waveform and full RAM equivalence"
     ],
     "independent_host_model_provenance": "Pre-existing system Lua 5.4; package origin unestablished; historical supplementary result only, not fixed-runtime acceptance evidence"
+  },
+  "native_skip_static_plan": {
+    "scope": "Finite source, arithmetic and self-authored instruction models only",
+    "capacity_models": 4,
+    "loading_models": 7,
+    "assembly_variants": 4,
+    "assembly_test_methods_per_variant": 12,
+    "smallest_code_bytes": 3908,
+    "state_bytes": 64,
+    "proposed_aux_owner_bytes": 4096,
+    "proposed_heap_reduction_bytes": 8192,
+    "native_game_execution_proved": false,
+    "full_owner_or_stack_proof": false,
+    "private_evidence_in_repo": false
   }
 }

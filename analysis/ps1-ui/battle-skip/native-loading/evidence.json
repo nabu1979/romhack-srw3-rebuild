@@ -1,0 +1,248 @@
+{
+  "allocation_models": [
+    {
+      "bytes": 3984,
+      "fresh_openbios_only_range": [
+        2148918032,
+        2148922016
+      ],
+      "known_fixed_copy_overlap": 3060
+    },
+    {
+      "bytes": 5680,
+      "fresh_openbios_only_range": [
+        2148918032,
+        2148923712
+      ],
+      "known_fixed_copy_overlap": 4756
+    }
+  ],
+  "allocator_absence_proved": false,
+  "candidate_contract": {
+    "adopted": false,
+    "aux_failure": "Close completed request; leave old BOOT heap and skip hooks unmodified; restore entry context and hand off only if old BOOT body was read completely.",
+    "bios_exception_recovery": "Not added. Aux fallback covers returned failure/short read/validation failure; BIOS exceptions may not return.",
+    "bios_load42_complete_body_check": false,
+    "bios_loadexec51_has_patch_window": false,
+    "bootstrap_stack_phase_bound_to_verify": [
+      2149548032,
+      2149580800
+    ],
+    "critical_section": "OpenBIOS enters Exec with interrupts disabled; temporarily establish the BIOS CD event-wait state for I/O, then restore the actual incoming state before publication/handoff. Fixture and native observation required.",
+    "direct_handoff_preserve": [
+      "incoming ra",
+      "incoming sp",
+      "incoming gp",
+      "incoming a0 argc",
+      "incoming a1 argv",
+      "s0-s8"
+    ],
+    "header_scratch_within_temporary_text": [
+      2149484544,
+      2149486592
+    ],
+    "heap_base_unchanged": 2148918020,
+    "heap_end_after": 2149539844,
+    "heap_size_after_8192_reduction": 621824,
+    "known_sp_margin_bytes": 756,
+    "native_stack_extra_bytes_from_budget": 128,
+    "old_boot_read_failure": "Do not execute partial old BOOT; retry/failure behavior must be designed before implementation.",
+    "openbios_aligned_heap_head": 2148918024,
+    "openbios_effective_end_to_aux_begin_bytes": 4,
+    "openbios_effective_free_block_end": 2149539840,
+    "permanent_aux_transfer_owner": [
+      2149539844,
+      2149543940
+    ],
+    "preserve_actual_incoming_sp": true,
+    "retail_allocator_end_proved": false,
+    "stack_reserve_operand_after": 40960,
+    "stack_reserve_operand_before": 32768,
+    "success_order": [
+      "read/validate old BOOT",
+      "read/validate aux4096",
+      "initialize complete control state",
+      "verify all original patch words",
+      "apply coupled heap and skip hooks",
+      "FlushCache",
+      "restore original entry context",
+      "jump integrated entry8013C000"
+    ],
+    "temporary_text_budget": [
+      2149482496,
+      2149486592
+    ]
+  },
+  "canonical_allocator_stubs": [
+    {
+      "entry": 2148577584,
+      "selector": 57,
+      "vector": 160
+    }
+  ],
+  "header_fields": {
+    "integrated": {
+      "bss": 0,
+      "bss_bytes": 0,
+      "data": 0,
+      "data_bytes": 0,
+      "gp": 0,
+      "load": 2147549184,
+      "pc": 2148777984,
+      "sp": 2149580784,
+      "stack_bytes": 0,
+      "text_bytes": 1230848
+    },
+    "original": {
+      "bss": 0,
+      "bss_bytes": 0,
+      "data": 0,
+      "data_bytes": 0,
+      "gp": 0,
+      "load": 2147549184,
+      "pc": 2147828340,
+      "sp": 2149580784,
+      "stack_bytes": 0,
+      "text_bytes": 1228800
+    }
+  },
+  "incoming_openbios_context": {
+    "argc": 1,
+    "argv": 0,
+    "gp": 0,
+    "header_sp_overridden_by_system_cnf": true,
+    "sp": 2149580544
+  },
+  "input_sha256": {
+    "episode-title/load-boundary-capture/private/load-01/events.jsonl": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891",
+    "episode-title/native-title-cache-integration/private/build-01/boot.exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/inputs/ps1-extracted/boot.exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "media": {
+    "aux_file_sectors": 2,
+    "candidate_extent": [
+      232456,
+      232461
+    ],
+    "current_file_lbas_must_remain_unchanged": true,
+    "new_edc_ecc_generated": false,
+    "new_extent_all_owners_excluded": false,
+    "new_short_records_minimum_bytes": 88,
+    "root_record_count": 24,
+    "root_remaining_bytes": 652,
+    "root_used_bytes": 1396,
+    "tail_sample_hashes": [
+      {
+        "lba": 232456,
+        "sha256": "1d6103cc7c8470b78e330009afff182926067f7786434fa41dc6df32791a2151"
+      },
+      {
+        "lba": 232457,
+        "sha256": "48a9aab551b83075683fffc5cdf4a9ec6d614b5c3d027a9fecebb0ec768f3aee"
+      },
+      {
+        "lba": 232458,
+        "sha256": "54d76d2e369cee31df4b455a4925601199df6a9107f3ed6a4d7c9a6495ed1922"
+      },
+      {
+        "lba": 232459,
+        "sha256": "c4712936b15e1f85601b36b798fc2fcb39ad067f8f2c5afa1acd72a7758ee6ef"
+      },
+      {
+        "lba": 232460,
+        "sha256": "861b47542d12c99a6f6c7b2d50556298dee72096e5c58289b40c68d8445622bf"
+      }
+    ],
+    "whole_disc_hash_recomputed": false,
+    "wrapper_budget_file_sectors": 3
+  },
+  "noncanonical_indirect_paths_complete": false,
+  "recognized_initheap_callers": [
+    2147828480
+  ],
+  "schema": "srw3-native-skip-loading-readonly-v1",
+  "stack": {
+    "complete_stack_high_water_proved": false,
+    "entry_sp": 2149580672,
+    "map_frame_bytes": 3168,
+    "map_to_large_frame_direct_call_sites": [
+      2148035544,
+      2148035596,
+      2148035648
+    ],
+    "nested_frame_bytes": 32808,
+    "observed_minimum_sp": 2149544696,
+    "static_map_large_frame_sp": 2149544696,
+    "static_map_temporary_write": [
+      2149544712,
+      2149577480
+    ]
+  },
+  "tail_models": [
+    {
+      "known_map_write_overlap": 3324,
+      "payload": 3984,
+      "range": [
+        2149544052,
+        2149548036
+      ],
+      "reserved": 3984
+    },
+    {
+      "known_map_write_overlap": 3212,
+      "payload": 3984,
+      "range": [
+        2149543940,
+        2149547924
+      ],
+      "reserved": 4096
+    },
+    {
+      "known_map_write_overlap": 0,
+      "payload": 3984,
+      "range": [
+        2149539844,
+        2149543828
+      ],
+      "reserved": 8192
+    },
+    {
+      "known_map_write_overlap": 0,
+      "payload": 4096,
+      "range": [
+        2149539844,
+        2149543940
+      ],
+      "reserved": 8192
+    },
+    {
+      "known_map_write_overlap": 812,
+      "payload": 5680,
+      "range": [
+        2149539844,
+        2149545524
+      ],
+      "reserved": 8192
+    }
+  ],
+  "upstream_blobs": {
+    "alloc.c": "00d258bd5620d66354c5c24c1709f5a64648e8b6",
+    "handlers.c": "5e35205abaf88b85cfd24535050e10e829d5150d",
+    "psxexec.s": "8ff390a0720e0806c75dae0b51da2ebe0ce4b677",
+    "syscalls.h": "fac71dc8a6bc8d6f222d6c8217c96b8150b12772",
+    "vectors.s": "70367583247abc3782759ab13266350af5b48f23"
+  },
+  "upstream_commit": "7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30",
+  "validation": {
+    "external_writes": 0,
+    "game_ram_writes": 0,
+    "game_runs": 0,
+    "media_outputs": 0,
+    "model_tests": 7,
+    "native_loader_assembled": false,
+    "native_runtime_validated": false,
+    "protected_sources_unchanged": true,
+    "source_gates": 19,
+    "tools_installed": 0
+  }
+}

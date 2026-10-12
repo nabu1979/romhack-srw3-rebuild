@@ -95,3 +95,9 @@ Fの枠mapは320セル中290セルが異なる。Fが参照する23tileの同ind
 [限定runtime試作](battle-skip/square-input-prototype/REPORT_ja.md)で、同じ反撃開始行の○は従来演出・変更書込み0、□単押しは一回だけ省略要求を受け、map帰還時に残留なしを確認した。○2,379更新／□986更新。8回の乱数呼出列、結果、HP/EN、主要状態7,656 B、音声管理36 B、原commit1回が一致した。持越し□保持と□＋上の各120更新は未受理で、計算・commit・変更書込み0だった。
 
 4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。
+
+### □skip native化: 容量と搬入の限定候補
+
+[自作assemblyの容量検査](battle-skip/native-plan/budget/REPORT_ja.md)で、実行時guardを残した3,908 B code＋64 B stateを得た。反復診断を検証側へ移し、load delay/ABIを保った4変種×12 modelを確認した。既存928 B枠には収まらない。[所有権・搬入比較](battle-skip/native-loading/REPORT_ja.md)ではmalloc直後と単純heap尾利用を既知衝突で除外し、既存BOOTを保持する一時wrapper＋4 KiB aux、heap上端8 KiB縮小を限定fixture候補にした。
+
+これは媒体への実装・自然boot・native戦闘の成功報告ではない。aux失敗時はheap/5hookを未変更で既存BOOTへ、BOOT自体の不完全読込は実行しない契約とする。実stack/IRQ、helper所有権、転送/FlushCache/entry復元の小fixture検査が残る。元入力と詳細traceはprivate保持、repoは自作source・hash・集約のみ。
