@@ -133,6 +133,8 @@ romhack-srw3-rebuild/
 - `extracted/`: ゲームイメージから抽出した音声・画像・実行ファイル・データ・dump等の保管場所。
 - `agent-work/`: AIエージェントが解析・変換・比較・検証に使う一時作業領域。恒久的に残すべき解析結果・コード・仕様はGitHubへ戻す。
 
+見た目の変更確認には比較画像を数点、動きには必要に応じた短い動画を優先する。ゲームイメージを毎回再包装せず、操作確認や統合の節目に渡す（2026-10-12本人指定）。native動作検証は別途継続する。
+
 ### 分割されたPS1ゲームイメージ
 
 接続ツールから大容量ファイルを扱えるようにするため、PS1ゲームイメージはCHDをZIP化したうえで約100 MiB単位に分割して `game-images/` に置く。
@@ -167,6 +169,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 [枠native限定試作](analysis/ps1-ui/frames/native-prototype/REPORT_ja.md)と[独立監査](analysis/ps1-ui/frames/native-review/REPORT_ja.md)では、再配置した媒体からRAM注入なしで自然起動し、代表上下会話close後120framesまで確認した。119標本画面がRAM試作と一致し、原版の顔・文字色画素も保持した。枠のみの別候補で、冒頭テロップとの統合・全画面・menu原版比較は未確認。
 
 [導入テロップ＋F風会話枠の統合試遊候補](analysis/ps1-ui/integrated/opening-frames/REPORT_ja.md)を1回自然起動し、R1保持/解除・START優先・ナレーション除外から代表上下会話まで確認した。[独立監査](analysis/ps1-ui/integrated/opening-frames-review/REPORT_ja.md)でも会話以降111標本画面の一致を確認。各話タイトル・□戦闘skip・戦闘移植・武器改造除外はこの媒体へ未組込。全話/全画面/実機、CHD直接起動は未確認で、BIN起動とCHDからの全byte復元一致までの限定試遊版である。
+
+[第1話タイトルのマップ重畳RAM試作](analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)を原版と1回ずつ比較し、独立背景だけの省略、マップ描画維持、専用voice要求除外の8byte案を確認した。[独立監査](analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)でも配置25件と開始event境界のstateを照合。これはsnapshotへの限定注入で、配布済み媒体への組込みではない。全文可視の標本は30frames離れた2点にあり、内部signalからcleanupまでの2framesを全文の可読時間と解釈しない。F原処理の180更新待ちを使う後続native候補を検証する。
 
 ## リポジトリ上の扱い
 

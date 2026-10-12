@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "verdict": "PASS bounded first-episode mechanism; readability acceptance remains open",
+  "scope": "One frozen baseline/candidate pair, snapshot continuation, no new execution by auditor",
+  "protected_current_and_each_arm_pre_post_sha256": {
+    "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "snapshot": "05e307abc3f75be17e2278b9c9c7280aaf2365f458ad91eaf782e50ad165dc22",
+    "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "observer": "cfeb39a8738122762d73496c82dd32c8ea118b23c8c4d9df0620795b5cac9e70",
+    "runner": "f98d5167ff545437e8db1c5e00bf268b23926fb0bd86509844950f45119fe6e6"
+  },
+  "arms": {
+    "baseline": {
+      "events_sha256": "da17d086a22e7f7ea83fb9c8f8c8df3e09778b091fae4efb4228f3c5f220cd7d",
+      "run_sha256": "319ab195fa8000b24ab10c932b99a07402a784dd969419220ed3528b51868842",
+      "event_count": 444,
+      "title_samples": 14,
+      "generated_placements": 16,
+      "existing_placements": 9,
+      "post_delay_commits": 25,
+      "generated_slots_and_unit_ids": [
+        [
+          73,
+          11
+        ],
+        [
+          72,
+          12
+        ],
+        [
+          71,
+          13
+        ],
+        [
+          70,
+          14
+        ],
+        [
+          69,
+          15
+        ],
+        [
+          68,
+          16
+        ],
+        [
+          67,
+          17
+        ],
+        [
+          66,
+          18
+        ],
+        [
+          65,
+          19
+        ],
+        [
+          64,
+          20
+        ],
+        [
+          63,
+          21
+        ],
+        [
+          62,
+          22
+        ],
+        [
+          61,
+          23
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          59,
+          25
+        ],
+        [
+          58,
+          26
+        ]
+      ],
+      "existing_slots_and_unit_ids": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "voice_commands": 1,
+      "sound_commands": 15,
+      "title_job_nodes": 95,
+      "job_enqueues": 36,
+      "terminal_cpu_pc": "0x800fd010",
+      "terminal_cycles": 7926362600,
+      "frames": {
+        "background_entry": 1002,
+        "title_entry": 1076,
+        "signal14": 1339,
+        "signal15": 1423,
+        "root_cleanup_start": 1423,
+        "child_cleanup_start": 1424,
+        "cleanup_signal4": 1472,
+        "cleanup_signal0": 1473,
+        "title_return": 1501,
+        "opening_event_call": 1805,
+        "opening_event_return": 3232,
+        "first_map_setup": 3243,
+        "stop": 3244
+      }
+    },
+    "candidate": {
+      "events_sha256": "f904bf1e114f26ad2757acfeb486bfe0284a5bded410f788f6a94c26ff3ffeb2",
+      "run_sha256": "5fa60f952cf90f1fd50a793b50af51c1b8a90c3dff6addf5fbc6652ff6bd1a6c",
+      "event_count": 441,
+      "title_samples": 11,
+      "generated_placements": 16,
+      "existing_placements": 9,
+      "post_delay_commits": 25,
+      "generated_slots_and_unit_ids": [
+        [
+          73,
+          11
+        ],
+        [
+          72,
+          12
+        ],
+        [
+          71,
+          13
+        ],
+        [
+          70,
+          14
+        ],
+        [
+          69,
+          15
+        ],
+        [
+          68,
+          16
+        ],
+        [
+          67,
+          17
+        ],
+        [
+          66,
+          18
+        ],
+        [
+          65,
+          19
+        ],
+        [
+          64,
+          20
+        ],
+        [
+          63,
+          21
+        ],
+        [
+          62,
+          22
+        ],
+        [
+          61,
+          23
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          59,
+          25
+        ],
+        [
+          58,
+          26
+        ]
+      ],
+      "existing_slots_and_unit_ids": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "voice_commands": 0,
+      "sound_commands": 14,
+      "title_job_nodes": 95,
+      "job_enqueues": 36,
+      "terminal_cpu_pc": "0x800fd010",
+      "terminal_cycles": 7836058912,
+      "frames": {
+        "background_entry": 1002,
+        "title_entry": 1019,
+        "signal14": 1284,
+        "signal15": 1285,
+        "root_cleanup_start": 1286,
+        "child_cleanup_start": 1287,
+        "cleanup_signal4": 1335,
+        "cleanup_signal0": 1336,
+        "title_return": 1364,
+        "opening_event_call": 1654,
+        "opening_event_return": 3072,
+        "first_map_setup": 3083,
+        "stop": 3084
+      }
+    }
+  },
+  "limits": [
+    "Native replacement not demonstrated; original emulator execution with eight RAM-byte edits only.",
+    "84/00 is first-map setup, not proof of a unique hardware input-enable flag.",
+    "Signal14-to-signal15 wait changes 84 to 1 frame; root cleanup begins 84 versus 2 frames after signal14. Full-title readable duration is not 2 frames.",
+    "Sampled images, job identity and CLUT integrity support glyph/map compatibility; no per-frame GPU-write trace or readability acceptance.",
+    "Broad final RAM differs in 13705 bytes; only named semantic state, code and unit/palette regions were proven equal. Timing/PC/working-buffer differences remain unclassified.",
+    "No all-scene, skip/cancel, load/save, native port, or production patch claim."
+  ],
+  "scenario_state_unit_pool": {
+    "range": [
+      "0x8019141c",
+      "0x8019c000"
+    ],
+    "equal_semantic_checkpoint_sha256": {
+      "event-call": "f79c07295d505e670eb46afc545ffec4acc853ac6fa0bc0336ec5b1712beacf6",
+      "event-return": "d5689cafbe095ef5f2bab7f69350ae74a192fddb6ef5e5e8118e5a00feb8f244",
+      "loop-setup": "acb45fe0b2cd7b36598fadcd22df67d63821bd4ca929fbec2d961ef3ad638d29",
+      "final": "acb45fe0b2cd7b36598fadcd22df67d63821bd4ca929fbec2d961ef3ad638d29"
+    }
+  },
+  "event_return_framebuffer_sha256": "c3aa958d5374293effbb600a89b9f4e7657f1a9e5490f030178a4dd9091f8abf",
+  "map_texture_page_state": {
+    "handles": [
+      "0x1d",
+      "0x1c"
+    ],
+    "x_words": [
+      832,
+      768
+    ],
+    "y": 256,
+    "depth_bits": 4
+  },
+  "visual_sample_pixel_sha256": {
+    "baseline": {
+      "title-0240": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc",
+      "title-0270": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc",
+      "title-0300": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc"
+    },
+    "candidate": {
+      "title-0240": "7114b9b7eae3fd9d5d978e855fa7daf9c6f4f8e0bd083e6e3a76f342941c2f48",
+      "title-0270": "12cb292e746127848dde68065b176478c61f03317edfbf0730907e5b7e8b2b2d",
+      "title-0300": "1f1d2e526e266b6798dec2e467f7dc83741df2e1ed1efeb9c129da329fd978b4"
+    }
+  },
+  "ram_comparison": {
+    "initial": {
+      "frames": [
+        0,
+        0
+      ],
+      "different_bytes": 0,
+      "different_4KiB_pages": 0,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "70556f2eea817c92444a84ac903a260183609e8b784b9c3f6269c960c2123d9d",
+      "candidate_ram_sha256": "70556f2eea817c92444a84ac903a260183609e8b784b9c3f6269c960c2123d9d"
+    },
+    "background-entry": {
+      "frames": [
+        1002,
+        1002
+      ],
+      "different_bytes": 8,
+      "different_4KiB_pages": 2,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "796254ac91a2f8771d3df331bbddb106b33c523704e404673ea46b1ef4fe8a88",
+      "candidate_ram_sha256": "404464514202dab84e892461b98a4d39b66045145c252fdfe97e9ad44f9eea57"
+    },
+    "before-title": {
+      "frames": [
+        1076,
+        1019
+      ],
+      "different_bytes": 132508,
+      "different_4KiB_pages": 54,
+      "unit_table_4096_equal": true,
+      "state_differences": {
+        "map_flags": [
+          2074,
+          2075
+        ],
+        "overlay_enable0": [
+          1,
+          0
+        ],
+        "overlay_enable1": [
+          1,
+          0
+        ]
+      },
+      "baseline_ram_sha256": "4d0abbf2b48f238ca6a9fa5f429b8da76ed923bb7da7dbfa65b1124d950085d3",
+      "candidate_ram_sha256": "4ade367523cc532b6ae0d28ff3d6db08ad4d2cf6b88fe9a77186c5ab0876d93b"
+    },
+    "title-return": {
+      "frames": [
+        1501,
+        1364
+      ],
+      "different_bytes": 43466,
+      "different_4KiB_pages": 33,
+      "unit_table_4096_equal": true,
+      "state_differences": {
+        "map_flags": [
+          2078,
+          2079
+        ]
+      },
+      "baseline_ram_sha256": "f8d2fca5e57cd7c2b94fd2be97359251ca6c4fe45cf0d82acd5e405635141cee",
+      "candidate_ram_sha256": "fa25c533513e567c6a072ffcecfc1a4532ce692b6ca469162b4cd82ae80feee7"
+    },
+    "event-call": {
+      "frames": [
+        1805,
+        1654
+      ],
+      "different_bytes": 13400,
+      "different_4KiB_pages": 25,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "8cb75b77b0dc1116148e1071294c6b8203d343ef99c78efdca8d1b0f348fc0dd",
+      "candidate_ram_sha256": "a76e0ea87ab234c60f2e36c1df6c0d9d2978c88eb696e8aa8bb204668b6998d0"
+    },
+    "event-return": {
+      "frames": [
+        3232,
+        3072
+      ],
+      "different_bytes": 13787,
+      "different_4KiB_pages": 27,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "5a7a209ff96a219ff2e0c0a8551bc1091ef3515cb3594ade8edae4bbdd106993",
+      "candidate_ram_sha256": "61af8b2340f4323af636e87449767688b7dc1f8e7b45a0a2575df6893f379f62"
+    },
+    "loop-setup": {
+      "frames": [
+        3243,
+        3083
+      ],
+      "different_bytes": 13742,
+      "different_4KiB_pages": 27,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "1d9deca3f8f9e385f6bef93016a417afd0a9c52f9d6f3245eaafd9b09573dbe4",
+      "candidate_ram_sha256": "a661a37b6819b1b47dc6f9725da94ce6dddbae66832aac8dc778e87111fe9856"
+    },
+    "final": {
+      "frames": [
+        3244,
+        3084
+      ],
+      "different_bytes": 13705,
+      "different_4KiB_pages": 27,
+      "unit_table_4096_equal": true,
+      "state_differences": {},
+      "baseline_ram_sha256": "b28c746dbd8be96f6d02f2bfded3e327c7a19c29a2a14fac91765740d9ed7209",
+      "candidate_ram_sha256": "3945a74b663d63cd98681ac5c5e0083ba820c6d1094aac300efb2d7794110085"
+    }
+  },
+  "preserved_code": {
+    "shared_sound_queue": {
+      "range": [
+        "0x80055410",
+        "0x80055800"
+      ],
+      "sha256": "4087cf8c08d863b3d33c4704896cba3f90ebd608a1b12ac8a6c519ed6fa1011d"
+    },
+    "audio_wait_and_signal_vm": {
+      "range": [
+        "0x800dcfac",
+        "0x800dd170"
+      ],
+      "sha256": "17621d1182bfae228c34f6e6d402fb5ee8db050141edbf6927519775c1a0a72e"
+    },
+    "signal_functions": {
+      "range": [
+        "0x8005c4b4",
+        "0x8005c56c"
+      ],
+      "sha256": "1a9ec0ef5a796ff1a73d4a4543934c27ee671607328553433599a6e6bccd76e8"
+    },
+    "title_enqueue_handler": {
+      "range": [
+        "0x800dd214",
+        "0x800dd2c0"
+      ],
+      "sha256": "858cdcbd06664bc78e6c062dfed867bb00007a9c73b2b9e5697ff3dfcbb5335b"
+    },
+    "clear_all36_handler": {
+      "range": [
+        "0x80086d70",
+        "0x80086e08"
+      ],
+      "sha256": "7e6097cb063823eef4be567a0bfc8d4aad89011bd1cb2bef876aaf3102c1d6d0"
+    },
+    "generated_JAL_delay": {
+      "range": [
+        "0x800c73a8",
+        "0x800c73b0"
+      ],
+      "sha256": "07974a5c72c531c56e167ffc6d8e1202e19cbdf532c9245d1639c45a8d761df0"
+    },
+    "existing_JAL_delay": {
+      "range": [
+        "0x800c61e8",
+        "0x800c61f0"
+      ],
+      "sha256": "07974a5c72c531c56e167ffc6d8e1202e19cbdf532c9245d1639c45a8d761df0"
+    }
+  },
+  "patch": {
+    "changed_bytes": 8,
+    "sites": [
+      {
+        "address": "0x80010c77",
+        "length": 3
+      },
+      {
+        "address": "0x80010c7c",
+        "length": 1
+      },
+      {
+        "address": "0x800a5c08",
+        "length": 4
+      }
+    ]
+  },
+  "map_CLUT": {
+    "indices": [
+      0,
+      15
+    ],
+    "colors": 256,
+    "bytes": 512,
+    "sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014",
+    "comparisons": "all title samples within each arm; all semantic checkpoints cross-arm; no equal-wall-frame claim"
+  },
+  "placement_sequence_sha256": "505e2644aae924cfbcf24f360cb0b668cdc1e02b5832a9e266030d8ab9c50782",
+  "job_sequence_sha256": "913f189f4332db2deed2ca078fe0f4ca78270920cfd7544b9e0bf3be5b2f7c37",
+  "other_audio_sequence_sha256": "a952254fecbda51fcd2d99e41999682706d7c3dfc48ffccd2c3d3b3befc5f084",
+  "first_setup_gpr_differences": {
+    "a0": [
+      13011,
+      12851
+    ]
+  },
+  "controller_release": "verified in pinned observer at setup and finish; no separate pad-state event",
+  "visual_review": {
+    "candidate_clean_full_title_samples": [
+      {
+        "relative_frame": 240,
+        "frame": 1259
+      },
+      {
+        "relative_frame": 270,
+        "frame": 1289
+      }
+    ],
+    "candidate_fading_full_title_sample": {
+      "relative_frame": 300,
+      "frame": 1319
+    },
+    "clear_sample_span_frames": 30,
+    "interpretation": "Independent contact-sheet inspection across eight samples per arm. Two clean full-title samples span 30 frames; snapshots do not prove every intervening frame or exact first/last legibility. Signal14 is a protocol marker, not the first visible full-title frame."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "normal": {
+    "tests": 27,
+    "passed": 27,
+    "log_sha256": "df4f6ee7d2ba59b98b2f324351c6a7b5fae193b176c074d4decfd6324615dd5e"
+  },
+  "optimized": {
+    "tests": 27,
+    "passed": 27,
+    "log_sha256": "48a3b02bd7e31efb26135df4037d5d13f63ee4c2ec046776c2cfc70ae2dda0ab"
+  },
+  "normal_optimized_audit_output_identical": true,
+  "positive_controls": 1,
+  "negative_controls": 26,
+  "no_new_game_execution": true,
+  "source": "Independent raw-file audit; producer analysis results are not imported."
+}

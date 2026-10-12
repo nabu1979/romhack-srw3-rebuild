@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "game_runs": 0,
+  "original_inputs_written": false,
+  "real_input_normal_and_optimized_byte_equal": [
+    "render_assets",
+    "f_hold",
+    "native_delay"
+  ],
+  "malformed_snapshot_controls_rejected": [
+    "empty",
+    "truncated_varint",
+    "truncated_field",
+    "invalid_field",
+    "missing_ram",
+    "duplicate_memory"
+  ],
+  "publication_boundary": "Only allowlisted authored source, hashes, bounded numeric facts and report; no original bytes or images"
+}

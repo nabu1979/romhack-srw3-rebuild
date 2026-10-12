@@ -1,0 +1,15 @@
+{
+  "normal": {
+    "tests": 16,
+    "passed": true,
+    "log_sha256": "9be47cc0380ddfa325bb4263b7e2fc573bf0adb138a772b9bbc969ac7a416141"
+  },
+  "optimized": {
+    "tests": 16,
+    "passed": true,
+    "log_sha256": "cbad1f2c19668017f15c5ffb63041aae71d64df81a6f2ee85d640407890b4745"
+  },
+  "emulator_launch_count": 2,
+  "candidate_count": 1,
+  "new_cold_boots": 0
+}

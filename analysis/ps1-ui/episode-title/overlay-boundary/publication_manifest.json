@@ -1,0 +1,12 @@
+{
+  "allowlist": [
+    "REPORT_ja.md",
+    "inspect_overlay_boundary.py",
+    "test_overlay_boundary.py",
+    "evidence.json",
+    "validation.json",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "payload_policy": "Only authored source/report, numeric control facts and hashes; no game assets/code dumps, RAM/snapshot, raw events or private absolute paths"
+}

@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "scope": "Original SLPS-02530 first-title static/existing-snapshot evidence only",
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "snapshots": {
+    "run03": {
+      "sha256": "05e307abc3f75be17e2278b9c9c7280aaf2365f458ad91eaf782e50ad165dc22",
+      "map_flags": "0x804",
+      "enabled_screen_slots": [],
+      "screens_0_1": [
+        {
+          "slot": 0,
+          "enable_address": "0x80157b23",
+          "enabled": 0,
+          "geometry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture_page": {
+            "handle": "0x0",
+            "x_words": 0,
+            "y": 0,
+            "depth_bits": 4
+          },
+          "ordering_table_slot": 255
+        },
+        {
+          "slot": 1,
+          "enable_address": "0x80157c4f",
+          "enabled": 0,
+          "geometry": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture_page": {
+            "handle": "0x0",
+            "x_words": 0,
+            "y": 0,
+            "depth_bits": 4
+          },
+          "ordering_table_slot": 255
+        }
+      ],
+      "map_palette_512_bytes_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+    },
+    "run04": {
+      "sha256": "cdbd88321e89468fc80eb8a7a16b487a1bb750e725840cc0ab3b9e8ac040db17",
+      "map_flags": "0x81a",
+      "enabled_screen_slots": [
+        0,
+        1
+      ],
+      "screens_0_1": [
+        {
+          "slot": 0,
+          "enable_address": "0x80157b23",
+          "enabled": 1,
+          "geometry": [
+            0,
+            -8,
+            256,
+            240
+          ],
+          "texture_page": {
+            "handle": "0x85",
+            "x_words": 320,
+            "y": 0,
+            "depth_bits": 8
+          },
+          "ordering_table_slot": 12
+        },
+        {
+          "slot": 1,
+          "enable_address": "0x80157c4f",
+          "enabled": 1,
+          "geometry": [
+            256,
+            -8,
+            64,
+            240
+          ],
+          "texture_page": {
+            "handle": "0x9b",
+            "x_words": 704,
+            "y": 256,
+            "depth_bits": 8
+          },
+          "ordering_table_slot": 12
+        }
+      ],
+      "map_palette_512_bytes_sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014"
+    },
+    "run05": {
+      "sha256": "1a6c5545b11f2871de7f29e0c5e283117094db8577468a6c2614ac2dcd8335fe",
+      "map_flags": "0x81f",
+      "enabled_screen_slots": [],
+      "screens_0_1": [
+        {
+          "slot": 0,
+          "enable_address": "0x80157b23",
+          "enabled": 0,
+          "geometry": [
+            0,
+            -8,
+            256,
+            240
+          ],
+          "texture_page": {
+            "handle": "0x85",
+            "x_words": 320,
+            "y": 0,
+            "depth_bits": 8
+          },
+          "ordering_table_slot": 255
+        },
+        {
+          "slot": 1,
+          "enable_address": "0x80157c4f",
+          "enabled": 0,
+          "geometry": [
+            256,
+            -8,
+            64,
+            240
+          ],
+          "texture_page": {
+            "handle": "0x9b",
+            "x_words": 704,
+            "y": 256,
+            "depth_bits": 8
+          },
+          "ordering_table_slot": 255
+        }
+      ],
+      "map_palette_512_bytes_sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014"
+    }
+  },
+  "background": {
+    "call_pc": "0x80010c77",
+    "consumer": "0x800a578c",
+    "archive_file_id": 17,
+    "archive_name": "EFFECT.BIN",
+    "archive_index": 151,
+    "upload_loader": "0x80076ccc",
+    "move_image_call_pc": "0x800a5804",
+    "move_rectangle_words": [
+      448,
+      0,
+      64,
+      256
+    ],
+    "move_destination": [
+      704,
+      256
+    ],
+    "screen_enable_consumer": "0x80075088",
+    "candidate_scope": "Skip this three-byte call only; no game bytes are emitted"
+  },
+  "title_glyphs": {
+    "resource_group": 2,
+    "definition_count": 65,
+    "definition_bytes_sha256": "d48fb4696c0a059b56f80f6e36061b3dabd1b4a287336deae4f23bae24a4285d",
+    "texture_pages": [
+      {
+        "handle": "0x8",
+        "x_words": 512,
+        "y": 0,
+        "depth_bits": 4
+      },
+      {
+        "handle": "0x9",
+        "x_words": 576,
+        "y": 0,
+        "depth_bits": 4
+      },
+      {
+        "handle": "0xa",
+        "x_words": 640,
+        "y": 0,
+        "depth_bits": 4
+      },
+      {
+        "handle": "0xb",
+        "x_words": 704,
+        "y": 0,
+        "depth_bits": 4
+      }
+    ],
+    "resource_palette_indices": [
+      0,
+      1,
+      2
+    ],
+    "object_palette_bases": [
+      256,
+      263
+    ],
+    "clut_y": 496,
+    "possible_clut_x_words": [
+      0,
+      16,
+      32,
+      112,
+      128,
+      144
+    ],
+    "active_glyph_objects": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18
+    ],
+    "primitive": "POLY_FT4, GP0 base code 0x2c",
+    "primitive_setup": "0x80109850",
+    "position_fractional_bits": 3,
+    "identity_scale": 256,
+    "scale_or_font_changes_required": false,
+    "palette_interpolation_calls": [
+      {
+        "script_pc": "0x801c1ae0",
+        "destination_index": 4096,
+        "color_count": 16,
+        "ram_begin": "0x8019e000"
+      },
+      {
+        "script_pc": "0x801c1aea",
+        "destination_index": 4112,
+        "color_count": 16,
+        "ram_begin": "0x8019e020"
+      },
+      {
+        "script_pc": "0x801c1af4",
+        "destination_index": 4128,
+        "color_count": 16,
+        "ram_begin": "0x8019e040"
+      },
+      {
+        "script_pc": "0x801c1b8d",
+        "destination_index": 4096,
+        "color_count": 16,
+        "ram_begin": "0x8019e000"
+      },
+      {
+        "script_pc": "0x801c1b9c",
+        "destination_index": 4096,
+        "color_count": 16,
+        "ram_begin": "0x8019e000"
+      }
+    ],
+    "additional_palette_copy_pc": "0x801c1bbc",
+    "bounded_palette_ram_span": [
+      "0x8019e000",
+      "0x8019e060"
+    ]
+  },
+  "map": {
+    "actual_texture_page_fields": [
+      "0x801504bc",
+      "0x801504be"
+    ],
+    "texture_pages": [
+      {
+        "handle": "0x1d",
+        "x_words": 832,
+        "y": 256,
+        "depth_bits": 4
+      },
+      {
+        "handle": "0x1c",
+        "x_words": 768,
+        "y": 256,
+        "depth_bits": 4
+      }
+    ],
+    "clut_y": 480,
+    "palette_ram_span": [
+      "0x8019c000",
+      "0x8019c200"
+    ],
+    "palette_and_glyph_texture_regions_disjoint": true
+  },
+  "consumer_gate_addresses": [
+    "0x80122934",
+    "0x800a57d8",
+    "0x800a5804",
+    "0x800a5868",
+    "0x800a5870",
+    "0x80075088",
+    "0x80075090",
+    "0x8011d330",
+    "0x8011d3a8",
+    "0x80061d60",
+    "0x8005f99c",
+    "0x8005f9a0",
+    "0x8005f9e4",
+    "0x8005ce9c",
+    "0x80109858",
+    "0x8005ccdc",
+    "0x8005d880",
+    "0x8005d884",
+    "0x8005c820",
+    "0x8005cd4c",
+    "0x80075a14",
+    "0x80075a50",
+    "0x80086dfc"
+  ],
+  "limits": [
+    "No modified execution or dynamic GPU-write trace in this inspection",
+    "Opaque background is an independent enabled overlay; map-bit-only visual layering was not tested",
+    "Global 70/46 and 70/47 fades use separate whole-palette processing and must retain their protocol",
+    "Candidate must fail closed if screen slots 0/1 are enabled before the skipped call",
+    "Candidate runtime must verify map pixels/palette, absent background, title completion and return"
+  ]
+}

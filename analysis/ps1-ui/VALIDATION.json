@@ -276,6 +276,8 @@
     "battle-skip/initial-review/publication_manifest.json": "5a9b59704e081e771990337c42d404bb5cebdd06e055c548e22f7ee15d4daabc",
     "episode-title/f-reference/publication_manifest.json": "7f9fc877d33d92a397281e4c73e08d99bfd1888201d3e5dfb45cf8806a63e6a9",
     "episode-title/f-review/publication_manifest.json": "db64b95fdb513fc02ae1979fadba89aaec021253ade509cb0f125179ad3b7d49",
+    "episode-title/overlay-boundary/publication_manifest.json": "59bf504ae0f94a7d929a40a3e9557190814ff9f78a8f06399a5d54516b17aa63",
+    "episode-title/render-assets/publication_manifest.json": "c86246b179ea6d35ba6d3e90005f2383a56dc397713ff40fa686ac8fe36b21fa",
     "frames/asset-capacity/publication_manifest.json": "5635a534df613a9aea1558e7e71164037c87afaf50232ba4f0c3623fcb7fad16",
     "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
     "frames/lifetime-check/publication_manifest.json": "49e06d130d040d5ec3880a6d4007a812f4d3ba6d4fb2ea44261adaf4b037b22b",
@@ -925,5 +927,95 @@
       "sfc": 501,
       "ps1": 973
     }
+  },
+  "first_episode_map_title_ram_trial": {
+    "status": "PASS_BOUNDED_RAM_PROTOTYPE",
+    "control": "episode-title/overlay-boundary/REPORT_ja.md",
+    "render_and_F_hold": "episode-title/render-assets/REPORT_ja.md",
+    "producer": "episode-title/map-overlay-prototype/REPORT_ja.md",
+    "independent_review": "episode-title/map-overlay-review/REPORT_ja.md",
+    "emulator_runs": 2,
+    "candidate_variants": 1,
+    "new_native_boots": 0,
+    "snapshot_restore": true,
+    "candidate_ram_bytes": 8,
+    "pc_gpr_writes": 0,
+    "protected_inputs_unchanged": true,
+    "generated_placements": 16,
+    "existing_placements": 9,
+    "placement_commits_both_verified": 25,
+    "other_sound_commands_equal": 14,
+    "title_voice_commands_baseline_candidate": [
+      1,
+      0
+    ],
+    "unique_title_job_nodes_equal": 95,
+    "named_gameplay_region_equal_bytes": 44004,
+    "semantic_boundaries_compared": [
+      "event-call",
+      "event-return",
+      "loop-setup",
+      "final"
+    ],
+    "final_full_ram_different_bytes": 13705,
+    "entire_ram_equality_claimed": false,
+    "map_palette_equal_bytes": 512,
+    "full_title_clean_samples_relative_frames": [
+      240,
+      270
+    ],
+    "sample_interval_frames": 30,
+    "signal14_to_cleanup_frames_baseline_candidate": [
+      84,
+      2
+    ],
+    "signal_interval_is_not_full_readable_duration": true,
+    "normal_optimized_revalidation_byte_equal": [
+      "control",
+      "render_assets",
+      "f_hold",
+      "native_delay",
+      "runtime_pair",
+      "independent_audit"
+    ],
+    "tests_per_mode": {
+      "control_synthetic": 9,
+      "producer_pure": 5,
+      "producer_private_recorded": 11,
+      "review_private_recorded": 27
+    },
+    "malformed_snapshot_controls": 6,
+    "next_native_candidate": {
+      "status": "planned_not_executed_in_this_unit",
+      "F_root_delay_updates": 180,
+      "third_original_delay_updates": 102,
+      "logical_bytes_with_hold_change": 9,
+      "raw_MAP_EFF_bytes_matched_saved_RAM": 53889,
+      "original_MAP_EFF_sha256": "cdd3edd8bf77dcc9f434c1ed4063081bfdf0a5b6ca928b1b4c288f1ff3fbd538",
+      "delay_file_offset": 6853,
+      "whole_F_readability_equivalence_claimed": false
+    },
+    "limits": [
+      "one episode and one controller policy",
+      "no native integration in this unit",
+      "84/00 is setup, not a unique input-enable flag",
+      "command-path checks, not acoustic waveform comparison",
+      "no all-scene/cancel/save/load/hardware compatibility"
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
+  },
+  "visual_review_delivery": {
+    "date": "2026-10-12",
+    "frame_comparison_pngs": 2,
+    "source": "existing original and integrated native captures",
+    "new_emulator_runs": 0,
+    "full_file_readback_verified": true,
+    "owner_private_access_verified": true,
+    "user_accepted_presented_dialogue_frame_appearance": true,
+    "all_screen_compatibility_claimed": false,
+    "future_delivery_policy": "Use images for appearance and short video for motion; image packaging only for interactive checks or integration milestones"
   }
 }

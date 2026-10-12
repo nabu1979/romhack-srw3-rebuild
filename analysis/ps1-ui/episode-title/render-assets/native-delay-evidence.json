@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "scope": "One native delay input field; read only",
+  "file": "THIRD/MAP_EFF.BIN",
+  "file_id": 22,
+  "iso_lba": 232428,
+  "file_bytes": 53889,
+  "file_sha256": "cdd3edd8bf77dcc9f434c1ed4063081bfdf0a5b6ca928b1b4c288f1ff3fbd538",
+  "original_snapshot_sha256": "cdbd88321e89468fc80eb8a7a16b487a1bb750e725840cc0ab3b9e8ac040db17",
+  "ram_file_begin": "0x801c0000",
+  "ram_file_end_exclusive": "0x801cd281",
+  "whole_file_equals_existing_title_ram": true,
+  "differing_bytes": 0,
+  "codec": "none for this file-to-RAM mapping; native file bytes equal RAM bytes",
+  "record": "whole file, not an archive record",
+  "field": {
+    "ram_address": "0x801c1ac5",
+    "file_offset": "0x1ac5",
+    "original_delay_updates": 102,
+    "candidate_delay_updates": 180,
+    "native_same_length_change_bytes": 1,
+    "lba": 232431,
+    "user_payload_offset": 709,
+    "raw_disc_byte_offset": "0x2095a6ad",
+    "original_sector_sha256": "a5e4532e62cfdefda2d3f5e64045cf3b5b4bc6ed7b8f6e4ee37351fc6b9d97c6"
+  },
+  "loader": {
+    "consumer": "0x800a59e0",
+    "load_subcommand": 2,
+    "read_queue_call": "0x800a5a6c",
+    "destination": "0x801c0000",
+    "cache_restore_subcommand": 0,
+    "cache_store_image_call": "0x800a5a1c",
+    "cache_rectangle_words": [
+      918,
+      0,
+      106,
+      256
+    ]
+  },
+  "consumer_gate_addresses": [
+    "0x800a5a1c",
+    "0x800a5a30",
+    "0x800a5a34",
+    "0x800a5a54",
+    "0x800a5a58",
+    "0x800a5a6c",
+    "0x800a5a70"
+  ],
+  "limits": [
+    "No candidate image written or booted by this inspector",
+    "Raw-sector EDC/ECC must be regenerated after a payload edit",
+    "Whole-disc/file hash and unchanged ISO extent must be verified by the native builder/auditor"
+  ]
+}

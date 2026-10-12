@@ -2,6 +2,8 @@
 
 ## 結論
 
+タイトルの後続は[第1話8byte RAM試作](episode-title/map-overlay-prototype/REPORT_ja.md)と[独立監査](episode-title/map-overlay-review/REPORT_ja.md)。マップ上の全文・専用voice除外・25配置・開始event接続を限定確認した。Fの180更新待ちとnative化は次段階で、配布済み統合媒体への組込みはまだ行っていない。枠の比較画像は本人が見た目を採用した。以下の「最新」「未実装」は各先行段階の履歴として読む。
+
 最新は[導入テロップ＋F風枠の統合試遊候補](integrated/opening-frames/REPORT_ja.md)。変更媒体の1起動と[独立監査](integrated/opening-frames-review/REPORT_ja.md)で代表会話まで限定確認した。以前の未統合表現は各単体試作時点を示す。タイトル・戦闘アニメ省略・戦闘移植の組込みは未完了。
 
 会話枠の後続: [native限定候補](frames/native-prototype/REPORT_ja.md)は変更媒体からの自然起動1回を[独立監査](frames/native-review/REPORT_ja.md)で確認。先行RAM/容量段階の未native表現を更新する根拠で、全画面や導入テロップとの統合成功ではない。

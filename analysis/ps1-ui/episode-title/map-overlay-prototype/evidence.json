@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "scope": "First episode only; one paired isolated RAM candidate",
+  "result": "PASS for title-over-map boundary, targeted voice enqueue removal, and selected gameplay-state preservation",
+  "candidate": {
+    "write_bytes": 8,
+    "sites": [
+      {
+        "address": "0x80010c77",
+        "length": 3,
+        "purpose": "Same-length local branch over standalone background call"
+      },
+      {
+        "address": "0x80010c7c",
+        "length": 1,
+        "purpose": "Keep map renderer bit0 enabled"
+      },
+      {
+        "address": "0x800a5c08",
+        "length": 4,
+        "purpose": "NOP only dedicated title handler shared-enqueue JAL; retain delay/return"
+      }
+    ]
+  },
+  "source_sha256": {
+    "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "snapshot": "05e307abc3f75be17e2278b9c9c7280aaf2365f458ad91eaf782e50ad165dc22",
+    "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "observer": "cfeb39a8738122762d73496c82dd32c8ea118b23c8c4d9df0620795b5cac9e70",
+    "runner": "f98d5167ff545437e8db1c5e00bf268b23926fb0bd86509844950f45119fe6e6"
+  },
+  "runtime": {
+    "baseline": {
+      "title_entry_frame": 1076,
+      "title_return_frame": 1501,
+      "title_vm_milestones": [
+        {
+          "pc": "0x801c1818",
+          "frame": 1143
+        },
+        {
+          "pc": "0x801c1824",
+          "frame": 1143
+        },
+        {
+          "pc": "0x801c1826",
+          "frame": 1340
+        },
+        {
+          "pc": "0x801c1828",
+          "frame": 1340
+        },
+        {
+          "pc": "0x801c182a",
+          "frame": 1423
+        },
+        {
+          "pc": "0x801c182c",
+          "frame": 1423
+        },
+        {
+          "pc": "0x801c182e",
+          "frame": 1474
+        },
+        {
+          "pc": "0x801c1831",
+          "frame": 1490
+        },
+        {
+          "pc": "0x80010c8c",
+          "frame": 1501
+        }
+      ],
+      "job_endpoints": [
+        {
+          "pc": "0x801c1ac6",
+          "frame": 1339
+        },
+        {
+          "pc": "0x801c1ac8",
+          "frame": 1339
+        },
+        {
+          "pc": "0x801c1ad8",
+          "frame": 1423
+        },
+        {
+          "pc": "0x801c1b07",
+          "frame": 1472
+        },
+        {
+          "pc": "0x801c1b09",
+          "frame": 1472
+        },
+        {
+          "pc": "0x801c1ada",
+          "frame": 1473
+        },
+        {
+          "pc": "0x801c1adc",
+          "frame": 1473
+        }
+      ],
+      "signal14_frame": 1339,
+      "signal15_frame": 1423,
+      "cleanup_start_frame": 1423,
+      "event_call_frame": 1805,
+      "event_return_frame": 3232,
+      "map_loop_setup_frame": 3243,
+      "end_frame": 3244,
+      "counts": {
+        "bgm_sequence_play": 2,
+        "bgm_sequence_volume": 2,
+        "existing_placement": 9,
+        "first_map_loop_setup": 1,
+        "fullscreen_background_loader": 1,
+        "generated_placement": 16,
+        "job_enqueue": 36,
+        "map_loader": 1,
+        "map_visibility_handler": 3,
+        "selected_vm_fetch": 16,
+        "signal_clear": 26,
+        "signal_set": 38,
+        "sound_enqueue": 15,
+        "title_audio_wait_pass": 1,
+        "title_job_handler": 1,
+        "title_job_node": 95,
+        "title_voice_handler": 1,
+        "title_voice_return": 1
+      }
+    },
+    "candidate": {
+      "title_entry_frame": 1019,
+      "title_return_frame": 1364,
+      "title_vm_milestones": [
+        {
+          "pc": "0x801c1818",
+          "frame": 1088
+        },
+        {
+          "pc": "0x801c1824",
+          "frame": 1088
+        },
+        {
+          "pc": "0x801c1826",
+          "frame": 1285
+        },
+        {
+          "pc": "0x801c1828",
+          "frame": 1285
+        },
+        {
+          "pc": "0x801c182a",
+          "frame": 1285
+        },
+        {
+          "pc": "0x801c182c",
+          "frame": 1285
+        },
+        {
+          "pc": "0x801c182e",
+          "frame": 1337
+        },
+        {
+          "pc": "0x801c1831",
+          "frame": 1353
+        },
+        {
+          "pc": "0x80010c8c",
+          "frame": 1364
+        }
+      ],
+      "job_endpoints": [
+        {
+          "pc": "0x801c1ac6",
+          "frame": 1284
+        },
+        {
+          "pc": "0x801c1ac8",
+          "frame": 1284
+        },
+        {
+          "pc": "0x801c1ad8",
+          "frame": 1286
+        },
+        {
+          "pc": "0x801c1b07",
+          "frame": 1335
+        },
+        {
+          "pc": "0x801c1b09",
+          "frame": 1335
+        },
+        {
+          "pc": "0x801c1ada",
+          "frame": 1336
+        },
+        {
+          "pc": "0x801c1adc",
+          "frame": 1336
+        }
+      ],
+      "signal14_frame": 1284,
+      "signal15_frame": 1285,
+      "cleanup_start_frame": 1286,
+      "event_call_frame": 1654,
+      "event_return_frame": 3072,
+      "map_loop_setup_frame": 3083,
+      "end_frame": 3084,
+      "counts": {
+        "bgm_sequence_play": 2,
+        "bgm_sequence_volume": 2,
+        "existing_placement": 9,
+        "first_map_loop_setup": 1,
+        "generated_placement": 16,
+        "job_enqueue": 36,
+        "map_loader": 1,
+        "map_visibility_handler": 3,
+        "selected_vm_fetch": 16,
+        "signal_clear": 26,
+        "signal_set": 38,
+        "sound_enqueue": 14,
+        "title_audio_wait_pass": 1,
+        "title_job_handler": 1,
+        "title_job_node": 95,
+        "title_voice_handler": 1,
+        "title_voice_return": 1
+      }
+    }
+  },
+  "event_sha256": {
+    "baseline": "da17d086a22e7f7ea83fb9c8f8c8df3e09778b091fae4efb4228f3c5f220cd7d",
+    "candidate": "f904bf1e114f26ad2757acfeb486bfe0284a5bded410f788f6a94c26ff3ffeb2"
+  },
+  "checks": {
+    "protected_inputs_unchanged": true,
+    "same_original_snapshot": true,
+    "no_pc_gpr_edits": true,
+    "same_non_title_sound_commands": true,
+    "same_unique_title_job_nodes": true,
+    "same_main_vm_node_order": true,
+    "same_25_placement_identities_and_committed_state": true,
+    "original_title_vm_return_once": true,
+    "same_opening_event_entry_exit": true,
+    "matched_controller_prefix": true,
+    "map_palette_unchanged": true,
+    "same_event_return_pixels": true
+  },
+  "gameplay_range_comparisons": [
+    {
+      "boundary": "event-call",
+      "start": "0x8019141c",
+      "end_exclusive": "0x8019c000",
+      "bytes": 44004,
+      "sha256": "f79c07295d505e670eb46afc545ffec4acc853ac6fa0bc0336ec5b1712beacf6",
+      "equal": true
+    },
+    {
+      "boundary": "event-return",
+      "start": "0x8019141c",
+      "end_exclusive": "0x8019c000",
+      "bytes": 44004,
+      "sha256": "d5689cafbe095ef5f2bab7f69350ae74a192fddb6ef5e5e8118e5a00feb8f244",
+      "equal": true
+    },
+    {
+      "boundary": "loop-setup",
+      "start": "0x8019141c",
+      "end_exclusive": "0x8019c000",
+      "bytes": 44004,
+      "sha256": "acb45fe0b2cd7b36598fadcd22df67d63821bd4ca929fbec2d961ef3ad638d29",
+      "equal": true
+    },
+    {
+      "boundary": "final",
+      "start": "0x8019141c",
+      "end_exclusive": "0x8019c000",
+      "bytes": 44004,
+      "sha256": "acb45fe0b2cd7b36598fadcd22df67d63821bd4ca929fbec2d961ef3ad638d29",
+      "equal": true
+    }
+  ],
+  "map_palette_sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014",
+  "visuals": [
+    {
+      "arm": "baseline",
+      "capture": "title-0270",
+      "frame": 1346,
+      "pixels_sha256": "0cbd0d387c5b9b3574e16ac211ce984b77773e8b46d9ee1569e19f9ed84b5efc",
+      "manual_observation": "Standalone background, full title"
+    },
+    {
+      "arm": "candidate",
+      "capture": "title-0240",
+      "frame": 1259,
+      "pixels_sha256": "7114b9b7eae3fd9d5d978e855fa7daf9c6f4f8e0bd083e6e3a76f342941c2f48",
+      "manual_observation": "Full title over map, no visible moving surplus glyphs"
+    },
+    {
+      "arm": "candidate",
+      "capture": "title-0270",
+      "frame": 1289,
+      "pixels_sha256": "12cb292e746127848dde68065b176478c61f03317edfbf0730907e5b7e8b2b2d",
+      "manual_observation": "Full title over map, no visible moving surplus glyphs"
+    },
+    {
+      "arm": "candidate",
+      "capture": "title-0300",
+      "frame": 1319,
+      "pixels_sha256": "1f1d2e526e266b6798dec2e467f7dc83741df2e1ed1efeb9c129da329fd978b4",
+      "manual_observation": "Title fading; text visibly darker"
+    }
+  ],
+  "visible_title_sample_window": {
+    "first_clean_sample_offset_frames": 240,
+    "last_clean_sample_offset_frames": 270,
+    "sample_separation_frames": 30,
+    "interpretation": "Two clean full-title samples 30 frames apart; not exact appearance/vanish times or a readability approval. Signal14 is later than the first clean sample."
+  },
+  "limits": [
+    "RAM-injected snapshot boundary proof, not native-disc cold-boot integration",
+    "One episode and one controller policy; no all-stage, cancellation, save/load, or hardware proof",
+    "84/00 sets cursor/scroll state; no exact input-enable flag or post-boundary gameplay claim",
+    "Sound command-path and BGM routine checks only; no waveform/audibility proof",
+    "Entire 2 MiB RAM and broad main pool are not identical; palette/scratch/render state and timing differ",
+    "Unique job-node trace de-duplicates repeated waits; signal sets and main-VM return have independent counts",
+    "Placement post-store records reuse pre-store kind labels because payload kind overrides emitter label; actual versus gpr fields distinguish them",
+    "Opening-event major boundaries and placements are compared, not every interior VM opcode",
+    "Observed title animation/readability still needs user review; no added title hold was tested"
+  ]
+}

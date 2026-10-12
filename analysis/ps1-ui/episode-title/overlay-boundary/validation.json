@@ -1,0 +1,11 @@
+{
+  "status": "PASS_READ_ONLY_CONTROL",
+  "game_runs": 0,
+  "synthetic_tests_normal": 9,
+  "synthetic_tests_optimized": 9,
+  "real_input_reports_byte_identical": true,
+  "static_instruction_table_gates": 77,
+  "scope": "Current original EXE and saved first-episode evidence; not a modified-runtime result",
+  "negative_tests": "Missing/duplicate/corrupt/reordered trace milestones; altered placement count; truncated/duplicate protobuf memory; relative bounds; selected control argument corruption",
+  "live_job_suffix_instructions": 36
+}

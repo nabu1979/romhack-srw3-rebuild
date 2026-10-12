@@ -7,7 +7,7 @@
 ## 現在の入口
 
 - 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
-- 各話タイトル: 第3次第1話のmap背景→独立title→音声要求/共用idle待ち→map復帰→配置を900frame自然再開で観測。F第1話も自然観測し、配置済みmap上のtitleから開始会話・操作loopへ進む順を確認した。
+- 各話タイトル: [8byteの第1話RAM試作](episode-title/map-overlay-prototype/REPORT_ja.md)と[独立監査](episode-title/map-overlay-review/REPORT_ja.md)で、map上全文表示・title専用voice除外・配置/開始event接続を確認。native化とFの180更新待ちへの対応は後続検証。
 - 顔/会話フレーム: 元UI pool内の再配置でF風の上下枠をnative化し、代表1場面を導入テロップ版と統合した。[独立監査](integrated/opening-frames-review/REPORT_ja.md)で顔/文字/全対象外周を照合。全画面と未知consumerの所有は未証明。
 - 戦闘アニメ省略: 代表反撃開始行の□単押しを無入力と各120frame比較。ここでは既存機能競合を観測しなかった。演出省略本体と特殊境界は未実装。
 
@@ -109,3 +109,13 @@ RAM試作のmap dispatchはtemplate4/5限定だが、pool案は共通resource0�
 cleanup8495→次VM8496を実測し、同じ絶対frame以降111標本全画素、34,380primitive、182枠のF外周1,070,524画素、顔291,200画素、文字色182,005画素を照合。導入中8標本は時間変化の対象として別扱い。非activeのf8535 raster8156B差、前半CLUT転送−28、後半非同期PC645差を開示し、全state同一とはしない。15testsはprivate入力依存で、公開only synthetic15という集計にはしない。
 
 別名のprivate試遊包装はCHD verify・全BIN roundtrip・track/index・ZIP CRC/分割再結合・原本からの差分再生を確認。CHD自体の直接起動、全話/全画面/実機は未確認。先行の「導入との統合未確認」は各単体段階の履歴であり、この1起動が限定的な後続根拠となる。4要件すべての完成や戦闘移植の組込みを意味しない。
+
+## 第1話タイトルをマップ上へ接続する限定試作
+
+[制御](episode-title/overlay-boundary/REPORT_ja.md) / [resource・VRAM・F待ち値](episode-title/render-assets/REPORT_ja.md) / [8byte RAM pair](episode-title/map-overlay-prototype/REPORT_ja.md) / [独立監査](episode-title/map-overlay-review/REPORT_ja.md)。元title jobと双方向signalを保ち、背景呼出しだけを同長branchで飛ばし、mapbitを維持し、専用voice enqueueだけをNOPにした。原版/候補の各1 runで配置16＋9・開始event・最初のmap setupまで進み、44,004bytesの対象ゲーム領域・14他sound要求の列が一致した。全RAMには13,705bytesの差が残るため全state同一とはしない。
+
+全文が明瞭な既存標本はtitle入口から+240/+270frames。signal14→cleanup2framesは全文可視時間ではなく内部同期区間。Fはroot delay180、第3次は102であり、後続native案は同じ既存待ちを180へ寄せる。MAP_EFF.BINのraw全fileと保存RAMの一致から同長1byte変更の保存先を接続済みだが、このpairでは未変更。配布済み媒体の変更や全話合格とは区別する。
+
+枠比較画像2枚は非公開Driveへ保存・全内容readbackを確認し、本人が提示枠の見た目を採用した。今後も見た目は画像、動きは短動画を優先し、毎回のゲームイメージ再包装は行わない。
+
+今回sourceの再現配置は、保存`episode-title/overlay-boundary`・`map-overlay-prototype`・`map-overlay-review`を各同名workbench directoryの`public/`へ戻す。`render-assets`はworkbenchの同名directoryへ置く。private入力/captureは各CLIとhashの契約どおり別途配置する。control9 testsはsynthetic、RAM producer16 testsはpure5＋private recorded11、独立audit27 testsはすべてprivate入力依存。privateなしで16/27全試験を実行できるとの主張ではない。

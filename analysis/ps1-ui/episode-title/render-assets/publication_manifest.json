@@ -1,0 +1,15 @@
+{
+  "allowlist": [
+    "REPORT_ja.md",
+    "inspect_render_assets.py",
+    "inspect_f_hold.py",
+    "inspect_native_delay.py",
+    "evidence.json",
+    "f-hold-evidence.json",
+    "native-delay-evidence.json",
+    "validation.json",
+    "SHA256SUMS.json",
+    "publication_manifest.json"
+  ],
+  "excluded": "__pycache__, all private game files/RAM/screenshots, wide disassembly"
+}
