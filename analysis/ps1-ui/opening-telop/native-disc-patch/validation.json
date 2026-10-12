@@ -1,0 +1,29 @@
+{
+  "status": "private_disc_copy_generated_and_verified",
+  "unit_tests_normal": 20,
+  "unit_tests_optimized": 20,
+  "edc_p_q_corrupt_byte_cases": 280,
+  "sector_header_corrupt_byte_cases": 24,
+  "independent_reference": "GF polynomial long division / word-lane interleave, bitwise CRC",
+  "original_inspection_normal_optimized_equal": true,
+  "original_validated_sectors": 940,
+  "original_payloads_match_extracted": true,
+  "original_unchanged_after": true,
+  "game_executed": false,
+  "real_patched_bin_generated": true,
+  "candidate_copy_v1": "rejected; plan only",
+  "apply_gate_enabled": true,
+  "injected_patchmap_rejected": true,
+  "candidate_copy_v3": "accepted for private trial media only; byte-level verification passed",
+  "candidate_changed_lbas": [
+    230477,
+    230478,
+    232099
+  ],
+  "copy_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+  "all_sectors_compared": 246255,
+  "independent_original_and_modified_sector_edc_ecc_passed": true,
+  "independent_normal_optimized_equal": true,
+  "runtime_acceptance": "separate producer task; not claimed here",
+  "distribution_acceptance": false
+}

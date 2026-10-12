@@ -1,0 +1,53 @@
+{
+  "all_other_sector_bytes_identical": true,
+  "audio_and_pregap_bytes": 32104800,
+  "audio_and_pregap_sha256": "2fbf5a94ffc8b475741529c4a95d580c937ca37db31db227e0d6c7a917a1e95f",
+  "changed_payload_bytes": {
+    "SLPS_025.30": 323,
+    "THIRD/3_SCE.BIN": 6
+  },
+  "changed_sectors": [
+    {
+      "changed_bytes": {
+        "ecc_p": 116,
+        "ecc_q": 104,
+        "edc": 4,
+        "payload": 56
+      },
+      "lba": 230477,
+      "new_sha256": "7ba628af4d164e94b0b9ce3f72ddb404e63db84181b232f9c9a24a1762b8ff63",
+      "old_sha256": "307497aab0d7c4a6ae3c1a7d41fc666b4b2c18012fa84059d0ae6e7498d426b1"
+    },
+    {
+      "changed_bytes": {
+        "ecc_p": 172,
+        "ecc_q": 104,
+        "edc": 4,
+        "payload": 267
+      },
+      "lba": 230478,
+      "new_sha256": "228d049a606bc8bb9eb68b8fcdd4bd0728e2d9fbe9276b159e5ce43c45eb9cb0",
+      "old_sha256": "c3e277ca31a2b18393eaf7d95fd446e9635c97b5fb00d6ca902b907c2cbc73ef"
+    },
+    {
+      "changed_bytes": {
+        "ecc_p": 20,
+        "ecc_q": 36,
+        "edc": 4,
+        "payload": 6
+      },
+      "lba": 232099,
+      "new_sha256": "ae25c49fb22eebbf0e1539812748b3e9f8ee70673964dc7f0126d2a45335b454",
+      "old_sha256": "56d915e87f2167893df324b4bc653fb224b444b465676c5a6fd64105eaf120d7"
+    }
+  ],
+  "compared_bytes_per_image": 579191760,
+  "compared_sectors": 246255,
+  "complete": true,
+  "copy_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+  "cue_sha256": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+  "independent_edc_p_q_passed_original_and_output_changed_sectors": true,
+  "original_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+  "original_unchanged_during_check": true,
+  "scope": "private trial copy, not runtime/distribution acceptance"
+}

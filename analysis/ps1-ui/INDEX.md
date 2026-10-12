@@ -61,3 +61,13 @@
 今回のhost50 tests各mode、review host5 tests各mode、private rawへの独立16負対照各modeは別集計。公開allowlistだけで動くtests/保存検査と、私有trace付きの数値再計算を区別する。原SFC/PS1 CPU fixture数は変わらない。
 
 常設化にはMIPS hook、コード/状態の配置と容量、常設実行物による同じ受入れ・他場面への統合回帰が必要。BGM制御を保持するが音楽の実時間位置は早送り前と変わり、音響試聴は未実施。今回のゲーム実行は既定8runのみで、保存再検査のための追加実行はない。
+
+## 開始テロップnative実装と媒体copy
+
+[実装・5条件＋自然起動](opening-telop/native-fastforward/README.md)、[独立監査](opening-telop/native-fastforward-review/AUDIT.md)、[3sectorの媒体生成](opening-telop/native-disc-patch/README.md)、[差分再生](opening-telop/native-disc-patch/distribution-patch/README.md)。前節の常設化未完了はそのruntime段階の記録で、この更新が後続結果となる。
+
+元callbackの416 bytes内で実変更323 byte、ナレーションscriptは6 byteだけ。追加heap/static RAMなし。元の32-byte stack frame内の未使用slotへs2を保存復元する。stale threadの誤認を防ぎ、元の動的pointer/count再読込みを保持した。自然起動では外部EXE/snapshot/PC・RAM書込みなしで、discの全EXE payloadと対象scenario blockを自然ロードした。5,497更新の初期2件を区別し、残る5,495件のvisual/object/subVM列を既存baselineへ照合、第1話導入を600frame観測した。
+
+公開onlyのhost検査はproducer14、review14、media20、delta13件を通常/-Oで実行。reviewはtest_mips_modelとtest_publicを指定し、原命令を読む132合成比較はprivate入力付き別集計。保存rawからの再計算・12semantic負例も別であり、従来SFC501/PS1973 CPU fixturesに加算しない。新ゲームprocessは失敗2＋snapshot成功5＋自然起動成功1の計8。保存再検査に新ゲーム実行はない。
+
+開始テロップだけのnative試作で、他UI/戦闘変更は未組込。実機・他emulator・全話・音響試聴は未確認。repoには原本/変更image/新byte差分JSON/BIOS/save/raw traceを含めない。配布候補はprivate成果として別管理し、媒体・差分README内の未配布表現は各component凍結時点を示す。

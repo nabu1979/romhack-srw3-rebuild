@@ -1,0 +1,32 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "audit_source_sha256": "bad483addcf9ca9f280b7c5763d762741f432de4ab9f79f7b5e735631e1593d4",
+  "native_envelope_source_sha256": "277f04ffdc481f1176dcf07cb0b89f56aea0f358679ccbbe4492b9db6cc18d0e",
+  "new_game_runs_by_reviewer": 0,
+  "start_method": "natural_disc_boot",
+  "observer_pc_gpr_ram_writes": 0,
+  "snapshot_or_external_exe_loaded": false,
+  "loaded_entire_exe_payload_sha256": "deb1a1a4b5aae78c11615ab3139fbfba8892c721c836cf7c999490c4a95b64d6",
+  "loaded_entire_selector1_block_sha256": "2b816a321e8b20a5a2bd9d6a74d3c4b0ac62f6a140e4a42e6a65641c48d84ece",
+  "copied_disc_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+  "callbacks": 2764,
+  "logical_updates": 5497,
+  "startup_prefix_updates": 2,
+  "exact_visual_object_suffix_updates": 5495,
+  "exact_suffix_subvm_invocations": 135388,
+  "extra_updates": 2733,
+  "first_callback_vsync": 6077,
+  "cleanup_vsync": 8985,
+  "final_vsync": 9585,
+  "single_cleanup_chain": true,
+  "no_narration_enqueue": true,
+  "bgm_controls_preserved": true,
+  "source_sha256": {
+    "run_boot.py": "6a90ec9b7105b762438ec88a81cfdbe6feba60ad4abd036a600f3276ced4d1c6",
+    "observe_boot.lua": "4340ad742e16453f610a46f6add4f12895fe4692425c4074dd663f2acf46426a",
+    "build_hook.py": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+    "run_probe.py": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+    "contract.py": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+  },
+  "scope": "one fixed copied-disc natural boot; two startup updates are separate from the frozen 5495-update suffix; no all-input/all-scene/hardware or acoustic claim"
+}

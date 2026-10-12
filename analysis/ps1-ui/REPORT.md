@@ -2,6 +2,8 @@
 
 ## 結論
 
+最新: [開始テロップのnative実装](opening-telop/native-fastforward/README.md)と[独立監査](opening-telop/native-fastforward-review/AUDIT.md)で、5条件と変更discからの自然起動1本を限定確認した。以下は先行する4要件比較段階の記録で、未実装/未確認表現は当時の範囲を示す。開始テロップ以外の3要件は実装未完了。
+
 後続の[冒頭テロップ最小runtime試作](opening-telop/prototype-minimal/README.md)では対象音声除外と既存skipを5対で確認した。さらに[R1保持早送り](opening-telop/fastforward-prototype/README.md)を8run・5比較で限定確認した。この本文の観測数と未実装表現は比較段階の記録であり、最新の限定結果は各試作と独立監査を参照する。
 
 本人指定のUI要件について、原ゲームを変更せず代表場面と処理境界を確認した。F準拠の見せ方、既存skipの存在、枠素材の移植単位、□決定の局所的な競合確認まで進んだ。**4機能の実装完了ではない。** 原本・本人saveを保全し、Fも既設PCSX-Redux/OpenBIOSと専用の空cardで観測した。

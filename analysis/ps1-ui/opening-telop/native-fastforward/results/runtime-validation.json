@@ -1,0 +1,634 @@
+{
+  "schema": 1,
+  "status": "PASS WITH LIMITS",
+  "successful_snapshot_runs": 5,
+  "successful_cold_boot_runs": 1,
+  "failed_process_trials": 2,
+  "total_game_process_trials": 8,
+  "reused_frozen_baseline_runs": 3,
+  "new_baseline_game_runs": 0,
+  "native_bytes": 416,
+  "native_sha256": "87a2f2cb4ef4b4ca0f35ec818c6974024af337a03ad4188287e99f64197bf173",
+  "code_changed_bytes": 323,
+  "scenario_changed_bytes": 6,
+  "checks": {
+    "all_five_native_comparisons_pass": true,
+    "cold_boot_pass": true,
+    "all_new_success_and_failure_inputs_unchanged": true,
+    "native_no_debugger_cpu_or_speed_control": true,
+    "no_new_heap_or_persistent_state": true,
+    "normal_release_and_skip_priority_preserved": true,
+    "cold_prefix_and_saved_suffix_distinguished": true
+  },
+  "snapshot_runs": {
+    "natural": {
+      "label": "native-natural-v3",
+      "mode": "candidate",
+      "case": "natural",
+      "callbacks": 5495,
+      "logical_updates": 5495,
+      "cleanup_frame": 5495,
+      "final_frame": 6095,
+      "extra_updates": 0,
+      "signal_pairs": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_matches": [],
+      "input_consumers": {
+        "6:15:2080:pressed": 5495
+      },
+      "renderer_calls": 5495,
+      "native_register_sp_ra_and_bound_verified": true,
+      "single_cleanup_chain": true,
+      "inputs_unchanged": true,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "final_full_pixels_match_old": true,
+      "source_sha256": {
+        "observer": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "raw_sha256": {
+        "events.jsonl": "779cd37fb2db5c3aaf720e6024d39291987f86de1dbc4ca13f7278fec9d6c21d",
+        "logical.bin": "6c5de025cde281a4e561ef9668ecb49b345ee2b897528fcef481256b80dc9572",
+        "objects.bin": "12eb6cbeb52c309362ccec8a81320272054b0839c9c419bbd85aa2b4913c7f25",
+        "flow.bin": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+        "draws.bin": "6c8d6b44b3bdb7ea03508793c42ec18d53a5b128c3fdfad218405e86fee6b945"
+      },
+      "logical_state_sequence_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_state_sequence_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sequence_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "rendered_object_shape_changes_sha256": "ac461c4ecb3db63cdb60aa26184445fc0198918dab9fe838b52d06f9032b288a",
+      "bgm_api": [
+        {
+          "kind": "sequence_play",
+          "a0": 0,
+          "a1": 1,
+          "a2": 0
+        },
+        {
+          "kind": "sequence_volume",
+          "a0": 0,
+          "a1": 88,
+          "a2": 88,
+          "a3": 32
+        }
+      ],
+      "sound_commands": [
+        234881024,
+        83951743,
+        3473408,
+        16777216,
+        33554432,
+        50354264
+      ],
+      "final_bgm": {
+        "bank": 53,
+        "left": 88,
+        "right": 88,
+        "sequence": 0,
+        "soundbank": 1,
+        "state": 129
+      }
+    },
+    "held": {
+      "label": "native-held-v3",
+      "mode": "candidate",
+      "case": "r1-held",
+      "callbacks": 2763,
+      "logical_updates": 5495,
+      "cleanup_frame": 2905,
+      "final_frame": 5601,
+      "extra_updates": 2732,
+      "signal_pairs": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_matches": [],
+      "input_consumers": {
+        "6:15:2080:pressed": 5495
+      },
+      "renderer_calls": 2763,
+      "native_register_sp_ra_and_bound_verified": true,
+      "single_cleanup_chain": true,
+      "inputs_unchanged": true,
+      "final_pixel_sha256": "37b019ba77e451b3bbf0debeeaa61105d9f933004a329db2861106399558a7c8",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "final_full_pixels_match_old": false,
+      "source_sha256": {
+        "observer": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "raw_sha256": {
+        "events.jsonl": "41a044b4d1544d011367d1efc92f4a4d32b2693202d059122877cf1fff9d90e2",
+        "logical.bin": "edb5c256cb65477da601a4ae24468d636bb6abba7fb1ed91feff93fa12729a8e",
+        "objects.bin": "1b37224e772623aebddfd8ee00ec51bd57b0b4b2741c44adfe0be481ce602029",
+        "flow.bin": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+        "draws.bin": "64fce675343eb90c00ac0445219b0652b8e0f0a35d3b59b5e13cc28f1ab85b25"
+      },
+      "logical_state_sequence_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_state_sequence_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sequence_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "rendered_object_shape_changes_sha256": "ac461c4ecb3db63cdb60aa26184445fc0198918dab9fe838b52d06f9032b288a",
+      "bgm_api": [
+        {
+          "kind": "sequence_play",
+          "a0": 0,
+          "a1": 1,
+          "a2": 0
+        },
+        {
+          "kind": "sequence_volume",
+          "a0": 0,
+          "a1": 88,
+          "a2": 88,
+          "a3": 32
+        }
+      ],
+      "sound_commands": [
+        234881024,
+        83951743,
+        3473408,
+        16777216,
+        33554432,
+        50354264
+      ],
+      "final_bgm": {
+        "bank": 53,
+        "left": 88,
+        "right": 88,
+        "sequence": 0,
+        "soundbank": 1,
+        "state": 129
+      }
+    },
+    "toggle": {
+      "label": "native-toggle-v3",
+      "mode": "candidate",
+      "case": "r1-toggle",
+      "callbacks": 4896,
+      "logical_updates": 5495,
+      "cleanup_frame": 4896,
+      "final_frame": 5496,
+      "extra_updates": 599,
+      "signal_pairs": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_matches": [],
+      "input_consumers": {
+        "6:15:2080:pressed": 5495
+      },
+      "renderer_calls": 4896,
+      "native_register_sp_ra_and_bound_verified": true,
+      "single_cleanup_chain": true,
+      "inputs_unchanged": true,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "final_full_pixels_match_old": true,
+      "source_sha256": {
+        "observer": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "raw_sha256": {
+        "events.jsonl": "8b253f764668e7f4bd8b68bfea94e2d35594bf5ef45563ec7c3a8a2a20097fa9",
+        "logical.bin": "978e64e9502cdb7b2f361f55c44562975f8595e06198a4398bc0996707b60afd",
+        "objects.bin": "9a4e840599f089743dd91b1392ac8718728d8d564d98bb25792601272b80f134",
+        "flow.bin": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+        "draws.bin": "a4c3a77f0b36044ccac8f990e23b1063d4b43e66dfa4d3974e360c82dad49744"
+      },
+      "logical_state_sequence_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_state_sequence_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sequence_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "rendered_object_shape_changes_sha256": "ac461c4ecb3db63cdb60aa26184445fc0198918dab9fe838b52d06f9032b288a",
+      "bgm_api": [
+        {
+          "kind": "sequence_play",
+          "a0": 0,
+          "a1": 1,
+          "a2": 0
+        },
+        {
+          "kind": "sequence_volume",
+          "a0": 0,
+          "a1": 88,
+          "a2": 88,
+          "a3": 32
+        }
+      ],
+      "sound_commands": [
+        234881024,
+        83951743,
+        3473408,
+        16777216,
+        33554432,
+        50354264
+      ],
+      "final_bgm": {
+        "bank": 53,
+        "left": 88,
+        "right": 88,
+        "sequence": 0,
+        "soundbank": 1,
+        "state": 129
+      }
+    },
+    "start": {
+      "label": "native-start-v3",
+      "mode": "candidate",
+      "case": "start-conflict",
+      "callbacks": 754,
+      "logical_updates": 1412,
+      "cleanup_frame": 865,
+      "final_frame": 1465,
+      "extra_updates": 658,
+      "signal_pairs": [
+        [
+          119,
+          1
+        ],
+        [
+          1412,
+          7
+        ]
+      ],
+      "input_matches": [
+        {
+          "frame": 800,
+          "tick": 690,
+          "logical": 1347,
+          "mask": 2080,
+          "effective_input": 2048
+        }
+      ],
+      "input_consumers": {
+        "6:15:2080:pressed": 1348
+      },
+      "renderer_calls": 754,
+      "native_register_sp_ra_and_bound_verified": true,
+      "single_cleanup_chain": true,
+      "inputs_unchanged": true,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "final_full_pixels_match_old": true,
+      "source_sha256": {
+        "observer": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "raw_sha256": {
+        "events.jsonl": "f585f4c60105cfd0dac6e45f95e9fa85aeb6b25bbb1be38812a49304915c390a",
+        "logical.bin": "1c78559f24954bc68fee686415dda94a673da1c2e777ee8990d3310b1ef5503b",
+        "objects.bin": "aa5b83e9b273baf4684baf6165d081fe5ab245dfe14347e281fca172f806de8d",
+        "flow.bin": "f7199c3f4748d4a228d554b54285404a323c5ff491412e8a390b2b10256bce1d",
+        "draws.bin": "5c0a4d213ed1067012e12a7ed6dd35c468fd1856b08fd59b1e324d8644f1bec1"
+      },
+      "logical_state_sequence_sha256": "4ceb45b566d3f8a4531fd2518ed3c9d2e2e0e8c820d3d919e1e89ce5c1502fab",
+      "object_state_sequence_sha256": "c95e5bc153e4976ecc406dc962e2256b042b806c98f08e2ddc7c769d1716731c",
+      "flow_sequence_sha256": "f7199c3f4748d4a228d554b54285404a323c5ff491412e8a390b2b10256bce1d",
+      "rendered_object_shape_changes_sha256": "1334fd54a46c165abbb0d14fd1519c3465d329929087456e820a85c55c7db339",
+      "bgm_api": [
+        {
+          "kind": "sequence_play",
+          "a0": 0,
+          "a1": 1,
+          "a2": 0
+        },
+        {
+          "kind": "sequence_volume",
+          "a0": 0,
+          "a1": 88,
+          "a2": 88,
+          "a3": 32
+        }
+      ],
+      "sound_commands": [
+        234881024,
+        83951743,
+        3473408,
+        16777216,
+        33554432,
+        50354264
+      ],
+      "final_bgm": {
+        "bank": 53,
+        "left": 88,
+        "right": 88,
+        "sequence": 0,
+        "soundbank": 1,
+        "state": 129
+      }
+    },
+    "circle": {
+      "label": "native-circle-v3",
+      "mode": "candidate",
+      "case": "circle-conflict",
+      "callbacks": 1754,
+      "logical_updates": 3412,
+      "cleanup_frame": 1865,
+      "final_frame": 2465,
+      "extra_updates": 1658,
+      "signal_pairs": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          3412,
+          7
+        ]
+      ],
+      "input_matches": [
+        {
+          "frame": 1800,
+          "tick": 1690,
+          "logical": 3347,
+          "mask": 2080,
+          "effective_input": 32
+        }
+      ],
+      "input_consumers": {
+        "6:15:2080:pressed": 3348
+      },
+      "renderer_calls": 1754,
+      "native_register_sp_ra_and_bound_verified": true,
+      "single_cleanup_chain": true,
+      "inputs_unchanged": true,
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "final_full_pixels_match_old": true,
+      "source_sha256": {
+        "observer": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "raw_sha256": {
+        "events.jsonl": "a5d3535d032ef23935c727ca162eec92a20404f647f36df7ba9161f68fc480fc",
+        "logical.bin": "45d8d8fc239e2e4e489b8bebf3d27e58da616435f5b14b2d48afc72fd71a2e1e",
+        "objects.bin": "93d6eddd48812266ff77cf340d03e0428d6e61f58e98d0a89f5e4d0f6c51af69",
+        "flow.bin": "8c0e3a4810d11b6044e15fe706b596f770499b388563aa02b1d17bda88337288",
+        "draws.bin": "1bf0a972c059aa03b83672eece862d1bc9bd75973b6fd1c592d3259b79480dd1"
+      },
+      "logical_state_sequence_sha256": "561380cde98f452b3f07586293701638c4c55ebc41bcc4f6a54cd06f21801f93",
+      "object_state_sequence_sha256": "4572012f2f2da0aaee8e1db572c85144bc3f55ae9656cfe0fd7ecf38d7294777",
+      "flow_sequence_sha256": "8c0e3a4810d11b6044e15fe706b596f770499b388563aa02b1d17bda88337288",
+      "rendered_object_shape_changes_sha256": "a1cf52d162a99468f83c238cc37ad81f3dbba6d17fb381d0e54700adee810cca",
+      "bgm_api": [
+        {
+          "kind": "sequence_play",
+          "a0": 0,
+          "a1": 1,
+          "a2": 0
+        },
+        {
+          "kind": "sequence_volume",
+          "a0": 0,
+          "a1": 88,
+          "a2": 88,
+          "a3": 32
+        }
+      ],
+      "sound_commands": [
+        234881024,
+        83951743,
+        3473408,
+        16777216,
+        33554432,
+        50354264
+      ],
+      "final_bgm": {
+        "bank": 53,
+        "left": 88,
+        "right": 88,
+        "sequence": 0,
+        "soundbank": 1,
+        "state": 129
+      }
+    }
+  },
+  "cold_boot": {
+    "status": "PASS WITH LIMITS",
+    "checks": {
+      "natural_exe_payload_exact": true,
+      "natural_selector1_block_exact": true,
+      "no_snapshot_external_exe_cpu_ram_install": true,
+      "native_register_sp_ra_and_actual_bound": true,
+      "renderer_once_per_callback": true,
+      "narration_enqueue_zero": true,
+      "bgm_control_preserved": true,
+      "single_cleanup_chain": true,
+      "intro_dialogue_equal": true,
+      "original_and_copied_inputs_unchanged": true,
+      "suffix_visual_equal": true,
+      "suffix_objects_equal": true,
+      "suffix_subvm_invocations_equal": true,
+      "suffix_signal_positions_equal": true
+    },
+    "callbacks": 2764,
+    "logical_updates": 5497,
+    "extra_updates": 2733,
+    "startup_prefix_updates": 2,
+    "compared_resume_suffix_updates": 5495,
+    "opening_entry_vsync": 5670,
+    "first_callback_vsync": 6077,
+    "cleanup_vsync": 8985,
+    "final_vsync": 9585,
+    "signals": [
+      [
+        121,
+        1
+      ],
+      [
+        1561,
+        2
+      ],
+      [
+        2401,
+        3
+      ],
+      [
+        3061,
+        4
+      ],
+      [
+        4321,
+        5
+      ],
+      [
+        5497,
+        7
+      ]
+    ],
+    "native_sha256": "87a2f2cb4ef4b4ca0f35ec818c6974024af337a03ad4188287e99f64197bf173",
+    "copied_disc_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+    "loaded_exe_payload_sha256": "deb1a1a4b5aae78c11615ab3139fbfba8892c721c836cf7c999490c4a95b64d6",
+    "loaded_scene_block_sha256": "2b816a321e8b20a5a2bd9d6a74d3c4b0ac62f6a140e4a42e6a65641c48d84ece",
+    "raw_sha256": {
+      "events.jsonl": "e84322dc251b2f5b1d7b4f7fb2d301107203588f0d24917ba15c34be9758af02",
+      "logical.bin": "602fc5be7b2de3a7782b8de561c9917a6d49c2c2f661a634f727ef84171c852a",
+      "objects.bin": "46b2a0be6fee6123471e2869ea4c3e1e129e877b0bf6b178bd5a9e358f786179",
+      "flow.bin": "449ec5b95bc75916ccc0ace31309f19375298316471e66d066d2622cd993b7cb",
+      "draws.bin": "5ad9d99ef81c52499827945f128ab5bd0cc1f4d351cccfb5cc4173fbb1e88276",
+      "final.pixels": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf"
+    },
+    "source_sha256": {
+      "observer": "4340ad742e16453f610a46f6add4f12895fe4692425c4074dd663f2acf46426a",
+      "runner": "6a90ec9b7105b762438ec88a81cfdbe6feba60ad4abd036a600f3276ced4d1c6",
+      "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67",
+      "builder": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+      "runner_helpers": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891"
+    },
+    "initial_bgm_api": [
+      {
+        "kind": "sequence_play",
+        "a0": 0,
+        "a1": 1,
+        "a2": 0
+      },
+      {
+        "kind": "sequence_volume",
+        "a0": 0,
+        "a1": 88,
+        "a2": 88,
+        "a3": 32
+      },
+      {
+        "kind": "sequence_play",
+        "a0": 0,
+        "a1": 1,
+        "a2": 0
+      },
+      {
+        "kind": "sequence_volume",
+        "a0": 0,
+        "a1": 88,
+        "a2": 88,
+        "a3": 32
+      }
+    ],
+    "scope": "One natural copied-disc boot through opening and episode1 introduction. Two startup updates are identified separately; equivalence covers the established 5495-update common suffix. No acoustic/hardware/all-input/all-scene claim."
+  },
+  "failed_trials": [
+    {
+      "label": "native-natural-v1",
+      "returncode": 3,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "reason": "END symbol collision expanded expected scenario window",
+      "stage": "before RAM install",
+      "source_sha256": {
+        "runner": "4f6baa589d09c9d2807bf3ce1362cfac9764769f6f56470d265cc468ffa6ebdf",
+        "observer": "0c7ab6305264d0a5bef61ad899787e5c2117524a81f8bec9f9ed8a979cbda3cf",
+        "builder": "4a9c6bff72c009442b445038e1fd6d18c688312f89fa4c1c72e440ce89e3cb4a",
+        "loader": "075aae0db626a97a07aa18715102c23f37b395b5c1ca79347fca18e2f5320a8f",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "events_sha256": "dd0431270af57cee752ba477bdb3fe4793e7e6b77a8cfdfbc97308fb5e3c73d4"
+    },
+    {
+      "label": "native-natural-v2",
+      "returncode": 3,
+      "timed_out": false,
+      "inputs_unchanged": true,
+      "reason": "Redux GPR name fp unavailable; use s8",
+      "stage": "after RAM install, before native instruction execution",
+      "source_sha256": {
+        "runner": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+        "observer": "0c7ab6305264d0a5bef61ad899787e5c2117524a81f8bec9f9ed8a979cbda3cf",
+        "builder": "4a9c6bff72c009442b445038e1fd6d18c688312f89fa4c1c72e440ce89e3cb4a",
+        "loader": "075aae0db626a97a07aa18715102c23f37b395b5c1ca79347fca18e2f5320a8f",
+        "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+      },
+      "events_sha256": "1d80e17a10cc7fb3953e883f0dbe1042ddb2a74325135c0021033361f2a3d41d"
+    }
+  ],
+  "limits": [
+    "Fixed executable/scenario revision, opening controller and input schedules only",
+    "Existing Redux commit/OpenBIOS only; real hardware and other emulators untested",
+    "No audio audition/XA mixed-track assessment",
+    "No SFC battle, weapon-exclusion, other UI or integrated modification included",
+    "No public game raw, executable, BIOS, save, picture, text or audio"
+  ]
+}

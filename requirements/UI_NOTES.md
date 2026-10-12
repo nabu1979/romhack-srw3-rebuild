@@ -19,7 +19,7 @@ PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄
 
 要件は確定。[最小runtime試作](../analysis/ps1-ui/opening-telop/prototype-minimal/README.md)で6個の音声caseだけを既存待機へ戻す6byte候補を検証した。自然終端と4種の既存skip/保持、計5対で表示state・BGM制御・正常終了・最初の第1話導入会話への復帰が一致した。自然発火は音声1〜5で、6番は静的/host確認のみ。この段階では常設パッチと早送りは未実装だった。後続の早送り試作は次段落を参照。対象script、6音声呼出し、別BGM資源、終了signal→音声停止→表示task解除は同定済み。既存の入力mask 0x0820早期終了があるため、スキップをゼロから新設する前提は置かず、必要な入力・終了条件を確認して要件を満たす。音声stream内のBGM混在は未試聴で、sound処理全体を停止しない。保持mask 0x090Fには別の直接解除があり、全入力を同じcleanup経路とみなさない。
 
-全文skipは第3次の既存STARTまたは○の単独押下で成立することを実測した。この機能を再利用し重複実装しない。○保持も1条件だけ確認したが、全保持時間/全入力を保証しない。[早送りruntime試作](../analysis/ps1-ui/opening-telop/fastforward-prototype/README.md)ではR1保持を最小操作案として8run・5比較を限定確認した。保持中だけ専用表示の内部更新を最大2回にし、解除後は1回へ戻る。START/○と非zero signalを優先して追加更新を止める。R1は本場面の観測範囲で既存skipと競合しなかったが、全入力の未使用や本人が操作案を個別承認したとは扱わない。常設MIPS hook、配置/容量、常設後の統合回帰は残る。Fに同じ機能があると推測して採用しない。
+全文skipは第3次の既存STARTまたは○の単独押下で成立することを実測した。この機能を再利用し重複実装しない。○保持も1条件だけ確認したが、全保持時間/全入力を保証しない。[早送りruntime試作](../analysis/ps1-ui/opening-telop/fastforward-prototype/README.md)ではR1保持を最小操作案として8run・5比較を限定確認した。保持中だけ専用表示の内部更新を最大2回にし、解除後は1回へ戻る。START/○と非zero signalを優先して追加更新を止める。R1は本場面の観測範囲で既存skipと競合しなかった。後続の[native実装](../analysis/ps1-ui/opening-telop/native-fastforward/README.md)は元callback内416 bytes・追加RAMなしで5条件と自然disc起動1本を限定確認した。thread15のPC一致だけではinactive recordを誤認するため、実際に16threadを処理した同更新と既知wait PCの両条件へ限定し、元のthread数/表示pointer再読込みも保持した。最終signalとSTART/○を優先し、1callback最大2更新・描画1回・register/stack復元を実測。保持/解除/skipと第1話導入を確認したが、全入力/全話/他変更との統合回帰・実機・音響試聴は残る。Fに同じ機能があると推測して採用しない。
 
 ### 合否条件
 

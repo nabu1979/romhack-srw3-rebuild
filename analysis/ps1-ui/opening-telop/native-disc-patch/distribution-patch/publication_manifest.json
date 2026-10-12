@@ -1,0 +1,19 @@
+{
+  "allowlist": [
+    "apply_patch.py",
+    "make_patch.py",
+    "test_distribution_patch.py",
+    "README.md",
+    "validation.json",
+    "distribution-summary.json"
+  ],
+  "scope": "self-authored scripts/tests/docs and numeric hashes only; no publication performed",
+  "excluded": [
+    "private/",
+    "new-byte patch JSON",
+    "replayed BIN/CUE",
+    "distribution-candidate ZIP",
+    "original game bytes"
+  ],
+  "raw_patch_bytes_public": false
+}

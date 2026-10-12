@@ -1,0 +1,32 @@
+{
+  "cue_byte_identical": true,
+  "cue_sha256": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+  "exact_byte_comparison_with_accepted_v3": true,
+  "external_state_changed": false,
+  "final_applier_replay_byte_exact": true,
+  "final_delivered_applier_sha256": "97e26e43b2db94b2acf944ef1e62bc398ef01641012c40d3ade8339c86f44e1d",
+  "game_executed": false,
+  "new_byte_count": 893,
+  "original_media_package_frozen": true,
+  "patch_bytes": 9362,
+  "patch_sha256": "bd979ea9e23cedea336f8f33375afa7271ab5b5f141f418888068aedbc3ab699",
+  "real_patch_negative_cases_passed": [
+    "reverse",
+    "wrong-source-size",
+    "wrong-target-hash",
+    "unsorted",
+    "overlap",
+    "outside-scope",
+    "corrupt-new-byte",
+    "actual-already-patched-source"
+  ],
+  "source_sha256_before_and_after": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+  "source_size": 579191760,
+  "span_count": 117,
+  "status": "private_distribution_candidate_prepared_not_sent",
+  "target_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+  "target_size": 579191760,
+  "third_party_software_installed_or_executed": false,
+  "unit_tests_normal": 13,
+  "unit_tests_optimized": 13
+}

@@ -1,0 +1,24 @@
+{
+  "archive_crc_verified": true,
+  "full_image_or_bios_or_save_included": false,
+  "member_bytes_verified": true,
+  "not_uploaded": true,
+  "private_candidate_zip": {
+    "bytes": 8215,
+    "members": {
+      "README.md": {
+        "bytes": 3318,
+        "sha256": "565444e95d21e6b2c35983dda94b468c42c2e57173fd706d805ce63b4bed8523"
+      },
+      "apply_patch.py": {
+        "bytes": 9844,
+        "sha256": "97e26e43b2db94b2acf944ef1e62bc398ef01641012c40d3ade8339c86f44e1d"
+      },
+      "srw3-native-telop-v3.patch.json": {
+        "bytes": 9362,
+        "sha256": "bd979ea9e23cedea336f8f33375afa7271ab5b5f141f418888068aedbc3ab699"
+      }
+    },
+    "sha256": "fbb37732f43df6d871db48a50e980ae6a8d464b7b58a9981d223fe6e5bff8286"
+  }
+}

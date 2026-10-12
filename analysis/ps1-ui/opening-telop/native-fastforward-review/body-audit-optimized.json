@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "audit_source_sha256": "2410ae56603251ba266443bec1ef951a921f879be82d378f8355aee30c887efa",
+  "native_body_representatives": [
+    {
+      "shape": 53,
+      "capture_frame": 591,
+      "frame": 590,
+      "tick": 480,
+      "logical": 929,
+      "index": 16,
+      "rectangle": [
+        32,
+        64,
+        224,
+        63
+      ],
+      "pixels_sha256": "4a11018c87cde8063663a8d446c7c8f93d99ad157ad9606e71f891a812f68032",
+      "exact_equality_to_previously_viewed_pixels": true,
+      "body_draw_records": 798
+    },
+    {
+      "shape": 54,
+      "capture_frame": 1311,
+      "frame": 1310,
+      "tick": 1200,
+      "logical": 2369,
+      "index": 17,
+      "rectangle": [
+        32,
+        82,
+        192,
+        80
+      ],
+      "pixels_sha256": "bd02f0e23d5d77dec8ad12bdacb3d708df57e1120c6e5a0759610fc09f51022e",
+      "exact_equality_to_previously_viewed_pixels": true,
+      "body_draw_records": 1232
+    },
+    {
+      "shape": 55,
+      "capture_frame": 1791,
+      "frame": 1790,
+      "tick": 1680,
+      "logical": 3329,
+      "index": 18,
+      "rectangle": [
+        32,
+        57,
+        192,
+        64
+      ],
+      "pixels_sha256": "edaa868be35ee68703318902f9f8760ba717ca8fbc63de7f1b68edaa1112a4db",
+      "exact_equality_to_previously_viewed_pixels": true,
+      "body_draw_records": 1573
+    },
+    {
+      "shape": 56,
+      "capture_frame": 2031,
+      "frame": 2030,
+      "tick": 1920,
+      "logical": 3809,
+      "index": 16,
+      "rectangle": [
+        32,
+        84,
+        256,
+        112
+      ],
+      "pixels_sha256": "cce64da0e544968b3af32c39e59ebc710d958d54b98563a200eb231ccd376a40",
+      "exact_equality_to_previously_viewed_pixels": true,
+      "body_draw_records": 1237
+    },
+    {
+      "shape": 57,
+      "capture_frame": 2631,
+      "frame": 2630,
+      "tick": 2520,
+      "logical": 5009,
+      "index": 17,
+      "rectangle": [
+        32,
+        57,
+        208,
+        48
+      ],
+      "pixels_sha256": "5ed12d16ee279436f6ec8746951c5d2916f8968e25afdbe60d2490efd915d057",
+      "exact_equality_to_previously_viewed_pixels": true,
+      "body_draw_records": 733
+    }
+  ],
+  "scope": "Five exact-pixel bridges to previously independently viewed body blocks; no new screenshot or game payload exported; not all-frame readability or audio validation"
+}

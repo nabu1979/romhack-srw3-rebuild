@@ -1,0 +1,358 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "new_game_runs_by_reviewer": 0,
+  "audit_source_sha256": "277f04ffdc481f1176dcf07cb0b89f56aea0f358679ccbbe4492b9db6cc18d0e",
+  "scope": "native MIPS installed once into existing snapshot; no observer PC or register control; normal disc boot is separate",
+  "runs": [
+    {
+      "label": "native-held-v3",
+      "callbacks": 2763,
+      "logical_updates": 5495,
+      "extra_updates": 2732,
+      "cleanup_frame": 2905,
+      "final_frame": 5601,
+      "signal_positions": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_hits": 0,
+      "subvm_invocations": 135388,
+      "visible_object_records": 14864,
+      "logical_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "event_sha256": "41a044b4d1544d011367d1efc92f4a4d32b2693202d059122877cf1fff9d90e2",
+      "final_pixel_sha256": "37b019ba77e451b3bbf0debeeaa61105d9f933004a329db2861106399558a7c8",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "bgm_control_verified": true,
+      "original_inputs_unchanged": true
+    },
+    {
+      "label": "native-natural-v3",
+      "callbacks": 5495,
+      "logical_updates": 5495,
+      "extra_updates": 0,
+      "cleanup_frame": 5495,
+      "final_frame": 6095,
+      "signal_positions": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_hits": 0,
+      "subvm_invocations": 135388,
+      "visible_object_records": 29633,
+      "logical_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "event_sha256": "779cd37fb2db5c3aaf720e6024d39291987f86de1dbc4ca13f7278fec9d6c21d",
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "bgm_control_verified": true,
+      "original_inputs_unchanged": true
+    },
+    {
+      "label": "native-toggle-v3",
+      "callbacks": 4896,
+      "logical_updates": 5495,
+      "extra_updates": 599,
+      "cleanup_frame": 4896,
+      "final_frame": 5496,
+      "signal_positions": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          4319,
+          5
+        ],
+        [
+          5495,
+          7
+        ]
+      ],
+      "input_hits": 0,
+      "subvm_invocations": 135388,
+      "visible_object_records": 26192,
+      "logical_sha256": "d277e712d9ebf61acf18e99863f588e846c773361f6656ac1400a67bd994a2fb",
+      "object_sha256": "d7690dee35cb7bb032105a021d519cc0466c8515c80a865531dfbfaad59b29cf",
+      "flow_sha256": "0878d0d779534e04b6125f0242211bcfc3860d24b5d671799e7a8678a1b69de9",
+      "event_sha256": "8b253f764668e7f4bd8b68bfea94e2d35594bf5ef45563ec7c3a8a2a20097fa9",
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "bgm_control_verified": true,
+      "original_inputs_unchanged": true
+    },
+    {
+      "label": "native-start-v3",
+      "callbacks": 754,
+      "logical_updates": 1412,
+      "extra_updates": 658,
+      "cleanup_frame": 865,
+      "final_frame": 1465,
+      "signal_positions": [
+        [
+          119,
+          1
+        ],
+        [
+          1412,
+          7
+        ]
+      ],
+      "input_hits": 1,
+      "subvm_invocations": 46387,
+      "visible_object_records": 4696,
+      "logical_sha256": "4ceb45b566d3f8a4531fd2518ed3c9d2e2e0e8c820d3d919e1e89ce5c1502fab",
+      "object_sha256": "c95e5bc153e4976ecc406dc962e2256b042b806c98f08e2ddc7c769d1716731c",
+      "flow_sha256": "f7199c3f4748d4a228d554b54285404a323c5ff491412e8a390b2b10256bce1d",
+      "event_sha256": "f585f4c60105cfd0dac6e45f95e9fa85aeb6b25bbb1be38812a49304915c390a",
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "bgm_control_verified": true,
+      "original_inputs_unchanged": true
+    },
+    {
+      "label": "native-circle-v3",
+      "callbacks": 1754,
+      "logical_updates": 3412,
+      "extra_updates": 1658,
+      "cleanup_frame": 1865,
+      "final_frame": 2465,
+      "signal_positions": [
+        [
+          119,
+          1
+        ],
+        [
+          1559,
+          2
+        ],
+        [
+          2399,
+          3
+        ],
+        [
+          3059,
+          4
+        ],
+        [
+          3412,
+          7
+        ]
+      ],
+      "input_hits": 1,
+      "subvm_invocations": 92305,
+      "visible_object_records": 8604,
+      "logical_sha256": "561380cde98f452b3f07586293701638c4c55ebc41bcc4f6a54cd06f21801f93",
+      "object_sha256": "4572012f2f2da0aaee8e1db572c85144bc3f55ae9656cfe0fd7ecf38d7294777",
+      "flow_sha256": "8c0e3a4810d11b6044e15fe706b596f770499b388563aa02b1d17bda88337288",
+      "event_sha256": "a5d3535d032ef23935c727ca162eec92a20404f647f36df7ba9161f68fc480fc",
+      "final_pixel_sha256": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf",
+      "final_dialog_sha256": "65df98376ed8e825ab788ffad1d15b24594a2bdd97ba92d1b899fb4db70449ce",
+      "bgm_control_verified": true,
+      "original_inputs_unchanged": true
+    }
+  ],
+  "comparisons": [
+    {
+      "baseline": "baseline-r1-held",
+      "candidate": "native-held-v3",
+      "checks": {
+        "sequence_play_order": true,
+        "sequence_volume_order": true,
+        "sound_enqueue_order": true,
+        "final_bgm": true,
+        "states": true,
+        "objects": true,
+        "flow": true,
+        "signals": true,
+        "shape_changes": true,
+        "active_object_configuration_order": true
+      },
+      "raw_cache_byte_difference_counts": {
+        "20": 19
+      },
+      "visible_configuration_changes": 58
+    },
+    {
+      "baseline": "baseline-r1-held",
+      "candidate": "native-natural-v3",
+      "checks": {
+        "sequence_play_order": true,
+        "sequence_volume_order": true,
+        "sound_enqueue_order": true,
+        "final_bgm": true,
+        "states": true,
+        "objects": true,
+        "flow": true,
+        "signals": true,
+        "shape_changes": true,
+        "active_object_configuration_order": true
+      },
+      "raw_cache_byte_difference_counts": {},
+      "visible_configuration_changes": 58
+    },
+    {
+      "baseline": "baseline-r1-held",
+      "candidate": "native-toggle-v3",
+      "checks": {
+        "sequence_play_order": true,
+        "sequence_volume_order": true,
+        "sound_enqueue_order": true,
+        "final_bgm": true,
+        "states": true,
+        "objects": true,
+        "flow": true,
+        "signals": true,
+        "shape_changes": true,
+        "active_object_configuration_order": true
+      },
+      "raw_cache_byte_difference_counts": {
+        "20": 5
+      },
+      "visible_configuration_changes": 58
+    },
+    {
+      "baseline": "baseline-start-conflict",
+      "candidate": "native-start-v3",
+      "checks": {
+        "sequence_play_order": true,
+        "sequence_volume_order": true,
+        "sound_enqueue_order": true,
+        "final_bgm": true,
+        "common_pre_skip_states": true,
+        "common_pre_skip_objects": true,
+        "common_pre_skip_flow": true
+      },
+      "common_pre_skip_logical_updates": 800
+    },
+    {
+      "baseline": "baseline-circle-conflict",
+      "candidate": "native-circle-v3",
+      "checks": {
+        "sequence_play_order": true,
+        "sequence_volume_order": true,
+        "sound_enqueue_order": true,
+        "final_bgm": true,
+        "common_pre_skip_states": true,
+        "common_pre_skip_objects": true,
+        "common_pre_skip_flow": true
+      },
+      "common_pre_skip_logical_updates": 1800
+    }
+  ],
+  "native_source_sha256": {
+    "observe.lua": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9",
+    "run_probe.py": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+    "contract.py": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67",
+    "build_hook.py": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+    "fixture_loader.lua": "075aae0db626a97a07aa18715102c23f37b395b5c1ca79347fca18e2f5320a8f"
+  },
+  "damaged_evidence_rejections": {
+    "empty_flow": {
+      "rejected": true,
+      "reason": "Flow record alignment"
+    },
+    "missing_flow_thread": {
+      "rejected": true,
+      "reason": "SubVM thread coverage/order"
+    },
+    "empty_draws": {
+      "rejected": true,
+      "reason": "Draw record alignment"
+    },
+    "missing_return": {
+      "rejected": true,
+      "reason": "Native return coverage"
+    },
+    "missing_native_entry": {
+      "rejected": true,
+      "reason": "Native entry coverage"
+    },
+    "missing_update_entry": {
+      "rejected": true,
+      "reason": "Native observation cardinality"
+    },
+    "wrong_gp_both_ends": {
+      "rejected": true,
+      "reason": "Preserved GPR/SP/RA and fixed engine GP"
+    },
+    "wrong_saved_s2": {
+      "rejected": true,
+      "reason": "Live frame save slots"
+    },
+    "wrong_native_state": {
+      "rejected": true,
+      "reason": "Per-callback native iteration state"
+    },
+    "wrong_thread15_pc": {
+      "rejected": true,
+      "reason": "Thread15 active skip identity"
+    },
+    "changed_native_code": {
+      "rejected": true,
+      "reason": "Native code survives execution unchanged"
+    },
+    "truncated_final_image": {
+      "rejected": true,
+      "reason": "Final dialog boundary"
+    }
+  }
+}

@@ -1,20 +1,20 @@
 {
-  "scope": "UI comparison, isolated narration and hold-fast-forward runtime prototype source/results; no original assets",
+  "scope": "UI comparison, opening narration/fastforward runtime history and opening-only native implementation; no original assets",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 7371,
-      "sha256": "c81ff97bedce4c27387e7b1324a71a15bad9d54838bcf54efc8b1ed8f5be0d51"
+      "bytes": 9203,
+      "sha256": "5bce8211ef483b6ec98b701397eb8e2790a1070103e8691ad19fa0d85aa459b9"
     },
     {
       "path": "REPORT.md",
-      "bytes": 6352,
-      "sha256": "1278d9e047382b434460985fb5385b37c7b1143da154e7f05c8c9d901808a614"
+      "bytes": 6748,
+      "sha256": "b8053b04fa0cc85569630c8c167ed9945aaf05b16d852b57268dd7276395fdae"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 11772,
-      "sha256": "766125b2c4787bb0acae4da0684e53dffe29d06d33e9a9b61a07e27d5b949698"
+      "bytes": 16047,
+      "sha256": "9533613edd15117cbbedfdc06872ca9dcb85fc03189b015ee8867fc29ba6f982"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -547,6 +547,406 @@
       "sha256": "af634012b4e26e86ce7728c76bb6edc3c65236c7628dd7e175e2cc792a010413"
     },
     {
+      "path": "opening-telop/native-disc-patch/README.md",
+      "bytes": 6567,
+      "sha256": "cd0e289c0595b205a8906d61b5437ca031273e403672586c8674d276133dac5e"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/SHA256SUMS.public.json",
+      "bytes": 1157,
+      "sha256": "68815834e6af662bb6a51cbe17b4b15a5f534fbda60c7a06e74ed5185e337c1f"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/SOURCES.md",
+      "bytes": 2504,
+      "sha256": "86700e68518e08e45cb7e2ab70cfbf008159504232a4c640712ce6950d5db6de"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/copy-verification-independent-optimized.json",
+      "bytes": 1807,
+      "sha256": "05082967b6eeffe92733a38f7d946529d3fb3aab63c1101004ca09f06b7d45d3"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/copy-verification-independent.json",
+      "bytes": 1807,
+      "sha256": "05082967b6eeffe92733a38f7d946529d3fb3aab63c1101004ca09f06b7d45d3"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/disc-copy-v3-manifest.json",
+      "bytes": 27494,
+      "sha256": "15133bc15faa5e3cd94ffef8a34657834d40ef31416f88e7947050b99d505a4a"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/README.md",
+      "bytes": 3318,
+      "sha256": "565444e95d21e6b2c35983dda94b468c42c2e57173fd706d805ce63b4bed8523"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/SHA256SUMS.public.json",
+      "bytes": 648,
+      "sha256": "dce8a5a5f8da173cae625bfc6e7e71a116b0083e9d7ad4495bcb0ddbd2689ce0"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/apply_patch.py",
+      "bytes": 9844,
+      "sha256": "97e26e43b2db94b2acf944ef1e62bc398ef01641012c40d3ade8339c86f44e1d"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/distribution-summary.json",
+      "bytes": 738,
+      "sha256": "382dd4691f9df3a0cda40dd3796edc0d00772e54ee87c0d3c9145a410e0d0cf5"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/make_patch.py",
+      "bytes": 3057,
+      "sha256": "11f4d4a904cd4ccedfee61a08ac65e64f2dbd3f84d3ab443a3daf31e26460474"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/publication_manifest.json",
+      "bytes": 454,
+      "sha256": "42636f05c7802150c4033ac88e7c9780ceb55f281cb08edfb0e414808f34089c"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/test_distribution_patch.py",
+      "bytes": 10987,
+      "sha256": "5c7a0e2f48aef53f33971bbda2a4b97202027b2b5c71f1047d0a057c1881432d"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/distribution-patch/validation.json",
+      "bytes": 1216,
+      "sha256": "c63dd25d5ba66b373734d6f50165d555922174e0d571daa25acb9206bcd8a4e8"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/original-inspection-optimized.json",
+      "bytes": 12283,
+      "sha256": "69c8dba839177302bb88a487e3c3e6e4c85f40864a33ac6b26d158de2a22a80b"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/original-inspection.json",
+      "bytes": 12283,
+      "sha256": "69c8dba839177302bb88a487e3c3e6e4c85f40864a33ac6b26d158de2a22a80b"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/patch_disc.py",
+      "bytes": 22404,
+      "sha256": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/publication_manifest.json",
+      "bytes": 673,
+      "sha256": "87d63be6b7afd53486ba33739dd3b4abcd93d50482c8987ef04cda9d5240bcff"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/test_patch_disc.py",
+      "bytes": 17808,
+      "sha256": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/validation.json",
+      "bytes": 1141,
+      "sha256": "8d16738e77a239c4f473b43674682c4830b2ad721ef88974766d5beec311ff10"
+    },
+    {
+      "path": "opening-telop/native-disc-patch/verify_copy.py",
+      "bytes": 4820,
+      "sha256": "897c35943251c1a6db37b808418a28ec232d45647e91ce011af8e11f829829c9"
+    },
+    {
+      "path": "opening-telop/native-fastforward/DESIGN.md",
+      "bytes": 4729,
+      "sha256": "25d77dce714aeb64169b57c8151541cfa0dd8d638f421de1d7ad5b516bf2f05c"
+    },
+    {
+      "path": "opening-telop/native-fastforward/README.md",
+      "bytes": 6056,
+      "sha256": "b986efc17da8d4b9469b080303eab52011565dc22f4fa8e9127eceb1aa96d264"
+    },
+    {
+      "path": "opening-telop/native-fastforward/SHA256SUMS.json",
+      "bytes": 2940,
+      "sha256": "6e349230fbc2a0c646c1e9f6c28a88a50da0887775dacd56b2576a609f8d8708"
+    },
+    {
+      "path": "opening-telop/native-fastforward/SOURCE_CHANGES.md",
+      "bytes": 2224,
+      "sha256": "e5f2d602c539892bd99df96cd3824ec2af1de60b053f2f75e9cb68966c1207e4"
+    },
+    {
+      "path": "opening-telop/native-fastforward/analyze.py",
+      "bytes": 13623,
+      "sha256": "ed788bd9d630c829d3887073b45132e81ebb6b9b2e5c79b3d240b1ba6ffeb240"
+    },
+    {
+      "path": "opening-telop/native-fastforward/analyze_boot.py",
+      "bytes": 8842,
+      "sha256": "d41e26bc5f6e35d375e23ae2bcb8ad2ca4cccc20a9bcb691185f8bcd8b784d5c"
+    },
+    {
+      "path": "opening-telop/native-fastforward/build_hook.py",
+      "bytes": 4716,
+      "sha256": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245"
+    },
+    {
+      "path": "opening-telop/native-fastforward/contract.py",
+      "bytes": 5061,
+      "sha256": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67"
+    },
+    {
+      "path": "opening-telop/native-fastforward/fixture_loader.lua",
+      "bytes": 1430,
+      "sha256": "075aae0db626a97a07aa18715102c23f37b395b5c1ca79347fca18e2f5320a8f"
+    },
+    {
+      "path": "opening-telop/native-fastforward/observe.lua",
+      "bytes": 12827,
+      "sha256": "c43e4282c7f1b5ada59aeea5c6db5635af1279fbe2da3948f62c37d8621969e9"
+    },
+    {
+      "path": "opening-telop/native-fastforward/observe_boot.lua",
+      "bytes": 13587,
+      "sha256": "4340ad742e16453f610a46f6add4f12895fe4692425c4074dd663f2acf46426a"
+    },
+    {
+      "path": "opening-telop/native-fastforward/patch_copy.py",
+      "bytes": 2498,
+      "sha256": "0b4a6c24445c154f996b4c68f0ebc6000b097dc6334c1af42a9f87a54b1d73ce"
+    },
+    {
+      "path": "opening-telop/native-fastforward/policy.py",
+      "bytes": 649,
+      "sha256": "9fecdc2ab820dd9a9b2f3586f178fead9b11db280b9739606b33f9d056a51aec"
+    },
+    {
+      "path": "opening-telop/native-fastforward/publication_manifest.json",
+      "bytes": 4884,
+      "sha256": "0bf7d68ae964048247d8a744dea9b4912639719535456397775a74f35be3e28c"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/circle-v3.json",
+      "bytes": 6064,
+      "sha256": "0e7ca8bf715c74d50f019afc64c4bcfaa91f85fe92b12af8eec6dfba88eac933"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/cold-boot-v1.json",
+      "bytes": 3125,
+      "sha256": "436d0d5940a8c210592a36ef28ee33e2a26b4b2834181dc3d28fbf2c2f464212"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/held-v3.json",
+      "bytes": 5992,
+      "sha256": "e62864db0e7a609aa08b8674eb798e2fba32e0dbdacabc69d9008577b1dc0ac0"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/host-normal.txt",
+      "bytes": 1280,
+      "sha256": "a363a68537505722d57184c14c46ba8962d56e437c5af8f7670c52a77ee95086"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/host-optimized.txt",
+      "bytes": 1280,
+      "sha256": "1df8327d62c9fd581264f97f4aa6a83e9425f554e971e16eb76e05932ccea93c"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/natural-v3.json",
+      "bytes": 5991,
+      "sha256": "37f54f9441326127619dc5d0ffbb329941b2c2ef6e552ae6564511d847964630"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/patch-negative.json",
+      "bytes": 165,
+      "sha256": "ced372793a22732c743e4066de0038f24cf3254743ea3ee34599695192d2477b"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/relocation-validation.json",
+      "bytes": 1002,
+      "sha256": "7fc61d64df597ee5c3525aa8689b2e91ed2be2e0eba1d603c8e2e789919d48a8"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/runtime-validation.json",
+      "bytes": 20464,
+      "sha256": "4fa9a7ead0e73a8509d066d6a021bed165247850ca89051f4dc5619ed0d772ff"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/start-v3.json",
+      "bytes": 5885,
+      "sha256": "faf8c22251bc72215f7858a4e2a1b07f8de4113bd9ecef28360e91fb13687a31"
+    },
+    {
+      "path": "opening-telop/native-fastforward/results/toggle-v3.json",
+      "bytes": 5994,
+      "sha256": "9ceb0ebc47384fc6219a6c9ae02ddda33dc921653dcd49cf9d3b13d233e7fbfc"
+    },
+    {
+      "path": "opening-telop/native-fastforward/run_boot.py",
+      "bytes": 6211,
+      "sha256": "6a90ec9b7105b762438ec88a81cfdbe6feba60ad4abd036a600f3276ced4d1c6"
+    },
+    {
+      "path": "opening-telop/native-fastforward/run_native.py",
+      "bytes": 637,
+      "sha256": "db54098192a10ae8ba212efb1299ee55909d27e207d2577777630cd7ba280d40"
+    },
+    {
+      "path": "opening-telop/native-fastforward/run_probe.py",
+      "bytes": 6967,
+      "sha256": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891"
+    },
+    {
+      "path": "opening-telop/native-fastforward/test_native.py",
+      "bytes": 6509,
+      "sha256": "9963cc8751743f9f81111251733ff12f6291e81be524d58fee9c7e6ea0574fda"
+    },
+    {
+      "path": "opening-telop/native-fastforward/test_patch.py",
+      "bytes": 1038,
+      "sha256": "7340f29407dd062bbf65efd954bb6df99715d1ce9cf42d906318dccc20c14c76"
+    },
+    {
+      "path": "opening-telop/native-fastforward/test_source_contract.py",
+      "bytes": 1024,
+      "sha256": "646c4e9871170a91ce17ebda496c38bfcf6025d8b4fdeaed0a223b359b633968"
+    },
+    {
+      "path": "opening-telop/native-fastforward/validate_saved.py",
+      "bytes": 3303,
+      "sha256": "6b3b8184e47f14255e43804dda812a82a0b7a4f116ecff30c78e10fbb72dc4e2"
+    },
+    {
+      "path": "opening-telop/native-fastforward/verify_public.py",
+      "bytes": 2323,
+      "sha256": "ab969c94db00aa18f80fe21b86a4200b7d269342c3fbef2f726e4b8e6458fb23"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/AUDIT.md",
+      "bytes": 10786,
+      "sha256": "e4d9aace524adc29c0dc6931279f10110b90e9a7e670a985626eec990810c1eb"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/SHA256SUMS.json",
+      "bytes": 2326,
+      "sha256": "8248434307a55e6030368f733dc0215e67cee616dffc9a007f9364ff8411b918"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/audit_body.py",
+      "bytes": 3997,
+      "sha256": "2410ae56603251ba266443bec1ef951a921f879be82d378f8355aee30c887efa"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/audit_boot.py",
+      "bytes": 14814,
+      "sha256": "bad483addcf9ca9f280b7c5763d762741f432de4ab9f79f7b5e735631e1593d4"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/audit_callback.py",
+      "bytes": 8529,
+      "sha256": "a7f7748c2c080bcd7e258053fc2677979cf3d30be41efb5a82e1aea0d6022a8e"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/audit_runtime.py",
+      "bytes": 27445,
+      "sha256": "277f04ffdc481f1176dcf07cb0b89f56aea0f358679ccbbe4492b9db6cc18d0e"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/audit_static.py",
+      "bytes": 5841,
+      "sha256": "8915b6eb03fdeac7b44178e8e27c3f9cf7e11d7edda2a30e2f2e072f4a9cd351"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/body-audit-optimized.json",
+      "bytes": 2342,
+      "sha256": "a09e8df309039dff271d5272309ae4c1c8adb22787cc43114f3accde1c3bc243"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/body-audit.json",
+      "bytes": 2342,
+      "sha256": "a09e8df309039dff271d5272309ae4c1c8adb22787cc43114f3accde1c3bc243"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/callback-audit-optimized.json",
+      "bytes": 50141,
+      "sha256": "a42462fa91fe7fdc98e2f6f9bf8524e3250f7d636e3dda0d1ab376c08e76e5a6"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/callback-audit.json",
+      "bytes": 50141,
+      "sha256": "a42462fa91fe7fdc98e2f6f9bf8524e3250f7d636e3dda0d1ab376c08e76e5a6"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/cold-boot-audit-optimized.json",
+      "bytes": 1700,
+      "sha256": "add7f990d59ff7798862dc67312622b077a49d36f6fbacf5f31b83f28b2cc24b"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/cold-boot-audit.json",
+      "bytes": 1700,
+      "sha256": "add7f990d59ff7798862dc67312622b077a49d36f6fbacf5f31b83f28b2cc24b"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/mips_model.py",
+      "bytes": 4741,
+      "sha256": "aff08a89c576886cfd382be5750e07c23bd40e45bbe0a163843041a15a67ea48"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/publication_manifest.json",
+      "bytes": 4334,
+      "sha256": "c238e2951bebc09e5889430a2b00110edde4c69e0ebf91b98f68d39eb2b2e56f"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/relocation-validation.json",
+      "bytes": 3767,
+      "sha256": "006faa1e576eec2f21e570e3e187620bcfac198b5fefb769f317f4ac80f6a94d"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/runtime-audit-optimized.json",
+      "bytes": 10534,
+      "sha256": "2a11941a72d1e43d1622e6c77f1f8c455bd95d301da2bb73f10b9f9ab24124c0"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/runtime-audit.json",
+      "bytes": 10534,
+      "sha256": "2a11941a72d1e43d1622e6c77f1f8c455bd95d301da2bb73f10b9f9ab24124c0"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/static-audit-optimized.json",
+      "bytes": 5368,
+      "sha256": "b5801ef18c623fb7d486d00bf5dab4dfee12af71ad1ee4b2fc162d8100aedb40"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/static-audit.json",
+      "bytes": 5368,
+      "sha256": "b5801ef18c623fb7d486d00bf5dab4dfee12af71ad1ee4b2fc162d8100aedb40"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/test_callback.py",
+      "bytes": 2866,
+      "sha256": "301cc13363472d79ee9e921774cb26a88654a29c9659237fa5e09d58459bea4d"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/test_mips_model.py",
+      "bytes": 1596,
+      "sha256": "5f6c88f5504d6a58c9cee396661917d8b4ba1d4a995f4e2b5807a2f3e5880b68"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/test_public.py",
+      "bytes": 3548,
+      "sha256": "2ee3289d3a6670c96fccb46cfdae4986ca834d330a23e8244f16e4accdf0c88c"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/tests-normal.txt",
+      "bytes": 2545,
+      "sha256": "64e150d5b3b2358f7afc0f172a26026e923728347ca80757841465fcd01024c2"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/tests-optimized.txt",
+      "bytes": 2545,
+      "sha256": "d5be209133e492f75a75c0b393a66dd799837fa9663ec32377a13345cb0dd510"
+    },
+    {
+      "path": "opening-telop/native-fastforward-review/verify_public.py",
+      "bytes": 5735,
+      "sha256": "ff4f419fa5ba1653e23961d7bb6c7a44b3b43a308a7d99331645992296f6c2bb"
+    },
+    {
       "path": "opening-telop/prototype-minimal/README.md",
       "bytes": 6364,
       "sha256": "be7cae0b79400bb16240a400b79d5f6df82cfcbcccc832b78cc0e5da931aa87b"
@@ -708,8 +1108,8 @@
     },
     {
       "path": "verify_saved.py",
-      "bytes": 4876,
-      "sha256": "cb26f6b14ec3bbed3de61e7781396a9f87be0e0eb893c8e7d0d4e522d09e069f"
+      "bytes": 4881,
+      "sha256": "ea85ee3ea7de758ab944819657aaf3bdb212391231118b4ff71379cf5de727ec"
     }
   ]
 }

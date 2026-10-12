@@ -1,0 +1,2499 @@
+{
+  "status": "PASS",
+  "scope": "synthetic independent callback equivalence, not game runtime",
+  "audit_source_sha256": "a7f7748c2c080bcd7e258053fc2677979cf3d30be41efb5a82e1aea0d6022a8e",
+  "mips_model_sha256": "aff08a89c576886cfd382be5750e07c23bd40e45bbe0a163843041a15a67ea48",
+  "builder_source_sha256": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+  "original_sha256": "71dfe0a74cdb8670416c3d879b3dd64690f5574d8e5731b82b3fedbdd5dd582d",
+  "native_sha256": "87a2f2cb4ef4b4ca0f35ec818c6974024af337a03ad4188287e99f64197bf173",
+  "case_count": 132,
+  "passed_count": 132,
+  "failures": [],
+  "cases": [
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": -1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 63,
+      "native_instructions": 66
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 0,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 127,
+      "native_instructions": 106
+    },
+    {
+      "config": {
+        "threads": 0,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 77,
+      "native_instructions": 77
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 1,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 141,
+      "native_instructions": 117
+    },
+    {
+      "config": {
+        "threads": 1,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 499,
+      "native_instructions": 423
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 227
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 499,
+      "native_instructions": 423
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 236
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 499,
+      "native_instructions": 423
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 227
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 499,
+      "native_instructions": 423
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 236
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 0,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 563,
+      "native_instructions": 463
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 267
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 563,
+      "native_instructions": 463
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 276
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 0,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 0,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 563,
+      "native_instructions": 463
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          1,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 267
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          7
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 32,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 563,
+      "native_instructions": 463
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2056,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 32,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 272
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 8,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972857
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 336,
+      "native_instructions": 276
+    },
+    {
+      "config": {
+        "threads": 16,
+        "palette": 1,
+        "buffer": 1,
+        "held": 2319,
+        "pressed": 0,
+        "signals": [
+          0,
+          0
+        ],
+        "script_pc": 2148972840
+      },
+      "vm_calls": 0,
+      "inner_updates": 0,
+      "renderer_calls": 0,
+      "original_instructions": 39,
+      "native_instructions": 37
+    },
+    {
+      "config": {
+        "held": 8,
+        "skip_on_first": true
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 236
+    },
+    {
+      "config": {
+        "threads": 16,
+        "change_threads": [
+          3,
+          3
+        ]
+      },
+      "vm_calls": 3,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 103,
+      "native_instructions": 97
+    },
+    {
+      "config": {
+        "threads": 3,
+        "change_threads": [
+          3,
+          16
+        ]
+      },
+      "vm_calls": 16,
+      "inner_updates": 1,
+      "renderer_calls": 1,
+      "original_instructions": 272,
+      "native_instructions": 232
+    },
+    {
+      "config": {
+        "held": 8,
+        "helper_threads": [
+          0,
+          0
+        ]
+      },
+      "vm_calls": 16,
+      "inner_updates": 2,
+      "renderer_calls": 1,
+      "original_instructions": 290,
+      "native_instructions": 262
+    }
+  ]
+}

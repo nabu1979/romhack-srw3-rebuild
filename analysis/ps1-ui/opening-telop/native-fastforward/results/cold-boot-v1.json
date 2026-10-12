@@ -1,0 +1,102 @@
+{
+  "status": "PASS WITH LIMITS",
+  "checks": {
+    "natural_exe_payload_exact": true,
+    "natural_selector1_block_exact": true,
+    "no_snapshot_external_exe_cpu_ram_install": true,
+    "native_register_sp_ra_and_actual_bound": true,
+    "renderer_once_per_callback": true,
+    "narration_enqueue_zero": true,
+    "bgm_control_preserved": true,
+    "single_cleanup_chain": true,
+    "intro_dialogue_equal": true,
+    "original_and_copied_inputs_unchanged": true,
+    "suffix_visual_equal": true,
+    "suffix_objects_equal": true,
+    "suffix_subvm_invocations_equal": true,
+    "suffix_signal_positions_equal": true
+  },
+  "callbacks": 2764,
+  "logical_updates": 5497,
+  "extra_updates": 2733,
+  "startup_prefix_updates": 2,
+  "compared_resume_suffix_updates": 5495,
+  "opening_entry_vsync": 5670,
+  "first_callback_vsync": 6077,
+  "cleanup_vsync": 8985,
+  "final_vsync": 9585,
+  "signals": [
+    [
+      121,
+      1
+    ],
+    [
+      1561,
+      2
+    ],
+    [
+      2401,
+      3
+    ],
+    [
+      3061,
+      4
+    ],
+    [
+      4321,
+      5
+    ],
+    [
+      5497,
+      7
+    ]
+  ],
+  "native_sha256": "87a2f2cb4ef4b4ca0f35ec818c6974024af337a03ad4188287e99f64197bf173",
+  "copied_disc_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+  "loaded_exe_payload_sha256": "deb1a1a4b5aae78c11615ab3139fbfba8892c721c836cf7c999490c4a95b64d6",
+  "loaded_scene_block_sha256": "2b816a321e8b20a5a2bd9d6a74d3c4b0ac62f6a140e4a42e6a65641c48d84ece",
+  "raw_sha256": {
+    "events.jsonl": "e84322dc251b2f5b1d7b4f7fb2d301107203588f0d24917ba15c34be9758af02",
+    "logical.bin": "602fc5be7b2de3a7782b8de561c9917a6d49c2c2f661a634f727ef84171c852a",
+    "objects.bin": "46b2a0be6fee6123471e2869ea4c3e1e129e877b0bf6b178bd5a9e358f786179",
+    "flow.bin": "449ec5b95bc75916ccc0ace31309f19375298316471e66d066d2622cd993b7cb",
+    "draws.bin": "5ad9d99ef81c52499827945f128ab5bd0cc1f4d351cccfb5cc4173fbb1e88276",
+    "final.pixels": "73d5e1430951de57d9510fcf466d807c207e3432da6d6868d131c17916fd25bf"
+  },
+  "source_sha256": {
+    "observer": "4340ad742e16453f610a46f6add4f12895fe4692425c4074dd663f2acf46426a",
+    "runner": "6a90ec9b7105b762438ec88a81cfdbe6feba60ad4abd036a600f3276ced4d1c6",
+    "contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67",
+    "builder": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+    "runner_helpers": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891"
+  },
+  "initial_bgm_api": [
+    {
+      "kind": "sequence_play",
+      "a0": 0,
+      "a1": 1,
+      "a2": 0
+    },
+    {
+      "kind": "sequence_volume",
+      "a0": 0,
+      "a1": 88,
+      "a2": 88,
+      "a3": 32
+    },
+    {
+      "kind": "sequence_play",
+      "a0": 0,
+      "a1": 1,
+      "a2": 0
+    },
+    {
+      "kind": "sequence_volume",
+      "a0": 0,
+      "a1": 88,
+      "a2": 88,
+      "a3": 32
+    }
+  ],
+  "scope": "One natural copied-disc boot through opening and episode1 introduction. Two startup updates are identified separately; equivalence covers the established 5495-update common suffix. No acoustic/hardware/all-input/all-scene claim."
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "self-authored source/tests/documentation and hash-only numeric evidence; no publication performed",
+  "allowlist": [
+    "patch_disc.py",
+    "test_patch_disc.py",
+    "README.md",
+    "SOURCES.md",
+    "validation.json",
+    "original-inspection.json",
+    "original-inspection-optimized.json",
+    "verify_copy.py",
+    "disc-copy-v3-manifest.json",
+    "copy-verification-independent.json",
+    "copy-verification-independent-optimized.json"
+  ],
+  "raw_artifacts_allowed": false,
+  "excluded": [
+    "real BIN/CUE",
+    "original/replacement EXE/SCE",
+    "BIOS/ROM/save",
+    "raw sectors",
+    "private output directories",
+    "third-party code"
+  ]
+}

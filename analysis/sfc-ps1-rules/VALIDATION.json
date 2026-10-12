@@ -302,10 +302,13 @@
     "other_voice_excluded": false,
     "initial_requirement_capture_implementation_started": false,
     "minimal_runtime_prototype_verified": true,
-    "latest_ui_evidence": "../ps1-ui/opening-telop/fastforward-prototype/README.md",
-    "permanent_game_patch_implemented": false,
+    "latest_ui_evidence": "../ps1-ui/opening-telop/native-fastforward/README.md",
+    "permanent_game_patch_implemented": true,
     "fast_forward_runtime_prototype_verified": true,
-    "fast_forward_permanent_patch_implemented": false
+    "fast_forward_permanent_patch_implemented": true,
+    "patch_scope": "Opening-only separate native test media; combat/weapon/other UI not integrated",
+    "copied_disc_natural_boot_verified": true,
+    "all_scenes_hardware_audio_audition_verified": false
   },
   "episode_title_ui_requirement": {
     "requirements": "../../requirements/UI_NOTES.md",

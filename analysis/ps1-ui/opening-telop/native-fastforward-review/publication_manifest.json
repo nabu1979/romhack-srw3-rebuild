@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "status": "frozen_public_allowlist",
+  "scope": "Independent audit source/tests and numerical/hash reports only; no game payloads",
+  "dependencies": {
+    "native-fastforward": {
+      "manifest_sha256": "0bf7d68ae964048247d8a744dea9b4912639719535456397775a74f35be3e28c",
+      "purpose": "Public build and saved-source integrity; full sibling public allowlist"
+    },
+    "fastforward-review/audit_fastforward.py": {
+      "sha256": "63e48564692fd5b3ec832c8d856e0d94769f6b8e0d225cd8d55ee9f61897e522",
+      "purpose": "Private raw regeneration only; frozen independent baseline inspector"
+    }
+  },
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "bytes": 10786,
+      "sha256": "e4d9aace524adc29c0dc6931279f10110b90e9a7e670a985626eec990810c1eb"
+    },
+    {
+      "path": "mips_model.py",
+      "bytes": 4741,
+      "sha256": "aff08a89c576886cfd382be5750e07c23bd40e45bbe0a163843041a15a67ea48"
+    },
+    {
+      "path": "audit_callback.py",
+      "bytes": 8529,
+      "sha256": "a7f7748c2c080bcd7e258053fc2677979cf3d30be41efb5a82e1aea0d6022a8e"
+    },
+    {
+      "path": "audit_static.py",
+      "bytes": 5841,
+      "sha256": "8915b6eb03fdeac7b44178e8e27c3f9cf7e11d7edda2a30e2f2e072f4a9cd351"
+    },
+    {
+      "path": "audit_runtime.py",
+      "bytes": 27445,
+      "sha256": "277f04ffdc481f1176dcf07cb0b89f56aea0f358679ccbbe4492b9db6cc18d0e"
+    },
+    {
+      "path": "audit_body.py",
+      "bytes": 3997,
+      "sha256": "2410ae56603251ba266443bec1ef951a921f879be82d378f8355aee30c887efa"
+    },
+    {
+      "path": "audit_boot.py",
+      "bytes": 14814,
+      "sha256": "bad483addcf9ca9f280b7c5763d762741f432de4ab9f79f7b5e735631e1593d4"
+    },
+    {
+      "path": "test_mips_model.py",
+      "bytes": 1596,
+      "sha256": "5f6c88f5504d6a58c9cee396661917d8b4ba1d4a995f4e2b5807a2f3e5880b68"
+    },
+    {
+      "path": "test_callback.py",
+      "bytes": 2866,
+      "sha256": "301cc13363472d79ee9e921774cb26a88654a29c9659237fa5e09d58459bea4d"
+    },
+    {
+      "path": "test_public.py",
+      "bytes": 3548,
+      "sha256": "2ee3289d3a6670c96fccb46cfdae4986ca834d330a23e8244f16e4accdf0c88c"
+    },
+    {
+      "path": "verify_public.py",
+      "bytes": 5735,
+      "sha256": "ff4f419fa5ba1653e23961d7bb6c7a44b3b43a308a7d99331645992296f6c2bb"
+    },
+    {
+      "path": "tests-normal.txt",
+      "bytes": 2545,
+      "sha256": "64e150d5b3b2358f7afc0f172a26026e923728347ca80757841465fcd01024c2"
+    },
+    {
+      "path": "tests-optimized.txt",
+      "bytes": 2545,
+      "sha256": "d5be209133e492f75a75c0b393a66dd799837fa9663ec32377a13345cb0dd510"
+    },
+    {
+      "path": "callback-audit.json",
+      "bytes": 50141,
+      "sha256": "a42462fa91fe7fdc98e2f6f9bf8524e3250f7d636e3dda0d1ab376c08e76e5a6"
+    },
+    {
+      "path": "callback-audit-optimized.json",
+      "bytes": 50141,
+      "sha256": "a42462fa91fe7fdc98e2f6f9bf8524e3250f7d636e3dda0d1ab376c08e76e5a6"
+    },
+    {
+      "path": "static-audit.json",
+      "bytes": 5368,
+      "sha256": "b5801ef18c623fb7d486d00bf5dab4dfee12af71ad1ee4b2fc162d8100aedb40"
+    },
+    {
+      "path": "static-audit-optimized.json",
+      "bytes": 5368,
+      "sha256": "b5801ef18c623fb7d486d00bf5dab4dfee12af71ad1ee4b2fc162d8100aedb40"
+    },
+    {
+      "path": "runtime-audit.json",
+      "bytes": 10534,
+      "sha256": "2a11941a72d1e43d1622e6c77f1f8c455bd95d301da2bb73f10b9f9ab24124c0"
+    },
+    {
+      "path": "runtime-audit-optimized.json",
+      "bytes": 10534,
+      "sha256": "2a11941a72d1e43d1622e6c77f1f8c455bd95d301da2bb73f10b9f9ab24124c0"
+    },
+    {
+      "path": "body-audit.json",
+      "bytes": 2342,
+      "sha256": "a09e8df309039dff271d5272309ae4c1c8adb22787cc43114f3accde1c3bc243"
+    },
+    {
+      "path": "body-audit-optimized.json",
+      "bytes": 2342,
+      "sha256": "a09e8df309039dff271d5272309ae4c1c8adb22787cc43114f3accde1c3bc243"
+    },
+    {
+      "path": "cold-boot-audit.json",
+      "bytes": 1700,
+      "sha256": "add7f990d59ff7798862dc67312622b077a49d36f6fbacf5f31b83f28b2cc24b"
+    },
+    {
+      "path": "cold-boot-audit-optimized.json",
+      "bytes": 1700,
+      "sha256": "add7f990d59ff7798862dc67312622b077a49d36f6fbacf5f31b83f28b2cc24b"
+    },
+    {
+      "path": "relocation-validation.json",
+      "bytes": 3767,
+      "sha256": "006faa1e576eec2f21e570e3e187620bcfac198b5fefb769f317f4ac80f6a94d"
+    }
+  ]
+}

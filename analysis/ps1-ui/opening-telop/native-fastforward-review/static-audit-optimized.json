@@ -1,0 +1,202 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "audit_source_sha256": "8915b6eb03fdeac7b44178e8e27c3f9cf7e11d7edda2a30e2f2e072f4a9cd351",
+  "new_game_runs": 0,
+  "callback_bytes": 416,
+  "callback_sha256": "71dfe0a74cdb8670416c3d879b3dd64690f5574d8e5731b82b3fedbdd5dd582d",
+  "allocation_end_exclusive": 2148440396,
+  "direct_external_control_references": [],
+  "aligned_absolute_pointer_references": [
+    [
+      2148678004,
+      2148439980
+    ]
+  ],
+  "xref_limit": "complete aligned literal/encoded-target scan only; no exhaustive computed-indirect-entry proof",
+  "fixed_script_base": 2148968472,
+  "thread15_normal_pc": 2148972840,
+  "thread15_record_offset": 244,
+  "old_record_bridge": [
+    {
+      "label": "baseline-r1-held",
+      "logical_count": 5495,
+      "normal_wait_count": 5495,
+      "first_skip_logical": null,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        }
+      ],
+      "logical_sha256": "6c5de025cde281a4e561ef9668ecb49b345ee2b897528fcef481256b80dc9572"
+    },
+    {
+      "label": "candidate-r1-held",
+      "logical_count": 5495,
+      "normal_wait_count": 5495,
+      "first_skip_logical": null,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        }
+      ],
+      "logical_sha256": "edb5c256cb65477da601a4ae24468d636bb6abba7fb1ed91feff93fa12729a8e"
+    },
+    {
+      "label": "candidate-natural",
+      "logical_count": 5495,
+      "normal_wait_count": 5495,
+      "first_skip_logical": null,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        }
+      ],
+      "logical_sha256": "6c5de025cde281a4e561ef9668ecb49b345ee2b897528fcef481256b80dc9572"
+    },
+    {
+      "label": "candidate-r1-toggle",
+      "logical_count": 5495,
+      "normal_wait_count": 5495,
+      "first_skip_logical": null,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        }
+      ],
+      "logical_sha256": "978e64e9502cdb7b2f361f55c44562975f8595e06198a4398bc0996707b60afd"
+    },
+    {
+      "label": "baseline-start-conflict",
+      "logical_count": 865,
+      "normal_wait_count": 800,
+      "first_skip_logical": 801,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        },
+        {
+          "logical": 801,
+          "pc": 2148972857,
+          "opcode": 1
+        },
+        {
+          "logical": 864,
+          "pc": 2148972860,
+          "opcode": 15
+        },
+        {
+          "logical": 865,
+          "pc": 2148972862,
+          "opcode": 1
+        }
+      ],
+      "logical_sha256": "755f937eec9c9ff3176055fef7dbb0ad8d6da636b10b4a1a5e0a8ea57aaa66e8"
+    },
+    {
+      "label": "candidate-start-conflict",
+      "logical_count": 1412,
+      "normal_wait_count": 1347,
+      "first_skip_logical": 1348,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        },
+        {
+          "logical": 1348,
+          "pc": 2148972857,
+          "opcode": 1
+        },
+        {
+          "logical": 1411,
+          "pc": 2148972860,
+          "opcode": 15
+        },
+        {
+          "logical": 1412,
+          "pc": 2148972862,
+          "opcode": 1
+        }
+      ],
+      "logical_sha256": "1c78559f24954bc68fee686415dda94a673da1c2e777ee8990d3310b1ef5503b"
+    },
+    {
+      "label": "baseline-circle-conflict",
+      "logical_count": 1865,
+      "normal_wait_count": 1800,
+      "first_skip_logical": 1801,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        },
+        {
+          "logical": 1801,
+          "pc": 2148972857,
+          "opcode": 1
+        },
+        {
+          "logical": 1864,
+          "pc": 2148972860,
+          "opcode": 15
+        },
+        {
+          "logical": 1865,
+          "pc": 2148972862,
+          "opcode": 1
+        }
+      ],
+      "logical_sha256": "015d10dd7da8405f1e4c4c6a02217d2d4f1b1eeb76bf543beda3e641e602f1c7"
+    },
+    {
+      "label": "candidate-circle-conflict",
+      "logical_count": 3412,
+      "normal_wait_count": 3347,
+      "first_skip_logical": 3348,
+      "pc_changes": [
+        {
+          "logical": 1,
+          "pc": 2148972840,
+          "opcode": 6
+        },
+        {
+          "logical": 3348,
+          "pc": 2148972857,
+          "opcode": 1
+        },
+        {
+          "logical": 3411,
+          "pc": 2148972860,
+          "opcode": 15
+        },
+        {
+          "logical": 3412,
+          "pc": 2148972862,
+          "opcode": 1
+        }
+      ],
+      "logical_sha256": "45d8d8fc239e2e4e489b8bebf3d27e58da616435f5b14b2d48afc72fd71a2e1e"
+    }
+  ],
+  "gp_initialization": {
+    "entry": 2147828340,
+    "lui_pc": 2147828468,
+    "addiu_pc": 2147828472,
+    "result": 2148777200
+  },
+  "stale_slot_risk": "shared initializer clears +0x104..0x143, while script initialization overwrites only active records; callback removal does not clear thread15",
+  "required_stale_guard": "exactly 16 completed thread visits and thread15 PC 0x8016b928; iteration token changes from 16 to -1 after one extra update",
+  "gp_alias_requirement": "runtime gp must equal 0x8013bcf0 for gp+0x370 == absolute0x8013c060; no arbitrary-GP equivalence claim"
+}

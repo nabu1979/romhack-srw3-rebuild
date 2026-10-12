@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "private_inputs_copied": false,
+  "runtime_reexecuted": false,
+  "public_closure": {
+    "native-fastforward": 33,
+    "native-fastforward-review": 26
+  },
+  "checks": [
+    {
+      "package": "native-fastforward",
+      "mode": "normal",
+      "check": "host",
+      "exit_code": 0,
+      "output_sha256": "c0c95339dfa9b3b5b97011ea33ad46a95e80c6d2b3d8545b95ff44fe4244d3a6",
+      "summary": [
+        "----------------------------------------------------------------------",
+        "Ran 14 tests in 0.456s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "package": "native-fastforward",
+      "mode": "normal",
+      "check": "saved",
+      "exit_code": 0,
+      "output_sha256": "1d0e9e184fc02ee45f33ee108e7fc8ae76c0081cc1fdc7a41e1dd911b54dd224",
+      "summary": [
+        "  \"files\": 31,",
+        "  \"runtime_reexecuted\": false,",
+        "  \"scope\": \"Allowlist file integrity and saved numerical consistency only\"",
+        "}"
+      ]
+    },
+    {
+      "package": "native-fastforward",
+      "mode": "optimized",
+      "check": "host",
+      "exit_code": 0,
+      "output_sha256": "5781657039d02703f029ef6e5cf67044977413599e1494921c5710e834b3aefb",
+      "summary": [
+        "----------------------------------------------------------------------",
+        "Ran 14 tests in 0.492s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "package": "native-fastforward",
+      "mode": "optimized",
+      "check": "saved",
+      "exit_code": 0,
+      "output_sha256": "1d0e9e184fc02ee45f33ee108e7fc8ae76c0081cc1fdc7a41e1dd911b54dd224",
+      "summary": [
+        "  \"files\": 31,",
+        "  \"runtime_reexecuted\": false,",
+        "  \"scope\": \"Allowlist file integrity and saved numerical consistency only\"",
+        "}"
+      ]
+    },
+    {
+      "package": "native-fastforward-review",
+      "mode": "normal",
+      "check": "host",
+      "exit_code": 0,
+      "output_sha256": "5b9cc304475b4a7170eabd275b3d68576550e5f5042d2b75b218ff59375232eb",
+      "summary": [
+        "----------------------------------------------------------------------",
+        "Ran 14 tests in 0.017s",
+        "",
+        "OK (skipped=1)"
+      ]
+    },
+    {
+      "package": "native-fastforward-review",
+      "mode": "normal",
+      "check": "saved",
+      "exit_code": 0,
+      "output_sha256": "77a85413fe989b6d4a114dc365d6bb6ae01aabc35c2835c3dd70738c4ef362b9",
+      "summary": [
+        "  \"private_inputs_required\": false,",
+        "  \"runtime_reexecuted\": false,",
+        "  \"scope\": \"public file/source integrity and saved semantic consistency only; public unittest executes separate synthetic contracts\"",
+        "}"
+      ]
+    },
+    {
+      "package": "native-fastforward-review",
+      "mode": "optimized",
+      "check": "host",
+      "exit_code": 0,
+      "output_sha256": "fc649f485383cfa7f2a3ec07f3ce42a091a55585bf7bd44c20ec9ba97f79a284",
+      "summary": [
+        "----------------------------------------------------------------------",
+        "Ran 14 tests in 0.015s",
+        "",
+        "OK (skipped=1)"
+      ]
+    },
+    {
+      "package": "native-fastforward-review",
+      "mode": "optimized",
+      "check": "saved",
+      "exit_code": 0,
+      "output_sha256": "77a85413fe989b6d4a114dc365d6bb6ae01aabc35c2835c3dd70738c4ef362b9",
+      "summary": [
+        "  \"private_inputs_required\": false,",
+        "  \"runtime_reexecuted\": false,",
+        "  \"scope\": \"public file/source integrity and saved semantic consistency only; public unittest executes separate synthetic contracts\"",
+        "}"
+      ]
+    }
+  ],
+  "scope": "Allowlist-only isolated tree; public host contracts and saved evidence checkers; private original-instruction unittest explicitly skipped in review package"
+}

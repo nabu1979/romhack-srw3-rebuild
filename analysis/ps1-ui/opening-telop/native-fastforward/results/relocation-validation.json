@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "isolated_allowlist_only": true,
+  "private_game_inputs_present": false,
+  "game_reexecuted": false,
+  "records": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        ".",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "output_sha256": "5818fb4d3b096fd0b6f60b406b0ad0fe8e5152b8c767ae7bbf6b125e2edb50d0"
+    },
+    {
+      "command": [
+        "python",
+        "-O",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        ".",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "output_sha256": "f8d8bb9c4d01adacc52a147183bf551696a5166c5aed89c806460b43a8031dc9"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "verify_public.py"
+      ],
+      "returncode": 0,
+      "output_sha256": "21fedd804851f34e0c55644a7b8e34b070cfccc6ce22400c5a71683647d029d9"
+    }
+  ]
+}

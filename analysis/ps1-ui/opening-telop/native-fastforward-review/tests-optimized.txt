@@ -1,0 +1,26 @@
+test_all_synthetic_cases (test_callback.CallbackTests.test_all_synthetic_cases) ... ok
+test_extra_iteration_latch_removed_rejected (test_callback.CallbackTests.test_extra_iteration_latch_removed_rejected) ... ok
+test_inactive_stale_thread_guard_removed_rejected (test_callback.CallbackTests.test_inactive_stale_thread_guard_removed_rejected) ... ok
+test_lost_s2_restore_rejected (test_callback.CallbackTests.test_lost_s2_restore_rejected) ... ok
+test_pressed_skip_guard_removed_rejected (test_callback.CallbackTests.test_pressed_skip_guard_removed_rejected) ... ok
+test_signal_guard_removed_rejected (test_callback.CallbackTests.test_signal_guard_removed_rejected) ... ok
+test_skip_pc_guard_removed_rejected (test_callback.CallbackTests.test_skip_pc_guard_removed_rejected) ... ok
+test_branch_delay_slot_executes (test_mips_model.DelayTests.test_branch_delay_slot_executes) ... ok
+test_jal_and_jr_delays (test_mips_model.DelayTests.test_jal_and_jr_delays) ... ok
+test_load_in_taken_branch_slot (test_mips_model.DelayTests.test_load_in_taken_branch_slot) ... ok
+test_load_one_instruction_delay (test_mips_model.DelayTests.test_load_one_instruction_delay) ... ok
+test_next_write_overrides_delayed_load (test_mips_model.DelayTests.test_next_write_overrides_delayed_load) ... ok
+test_exact_owned_allocation_and_normal_call_sequence (test_public.PublicNativeTests.test_exact_owned_allocation_and_normal_call_sequence) ... ok
+test_inactive_stale_record_does_not_enable_acceleration (test_public.PublicNativeTests.test_inactive_stale_record_does_not_enable_acceleration) ... ok
+test_nonzero_signals_each_suppress_extra (test_public.PublicNativeTests.test_nonzero_signals_each_suppress_extra) ... ok
+test_original_direct_callback_cancellation (test_public.PublicNativeTests.test_original_direct_callback_cancellation) ... ok
+test_r1_held_exactly_one_extra_update (test_public.PublicNativeTests.test_r1_held_exactly_one_extra_update) ... ok
+test_released_r1_and_both_skip_inputs (test_public.PublicNativeTests.test_released_r1_and_both_skip_inputs) ... ok
+test_second_pass_cannot_repeat_if_helpers_change_count_to_zero (test_public.PublicNativeTests.test_second_pass_cannot_repeat_if_helpers_change_count_to_zero) ... ok
+test_skip_tail_pcs_do_not_accelerate (test_public.PublicNativeTests.test_skip_tail_pcs_do_not_accelerate) ... ok
+test_thread_count_is_reread_after_callee (test_public.PublicNativeTests.test_thread_count_is_reread_after_callee) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.158s
+
+OK

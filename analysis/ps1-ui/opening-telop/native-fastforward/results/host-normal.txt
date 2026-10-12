@@ -1,0 +1,19 @@
+test_count_and_palette (test_native.NativeTests.test_count_and_palette) ... ok
+test_dynamic_count (test_native.NativeTests.test_dynamic_count) ... ok
+test_dynamic_pointer (test_native.NativeTests.test_dynamic_pointer) ... ok
+test_loop_bound_negative (test_native.NativeTests.test_loop_bound_negative) ... ok
+test_policy (test_native.NativeTests.test_policy) ... ok
+test_size (test_native.NativeTests.test_size) ... ok
+test_stale_pc_inactive (test_native.NativeTests.test_stale_pc_inactive) ... ok
+test_clear_region_collision (test_patch.PatchTests.test_clear_region_collision) ... ok
+test_placement_collision (test_patch.PatchTests.test_placement_collision) ... ok
+test_unsafe_output (test_patch.PatchTests.test_unsafe_output) ... ok
+test_wrong_original (test_patch.PatchTests.test_wrong_original) ... ok
+test_candidate_only_cli (test_source_contract.SourceContractTests.test_candidate_only_cli) ... ok
+test_cold_boot_never_loads_snapshot_or_installs (test_source_contract.SourceContractTests.test_cold_boot_never_loads_snapshot_or_installs) ... ok
+test_observers_do_not_control_cpu_or_ram (test_source_contract.SourceContractTests.test_observers_do_not_control_cpu_or_ram) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.404s
+
+OK

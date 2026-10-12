@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "stage": "Four UI requirements: comparison checkpoint, narration runtime prototype and separate hold-to-fast-forward runtime prototype",
+  "stage": "Four UI comparison history plus opening-only native implementation and copied-disc natural boot",
   "component_methods_per_mode": 108,
   "saved_package_methods_per_mode": 9,
   "modes": [
@@ -279,6 +279,10 @@
     "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
     "opening-telop/fastforward-prototype/publication_manifest.json": "26b8fb5bb7aef471e2a6c58ecb3642aa7109119ed2345a61707761754ed92d5b",
     "opening-telop/fastforward-review/publication_manifest.json": "dd0b6a0d2587acb0dfec26c472b8d8760edc579be3b6f71dc5abd8a8d7870185",
+    "opening-telop/native-disc-patch/distribution-patch/publication_manifest.json": "42636f05c7802150c4033ac88e7c9780ceb55f281cb08edfb0e414808f34089c",
+    "opening-telop/native-disc-patch/publication_manifest.json": "87d63be6b7afd53486ba33739dd3b4abcd93d50482c8987ef04cda9d5240bcff",
+    "opening-telop/native-fastforward/publication_manifest.json": "0bf7d68ae964048247d8a744dea9b4912639719535456397775a74f35be3e28c",
+    "opening-telop/native-fastforward-review/publication_manifest.json": "c238e2951bebc09e5889430a2b00110edde4c69e0ebf91b98f68d39eb2b2e56f",
     "opening-telop/prototype-minimal/publication_manifest.json": "a3a7c178336afdfa4464e304a2db83a43b3acf89bff33d89e8a6c2b10e80eb7e",
     "opening-telop/prototype-review/publication_manifest.json": "cd2cc22072b1e38c71c0d1be70ea518f5dd944207038a84681465283c386a086",
     "review-title-frames/publication_manifest.json": "ec1eaf9f38d538e56d4ac36a354315191158c27e60496a43154af574ef929e70"
@@ -290,7 +294,7 @@
     "ps1": 973
   },
   "host_test_methods_per_mode_comparison_checkpoint": 117,
-  "permanent_game_patch_implemented": false,
+  "permanent_game_patch_implemented": true,
   "minimal_opening_runtime_prototype": {
     "status": "PASS_WITH_LIMITS",
     "report": "opening-telop/prototype-minimal/README.md",
@@ -398,5 +402,119 @@
         "private_inputs": "Eight recorded run directories, original boot.exe and 3_SCE.BIN only; no emulator/BIOS/disc dependency"
       }
     ]
+  },
+  "permanent_game_patch_scope": "Opening telop only in separate test media; other UI and combat changes not integrated",
+  "all_four_ui_features_implemented": false,
+  "opening_native_implementation": {
+    "status": "PASS_WITH_LIMITS",
+    "report": "opening-telop/native-fastforward/README.md",
+    "review": "opening-telop/native-fastforward-review/AUDIT.md",
+    "media": "opening-telop/native-disc-patch/README.md",
+    "native_bytes": 416,
+    "exe_changed_bytes": 323,
+    "scenario_changed_bytes": 6,
+    "additional_static_or_heap_ram_bytes": 0,
+    "stack_frame_bytes": 32,
+    "extra_save_slot": "existing SP+0x1c for s2",
+    "snapshot_passes": 5,
+    "cold_boot_passes": 1,
+    "initial_failed_process_trials": 2,
+    "total_process_trials": 8,
+    "cold_boot_logical_updates": 5497,
+    "cold_boot_callbacks": 2764,
+    "separate_startup_updates": 2,
+    "common_visual_object_updates": 5495,
+    "common_subvm_invocations": 135388,
+    "cold_boot_observer_pc_gpr_ram_writes": 0,
+    "loaded_exe_payload_bytes": 1228800,
+    "loaded_scene_block_bytes": 10880,
+    "changed_raw_sectors": [
+      230477,
+      230478,
+      232099
+    ],
+    "independent_private_instruction_cases": 132,
+    "independent_semantic_negatives": 12,
+    "public_source_revalidation_results": [
+      {
+        "optimized": false,
+        "host_test_methods": {
+          "native-fastforward": 14,
+          "native-fastforward-review": 14,
+          "native-disc-patch": 20,
+          "native-disc-patch/distribution-patch": 13
+        },
+        "skipped": 0,
+        "review_private_original_comparison_excluded_from_public_suite": true,
+        "public_only_validation": true,
+        "private_data_available": false,
+        "new_emulator_runs": 0
+      },
+      {
+        "optimized": true,
+        "host_test_methods": {
+          "native-fastforward": 14,
+          "native-fastforward-review": 14,
+          "native-disc-patch": 20,
+          "native-disc-patch/distribution-patch": 13
+        },
+        "skipped": 0,
+        "review_private_original_comparison_excluded_from_public_suite": true,
+        "public_only_validation": true,
+        "private_data_available": false,
+        "new_emulator_runs": 0
+      }
+    ],
+    "new_emulator_runs_for_publication_revalidation": 0,
+    "hardware_other_emulator_all_scene_audio_audition_verified": false,
+    "other_ui_and_combat_integrated": false,
+    "relocated_saved_raw_revalidation": [
+      {
+        "optimized": false,
+        "check": "producer-six",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": false,
+        "check": "independent-callback",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": false,
+        "check": "independent-cold",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "check": "producer-six",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "check": "independent-callback",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "check": "independent-cold",
+        "saved_report_equal": true,
+        "new_game_runs": 0
+      }
+    ],
+    "chd_packaging": {
+      "chdman_version": "0.276",
+      "chd_bytes": 347567705,
+      "chd_sha256": "5e704e60b861a1e38e1d1c62ebdc5d6b1913c7ffeaa5022d19857ef8feffe6b0",
+      "roundtrip_bin_sha256": "9e0205243a6fc54beafe5a08969b74739d1bd82ee8b484de7b566532a2151a1d",
+      "bin_roundtrip_byte_equal": true,
+      "cue_track_index_lines_equal": true,
+      "chd_verify_pass": true,
+      "fresh_outputs_only": true
+    }
   }
 }

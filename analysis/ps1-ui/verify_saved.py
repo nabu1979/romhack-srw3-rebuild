@@ -66,6 +66,6 @@ def main():
         require(name not in seen,'Duplicate SHA path');seen[name]=sha
         require(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==sha,'SHA mismatch: '+name)
     require(seen==expected,'SHA file set differs from manifest')
-    print('PASS: saved UI evidence integrity; bounded observations only, comparison and independent runtime prototype only; no permanent patch or all-game claim')
+    print('PASS: aggregate saved UI file integrity and initial comparison facts; use native child validators for later opening-only implementation; no all-game claim')
 
 if __name__=='__main__':main()
