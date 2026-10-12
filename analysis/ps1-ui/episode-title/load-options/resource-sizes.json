@@ -1,0 +1,184 @@
+{
+  "schema": "srw3-load-candidate-static-v2",
+  "scope": "Static sizes and bounded independent decode; optional existing observation linkage, no new game run or timing measurement",
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "inventory": "a7d47b71c51b6292166d1e9525032aa6e743d2459bd5f34032e2d272ed718848",
+    "decoder": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e",
+    "events": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891"
+  },
+  "instruction_gate_count": 25,
+  "formulas": {
+    "archive_stride_bytes": 8,
+    "record_file_offset": "index * 8 + first_relative_offset",
+    "record_logical_bytes": "second_relative_offset - first_relative_offset + 4",
+    "payload_sectors": "ceil((sector_offset + logical_bytes) / 2048)",
+    "uncached_index_sectors": "ceil((index + 2) * 8 / 2048)"
+  },
+  "resources": [
+    {
+      "file_name": "EFFECT.BIN",
+      "file_id": 17,
+      "record_index": 189,
+      "file_lba": 212756,
+      "file_bytes": 3008393,
+      "file_sha256": "d67c30b389dbc973228695671b8bcd1cdbd17c12327a9866458bfa75236affeb",
+      "record_file_offset": 2442785,
+      "record_logical_bytes": 7928,
+      "payload_lba": 213948,
+      "payload_sector_offset": 1569,
+      "payload_sectors_from_loader_formula": 5,
+      "index_sectors_if_not_cached": 1,
+      "decoded_streams": []
+    },
+    {
+      "file_name": "P_KOM.PAC",
+      "file_id": 2,
+      "record_index": null,
+      "file_lba": 229752,
+      "file_bytes": 27939,
+      "file_sha256": "e3bc7eb1f1b40780832761491472564e8eb01decb47892a5952bd523e5836f45",
+      "record_file_offset": 0,
+      "record_logical_bytes": 27939,
+      "payload_lba": 229752,
+      "payload_sector_offset": 0,
+      "payload_sectors_from_loader_formula": 14,
+      "index_sectors_if_not_cached": 0,
+      "decoded_streams": [
+        {
+          "record_stream_offset": 0,
+          "compressed_consumed_bytes": 27939,
+          "compressed_sha256": "e3bc7eb1f1b40780832761491472564e8eb01decb47892a5952bd523e5836f45",
+          "decoded_bytes": 65664,
+          "decoded_sha256": "af015afef671a9ebf6bd374c034d0fb62006f91039c74402f612b40abd3c44b4"
+        }
+      ]
+    },
+    {
+      "file_name": "3_MAP.BIN",
+      "file_id": 1,
+      "record_index": 0,
+      "file_lba": 156448,
+      "file_bytes": 296600,
+      "file_sha256": "e5f4c77348691aed14ea62a8014f70f69f7eac096bc37e76ac90e5cb343b94b0",
+      "record_file_offset": 888,
+      "record_logical_bytes": 1498,
+      "payload_lba": 156448,
+      "payload_sector_offset": 888,
+      "payload_sectors_from_loader_formula": 2,
+      "index_sectors_if_not_cached": 1,
+      "decoded_streams": [
+        {
+          "record_stream_offset": 74,
+          "compressed_consumed_bytes": 710,
+          "compressed_sha256": "bdec66d486f3f442f9c70fe18a7d6f2c920fb2fe150cd5948bb4c96141ee476d",
+          "decoded_bytes": 1420,
+          "decoded_sha256": "08d322f4598f97586ac99849901cdb9233a63f0fe27a5cd586412da99f4b21ab"
+        },
+        {
+          "record_stream_offset": 788,
+          "compressed_consumed_bytes": 710,
+          "compressed_sha256": "bdec66d486f3f442f9c70fe18a7d6f2c920fb2fe150cd5948bb4c96141ee476d",
+          "decoded_bytes": 1420,
+          "decoded_sha256": "08d322f4598f97586ac99849901cdb9233a63f0fe27a5cd586412da99f4b21ab"
+        }
+      ]
+    },
+    {
+      "file_name": "3_BANK.BIN",
+      "file_id": 0,
+      "record_index": 9,
+      "file_lba": 156055,
+      "file_bytes": 804616,
+      "file_sha256": "99276266b656f0648cc15b8ef8f4f1518e4be139fa45d00400ae573ac43e2be0",
+      "record_file_offset": 282407,
+      "record_logical_bytes": 28514,
+      "payload_lba": 156192,
+      "payload_sector_offset": 1831,
+      "payload_sectors_from_loader_formula": 15,
+      "index_sectors_if_not_cached": 1,
+      "decoded_streams": [
+        {
+          "record_stream_offset": 1030,
+          "compressed_consumed_bytes": 27484,
+          "compressed_sha256": "890fb944639bfc192aab086502631318d5c195918632da22554db6e334979e4e",
+          "decoded_bytes": 60416,
+          "decoded_sha256": "a40d4c82dcad1f11a19acdebaab62b26d4be16bb6bf8bbb979ee4d09c1467180"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "inputs_unchanged": true,
+    "synthetic_boundary_tests_passed": 3,
+    "game_run": false,
+    "decoded_payload_saved": false,
+    "input_modified": false
+  },
+  "limits": [
+    "Static size rows do not establish runtime read counts or cache-pointer values.",
+    "Equal MAP stream outputs do not establish removable consumer side effects.",
+    "Decoded length alone is not peak RAM usage; timings and gain are unmeasured."
+  ],
+  "async_index_reads": {
+    "file_name": "EFFECT.BIN",
+    "header_lba": 212756,
+    "header_sectors_per_request": 1,
+    "observed_header_request_count": 3,
+    "header_read_return_pc": "0x8005a504",
+    "payload_read_return_pc": "0x8005a560",
+    "index_basis": "Unique original-table match to observed payload LBA, byte offset, and sector count; not direct index-field observation",
+    "searched_index_range_inclusive": [
+      0,
+      254
+    ],
+    "static_source_spans": [
+      {
+        "start": "0x8005a2f0",
+        "end_exclusive": "0x8005a418",
+        "sha256": "f473fef50ca4b1b03d2277b71230a10b0326eb70e1561e166dc4f87665331a27"
+      },
+      {
+        "start": "0x8005a4cc",
+        "end_exclusive": "0x8005a584",
+        "sha256": "a603a408cb04c6fb148222ac7420fee16c7deb320e76203c504b20b8984798f6"
+      },
+      {
+        "start": "0x8005a584",
+        "end_exclusive": "0x8005a808",
+        "sha256": "17b9debba1512d3827a727d91bf04bcf7fd077886891b45ca74b1242f8f81710"
+      }
+    ],
+    "matches": [
+      {
+        "inferred_index": 179,
+        "record_file_offset": 2263351,
+        "record_logical_bytes": 24587,
+        "payload_lba": 213861,
+        "payload_sector_offset": 311,
+        "payload_sectors": 13,
+        "candidate_index_count": 1
+      },
+      {
+        "inferred_index": 180,
+        "record_file_offset": 2287938,
+        "record_logical_bytes": 15178,
+        "payload_lba": 213873,
+        "payload_sector_offset": 322,
+        "payload_sectors": 8,
+        "candidate_index_count": 1
+      },
+      {
+        "inferred_index": 181,
+        "record_file_offset": 2303116,
+        "record_logical_bytes": 3909,
+        "payload_lba": 213880,
+        "payload_sector_offset": 1164,
+        "payload_sectors": 3,
+        "candidate_index_count": 1
+      }
+    ],
+    "cache_reuse_safe_or_implemented": false
+  }
+}

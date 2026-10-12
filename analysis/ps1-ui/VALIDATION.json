@@ -1267,5 +1267,45 @@
       "sfc": 501,
       "ps1": 973
     }
+  },
+  "loading_boundary_measurement_and_options": {
+    "status": "PASS_BOUNDED_READ_ONLY_PROFILE",
+    "report": "episode-title/load-boundary-capture/REPORT_ja.md",
+    "independent_review": "episode-title/load-boundary-review/REPORT_ja.md",
+    "options": "episode-title/load-options/CANDIDATE_COMPARISON_ja.md",
+    "async_header_mapping": "episode-title/load-options/ASYNC_INDEX_READS_ja.md",
+    "additional_emulator_launches": 1,
+    "ram_writes": 0,
+    "register_writes": 0,
+    "snapshot_restore": false,
+    "original_native_and_save_inputs_unchanged": true,
+    "focus_vsyncs": 377,
+    "focus_guest_cycles": 212690496,
+    "focus_read_calls": 14,
+    "focus_read_sectors": 93,
+    "decoder_calls": 12,
+    "decoder_guest_cycles_inclusive": 6602727,
+    "decoder_output_bytes": 277353,
+    "post_map_sound_wait_excluded_vsyncs": 162,
+    "post_map_read_sectors_excluded": 120,
+    "sync_two_stage_reads_confirmed": 3,
+    "effect_index_sector_additional_reads": 3,
+    "async_index_mapping_method": "Static original control flow and unique original table match to observed payload LBA/offset/sector count; not a directly logged index",
+    "async_indices": [
+      179,
+      180,
+      181
+    ],
+    "cache_implemented": false,
+    "safe_cache_owner_confirmed": false,
+    "predicted_speedup": null,
+    "unit": "Redux guest cycles and VSync; no real-PS1 seconds conversion",
+    "producer_tests_normal_optimized": 10,
+    "independent_tests_normal_optimized": 12,
+    "static_resource_tests_normal_optimized": 3,
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
   }
 }

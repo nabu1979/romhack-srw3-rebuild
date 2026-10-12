@@ -108,6 +108,8 @@ SFCの「ブリーフィング→暗転→タイトル→回転しながらmap�
 
 2026-10-12 本人は反復fadeを除いた確認動画を了承し、残る読込み待ちについて他の技術も含めて改善検討を指定した。短fade改善の見た目受入れとして記録する。完成物PS1必須は継続し、CD読込・展開・転送・同期待ちを分解してPS1上で成立する案を比較する。常設統合や最大短縮量の確定を意味しない。
 
+[長loadの1回読取計測](../analysis/ps1-ui/episode-title/load-boundary-capture/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/episode-title/load-boundary-review/REPORT_ja.md)で、黒に対応する377VSyncのVM区間は14read・93sector、decoder12回は観測guest cyclesの約3.1%と確認した。黒後の音待ち162VSync・120sectorは別集計。[技術候補比較](../analysis/ps1-ui/episode-title/load-options/CANDIDATE_COMPARISON_ja.md)と[非同期索引の照合](../analysis/ps1-ui/episode-title/load-options/ASYNC_INDEX_READS_ja.md)では、EFFECT189で取得する先頭索引sectorを179/180/181でも再取得すると判明。次の最小候補は索引保持だが、安全な保持先・寿命・失効条件を確認してから可逆A/Bへ進む。cache未実装・短縮量未確定で、実機秒への外挿はしない。原本/native/save不変、新RAM書込み0。
+
 ## UI-003 顔・会話枠をF準拠に置換
 
 2026-10-11 本人指定。まずブリーフィングの顔・会話を囲むフレームをFのものへ置き換え、可能な範囲で他画面のフレームも置換する。顔グラフィック本体や台詞の変更ではない。

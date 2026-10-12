@@ -1,0 +1,93 @@
+{
+  "schema": "srw3-load-boundary-independent-audit-v1",
+  "status": "PASS_WITH_MEASUREMENT_LIMITS",
+  "input_record_sha256": {
+    "events.jsonl": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891",
+    "prepared.json": "0462c657934a6bb35e4e46e2bfd3c745a6f3b3299e67d0a5405197158ae5878d",
+    "run.json": "a036b7c751ee6e7fe9e08c35be913f41b2088ad20bbca78669556051a81d0c28",
+    "analysis-core.json": "7fb7c70071fbc27a2790088ff797b9f454690e39125101034451701c55df01ae"
+  },
+  "source_integrity": {
+    "protected_input_count": 14,
+    "protected_code_spans": 15,
+    "instruction_gates": 53,
+    "observed_call_sites_checked": 59,
+    "source_sha256": {
+      "observer": "347f0a0b27d80a3a37bc719c738ec3e451221e0f055c79c47c54f66cac8f7c03",
+      "contract": "4d3db2a1ef998e8513b17b8a392171595231508f4ff02ef7819793330fb18916",
+      "preparer": "5e124bbcfd4eed9ad4fab8f50eeb79f6d4a6b97598608380b1d6aad5d23c927f",
+      "runner": "5a865b9759c44b91074343f8199ea5439e0d03ff862b9b125add0a77a0501da0"
+    },
+    "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "saves_unchanged": true
+  },
+  "producer_public_aggregate": {
+    "sha256": "8ee5b7f989439c6220990ba6decb3bb091bcfa0bdb60effb1b04f091fb59ea5c",
+    "stages": [
+      {
+        "name": "main_resource_loading",
+        "vsync_delta": 357,
+        "guest_cycles": 201644882
+      },
+      {
+        "name": "display_preparation_tail",
+        "vsync_delta": 20,
+        "guest_cycles": 11045614
+      },
+      {
+        "name": "post_map_sound_wait_excluded_from_black_focus",
+        "vsync_delta": 162,
+        "guest_cycles": 91433926
+      }
+    ],
+    "no_private_absolute_paths_or_raw_event_rows": true
+  },
+  "whole_trace": {
+    "events": 8159,
+    "calls": 3536,
+    "reads": 16,
+    "sectors": 213,
+    "stop_frame": 10122,
+    "guest_cycles": 304124422,
+    "partition_sum": 304124422
+  },
+  "focus": {
+    "start_frame": 9583,
+    "stop_frame": 9960,
+    "vsync_delta": 377,
+    "guest_cycles": 212690496,
+    "calls": 2094,
+    "reads": 14,
+    "sectors": 93,
+    "bytes": 190464,
+    "exclusive_partition_guest_cycles": {
+      "loader_or_initializer_remainder": 26982821,
+      "cd_command_read_or_completion_call": 75548784,
+      "cd_sector_driver_call": 78678,
+      "decoder_inclusive_unobserved_interrupts": 6602727,
+      "gpu_upload_queue_or_other_api_call": 1705679,
+      "gpu_sync_call": 45914,
+      "vm_scheduler_or_uninstrumented_remainder": 101725893
+    }
+  },
+  "checks": [
+    "source binding and no observed mutation API",
+    "input and original/save digest identity",
+    "full-trace LIFO/PC/SP/stack identity",
+    "monotonic guest/frame/host clocks",
+    "read ID and nonoverlapping completed request lifetimes",
+    "every sector count/destination/LBA cursor and completion flags",
+    "independent immediate-child subtraction timing partition",
+    "corrected producer phase timings and target two-stage extents"
+  ],
+  "limits": [
+    "No emulator launch by this audit.",
+    "Source review and digests establish this recorded observer, not arbitrary future observer safety.",
+    "VM boundary window is not an independent pixel measurement of the complete black-screen duration.",
+    "Redux guest cycles and VSync deltas are not real-PS1 seconds.",
+    "Disjoint instrumented-call partition does not identify exclusive CPU/CD/GPU activity.",
+    "GPU call return is not proof of DMA/GPU transfer completion; unmeasured activity remains unmeasured.",
+    "Measured observer callback time is whole-boot accumulated time, excludes the currently finishing callback and setup/shutdown, and is not focus-window overhead.",
+    "Old private analysis.json used stale Setloc matches and full-run scope; it is superseded and must not be published."
+  ]
+}

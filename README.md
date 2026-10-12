@@ -182,6 +182,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [暗転計測](analysis/ps1-ui/episode-title/fade-timing/MEASUREMENT_ja.md)で全画面減光4回・完全黒3区間を確認し、[長黒の読取分類](analysis/ps1-ui/episode-title/black-wait-control/REPORT_ja.md)では同期読込・展開・描画準備を同定した。削れる固定待ちの根拠は得ていない。[短fade3箇所のRAM候補](analysis/ps1-ui/episode-title/fade-control/REPORT_ja.md)を追加1起動で試し、palette準備と配置・eventを保って再暗転を除いた。[独立監査](analysis/ps1-ui/episode-title/fade-control-review/REPORT_ja.md)と[実音動画監査](analysis/ps1-ui/episode-title/fade-video-review/REPORT_ja.md)を通過し、約55秒の確認動画を非公開Driveへ保存・全byte readbackした。初回ロードの黒約6.4秒は残る。本人は短fade改善を受け入れ、次に読込み待ちの改善検討を指定した。候補は常設未完で、45更新の短縮は後続入力待ちに吸収され、動画全体は短くなっていない。
 
+[長loadの1回読取計測](analysis/ps1-ui/episode-title/load-boundary-capture/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/load-boundary-review/REPORT_ja.md)で、黒に対応する377VSyncのVM区間は14read・93sector、decoder12回は観測guest cyclesの約3.1%と確認した。黒後の音待ち162VSync・120sectorは別集計。[技術候補比較](analysis/ps1-ui/episode-title/load-options/CANDIDATE_COMPARISON_ja.md)と[非同期索引の照合](analysis/ps1-ui/episode-title/load-options/ASYNC_INDEX_READS_ja.md)では、EFFECT189で取得する先頭索引sectorを179/180/181でも再取得すると判明。次の最小候補は索引保持だが、安全な保持先・寿命・失効条件を確認してから可逆A/Bへ進む。cache未実装・短縮量未確定で、実機秒への外挿はしない。原本/native/save不変、新RAM書込み0。
+
 ## リポジトリ上の扱い
 
 市販ゲームのROM、ディスクイメージ、BIOS、その他権利者のゲームデータそのものはリポジトリに保存しない。解析結果、ツール、パッチ、ドキュメント等を管理対象とする。

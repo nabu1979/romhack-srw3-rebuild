@@ -1,0 +1,414 @@
+{
+  "schema": "srw3-load-resource-aggregate-v1",
+  "runtime_executed": true,
+  "emulator_launch_count": 1,
+  "measurement": {
+    "unit": "Redux guest cycles and GPU VSync counts",
+    "focus_cycles": 212690496,
+    "focus_vsyncs": 377,
+    "focus_start_fetch": 2147552233,
+    "focus_end_fetch": 2147552326,
+    "terminal_fetch": 2147552375,
+    "live_black_pixel_edges_measured": false,
+    "source_video_alignment": "VM and frame boundaries aligned with previous A/V observations; approximately 0.06 seconds before first80 is excluded."
+  },
+  "stages": [
+    {
+      "name": "main_resource_loading",
+      "start_frame": 9583,
+      "end_frame": 9940,
+      "vsync_delta": 357,
+      "guest_cycles": 201644882,
+      "read_calls": 14,
+      "read_sectors": 93,
+      "read_bytes": 190464,
+      "decoder_calls": 10,
+      "decoder_input_bytes": 108561,
+      "decoder_output_bytes": 259589,
+      "decoder_guest_cycles_inclusive": 6218258
+    },
+    {
+      "name": "display_preparation_tail",
+      "start_frame": 9940,
+      "end_frame": 9960,
+      "vsync_delta": 20,
+      "guest_cycles": 11045614,
+      "read_calls": 0,
+      "read_sectors": 0,
+      "read_bytes": 0,
+      "decoder_calls": 2,
+      "decoder_input_bytes": 4460,
+      "decoder_output_bytes": 17764,
+      "decoder_guest_cycles_inclusive": 384469
+    },
+    {
+      "name": "post_map_sound_wait_excluded_from_black_focus",
+      "start_frame": 9960,
+      "end_frame": 10122,
+      "vsync_delta": 162,
+      "guest_cycles": 91433926,
+      "read_calls": 2,
+      "read_sectors": 120,
+      "read_bytes": 245760,
+      "decoder_calls": 0,
+      "decoder_input_bytes": 0,
+      "decoder_output_bytes": 0,
+      "decoder_guest_cycles_inclusive": 0
+    }
+  ],
+  "synchronous_resources": [
+    {
+      "file_id": 17,
+      "resource": "EFFECT.BIN",
+      "index": 189,
+      "whole_file": false,
+      "metadata_pointer": 4294967295,
+      "call_guest_cycles": 20506120,
+      "call_vsync_delta": 36,
+      "read_operations": 2,
+      "read_sectors": 6,
+      "work_buffer": 2149318656,
+      "output_buffer": 2149384192,
+      "index_header": {
+        "lba": 212756,
+        "sectors": 1,
+        "bytes": 2048,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 10125147,
+          "vsync_delta": 18
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 7904407,
+          "vsync_delta": 14,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 973928,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 0,
+          "vsync_delta": 0
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215400,
+          "vsync_delta": 2
+        }
+      },
+      "payload": {
+        "lba": 213948,
+        "sectors": 5,
+        "bytes": 10240,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 9434059,
+          "vsync_delta": 16
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 6315949,
+          "vsync_delta": 11,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968236,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 903107,
+          "vsync_delta": 1
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215355,
+          "vsync_delta": 2
+        }
+      }
+    },
+    {
+      "file_id": 2,
+      "resource": "P_KOM.PAC",
+      "index": null,
+      "whole_file": true,
+      "metadata_pointer": null,
+      "call_guest_cycles": 12951833,
+      "call_vsync_delta": 23,
+      "read_operations": 1,
+      "read_sectors": 14,
+      "work_buffer": 2149318656,
+      "output_buffer": null,
+      "payload": {
+        "lba": 229752,
+        "sectors": 14,
+        "bytes": 28672,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 12950335,
+          "vsync_delta": 23
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 7800053,
+          "vsync_delta": 14,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968382,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 2935112,
+          "vsync_delta": 5
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215356,
+          "vsync_delta": 2
+        }
+      }
+    },
+    {
+      "file_id": 1,
+      "resource": "3_MAP.BIN",
+      "index": 0,
+      "whole_file": false,
+      "metadata_pointer": 4294967295,
+      "call_guest_cycles": 23052068,
+      "call_vsync_delta": 40,
+      "read_operations": 2,
+      "read_sectors": 3,
+      "work_buffer": 2149318656,
+      "output_buffer": 2149384192,
+      "index_header": {
+        "lba": 156448,
+        "sectors": 1,
+        "bytes": 2048,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 14245682,
+          "vsync_delta": 25
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 12030622,
+          "vsync_delta": 21,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968253,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 0,
+          "vsync_delta": 0
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215395,
+          "vsync_delta": 2
+        }
+      },
+      "payload": {
+        "lba": 156448,
+        "sectors": 2,
+        "bytes": 4096,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 8635764,
+          "vsync_delta": 15
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 6194916,
+          "vsync_delta": 11,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968214,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 225793,
+          "vsync_delta": 0
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215449,
+          "vsync_delta": 2
+        }
+      }
+    },
+    {
+      "file_id": 0,
+      "resource": "3_BANK.BIN",
+      "index": 9,
+      "whole_file": false,
+      "metadata_pointer": 4294967295,
+      "call_guest_cycles": 23371418,
+      "call_vsync_delta": 41,
+      "read_operations": 2,
+      "read_sectors": 16,
+      "work_buffer": 2149318656,
+      "output_buffer": 2149384192,
+      "index_header": {
+        "lba": 156055,
+        "sectors": 1,
+        "bytes": 2048,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 8450164,
+          "vsync_delta": 15
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 6235089,
+          "vsync_delta": 11,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968277,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 0,
+          "vsync_delta": 0
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215386,
+          "vsync_delta": 2
+        }
+      },
+      "payload": {
+        "lba": 156192,
+        "sectors": 15,
+        "bytes": 30720,
+        "mode": 128,
+        "setloc_to_handshake": {
+          "guest_cycles": 11584817,
+          "vsync_delta": 20
+        },
+        "seek_command_wrapper": {
+          "guest_cycles": 6208567,
+          "vsync_delta": 11,
+          "return_value": 1
+        },
+        "read_request_to_first_committed": {
+          "guest_cycles": 968245,
+          "vsync_delta": 2
+        },
+        "first_to_last_committed": {
+          "guest_cycles": 3161178,
+          "vsync_delta": 5
+        },
+        "last_committed_to_handshake": {
+          "guest_cycles": 1215415,
+          "vsync_delta": 2
+        }
+      }
+    }
+  ],
+  "asynchronous_read_group": {
+    "read_calls": 7,
+    "sectors": 54,
+    "bytes": 110592,
+    "effect_first_lba_repeated_read_calls": 3,
+    "effect_first_lba": 212756,
+    "header_semantics_of_async_repeats_proven_in_this_report": false,
+    "mode_values": [
+      128
+    ]
+  },
+  "header_candidate_budget": {
+    "confirmed_sync_header_reads": 3,
+    "header_sectors_total": 3,
+    "header_bytes_total": 6144,
+    "header_setloc_to_handshake_guest_cycles_sum": 32820993,
+    "header_vsync_deltas_sum": 58,
+    "index_reader_prefix_request_bytes_by_resource": {
+      "17": 1528,
+      "1": 16,
+      "0": 88
+    },
+    "prefix_request_bytes_total": 1632,
+    "safe_free_memory_identified": false,
+    "cache_lifetime_proven": false,
+    "predicted_speedup": null
+  },
+  "core_totals": {
+    "read_calls": 14,
+    "read_sectors": 93,
+    "read_bytes": 190464,
+    "decoder_calls": 12,
+    "decoder_input_bytes": 113021,
+    "decoder_output_bytes": 277353,
+    "decoder_guest_cycles_inclusive": 6602727,
+    "gpu_api": {
+      "gpu_load_image": {
+        "calls": 383,
+        "guest_cycles_inclusive": 970199,
+        "vsync_delta_sum": 0,
+        "requested_transfer_bytes_sum": 3050972
+      },
+      "gpu_store_image": {
+        "calls": 0,
+        "guest_cycles_inclusive": 0,
+        "vsync_delta_sum": 0,
+        "requested_transfer_bytes_sum": 0
+      },
+      "gpu_move_image": {
+        "calls": 0,
+        "guest_cycles_inclusive": 0,
+        "vsync_delta_sum": 0,
+        "requested_transfer_bytes_sum": 0
+      },
+      "gpu_draw_sync": {
+        "calls": 163,
+        "guest_cycles_inclusive": 45914,
+        "vsync_delta_sum": 0,
+        "requested_transfer_bytes_sum": 0
+      }
+    }
+  },
+  "disjoint_instrumented_stack_partition_guest_cycles": {
+    "vm_scheduler_or_uninstrumented_remainder": 101725893,
+    "loader_or_initializer_remainder": 26982821,
+    "cd_command_read_or_completion_call": 75548784,
+    "cd_sector_driver_call": 78678,
+    "decoder_inclusive_unobserved_interrupts": 6602727,
+    "gpu_upload_queue_or_other_api_call": 1705679,
+    "gpu_sync_call": 45914
+  },
+  "host_observer": {
+    "focus_wall_seconds_including_overhead": 6.787519991,
+    "whole_boot_measured_callback_seconds": 0.571049833,
+    "whole_boot_callback_count": 87095,
+    "not_emulated_time": true,
+    "not_all_host_overhead_measured": true
+  },
+  "validation": {
+    "static_span_count": 15,
+    "instruction_gates": 53,
+    "cycle_decreases": 0,
+    "all_recorded_sector_counts_match_requests": true,
+    "decoder_pointer_lengths_match_return": true,
+    "call_stack_closed_at_focus_and_stop": true,
+    "call_entry_and_return_sp_match": true,
+    "timing_partition_conserves_focus_duration": true,
+    "original_and_native_inputs_unchanged": true,
+    "private_cards_unchanged": {
+      "1": true,
+      "2": true
+    },
+    "ram_writes": 0,
+    "register_writes": 0,
+    "snapshot_restore": false,
+    "observer_sha256": "347f0a0b27d80a3a37bc719c738ec3e451221e0f055c79c47c54f66cac8f7c03",
+    "events_sha256": "f16bddacafa08c3746e3d59aa95d216bac4f459bca8b5af0cc13438e5fa1f891",
+    "run_sha256": "a036b7c751ee6e7fe9e08c35be913f41b2088ad20bbca78669556051a81d0c28"
+  },
+  "limits": [
+    "Guest cycles and VSync deltas are Redux measurements, not real PS1 time.",
+    "Read-call to first sector includes command/start/latency and is not pure mechanical seek.",
+    "Seek command wrapper elapsed time is not hardware seek-only time.",
+    "The disjoint timing partition follows instrumented calls, not a complete CPU/IO stall profile; unobserved interrupts remain inside their interrupted function.",
+    "Sector transfer overlaps device activity; sector-driver call time is not the whole CD transfer interval.",
+    "GPU API/queue/sync calls cover the checked functions, not every DMA/IRQ/GPU operation.",
+    "First approximately 0.06 seconds of previously observed full black precedes the measured first80; focus ends at the final91 display-preparation boundary. The full run additionally continued to pre-title load completion; those later calls are excluded here.",
+    "A single scene does not establish cross-scene cache lifetime, free RAM, or cache speedup.",
+    "Async state transitions and low-level async command lifecycle were not exhaustively instrumented; unclassified scheduler time is not pure CPU time.",
+    "Index metadata buffers share resource scratch space in the current loader; a cache requires dedicated lifetime and invalidation analysis.",
+    "The optional prefix sizes are the original first-read request before sector rounding, not a proven ready-to-install cache layout."
+  ]
+}
