@@ -1233,5 +1233,39 @@
       "sfc": 501,
       "ps1": 973
     }
+  },
+  "title_fade_feedback_and_bounded_candidate": {
+    "status": "PASS_BOUNDED_RUNTIME_CANDIDATE",
+    "feedback_date": "2026-10-12",
+    "prior_full_scene_dim_events": 4,
+    "prior_strict_black_intervals": 3,
+    "initial_loading_black_kept": true,
+    "removable_long_black_wait_demonstrated": false,
+    "short_fade_sites": 3,
+    "instruction_word_sites": 5,
+    "instruction_unique_changed_bytes": 10,
+    "instruction_scope_bytes": 20,
+    "english_geometry_bytes": 6,
+    "all_instruction_calls_restored": 8,
+    "additional_emulator_launches": 1,
+    "original_inputs_unchanged": true,
+    "runtime_and_model_checks_normal_optimized": true,
+    "negative_controls": 13,
+    "gameplay_state_bytes_per_boundary": 7656,
+    "gameplay_boundaries_equal": 4,
+    "whole_ram_equal": false,
+    "event_call_vsync_advance": 45,
+    "final_vsync_advance": 0,
+    "video_seconds": 54.93,
+    "audio_seconds": 54.92,
+    "video_sha256": "5d9cb4c30302ff0f25e71dd181529f25ae4d97d142fd0b40d5ce9367cc0a9885",
+    "video_bytes": 7458790,
+    "private_owner_only_delivery_full_readback": true,
+    "native_permanent_patch": false,
+    "user_visual_adoption": "Short-fade removal accepted; loading-time improvement requested; permanent integration remains",
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
   }
 }

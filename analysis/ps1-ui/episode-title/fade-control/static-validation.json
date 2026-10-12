@@ -1,0 +1,522 @@
+{
+  "passed": true,
+  "scope": "static original-instruction handler model; no emulator execution or runtime candidate applied",
+  "input_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "snapshots": {
+    "background-entry": "cf98b171a73d0a1f9ed32274d27c66462377dff2458973cd01cef1a17c668e07",
+    "before-title": "39c91ed12e02682ee306dfa623ccb498189864cd16f29282a3fa4813db307ace"
+  },
+  "patch_words": {
+    "0x800d99b8": {
+      "before": "0x10400004",
+      "candidate": "0x10000004"
+    },
+    "0x800d99d8": {
+      "before": "0x34822000",
+      "candidate": "0x34820001"
+    },
+    "0x800d99e0": {
+      "before": "0x24020100",
+      "candidate": "0x24020010"
+    },
+    "0x800d9c28": {
+      "before": "0x90430001",
+      "candidate": "0x24030100"
+    },
+    "0x800d9c58": {
+      "before": "0x2403fffe",
+      "candidate": "0x2403ffff"
+    }
+  },
+  "cases": {
+    "stock46": {
+      "calls": 18,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2048",
+          "coefficient": 256
+        },
+        {
+          "call": 2,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 256
+        },
+        {
+          "call": 3,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 240
+        },
+        {
+          "call": 4,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 224
+        },
+        {
+          "call": 5,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 208
+        },
+        {
+          "call": 6,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 192
+        },
+        {
+          "call": 7,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 176
+        },
+        {
+          "call": 8,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 160
+        },
+        {
+          "call": 9,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 144
+        },
+        {
+          "call": 10,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 128
+        },
+        {
+          "call": 11,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 112
+        },
+        {
+          "call": 12,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 96
+        },
+        {
+          "call": 13,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 80
+        },
+        {
+          "call": 14,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 64
+        },
+        {
+          "call": 15,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 48
+        },
+        {
+          "call": 16,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 32
+        },
+        {
+          "call": 17,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 16
+        },
+        {
+          "call": 18,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 0
+        }
+      ],
+      "terminal_palette_sha256": "a895c9537fcbf814716a3c7bf12115a5a3fd0df1aaf205fe4a9ece6fa561037b",
+      "instructions": 1401706
+    },
+    "candidate46": {
+      "calls": 3,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x49",
+          "coefficient": 16
+        },
+        {
+          "call": 2,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 16
+        },
+        {
+          "call": 3,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 0
+        }
+      ],
+      "terminal_palette_sha256": "a895c9537fcbf814716a3c7bf12115a5a3fd0df1aaf205fe4a9ece6fa561037b",
+      "instructions": 91504
+    },
+    "stock47": {
+      "calls": 17,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 16
+        },
+        {
+          "call": 2,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 32
+        },
+        {
+          "call": 3,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 48
+        },
+        {
+          "call": 4,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 64
+        },
+        {
+          "call": 5,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 80
+        },
+        {
+          "call": 6,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 96
+        },
+        {
+          "call": 7,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 112
+        },
+        {
+          "call": 8,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 128
+        },
+        {
+          "call": 9,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 144
+        },
+        {
+          "call": 10,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 160
+        },
+        {
+          "call": 11,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 176
+        },
+        {
+          "call": 12,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 192
+        },
+        {
+          "call": 13,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 208
+        },
+        {
+          "call": 14,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 224
+        },
+        {
+          "call": 15,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2049",
+          "coefficient": 240
+        },
+        {
+          "call": 16,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x48",
+          "coefficient": 256
+        },
+        {
+          "call": 17,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x48",
+          "coefficient": 256
+        }
+      ],
+      "terminal_palette_sha256": "dc74b507d9ac3bb4022459f682f62e8597c35c4e62106c9e3ed2d4919f7ea86f",
+      "instructions": 1717088
+    },
+    "candidate47": {
+      "calls": 2,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 256
+        },
+        {
+          "call": 2,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 256
+        }
+      ],
+      "terminal_palette_sha256": "b275b251ba495f7aacc893fbdc7afaf289d4c8d6678c420ce7cab7e55f320077",
+      "instructions": 1118
+    },
+    "stock_following46": {
+      "calls": 18,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x2048",
+          "coefficient": 256
+        },
+        {
+          "call": 2,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 256
+        },
+        {
+          "call": 3,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 240
+        },
+        {
+          "call": 4,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 224
+        },
+        {
+          "call": 5,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 208
+        },
+        {
+          "call": 6,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 192
+        },
+        {
+          "call": 7,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 176
+        },
+        {
+          "call": 8,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 160
+        },
+        {
+          "call": 9,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 144
+        },
+        {
+          "call": 10,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 128
+        },
+        {
+          "call": 11,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 112
+        },
+        {
+          "call": 12,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 96
+        },
+        {
+          "call": 13,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 80
+        },
+        {
+          "call": 14,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 64
+        },
+        {
+          "call": 15,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 48
+        },
+        {
+          "call": 16,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 32
+        },
+        {
+          "call": 17,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x2049",
+          "coefficient": 16
+        },
+        {
+          "call": 18,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 0
+        }
+      ],
+      "terminal_palette_sha256": "b275b251ba495f7aacc893fbdc7afaf289d4c8d6678c420ce7cab7e55f320077",
+      "instructions": 1401706
+    },
+    "candidate_following46": {
+      "calls": 3,
+      "trace": [
+        {
+          "call": 1,
+          "return": "0x0",
+          "phase": 1,
+          "flags_low": "0x49",
+          "coefficient": 16
+        },
+        {
+          "call": 2,
+          "return": "0x0",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 16
+        },
+        {
+          "call": 3,
+          "return": "0x6002",
+          "phase": 2,
+          "flags_low": "0x49",
+          "coefficient": 0
+        }
+      ],
+      "terminal_palette_sha256": "b275b251ba495f7aacc893fbdc7afaf289d4c8d6678c420ce7cab7e55f320077",
+      "instructions": 91504
+    }
+  },
+  "stable_endpoint_palette_equal_for_same_source": true,
+  "observed_full_palette_reproduced_from_observed_final_source": true,
+  "animated_source_changes_during_native_fade": {
+    "byte_count": 30,
+    "source_range": "0x8019D822..0x8019D83F",
+    "meaning": "Independent palette rotation changes with elapsed game frames; do not require wall-frame-identical bank193 colors in shortened run."
+  },
+  "negative_controls_rejected": [
+    "coefficient0 instead of native last16",
+    "early-return without following46 palette rebuild",
+    "fast47 that still disables display"
+  ],
+  "source_palette_preserved": true,
+  "unrelated_game_data_untouched": true,
+  "expected_vm_yield_reduction": 45,
+  "limits": [
+    "No GPU upload/display, CD readiness, job scheduling, sound, interruption, cache, or real-time proof.",
+    "Must gate patches to three exact command addresses and restore all five original words.",
+    "Root job, cleanup, 180-update hold, signals, audio wait, and 25 placements need live regression verification."
+  ]
+}

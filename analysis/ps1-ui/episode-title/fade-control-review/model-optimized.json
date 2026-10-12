@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "optimization_level": 1,
+  "model_sha256": "ac89217ef71a92b579ccd7cb70118bb207de0b239cbfe31935daac3876d0310b",
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "model_report_sha256": "007df3269dabf406d872c717fb58941ccc9abb9f524659f067b64e9fecc8dc4c",
+  "checks": {
+    "explicit_runtime_guards": true,
+    "five_patch_words": true,
+    "twenty_instruction_bytes_ten_differing_bytes": true,
+    "target_call_counts": [
+      3,
+      2,
+      3
+    ],
+    "expected_yield_reduction": 45,
+    "native_coefficient16_endpoint": true,
+    "next_fade_rebuild_required": true,
+    "display_bit_preserved": true
+  },
+  "guard_negative_controls": [
+    "original_word",
+    "original_exe_hash",
+    "read_range",
+    "write_range",
+    "unsupported_regimm_branch",
+    "instruction_bound"
+  ],
+  "semantic_negative_controls": [
+    "coefficient0",
+    "skipped_following46_rebuild",
+    "display_disabled"
+  ],
+  "limits": [
+    "A bounded original-instruction model, not GPU/audio/real-hardware proof.",
+    "Palette equality is conditional on an equal source palette; elapsed-frame palette cycling may differ."
+  ]
+}

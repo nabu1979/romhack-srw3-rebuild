@@ -1,0 +1,86 @@
+{
+  "public/REPORT_ja.md": {
+    "bytes": 7240,
+    "sha256": "e2ae4e3eda66c622cd62e3ec1259d768a5f693cccc3c08addc15356cdc8517ba"
+  },
+  "public/check_fade_model.py": {
+    "bytes": 12486,
+    "sha256": "ac89217ef71a92b579ccd7cb70118bb207de0b239cbfe31935daac3876d0310b"
+  },
+  "public/check_runtime.py": {
+    "bytes": 5893,
+    "sha256": "a0dc43923fe74e46bdbd564660789b7c0eae166bc69d1fb411c33ef4a813f5a9"
+  },
+  "public/observe_entry.lua": {
+    "bytes": 309,
+    "sha256": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+  },
+  "public/observe_native.lua": {
+    "bytes": 21783,
+    "sha256": "39a1c3b7e8351410fe87fbde898e4ce14311c2726449596c65d0590238cac611"
+  },
+  "public/preview_contract.py": {
+    "bytes": 983,
+    "sha256": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe"
+  },
+  "public/render_av.py": {
+    "bytes": 7821,
+    "sha256": "058b640216ed2781fc589c2e120bb37c14567fbda9e46e93782a2f322ec69a17"
+  },
+  "public/run_preview.py": {
+    "bytes": 8249,
+    "sha256": "777f8d40bb33451a50effb5de54348e088f2c87c01d5cab2115e4b6441ec03a9"
+  },
+  "public/static-validation.json": {
+    "bytes": 12477,
+    "sha256": "007df3269dabf406d872c717fb58941ccc9abb9f524659f067b64e9fecc8dc4c"
+  },
+  "public/validate_short_fades.py": {
+    "bytes": 7561,
+    "sha256": "917f60e7567508543f389d9a1a19409bd606c92f850127ab78b5d901a02810f9"
+  },
+  "private/short-fades-01/run.json": {
+    "bytes": 5729,
+    "sha256": "f6ca7e57f0c860bf9d83e82c6cb3d25c72bac5a680fde4a6c3a6c018ac2f73bf"
+  },
+  "private/short-fades-01/fade-validation.json": {
+    "bytes": 213992,
+    "sha256": "7e6654f18e8aedbff7cb131c3f0c96e54639027a7e8c92127ba4da012575f0d9"
+  },
+  "private/short-fades-01/av-validation.json": {
+    "bytes": 4136,
+    "sha256": "bd15630c66f313c2aee035c1716ff8f96456a07ceef53762c4bddad57a155af9"
+  },
+  "private/short-fades-01/frame-audio-timeline.json": {
+    "bytes": 420865,
+    "sha256": "4cb8db9274b17e301587c92490391011b2422544e47d8baa6f5428c3b544031f"
+  },
+  "private/short-fades-01/briefing-map-japanese-title-game-audio.mp4": {
+    "bytes": 7458790,
+    "sha256": "5d9cb4c30302ff0f25e71dd181529f25ae4d97d142fd0b40d5ce9367cc0a9885"
+  },
+  "private/short-fades-01/fade-contact-sheet.png": {
+    "bytes": 164168,
+    "sha256": "e4918c4a1930d7d9d1ccb330daa668ef6a84ba98d50054f0907d122c2aac73d4"
+  },
+  "private/static-normal.json": {
+    "bytes": 12477,
+    "sha256": "007df3269dabf406d872c717fb58941ccc9abb9f524659f067b64e9fecc8dc4c"
+  },
+  "private/static-normal.log": {
+    "bytes": 224,
+    "sha256": "44d6a50ad7056d245f4dda3e2531d0308a3b69ae3c5a7869e07fdf595ef75f06"
+  },
+  "private/static-optimized.log": {
+    "bytes": 224,
+    "sha256": "44d6a50ad7056d245f4dda3e2531d0308a3b69ae3c5a7869e07fdf595ef75f06"
+  },
+  "private/live-final-normal.json": {
+    "bytes": 213992,
+    "sha256": "7e6654f18e8aedbff7cb131c3f0c96e54639027a7e8c92127ba4da012575f0d9"
+  },
+  "private/live-final-optimized.json": {
+    "bytes": 213992,
+    "sha256": "7e6654f18e8aedbff7cb131c3f0c96e54639027a7e8c92127ba4da012575f0d9"
+  }
+}

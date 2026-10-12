@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "scope": "Read-only analysis of existing first-episode video and captures; no game execution or modification",
+  "measurements": {
+    "whole_scene_dim_events": 4,
+    "strict_black_intervals": 3,
+    "strict_black_total_seconds": 6.48,
+    "longest_strict_black_seconds": 6.37,
+    "capture_count": 1643,
+    "encoded_frame_count": 1644,
+    "encoded_pts_max_absolute_error_seconds": 0.0,
+    "encoded_blackdetect_matches_raw_intervals": true
+  },
+  "tests": {
+    "normal": {
+      "passed": 5
+    },
+    "optimized": {
+      "passed": 5
+    },
+    "normal_optimized_measurements_byte_equal": true
+  },
+  "source_sha256": {
+    "frame-audio-timeline.json": "732fbc5be4731806831a918e4b6a8de9d33d343e54cc39beb0b23615e17e61ff",
+    "events.jsonl": "e6a4e1df32494de0a891beaa05dc1380ec24afe18b6e6de003ccd6ea0da426c3",
+    "av-validation.json": "ae7861dcc7e2d76934458bf427acf1f22eff2ce69b78deb79d989858b57aab4d",
+    "run.json": "3e57370ddc87c4a138f4281a94e843cb417664f59443a7698e02070ea547cb5e",
+    "briefing-map-japanese-title-game-audio.mp4": "e2a6ef31ab0603d6d314ad1eb5895d7bb94789f8e4405672b4e0cd09d1a525a4"
+  },
+  "limits": [
+    "Every two VSync capture cannot establish uncaptured odd-frame image states.",
+    "Displayed MP4 PTS is not an exact guest event timestamp.",
+    "No proof that the long black is wholly load time, idle fade wait, or input wait."
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema": "srw3-long-black-consumers-v1",
+  "input_sha256": {
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "original_scenario": "7fc122a6957f6f147a43bdd85eaa9c3e97272e4433eb9fbae107c35e888a3b95",
+    "original_map": "e5f4c77348691aed14ea62a8014f70f69f7eac096bc37e76ac90e5cb343b94b0",
+    "observed_exe": "97913fbaab5299fc83d700aa378f34a1c111a5c6589fdb34e7cf41be64cbcb55",
+    "observed_ram": "008fd62dbbf04bdd4289255ed8f996bbcbe7d98872a9fdb9a9187cd6b07828a5",
+    "events": "e6a4e1df32494de0a891beaa05dc1380ec24afe18b6e6de003ccd6ea0da426c3",
+    "state_runs": "60f2cdf201f118a991fdff82e3b641bcc444dfd404825c8f353a27aa8b1db7c5",
+    "observer": "704a17f68984dc8bfa980aca86f180bc5356d00e1dde8ecb9dc4d0561536dedb"
+  },
+  "consumer_spans": [
+    {
+      "name": "main_script_before_map",
+      "start": "0x80010bd0",
+      "end_exclusive": "0x80010c26",
+      "sha256": "f14aa4b3492e1680b6fa2bbf0e2187adedc76509e031025483a694f93065569c",
+      "observed_equals_original": true
+    },
+    {
+      "name": "map_dispatch_initializer_loader",
+      "start": "0x8008550c",
+      "end_exclusive": "0x80086d70",
+      "sha256": "216bedac2f90caf86ec360d05f4545223a26a5eae89249714b502079f590587b",
+      "observed_equals_original": true
+    },
+    {
+      "name": "command_dispatch_and_resource_load",
+      "start": "0x8008b718",
+      "end_exclusive": "0x8008bbc4",
+      "sha256": "8ab135c34d4c4a27e107b0962a097d80409e083ae52119b21ed06f1b86220c53",
+      "observed_equals_original": true
+    },
+    {
+      "name": "archive_reader",
+      "start": "0x80058724",
+      "end_exclusive": "0x80059164",
+      "sha256": "b02401bb81e9418bc3a535120244a3c6f42967bf67496a7e288bcecd8b604d36",
+      "observed_equals_original": true
+    },
+    {
+      "name": "whole_file_read_wrapper",
+      "start": "0x80059234",
+      "end_exclusive": "0x80059274",
+      "sha256": "f9f4b6b7db135f8d18e3b8740d16ee372abd1f6be9790e8ba80bddcfc9988ccd",
+      "observed_equals_original": true
+    },
+    {
+      "name": "read_callbacks_and_completion",
+      "start": "0x80100510",
+      "end_exclusive": "0x80100eb0",
+      "sha256": "c810498e4c9ff61064f3ce03214f174293e35b6cc107482ec62f4c3b1e7a1805",
+      "observed_equals_original": true
+    },
+    {
+      "name": "vsync_reader",
+      "start": "0x800fce70",
+      "end_exclusive": "0x800fd05c",
+      "sha256": "3203eeeea7e1c7a37f3c432054c582c1519dbbb572ed0460fea17d42b1b41c2f",
+      "observed_equals_original": true
+    },
+    {
+      "name": "async_completion_gate",
+      "start": "0x800ddb90",
+      "end_exclusive": "0x800ddbc4",
+      "sha256": "3b1eeb6a34721ce774fcf3d8d1c14dbaed92d514e2593b1bd86390d53f72ae40",
+      "observed_equals_original": true
+    }
+  ],
+  "instruction_gate_count": 41,
+  "dispatch": {
+    "80": {
+      "table_address": "0x8011de08",
+      "consumer": "0x8008550c"
+    },
+    "80/00": {
+      "table_address": "0x801224ec",
+      "consumer": "0x80085550"
+    },
+    "80/01": {
+      "table_address": "0x801224f0",
+      "consumer": "0x80086244"
+    },
+    "90": {
+      "table_address": "0x8011de48",
+      "consumer": "0x8008b718"
+    },
+    "90/01": {
+      "table_address": "0x801226c0",
+      "consumer": "0x8008b9e0"
+    },
+    "7A/01": {
+      "table_address": "0x801235d8",
+      "consumer": "0x800ddb90"
+    }
+  },
+  "file_names": {
+    "0": "\\3_BANK.BIN",
+    "1": "\\3_MAP.BIN",
+    "2": "\\P_KOM.PAC",
+    "17": "\\EFFECT.BIN"
+  },
+  "script_arguments": {
+    "first_80": "0x80010bea",
+    "first_90": "0x80010bef",
+    "map_80": "0x801923f8",
+    "scenario_file_offset": "0x3397"
+  },
+  "resource_requests": [
+    {
+      "consumer": "0x80085550",
+      "file_id": 17,
+      "index": 189
+    },
+    {
+      "consumer": "0x8008b9e0",
+      "file_id": 2,
+      "whole_file": true
+    },
+    {
+      "consumer": "0x80086244",
+      "file_id": 1,
+      "index": 0
+    },
+    {
+      "consumer": "0x80086244",
+      "file_id": 0,
+      "index": 9
+    }
+  ],
+  "measured_intervals": [
+    {
+      "first_frame": 9584,
+      "first_pts_seconds": 9.72,
+      "last_frame": 9620,
+      "duration_seconds": 0.64,
+      "count": 19,
+      "next_frame": 9622,
+      "end_pts_seconds": 10.36,
+      "vm_opcode": "0x80",
+      "vm_argument": "0x80010BEA",
+      "cd_pending": 0,
+      "cd_state": 2
+    },
+    {
+      "first_frame": 9622,
+      "first_pts_seconds": 10.36,
+      "last_frame": 9660,
+      "duration_seconds": 0.67,
+      "count": 20,
+      "next_frame": 9662,
+      "end_pts_seconds": 11.03,
+      "vm_opcode": "0x90",
+      "vm_argument": "0x80010BEF",
+      "cd_pending": 0,
+      "cd_state": 2
+    },
+    {
+      "first_frame": 9832,
+      "first_pts_seconds": 13.88,
+      "last_frame": 9940,
+      "duration_seconds": 1.81,
+      "count": 55,
+      "next_frame": 9942,
+      "end_pts_seconds": 15.69,
+      "vm_opcode": "0x80",
+      "vm_argument": "0x801923F8",
+      "cd_pending": 0,
+      "cd_state": 2
+    }
+  ],
+  "sdk_completion": {
+    "sync_entry": "0x80100dac",
+    "blocking_argument": 0,
+    "remaining_sectors": "0x80125984",
+    "completion_handshake_flag": "0x80125994",
+    "sector_decrement": "0x8010068c",
+    "handshake_clear": "0x80100530",
+    "loop_backedges": [
+      "0x80100e5c",
+      "0x80100e64"
+    ],
+    "progress_timeout_vsync": 60,
+    "overall_timeout_vsync": 1200,
+    "observed_direct_sync_frame": 9640,
+    "observed_direct_sync_pc": "0x80100de4"
+  },
+  "async_completion": {
+    "consumer": "0x800ddb90",
+    "pending_address": "0x80150d54",
+    "required_pending": 0,
+    "state_address": "0x80150d50",
+    "required_state": 2
+  },
+  "classification": "Synchronous resource reads and initialization, plus separate asynchronous completion gates; no demonstrated removable fixed display delay or duplicate load.",
+  "limits": [
+    "Static control flow plus existing sparse observations, not a dynamic call profile.",
+    "Duration is PCM-derived display occupancy, not exact time in a specific callee.",
+    "No new game run, RAM write, original edit, repository edit, or external upload."
+  ]
+}

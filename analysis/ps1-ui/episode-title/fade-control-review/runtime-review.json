@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "scope": "Independent read-only review of one recorded first-episode cold boot",
+  "contract": {
+    "fade_calls": [
+      3,
+      2,
+      3
+    ],
+    "restored_calls": 8,
+    "title_job_nodes": 95,
+    "job_enqueues": 36,
+    "hold_operand": 180,
+    "subsequent_hold_updates": 179,
+    "committed_placements": 25,
+    "sound_commands": 6,
+    "native_event_return": true,
+    "title_start_frame": 10124,
+    "title_return_frame": 10532,
+    "event_call_frame": 10807,
+    "event_return_frame": 12272,
+    "final_frame": 12284
+  },
+  "reference_timeline": {
+    "title_start_frame": 10139,
+    "title_return_frame": 10562,
+    "event_call_frame": 10852,
+    "event_return_frame": 12272,
+    "final_frame": 12284
+  },
+  "frame_advances": {
+    "title_start_frame": 15,
+    "title_return_frame": 30,
+    "event_call_frame": 45,
+    "event_return_frame": 0,
+    "final_frame": 0
+  },
+  "source_sha256": {
+    "run_preview.py": "777f8d40bb33451a50effb5de54348e088f2c87c01d5cab2115e4b6441ec03a9",
+    "observe_native.lua": "39a1c3b7e8351410fe87fbde898e4ce14311c2726449596c65d0590238cac611",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+  },
+  "events_sha256": "d5be52cc438cbf422da6317fe2a9cb656b473e72d9d1378be4583132bed3f6ae",
+  "runtime_guard_mutations_rejected": [
+    "missing_restore",
+    "wrong_phase",
+    "short_hold",
+    "wrong_placement"
+  ],
+  "original_instructions_at_seven_boundaries": true,
+  "six_english_geometry_bytes_preserved": true,
+  "state_comparisons": [
+    {
+      "boundary": "event-call",
+      "gameplay_bytes_equal": 7656,
+      "all_ram_differing_bytes": 825
+    },
+    {
+      "boundary": "event-return",
+      "gameplay_bytes_equal": 7656,
+      "all_ram_differing_bytes": 942
+    },
+    {
+      "boundary": "loop-setup",
+      "gameplay_bytes_equal": 7656,
+      "all_ram_differing_bytes": 964
+    },
+    {
+      "boundary": "final",
+      "gameplay_bytes_equal": 7656,
+      "all_ram_differing_bytes": 927
+    }
+  ],
+  "limits": [
+    "No new emulator run was started by this review.",
+    "No all-RAM or all-pixel equivalence claim; intentionally changed frame timing changes palette cycling and other transient state.",
+    "Sound dispatch order was compared; sample-exact synchronization and subjective listening were not tested.",
+    "Abort restoration was reviewed in code, not exercised as a runtime fault-injection test.",
+    "No all-episode, skip/cancel, save/load, real-hardware, or persistent patch acceptance."
+  ]
+}

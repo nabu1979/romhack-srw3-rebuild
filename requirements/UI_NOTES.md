@@ -96,6 +96,18 @@ SFCの「ブリーフィング→暗転→タイトル→回転しながらmap�
 
 [実音付き連続確認](../analysis/ps1-ui/episode-title/japanese-title-audio/REPORT_ja.md)を追加1起動で収録し、ブリーフィング会話から日本語title、map上の両軍unit表示まで約55秒を確認した。[読み取り監査](../analysis/ps1-ui/episode-title/japanese-title-audio-review/REPORT_ja.md)では1643実captureのPTSと同一実行PCMを照合、映像54.93秒／音声54.92秒、内部cut・後付け音楽なし。完成動画を非公開Driveへ保存して全byteを読み戻した。英語除去は6byte RAM候補で常設未完、末尾は既存版同値のcamera移動中、実機遅延や全話の合格ではない。
 
+### 実音動画への暗転フィードバック
+
+2026-10-12 本人は、ブリーフィング後の長い暗転と、title前後で繰り返し暗くなる点を指摘した。この指摘時点ではtitle案は未採用で、短い反復fadeと資産準備中の黒画面を分けて改善する方針とした。全てのwaitを無効化する仕様ではない。
+
+既存動画の実PCMに対応するPTSを計測し、画面全体の減光4回、採取画面で完全黒3区間を確認した。最長の黒は6.37秒。タイトル前後には約0.28秒、0.28秒、0.27秒の短い減光がある。2VSyncごとの採取であり、未採取の1frameまで完全黒回数を保証しない。
+
+長黒中の80/00・90/01・map 80/01は、異なる資産の同期読込・展開・描画初期化を含む。観測済み共有CD値がidleでも、下位readerのsector残数と完了handshakeは別に管理される。削れる固定演出待ちや重複readは未確認。短fadeだけを対象に、必要なpalette準備、title job、map・配置・開始event・通常復帰を保つ局所候補を検証する。
+
+[暗転計測](../analysis/ps1-ui/episode-title/fade-timing/MEASUREMENT_ja.md)で全画面減光4回・完全黒3区間を確認し、[長黒の読取分類](../analysis/ps1-ui/episode-title/black-wait-control/REPORT_ja.md)では同期読込・展開・描画準備を同定した。削れる固定待ちの根拠は得ていない。[短fade3箇所のRAM候補](../analysis/ps1-ui/episode-title/fade-control/REPORT_ja.md)を追加1起動で試し、palette準備と配置・eventを保って再暗転を除いた。[独立監査](../analysis/ps1-ui/episode-title/fade-control-review/REPORT_ja.md)と[実音動画監査](../analysis/ps1-ui/episode-title/fade-video-review/REPORT_ja.md)を通過し、約55秒の確認動画を非公開Driveへ保存・全byte readbackした。初回ロードの黒約6.4秒は残る。本人は短fade改善を受け入れ、次に読込み待ちの改善検討を指定した。候補は常設未完で、45更新の短縮は後続入力待ちに吸収され、動画全体は短くなっていない。
+
+2026-10-12 本人は反復fadeを除いた確認動画を了承し、残る読込み待ちについて他の技術も含めて改善検討を指定した。短fade改善の見た目受入れとして記録する。完成物PS1必須は継続し、CD読込・展開・転送・同期待ちを分解してPS1上で成立する案を比較する。常設統合や最大短縮量の確定を意味しない。
+
 ## UI-003 顔・会話枠をF準拠に置換
 
 2026-10-11 本人指定。まずブリーフィングの顔・会話を囲むフレームをFのものへ置き換え、可能な範囲で他画面のフレームも置換する。顔グラフィック本体や台詞の変更ではない。

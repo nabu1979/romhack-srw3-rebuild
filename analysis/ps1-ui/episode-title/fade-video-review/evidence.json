@@ -1,0 +1,79 @@
+{
+  "result": "PASS_BOUNDED_FADE_VIDEO_DELIVERY",
+  "audio_video": {
+    "result": "PASS_BOUNDED_AUDIO_VIDEO_DELIVERY",
+    "movie_sha256": "5d9cb4c30302ff0f25e71dd181529f25ae4d97d142fd0b40d5ce9367cc0a9885",
+    "bytes": 7458790,
+    "continuous_original_captures": 1643,
+    "encoded_frames_including_last_hold_repeat": 1644,
+    "first_vsync": 9000,
+    "last_vsync": 12284,
+    "max_video_pts_error_seconds": 0.0,
+    "video_seconds": 54.93,
+    "audio_seconds": 54.92,
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "decoded_source_pcm_correlation": 0.9988135591707573,
+    "source_sample_frames": 2421972,
+    "decoded_sample_frames": 2422784,
+    "phase_checks": [
+      {
+        "fraction": 0.1,
+        "sample_start": 242197,
+        "frames": 88200,
+        "source_rms": 0.17714701768246413,
+        "correlation": 0.9992370150624516
+      },
+      {
+        "fraction": 0.5,
+        "sample_start": 1210986,
+        "frames": 88200,
+        "source_rms": 0.08257572497004226,
+        "correlation": 0.9980073406658216
+      },
+      {
+        "fraction": 0.85,
+        "sample_start": 2058676,
+        "frames": 88200,
+        "source_rms": 0.107187810316642,
+        "correlation": 0.9989416078851033
+      }
+    ],
+    "new_emulator_runs": 0,
+    "audio_added_or_replaced": false,
+    "limits": [
+      "Output-clock synchronization only; no proof of internal guest sound latency or sample-exact game events",
+      "Audible signal and same-recording correlation verified; no claim of subjective listening quality",
+      "Every second VSync captured; last view is the original map camera transition, not proof of settled input-ready viewport"
+    ]
+  },
+  "strict_black_intervals": [
+    {
+      "first_frame": 9580,
+      "last_sampled_frame": 9960,
+      "next_frame": 9962,
+      "first_pts_seconds": 9.67,
+      "end_pts_seconds": 16.060000000000002,
+      "duration_seconds": 6.39,
+      "sample_count": 191,
+      "vsync_span_to_next": 382,
+      "host_duration_to_next": 6.927957211000001,
+      "maximum_channel_max": 0,
+      "maximum_luma_mean": 0.0
+    }
+  ],
+  "source_video_sha256": "5d9cb4c30302ff0f25e71dd181529f25ae4d97d142fd0b40d5ce9367cc0a9885",
+  "pre_patch_picture_count": 561,
+  "pre_patch_pictures_byte_equal": true,
+  "all_source_captures_checked": 1643,
+  "continuous_video_cut_count": 0,
+  "additional_emulator_runs": 0,
+  "runtime_candidate_only": true,
+  "native_permanent_patch": false,
+  "limits": [
+    "Initial loading black is retained, not cut from the recording. Its elapsed PCM seconds can differ between executions.",
+    "Every second VSync sampled; no assertion about unseen odd frames.",
+    "Audio-output PTS alignment, not exact internal mixer latency or subjective listening judgment.",
+    "Semantic event, palette and state equivalence are checked separately."
+  ]
+}

@@ -1,20 +1,20 @@
 {
-  "scope": "Bounded UI trials and same-run real-audio title review; original media and captures excluded",
+  "scope": "Bounded UI trials, title fade timing and caller-scoped RAM candidate; original media and captures excluded",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 21327,
-      "sha256": "e205a15468e9ffd40641f3bb514b0eea2549fef00fe4031231accab83a7025f6"
+      "bytes": 22272,
+      "sha256": "62d896aa2fea35d681d9bb4480ebf81d0ecf2fa557fbb6eddb3047c026e41a83"
     },
     {
       "path": "REPORT.md",
-      "bytes": 10417,
-      "sha256": "6954810d573fffd57b6f92a93c6ce88218445f78bdef0fc4f0e9f1b42f5b3feb"
+      "bytes": 11362,
+      "sha256": "85390a9930d02e8934447c939bbc7539f21970c8fa861cd5de98f88071e596f3"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 41696,
-      "sha256": "72314a27d1d8fa7b536d31478797f18fcc793dd2270ba7d9ee4d32de1bc310fb"
+      "bytes": 43026,
+      "sha256": "bf23e7e87ed94faa684b244f7c4ebc12e3fe87e4e802bc2ca24b3f3e2149c9a9"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -117,6 +117,31 @@
       "sha256": "e7afcc82f68fd5cd41812b282fdbb6bb32071fd9111c8661e59b696ad56d35a7"
     },
     {
+      "path": "episode-title/black-wait-control/REPORT_ja.md",
+      "bytes": 4693,
+      "sha256": "7fe0f1b5d04e103e983ab65c66932c56c6475e650892cf3a08cc134b5c711958"
+    },
+    {
+      "path": "episode-title/black-wait-control/SHA256SUMS.json",
+      "bytes": 365,
+      "sha256": "2b2e95430a35e87fb18d8d3da63da74b0882896f6793efdc7162b8dbd268d3b1"
+    },
+    {
+      "path": "episode-title/black-wait-control/evidence.json",
+      "bytes": 6055,
+      "sha256": "55fd59f2caba1c6b173bbb37dbecf2f6e7b86a4d1b4a6c4d8a45ce33c391b149"
+    },
+    {
+      "path": "episode-title/black-wait-control/inspect_black_waits.py",
+      "bytes": 9266,
+      "sha256": "568f77fe904d6f44408e5e29851ad67e6141a8a97c36a9284367e4cf2258f5cd"
+    },
+    {
+      "path": "episode-title/black-wait-control/test_black_waits.py",
+      "bytes": 2423,
+      "sha256": "d7341f09a8ca23cffcc4af0af65914048c6e6af08731f5a6be73c95b1b85cebd"
+    },
+    {
       "path": "episode-title/f-reference/REPORT_ja.md",
       "bytes": 8248,
       "sha256": "56d5d4c2182b714cd4c530f49edc658a45098a97decc6b3a953ecc5b624fbd90"
@@ -215,6 +240,156 @@
       "path": "episode-title/f-review/sealed-audit-normal.json",
       "bytes": 12671,
       "sha256": "e88e2bd710d504f922f9da19a055785445cf1c2845749922c600b0ff0a0cd1d8"
+    },
+    {
+      "path": "episode-title/fade-control/REPORT_ja.md",
+      "bytes": 7240,
+      "sha256": "e2ae4e3eda66c622cd62e3ec1259d768a5f693cccc3c08addc15356cdc8517ba"
+    },
+    {
+      "path": "episode-title/fade-control/SHA256SUMS.json",
+      "bytes": 3046,
+      "sha256": "75600c81e50aca396ed91c548abb02d8a5181ca70ca823189004cd6ca7e31109"
+    },
+    {
+      "path": "episode-title/fade-control/check_fade_model.py",
+      "bytes": 12486,
+      "sha256": "ac89217ef71a92b579ccd7cb70118bb207de0b239cbfe31935daac3876d0310b"
+    },
+    {
+      "path": "episode-title/fade-control/check_runtime.py",
+      "bytes": 5893,
+      "sha256": "a0dc43923fe74e46bdbd564660789b7c0eae166bc69d1fb411c33ef4a813f5a9"
+    },
+    {
+      "path": "episode-title/fade-control/observe_entry.lua",
+      "bytes": 309,
+      "sha256": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+    },
+    {
+      "path": "episode-title/fade-control/observe_native.lua",
+      "bytes": 21783,
+      "sha256": "39a1c3b7e8351410fe87fbde898e4ce14311c2726449596c65d0590238cac611"
+    },
+    {
+      "path": "episode-title/fade-control/prepare_capture.py",
+      "bytes": 3610,
+      "sha256": "f6e661ee29861eb0d4ce6fdbb6e8bede0a788e01e689304d818b3745d694a7dd"
+    },
+    {
+      "path": "episode-title/fade-control/preview_contract.py",
+      "bytes": 983,
+      "sha256": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe"
+    },
+    {
+      "path": "episode-title/fade-control/render_av.py",
+      "bytes": 7821,
+      "sha256": "058b640216ed2781fc589c2e120bb37c14567fbda9e46e93782a2f322ec69a17"
+    },
+    {
+      "path": "episode-title/fade-control/run_preview.py",
+      "bytes": 8249,
+      "sha256": "777f8d40bb33451a50effb5de54348e088f2c87c01d5cab2115e4b6441ec03a9"
+    },
+    {
+      "path": "episode-title/fade-control/static-validation.json",
+      "bytes": 12477,
+      "sha256": "007df3269dabf406d872c717fb58941ccc9abb9f524659f067b64e9fecc8dc4c"
+    },
+    {
+      "path": "episode-title/fade-control/validate_short_fades.py",
+      "bytes": 7561,
+      "sha256": "917f60e7567508543f389d9a1a19409bd606c92f850127ab78b5d901a02810f9"
+    },
+    {
+      "path": "episode-title/fade-control-review/REPORT_ja.md",
+      "bytes": 3176,
+      "sha256": "07ca8f210ad78d7ee2095ebf99fca730b560422e50b21a487adb83ffe399fa6b"
+    },
+    {
+      "path": "episode-title/fade-control-review/SHA256SUMS.json",
+      "bytes": 634,
+      "sha256": "472d25ca5b5ade1bb956ab4eff5786f551964ef627158e75bf67f8bc7a4b065d"
+    },
+    {
+      "path": "episode-title/fade-control-review/audit_model.py",
+      "bytes": 5383,
+      "sha256": "c4206d0a1fca92316fb4632d9595d66672689921dd21bba91f0e9422e6bf293c"
+    },
+    {
+      "path": "episode-title/fade-control-review/audit_runtime.py",
+      "bytes": 12664,
+      "sha256": "c616a0e96e4753fb84fc96de3b3bda8c5ccb3e563476ec3eeaff008672774a3f"
+    },
+    {
+      "path": "episode-title/fade-control-review/model-normal.json",
+      "bytes": 1178,
+      "sha256": "b49c6b871b74f2deab59a4fe3995c843bb345b0a8a546c679475dd1c68f9106b"
+    },
+    {
+      "path": "episode-title/fade-control-review/model-optimized.json",
+      "bytes": 1178,
+      "sha256": "f37bbd1f60c23af9d1dae72f0a9fe20289f41edf06e3166706958fc4133d9192"
+    },
+    {
+      "path": "episode-title/fade-control-review/runtime-review.json",
+      "bytes": 2535,
+      "sha256": "b3de57ea52aa4d5a97dd4c6e792acf504fdd972a07bfdd4f2d57dbca6d8e8748"
+    },
+    {
+      "path": "episode-title/fade-control-review/validation.json",
+      "bytes": 2956,
+      "sha256": "9144cdcf26190beeb195e21adf3e98e4779ce3e83df39eb14f724cb67527c0fa"
+    },
+    {
+      "path": "episode-title/fade-timing/MEASUREMENT_ja.md",
+      "bytes": 9611,
+      "sha256": "12652777d8c7047809bc7e0dd6fcacbbdc9a57c37f8ef3e1390e20cdaeb10268"
+    },
+    {
+      "path": "episode-title/fade-timing/dark-intervals.json",
+      "bytes": 8105,
+      "sha256": "52a94c58f8f6974667198bdfe089d7a29e166912d3ef9601272c8dd06f7c8f45"
+    },
+    {
+      "path": "episode-title/fade-timing/long-black-state-runs.json",
+      "bytes": 7460,
+      "sha256": "60f2cdf201f118a991fdff82e3b641bcc444dfd404825c8f353a27aa8b1db7c5"
+    },
+    {
+      "path": "episode-title/fade-timing/measure_dark_intervals.py",
+      "bytes": 5151,
+      "sha256": "90818fd6bb94744f38d4b72f0f11375996347cddbde4878d955bb3f864a8d1f7"
+    },
+    {
+      "path": "episode-title/fade-timing/measurement-validation.json",
+      "bytes": 1393,
+      "sha256": "b0d5c427fe924076c90c3f6e4b402e3ac7e09881bcf18cdbcde2de4465748f28"
+    },
+    {
+      "path": "episode-title/fade-timing/test_measure_dark_intervals.py",
+      "bytes": 2566,
+      "sha256": "a3ef6e25d88a8ccd74fbac6b5dbd78b407bdf8bb1788e2de9f9913d9f63d8cbe"
+    },
+    {
+      "path": "episode-title/fade-video-review/REPORT_ja.md",
+      "bytes": 2311,
+      "sha256": "09247c4846d68a11c568940135aa3abfffdfd9f5ae08feb287345cab31effc53"
+    },
+    {
+      "path": "episode-title/fade-video-review/SHA256SUMS.json",
+      "bytes": 472,
+      "sha256": "2a5d821f080ecde6c548d58db6cf42447567f4865939fdc331bdb83ae666ccf6"
+    },
+    {
+      "path": "episode-title/fade-video-review/audit_fade_delivery.py",
+      "bytes": 2969,
+      "sha256": "1d67b3dedce5ae58bfc5dc66ee73f77a23b4934b552c9a2d658e4bc3a391dfba"
+    },
+    {
+      "path": "episode-title/fade-video-review/evidence.json",
+      "bytes": 2841,
+      "sha256": "4e509d70be8173b72e2ae11a1e099fa1f48ea194ef2a8ffdb5f456ae0dc0cae7"
     },
     {
       "path": "episode-title/initial-inspection/REPORT.md",

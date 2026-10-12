@@ -1,0 +1,253 @@
+{
+  "source_video_sha256": "e2a6ef31ab0603d6d314ad1eb5895d7bb94789f8e4405672b4e0cd09d1a525a4",
+  "capture_count": 1643,
+  "timebase": "source PCM sample offsets / 44100; intervals use next capture PTS",
+  "thresholds": {
+    "strict_black": {
+      "test": "all RGB channels zero",
+      "runs": [
+        {
+          "first_frame": 9580,
+          "last_sampled_frame": 9960,
+          "next_frame": 9962,
+          "first_pts_seconds": 9.66,
+          "end_pts_seconds": 16.03,
+          "duration_seconds": 6.37,
+          "sample_count": 191,
+          "vsync_span_to_next": 382,
+          "host_duration_to_next": 7.0245944269999985,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10126,
+          "last_sampled_frame": 10128,
+          "next_frame": 10130,
+          "first_pts_seconds": 18.77,
+          "end_pts_seconds": 18.85,
+          "duration_seconds": 0.08,
+          "sample_count": 2,
+          "vsync_span_to_next": 4,
+          "host_duration_to_next": 0.08403652700000208,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10566,
+          "last_sampled_frame": 10566,
+          "next_frame": 10568,
+          "first_pts_seconds": 26.09,
+          "end_pts_seconds": 26.12,
+          "duration_seconds": 0.03,
+          "sample_count": 1,
+          "vsync_span_to_next": 2,
+          "host_duration_to_next": 0.03250791600000014,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        }
+      ]
+    },
+    "near_black_8": {
+      "test": "all RGB channels <=8/255",
+      "runs": [
+        {
+          "first_frame": 9580,
+          "last_sampled_frame": 9960,
+          "next_frame": 9962,
+          "first_pts_seconds": 9.66,
+          "end_pts_seconds": 16.03,
+          "duration_seconds": 6.37,
+          "sample_count": 191,
+          "vsync_span_to_next": 382,
+          "host_duration_to_next": 7.0245944269999985,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10126,
+          "last_sampled_frame": 10128,
+          "next_frame": 10130,
+          "first_pts_seconds": 18.77,
+          "end_pts_seconds": 18.85,
+          "duration_seconds": 0.08,
+          "sample_count": 2,
+          "vsync_span_to_next": 4,
+          "host_duration_to_next": 0.08403652700000208,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10566,
+          "last_sampled_frame": 10566,
+          "next_frame": 10568,
+          "first_pts_seconds": 26.09,
+          "end_pts_seconds": 26.12,
+          "duration_seconds": 0.03,
+          "sample_count": 1,
+          "vsync_span_to_next": 2,
+          "host_duration_to_next": 0.03250791600000014,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        }
+      ]
+    },
+    "near_black_16": {
+      "test": "all RGB channels <=16/255",
+      "runs": [
+        {
+          "first_frame": 9580,
+          "last_sampled_frame": 9960,
+          "next_frame": 9962,
+          "first_pts_seconds": 9.66,
+          "end_pts_seconds": 16.03,
+          "duration_seconds": 6.37,
+          "sample_count": 191,
+          "vsync_span_to_next": 382,
+          "host_duration_to_next": 7.0245944269999985,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10126,
+          "last_sampled_frame": 10128,
+          "next_frame": 10130,
+          "first_pts_seconds": 18.77,
+          "end_pts_seconds": 18.85,
+          "duration_seconds": 0.08,
+          "sample_count": 2,
+          "vsync_span_to_next": 4,
+          "host_duration_to_next": 0.08403652700000208,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        },
+        {
+          "first_frame": 10566,
+          "last_sampled_frame": 10566,
+          "next_frame": 10568,
+          "first_pts_seconds": 26.09,
+          "end_pts_seconds": 26.12,
+          "duration_seconds": 0.03,
+          "sample_count": 1,
+          "vsync_span_to_next": 2,
+          "host_duration_to_next": 0.03250791600000014,
+          "maximum_channel_max": 0,
+          "maximum_luma_mean": 0.0
+        }
+      ]
+    },
+    "mean_below_1": {
+      "test": "mean Rec.709 luma <1/255; NOT sufficient to label black",
+      "runs": [
+        {
+          "first_frame": 9578,
+          "last_sampled_frame": 9960,
+          "next_frame": 9962,
+          "first_pts_seconds": 9.62,
+          "end_pts_seconds": 16.03,
+          "duration_seconds": 6.41,
+          "sample_count": 192,
+          "vsync_span_to_next": 384,
+          "host_duration_to_next": 7.068549108999997,
+          "maximum_channel_max": 74,
+          "maximum_luma_mean": 0.9316609105603447
+        },
+        {
+          "first_frame": 10126,
+          "last_sampled_frame": 10138,
+          "next_frame": 10140,
+          "first_pts_seconds": 18.77,
+          "end_pts_seconds": 19.02,
+          "duration_seconds": 0.25,
+          "sample_count": 7,
+          "vsync_span_to_next": 14,
+          "host_duration_to_next": 0.26503662000000006,
+          "maximum_channel_max": 156,
+          "maximum_luma_mean": 0.8108847656249999
+        },
+        {
+          "first_frame": 10552,
+          "last_sampled_frame": 10552,
+          "next_frame": 10554,
+          "first_pts_seconds": 25.89,
+          "end_pts_seconds": 25.91,
+          "duration_seconds": 0.02,
+          "sample_count": 1,
+          "vsync_span_to_next": 2,
+          "host_duration_to_next": 0.020021070999998614,
+          "maximum_channel_max": 24,
+          "maximum_luma_mean": 0.654347931034483
+        },
+        {
+          "first_frame": 10566,
+          "last_sampled_frame": 10576,
+          "next_frame": 10578,
+          "first_pts_seconds": 26.09,
+          "end_pts_seconds": 26.29,
+          "duration_seconds": 0.2,
+          "sample_count": 6,
+          "vsync_span_to_next": 12,
+          "host_duration_to_next": 0.2054946390000012,
+          "maximum_channel_max": 156,
+          "maximum_luma_mean": 0.5513955118534483
+        }
+      ]
+    },
+    "mean_below_3": {
+      "test": "mean Rec.709 luma <3/255; NOT sufficient to label black",
+      "runs": [
+        {
+          "first_frame": 9570,
+          "last_sampled_frame": 9960,
+          "next_frame": 9962,
+          "first_pts_seconds": 9.5,
+          "end_pts_seconds": 16.03,
+          "duration_seconds": 6.53,
+          "sample_count": 196,
+          "vsync_span_to_next": 392,
+          "host_duration_to_next": 7.2082393589999985,
+          "maximum_channel_max": 213,
+          "maximum_luma_mean": 2.963361166487069
+        },
+        {
+          "first_frame": 10126,
+          "last_sampled_frame": 10138,
+          "next_frame": 10140,
+          "first_pts_seconds": 18.77,
+          "end_pts_seconds": 19.02,
+          "duration_seconds": 0.25,
+          "sample_count": 7,
+          "vsync_span_to_next": 14,
+          "host_duration_to_next": 0.26503662000000006,
+          "maximum_channel_max": 156,
+          "maximum_luma_mean": 0.8108847656249999
+        },
+        {
+          "first_frame": 10548,
+          "last_sampled_frame": 10552,
+          "next_frame": 10554,
+          "first_pts_seconds": 25.82,
+          "end_pts_seconds": 25.91,
+          "duration_seconds": 0.09,
+          "sample_count": 3,
+          "vsync_span_to_next": 6,
+          "host_duration_to_next": 0.08560428599999881,
+          "maximum_channel_max": 74,
+          "maximum_luma_mean": 2.9588027101293104
+        },
+        {
+          "first_frame": 10566,
+          "last_sampled_frame": 10578,
+          "next_frame": 10580,
+          "first_pts_seconds": 26.09,
+          "end_pts_seconds": 26.32,
+          "duration_seconds": 0.22999999999999998,
+          "sample_count": 7,
+          "vsync_span_to_next": 14,
+          "host_duration_to_next": 0.2392683400000024,
+          "maximum_channel_max": 189,
+          "maximum_luma_mean": 1.121466869612069
+        }
+      ]
+    }
+  }
+}
