@@ -1,0 +1,119 @@
+{
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_spans": [
+    {
+      "name": "dialogue_writer",
+      "start": 2148351468,
+      "end_exclusive": 2148352256,
+      "sha256": "77619a224ab71e66d504ee0fd1574ceed0315ee5b300df312467ad1a221b08ba"
+    },
+    {
+      "name": "alternate_dialogue_writer",
+      "start": 2148352256,
+      "end_exclusive": 2148352760,
+      "sha256": "488627cc54d2476c6c785cb68d9f194d0d3582438acc40e50f150ba7e8ca0897"
+    },
+    {
+      "name": "battle_render_consumer",
+      "start": 2148334328,
+      "end_exclusive": 2148335916,
+      "sha256": "3ae8857b1652d6c33c64ed393b82baea21fd062b5f08537cfe8104de31cfbfba"
+    },
+    {
+      "name": "next_battle_reset",
+      "start": 2148319916,
+      "end_exclusive": 2148320040,
+      "sha256": "a5b8f73cf64fe661d4d1d8cdddcc85db99832516fc906d64fb5fb9086be68c42"
+    },
+    {
+      "name": "normal_cleanup",
+      "start": 2148364344,
+      "end_exclusive": 2148364488,
+      "sha256": "f13476b5898d385f3ae9f579836f1f73b3adb645343cdb9423e01be64d548526"
+    },
+    {
+      "name": "callback_unlink",
+      "start": 2148321016,
+      "end_exclusive": 2148321096,
+      "sha256": "f7a302e015485b052ba87cb4d010f376264be7274c3eed9d5f6a1fdffe490349"
+    },
+    {
+      "name": "sound_stop",
+      "start": 2147840112,
+      "end_exclusive": 2147840264,
+      "sha256": "2cafd078e5b302ded5f6fd96b13d36de5051fc6047eaf41136d83618cde7b532"
+    },
+    {
+      "name": "sound_bank_release",
+      "start": 2147840264,
+      "end_exclusive": 2147840376,
+      "sha256": "9366c94f31a2b3530914412efde02fdd5d9498a3f4ad19eb132d00b7392e6d9a"
+    }
+  ],
+  "sound_owned_region": {
+    "start": 2148887056,
+    "bytes": 36,
+    "candidate_cleanup_changed_bytes": 5,
+    "post_cleanup_and_final_match": true
+  },
+  "boundaries": {
+    "original_return": {
+      "ram_sha256": "1b7f5c7a7bb01976c15464f39df5576befe638ec1f584b816c6acc1abe8c8bf8",
+      "sound_slots_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+      "flags": 6180,
+      "battle_callback": 0,
+      "graphics_callback": 0,
+      "sound_command_queue": 0
+    },
+    "candidate_entry": {
+      "ram_sha256": "bf3857f6ec769fbfb7f7448bc19a2c2c9a0eef2b6680b7541535e83c6a252599",
+      "sound_slots_sha256": "1be45d72ef1f06d618c931202a167865d46791d01dd2980383cb9c71576affcf",
+      "flags": 5156,
+      "battle_callback": 2148321096,
+      "graphics_callback": 2147860088,
+      "sound_command_queue": 0
+    },
+    "candidate_return": {
+      "ram_sha256": "1042a705459675b157531e2f296e4fe01e894036851cfa9f2531480cde48c479",
+      "sound_slots_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+      "flags": 4132,
+      "battle_callback": 0,
+      "graphics_callback": 0,
+      "sound_command_queue": 0
+    },
+    "original_final": {
+      "ram_sha256": "ab04e30bebbcb5493cf0535f4c2e733b00a2f196367a34d3417385300edb1053",
+      "sound_slots_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+      "flags": 6180,
+      "battle_callback": 0,
+      "graphics_callback": 0,
+      "sound_command_queue": 0
+    },
+    "candidate_final": {
+      "ram_sha256": "867e41272105c72207d82d19bc5e0cffd0dd4fa1de2a9fd8f79b3b19cb51cb41",
+      "sound_slots_sha256": "b5975c97101d9752fe35a0bcafa54fb3d24f5d098cec1eca20d3e3e9232ccff5",
+      "flags": 4132,
+      "battle_callback": 0,
+      "graphics_callback": 0,
+      "sound_command_queue": 0
+    }
+  },
+  "presentation_flag": {
+    "mask": 2048,
+    "writers": [
+      2148352216,
+      2148352740
+    ],
+    "render_consumer": 2148335648,
+    "next_battle_reset_store": 2148320036,
+    "classification": "Dialogue presentation residue; cleanup removes render callbacks but leaves bit. Next battle init clears it. All indirect consumers not proven."
+  },
+  "sound_contract": {
+    "stop_owner": 2147840112,
+    "bank_release_owner": 2147840264,
+    "candidate_active_sequence_slots": 1,
+    "candidate_released_bank_slots": 1,
+    "callbacks_detached": true,
+    "coverage": "Original callee source plus captured state transitions. No original exact cleanup-entry RAM, full SPU register/waveform or all sound-engine proof."
+  }
+}

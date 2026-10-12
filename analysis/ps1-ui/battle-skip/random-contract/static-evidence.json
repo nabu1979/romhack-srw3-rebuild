@@ -1,0 +1,92 @@
+{
+  "schema": "srw3-fixed-openbios-random-static-v1",
+  "scope": "fixed original restored RAM; no new guest execution",
+  "input_sha256": {
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878"
+  },
+  "gates_passed": true,
+  "rand": {
+    "entry": "BFC062FC",
+    "state_physical": "00008464",
+    "store": "BFC06318",
+    "post_store": "BFC0631C",
+    "jr": "BFC06320",
+    "delay_mask": "BFC06324",
+    "return_register": "v0",
+    "state_formula": "(state*1103515245+12345) mod 2^32",
+    "return_formula": "(state>>16)&32767"
+  },
+  "srand": {
+    "entry": "BFC06328",
+    "jr": "BFC0632C",
+    "delay_store": "BFC06330",
+    "argument": "a0",
+    "return_value_defined": false
+  },
+  "restore_seed_matches_game_source": true,
+  "direct_jal_candidates_not_reachability": {
+    "8010A7F0": [
+      "800672AC",
+      "800674F8",
+      "80067548",
+      "80067598",
+      "800675EC",
+      "8007C8A4",
+      "8007C92C",
+      "8007CA04",
+      "8007CAC4",
+      "8007CBC0",
+      "80097FE0",
+      "800980DC",
+      "800981C0",
+      "800982EC",
+      "800B0D30",
+      "800B7CEC",
+      "800B7DE0",
+      "800B9DBC",
+      "800CB1B8",
+      "800D3B50",
+      "800EB294",
+      "800EB2D8",
+      "800EB2EC"
+    ],
+    "8010A800": [
+      "80068FEC"
+    ]
+  },
+  "range_hash_gates": {
+    "game_rand_srand_stubs": {
+      "start": "8010A7F0",
+      "end_exclusive": "8010A810",
+      "sha256": "a74f4a3409ef6ed4a2bf1497e69b07763f87096f470c3887f199765ebb923f56"
+    },
+    "reseed_branch_and_call": {
+      "start": "80068FC8",
+      "end_exclusive": "80069000",
+      "sha256": "31212687f8911c7aa64369eb5114d9a377a36f4e0971165fe770f1f992962774"
+    },
+    "frame_seed_write": {
+      "start": "80068ADC",
+      "end_exclusive": "80068AF4",
+      "sha256": "eb9adfef9e64f65cd32f846d0dc9d805918eb06f006e199a10372d05be02867e"
+    },
+    "seed_query_negative_branch": {
+      "start": "800FCEC8",
+      "end_exclusive": "800FCEE0",
+      "sha256": "187e0a22ca860bc6d6c07faee5a1fc2d07b6f82b8467a4c8585d239766185bfd"
+    },
+    "counter_increment": {
+      "start": "800FD798",
+      "end_exclusive": "800FD7C8",
+      "sha256": "8bfb4fad77b00d7128886f189c62e55b5d6486544e3bb2c0ed3de92b94b6b576"
+    },
+    "counter_init": {
+      "start": "800FD740",
+      "end_exclusive": "800FD794",
+      "sha256": "703a13843271df356f427c9bf38217ee4165e955888fcc1850e184c9cc7b5d56"
+    }
+  },
+  "bios_rand_srand_range_sha256": "a0d339089a12695b6b007bdceb29e5dc74ad18c937de19658a22be0f2a991d0c"
+}

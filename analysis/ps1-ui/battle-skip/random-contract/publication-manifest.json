@@ -1,0 +1,69 @@
+{
+  "schema": "srw3-random-contract-public-allowlist-v1",
+  "files": [
+    {
+      "name": "REPORT.md",
+      "sha256": "a33674ae1fe028d047598302e4b9812e8ac8f98aaedf6aab21e379951e1d2e9a",
+      "bytes": 12814
+    },
+    {
+      "name": "check_existing_trace.py",
+      "sha256": "6cacf6d92e4186d9b09c831d5e54c37f0bc24f439280977fa2e4741a89405db1",
+      "bytes": 5601
+    },
+    {
+      "name": "compare_journals.py",
+      "sha256": "7afe36a485b9c34ea04e069cdc2211f19016461659307df702a228dac623fbc9",
+      "bytes": 3391
+    },
+    {
+      "name": "existing-snapshot-values.json",
+      "sha256": "3e615322a09b4d71c091e74834be528b815d7f156f4bed5deb31d01b10a20ceb",
+      "bytes": 1785
+    },
+    {
+      "name": "inspect_random.py",
+      "sha256": "e11ef152e24a97819d2a3dd9c39e6c5e4f8692a31036777635fedeb9b62643e9",
+      "bytes": 4897
+    },
+    {
+      "name": "luajit-validation.json",
+      "sha256": "3500c3d5c0ca37fff728a863a36be1dc704a04c87c480d3d0c9f2cef7bd46f92",
+      "bytes": 567
+    },
+    {
+      "name": "measured-runtime-evidence.json",
+      "sha256": "fa533a2e5528fa309e7f7f0fc95abf70408f7fd14f1d8ba49f83517d4dfb5b74",
+      "bytes": 1605
+    },
+    {
+      "name": "random_math.lua",
+      "sha256": "c707d5b41f53f1f059f41ba069655bf6fd7c5e8fb679800a5d7f36e86dba7de9",
+      "bytes": 619
+    },
+    {
+      "name": "static-evidence.json",
+      "sha256": "1a5aa16f47fb3547e54c8af7a59b40ca3728f9008b0d17cb497644403793f840",
+      "bytes": 2661
+    },
+    {
+      "name": "test_random_contract.py",
+      "sha256": "e82976c239daea0e41d2ba7d5edb14a0a306d006a7a6801c5e21878e824cdded",
+      "bytes": 6676
+    },
+    {
+      "name": "validation.json",
+      "sha256": "f005fc6115cee9b52746ad173bfb5c257a854e3f250b6f1c8622558733c7a0a5",
+      "bytes": 1118
+    }
+  ],
+  "excludes": [
+    "private/",
+    "individual dynamic frame/call/seed rows",
+    "original game/BIOS bytes",
+    "snapshots",
+    "RAM dumps",
+    "raw events",
+    "media and saves"
+  ]
+}

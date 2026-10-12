@@ -1,0 +1,34 @@
+{
+  "schema": "srw3-existing-snapshot-seed-summary-v1",
+  "scope": "existing captures only; not new execution or proof of events between captures",
+  "capture_count": 18,
+  "bios_seed_equals_game_seed_source_count": 18,
+  "bios_seed_range": {
+    "min": 33167,
+    "max": 35864
+  },
+  "source_input_sha256": [
+    "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+    "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+    "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+    "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+    "2d13bf7eb5ca8db420a9635293e23b85403d9b78a13d32e3742f26420eb6725b",
+    "4c529238dbde7ee8c84d0a1e6de92d2f28b364655685b2f60a192f794118b750",
+    "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+    "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+    "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+    "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+    "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+    "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+    "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+    "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+    "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+    "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28"
+  ],
+  "limits": [
+    "Source hashes are an unordered input identity allowlist, not a frame/call sequence.",
+    "No individual snapshot values or draw rows are published."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "explicit-public-allowlist-v1",
+  "scope": "self-authored sources and aggregate hashes/counts; no game bytes/raw observations",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 9298,
+      "sha256": "a3411cbeb068acce7b860f99280c740b528a24d9809389e63adbe826a87b3930"
+    },
+    {
+      "path": "candidate-02/observe_battle.lua",
+      "bytes": 17739,
+      "sha256": "19ddd81540a06fc95a0e27581db06e4bb4c6c1cb7640f75f93b64164aacd91d2"
+    },
+    {
+      "path": "candidate-02/run_battle.py",
+      "bytes": 7209,
+      "sha256": "f9810f9ddcab3fdd886b806d7dd5ac1bcc1cbd32dd691c10ce098b15c1b88ad6"
+    },
+    {
+      "path": "candidate-evidence.json",
+      "bytes": 21369,
+      "sha256": "6d98d422b5eafe5ef4c8d087a46120a1cff871198b3ff080fa7a9e2763beeba3"
+    },
+    {
+      "path": "cleanup-evidence.json",
+      "bytes": 4214,
+      "sha256": "2e7cfc2447ec1437f386f7f8b12bed364dd05b67c80cfb775709484d1025a89b"
+    },
+    {
+      "path": "compare_candidate.py",
+      "bytes": 9608,
+      "sha256": "43bb7d88fac7a6e2de10b80a70bb265600118ba112303c039a7b778c28058d17"
+    },
+    {
+      "path": "inspect_boundary.py",
+      "bytes": 3270,
+      "sha256": "ee69d758d82dc2a4cf1c05e1a3ab9b1e4651e039ddef192875888526c754d215"
+    },
+    {
+      "path": "inspect_cleanup.py",
+      "bytes": 3674,
+      "sha256": "8f44769444ad66d00759d85998de26492e8f9ffa44a5aeacc0c5956e75eba3be"
+    },
+    {
+      "path": "observe_battle.lua",
+      "bytes": 11945,
+      "sha256": "65619977a555d38cf3f5897e7f03f52efafb08ff28273aa73288436ccd4f1289"
+    },
+    {
+      "path": "original-evidence.json",
+      "bytes": 7257,
+      "sha256": "d6ac78f8cb80d425d616b256a801e73847dd235b0e7be1c38f29f33e3b723f3e"
+    },
+    {
+      "path": "run_battle.py",
+      "bytes": 7153,
+      "sha256": "d9c17c0037c7c9fbfe1e90cb5f12c22e994e01f62a829a8258e87e2f920d5924"
+    },
+    {
+      "path": "static-evidence.json",
+      "bytes": 3120,
+      "sha256": "0b92c2781ff9ca4b1dc32ec8f7b83262191bea2f665408ff0d8dadd1592588c1"
+    },
+    {
+      "path": "summarize_original.py",
+      "bytes": 8666,
+      "sha256": "a6654e02127def703b8091f66831e9211de593818d631cef10edab07d43c7b62"
+    },
+    {
+      "path": "test_compare_candidate.py",
+      "bytes": 2329,
+      "sha256": "04e7181c8a2dfafdbd253fc735702ccf1dbfd267edaaa92dad54d2fd34a0d6d9"
+    },
+    {
+      "path": "test_inspect_boundary.py",
+      "bytes": 1672,
+      "sha256": "d806a701d0304d18e729a3189d860a59048972bbaec6765ab9f3f326abad76aa"
+    },
+    {
+      "path": "test_summarize_original.py",
+      "bytes": 2374,
+      "sha256": "08b4a01ce3b5fb1ac327549133cd9233d2bc99527f5726665b62bab6e872cb6c"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1988,
+      "sha256": "90bc3cfeea713ae0cf8d2996b367998daca7ae59675fcf129686d8d46b049a36"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "events": 4956,
+  "event_kind_counts": {
+    "observer_armed": 1,
+    "snapshot_restored": 1,
+    "raw_watch_contract": 1,
+    "srand_entry": 1301,
+    "point": 857,
+    "controller": 2,
+    "vm_return": 776,
+    "vm_fetch": 673,
+    "write": 777,
+    "post_store": 523,
+    "rng_entry": 8,
+    "rng_return": 8,
+    "boundary": 6,
+    "script_random_selector": 4,
+    "sample": 7,
+    "sound_enqueue": 8,
+    "map_loader": 1,
+    "map_visibility": 1,
+    "slice_complete": 1
+  },
+  "point_counts": {
+    "prompt_input_entry": 31,
+    "prompt_input_return": 31,
+    "calculate_command_entry": 1,
+    "descriptor_initial_hp_copy": 2,
+    "descriptor_initial_maxhp_copy": 2,
+    "producer_entry": 2,
+    "calculation_store": 2,
+    "display_step_entry": 685,
+    "absorption_enqueue": 2,
+    "normal_enqueue_entry": 2,
+    "enqueue_result0_decrement": 1,
+    "normal_queue_add": 2,
+    "normal_enqueue_return": 2,
+    "display_queue_consume": 42,
+    "display_hp_store": 42,
+    "enqueue_result1_decrement": 1,
+    "commit_command_entry": 1,
+    "commit_damage_read": 2,
+    "raw_index_read": 2,
+    "raw_hp_store": 2
+  },
+  "stop_frame": 2379,
+  "stop_script": 2147578801,
+  "rng": {
+    "draw_count": 8,
+    "calculation_draw_count": 4,
+    "presentation_setup_draw_count": 4,
+    "draw_sequence_sha256": "bb2480da66c57fa1cd3a62c3cc57d9efc889785e51863d7e7eed8ad6e348d963",
+    "srand_count": 1301,
+    "srand_first": [
+      0,
+      33468
+    ],
+    "srand_last": [
+      2379,
+      35847
+    ],
+    "srand_frame_argument_sequence_sha256": "4262bc6746ecda5dd5552147427c0c044f8eb461a378433d92eaf8e875eaefb2",
+    "seed_chain_verified": true,
+    "srand_post_write_directly_hooked": false
+  },
+  "cleanup_entry_frame": 1866,
+  "final_selected_state": {
+    "bgm": {
+      "bank": 0,
+      "left": 80,
+      "right": 80,
+      "sequence": 0,
+      "soundbank": 1,
+      "state": 129
+    },
+    "cd_pending": 0,
+    "cd_state": 2,
+    "descriptor_hp": {
+      "801557c0": {
+        "hp": 0,
+        "max_hp": 0
+      },
+      "80156278": {
+        "hp": 0,
+        "max_hp": 0
+      },
+      "8015a428": {
+        "hp": 474,
+        "max_hp": 800
+      },
+      "8015d948": {
+        "hp": 564,
+        "max_hp": 900
+      }
+    },
+    "event_continuation": 2149134690,
+    "loop_flags": 73,
+    "menu_id": 0,
+    "menu_row": 0,
+    "opcode": 8,
+    "other_flags": 6180,
+    "pad_mapped_edge": 0,
+    "pad_mapped_held": 0,
+    "pad_raw_edge": 0,
+    "pad_raw_held": 0,
+    "queue": 0,
+    "queue_done": 1,
+    "queue_n": 0,
+    "raw_hp0": 564,
+    "raw_hp1": 474,
+    "raw_pointer": 2149166120,
+    "result0": {
+      "base": 2148778256,
+      "d2": 336,
+      "d4": 0,
+      "flags": 3,
+      "tail": 0
+    },
+    "result1": {
+      "base": 2148778248,
+      "d2": 326,
+      "d4": 0,
+      "flags": 2,
+      "tail": 0
+    },
+    "rng_seed": 35847,
+    "script_parameter": 2147578801,
+    "selector": 1,
+    "semantic_choice": 0,
+    "side_flag": 0,
+    "sound_queue_count": 0,
+    "state_pointer": 2149169600,
+    "synthetic_input": 0,
+    "vm_depth": 5
+  },
+  "final_vm_stack_sha256": "f50677028ab1648f2b50bbe0249aa1ad5194d14a0ef6f8413c82029a629c5aa8",
+  "vm_fetch_coverage": "80069D30 normal fetch only; D-return fetch at 80069D10 not hooked; not complete command coverage",
+  "audio_coverage": "shared command enqueue and queue count; not all SPU handles/waveform/resource writes",
+  "new_original_runs": 1,
+  "new_candidate_runs": 0,
+  "observer_sha256": "65619977a555d38cf3f5897e7f03f52efafb08ff28273aa73288436ccd4f1289",
+  "raw_events_sha256": "9c1481178f5a70dd380d942c2df6816144355fd0f023900f96d67647a88b3fbb",
+  "input_sha256": {
+    "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+    "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+    "snapshot": "12672608d907bfc2dc926cf8c33fe705ca46f4184cbd0f2bbb625b354553a627",
+    "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  },
+  "raw_rows": [
+    {
+      "index": 9,
+      "states": {
+        "initial": {
+          "hp": 900,
+          "raw_plus_18": 80,
+          "row_sha256": "ff188f3f845ec3b9283044760622aa4ac4d4a506c5fa8e50492c39fb14c261c3"
+        },
+        "before-animation-1": {
+          "hp": 900,
+          "raw_plus_18": 80,
+          "row_sha256": "ff188f3f845ec3b9283044760622aa4ac4d4a506c5fa8e50492c39fb14c261c3"
+        },
+        "animation-return-1": {
+          "hp": 900,
+          "raw_plus_18": 80,
+          "row_sha256": "ff188f3f845ec3b9283044760622aa4ac4d4a506c5fa8e50492c39fb14c261c3"
+        },
+        "before-commit-1": {
+          "hp": 900,
+          "raw_plus_18": 80,
+          "row_sha256": "ff188f3f845ec3b9283044760622aa4ac4d4a506c5fa8e50492c39fb14c261c3"
+        },
+        "after-commit-1": {
+          "hp": 564,
+          "raw_plus_18": 80,
+          "row_sha256": "1fb4437cdd85df97635ac11ecc3a0150ea36daf56848511a27add50b19989e4c"
+        },
+        "final": {
+          "hp": 564,
+          "raw_plus_18": 80,
+          "row_sha256": "1fb4437cdd85df97635ac11ecc3a0150ea36daf56848511a27add50b19989e4c"
+        }
+      },
+      "initial_to_final_different_byte_offsets": [
+        22,
+        23
+      ]
+    },
+    {
+      "index": 22,
+      "states": {
+        "initial": {
+          "hp": 800,
+          "raw_plus_18": 91,
+          "row_sha256": "6a1212d37e261840ca96210d7b0610654f90637dd84218ed9b2a68df076262da"
+        },
+        "before-animation-1": {
+          "hp": 800,
+          "raw_plus_18": 91,
+          "row_sha256": "6a1212d37e261840ca96210d7b0610654f90637dd84218ed9b2a68df076262da"
+        },
+        "animation-return-1": {
+          "hp": 800,
+          "raw_plus_18": 91,
+          "row_sha256": "6a1212d37e261840ca96210d7b0610654f90637dd84218ed9b2a68df076262da"
+        },
+        "before-commit-1": {
+          "hp": 800,
+          "raw_plus_18": 91,
+          "row_sha256": "6a1212d37e261840ca96210d7b0610654f90637dd84218ed9b2a68df076262da"
+        },
+        "after-commit-1": {
+          "hp": 474,
+          "raw_plus_18": 91,
+          "row_sha256": "dedc4baa607d4239f6df422d878ea0773992ab253051b5001439f46afb47d917"
+        },
+        "final": {
+          "hp": 474,
+          "raw_plus_18": 91,
+          "row_sha256": "dedc4baa607d4239f6df422d878ea0773992ab253051b5001439f46afb47d917"
+        }
+      },
+      "initial_to_final_different_byte_offsets": [
+        22,
+        23
+      ]
+    }
+  ],
+  "saved_ram_sha256": {
+    "initial": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "before-animation-1": "7bc1ee1906f64dcb0c49b5a4479e22051c6b6ad8c726bca88ca4c0bb2d23c492",
+    "animation-return-1": "1b7f5c7a7bb01976c15464f39df5576befe638ec1f584b816c6acc1abe8c8bf8",
+    "before-commit-1": "dc4854182e0d2a0a31493e259831fb73e61bb84fe6bf8306ccb8ef7e6a8ba877",
+    "after-commit-1": "42c1a122eb71e75371d647069424910a8e516bcdab2529cc376eb9a97949c81d",
+    "final": "ab04e30bebbcb5493cf0535f4c2e733b00a2f196367a34d3417385300edb1053"
+  },
+  "all_original_inputs_unchanged": true,
+  "candidate_equivalence": "not tested; no RAM/register/media patch performed"
+}

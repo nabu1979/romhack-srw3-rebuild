@@ -1,0 +1,39 @@
+{
+  "schema": "srw3-existing-random-trace-check-v1",
+  "source_events_sha256": "9c1481178f5a70dd380d942c2df6816144355fd0f023900f96d67647a88b3fbb",
+  "new_guest_execution": false,
+  "passed": true,
+  "rand_pairs": 8,
+  "srand_entries": 1301,
+  "all_recorded_rand_transitions_and_returns_match": true,
+  "all_recorded_srand_arguments_match_next_observed_seed_boundary": true,
+  "state_write_coverage_verified": false,
+  "srand_post_store_coverage_verified": false,
+  "unknown_writer_absence_proven": false,
+  "owner_return_counts": {
+    "800982F4": 2,
+    "8007CBC8": 1,
+    "800981C8": 1,
+    "800D3B58": 4
+  },
+  "phase_draw_counts": {
+    "calculation": 4,
+    "result_script": 4
+  },
+  "limits": [
+    "This checks every recorded pair and the seed boundary chain, not unrecorded activity between hooks.",
+    "No BIOS state-write watch or direct post-srand hook in source run; do not set coverage_verified=true for compare_journals.",
+    "Counts apply to this one original prompt-to-outer-return execution, not all battles."
+  ],
+  "preinput_prompt_wait_aggregate": {
+    "window": "restoration to first controller press, excluding the press",
+    "srand_entries": 30,
+    "distinct_seed_arguments": 30,
+    "rand_entries": 0,
+    "prompt_input_entries": 30,
+    "all_reseed_branch_flag_bit_20_clear": true,
+    "seed_arguments_increase_by_one_between_recorded_entries": true,
+    "alternative_input_timing_experiment_run": false,
+    "input_timing_effect_classification": "Inference from original counter-based reseeding and observed pre-input progression; no alternate-timing comparison run."
+  }
+}

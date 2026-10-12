@@ -1,0 +1,36 @@
+{
+  "schema": "srw3-random-contract-validation-v1",
+  "static_input_gates_passed": true,
+  "python_normal": {
+    "run": 9,
+    "passed": 8,
+    "skipped": 1
+  },
+  "python_optimized": {
+    "run": 9,
+    "passed": 8,
+    "skipped": 1
+  },
+  "skipped_case": "Historical Lua5.4 test disabled; no further execution after switch instruction",
+  "fixed_luajit": {
+    "host_processes": 1,
+    "positive_cases": 2056,
+    "negative_cases": 6,
+    "guest_cycles_before": 0,
+    "guest_cycles_after": 0,
+    "passed": true
+  },
+  "source_original_trace_rand_pairs_checked": 8,
+  "source_original_trace_srand_entries_boundary_checked": 1301,
+  "new_combat_runs": 0,
+  "new_software": false,
+  "raw_game_bios_bytes_in_public": false,
+  "runtime_complete_mutation_coverage": false,
+  "public_dynamic_detail_rows": 0,
+  "public_runtime_evidence_aggregate_only": true,
+  "private_full_details_retained": true,
+  "public_snapshot_source_hashes": 18,
+  "preinput_wait_aggregate_checked": true,
+  "alternative_input_timing_experiment_run": false,
+  "strict_mutation_comparison_role": "diagnostic, not mandatory UI-skip acceptance"
+}

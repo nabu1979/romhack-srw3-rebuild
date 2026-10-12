@@ -1,0 +1,22 @@
+{
+  "schema": "srw3-random-fixed-luajit-host-validation-v1",
+  "passed": true,
+  "returncode": 0,
+  "host_processes": 1,
+  "game_processes": 0,
+  "guest_cycles_before": 0,
+  "guest_cycles_after": 0,
+  "status": [
+    "true",
+    "0",
+    "0",
+    "LuaJIT 2.1.1785598229",
+    "2062"
+  ],
+  "app_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+  "math_source_sha256": "c707d5b41f53f1f059f41ba069655bf6fd7c5e8fb679800a5d7f36e86dba7de9",
+  "inputs_unchanged": true,
+  "positive_cases": 2056,
+  "negative_cases": 6,
+  "new_software": false
+}

@@ -1,0 +1,90 @@
+{
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "calls": [
+    {
+      "call": 2147556956,
+      "opcode": 6,
+      "operand": 2147556957,
+      "width": 4,
+      "signed_displacement": 25999,
+      "target": 2147582956,
+      "return": 2147556961
+    },
+    {
+      "call": 2147556961,
+      "opcode": 5,
+      "operand": 2147556962,
+      "width": 2,
+      "signed_displacement": 6652,
+      "target": 2147563614,
+      "return": 2147556964
+    }
+  ],
+  "saved_states": [
+    {
+      "run": "battle24-start-one-battle",
+      "ram_sha256": "f34569d6bdc9a43586d3b3cc8315d6b3219623cc640eaf778cc4e385c5bf2a28",
+      "vm_parameter": 2147582999,
+      "opcode": 112,
+      "depth": 7,
+      "return_stack_sha256": "422dad1d3734bd266533f38827444b2f6f42d4203a07e093aee7a5329e0ee0f9",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle25-animation",
+      "ram_sha256": "19b0aa36450f531fbdc38dd25f287af28fcb811b8b4e6c141877f3ccd524efcd",
+      "vm_parameter": 2148927254,
+      "opcode": 112,
+      "depth": 8,
+      "return_stack_sha256": "ef2ddfe1b251c6925ab4a2e990560b71d2730ec47abe561627185707db85bee9",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle26-animation",
+      "ram_sha256": "010d8cf64bec3735543e856f0e334df5de59dee67ecdad299133bab1ee93a35b",
+      "vm_parameter": 2148927434,
+      "opcode": 105,
+      "depth": 8,
+      "return_stack_sha256": "ef2ddfe1b251c6925ab4a2e990560b71d2730ec47abe561627185707db85bee9",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle27-counter-animation",
+      "ram_sha256": "f0e9ffd4b3eaec4c04e874d050e5c8d03e09d88e96c9a64c90359e10655a212e",
+      "vm_parameter": 2147585026,
+      "opcode": 112,
+      "depth": 9,
+      "return_stack_sha256": "670918ab49753a2212113d0c5e3697cd75198dfe05dbb1e800f7a37bb148f70d",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle28-counter-animation",
+      "ram_sha256": "a9e3200fdee536f5b4afb81412d3e55484c23875ca7fdc01fb4208d3dbde2771",
+      "vm_parameter": 2148939640,
+      "opcode": 112,
+      "depth": 10,
+      "return_stack_sha256": "e70ed9727dacf274c98aff6af5c2d01ea22d11fcd82634529ad401394209b5d1",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle29-counter-hit",
+      "ram_sha256": "9aaa899fde4e2a8617cc8bfd04a8de11fd69e721cc4e048b7d16c5567519b57e",
+      "vm_parameter": 2147583963,
+      "opcode": 112,
+      "depth": 11,
+      "return_stack_sha256": "90b7431d648060753e1bfe919aa18979e4180c71dc09df9ac2675e1b54b089ea",
+      "expected_return_present": true
+    },
+    {
+      "run": "battle30-battle-return",
+      "ram_sha256": "5cd09493b5a1caf91a10c84e259e68060e64d46ba9ffd9d397d663d2d5ec91ef",
+      "vm_parameter": 2147563661,
+      "opcode": 145,
+      "depth": 8,
+      "return_stack_sha256": "35aa9b30e2e8b78574f450f2c469f692248fe298f9edeef5e24bb411b34dbfb3",
+      "expected_return_present": true
+    }
+  ],
+  "correction": "80011E5C calls animation root 800183EC. 80011E61 calls map-return root 8001385E. The latter must be preserved.",
+  "new_dynamic_runs": 0
+}

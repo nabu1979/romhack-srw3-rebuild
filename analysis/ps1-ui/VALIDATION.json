@@ -1702,5 +1702,101 @@
     "independent_whole_disc_and_1603_capture_recheck": true,
     "drive_video_full_download_bytes_verified": true,
     "drive_video_owner_only_access_verified": true
+  },
+  "battle_skip_boundary_prototype": {
+    "schema": "boundary-prototype-validation-v1",
+    "status": "bounded consumer candidate completed; not native or square-input implementation",
+    "game_processes": 3,
+    "original_success": 1,
+    "candidate_success": 1,
+    "pre_adapter_guard_aborted": 1,
+    "aborted_attempt": {
+      "host_write_events": 0,
+      "manual_interrupt": true,
+      "last_recorded_frame": 1490,
+      "source_sha256": "a57c3c47d6ed2c6d713447e94f4ec9ce09c3af62818d529a277c738d4639acb7",
+      "wrong_expected_return": 2147916532,
+      "correct_subdispatcher_return": 2148353800,
+      "failed_source_kept_private": true
+    },
+    "tests": {
+      "normal": {
+        "methods_passed": 30,
+        "skipped": 0,
+        "log_sha256": "717cbcc8513838908cdd0b682538091dce649f770bb386d3952da8835a7f1270"
+      },
+      "optimized": {
+        "methods_passed": 30,
+        "skipped": 0,
+        "log_sha256": "06be4c692656272f4943e59cecc2ef38ea9d5a714f5bdda2263c141280d55580"
+      },
+      "without_private_input": {
+        "methods_passed": 6,
+        "evidence_classes_skipped": 2,
+        "evidence_tests_passed": 0,
+        "log_sha256": "5ae0988bfa24b98c17bef9a36de06b0c45ce0482c414014aa920331c9df4b32c"
+      }
+    },
+    "callback_host_test": {
+      "passed": true,
+      "cases": 4,
+      "guest_cycles_before": 0,
+      "guest_cycles_after": 0,
+      "host_processes": 1,
+      "game_processes": 0,
+      "tested_after_candidate_run": true,
+      "observer_sha256": "19ddd81540a06fc95a0e27581db06e4bb4c6c1cb7640f75f93b64164aacd91d2"
+    },
+    "executed_observers": {
+      "original": "65619977a555d38cf3f5897e7f03f52efafb08ff28273aa73288436ccd4f1289",
+      "candidate": "19ddd81540a06fc95a0e27581db06e4bb4c6c1cb7640f75f93b64164aacd91d2"
+    },
+    "new_software_installed": false,
+    "external_writes": 0,
+    "original_media_and_input_cards_unchanged": true,
+    "unverified": [
+      "square decision connection",
+      "native PS1 implementation",
+      "full RAM equality",
+      "all indirect presentation-flag consumers",
+      "full SPU/waveform equivalence",
+      "all combat types"
+    ]
+  },
+  "battle_random_contract": {
+    "schema": "srw3-random-contract-validation-v1",
+    "static_input_gates_passed": true,
+    "python_normal": {
+      "run": 9,
+      "passed": 8,
+      "skipped": 1
+    },
+    "python_optimized": {
+      "run": 9,
+      "passed": 8,
+      "skipped": 1
+    },
+    "skipped_case": "Historical Lua5.4 test disabled; no further execution after switch instruction",
+    "fixed_luajit": {
+      "host_processes": 1,
+      "positive_cases": 2056,
+      "negative_cases": 6,
+      "guest_cycles_before": 0,
+      "guest_cycles_after": 0,
+      "passed": true
+    },
+    "source_original_trace_rand_pairs_checked": 8,
+    "source_original_trace_srand_entries_boundary_checked": 1301,
+    "new_combat_runs": 0,
+    "new_software": false,
+    "raw_game_bios_bytes_in_public": false,
+    "runtime_complete_mutation_coverage": false,
+    "public_dynamic_detail_rows": 0,
+    "public_runtime_evidence_aggregate_only": true,
+    "private_full_details_retained": true,
+    "public_snapshot_source_hashes": 18,
+    "preinput_wait_aggregate_checked": true,
+    "alternative_input_timing_experiment_run": false,
+    "strict_mutation_comparison_role": "diagnostic, not mandatory UI-skip acceptance"
   }
 }
