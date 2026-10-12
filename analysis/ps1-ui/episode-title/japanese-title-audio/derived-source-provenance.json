@@ -1,0 +1,23 @@
+{
+  "source_directory": "episode-title/japanese-only-prototype/public",
+  "source_sha256": {
+    "preview_contract.py": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe",
+    "run_preview.py": "3b43989b4f13bba3a5f052e8306cc422dadd5a2f937e6712eaffef8ec803d1cb",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_native.lua": "9f3190a92838f216cffd7c44468e2dade00992d20eeda4f985076d32d66f8d72"
+  },
+  "derived_sha256": {
+    "preview_contract.py": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe",
+    "run_preview.py": "a38805b3b1f16da06e98947240c897276ff3279e3392359af113cf73362d09f1",
+    "observe_entry.lua": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2",
+    "observe_native.lua": "704a17f68984dc8bfa980aca86f180bc5356d00e1dde8ecb9dc4d0561536dedb"
+  },
+  "changes": [
+    "New private output root",
+    "SDL disk output environmental settings",
+    "Every-two-VSync capture from frame 9000 through final loop boundary",
+    "Each capture brackets screenshot with flushed PCM file byte offsets and monotonic host timestamps"
+  ],
+  "gameplay_logic_unchanged": true,
+  "source_directory_basis": "workbench root"
+}

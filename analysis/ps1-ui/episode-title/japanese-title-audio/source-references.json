@@ -1,0 +1,17 @@
+{
+  "redux_revision": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+  "sdl_submodule_revision": "d9d5536704d585616d4db3c8ba3c4ff6fc2757e1",
+  "sources": [
+    "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/spu/sdlaudio.cc",
+    "https://github.com/grumpycoders/pcsx-redux/blob/9272f4405b38affe1cf0a866691f43e628cb4a99/src/spu/settings.h",
+    "https://github.com/libsdl-org/SDL/blob/d9d5536704d585616d4db3c8ba3c4ff6fc2757e1/src/audio/disk/SDL_diskaudio.c",
+    "https://github.com/libsdl-org/SDL/blob/d9d5536704d585616d4db3c8ba3c4ff6fc2757e1/src/io/SDL_iostream.c"
+  ],
+  "verified_facts": [
+    "SDL disk driver writes raw post-mix audio to SDL_AUDIO_DISK_OUTPUT_FILE.",
+    "Redux streamCallback mixes SPU voice and CD streams into float32 stereo and feeds SDL_PutAudioStreamData.",
+    "Speed defaults to 1; UseNullSync defaults to false in fresh profile.",
+    "441 sample period at 44100 Hz gives the disk driver a 10 millisecond sleep. Capture timing is measured from PCM offsets rather than inferred from that nominal rate.",
+    "SDL IOFromFile uses stdio on Linux; explicit fflush(NULL) is used for timestamp observations."
+  ]
+}

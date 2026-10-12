@@ -1,20 +1,20 @@
 {
-  "scope": "Bounded UI trials; latest Japanese-only title RAM comparison and pending real-audio preview",
+  "scope": "Bounded UI trials and same-run real-audio title review; original media and captures excluded",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 20700,
-      "sha256": "9f000c49d0fede01ab2caa0becc44d1cf8c8666fe174ddf6bd316980d72e0435"
+      "bytes": 21327,
+      "sha256": "e205a15468e9ffd40641f3bb514b0eea2549fef00fe4031231accab83a7025f6"
     },
     {
       "path": "REPORT.md",
-      "bytes": 9790,
-      "sha256": "a867dad94aba2ebced48ba419701852ab429a032a1b7a9eeb24120643600a102"
+      "bytes": 10417,
+      "sha256": "6954810d573fffd57b6f92a93c6ce88218445f78bdef0fc4f0e9f1b42f5b3feb"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 40303,
-      "sha256": "6c98d54151d5f704a7e841aff6c7156f97b0fa7ea95ec2c7cebc339961b58a71"
+      "bytes": 41696,
+      "sha256": "72314a27d1d8fa7b536d31478797f18fcc793dd2270ba7d9ee4d32de1bc310fb"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -350,6 +350,91 @@
       "path": "episode-title/japanese-only-review/validation.json",
       "bytes": 1048,
       "sha256": "f75625b5874c474cc139027254d33e964be9764dff442fabca82eaf938815f49"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/REPORT_ja.md",
+      "bytes": 5494,
+      "sha256": "c459cfa1369c3d31d286799f8263822c10704019aa6dab9a67e5085af1c32299"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/SHA256SUMS.json",
+      "bytes": 1200,
+      "sha256": "ce06c5ccf9586b6061c6d220be56242853445e23027503dde450f9e950c19afd"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/analyze_preview.py",
+      "bytes": 7613,
+      "sha256": "2d98dd1b0123a0b019de75c8c7df4c696d85b88a83cec77a98a86b1da2b730e4"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/check_runtime.py",
+      "bytes": 5893,
+      "sha256": "a0dc43923fe74e46bdbd564660789b7c0eae166bc69d1fb411c33ef4a813f5a9"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/derived-source-provenance.json",
+      "bytes": 1226,
+      "sha256": "02f00c331d10342b7a16022077b586b09ddd799756b748ee6ef7457c9acde320"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/observe_entry.lua",
+      "bytes": 309,
+      "sha256": "2f7b4a2b8977eb3f29d866ed466fc176087adc15022c7be3951ce8c63f9458f2"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/observe_native.lua",
+      "bytes": 17579,
+      "sha256": "704a17f68984dc8bfa980aca86f180bc5356d00e1dde8ecb9dc4d0561536dedb"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/prepare_capture.py",
+      "bytes": 3610,
+      "sha256": "f6e661ee29861eb0d4ce6fdbb6e8bede0a788e01e689304d818b3745d694a7dd"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/preview_contract.py",
+      "bytes": 983,
+      "sha256": "3d5dab1df70ad54942a0c189fa2f75c0a6c56110d10b0870907a9234bedcfbbe"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/render_av.py",
+      "bytes": 7590,
+      "sha256": "251d67c7cbd61f81b8773148d905001c4cc06aba99b8ba0e9f4206f76a55428c"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/run_preview.py",
+      "bytes": 7484,
+      "sha256": "a38805b3b1f16da06e98947240c897276ff3279e3392359af113cf73362d09f1"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/source-references.json",
+      "bytes": 1184,
+      "sha256": "6c274b9e2a4692c187f349fec302452e7df769a9ada0f8749cdfd053e9fb2a52"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/test_sdl_disk.py",
+      "bytes": 2880,
+      "sha256": "a1890921ec8e60a98068d013254a2bc950a3ded0d438a372b93ca01e769d560c"
+    },
+    {
+      "path": "episode-title/japanese-title-audio/test_sdl_disk_timing.py",
+      "bytes": 3657,
+      "sha256": "41054964104d92037987f43e97cdeea4dd8540ab949cda5ba185af496e246cf8"
+    },
+    {
+      "path": "episode-title/japanese-title-audio-review/REPORT_ja.md",
+      "bytes": 1923,
+      "sha256": "ea7a56f0aa4292dfb4a168cd69d3152758f490a9ac5b1ab619158087d473dafd"
+    },
+    {
+      "path": "episode-title/japanese-title-audio-review/audit_audio_video.py",
+      "bytes": 4875,
+      "sha256": "29bbe49a4b4b9a78aa17d8ac6df100b42086c0fd5e8e0fdb5cfcd2614f0f02fb"
+    },
+    {
+      "path": "episode-title/japanese-title-audio-review/evidence.json",
+      "bytes": 1524,
+      "sha256": "4e93aebd13b353f454fccc43a52ae32ac79be73d4b46c667876c63a2649c5c0e"
     },
     {
       "path": "episode-title/map-overlay-prototype/REPORT_ja.md",

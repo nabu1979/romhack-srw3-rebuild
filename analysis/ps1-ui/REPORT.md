@@ -2,6 +2,8 @@
 
 ## 結論
 
+[実音付き連続確認](episode-title/japanese-title-audio/REPORT_ja.md)を追加1起動で収録し、ブリーフィング会話から日本語title、map上の両軍unit表示まで約55秒を確認した。[読み取り監査](episode-title/japanese-title-audio-review/REPORT_ja.md)では1643実captureのPTSと同一実行PCMを照合、映像54.93秒／音声54.92秒、内部cut・後付け音楽なし。完成動画を非公開Driveへ保存して全byteを読み戻した。英語除去は6byte RAM候補で常設未完、末尾は既存版同値のcamera移動中、実機遅延や全話の合格ではない。
+
 左上英語blockだけを除く[最小RAM比較](episode-title/japanese-only-prototype/REPORT_ja.md)と[独立監査](episode-title/japanese-only-review/REPORT_ja.md)で、日本語の位置・字体・180更新待ちを保った。英語3spriteの寸法6byteだけを変更し、212標本の英語帯外画素、既存semantic event、25配置・開始event・map復帰を照合した。初回は表示後の正規資産解放を監視guardが異常扱いして停止し、所有寿命に合わせた修正後1起動で正常終了した。計2起動であり、英語除去の常設媒体や全話の合格ではない。
 
 現在のタイトルは[native第1話統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)まで進んだ。9 payload bytesの1案を1回自然起動し、180更新・マップ上題字・声要求除外・配置/event保持を確認した。確認物は短い無音動画と比較画像。以下のRAM段階の未native表現は当時の履歴であり、全話や実機の完成宣言ではない。

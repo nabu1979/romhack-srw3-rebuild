@@ -6,6 +6,8 @@
 
 ## 現在の入口
 
+[実音付き連続確認](episode-title/japanese-title-audio/REPORT_ja.md)を追加1起動で収録し、ブリーフィング会話から日本語title、map上の両軍unit表示まで約55秒を確認した。[読み取り監査](episode-title/japanese-title-audio-review/REPORT_ja.md)では1643実captureのPTSと同一実行PCMを照合、映像54.93秒／音声54.92秒、内部cut・後付け音楽なし。完成動画を非公開Driveへ保存して全byteを読み戻した。英語除去は6byte RAM候補で常設未完、末尾は既存版同値のcamera移動中、実機遅延や全話の合格ではない。
+
 - タイトルの最新比較: [左上英語だけを除くRAM候補](episode-title/japanese-only-prototype/REPORT_ja.md)。日本語と復帰を第1話で維持し、[独立監査](episode-title/japanese-only-review/REPORT_ja.md)済み。現時点は本人の採用判断待ち。SFC中央titleの画像は[未取得](episode-title/sfc-reference/REPORT_ja.md)として残す。
 - 冒頭テロップ: nativeのナレーション除外・R1保持早送り・既存START/○skipを限定確認済み。[会話枠との統合候補](integrated/opening-frames/REPORT_ja.md)は変更媒体からの自然起動1回でSTARTを再確認。全話/音響試聴/CHD直接起動は未確認。
 - 各話タイトル: [180更新のnative限定統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)で、map上題字・title専用voice除外・25配置/開始event接続を第1話1起動で確認。全話・実機・非標本frameは未検証。
