@@ -1,0 +1,49 @@
+{
+  "external_writes": 0,
+  "game_runs_started_by_audit": 0,
+  "independent_analysis_normal_optimized_byte_equal": true,
+  "independent_raw_negative_controls_normal": 20,
+  "independent_raw_negative_controls_optimized": 20,
+  "independent_tests_normal": 14,
+  "independent_tests_optimized": 14,
+  "producer_analysis_normal_optimized_byte_equal": true,
+  "producer_evidence_core_equal": true,
+  "producer_extra_keys_verified_separately": [
+    "attempt_accounting",
+    "verification"
+  ],
+  "producer_guard_probes": {
+    "interpretation": "The saved genuine dataset passes the stricter independent audit. The producer analyzer PASS alone is insufficient for these two properties.",
+    "probe_count": 3,
+    "producer_analyzer_returned_without_exception_for": [
+      {
+        "fault": "one portrait pixel changed",
+        "reported_face_pixel_differences": 1
+      },
+      {
+        "fault": "one opaque border pixel changed in one both-active capture",
+        "good_captures_remaining": 88
+      },
+      {
+        "fault": "88 corrupted both-active border captures with just one good capture",
+        "good_captures_remaining": 1
+      }
+    ],
+    "producer_sha256": "45377979d6eccb1036000ef4ac520d13bf17626dfc0326833241eeb6a86138c2",
+    "raw_mutations_written_to_disk": false,
+    "source_unchanged": true
+  },
+  "producer_tests_normal": 9,
+  "producer_tests_optimized": 9,
+  "text_evidence_extension": {
+    "additional_emulator_starts": 0,
+    "all_zero_captured_font_pairs": 62,
+    "candidate_only_text_color_pixel_insertion_rejected": true,
+    "existing_text_pixel_change_rejected": true,
+    "font_bank3_color_text_capture_pairs": 93,
+    "font_bank3_color_text_pixels_checked_bidirectionally": 182005,
+    "nonzero_captured_font_pairs_equal": 57,
+    "previous_12_tests_and_18_negative_controls_retained": true,
+    "text_pixel_differences": 0
+  }
+}

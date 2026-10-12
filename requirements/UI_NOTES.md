@@ -69,6 +69,14 @@ PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄
 
 初期比較では第3次/Fの上下会話template一致、40×8枠map、F参照23tileと15不透明色の差を確認した。続く[共有・寿命検査](../analysis/ps1-ui/frames/lifetime-check/REPORT_ja.md)は原版の上下会話からclose後120framesまでを観測し、全23tileの他entry共有、通常CLUT転送、fontの共有bank3、後続によるatlas末尾64tile相当の使用を確認した。[容量・契約検査](../analysis/ps1-ui/frames/asset-capacity/REPORT_ja.md)では元atlas recordの固定配置は417〜418 bytes超過し、bank11直接指定はextra mapへ分岐するためdata-only追加の成立とは扱えない。元nonzero tileを保つ別slot・通常map内bank候補と所有領域の再配置を限定検証する。安全な恒久専有、全画面、取得/復元の完全性は未証明。表示試作と常設disc実装は区別し、代表上下windowの画素・文字/顔位置・遷移・既存操作を別途照合する。
 
+### 代表上下枠の表示試作
+
+[RAM試作](../analysis/ps1-ui/frames/runtime-prototype/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/frames/runtime-review/REPORT_ja.md)で、原版自然起動の1場面を同入力で比較した。元zero tile23個とbank7に限る候補、template4/5のmap注入で、顔/文字/枠外は不変、上下F外周各5,882 opaque pixelsは全対象captureで一致、close後120framesまで完走した。入力・台詞VM・音制御eventも一致。音響波形同一の主張ではない。素材はclose時に手動復元しておらず、他phaseの所有・全画面・常設実装は未証明。
+
+producer解析器は顔差の集計のみ、外周良好1枚のみでもpassする弱点があるため、今回の受入は別decoderと全capture強制検査を持つ独立auditを根拠にする。原版Fからの期待値再計算と破壊負対照を含む。
+
+[固定pool再配置](../analysis/ps1-ui/frames/repack-assessment/REPORT_ja.md)は旧record形式を保ち67bytes余る。font90,112bytesとresource1..70はdecoded不変。resource0とbank7のテーマ置換、70table words、font参照のLUI/LW符号carry更新を必要とする。元resource0を別途保持する余裕はなく、RAM試作のtemplate限定dispatchと同一契約ではない。次はこの1案の自然ロード/表示を限定確認する。
+
 ## UI-004 戦闘開始決定時の□によるアニメ省略
 
 2026-10-11 本人指定の独自UI機能。戦闘シーンをスキップする機能を加える。メニュー新設を避け、戦闘開始を別ボタンで決定した場合に省略する案。最初の「y」表記は本人の追加回答でPS1の**□（square）**に明確化された。

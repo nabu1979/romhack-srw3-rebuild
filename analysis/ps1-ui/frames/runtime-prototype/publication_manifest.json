@@ -1,0 +1,21 @@
+{
+  "scope": "Self-authored code/tests/report plus numeric/hash evidence only",
+  "files": [
+    "REPORT_ja.md",
+    "run_runtime.py",
+    "observe_runtime.lua",
+    "analyze_runtime.py",
+    "test_runtime.py",
+    "evidence.json"
+  ],
+  "excluded": [
+    "original game files",
+    "decoded/candidate artwork",
+    "palette/map arrays",
+    "screenshots",
+    "RAM",
+    "memory cards",
+    "raw event/primitive traces"
+  ],
+  "external_publication_performed": false
+}

@@ -1,0 +1,177 @@
+{
+  "scope": "Matched natural cold-boot baseline/candidate pair; conditional bank7 RAM injection; not a disc patch",
+  "runs": {
+    "baseline": {
+      "mode": "baseline",
+      "start": "natural original-disc cold boot",
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 183.72916898899712,
+      "inputs_unchanged": true,
+      "ram_injection": false,
+      "disc_patch": false,
+      "pc_or_register_writes": 0,
+      "snapshot_restore": false
+    },
+    "candidate": {
+      "mode": "candidate",
+      "start": "natural original-disc cold boot",
+      "returncode": 0,
+      "timed_out": false,
+      "wall_seconds": 183.40585829599877,
+      "inputs_unchanged": true,
+      "ram_injection": true,
+      "disc_patch": false,
+      "pc_or_register_writes": 0,
+      "snapshot_restore": false
+    }
+  },
+  "completion": {
+    "frames": 10322,
+    "both_closed": 10202,
+    "close_tail": 120,
+    "atlas_loader_count": 2,
+    "map_copies": 16,
+    "portrait_setup_calls": 10,
+    "ram_bytes_written": 11004
+  },
+  "comparisons": {
+    "control_resource_transfer_events_equal": 10091,
+    "all_primitive_count": 34760,
+    "identical_primitives": 24520,
+    "frame_uv_clut_only_differences": 10240,
+    "other_primitive_differences": 0,
+    "pixels_changed_outside_active_frames": 0,
+    "font_capture_pairs_equal": 117,
+    "palette_other_than_bank7_capture_pairs_equal": 117,
+    "natural_atlas_uploads_match_all_448_tiles": true,
+    "initial_boot_atlas_unchanged": true,
+    "observed_non_target_map_conflicts": 0,
+    "face_rectangle_pixel_differences": 0,
+    "face_geometry": [
+      [
+        0,
+        0,
+        8,
+        164,
+        40,
+        40,
+        31360
+      ],
+      [
+        0,
+        1,
+        8,
+        164,
+        40,
+        40,
+        31360
+      ],
+      [
+        1,
+        0,
+        8,
+        20,
+        40,
+        40,
+        31424
+      ],
+      [
+        1,
+        1,
+        8,
+        20,
+        40,
+        40,
+        31424
+      ]
+    ],
+    "face_palette_hash_counts": {
+      "0": 7,
+      "1": 3
+    },
+    "candidate_bank7_sprite_uses": 10240,
+    "fully_matching_both_frame_captures": 89,
+    "representative_captures": [
+      {
+        "frame": 8880,
+        "border": {
+          "0": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          },
+          "1": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          }
+        },
+        "pixel_sha256": "62fc10a20b874f35efc546858ef04f9f73fae5ed69b39756ebeced446f2abe9b"
+      },
+      {
+        "frame": 9540,
+        "border": {
+          "0": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          },
+          "1": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          }
+        },
+        "pixel_sha256": "0505ac946641ae3be20a76d1078972360a0bab669ed5f5f74f039509d4dacebc"
+      },
+      {
+        "frame": 10200,
+        "border": {
+          "0": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          },
+          "1": {
+            "matched": 5882,
+            "mismatched": 0,
+            "transparent_excluded": 6
+          }
+        },
+        "pixel_sha256": "b0b0b2db083a65619cfc198961a5af1697c10349dbbf705f171d93acbc551209"
+      }
+    ]
+  },
+  "hashes": {
+    "original_atlas": "e674abac46766183392abf14bcd642f17f82cfa00c154e6148f881ced71c64ad",
+    "candidate_atlas": "245e757911a33e6a972b6b13c284c1de52b6d2b740bcdbd3bc4d1802e3918917",
+    "baseline_events": "29fdbe87dcd66a0924a18456cb9648d654519be949d178bf614c5b1353646421",
+    "candidate_events": "eb4615aab243b405ce8fd86917f64c383ccd2073456e58691c35b06fa2ba86bc",
+    "baseline_primitives": "8e46a1860c707d46e78a640fdf125e6da36548b9a00c8096abc78290e5bb2f80",
+    "candidate_primitives": "41226c16ccb47cd61e4f8bcc1afbcd97ff96cb0918d906d7e2d55cf7fac71d6e"
+  },
+  "limits": [
+    "Selected zero slots and bank7 are conditional experimental choices, not proven permanently free.",
+    "Original bank7 is replaced; ten other atlas banks and font bank3 are preserved.",
+    "No manual restoration: stop after both closed plus120; ownership/release beyond this scene unproven.",
+    "GPU observation covers established LoadImage/StoreImage/MoveImage and AddPrim paths; not every raw DMA writer.",
+    "No hardware or other-scene/integrated regression; this is script-assisted RAM injection only."
+  ],
+  "attempt_accounting": {
+    "successful_runtime_pairs": 1,
+    "observer_guard_stop_pairs_before_dialogue": 1,
+    "total_emulator_starts": 4,
+    "first_attempt_stop_frame": 5660,
+    "first_attempt_reason": "Observer assumed one loader acquisition; second natural acquisition stopped both runs before target dialogue",
+    "first_attempt_observer_sha256": "5e2c2623c59eb9e0ad46b36acc9e8f53886f44dfa231e8ed6676f74540df2d51",
+    "first_attempt_inputs_unchanged": true
+  },
+  "verification": {
+    "host_tests_normal": 9,
+    "host_tests_optimized": 9,
+    "analysis_normal_optimized_byte_identical": true,
+    "executed_observer_matches_public": true,
+    "executed_runner_matches_public": true
+  }
+}

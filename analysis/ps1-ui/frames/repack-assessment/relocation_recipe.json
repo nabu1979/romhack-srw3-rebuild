@@ -1,0 +1,776 @@
+{
+  "title": "Fixed-format UI pool relocation recipe, static only; no executable output",
+  "status": "Private pool fixture only; source is unchanged; conditional native adoption and execution unverified",
+  "input_identities": [
+    {
+      "role": "third_exe",
+      "bytes": 1230848,
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    {
+      "role": "f_exe",
+      "bytes": 1269760,
+      "sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d"
+    },
+    {
+      "role": "codec_source",
+      "bytes": 5775,
+      "sha256": "629cf33933c1788e8121c9bab4c82e13d256d4c8781b3a85222c6527427d5558"
+    },
+    {
+      "role": "independent_review_source",
+      "bytes": 23406,
+      "sha256": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e"
+    },
+    {
+      "role": "repack_source",
+      "bytes": 15497,
+      "sha256": "86dc900e12323b20a925fb378df4280c4f51f704085a3278e0a808878a1a5ea6"
+    },
+    {
+      "role": "reference_scan_source",
+      "bytes": 5210,
+      "sha256": "054da91716f2b32b9fc2ab9940fad29d471a0003900eaeff84e0326efae196f3"
+    }
+  ],
+  "mapping": {
+    "psx_exe_file_to_ram_delta": "0x8000f800",
+    "file_offset_formula": "virtual_address - delta"
+  },
+  "owned_source_subranges": [
+    {
+      "purpose": "atlas_record_and_observed_padding",
+      "start": "0x8003703c",
+      "end_exclusive": "0x80037fa0",
+      "bytes": 3940,
+      "sha256": "9963232830940977b96ed94969375f653d7648392ae2c8fa5d02c6b64b58a71d"
+    },
+    {
+      "purpose": "font_pointer_word",
+      "start": "0x80037fa0",
+      "end_exclusive": "0x80037fa4",
+      "bytes": 4,
+      "sha256": "813af57968bd2ee6865f2d4ba19f02d684447c7db17e8061f7183dde1b8f78c5"
+    },
+    {
+      "purpose": "whole_rawfont",
+      "start": "0x80037fa4",
+      "end_exclusive": "0x8004dfa4",
+      "bytes": 90112,
+      "sha256": "6d84a02c49592abc9b0a7d66d91b5aa132543090a2698ca45af001ad3aea3752"
+    },
+    {
+      "purpose": "all_70_contiguous_map_records",
+      "start": "0x8004dfa4",
+      "end_exclusive": "0x800506ef",
+      "bytes": 10059,
+      "sha256": "6eb63fe3be8ab958da7a583ac8acc629dd1c935f38cd0487c7e9d7530e14574c"
+    }
+  ],
+  "pool_replacement": {
+    "start": "0x8003703c",
+    "end_exclusive": "0x800506ef",
+    "bytes": 104115,
+    "expected_original_sha256": "21a469a199dc25b23c8bd03e8790f947c8d5d86920b540ce438d82a4dcb1d0ce",
+    "candidate_sha256": "ff45ce1ef138ca3e56510ddb9a2eaaa5711044ec698382835d5f397fa01c32d8",
+    "private_candidate_basename": "asset_pool_candidate.bin",
+    "preserved_tail_bytes": 67,
+    "do_not_extend_into_final_padding_or_next_word": true
+  },
+  "font_pointer": {
+    "old_storage": "0x80037fa0",
+    "new_storage": "0x80038144",
+    "old_value": "0x80037fa4",
+    "new_value": "0x80038148",
+    "rawfont_bytes": 90112,
+    "rawfont_sha256": "6d84a02c49592abc9b0a7d66d91b5aa132543090a2698ca45af001ad3aea3752",
+    "new_storage_and_value_are_already_in_candidate_pool": true
+  },
+  "font_code_word_updates": [
+    {
+      "address": "0x80086f94",
+      "expected_old_word": "0x3c038003",
+      "new_word": "0x3c038004"
+    },
+    {
+      "address": "0x80086f98",
+      "expected_old_word": "0x8c637fa0",
+      "new_word": "0x8c638144"
+    },
+    {
+      "address": "0x800a5e20",
+      "expected_old_word": "0x3c038003",
+      "new_word": "0x3c038004"
+    },
+    {
+      "address": "0x800a5e24",
+      "expected_old_word": "0x8c637fa0",
+      "new_word": "0x8c638144"
+    }
+  ],
+  "map_table": {
+    "start": "0x80036ea8",
+    "end_exclusive": "0x80036fc4",
+    "anchor_storage": "0x80036ea4",
+    "anchor_value_unchanged": "0x80036ea8",
+    "formula": "target - entry_address",
+    "entries_resolved": 71,
+    "changed_word_count": 70,
+    "unchanged_index": 44,
+    "existing_alias_indices": [
+      63,
+      69
+    ],
+    "new_exact_duplicate_alias_indices": [
+      16,
+      17
+    ],
+    "all_71_old_new_resolutions": [
+      {
+        "index": 0,
+        "entry": "0x80036ea8",
+        "old_target": "0x8004dfa4",
+        "new_target": "0x8004e148",
+        "expected_old_word": "0x170fc",
+        "new_word": "0x172a0"
+      },
+      {
+        "index": 1,
+        "entry": "0x80036eac",
+        "old_target": "0x8004e056",
+        "new_target": "0x8004e1a3",
+        "expected_old_word": "0x171aa",
+        "new_word": "0x172f7"
+      },
+      {
+        "index": 2,
+        "entry": "0x80036eb0",
+        "old_target": "0x8004e18c",
+        "new_target": "0x8004e2c7",
+        "expected_old_word": "0x172dc",
+        "new_word": "0x17417"
+      },
+      {
+        "index": 3,
+        "entry": "0x80036eb4",
+        "old_target": "0x8004e28d",
+        "new_target": "0x8004e3bb",
+        "expected_old_word": "0x173d9",
+        "new_word": "0x17507"
+      },
+      {
+        "index": 4,
+        "entry": "0x80036eb8",
+        "old_target": "0x8004e3a6",
+        "new_target": "0x8004e4cc",
+        "expected_old_word": "0x174ee",
+        "new_word": "0x17614"
+      },
+      {
+        "index": 5,
+        "entry": "0x80036ebc",
+        "old_target": "0x8004e486",
+        "new_target": "0x8004e5a3",
+        "expected_old_word": "0x175ca",
+        "new_word": "0x176e7"
+      },
+      {
+        "index": 6,
+        "entry": "0x80036ec0",
+        "old_target": "0x8004e4f2",
+        "new_target": "0x8004e60e",
+        "expected_old_word": "0x17632",
+        "new_word": "0x1774e"
+      },
+      {
+        "index": 7,
+        "entry": "0x80036ec4",
+        "old_target": "0x8004e539",
+        "new_target": "0x8004e654",
+        "expected_old_word": "0x17675",
+        "new_word": "0x17790"
+      },
+      {
+        "index": 8,
+        "entry": "0x80036ec8",
+        "old_target": "0x8004e582",
+        "new_target": "0x8004e69d",
+        "expected_old_word": "0x176ba",
+        "new_word": "0x177d5"
+      },
+      {
+        "index": 9,
+        "entry": "0x80036ecc",
+        "old_target": "0x8004e5c5",
+        "new_target": "0x8004e6e0",
+        "expected_old_word": "0x176f9",
+        "new_word": "0x17814"
+      },
+      {
+        "index": 10,
+        "entry": "0x80036ed0",
+        "old_target": "0x8004e608",
+        "new_target": "0x8004e723",
+        "expected_old_word": "0x17738",
+        "new_word": "0x17853"
+      },
+      {
+        "index": 11,
+        "entry": "0x80036ed4",
+        "old_target": "0x8004e640",
+        "new_target": "0x8004e75b",
+        "expected_old_word": "0x1776c",
+        "new_word": "0x17887"
+      },
+      {
+        "index": 12,
+        "entry": "0x80036ed8",
+        "old_target": "0x8004e6f2",
+        "new_target": "0x8004e80c",
+        "expected_old_word": "0x1781a",
+        "new_word": "0x17934"
+      },
+      {
+        "index": 13,
+        "entry": "0x80036edc",
+        "old_target": "0x8004e818",
+        "new_target": "0x8004e92d",
+        "expected_old_word": "0x1793c",
+        "new_word": "0x17a51"
+      },
+      {
+        "index": 14,
+        "entry": "0x80036ee0",
+        "old_target": "0x8004e875",
+        "new_target": "0x8004e98a",
+        "expected_old_word": "0x17995",
+        "new_word": "0x17aaa"
+      },
+      {
+        "index": 15,
+        "entry": "0x80036ee4",
+        "old_target": "0x8004e8bd",
+        "new_target": "0x8004e9d1",
+        "expected_old_word": "0x179d9",
+        "new_word": "0x17aed"
+      },
+      {
+        "index": 16,
+        "entry": "0x80036ee8",
+        "old_target": "0x8004e922",
+        "new_target": "0x8004ea2b",
+        "expected_old_word": "0x17a3a",
+        "new_word": "0x17b43"
+      },
+      {
+        "index": 17,
+        "entry": "0x80036eec",
+        "old_target": "0x8004e97a",
+        "new_target": "0x8004ea2b",
+        "expected_old_word": "0x17a8e",
+        "new_word": "0x17b3f"
+      },
+      {
+        "index": 18,
+        "entry": "0x80036ef0",
+        "old_target": "0x8004e9d2",
+        "new_target": "0x8004ea80",
+        "expected_old_word": "0x17ae2",
+        "new_word": "0x17b90"
+      },
+      {
+        "index": 19,
+        "entry": "0x80036ef4",
+        "old_target": "0x8004ea4e",
+        "new_target": "0x8004eafa",
+        "expected_old_word": "0x17b5a",
+        "new_word": "0x17c06"
+      },
+      {
+        "index": 20,
+        "entry": "0x80036ef8",
+        "old_target": "0x8004eaf7",
+        "new_target": "0x8004eb9e",
+        "expected_old_word": "0x17bff",
+        "new_word": "0x17ca6"
+      },
+      {
+        "index": 21,
+        "entry": "0x80036efc",
+        "old_target": "0x8004eb99",
+        "new_target": "0x8004ec3c",
+        "expected_old_word": "0x17c9d",
+        "new_word": "0x17d40"
+      },
+      {
+        "index": 22,
+        "entry": "0x80036f00",
+        "old_target": "0x8004ebe1",
+        "new_target": "0x8004ec82",
+        "expected_old_word": "0x17ce1",
+        "new_word": "0x17d82"
+      },
+      {
+        "index": 23,
+        "entry": "0x80036f04",
+        "old_target": "0x8004ec6f",
+        "new_target": "0x8004ed0e",
+        "expected_old_word": "0x17d6b",
+        "new_word": "0x17e0a"
+      },
+      {
+        "index": 24,
+        "entry": "0x80036f08",
+        "old_target": "0x8004ecbc",
+        "new_target": "0x8004ed5b",
+        "expected_old_word": "0x17db4",
+        "new_word": "0x17e53"
+      },
+      {
+        "index": 25,
+        "entry": "0x80036f0c",
+        "old_target": "0x8004ed77",
+        "new_target": "0x8004ee0d",
+        "expected_old_word": "0x17e6b",
+        "new_word": "0x17f01"
+      },
+      {
+        "index": 26,
+        "entry": "0x80036f10",
+        "old_target": "0x8004ee2b",
+        "new_target": "0x8004eeb8",
+        "expected_old_word": "0x17f1b",
+        "new_word": "0x17fa8"
+      },
+      {
+        "index": 27,
+        "entry": "0x80036f14",
+        "old_target": "0x8004eec9",
+        "new_target": "0x8004ef4d",
+        "expected_old_word": "0x17fb5",
+        "new_word": "0x18039"
+      },
+      {
+        "index": 28,
+        "entry": "0x80036f18",
+        "old_target": "0x8004ef70",
+        "new_target": "0x8004efef",
+        "expected_old_word": "0x18058",
+        "new_word": "0x180d7"
+      },
+      {
+        "index": 29,
+        "entry": "0x80036f1c",
+        "old_target": "0x8004f00e",
+        "new_target": "0x8004f086",
+        "expected_old_word": "0x180f2",
+        "new_word": "0x1816a"
+      },
+      {
+        "index": 30,
+        "entry": "0x80036f20",
+        "old_target": "0x8004f0a4",
+        "new_target": "0x8004f118",
+        "expected_old_word": "0x18184",
+        "new_word": "0x181f8"
+      },
+      {
+        "index": 31,
+        "entry": "0x80036f24",
+        "old_target": "0x8004f184",
+        "new_target": "0x8004f1f0",
+        "expected_old_word": "0x18260",
+        "new_word": "0x182cc"
+      },
+      {
+        "index": 32,
+        "entry": "0x80036f28",
+        "old_target": "0x8004f20f",
+        "new_target": "0x8004f274",
+        "expected_old_word": "0x182e7",
+        "new_word": "0x1834c"
+      },
+      {
+        "index": 33,
+        "entry": "0x80036f2c",
+        "old_target": "0x8004f2ac",
+        "new_target": "0x8004f308",
+        "expected_old_word": "0x18380",
+        "new_word": "0x183dc"
+      },
+      {
+        "index": 34,
+        "entry": "0x80036f30",
+        "old_target": "0x8004f3c8",
+        "new_target": "0x8004f40e",
+        "expected_old_word": "0x18498",
+        "new_word": "0x184de"
+      },
+      {
+        "index": 35,
+        "entry": "0x80036f34",
+        "old_target": "0x8004f463",
+        "new_target": "0x8004f4a2",
+        "expected_old_word": "0x1852f",
+        "new_word": "0x1856e"
+      },
+      {
+        "index": 36,
+        "entry": "0x80036f38",
+        "old_target": "0x8004f543",
+        "new_target": "0x8004f577",
+        "expected_old_word": "0x1860b",
+        "new_word": "0x1863f"
+      },
+      {
+        "index": 37,
+        "entry": "0x80036f3c",
+        "old_target": "0x8004f5db",
+        "new_target": "0x8004f608",
+        "expected_old_word": "0x1869f",
+        "new_word": "0x186cc"
+      },
+      {
+        "index": 38,
+        "entry": "0x80036f40",
+        "old_target": "0x8004f6dd",
+        "new_target": "0x8004f6ff",
+        "expected_old_word": "0x1879d",
+        "new_word": "0x187bf"
+      },
+      {
+        "index": 39,
+        "entry": "0x80036f44",
+        "old_target": "0x8004f803",
+        "new_target": "0x8004f81f",
+        "expected_old_word": "0x188bf",
+        "new_word": "0x188db"
+      },
+      {
+        "index": 40,
+        "entry": "0x80036f48",
+        "old_target": "0x8004f8ab",
+        "new_target": "0x8004f8c2",
+        "expected_old_word": "0x18963",
+        "new_word": "0x1897a"
+      },
+      {
+        "index": 41,
+        "entry": "0x80036f4c",
+        "old_target": "0x8004f910",
+        "new_target": "0x8004f927",
+        "expected_old_word": "0x189c4",
+        "new_word": "0x189db"
+      },
+      {
+        "index": 42,
+        "entry": "0x80036f50",
+        "old_target": "0x8004f9ac",
+        "new_target": "0x8004f9bc",
+        "expected_old_word": "0x18a5c",
+        "new_word": "0x18a6c"
+      },
+      {
+        "index": 43,
+        "entry": "0x80036f54",
+        "old_target": "0x8004fa36",
+        "new_target": "0x8004fa40",
+        "expected_old_word": "0x18ae2",
+        "new_word": "0x18aec"
+      },
+      {
+        "index": 44,
+        "entry": "0x80036f58",
+        "old_target": "0x8004fad6",
+        "new_target": "0x8004fad6",
+        "expected_old_word": "0x18b7e",
+        "new_word": "0x18b7e"
+      },
+      {
+        "index": 45,
+        "entry": "0x80036f5c",
+        "old_target": "0x8004fb73",
+        "new_target": "0x8004fb6e",
+        "expected_old_word": "0x18c17",
+        "new_word": "0x18c12"
+      },
+      {
+        "index": 46,
+        "entry": "0x80036f60",
+        "old_target": "0x8004fc01",
+        "new_target": "0x8004fbf7",
+        "expected_old_word": "0x18ca1",
+        "new_word": "0x18c97"
+      },
+      {
+        "index": 47,
+        "entry": "0x80036f64",
+        "old_target": "0x8004fc3b",
+        "new_target": "0x8004fc31",
+        "expected_old_word": "0x18cd7",
+        "new_word": "0x18ccd"
+      },
+      {
+        "index": 48,
+        "entry": "0x80036f68",
+        "old_target": "0x8004fc75",
+        "new_target": "0x8004fc6b",
+        "expected_old_word": "0x18d0d",
+        "new_word": "0x18d03"
+      },
+      {
+        "index": 49,
+        "entry": "0x80036f6c",
+        "old_target": "0x8004fcb8",
+        "new_target": "0x8004fcae",
+        "expected_old_word": "0x18d4c",
+        "new_word": "0x18d42"
+      },
+      {
+        "index": 50,
+        "entry": "0x80036f70",
+        "old_target": "0x8004fd06",
+        "new_target": "0x8004fcfc",
+        "expected_old_word": "0x18d96",
+        "new_word": "0x18d8c"
+      },
+      {
+        "index": 51,
+        "entry": "0x80036f74",
+        "old_target": "0x8004fd66",
+        "new_target": "0x8004fd5b",
+        "expected_old_word": "0x18df2",
+        "new_word": "0x18de7"
+      },
+      {
+        "index": 52,
+        "entry": "0x80036f78",
+        "old_target": "0x8004fdc3",
+        "new_target": "0x8004fdb7",
+        "expected_old_word": "0x18e4b",
+        "new_word": "0x18e3f"
+      },
+      {
+        "index": 53,
+        "entry": "0x80036f7c",
+        "old_target": "0x8004fea0",
+        "new_target": "0x8004fe8f",
+        "expected_old_word": "0x18f24",
+        "new_word": "0x18f13"
+      },
+      {
+        "index": 54,
+        "entry": "0x80036f80",
+        "old_target": "0x8004ff01",
+        "new_target": "0x8004feef",
+        "expected_old_word": "0x18f81",
+        "new_word": "0x18f6f"
+      },
+      {
+        "index": 55,
+        "entry": "0x80036f84",
+        "old_target": "0x8004ffd5",
+        "new_target": "0x8004ffb6",
+        "expected_old_word": "0x19051",
+        "new_word": "0x19032"
+      },
+      {
+        "index": 56,
+        "entry": "0x80036f88",
+        "old_target": "0x80050018",
+        "new_target": "0x8004fff9",
+        "expected_old_word": "0x19090",
+        "new_word": "0x19071"
+      },
+      {
+        "index": 57,
+        "entry": "0x80036f8c",
+        "old_target": "0x800500ef",
+        "new_target": "0x800500c9",
+        "expected_old_word": "0x19163",
+        "new_word": "0x1913d"
+      },
+      {
+        "index": 58,
+        "entry": "0x80036f90",
+        "old_target": "0x800501bd",
+        "new_target": "0x80050191",
+        "expected_old_word": "0x1922d",
+        "new_word": "0x19201"
+      },
+      {
+        "index": 59,
+        "entry": "0x80036f94",
+        "old_target": "0x80050221",
+        "new_target": "0x800501f5",
+        "expected_old_word": "0x1928d",
+        "new_word": "0x19261"
+      },
+      {
+        "index": 60,
+        "entry": "0x80036f98",
+        "old_target": "0x8005029b",
+        "new_target": "0x8005026c",
+        "expected_old_word": "0x19303",
+        "new_word": "0x192d4"
+      },
+      {
+        "index": 61,
+        "entry": "0x80036f9c",
+        "old_target": "0x80050315",
+        "new_target": "0x800502e3",
+        "expected_old_word": "0x19379",
+        "new_word": "0x19347"
+      },
+      {
+        "index": 62,
+        "entry": "0x80036fa0",
+        "old_target": "0x80050351",
+        "new_target": "0x8005031e",
+        "expected_old_word": "0x193b1",
+        "new_word": "0x1937e"
+      },
+      {
+        "index": 63,
+        "entry": "0x80036fa4",
+        "old_target": "0x800503ad",
+        "new_target": "0x80050379",
+        "expected_old_word": "0x19409",
+        "new_word": "0x193d5"
+      },
+      {
+        "index": 64,
+        "entry": "0x80036fa8",
+        "old_target": "0x800503fe",
+        "new_target": "0x800503ca",
+        "expected_old_word": "0x19456",
+        "new_word": "0x19422"
+      },
+      {
+        "index": 65,
+        "entry": "0x80036fac",
+        "old_target": "0x800504a6",
+        "new_target": "0x8005046f",
+        "expected_old_word": "0x194fa",
+        "new_word": "0x194c3"
+      },
+      {
+        "index": 66,
+        "entry": "0x80036fb0",
+        "old_target": "0x8005050e",
+        "new_target": "0x800504d7",
+        "expected_old_word": "0x1955e",
+        "new_word": "0x19527"
+      },
+      {
+        "index": 67,
+        "entry": "0x80036fb4",
+        "old_target": "0x80050572",
+        "new_target": "0x8005053b",
+        "expected_old_word": "0x195be",
+        "new_word": "0x19587"
+      },
+      {
+        "index": 68,
+        "entry": "0x80036fb8",
+        "old_target": "0x800505d6",
+        "new_target": "0x8005059e",
+        "expected_old_word": "0x1961e",
+        "new_word": "0x195e6"
+      },
+      {
+        "index": 69,
+        "entry": "0x80036fbc",
+        "old_target": "0x800503ad",
+        "new_target": "0x80050379",
+        "expected_old_word": "0x193f1",
+        "new_word": "0x193bd"
+      },
+      {
+        "index": 70,
+        "entry": "0x80036fc0",
+        "old_target": "0x80050663",
+        "new_target": "0x80050629",
+        "expected_old_word": "0x196a3",
+        "new_word": "0x19669"
+      }
+    ],
+    "write_only_changed_values": true
+  },
+  "signed_carry_negative_control": {
+    "actual_address_opcode": "LW, signed immediate",
+    "correct_lui_word": "0x3c038004",
+    "correct_lw_word": "0x8c638144",
+    "signed_low_decimal": -32444,
+    "correct_effective_address": "0x80038144",
+    "low_only_wrong_lui_word": "0x3c038003",
+    "low_only_wrong_lw_word": "0x8c638144",
+    "low_only_wrong_effective_address": "0x80028144",
+    "wrong_address_difference": -65536,
+    "ori_unsigned_concatenation_is_not_the_actual_instruction": true,
+    "check_sites": [
+      "0x80086f94",
+      "0x80086f98",
+      "0x800a5e20",
+      "0x800a5e24"
+    ]
+  },
+  "unchanged_structures": [
+    {
+      "storage": "0x80037038",
+      "value": "0x8003703c",
+      "purpose": "Atlas anchor"
+    },
+    {
+      "storage": "0x80036ea4",
+      "value": "0x80036ea8",
+      "purpose": "Map table anchor"
+    },
+    {
+      "start": "0x800506ef",
+      "bytes": 1,
+      "purpose": "Final padding not borrowed"
+    },
+    {
+      "storage": "0x800506f0",
+      "value": "0x800506f4",
+      "purpose": "Following independent asset"
+    }
+  ],
+  "decoded_contract": {
+    "font_slot": "0x80038144",
+    "font_start": "0x80038148",
+    "font_address_delta": 420,
+    "map_start": "0x8004e148",
+    "map_end_exclusive": "0x800506ac",
+    "unique_map_records": 69,
+    "pool_bytes": 104115,
+    "pool_sha256": "ff45ce1ef138ca3e56510ddb9a2eaaa5711044ec698382835d5f397fa01c32d8",
+    "font_sha256": "6d84a02c49592abc9b0a7d66d91b5aa132543090a2698ca45af001ad3aea3752",
+    "atlas_decoded_sha256": "245e757911a33e6a972b6b13c284c1de52b6d2b740bcdbd3bc4d1802e3918917",
+    "atlas_compressed_sha256": "bd3d7ae70bd4d81ed34c83f849a0abb970bc76cb4dc83921015d4db6c4cd5870",
+    "resource0_decoded_sha256": "6f021c4c6482aea444d5de2ee9ae63754998bbf62dc3b2c0b4fa632dccb06ce2",
+    "resource0_compressed_sha256": "1d970dd4ec571e13ab269ee677a6a56816d65e92f7cf1c2bdd2b606eb4e50bfb",
+    "all_70_nonzero_index_logical_maps_decode_identically": true,
+    "all_original_nonzero_tiles_preserved": true,
+    "other_489_tiles_preserved": true,
+    "unchanged_rawfont_bytes": 90112,
+    "other_palette_and_aux_preserved": true,
+    "original_palette_bank7_modified": true,
+    "original_resource0_retained_in_pool": false,
+    "all_streams_independently_decoded": true,
+    "unused_tail_bytes_preserved_in_place": 67
+  },
+  "required_before_any_future_native_execution": [
+    "Reverify every input identity and each expected old word.",
+    "Verify candidate pool hash and exact original outer range; update font code pairs and table values atomically in a separate explicitly authorized artifact.",
+    "Verify no bytes outside the pool, listed changed table words and four listed code words are changed.",
+    "Treat resource0 replacement and bank7 replacement as a limited scene candidate; original resource0 is not additionally retained.",
+    "Require address-consumer review and bounded natural-loader execution comparison before any permanent/native success claim."
+  ],
+  "excluded": [
+    "No prefix omission; all packed records retain sc01.",
+    "No rawfont compression, extra RAM/VRAM/CD region, ROM rebuild, emulator/game run or external write.",
+    "No whole EXE has been constructed from this recipe."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "normal_synthetic_tests_passed": 10,
+  "optimized_synthetic_tests_passed": 10,
+  "actual_evidence_byte_identical_normal_optimized": true,
+  "reference_evidence_byte_identical_normal_optimized": true,
+  "private_candidate_byte_identical_normal_optimized": true,
+  "private_plan_byte_identical_normal_optimized": true,
+  "original_inputs_unchanged": true,
+  "game_run_performed": false,
+  "rom_output_generated": false,
+  "prefix_omission_implemented": false,
+  "pool_candidate_bytes": 104115,
+  "pool_candidate_sha256": "ff45ce1ef138ca3e56510ddb9a2eaaa5711044ec698382835d5f397fa01c32d8",
+  "public_recipe_expected_words_verified": true,
+  "public_recipe_all_inputs_sha256_verified": true,
+  "signed_carry_negative_effective_address": "0x80028144",
+  "signed_carry_positive_effective_address": "0x80038144",
+  "fixed_record_format_preserved": true
+}

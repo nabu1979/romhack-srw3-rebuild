@@ -2,6 +2,8 @@
 
 ## 結論
 
+会話枠の最新限定結果: [1場面RAM表示](frames/runtime-prototype/REPORT_ja.md)と[全capture独立監査](frames/runtime-review/REPORT_ja.md)は合格。[既存poolの静的再配置](frames/repack-assessment/REPORT_ja.md)は67bytes余りだが、native自然ロードと恒久所有は別検証。以下の先行段階の未実装表現は履歴として読む。
+
 会話枠の後続根拠: [共有・寿命](frames/lifetime-check/REPORT_ja.md)、[独立監査](frames/lifetime-review/REPORT_ja.md)、[固定配置の容量/renderer契約](frames/asset-capacity/REPORT_ja.md)。初期比較で未確認だった共有と1場面の寿命を限定確認し、単純同index置換とbank11追加の問題を具体化した。
 
 最新: [開始テロップのnative実装](opening-telop/native-fastforward/README.md)と[独立監査](opening-telop/native-fastforward-review/AUDIT.md)で、5条件と変更discからの自然起動1本を限定確認した。以下は先行する4要件比較段階の記録で、未実装/未確認表現は当時の範囲を示す。開始テロップ以外の3要件は実装未完了。

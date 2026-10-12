@@ -1,0 +1,46 @@
+{
+  "scope": "Public-safe original source/tests, numerical results, hashes and report only",
+  "forbidden": "No game assets, EXE, palette/map/font arrays, pixels, dialogue, or private asset-bearing artifacts",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 6178,
+      "sha256": "9cd31c55cb10bf19379a3b7cbe7f2dbcdb18447186c75e91cf0c75e1bc3a98fa"
+    },
+    {
+      "path": "assess_repack.py",
+      "bytes": 15497,
+      "sha256": "86dc900e12323b20a925fb378df4280c4f51f704085a3278e0a808878a1a5ea6"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 4829,
+      "sha256": "521f130b164215f88f1c7843316c6724b7d08179b9c107cf6952134822a6f7eb"
+    },
+    {
+      "path": "inspect_references.py",
+      "bytes": 5210,
+      "sha256": "054da91716f2b32b9fc2ab9940fad29d471a0003900eaeff84e0326efae196f3"
+    },
+    {
+      "path": "reference-evidence.json",
+      "bytes": 3407,
+      "sha256": "6502b548eacbc6f92dc42e04eed0ff3bbd929cf256e4cf996ed37935b059334b"
+    },
+    {
+      "path": "relocation_recipe.json",
+      "bytes": 22188,
+      "sha256": "42037e421e42f99cc07618cafab71dbea6297440516e4070a87ae758ce149a69"
+    },
+    {
+      "path": "test_repack.py",
+      "bytes": 3890,
+      "sha256": "1b8eaec6aedfd9c43f44ea3e77fe4ca9eef30e0071a841590499f24eb7b67ec5"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 852,
+      "sha256": "be8a1813e3a48d2235de91ea827aa5661accb3bb9682ff7bf6b25a88054123da"
+    }
+  ]
+}

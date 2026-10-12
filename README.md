@@ -162,6 +162,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [会話枠の共有・寿命・容量検査](analysis/ps1-ui/frames/lifetime-check/REPORT_ja.md)と[独立監査](analysis/ps1-ui/frames/lifetime-review/REPORT_ja.md)を追加した。同indexのtile置換は他の全70 resource entryへ影響し、共通paletteも通常転送される。[固定配置の容量検査](analysis/ps1-ui/frames/asset-capacity/REPORT_ja.md)では元atlas recordに417〜418 bytes収まらず、bank8以上には別map経路の制約がある。これらは常設配置案を絞る根拠で、全画面の枠移植完了を意味しない。
 
+[会話枠の限定表示試作](analysis/ps1-ui/frames/runtime-prototype/REPORT_ja.md)では、1場面の上下F風枠・顔交代・close後120framesを確認した。[独立監査](analysis/ps1-ui/frames/runtime-review/REPORT_ja.md)は顔/文字/枠外差0と、全対象captureのF外周一致を検証した。これは条件付きRAM注入で、配布済みの冒頭テロップimageには未組込。[元UI領域の再配置案](analysis/ps1-ui/frames/repack-assessment/REPORT_ja.md)は元fontと非対象mapを保ち67bytes余るが、自然loader実行と全画面の所有関係は別検証とする。
+
 ## リポジトリ上の扱い
 
 市販ゲームのROM、ディスクイメージ、BIOS、その他権利者のゲームデータそのものはリポジトリに保存しない。解析結果、ツール、パッチ、ドキュメント等を管理対象とする。

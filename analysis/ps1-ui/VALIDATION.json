@@ -280,6 +280,9 @@
     "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
     "frames/lifetime-check/publication_manifest.json": "49e06d130d040d5ec3880a6d4007a812f4d3ba6d4fb2ea44261adaf4b037b22b",
     "frames/lifetime-review/publication_manifest.json": "ad169eb7886d5aa60eaf3656360cf5e0b19a1d2f42388d75e16378186eea3860",
+    "frames/repack-assessment/publication_manifest.json": "7ba874cf9c735b1c3373d74af48bf9892974175838ff4ecf608052769db2b959",
+    "frames/runtime-prototype/publication_manifest.json": "c05b0eac0807fff1539b07fd590228995e9cb8b1a75a3a57e855bcbb4e433cac",
+    "frames/runtime-review/publication_manifest.json": "920af57fbf18629aa1beaa406e501d5ac868653ef541654de2ea74c049c97893",
     "opening-telop/fastforward-prototype/publication_manifest.json": "26b8fb5bb7aef471e2a6c58ecb3642aa7109119ed2345a61707761754ed92d5b",
     "opening-telop/fastforward-review/publication_manifest.json": "dd0b6a0d2587acb0dfec26c472b8d8760edc579be3b6f71dc5abd8a8d7870185",
     "opening-telop/native-disc-patch/distribution-patch/publication_manifest.json": "42636f05c7802150c4033ac88e7c9780ceb55f281cb08edfb0e414808f34089c",
@@ -574,6 +577,99 @@
           "lifetime-review",
           "asset-capacity"
         ]
+      }
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
+  },
+  "dialog_frame_runtime_and_repack": {
+    "status": "RAM_PAIR_PASS_AND_STATIC_POOL_FIT_WITH_LIMITS",
+    "producer": "frames/runtime-prototype/REPORT_ja.md",
+    "acceptance_gate": "frames/runtime-review/REPORT_ja.md",
+    "static_pool": "frames/repack-assessment/REPORT_ja.md",
+    "game_process_starts": 4,
+    "early_observer_guard_stops": 2,
+    "successful_pair_runs": 2,
+    "close_frame": 10202,
+    "final_frame": 10322,
+    "matched_selected_events": 10091,
+    "all_events_compared_with_explicit_mode_write_count_exceptions": 11807,
+    "primitives": 34760,
+    "identical_primitives": 24520,
+    "frame_uv_clut_only_primitives": 10240,
+    "periodic_capture_pairs": 117,
+    "additional_initial_final_pairs": 2,
+    "both_frame_captures": 89,
+    "opaque_pixels_per_border": 5882,
+    "all_both_frame_opaque_comparisons": 1046996,
+    "face_pixel_differences": 0,
+    "font_buffer_zero_pairs": 62,
+    "font_buffer_nonzero_pairs": 57,
+    "font_color_classified_pixels_checked": 182005,
+    "font_color_classified_pixel_differences": 0,
+    "font_and_outside_pixels_preserved": true,
+    "producer_pass_is_sufficient_acceptance": false,
+    "producer_weak_guards": [
+      "face differences only counted",
+      "at least one good border capture accepted"
+    ],
+    "current_independent_gate_requires_all_target_captures": true,
+    "static_pool_remaining_bytes": 67,
+    "keeping_original_resource0_additionally_shortfall_bytes": 111,
+    "font_bytes_preserved": 90112,
+    "other_logical_maps_decoded_preserved": 70,
+    "native_game_run_claimed_by_this_checkpoint": false,
+    "all_scenes_permanent_asset_ownership_verified": false,
+    "source_revalidation": [
+      {
+        "optimized": false,
+        "public_only_host_methods": {
+          "runtime-prototype": 9,
+          "repack-assessment": 10
+        },
+        "skipped": 0,
+        "saved_raw_results_equal": [
+          "runtime-prototype core excluding separately reviewed attempt_accounting/verification metadata",
+          "repack-assessment",
+          "reference-evidence"
+        ],
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "public_only_host_methods": {
+          "runtime-prototype": 9,
+          "repack-assessment": 10
+        },
+        "skipped": 0,
+        "saved_raw_results_equal": [
+          "runtime-prototype core excluding separately reviewed attempt_accounting/verification metadata",
+          "repack-assessment",
+          "reference-evidence"
+        ],
+        "new_game_runs": 0
+      }
+    ],
+    "review_revalidation": [
+      {
+        "optimized": false,
+        "public_only_host_methods": 14,
+        "skipped": 0,
+        "raw_negative_controls": 20,
+        "saved_audit_equal": true,
+        "producer_weak_guard_probes_reproduced": 3,
+        "new_game_runs": 0
+      },
+      {
+        "optimized": true,
+        "public_only_host_methods": 14,
+        "skipped": 0,
+        "raw_negative_controls": 20,
+        "saved_audit_equal": true,
+        "producer_weak_guard_probes_reproduced": 3,
+        "new_game_runs": 0
       }
     ],
     "cpu_fixture_totals_unchanged": {

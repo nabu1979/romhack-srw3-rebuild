@@ -1,0 +1,232 @@
+{
+  "attempt_accounting": {
+    "additional_audit_emulator_starts": 0,
+    "guard_stopped_runs": [
+      {
+        "events": 23,
+        "inputs_unchanged": true,
+        "mode": "baseline",
+        "observer_sha256": "5e2c2623c59eb9e0ad46b36acc9e8f53886f44dfa231e8ed6676f74540df2d51",
+        "returncode": 3,
+        "stop_frame": 5660
+      },
+      {
+        "events": 23,
+        "inputs_unchanged": true,
+        "mode": "candidate",
+        "observer_sha256": "5e2c2623c59eb9e0ad46b36acc9e8f53886f44dfa231e8ed6676f74540df2d51",
+        "returncode": 3,
+        "stop_frame": 5660
+      }
+    ],
+    "producer_appended_attempt_accounting_verified": true,
+    "saved_emulator_start_records": 4,
+    "successful_runs": 2
+  },
+  "captures": {
+    "active_layer_count_distribution": {
+      "0": 24,
+      "1": 4,
+      "2": 89
+    },
+    "additional_initial_final_pairs": 2,
+    "all_active_border_opaque_comparisons": 1070524,
+    "border_mismatches": 0,
+    "both_active_f_reference_matches": 89,
+    "capture_pairs_with_nonzero_font_color_text_evidence": 93,
+    "captured_font_buffers_all_zero_pairs": 62,
+    "captured_font_buffers_nonzero_equal_pairs": 57,
+    "font_bank3_color_classified_text_pixels_bidirectionally_checked": 182005,
+    "font_color_text_pixel_differences": 0,
+    "font_pairs_equal_including_endpoints": 119,
+    "opaque_pixels_per_border": 5882,
+    "opaque_reference_comparisons": 1046996,
+    "outside_active_frame_pixel_differences": 0,
+    "palette_outside_bank7_pairs_equal_including_endpoints": 119,
+    "periodic_pairs": 117,
+    "portrait_geometry": [
+      [
+        0,
+        0,
+        8,
+        164,
+        40,
+        40,
+        31360
+      ],
+      [
+        0,
+        1,
+        8,
+        164,
+        40,
+        40,
+        31360
+      ],
+      [
+        1,
+        0,
+        8,
+        20,
+        40,
+        40,
+        31424
+      ],
+      [
+        1,
+        1,
+        8,
+        20,
+        40,
+        40,
+        31424
+      ]
+    ],
+    "portrait_palette_unique_hash_counts_including_endpoints": {
+      "0": 7,
+      "1": 3
+    },
+    "portrait_pixel_differences": 0,
+    "representatives": [
+      {
+        "frame": 8880,
+        "pixel_sha256": "62fc10a20b874f35efc546858ef04f9f73fae5ed69b39756ebeced446f2abe9b"
+      },
+      {
+        "frame": 9540,
+        "pixel_sha256": "0505ac946641ae3be20a76d1078972360a0bab669ed5f5f74f039509d4dacebc"
+      },
+      {
+        "frame": 10200,
+        "pixel_sha256": "b0b0b2db083a65619cfc198961a5af1697c10349dbbf705f171d93acbc551209"
+      }
+    ],
+    "transparent_pixels_per_border_excluded": 6
+  },
+  "close": {
+    "final_frame": 10322,
+    "first_both_closed_after_both_active": 10202,
+    "no_reopen_or_new_press_in_observed_tail": true,
+    "tail_vsync": 120
+  },
+  "events": {
+    "audio_waveform_captured": false,
+    "full_equal_after_only_declared_injection_metadata_removed": 11807,
+    "input_schedule_exact": true,
+    "kind_counts": {
+      "atlas_loader": 2,
+      "atlas_postdecode": 1,
+      "atlas_postdecode_passthrough": 1,
+      "both_closed": 1,
+      "complete": 1,
+      "controller": 30,
+      "dialogue_setup": 6,
+      "exe_entry": 1,
+      "gpu_transfer": 1661,
+      "map_change": 4,
+      "map_copy_completed": 16,
+      "observer_armed": 1,
+      "portrait_setup": 10,
+      "progress": 17,
+      "resource_resolved": 16,
+      "sequence_play": 1,
+      "sequence_volume": 1,
+      "sound_enqueue": 9,
+      "state_change": 1675,
+      "target_map_postdecode": 16,
+      "template": 16,
+      "vm_fetch": 2733,
+      "vm_return": 5586,
+      "voice_handler": 1,
+      "voice_stop_handler": 1
+    },
+    "selected_equal": 10091,
+    "total_per_run": 11807
+  },
+  "injection": {
+    "atlas_changed_bytes": 764,
+    "atlas_injection_frame": 5660,
+    "atlas_upload_tiles": 448,
+    "extra_map_gate_zero_in_all_observed_states": true,
+    "map_changed_bytes_per_copy": 640,
+    "map_copies_by_template": {
+      "4": 9,
+      "5": 7
+    },
+    "natural_upload_frame": 5668,
+    "old_other_banks_preserved": 10,
+    "old_other_tiles_preserved": 489,
+    "original_atlas_stream_bytes": 3932,
+    "original_map_stream_bytes": 174,
+    "raw_map_bank": 7,
+    "reference_assets_independently_decoded": true,
+    "total_ram_bytes_written": 11004
+  },
+  "inputs": {
+    "baseline_events_sha256": "29fdbe87dcd66a0924a18456cb9648d654519be949d178bf614c5b1353646421",
+    "candidate_events_sha256": "eb4615aab243b405ce8fd86917f64c383ccd2073456e58691c35b06fa2ba86bc",
+    "f_exe_sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+    "files_hashed_before_and_after": 1299,
+    "manifest_sha256": "46e7a4c27140178b4bcea2a2bb9c45d07db31eb9464d026ca7630d09c7b506e7",
+    "producer_public_sha256": {
+      "REPORT_ja.md": "4fb5f70bb8c31f67fb17861dbe1fa5d90b8895b941c9ddaf246f53a2b07152b7",
+      "SHA256SUMS.json": "c9644d0fa16c76da501f461ccb466a0fbab57bc0cf98a545caa5cdefc94e0a23",
+      "analyze_runtime.py": "45377979d6eccb1036000ef4ac520d13bf17626dfc0326833241eeb6a86138c2",
+      "evidence.json": "e63fd32007285473ca3b9700633755029dce3edecbf8687994b4c39a1a633507",
+      "observe_runtime.lua": "b8bfcc52dbb15d5ad8e0d2a4a7b5f343e20e1633c1d6e44e62fc41b03106c76b",
+      "publication_manifest.json": "c05b0eac0807fff1539b07fd590228995e9cb8b1a75a3a57e855bcbb4e433cac",
+      "run_runtime.py": "8f53828c3e784184745a037b74079f08be1790e580e12e527e31cf4c1b8555ae",
+      "test_runtime.py": "11ccbd2dedfcc04ac5ef76ba88cd97aa595263106dd640706de2de2b02c6cb36"
+    },
+    "third_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "unchanged": true
+  },
+  "limits": [
+    "Observed audio/VM/input event equality is not audio waveform equality or a proof of all code paths.",
+    "No full raw-GPU/DMA or memory-write log; exact writes also depend on hash-matched observer code and saved snapshots.",
+    "Non-target map checks exist in observer, but no complete census of all decoded non-target maps is emitted; zero reported conflicts is not an independently countable whole-run non-target census.",
+    "Captured pixels are sampled; 117 periodic pairs plus initial/final do not prove every intervening frame.",
+    "The 8192-byte captured font buffers include 62 all-zero and 57 nonzero pairs. Buffer equality alone is not evidence of all rendered text; the gate additionally checks font-bank3 nonzero colors in both screenshot directions within active text rectangles and non-frame primitive equality.",
+    "Bank7 replaces old palette data. Zero tiles and absent observed consumers do not establish permanent free ownership.",
+    "Nothing is manually restored at close. No ownership/release claim after close+120 or in other scenes.",
+    "Fixed candidate in-place compressed fit, disc integration, hardware, other scenes and combined patches are outside this audit.",
+    "Producer analyzer requires at least one good border capture and does not reject nonzero portrait pixel differences; independent audit here requires every both-active capture and zero portrait differences."
+  ],
+  "negative_controls": {
+    "baseline_vs_f_border_mismatches": [
+      5882,
+      5882
+    ],
+    "rejected_or_detected": {
+      "atlas_header_write": "rejected",
+      "bank8_extra_path": "rejected",
+      "close_plus119": "rejected",
+      "event_controller": "rejected",
+      "event_resource_resolved": "rejected",
+      "event_sound_enqueue": "rejected",
+      "event_state_change": "rejected",
+      "event_vm_fetch": "rejected",
+      "map_header_write": "rejected",
+      "missing_event": "rejected",
+      "one_byte_outside_bank7_palette": "rejected",
+      "one_font_color_text_pixel_changed": "rejected",
+      "one_font_color_text_pixel_inserted": "rejected",
+      "one_good_88_bad_border_captures": "rejected",
+      "one_opaque_border_pixel": "detected_exactly_one",
+      "outside_pixel_change": "rejected",
+      "portrait_pixel_change": "rejected",
+      "primitive_frame_shift": "rejected",
+      "primitive_position_change": "rejected",
+      "primitive_truncation": "rejected"
+    }
+  },
+  "primitives": {
+    "bank7_sprites": 10240,
+    "frame_uv_clut_only": 10240,
+    "identical": 24520,
+    "total": 34760
+  },
+  "result": "PASS_WITH_BOUNDED_EVIDENCE_LIMITS",
+  "schema": 1,
+  "scope": "Independent offline audit of one saved cold-boot RAM-injection pair; no new game run; no disc patch."
+}

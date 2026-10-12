@@ -1,0 +1,114 @@
+{
+  "scope": "Known original-image address patterns, no CFG/overlay completeness or metadata deletion",
+  "input_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "lui_pair_windows": [
+    12,
+    64
+  ],
+  "same_register_clobber_stops_scan": true,
+  "bounded_lui_pairs": [
+    {
+      "lui": "0x8006a334",
+      "use": "0x8006a338",
+      "target": "0x80037038",
+      "opcode": 35
+    },
+    {
+      "lui": "0x8006af34",
+      "use": "0x8006af38",
+      "target": "0x800506f0",
+      "opcode": 35
+    },
+    {
+      "lui": "0x80070724",
+      "use": "0x80070728",
+      "target": "0x80036ea4",
+      "opcode": 35
+    },
+    {
+      "lui": "0x80086f94",
+      "use": "0x80086f98",
+      "target": "0x80037fa0",
+      "opcode": 35
+    },
+    {
+      "lui": "0x800a5e20",
+      "use": "0x800a5e24",
+      "target": "0x80037fa0",
+      "opcode": 35
+    }
+  ],
+  "literal_pointer_patterns_outside_pool": [
+    {
+      "target": "0x80036ea8",
+      "location": "0x80036ea4"
+    },
+    {
+      "target": "0x8003703c",
+      "location": "0x80037038"
+    },
+    {
+      "target": "0x800506f4",
+      "location": "0x800506f0"
+    }
+  ],
+  "font_read_contract": {
+    "raw_bytes": 90112,
+    "glyph_stride": 32,
+    "storage_slots": 2816,
+    "glyph_count_is_boundary_fact_not_runtime_range_proof": true,
+    "runtime_index_bound_check_found": false,
+    "narrow_glyph_source_read_offsets": "0,2,...,30",
+    "wide_glyph_source_read_offsets": "0..31"
+  },
+  "map_prefix_contract": {
+    "table_anchor_loads_found": 1,
+    "resolver_reads_target_prefix": false,
+    "consumer_unconditionally_adds_four": true,
+    "known_decoder_reads_input_minus_four": false,
+    "decoded_map_header_is_separate": true,
+    "physical_prefix_removal_implemented": false,
+    "theoretical_stream_count_with_original_and_f_resource0": 70,
+    "theoretical_prefix_bytes_saved_keeping_first_prefix": 276,
+    "theoretical_capacity_remaining_after_111_byte_shortfall": 165,
+    "current_probe_sc01_validation_would_reject": true
+  },
+  "source_spans": [
+    {
+      "start": "0x800697bc",
+      "end_exclusive": "0x800697f8",
+      "sha256": "dc3e33a71788da100bf20d821275ff73d6920c919bbc2ea7352dfe8132c79ded"
+    },
+    {
+      "start": "0x80070724",
+      "end_exclusive": "0x80070764",
+      "sha256": "ffffd686c2810efb819f82e4180bdfefe82dbe062b3457784ee4cf7645e49e2c"
+    },
+    {
+      "start": "0x80054538",
+      "end_exclusive": "0x80054830",
+      "sha256": "a54e8537a84d782bbd921857f70aa89a9ae4fec38c6e78f843e33200290b0a3c"
+    },
+    {
+      "start": "0x8006f758",
+      "end_exclusive": "0x8006f9ec",
+      "sha256": "80ac2ebccc95ccc982a08d281c66df4f484baf23757f752fe2ea61a2c92ddac2"
+    },
+    {
+      "start": "0x80086f78",
+      "end_exclusive": "0x80086fcc",
+      "sha256": "b61dd173d0c8b8cb2b472c052ac243df0c22205d5c5f814808f5cb511bde1626"
+    },
+    {
+      "start": "0x800a5e04",
+      "end_exclusive": "0x800a5e58",
+      "sha256": "b61dd173d0c8b8cb2b472c052ac243df0c22205d5c5f814808f5cb511bde1626"
+    }
+  ],
+  "limits": [
+    "Pattern scan is not control-flow-aware dataflow or a proof of consumer completeness.",
+    "References inside the original asset pool are excluded from pattern reporting.",
+    "No external overlay or unusual computed-address exclusion is claimed.",
+    "Prefix omission is theoretical only and violates the current physical-record validation contract."
+  ]
+}

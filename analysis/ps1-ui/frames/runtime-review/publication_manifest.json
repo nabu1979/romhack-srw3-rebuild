@@ -1,0 +1,22 @@
+{
+  "excluded": [
+    "game assets",
+    "palette/map arrays",
+    "screenshots",
+    "RAM",
+    "memory cards",
+    "dialogue",
+    "raw events",
+    "raw primitives"
+  ],
+  "external_publication_performed": false,
+  "files": [
+    "REPORT_ja.md",
+    "audit_runtime.py",
+    "test_audit.py",
+    "probe_producer_guards.py",
+    "audit.json",
+    "validation.json"
+  ],
+  "scope": "Self-authored offline audit and tests; aggregate numeric/hash evidence only"
+}

@@ -79,3 +79,15 @@
 元zero slots259..281へ23tileを追加して旧nonzero tilesを保つ固定案でも、atlas streamは4353/4354 bytesで元3936-byte上限を417/418 bytes超える。map87-byte節約は非連続なので自動で吸収できない。bank11は通常mapではなくextra mapへ分岐し、観測40layer captureの描画gateは全て0。16bank tableだけでは追加可能と判断しない。これらは特定配置の不成立であり、所有poolの再配置や限定hookの普遍的不可能性ではない。
 
 公開only host検査はproducer9・review13・capacity9件を通常/-Oで実行、skip0。元入力と保存rawからの別directory再計算も両modeで公開JSONへ一致。新ゲームrunは再検査に追加していない。元観測1本とhostテストを既存SFC501/PS1973のCPU fixture件数へ加算しない。動的/direct consumer全網羅、palette/slot永久専有、全画面、実機は未確認。各componentは当段階を固定した記録で、後続の表示試作・常設配置検証とは分ける。
+
+## F風会話枠の1場面表示と固定pool案
+
+[RAM表示試作](frames/runtime-prototype/REPORT_ja.md) / [独立監査](frames/runtime-review/REPORT_ja.md) / [元UI poolの再配置](frames/repack-assessment/REPORT_ja.md)。先行する「未実装」「容量超過」は同index置換・固定record配置段階の記録で、この1場面RAM表示とpool単位の静的案が後続となる。disc常設や全画面の成立とは分ける。
+
+成功1対は自然coldbootで開始し、f10202で両枠close、f10322で終了。入力等10,091選択events、全34,760 primitives中24,520完全同一・10,240枠UV/CLUTのみの差を照合。独立監査は元Fを別decoderで展開し、上下同時89captures×各5,882 opaque pixelsを全照合、加えて片枠期間も照合した。117periodic＋initial/finalの119組で顔、捕捉raster buffer、枠外、bank7外paletteに差なし。rasterはzero62組/nonzero57組であり、同一だけを全文字保持の証明にはしない。文字領域は両方向のbank3非zero色で分類し、182,005画素差0を別に確認した。全11,807eventsも明示したmode/注入byte数以外一致した。初回のobserver guard停止2runを含めemulator開始4回で、保存再解析に新runはない。
+
+公開producerは顔1画素の差をhard failせず、外周は1captureだけ良好でも通る弱点がある。保存実データの合格とvalidator一般の弱さを区別する。現受入gateは全対象captureを強制し、良好1＋破損88、顔1pixel、bank7外palette1byte等を拒否する独立audit。producer sourceを成功runの履歴として保持し、単独PASSを十分条件にしない。
+
+固定poolはmap再圧縮315＋同一16/17 record dedup85＋resource0置換87＝487 bytes削減、atlas/font増加420を吸収して67bytes余る。旧font90,112bytesと非対象70logical mapsのdecodedを保持し、外側の元所有spanを超えない。font slotは80038144へ移り、LUI carryも更新する。low即値だけなら80028144を誤参照する負対照を含む。元resource0 fallback追加は111bytes不足し、prefix省略案は不採用。
+
+RAM試作のmap dispatchはtemplate4/5限定だが、pool案は共通resource0自体を置換する。bank7/zero slotsの恒久専有、未知dynamic consumer、dedup後pointer identity依存、全話・実機・他変更との統合は未確認。次は候補1本の自然loader実行を観測し、別案の無期限探索へは広げない。
