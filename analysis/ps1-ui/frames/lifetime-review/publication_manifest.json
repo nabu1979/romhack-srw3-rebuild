@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "scope": "Independent read-only boundary audit; raw recomputation and public-only consistency distinguished; no replacement",
+  "allowed_files": [
+    "REPORT_ja.md",
+    "audit.json",
+    "audit_boundary.py",
+    "test_audit.py",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "validation": {
+    "independent_tests_normal": 13,
+    "independent_tests_optimized": 13,
+    "producer_tests_normal": 9,
+    "producer_tests_optimized": 9,
+    "independent_raw_normal_optimized_equal": true,
+    "producer_raw_matches_sealed_evidence": true,
+    "public_only_does_not_rerun_raw": true,
+    "new_game_runs_by_auditor": 0
+  },
+  "producer_evidence_sha256": "51fcbdf7a505f3514e0abbf2486a243f4b267de9d5d4b50f920f0e16901938ec",
+  "excluded": [
+    "original assets",
+    "raw event rows",
+    "pixels/palettes/maps",
+    "RAM/snapshots/cards",
+    "duplicate normal/optimized results"
+  ],
+  "independent_addendum": "Adjusted cell bit15/extra-map gate verified from original instructions and 20x2 saved snapshots; not part of producer runtime evidence schema."
+}

@@ -160,6 +160,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [限定比較の結果と再現入口](analysis/ps1-ui/INDEX.md)。既存テロップskip、両版第1話のタイトル順、枠map/tile/CLUTの差、代表反撃確認での□単押しを確認した。4機能の実装は未完了で、全話/全画面/全戦闘の互換性合格ではない。[冒頭テロップの最小runtime試作](analysis/ps1-ui/opening-telop/prototype-minimal/README.md)では、対象音声caseの6byte変更と既存skipを5対で確認した。STARTまたは○で既存全文skipが成立し、新しいskip処理は不要。表示state・BGM制御・終了処理・最初の第1話導入会話への復帰が一致した。続く[R1保持中の早送りruntime試作](analysis/ps1-ui/opening-telop/fastforward-prototype/README.md)は8run・5比較で、本文5ブロックの表示順、解除後の通常速度、START/○優先、正常終端を限定確認した。この段階はdebuggerによる最大2回更新の試作だった。後続の[開始テロップnative実装](analysis/ps1-ui/opening-telop/native-fastforward/README.md)では同じ境界を既存callback内416 bytesへ移し、5条件と変更discからの自然起動1本を確認した。R1保持で約2倍、解除で通常、START/○で全文skip。追加RAMなし、本文の全5,495更新の共通列と正常終端を照合済み。開始テロップのみの限定試作で、SFC戦闘・武器除外・他UIはこのimageへ未組込。実機・他emulator・全話・音響試聴は未確認。
 
+[会話枠の共有・寿命・容量検査](analysis/ps1-ui/frames/lifetime-check/REPORT_ja.md)と[独立監査](analysis/ps1-ui/frames/lifetime-review/REPORT_ja.md)を追加した。同indexのtile置換は他の全70 resource entryへ影響し、共通paletteも通常転送される。[固定配置の容量検査](analysis/ps1-ui/frames/asset-capacity/REPORT_ja.md)では元atlas recordに417〜418 bytes収まらず、bank8以上には別map経路の制約がある。これらは常設配置案を絞る根拠で、全画面の枠移植完了を意味しない。
+
 ## リポジトリ上の扱い
 
 市販ゲームのROM、ディスクイメージ、BIOS、その他権利者のゲームデータそのものはリポジトリに保存しない。解析結果、ツール、パッチ、ドキュメント等を管理対象とする。

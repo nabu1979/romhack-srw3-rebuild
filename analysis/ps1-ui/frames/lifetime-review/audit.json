@@ -1,0 +1,96 @@
+{
+  "boundaries": {
+    "all_scenes_covered": false,
+    "bank11_data_only_addition_supported": false,
+    "cold_boot_observed": false,
+    "portrait_id_from_pointer": false,
+    "replacement_implemented": false,
+    "safe_tile_or_clut_ownership_proven": false,
+    "tail_payload_captured": false,
+    "vram_only_loss": "inference from next normal upload; no injection performed"
+  },
+  "captures": {
+    "active_map_matches": 32,
+    "count": 20,
+    "distinct_lower_face_crops": 6,
+    "distinct_upper_face_crops": 3,
+    "extra_pointer_and_clear_gate_checks": 40,
+    "font_primitive_checks": 160
+  },
+  "instructions": {
+    "adjusted_cell_bit15_routes_to_extra_map": true,
+    "extra_renderer_gate_bit": 2,
+    "font_clut": "0x7a43",
+    "font_clut_bank": 3,
+    "font_clut_row": 489,
+    "frame_clut_row": 489,
+    "palette_pointer_global": "0x8013bd24",
+    "runtime_map_offset_addition_verified": true,
+    "signed_low_offset": -17116,
+    "skip_zero_verified": true
+  },
+  "integrity": {
+    "events_sha256": "0525d6452357f15149883955ca2328ceacbc1296f1b35a6e9dfbcf65fca66f1d",
+    "f_sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+    "observed_lua_matches_recorded_hash": true,
+    "observer_sha256": "dbcb1beb2830e48b76171193d6651b026ed86ac7e6db8e1206bc011722445524",
+    "originals_unchanged_during_audit": true,
+    "protected_current_hashes_match_recorded_before": true,
+    "runner_recorded_inputs_unchanged": true,
+    "third_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "mode": "independent_private_raw_recalculation",
+  "producer_result_sha256": "51fcbdf7a505f3514e0abbf2486a243f4b267de9d5d4b50f920f0e16901938ec",
+  "schema": 1,
+  "static": {
+    "absent_and_zero_filled": 208,
+    "alias_groups": [
+      [
+        63,
+        69
+      ]
+    ],
+    "distinct_records": 70,
+    "f_indices_blank_in_f": 0,
+    "f_indices_blank_in_original": 0,
+    "f_references_skip_zero": false,
+    "f_same_index_different": 23,
+    "f_tiles": 23,
+    "f_tiles_shared_with_others": 23,
+    "f_tiles_with_64_opaque_pixels": 21,
+    "f_total_transparent_pixels": 6,
+    "other_entries_intersect_f": 70,
+    "other_entries_with_drawn_bank0_cells": 70,
+    "per_tile_numeric_summary_sha256": "af64f2dc4fdc1187533a784ab5731e2102fa37ea5900c8683d94576e15236570",
+    "table_entries": 71,
+    "third_same_index_transparent_pixels": 0,
+    "unused_ownership_proven": false,
+    "uploaded_absent_from_static_table": 325
+  },
+  "trace": {
+    "after_close": 120,
+    "atlas_loader_events": 0,
+    "close": 1802,
+    "events": 1861,
+    "lower_active": 469,
+    "lower_template": 468,
+    "max_palette_calls_per_visible_vsync": 1,
+    "palette_calls_all": 1656,
+    "palette_calls_visible": 1364,
+    "register_or_ram_edit": false,
+    "replacement_implemented": false,
+    "runs": 1,
+    "tail_transfer_frame": 1911,
+    "tail_transfer_rectangle": [
+      960,
+      368,
+      64,
+      16
+    ],
+    "upper_active": 414,
+    "upper_template": 413,
+    "visible_vsyncs": 1388,
+    "visible_vsyncs_without_palette_transfer": 24,
+    "vsyncs": 1922
+  }
+}

@@ -71,3 +71,11 @@
 公開onlyのhost検査はproducer14、review14、media20、delta13件を通常/-Oで実行。reviewはtest_mips_modelとtest_publicを指定し、原命令を読む132合成比較はprivate入力付き別集計。保存rawからの再計算・12semantic負例も別であり、従来SFC501/PS1973 CPU fixturesに加算しない。新ゲームprocessは失敗2＋snapshot成功5＋自然起動成功1の計8。保存再検査に新ゲーム実行はない。
 
 開始テロップだけのnative試作で、他UI/戦闘変更は未組込。実機・他emulator・全話・音響試聴は未確認。repoには原本/変更image/新byte差分JSON/BIOS/save/raw traceを含めない。配布候補はprivate成果として別管理し、媒体・差分README内の未配布表現は各component凍結時点を示す。
+
+## 会話枠の共有・寿命・固定配置の境界
+
+[原版の共有・寿命検査](frames/lifetime-check/REPORT_ja.md)、[独立監査](frames/lifetime-review/REPORT_ja.md)、[atlas/map容量検査](frames/asset-capacity/REPORT_ja.md)。元template4/5から上下会話close後120framesまでの1本を根拠に、直接同index置換を除外した。71entries/70recordsの全他70entriesがF枠の23tile集合を参照する。可視1388 VSync中CLUT転送1364回であり、毎VSyncという意味ではない。fontのpixel領域は別でもCLUT bank3は共通所有。末尾64tilesは後続転送があり永久freeではない。
+
+元zero slots259..281へ23tileを追加して旧nonzero tilesを保つ固定案でも、atlas streamは4353/4354 bytesで元3936-byte上限を417/418 bytes超える。map87-byte節約は非連続なので自動で吸収できない。bank11は通常mapではなくextra mapへ分岐し、観測40layer captureの描画gateは全て0。16bank tableだけでは追加可能と判断しない。これらは特定配置の不成立であり、所有poolの再配置や限定hookの普遍的不可能性ではない。
+
+公開only host検査はproducer9・review13・capacity9件を通常/-Oで実行、skip0。元入力と保存rawからの別directory再計算も両modeで公開JSONへ一致。新ゲームrunは再検査に追加していない。元観測1本とhostテストを既存SFC501/PS1973のCPU fixture件数へ加算しない。動的/direct consumer全網羅、palette/slot永久専有、全画面、実機は未確認。各componentは当段階を固定した記録で、後続の表示試作・常設配置検証とは分ける。

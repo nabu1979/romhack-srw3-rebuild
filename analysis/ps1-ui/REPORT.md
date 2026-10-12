@@ -2,6 +2,8 @@
 
 ## 結論
 
+会話枠の後続根拠: [共有・寿命](frames/lifetime-check/REPORT_ja.md)、[独立監査](frames/lifetime-review/REPORT_ja.md)、[固定配置の容量/renderer契約](frames/asset-capacity/REPORT_ja.md)。初期比較で未確認だった共有と1場面の寿命を限定確認し、単純同index置換とbank11追加の問題を具体化した。
+
 最新: [開始テロップのnative実装](opening-telop/native-fastforward/README.md)と[独立監査](opening-telop/native-fastforward-review/AUDIT.md)で、5条件と変更discからの自然起動1本を限定確認した。以下は先行する4要件比較段階の記録で、未実装/未確認表現は当時の範囲を示す。開始テロップ以外の3要件は実装未完了。
 
 後続の[冒頭テロップ最小runtime試作](opening-telop/prototype-minimal/README.md)では対象音声除外と既存skipを5対で確認した。さらに[R1保持早送り](opening-telop/fastforward-prototype/README.md)を8run・5比較で限定確認した。この本文の観測数と未実装表現は比較段階の記録であり、最新の限定結果は各試作と独立監査を参照する。

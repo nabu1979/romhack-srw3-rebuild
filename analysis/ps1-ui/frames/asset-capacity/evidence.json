@@ -1,0 +1,372 @@
+{
+  "scope": "Static fixed-layout two-asset capacity; no execution and no free ownership proof",
+  "input_sha256": [
+    "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d"
+  ],
+  "independent_decoder_source_sha256": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e",
+  "original_boundaries": {
+    "atlas": {
+      "header_start": "0x8003703c",
+      "compressed_start": "0x80037040",
+      "compressed_consumed": 3932,
+      "stream_end_exclusive": "0x80037f9c",
+      "following_zero_padding": 4,
+      "next_structural_word": "0x80037fa0",
+      "next_font_data": "0x80037fa4",
+      "strict_consumed_budget": 3932,
+      "including_observed_pad_budget": 3936,
+      "allocation_size_metadata_found": false
+    },
+    "map": {
+      "header_start": "0x8004dfa4",
+      "compressed_start": "0x8004dfa8",
+      "compressed_consumed": 174,
+      "next_resource_header": "0x8004e056",
+      "padding": 0,
+      "compressed_budget": 174
+    }
+  },
+  "fixed_candidate": {
+    "f_tile_count": 23,
+    "selected_zero_slot_range_inclusive": [
+      259,
+      281
+    ],
+    "pixel_bytes_changed_slots": 736,
+    "palette_words_original": 176,
+    "palette_words_appended": 16,
+    "old_nonzero_tile_bytes_preserved": true,
+    "old_palette_bank_count_preserved": 11,
+    "all_other_489_tile_bytes_preserved": true,
+    "all_original_atlas_bytes_preserved": false,
+    "slots_absent_from_71_static_maps": true,
+    "slots_free_ownership_proven": false,
+    "loader_tile_range_inclusive": [
+      0,
+      447
+    ]
+  },
+  "measurements": {
+    "original_atlas": {
+      "decoded_bytes": 17252,
+      "decoded_sha256": "e674abac46766183392abf14bcd642f17f82cfa00c154e6148f881ced71c64ad",
+      "optimal_compressed_bytes": 3887,
+      "compressed_sha256": "d766e118469bc321062e24b1df012fee59a329ec126c248d6165e5e6653784a1",
+      "next_boundary_span_budget_bytes": 3936,
+      "fits_boundary_span": true,
+      "remaining_or_excess_bytes": 49,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 1508,
+        "short": 691,
+        "long": 224,
+        "extended": 199
+      }
+    },
+    "original_map": {
+      "decoded_bytes": 656,
+      "decoded_sha256": "54653b25dd1bd9eaab743d442f1403692984d6867dc65b4c887e5aea578a7f66",
+      "optimal_compressed_bytes": 174,
+      "compressed_sha256": "9d47b51cd0612949249c5e0e73bd5fd0b02b8c055ec907026d2c8737b2770972",
+      "next_boundary_span_budget_bytes": 174,
+      "fits_boundary_span": true,
+      "remaining_or_excess_bytes": 0,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 109,
+        "short": 5,
+        "long": 2,
+        "extended": 11
+      }
+    },
+    "append_bank11_atlas": {
+      "decoded_bytes": 17284,
+      "decoded_sha256": "c0c91b0c923bf2702091e6272202c376293ba0447fa0c38bdee12e08a122cc16",
+      "optimal_compressed_bytes": 4353,
+      "compressed_sha256": "b1d07e1a8c8fbe4049723c652d4584a839bd9f9fd07e81e64ffa5dd0644610aa",
+      "next_boundary_span_budget_bytes": 3936,
+      "fits_boundary_span": false,
+      "remaining_or_excess_bytes": -417,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 1758,
+        "short": 759,
+        "long": 255,
+        "extended": 203
+      }
+    },
+    "replace_bank7_atlas": {
+      "decoded_bytes": 17252,
+      "decoded_sha256": "245e757911a33e6a972b6b13c284c1de52b6d2b740bcdbd3bc4d1802e3918917",
+      "optimal_compressed_bytes": 4354,
+      "compressed_sha256": "bd3d7ae70bd4d81ed34c83f849a0abb970bc76cb4dc83921015d4db6c4cd5870",
+      "next_boundary_span_budget_bytes": 3936,
+      "fits_boundary_span": false,
+      "remaining_or_excess_bytes": -418,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 1758,
+        "short": 759,
+        "long": 254,
+        "extended": 204
+      }
+    },
+    "remap_bank11_map": {
+      "decoded_bytes": 656,
+      "decoded_sha256": "df96d85d014c60be2d03f70214072cd2057fcc285197a7fb30184b97a3dd8424",
+      "optimal_compressed_bytes": 87,
+      "compressed_sha256": "6425c383ffd31317c1fbe34ff4c737a638c56d78d8a35de0b602807b1e4f178e",
+      "next_boundary_span_budget_bytes": 174,
+      "fits_boundary_span": true,
+      "remaining_or_excess_bytes": 87,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 43,
+        "short": 3,
+        "long": 5,
+        "extended": 6
+      }
+    },
+    "remap_bank7_map": {
+      "decoded_bytes": 656,
+      "decoded_sha256": "6f021c4c6482aea444d5de2ee9ae63754998bbf62dc3b2c0b4fa632dccb06ce2",
+      "optimal_compressed_bytes": 87,
+      "compressed_sha256": "1d970dd4ec571e13ab269ee677a6a56816d65e92f7cf1c2bdd2b606eb4e50bfb",
+      "next_boundary_span_budget_bytes": 174,
+      "fits_boundary_span": true,
+      "remaining_or_excess_bytes": 87,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 43,
+        "short": 3,
+        "long": 5,
+        "extended": 6
+      }
+    },
+    "remap_bank5_map": {
+      "decoded_bytes": 656,
+      "decoded_sha256": "509da740854c6cc7061dc8632b29ccc591aaf8c507fe4332b91e56651cfc3cd4",
+      "optimal_compressed_bytes": 87,
+      "compressed_sha256": "f205e7b93e36a6eef82d5f4c87f358b63772383d07c2766552d43eac1386f8fa",
+      "next_boundary_span_budget_bytes": 174,
+      "fits_boundary_span": true,
+      "remaining_or_excess_bytes": 87,
+      "independent_roundtrip": true,
+      "tokens": {
+        "literal": 43,
+        "short": 3,
+        "long": 5,
+        "extended": 6
+      }
+    }
+  },
+  "existing_capture_recheck": [
+    {
+      "label": "initial.ui",
+      "sha256": "d6c226fc6e01e52e837fa24e2bb6d6bfcbe546874ba6a76f068438e6f9a17263",
+      "extra_map_pointers": [
+        "0x801ef740",
+        "0x801eee80"
+      ],
+      "raw_cell_adjustments": [
+        0,
+        0
+      ],
+      "extra_map_gate_bits": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "capture-0005-f000480.ui",
+      "sha256": "4bacc0eee5f4c5d31619092c4a95ac064bcd2013144225743ea2a8819ae18792",
+      "extra_map_pointers": [
+        "0x801ef740",
+        "0x801eee80"
+      ],
+      "raw_cell_adjustments": [
+        0,
+        0
+      ],
+      "extra_map_gate_bits": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "capture-0019-f001680.ui",
+      "sha256": "744946cd5806173270e8c2b457fb462c49b5a7b5019f99034fc3402c12dd761c",
+      "extra_map_pointers": [
+        "0x801ef740",
+        "0x801eee80"
+      ],
+      "raw_cell_adjustments": [
+        0,
+        0
+      ],
+      "extra_map_gate_bits": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "final.ui",
+      "sha256": "77aa85114d705caf7838ac9f96adfab181d1c7f187ef90a22018b92179708a56",
+      "extra_map_pointers": [
+        "0x801ef740",
+        "0x801eee80"
+      ],
+      "raw_cell_adjustments": [
+        0,
+        0
+      ],
+      "extra_map_gate_bits": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scratch_geometry": {
+    "temporary_base": "0x801d0000",
+    "original_pixel_base": "0x801d0364",
+    "expanded_pixel_base": "0x801d0384",
+    "converter_read_and_copyback_bytes": 32768,
+    "original_copyback_end_exclusive": "0x801d8364",
+    "expanded_copyback_end_exclusive": "0x801d8384",
+    "extra_tail_owner_proven": false
+  },
+  "palette_contract": {
+    "base_pointer_storage": "0x8013bd24",
+    "initial_base": "0x8019c000",
+    "source_word_count_bits": 16,
+    "transform_loop_bound": "header word count",
+    "transparent_loop_bound": "word count // 16",
+    "copy_length_original": 352,
+    "copy_length_with_bank11": 384,
+    "physical_row": 489,
+    "original_destination_arena_offsets_inclusive": [
+      4608,
+      4959
+    ],
+    "expanded_destination_arena_offsets_inclusive": [
+      4608,
+      4991
+    ],
+    "row_489_byte_end_exclusive": 5120,
+    "next_known_palette_write_arena_offset": 5120,
+    "common_upload_arena_bytes": 16384,
+    "fade_copy_back_arena_bytes": 8192,
+    "clut_handle_count": 16,
+    "normal_map_safe_raw_banks_at_zero_adjustment": [
+      0,
+      7
+    ],
+    "bank11_sets_extra_map_bit15": true,
+    "existing_extra_map_gate_observed_enabled": false,
+    "bank7_original_equals_banks": [
+      5,
+      6,
+      7,
+      10
+    ],
+    "replacement_bank7_preserves_old_11_banks": false
+  },
+  "bounded_consumers": {
+    "template_table_start": "0x80034048",
+    "table_end_before_first_target": "0x800341f4",
+    "entries": 107,
+    "literal_f5_resource0_byte_patterns": [
+      {
+        "template_index": 4,
+        "address": "0x8003537f",
+        "origin_tiles": [
+          0,
+          19
+        ]
+      },
+      {
+        "template_index": 5,
+        "address": "0x8003539d",
+        "origin_tiles": [
+          0,
+          1
+        ]
+      }
+    ],
+    "dynamic_f5_ff_byte_pattern_count": 1,
+    "pattern_scan_is_not_full_opcode_decode": true,
+    "other_resource0_consumer_proven": false,
+    "global_resource0_exclusivity_proven": false,
+    "raw_map_bank_union": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "non_map_font_logical_bank": 3,
+    "known_direct_sprite_tile": 223
+  },
+  "source_spans": [
+    {
+      "start": "0x80054538",
+      "end_exclusive": "0x80054830",
+      "sha256": "a54e8537a84d782bbd921857f70aa89a9ae4fec38c6e78f843e33200290b0a3c"
+    },
+    {
+      "start": "0x8006a324",
+      "end_exclusive": "0x8006a4b8",
+      "sha256": "46d1066b5abbc4f903e753ce583c48477f6c4de631ebdd7c4b9623b348db4705"
+    },
+    {
+      "start": "0x8007884c",
+      "end_exclusive": "0x800788d8",
+      "sha256": "63754ddbbccbc776161e62cd161c4c347e38e8aac2a2427af6172378e2667b81"
+    },
+    {
+      "start": "0x800707f8",
+      "end_exclusive": "0x80070884",
+      "sha256": "cb60654e5eba316eb4faf22c03f09a3d63240728b2c036f9c66ee4f2225f30f8"
+    },
+    {
+      "start": "0x800713b4",
+      "end_exclusive": "0x800713e0",
+      "sha256": "9515c9f882e98a2aeaf6b119ec4df56c908cb44fb551c3da381c6b821c47a8f8"
+    },
+    {
+      "start": "0x8007155c",
+      "end_exclusive": "0x800715d4",
+      "sha256": "94a485a837eb87c4beea59676046dfd606db7820fc5e06a6d7e93e179fa4b00c"
+    },
+    {
+      "start": "0x80034048",
+      "end_exclusive": "0x800341f4",
+      "sha256": "f4e67da7167a0fb63c7413be6694992df04c4e5017b499c6b7860200d77c738a"
+    },
+    {
+      "start": "0x80036ea8",
+      "end_exclusive": "0x80036fc4",
+      "sha256": "ffa75f790ffea45d81561ad4510acf8dd2479d6df70db493fbcbe5fa6dd2752d"
+    },
+    {
+      "start": "0x800788d8",
+      "end_exclusive": "0x80078b68",
+      "sha256": "6b6b90a17a424d2d544d9e02f69706a292363654dba0c2b907f94b1a6728d866"
+    }
+  ],
+  "conclusions": {
+    "fixed_candidate_atlas_in_place": false,
+    "fixed_candidate_map_in_place": true,
+    "append_bank11_raw_map_preserves_normal_path": false,
+    "global_all_layout_compression_impossibility_proven": false
+  },
+  "limits": [
+    "Byte-optimal result applies to this exact decoded layout, not every possible tile placement/order.",
+    "Zero slots and absent static references do not establish exclusive lifetime ownership.",
+    "Bank11 raw cells route to the extra map; observed extra-map gate is off.",
+    "Physical bank11 plus a logical 0..7 CLUT-handle remap would need a separate targeted change.",
+    "Replacing duplicate bank7 changes original palette data and remains an unapproved alternative.",
+    "Palette growth shifts the fixed 32KiB conversion footprint by 32 bytes; new tail ownership is unproven.",
+    "No all-scene opcode census, runtime patch, emulator run, hardware validation or integrated test."
+  ]
+}

@@ -276,7 +276,10 @@
     "battle-skip/initial-review/publication_manifest.json": "5a9b59704e081e771990337c42d404bb5cebdd06e055c548e22f7ee15d4daabc",
     "episode-title/f-reference/publication_manifest.json": "7f9fc877d33d92a397281e4c73e08d99bfd1888201d3e5dfb45cf8806a63e6a9",
     "episode-title/f-review/publication_manifest.json": "db64b95fdb513fc02ae1979fadba89aaec021253ade509cb0f125179ad3b7d49",
+    "frames/asset-capacity/publication_manifest.json": "5635a534df613a9aea1558e7e71164037c87afaf50232ba4f0c3623fcb7fad16",
     "frames/initial-inspection/publication_manifest.json": "9f28490cc398ee3aa22b31fd0e61781b7dc649ea44a51c4aa78e153736446e27",
+    "frames/lifetime-check/publication_manifest.json": "49e06d130d040d5ec3880a6d4007a812f4d3ba6d4fb2ea44261adaf4b037b22b",
+    "frames/lifetime-review/publication_manifest.json": "ad169eb7886d5aa60eaf3656360cf5e0b19a1d2f42388d75e16378186eea3860",
     "opening-telop/fastforward-prototype/publication_manifest.json": "26b8fb5bb7aef471e2a6c58ecb3642aa7109119ed2345a61707761754ed92d5b",
     "opening-telop/fastforward-review/publication_manifest.json": "dd0b6a0d2587acb0dfec26c472b8d8760edc579be3b6f71dc5abd8a8d7870185",
     "opening-telop/native-disc-patch/distribution-patch/publication_manifest.json": "42636f05c7802150c4033ac88e7c9780ceb55f281cb08edfb0e414808f34089c",
@@ -515,6 +518,67 @@
       "cue_track_index_lines_equal": true,
       "chd_verify_pass": true,
       "fresh_outputs_only": true
+    }
+  },
+  "dialog_frame_boundary": {
+    "status": "BOUNDED_EVIDENCE_AND_FIXED_LAYOUT_REJECTION",
+    "lifetime_report": "frames/lifetime-check/REPORT_ja.md",
+    "independent_review": "frames/lifetime-review/REPORT_ja.md",
+    "capacity_report": "frames/asset-capacity/REPORT_ja.md",
+    "original_snapshot_runs": 1,
+    "vsyncs": 1922,
+    "close_followup_frames": 120,
+    "resource_entries": 71,
+    "distinct_records": 70,
+    "other_entries_sharing_target_tiles": 70,
+    "f_target_tile_count": 23,
+    "visible_vsyncs": 1388,
+    "visible_palette_transfers": 1364,
+    "all_palette_transfers": 1656,
+    "extra_map_gate_clear_captures": 40,
+    "atlas_stream_budget_bytes": 3936,
+    "fixed_bank11_stream_bytes": 4353,
+    "fixed_bank7_stream_bytes": 4354,
+    "runtime_frame_migration_claimed_by_this_checkpoint": false,
+    "permanent_ownership_verified": false,
+    "all_scene_and_raw_gpu_writer_coverage": false,
+    "publication_revalidation": [
+      {
+        "optimized": false,
+        "host_methods": {
+          "lifetime-check": 9,
+          "lifetime-review": 13,
+          "asset-capacity": 9
+        },
+        "skipped": 0,
+        "private_data_available": false,
+        "new_game_runs": 0,
+        "relocated_raw_results_equal": [
+          "lifetime-check",
+          "lifetime-review",
+          "asset-capacity"
+        ]
+      },
+      {
+        "optimized": true,
+        "host_methods": {
+          "lifetime-check": 9,
+          "lifetime-review": 13,
+          "asset-capacity": 9
+        },
+        "skipped": 0,
+        "private_data_available": false,
+        "new_game_runs": 0,
+        "relocated_raw_results_equal": [
+          "lifetime-check",
+          "lifetime-review",
+          "asset-capacity"
+        ]
+      }
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
     }
   }
 }

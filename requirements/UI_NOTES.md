@@ -67,7 +67,7 @@ PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄
 - 本文・顔画像・選択肢・表示順・入力機能を保ち、表示領域、palette、文字/顔位置、ロード寿命を照合する。
 - 共用atlasやpaletteを変更する場合、字体・アイコン・他画面の描画まで不意に変更しない。
 
-実装未着手。第3次/Fの上下会話templateは一致し、40×8枠mapを確認した。F参照23tileと15不透明色は第3次と全て異なるため、mapだけでなく必要なtile・paletteの選択移植が要る。空きslot、他画面共用、切替/復元の寿命は未確認。要件登録だけを完了条件にせず、代表上下windowで描画・文字/顔位置・遷移・既存操作の整合を確認する。
+初期比較では第3次/Fの上下会話template一致、40×8枠map、F参照23tileと15不透明色の差を確認した。続く[共有・寿命検査](../analysis/ps1-ui/frames/lifetime-check/REPORT_ja.md)は原版の上下会話からclose後120framesまでを観測し、全23tileの他entry共有、通常CLUT転送、fontの共有bank3、後続によるatlas末尾64tile相当の使用を確認した。[容量・契約検査](../analysis/ps1-ui/frames/asset-capacity/REPORT_ja.md)では元atlas recordの固定配置は417〜418 bytes超過し、bank11直接指定はextra mapへ分岐するためdata-only追加の成立とは扱えない。元nonzero tileを保つ別slot・通常map内bank候補と所有領域の再配置を限定検証する。安全な恒久専有、全画面、取得/復元の完全性は未証明。表示試作と常設disc実装は区別し、代表上下windowの画素・文字/顔位置・遷移・既存操作を別途照合する。
 
 ## UI-004 戦闘開始決定時の□によるアニメ省略
 

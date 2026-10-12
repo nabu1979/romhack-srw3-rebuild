@@ -1,0 +1,45 @@
+{
+  "allowlist": [
+    "REPORT_ja.md",
+    "SHA256SUMS.json",
+    "codec.py",
+    "evidence.json",
+    "inspect_capacity.py",
+    "publication_manifest.json",
+    "test_capacity.py",
+    "validation.json"
+  ],
+  "excluded": "All private directories and original or derived asset bytes, images, RAM and snapshots.",
+  "files": [
+    {
+      "path": "REPORT_ja.md",
+      "bytes": 6656,
+      "sha256": "4a0e67759420d9f938a1e20c8f508c218168ca6a823979a947f087b576466711"
+    },
+    {
+      "path": "codec.py",
+      "bytes": 5775,
+      "sha256": "629cf33933c1788e8121c9bab4c82e13d256d4c8781b3a85222c6527427d5558"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 11516,
+      "sha256": "cc4d87dfcf54797eb44d547b93b7cd41c4eaecadab71ce697c69784dc6d7e0dd"
+    },
+    {
+      "path": "inspect_capacity.py",
+      "bytes": 14051,
+      "sha256": "549ad2986cd4d6374a436eaf881ded1a935d3e632d46b67bad2897688f0683a2"
+    },
+    {
+      "path": "test_capacity.py",
+      "bytes": 4220,
+      "sha256": "9b589e44427feab762cdee70759aaa7008fd33920dd115230469ebf0e768ba56"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 496,
+      "sha256": "5f5c21f450fe72a457397608367e1a888c002d5f375cf3d21c695546118420d1"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "scope": "PS1 original upper/lower dialogue frame ownership and one bounded lifetime trace; no transplant",
+  "allowed_files": [
+    "REPORT_ja.md",
+    "evidence.json",
+    "inspect_lifetime.py",
+    "inspect_sharing.py",
+    "observe_lifetime.lua",
+    "run_lifetime.py",
+    "test_lifetime.py",
+    "publication_manifest.json",
+    "SHA256SUMS.json"
+  ],
+  "excluded_categories": [
+    "original assets",
+    "decoded pixels or palettes or maps",
+    "RAM and snapshots",
+    "save or memory cards",
+    "screenshots",
+    "raw trace events",
+    "private filesystem paths"
+  ],
+  "validation": {
+    "unit_tests_normal": 9,
+    "unit_tests_optimized": 9,
+    "normal_and_optimized_recalculation_equal": true,
+    "one_runtime_trace_original_inputs_unchanged": true,
+    "native_patch_or_transplant_implemented": false
+  }
+}
