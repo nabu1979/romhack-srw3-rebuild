@@ -158,8 +158,8 @@ native1起動と原版RAM対照では開始方法と会話入力scheduleが異�
 
 4runのhost試作であり、native常設・player側prompt・特殊戦闘は未確認。全RAM差31,263 Bと既存時間由来の将来seed差は保持し、補正しない。[前段の処理境界とcall訂正](battle-skip/boundary-prototype/REPORT_ja.md)、[原版の時間由来reseed](battle-skip/random-contract/REPORT.md)を根拠とする。通常○の最終2 MiBは前段原版と一致し、□の前段candidateに対する追加差は入力repeat counter2 Bだけだった。全SPUや全戦闘の同値保証ではない。
 
-### □skip native化: 起動コストを測り、搬入方式を切り分け
+### □skip native化: 起動比較後、実ゲームの配置衝突を特定
 
-[候補媒体と起動比較](battle-skip/native-build/STATUS_ja.md)で、既存BOOT・導入・枠・title・cacheの媒体bytesを保ったまま、native coreの読込・初期化・11 words公開と元entry直前停止を確認した。全body CRCは固定Redux/OpenBIOSで約5.270秒を要したため、完全SHA検証を生成時へ置き、runtimeは正確な読込長・header/helper CRC・二段の元命令照合へ絞った。
+[有限診断](battle-skip/native-build/runtime-diagnostic/REPORT_ja.md)では、最初のmap前に元ゲームの背景展開がhelper末尾ではなく先頭380 Bへ重なることを検出し、書込み前に停止した。旧4096 B配置は不採用。原入力98件は不変で、native戦闘の○／□比較はまだ成立していない。失敗した監視条件と修正も保存した。
 
-それでも軽量wrapper版は通常起動17.190秒に対し24.164秒、約6.974秒遅い。このwrapperを製品の搬入方式には採用せず、既存機能を保持する使い捨て戦闘検証媒体としてのみ使う。値はguest cyclesの換算で実機時間ではない。native □戦闘・4096 B ownerの実game寿命はまだ未実証。起動速度を損ねない搬入は有限の別技術課題として比較する。repoは自作source・hash・集約のみ。
+[起動比較と現状](battle-skip/native-build/STATUS_ja.md)で通常比約6.974 guest秒遅かったwrapperは、引き続き使い捨て検証用に限定する。既知の展開末尾の直後へ380 Bだけ移す候補は同じ予約内に収まり、旧／新各55件の命令モデル検査を通常／-Oで通過したが、実gameでのstack・他writer・寿命は未確認。repoは自作source・hash・集約のみ。

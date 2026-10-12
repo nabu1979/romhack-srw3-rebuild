@@ -1,0 +1,119 @@
+{
+  "schema": "native-square-first-owner-intrusion-analysis-v1",
+  "analysis_checks_passed": true,
+  "placement_accepted": false,
+  "reason": "Original Z_SMAP.BIN index 2 decompression overlaps immutable native code before first map",
+  "run": {
+    "returncode": 4,
+    "frame": 9095,
+    "cycles": 5133654851,
+    "wall_seconds": 224.57177292300912,
+    "protected_input_count": 98,
+    "protected_inputs_unchanged": true,
+    "writer_executed": false,
+    "map_prompt_or_branches_reached": false
+  },
+  "store": {
+    "pc": 2147829612,
+    "effective_address": 2149539844,
+    "width": 1,
+    "proposed_value": 0,
+    "existing_value": 192
+  },
+  "caller": {
+    "decoder_return": 2147847060,
+    "decoder_jal": 2147847052,
+    "archive_return": 2147848520,
+    "indexed_reader_jal": 2147848512,
+    "file_id": 16
+  },
+  "stream": {
+    "start": 2149319075,
+    "end_exclusive": 2149360412,
+    "bytes": 41337,
+    "sha256": "fe6fdd11ea63e5f2c3bd83e363f368046e1742d2c1087d0a8ce9f09d0d26ff65",
+    "input_bytes_consumed_at_stop": 41312
+  },
+  "output": {
+    "begin": 2149363712,
+    "end_exclusive": 2149540224,
+    "bytes": 176512,
+    "sha256": "c5cfe3080eaa82f3b9df9b6b4b7bfe9e347267cc7faca1c57968925ec0924b1c",
+    "live_prefix_bytes_equal": 176132,
+    "next_decoded_byte_matches_attempt": true,
+    "full_length_is_offline_model_not_executed": true
+  },
+  "asset": {
+    "name": "Z_SMAP.BIN",
+    "file_sha256": "b7e4320ecddc8d718b35bcdf06cf0b26dae910977652d4bbef64aaae23786acf",
+    "unchanged_base_candidate": true,
+    "record_index": 2,
+    "record_begin": 88483,
+    "record_end_exclusive": 129820,
+    "record_bytes": 41337,
+    "full_stream_unique_match": true
+  },
+  "owner": {
+    "begin": 2149539844,
+    "end_exclusive": 2149543940,
+    "overlap_begin": 2149539844,
+    "overlap_end_exclusive": 2149540224,
+    "overlap_bytes": 380,
+    "code_and_padding_4032_bytes_intact": true,
+    "state_differences_from_initialization": [
+      {
+        "offset": 4044,
+        "initial": 1,
+        "current": 2
+      }
+    ]
+  },
+  "alternative_arithmetic_only": {
+    "begin": 2149540224,
+    "end_exclusive": 2149544320,
+    "bytes": 4096,
+    "decoder_half_open_adjacent": true,
+    "gap_to_old_observed_sp": 376,
+    "gap_to_old_map_memset": 392,
+    "accepted": false,
+    "limitation": "Arithmetic only; sampled stack and one decoder do not establish new placement lifetime or nested stack safety"
+  },
+  "original_code_spans": {
+    "decoder": {
+      "begin": 2147829048,
+      "end_exclusive": 2147829808,
+      "sha256": "a54e8537a84d782bbd921857f70aa89a9ae4fec38c6e78f843e33200290b0a3c"
+    },
+    "sync_archive_reader": {
+      "begin": 2147845924,
+      "end_exclusive": 2147847112,
+      "sha256": "e17bbf12be697b37f0a86e7b1edc0582e38bc6c36d17628e8bf0c2c4e7d786bc"
+    },
+    "sync_index_wrapper": {
+      "begin": 2147848168,
+      "end_exclusive": 2147848548,
+      "sha256": "85cbd689aa4cd533ebc2c848f4c28e390fcab1318b88981669952b7c280e04c9"
+    }
+  },
+  "input_hashes": {
+    "launch-plan.json": "fc83a0535e3966d6d31128c617b3158307dadeb802d640698181160eed26e5f1",
+    "run.json": "fc5090c00f414f701fcdbececa6f6038cbfdc8d0afa2dd5b5b08d97855779282",
+    "owner-foreign-first.json": "b50f29a49cdc674bb084a327ce5170496ad7b12eac0e4e624aafa1a6e62bc136",
+    "owner-foreign-first.ram": "baaf8d5790d0d319c09fd19a9cf01edd64a6489fea9c5dc498a5c0da30d7bc19",
+    "owner-foreign-first.owner": "bf762d2e5bc55d194c07e38cbbad47326963f40b8896cc998f57cf0c86c40fbb",
+    "events.jsonl": "c7b19200b5db88cd8b985becc1fb026689bdc9731537290fc7ef550fe4accddc"
+  },
+  "reused_source_pins": {
+    "ui-frames/initial-inspection/public/inspect_frames.py": "f1fb0de8fc9cfa9b5c889ccc6872208694d6368722d398288f6a81b56ab369a3",
+    "episode-title/load-options/public/check_resource_sizes.py": "a87cde4aba05be8eae69820a32f4b2307174271d625de5566ffc51510f2d3c33",
+    "battle-skip/native-build/media/private/build-02/manifest.json": "42a26a707c332a5224f8d541dcaa146e36fbfe4c131e1e1496d33a1c2afd0d43",
+    "private/inputs/disc/inventory.json": "a7d47b71c51b6292166d1e9525032aa6e743d2459bd5f34032e2d272ed718848"
+  },
+  "limits": [
+    "No first-map or known-prompt completion",
+    "No native circle/square branches",
+    "No all-time main/IRQ/nested-stack high-water proof",
+    "No claim of whole-RAM equality",
+    "No new media or resumed offending writer"
+  ]
+}

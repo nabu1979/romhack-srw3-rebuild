@@ -1,0 +1,25 @@
+{
+  "schema": "native-square-bounded-k0-explanation-v1",
+  "native_returns": 36719,
+  "mismatches": 75,
+  "all_only_k0": true,
+  "all_irq_seen_and_actual_equals_latest_resume": true,
+  "distinct_resume_addresses": {
+    "0x801f6f0c": 36,
+    "0x801f6620": 32,
+    "0x80069b00": 1,
+    "0x801f64a4": 3,
+    "0x801f6438": 3
+  },
+  "basis": "Fixed OpenBIOS returnFromException loads saved EPC into k0 and returns via jr k0/rfe; known normal and card_fast paths were individually constrained in prior cache observer. Current 75 differences each match observed exception return PC; no general GPR waiver.",
+  "coverage_limit": "Current observer records resume and individual returns, but does not replay every prior cache observer saved-TCB stage. This retrospective classification explains these 75; runtime strict exception policy remains to be revised and tested.",
+  "references": {
+    "private/phase41-review/reach03-k0-comparison.json": "8be4210805c8f070793577fac3d705b7961ab160f2b603b82ecbe173b35d01d0",
+    "repo-candidate/analysis/ps1-ui/episode-title/index-cache-native/observe_native_cache.lua": "afb7d1d61af8dba6e033f09bf49d3a22d68ee91f37226daad93039b43f739b23",
+    "repo-candidate/analysis/ps1-ui/episode-title/index-cache-native/analyze_native_experiment.py": "2d37e371d098daa106c6bf044693b300e8e5012303fa402352faa7b3790ed357",
+    "repo-candidate/analysis/ps1-ui/episode-title/index-cache-native/REPORT_ja.md": "008684e39f5ca569a78af55d72cb6780ddf6d8fbe42145be6865405f68bc8baf",
+    "battle-skip/native-loading/private/upstream/vectors.s": "59bccddd17f949e132be681ef38ced50e2a0f995b71567060aff61611107b471"
+  },
+  "private_detail_sha256": "e41e26f7fb6c42944fb43617012b0105ca241df9ffca25bcf1d7335b7d48efd4",
+  "private_detail_status": "All 75 individual cases retained privately; public export is aggregate only"
+}

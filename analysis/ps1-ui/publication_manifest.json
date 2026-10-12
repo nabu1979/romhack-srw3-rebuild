@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 29118,
-      "sha256": "33f419cf7f167acd72e26109619d6e02bc4b6916b860c16734f43071e3eed52c"
+      "bytes": 29025,
+      "sha256": "40d6ac124789e215c708e9a8ad70cdfb324b7b241cc48197c7ae26dabfaf0173"
     },
     {
       "path": "REPORT.md",
-      "bytes": 18024,
-      "sha256": "c9323ca4db9af79d36274664b02e3e117edd3e7aa56b6b6bbc2ac7a24f2e62fc"
+      "bytes": 17931,
+      "sha256": "78aeeb3c56aeb6a4d3a2255aff7e73f9c383b5b8f2c05a99f7bb4ad27f79349e"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 105685,
-      "sha256": "021dc75ba5e07dbab7cdf24b631f08b09d8d5d88f3b04115b4300f2bd5a4f3e3"
+      "bytes": 106707,
+      "sha256": "622aef6d08c68a086b8da782c49424444ef77b1cea623b84236a62f2070aa4ea"
     },
     {
       "path": "battle-skip/boundary-prototype/REPORT_ja.md",
@@ -208,8 +208,8 @@
     },
     {
       "path": "battle-skip/native-build/STATUS_ja.md",
-      "bytes": 5186,
-      "sha256": "3e93648b0e2f65d7e7b53f3b1958ab23fe17ddc4c86ba35bc227bc0e874af2ff"
+      "bytes": 6226,
+      "sha256": "e7966b19a4ea39f420afeecc47651dd2f9ba3da5faaa4cf7e3a4717540db76ea"
     },
     {
       "path": "battle-skip/native-build/boot-guard/public/README_ja.md",
@@ -570,6 +570,121 @@
       "path": "battle-skip/native-build/media/public/test_reduced_media.py",
       "bytes": 3817,
       "sha256": "9e6927f2c0c0f85997611f5c0cdd135f008396d09f8f4377ee859df1bace1c46"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/HISTORY_ja.md",
+      "bytes": 2390,
+      "sha256": "5cfa2e3d862d6b4fe39999b094f49172ec2fdd9bcb061817767f5a0d2ceb3eaa"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/REPORT_ja.md",
+      "bytes": 1945,
+      "sha256": "b6ce74aa6c15d0c6588d57f7995b698eef3f71c34402ddcc32ec2ce2ce56de4b"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/SHA256SUMS",
+      "bytes": 1923,
+      "sha256": "ecfc460ec4a305843995bdd34cb9f12d31920e7e386cb6d9c8859a7a65f8d1ab"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/SOURCE_HASHES.json",
+      "bytes": 1817,
+      "sha256": "a794ba9c6c5a48e98f522443df7acd058ca4c7aaff189eeb07e31127ce65b817"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/incident.json",
+      "bytes": 941,
+      "sha256": "0626e8fa6ec6d81d60ebb882dbd241c7926e2a3b52875d2c5b2c4eea6ff1a6f2"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/owner-intrusion-analysis.json",
+      "bytes": 4359,
+      "sha256": "789229f18f893b920a2dfd887a421cd8d2182ff097ccd05dce8f2d426a04661c"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/prior-k0-explanation.json",
+      "bytes": 1826,
+      "sha256": "0035f001e13cca12d1dfa2aefee646403ee2d724a6c9aa16fc6d2dae8a745c19"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/analyze_owner_intrusion.py",
+      "bytes": 8615,
+      "sha256": "14fa35c8f7f30a217639085893a25fe9707c69418ec136d865905c3d58f5df67"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/compare_branches.py",
+      "bytes": 4345,
+      "sha256": "ed1f84383a3e725a1bd07a612be8eab6b73825c5d59d59f24de75b4ca3438362"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/host.lua",
+      "bytes": 21729,
+      "sha256": "83854b7f39d7c1b9c9dfe6e23c51d5a4647a49ebfa3b20a97f9c53bf803f272d"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/host_preflight.py",
+      "bytes": 6379,
+      "sha256": "8de19250dbed523e46a543728da45546d4fc15ad3f7745945abc034f767882b1"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_battle_boundaries.lua",
+      "bytes": 2960,
+      "sha256": "a20949ef4aa545cb017b14b69d8203b0777c4add7ab8de20f704c5cf2a68eadf"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_cache_heap.lua",
+      "bytes": 9671,
+      "sha256": "d8e4d8f0d704822072a021b279d4bf530e09f1bd222913e9795fae5565903056"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_dma.lua",
+      "bytes": 5716,
+      "sha256": "ec664aeb68fe7da8ea49dfb62c2c1c812fab0f201a08e9d9a8ece7aee3e401a8"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_integrated.lua",
+      "bytes": 16253,
+      "sha256": "266bb75445cd994394e20586dd5d843b355ef192d1902f12331eb1d7171f3d6a"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_native.lua",
+      "bytes": 22380,
+      "sha256": "d2ed9ec04ebf87aaf4b2f2f326ba4f906afeb388808cff152fc9b78d8561f4cb"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/observe_random.lua",
+      "bytes": 5100,
+      "sha256": "f88b1c4e732dab99b9c3c1b04d27cfe9a25755d8a9b08a5d0457bb53f2c1aa37"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/prepare_host.py",
+      "bytes": 11974,
+      "sha256": "112b8400f0abb9b018d977daf8c4ae03ba9c1adc92db91560b1b561a274c110f"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/prepare_plan.py",
+      "bytes": 8352,
+      "sha256": "a53b52f428682dae1d4505a21cd569cea57669dca1b97ef26976326acf1d7963"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/run_runtime.py",
+      "bytes": 14116,
+      "sha256": "922ef86ac33bdb01a54714ff4f97c00e67db8553107eae141405d5dc3c4119e6"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/test_module_contracts.lua",
+      "bytes": 12050,
+      "sha256": "aa91104c93ad98aff4c8d3c720185e79a6c85b7e051ac353adb7faef2e73c84e"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/test_preparation.py",
+      "bytes": 10124,
+      "sha256": "4dd69fa658b0855baa8ce03249185b70d9d51eca70c639bdd14be18233380af0"
+    },
+    {
+      "path": "battle-skip/native-build/runtime-diagnostic/source/validate_address_maps.lua",
+      "bytes": 1681,
+      "sha256": "e1952dc5ad153b8737efe93f25a1f7d5ba5f9dff8410c9c86d8277fe1ba94c27"
     },
     {
       "path": "battle-skip/native-loading/REPORT_ja.md",

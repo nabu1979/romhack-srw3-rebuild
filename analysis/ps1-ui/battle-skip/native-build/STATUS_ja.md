@@ -2,7 +2,15 @@
 
 2026-10-12 UTC。実ゲームの戦闘確認へ渡す前に、生成媒体と起動負担を切り分けた記録。製品搬入方式の採用ではない。
 
-## 現在の判定
+## 最新: 最初のmap前で旧配置を棄却
+
+[実ゲーム診断](runtime-diagnostic/REPORT_ja.md)で、Z_SMAP.BIN index2の原展開出力 `[801CB000,801F6180)` が旧helper `[801F6004,801F7004)` の先頭380 Bと重なることを特定した。書込み前に停止し、immutable code＋padding4032 Bは無傷、原入力98件不変。起動引渡し成功やheapからの除外だけでは、この固定writerの寿命は保証できなかった。
+
+380 B後方への候補 `[801F6180,801F7180)` は既知展開と隣接し、旧／新各55件のモデル検査を通常／-Oで通過した。観測済みSPまで376 Bの距離は余裕の保証ではない。新配置の実行、native戦闘比較、製品搬入は未成立。旧媒体をそのまま戦闘検証へ進めない。
+
+以下は起動比較の確定済み記録。後段の「次の有限確認」は当時の計画で、旧配置の棄却により新配置の限定確認が先行する。[失敗履歴](runtime-diagnostic/HISTORY_ja.md)も参照。
+
+## 起動比較時点の判定
 
 - [reduced-v2媒体](media/public/REPORT_reduced_ja.md)は、既存BOOT・既採用の導入／会話枠／title／cacheのbytes、既存file LBA、track、CUEを保持。元統合媒体から変更7 raw sectors。他246,248 sectorsを全件比較して一致。
 - [起動比較](boot-guard/public/comparison-fixed/REPORT_ja.md)では、通常版とreduced-v2をそれぞれ自然起動し、元entry 8013C000の先頭命令前で同期停止。読込全body、core初期化、成功時だけの11 words公開、DMA完了、必要entry contextを確認した。原game bootstrap以後の正常動作とは別の証拠。

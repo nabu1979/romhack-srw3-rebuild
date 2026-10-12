@@ -2993,5 +2993,27 @@
       "B0 read/open durations combine seek, BIOS waits and transfer; physical seek time is not independently measured. Target-address DMA overlap includes earlier BIOS scratch transfers and is not a pure target transfer duration.",
       "No title/map/battle or permanent-owner lifetime validation is implied."
     ]
+  },
+  "native_skip_placement_diagnostic": {
+    "schema": "native-square-reach04-closed-owner-conflict-v1",
+    "passed": false,
+    "placement_accepted": false,
+    "returncode": 4,
+    "frame": 9095,
+    "cycles": 5133654851,
+    "wall_seconds": 224.57177292300912,
+    "protected_input_count": 98,
+    "protected_inputs_unchanged": true,
+    "writer_executed": false,
+    "owner": "801F6004..801F7004",
+    "original_output": "801CB000..801F6180",
+    "overlap_bytes": 380,
+    "asset": "Z_SMAP.BIN index2, logical 159A3..1FB1C",
+    "analysis_sha256": "789229f18f893b920a2dfd887a421cd8d2182ff097ccd05dce8f2d426a04661c",
+    "analysis_normal_optimized_identical": true,
+    "k0_explanation_sha256": "0035f001e13cca12d1dfa2aefee646403ee2d724a6c9aa16fc6d2dae8a745c19",
+    "snapshot_and_branches_executed": false,
+    "first_map_or_known_prompt_reached": false,
+    "next_candidate_arithmetic_only": "801F6180..801F7180 fits adjacent to this output; old observed SP gap376B and map memset gap392B are not safety proof."
   }
 }
