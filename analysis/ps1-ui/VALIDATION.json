@@ -1017,5 +1017,148 @@
     "user_accepted_presented_dialogue_frame_appearance": true,
     "all_screen_compatibility_claimed": false,
     "future_delivery_policy": "Use images for appearance and short video for motion; image packaging only for interactive checks or integration milestones"
+  },
+  "first_episode_map_title_native_trial": {
+    "status": "PASS_BOUNDED_NATIVE_FIRST_EPISODE",
+    "producer": "episode-title/native-map-overlay/REPORT_ja.md",
+    "independent_review": "episode-title/native-map-overlay-review/REPORT_ja.md",
+    "natural_cold_boots": 1,
+    "new_game_runs_by_auditor_or_parent": 0,
+    "injected_runtime_bytes": 0,
+    "pc_gpr_writes": 0,
+    "snapshot_restore": false,
+    "external_executable": false,
+    "base": "opening_dialogue_frame_integrated_trial",
+    "logical_payload_change_bytes": 9,
+    "exe_change_bytes": 8,
+    "raw_MAP_EFF_change_bytes": 1,
+    "changed_sectors": [
+      230044,
+      230342,
+      232431
+    ],
+    "all_sectors_compared": 246255,
+    "independent_EDC_ECC_verified": true,
+    "font_bytes_preserved": 90112,
+    "opening_callback_bytes_preserved": 416,
+    "all_71_UI_maps_preserved": true,
+    "runtime_atlas_loads": 6,
+    "runtime_UI_map_decodes": 27,
+    "runtime_unique_UI_map_records": 1,
+    "timeline": {
+      "title_start": 10139,
+      "title_return": 10562,
+      "hold_loaded": 10302,
+      "hold_complete": 10482,
+      "hold_elapsed_vsyncs": 180,
+      "hold_subsequent_decrements": 179,
+      "signals": {
+        "20": 10482,
+        "21": 10483,
+        "0": 10534
+      },
+      "cleanup4": 10533,
+      "event_call": 10852,
+      "event_return": 12272,
+      "loop_setup": 12283,
+      "complete": 12284,
+      "post_setup_input": {
+        "host_circle_override_cleared": true,
+        "pad_pressed": 0,
+        "pad_held": 0,
+        "circle_override_constant": 13
+      },
+      "counts": {
+        "bgm_sequence_play": 7,
+        "bgm_sequence_volume": 7,
+        "existing_placement": 9,
+        "first_map_loop_setup": 1,
+        "generated_placement": 16,
+        "job_enqueue": 36,
+        "map_loader": 1,
+        "map_visibility_handler": 3,
+        "native_atlas_verified": 6,
+        "native_ui_map_verified": 27,
+        "selected_vm_fetch": 16,
+        "signal_clear": 26,
+        "signal_set": 38,
+        "sound_enqueue": 48,
+        "title_audio_wait_pass": 1,
+        "title_hold_complete": 1,
+        "title_hold_load_committed": 1,
+        "title_hold_loaded": 1,
+        "title_job_handler": 1,
+        "title_job_node": 95,
+        "title_voice_handler": 1,
+        "title_voice_return": 1
+      }
+    },
+    "same_unit_raw_state_bytes": 7656,
+    "larger_pool_bytes": 44004,
+    "larger_pool_known_opening_redirect_differences": 6,
+    "entire_RAM_equal": false,
+    "map_palette_bytes_verified": 512,
+    "other_audio_commands_after_chapter_boundary_equal": 12,
+    "title_voice_commands": 0,
+    "opening_callbacks": 2387,
+    "opening_logical_updates": 2447,
+    "opening_matching_events": 14928,
+    "post_cleanup_tail_difference_frames": [
+      8831,
+      9094
+    ],
+    "opening_entire_trace_equal": false,
+    "dense_video_samples": 212,
+    "sample_interval_vsyncs": 2,
+    "clear_title_samples": 67,
+    "clear_sample_span_vsyncs": 132,
+    "every_frame_or_other_parity_verified": false,
+    "video_metadata": {
+      "frames": 212,
+      "vsyncs_per_image": 2,
+      "first_vsync": 10139,
+      "last_vsync": 10561,
+      "playback_fps": 30,
+      "assumption": "60 emulated VSync updates per playback second; sampled actual captures, no audio and no real-hardware timing claim"
+    },
+    "tests_per_mode": {
+      "producer_pure": 5,
+      "producer_private": 9,
+      "review_pure": 3,
+      "review_private": 14
+    },
+    "normal_optimized_reports_byte_equal": true,
+    "source_files_revalidated": 17,
+    "preview_delivery": {
+      "private_owner_only": true,
+      "full_bytes_readback_equal": true,
+      "video_audio_present": false,
+      "files": [
+        {
+          "name": "title-preview.mp4",
+          "bytes": 156496,
+          "sha256": "2c1928972af23257cb41a2a0ef1c97c0597a6009285501ea235f14cac6fe51ae"
+        },
+        {
+          "name": "title-comparison.png",
+          "bytes": 110655,
+          "sha256": "e7cdddee65230e2eb47a1dad510b53c88ff6101f7b473dc4541a6c331762c6d5"
+        }
+      ],
+      "game_image_upload": false
+    },
+    "user_visual_acceptance": "pending",
+    "limits": [
+      "No new emulator execution by auditor; one producer cold boot only.",
+      "No CPU fixture, all-scenario, cancel/skip/save-load, real-hardware, or unique hardware input-enable claim.",
+      "84/00 is first-map setup; host override release and game input samples are recorded separately.",
+      "Audio command and BGM control verification only; preview has no audio.",
+      "180 is the F delay operand, measured in the Third consumer; not equal full-title readable duration.",
+      "Whole RAM is not equal; 7656-byte state window equality and six known SCE redirects in the larger window are separately reported."
+    ],
+    "cpu_fixture_totals_unchanged": {
+      "sfc": 501,
+      "ps1": 973
+    }
   }
 }

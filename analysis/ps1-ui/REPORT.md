@@ -2,6 +2,8 @@
 
 ## 結論
 
+現在のタイトルは[native第1話統合](episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](episode-title/native-map-overlay-review/REPORT_ja.md)まで進んだ。9 payload bytesの1案を1回自然起動し、180更新・マップ上題字・声要求除外・配置/event保持を確認した。確認物は短い無音動画と比較画像。以下のRAM段階の未native表現は当時の履歴であり、全話や実機の完成宣言ではない。
+
 タイトルの後続は[第1話8byte RAM試作](episode-title/map-overlay-prototype/REPORT_ja.md)と[独立監査](episode-title/map-overlay-review/REPORT_ja.md)。マップ上の全文・専用voice除外・25配置・開始event接続を限定確認した。Fの180更新待ちとnative化は次段階で、配布済み統合媒体への組込みはまだ行っていない。枠の比較画像は本人が見た目を採用した。以下の「最新」「未実装」は各先行段階の履歴として読む。
 
 最新は[導入テロップ＋F風枠の統合試遊候補](integrated/opening-frames/REPORT_ja.md)。変更媒体の1起動と[独立監査](integrated/opening-frames-review/REPORT_ja.md)で代表会話まで限定確認した。以前の未統合表現は各単体試作時点を示す。タイトル・戦闘アニメ省略・戦闘移植の組込みは未完了。

@@ -1,0 +1,22 @@
+{
+  "CPU_fixture_count_added": 0,
+  "audit_output_sha256": "e2220ad8efa5f4c8e226ab3f801a720d5aed7d159902c20dc37e52fd2f6030a2",
+  "auditor_new_emulator_runs": 0,
+  "negative_tests": 15,
+  "normal": {
+    "log_sha256": "835cc90981d8b7934fbea972ef46c43ff74fede5fbc7fef9ed77c6956a1aeb36",
+    "passed": 17,
+    "tests": 17
+  },
+  "normal_optimized_audit_bytes_identical": true,
+  "optimized": {
+    "log_sha256": "49cbf27e4b442c038c5ee26c5adbfbf65e8ef37be4e8043424729aa2aaea4e88",
+    "passed": 17,
+    "tests": 17
+  },
+  "positive_tests": 2,
+  "prior_8byte_review_modified": false,
+  "private_recorded_tests": 14,
+  "producer_cold_boot_runs": 1,
+  "pure_byte_policy_tests": 3
+}

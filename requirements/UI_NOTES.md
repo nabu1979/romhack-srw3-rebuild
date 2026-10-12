@@ -54,7 +54,7 @@ PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄
 
 ### 状態と未確定の技術事項
 
-要件は確定。[第1話RAM試作](../analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)で8byte案を原版と各1回比較し、[独立監査](../analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)で配置25件・開始event・最初のmap-loop setupへの接続を照合した。native組込みは次段階。両版の第1話を限定観測した。第3次はmap背景→独立title/音声要求→map復帰→配置、Fはmapロード/既存配置→同map上title→開始会話→操作loopの順。Fの動作を本人の観察だけで推測した段階から進んだが、全話共通の単一入力許可flagまで同定したわけではない。表示時間、操作割当、画面効果の細部は既存動作の根拠を確認する。
+要件は確定。[第1話RAM試作](../analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)で8byte案を原版と各1回比較し、[独立監査](../analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)で配置25件・開始event・最初のmap-loop setupへの接続を照合した。後述のnative版では第1話1起動を確認した。両版の第1話を限定観測した。第3次はmap背景→独立title/音声要求→map復帰→配置、Fはmapロード/既存配置→同map上title→開始会話→操作loopの順。Fの動作を本人の観察だけで推測した段階から進んだが、全話共通の単一入力許可flagまで同定したわけではない。表示時間、操作割当、画面効果の細部は既存動作の根拠を確認する。
 
 ### 合否条件
 
@@ -71,6 +71,14 @@ PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄
 RAM試作は16生成＋9既存配置、開始eventの入口/復帰、最初の84/00 setupと翌VSync停止までを確認した。44,004bytesの対象scenario/state/unit領域が一致し、他のsound要求14件の列も同一。全RAM一致・波形/聴感・実入力許可flag・全話の保証ではない。
 
 voice待ちを除くとsignal14→cleanup開始は84→2framesとなったが、signal14以前に全文が見える標本があるため可読時間を2framesとはしない。Fのroot待ち180更新と第3次102更新を原consumer/保存stateで確認した。後続案では既存待ちを180へ寄せ、追加待ちを重複させない。glyph登場と重なるため、可読時間までFと同一とは主張しない。
+
+### 180更新のnative限定統合
+
+[自然起動1回](../analysis/ps1-ui/episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/episode-title/native-map-overlay-review/REPORT_ja.md)で、既存導入／枠版へEXE8byte＋raw title file1byteだけを加えた。全246,255sector中の差は3sector、元font・71UI maps・導入callback・SCEを保持。RAM/PC/GPR注入、外部EXE、snapshot復帰なしで、180VSync待ちと25配置commit、開始event復帰、first map setup翌VSync停止を確認した。
+
+unit/raw/state7,656bytesは4地点で一致。広い44,004bytesの差6byteは既存導入ナレーションredirectに一致し、全RAM一致とはしない。title以後の他sound要求12件の順とBGM引数を確認。host入力解除とgame側pressed/held=0を別々に記録した。84/00をhardware入力許可flagとは呼ばない。
+
+実画面212枚を2VSync間隔で記録し、短い無音確認動画と原版比較PNGを保存・readbackした。67連続標本、132VSync幅で全文と背景を確認したが、非標本frame／他parityや可読時間のF完全一致は未証明。本人のタイトル見た目評価は待機中。全話への一般化やゲームimageの再納品は行っていない。
 
 ## UI-003 顔・会話枠をF準拠に置換
 

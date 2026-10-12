@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "scope": "One naturally cold-booted native first-episode title candidate integrated with existing opening and F-style frames",
+  "result": "PASS within bounded first-episode coverage",
+  "native_provenance": {
+    "mode": "native",
+    "start": "natural integrated opening/frames/title disc cold boot",
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 222.95386008200148,
+    "input_sha256": {
+      "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+      "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+      "disc": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a",
+      "exe": "02c0839a5ba8fdc6ff7526a8300d379c70161d5b35efd6258418b5fcf46c321d",
+      "job": "c221549fe2bd45003858b33aa56a53c2ca1ac80d19134cc7991de0b1f63bc7a1",
+      "sce": "64a4bbc15bf793802a1228bba4fb3a64ddbd46a00a8dfcbff0b0df2c2e563db5",
+      "build": "146fae172cf5077726d75eed2c60aca78e33960203995a9dde69c997db1028b2",
+      "original_disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "base_disc": "b6601c21660834f73426fae91face69429d24d188eae3be1e982686fabac1a4a",
+      "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+      "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+      "atlas": "245e757911a33e6a972b6b13c284c1de52b6d2b740bcdbd3bc4d1802e3918917",
+      "observer": "fee715f9d765f70b7748545bfa98b2e8e48d20ce7ea13c4c1f9438a3203e642e",
+      "entry_observer": "71c0e664882ad44f7f327a5fc7baf1cf12e2ef3e5f07ad383772fdeed01dcc81",
+      "opening_observer": "6fdfb2cd74bbd9ff29d19e1cb9e38b919bd2c97563c60d475f45cc83a5e2056e",
+      "runner": "fab77d1bcaca402343b6eea55da525e04d1fee2b436e1d2fe0fc5b358ba0e079",
+      "opening_serializer": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+      "opening_contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67",
+      "opening_hook": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+      "decoder": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e"
+    },
+    "after_sha256": {
+      "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+      "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+      "disc": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a",
+      "exe": "02c0839a5ba8fdc6ff7526a8300d379c70161d5b35efd6258418b5fcf46c321d",
+      "job": "c221549fe2bd45003858b33aa56a53c2ca1ac80d19134cc7991de0b1f63bc7a1",
+      "sce": "64a4bbc15bf793802a1228bba4fb3a64ddbd46a00a8dfcbff0b0df2c2e563db5",
+      "build": "146fae172cf5077726d75eed2c60aca78e33960203995a9dde69c997db1028b2",
+      "original_disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+      "base_disc": "b6601c21660834f73426fae91face69429d24d188eae3be1e982686fabac1a4a",
+      "card1": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+      "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+      "atlas": "245e757911a33e6a972b6b13c284c1de52b6d2b740bcdbd3bc4d1802e3918917",
+      "observer": "fee715f9d765f70b7748545bfa98b2e8e48d20ce7ea13c4c1f9438a3203e642e",
+      "entry_observer": "71c0e664882ad44f7f327a5fc7baf1cf12e2ef3e5f07ad383772fdeed01dcc81",
+      "opening_observer": "6fdfb2cd74bbd9ff29d19e1cb9e38b919bd2c97563c60d475f45cc83a5e2056e",
+      "runner": "fab77d1bcaca402343b6eea55da525e04d1fee2b436e1d2fe0fc5b358ba0e079",
+      "opening_serializer": "151d484ac12f2710824f5fbd549ccb4631aff1d8632a5c904cbfa4ac50d81891",
+      "opening_contract": "80724875ab30977fe502a83bff0f636cdbe2da8632193585984b240be3edbb67",
+      "opening_hook": "cbffde0b35be0a288b4783b749e767d30ad12cb26f03a84dd54279b6a7999245",
+      "decoder": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e"
+    },
+    "inputs_unchanged": true,
+    "ram_injection": false,
+    "pc_or_register_writes": 0,
+    "snapshot_restore": false,
+    "external_executable": false,
+    "emulator_launch_count": 1,
+    "frame_bound": 18000,
+    "title_video_sampling_vsyncs": 2,
+    "video_playback_assumption_hz": 60,
+    "opening_r1_intervals": [
+      [
+        6200,
+        6260
+      ],
+      [
+        8400,
+        8450
+      ]
+    ],
+    "opening_start_interval": [
+      8430,
+      8445
+    ],
+    "circle_policy": "After frame8700, held at frame%80=30 through39, released at40; cleared at first loop setup",
+    "stop": "First map-loop setup plus one VSync; no battle"
+  },
+  "build_summary": {
+    "logical_payload_changes": 9,
+    "changed_exe_bytes": 8,
+    "changed_job_bytes": 1,
+    "delay_updates": {
+      "original": 102,
+      "candidate": 180,
+      "reference": "F title job delay operand; no same-readable-duration claim"
+    },
+    "font_bytes_preserved": 90112,
+    "opening_callback_bytes_preserved": 416,
+    "all_71_ui_maps_preserved": true,
+    "disc_verification": {
+      "original_sha256": "b6601c21660834f73426fae91face69429d24d188eae3be1e982686fabac1a4a",
+      "output_sha256": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a",
+      "all_sector_comparison_passed": true,
+      "compared_sectors": 246255,
+      "changed_sectors": [
+        230044,
+        230342,
+        232431
+      ],
+      "all_undeclared_bytes_identical": true
+    },
+    "all_other_sectors_identical_to_base": true
+  },
+  "timeline": {
+    "title_start": 10139,
+    "title_return": 10562,
+    "hold_loaded": 10302,
+    "hold_complete": 10482,
+    "hold_elapsed_vsyncs": 180,
+    "hold_subsequent_decrements": 179,
+    "signals": {
+      "20": 10482,
+      "21": 10483,
+      "0": 10534
+    },
+    "cleanup4": 10533,
+    "event_call": 10852,
+    "event_return": 12272,
+    "loop_setup": 12283,
+    "complete": 12284,
+    "post_setup_input": {
+      "host_circle_override_cleared": true,
+      "pad_pressed": 0,
+      "pad_held": 0,
+      "circle_override_constant": 13
+    },
+    "counts": {
+      "bgm_sequence_play": 7,
+      "bgm_sequence_volume": 7,
+      "existing_placement": 9,
+      "first_map_loop_setup": 1,
+      "generated_placement": 16,
+      "job_enqueue": 36,
+      "map_loader": 1,
+      "map_visibility_handler": 3,
+      "native_atlas_verified": 6,
+      "native_ui_map_verified": 27,
+      "selected_vm_fetch": 16,
+      "signal_clear": 26,
+      "signal_set": 38,
+      "sound_enqueue": 48,
+      "title_audio_wait_pass": 1,
+      "title_hold_complete": 1,
+      "title_hold_load_committed": 1,
+      "title_hold_loaded": 1,
+      "title_job_handler": 1,
+      "title_job_node": 95,
+      "title_voice_handler": 1,
+      "title_voice_return": 1
+    }
+  },
+  "state_comparisons": [
+    {
+      "boundary": "event-call",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+      "equal_to_original_gameplay_ram_trial": true
+    },
+    {
+      "boundary": "event-return",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+      "equal_to_original_gameplay_ram_trial": true
+    },
+    {
+      "boundary": "loop-setup",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "equal_to_original_gameplay_ram_trial": true
+    },
+    {
+      "boundary": "final",
+      "start": "0x8019a218",
+      "end_exclusive": "0x8019c000",
+      "bytes": 7656,
+      "sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+      "equal_to_original_gameplay_ram_trial": true
+    }
+  ],
+  "map_palette_sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014",
+  "opening": {
+    "callback_entries_and_returns": 2387,
+    "complete_frame": 9095,
+    "native_double_update_observed": true,
+    "existing_skip_input_observed": true,
+    "naturally_loaded_callback_and_scene_verified": true
+  },
+  "video_sampling": {
+    "frames": 212,
+    "vsyncs_per_image": 2,
+    "first_vsync": 10139,
+    "last_vsync": 10561,
+    "playback_fps": 30,
+    "assumption": "60 emulated VSync updates per playback second; sampled actual captures, no audio and no real-hardware timing claim"
+  },
+  "events_sha256": "2fda84af9d3fad7a922d0811dcc11720b1de92554dec6dff23122049e44189ae",
+  "opening_events_sha256": "63d6c3761a5c88b6e2353c21216ac21e1ccc45d0252a7908f03c900fc263dd63",
+  "limits": [
+    "One episode, one fixed controller schedule, one cold boot; no all-stage/skip/cancel/save-load or hardware compatibility proof",
+    "180 is the original F delay operand value and was counted through the Third consumer; not a proof of equal readable title duration",
+    "First84/00 is cursor/scroll setup; not an exact hardware input-permission flag",
+    "Host override release and game held state are logged separately; pressed edge is frame-dependent",
+    "No audio waveform/listening verification; command path and BGM functions only",
+    "The compared state window covers selected unit/raw/state storage; full RAM is not identical",
+    "Readability requires review of actual video or title captures"
+  ]
+}

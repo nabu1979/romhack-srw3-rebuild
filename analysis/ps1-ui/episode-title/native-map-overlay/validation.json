@@ -1,0 +1,29 @@
+{
+  "normal": {
+    "tests": 14,
+    "passed": true,
+    "log_sha256": "37a2a14bfd481cd0d6006f2be219b87c750b85762f1c3b873f8a7f6b1f630783"
+  },
+  "optimized": {
+    "tests": 14,
+    "passed": true,
+    "log_sha256": "4ede0dceb3ab4e1386757c07d332bcd7b1730b04082bf6d86f4de85d45a45c59"
+  },
+  "native_cold_boots": 1,
+  "candidate_count": 1,
+  "read_only_observer": true,
+  "private_review_files": [
+    {
+      "name": "title-preview.mp4",
+      "bytes": 156496,
+      "sha256": "2c1928972af23257cb41a2a0ef1c97c0597a6009285501ea235f14cac6fe51ae"
+    },
+    {
+      "name": "title-comparison.png",
+      "bytes": 110655,
+      "sha256": "e7cdddee65230e2eb47a1dad510b53c88ff6101f7b473dc4541a6c331762c6d5"
+    }
+  ],
+  "preview_metadata_sha256": "227b9f5240cb08bfa6ae6b24a0f47acf6c80fd146297e356f57b030aec129aa3",
+  "comparison_metadata_sha256": "09e8a4019c105e3eccf983a56a3e939431f7e3fc5d30938f8e36c0276e21ff90"
+}

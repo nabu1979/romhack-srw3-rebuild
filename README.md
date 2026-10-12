@@ -170,7 +170,9 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 [導入テロップ＋F風会話枠の統合試遊候補](analysis/ps1-ui/integrated/opening-frames/REPORT_ja.md)を1回自然起動し、R1保持/解除・START優先・ナレーション除外から代表上下会話まで確認した。[独立監査](analysis/ps1-ui/integrated/opening-frames-review/REPORT_ja.md)でも会話以降111標本画面の一致を確認。各話タイトル・□戦闘skip・戦闘移植・武器改造除外はこの媒体へ未組込。全話/全画面/実機、CHD直接起動は未確認で、BIN起動とCHDからの全byte復元一致までの限定試遊版である。
 
-[第1話タイトルのマップ重畳RAM試作](analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)を原版と1回ずつ比較し、独立背景だけの省略、マップ描画維持、専用voice要求除外の8byte案を確認した。[独立監査](analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)でも配置25件と開始event境界のstateを照合。これはsnapshotへの限定注入で、配布済み媒体への組込みではない。全文可視の標本は30frames離れた2点にあり、内部signalからcleanupまでの2framesを全文の可読時間と解釈しない。F原処理の180更新待ちを使う後続native候補を検証する。
+[第1話タイトルのマップ重畳RAM試作](analysis/ps1-ui/episode-title/map-overlay-prototype/REPORT_ja.md)を原版と1回ずつ比較し、独立背景だけの省略、マップ描画維持、専用voice要求除外の8byte案を確認した。[独立監査](analysis/ps1-ui/episode-title/map-overlay-review/REPORT_ja.md)でも配置25件と開始event境界のstateを照合。これはsnapshotへの限定注入で、配布済み媒体への組込みではない。全文可視の標本は30frames離れた2点にあり、内部signalからcleanupまでの2framesを全文の可読時間と解釈しない。F原処理の180更新待ちを使う後続native候補の結果は次段落を参照する。
+
+[各話タイトルのnative限定統合](analysis/ps1-ui/episode-title/native-map-overlay/REPORT_ja.md)と[独立監査](analysis/ps1-ui/episode-title/native-map-overlay-review/REPORT_ja.md)で、既存導入／F風枠版から9 payload bytesだけを変更し、第1話の自然起動1回を確認した。タイトルはmap上に表示し専用voice要求を除外、Fと同じ待ち値180を第3次consumerで実測。25配置・開始event・対象unit/stateを保ってmap setupまで進む。確認用の無音短動画と比較PNGを非公開Driveへ保存済み。全話・実機・Fと同じ可読時間・他parityの全frame検査は未確認で、今回はゲームimageを再納品していない。
 
 ## リポジトリ上の扱い
 

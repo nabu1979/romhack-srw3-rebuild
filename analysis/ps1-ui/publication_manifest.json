@@ -1,20 +1,20 @@
 {
-  "scope": "Bounded UI integration and first-episode title RAM proof; original assets excluded",
+  "scope": "Bounded UI integration including one native map-title episode; original assets excluded",
   "files": [
     {
       "path": "INDEX.md",
-      "bytes": 18710,
-      "sha256": "03b447793eb4e7360a669b1a1741d7af6eefe37ca3101212437e9ffae72fd6e5"
+      "bytes": 20321,
+      "sha256": "d213ccc5bca83f48546b1b01caf2080e62bd8b2659bf8bc6b10366ac3d7eefef"
     },
     {
       "path": "REPORT.md",
-      "bytes": 8688,
-      "sha256": "e1d3d9277c6532ea51e933f58dd8ef611d81d35e12cd157740eb4bc0aef39757"
+      "bytes": 9164,
+      "sha256": "2d8b27880f21439278f763fa58c7beccdfad0bd48f9dffbae8b3cd4920860491"
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 33964,
-      "sha256": "576dcc2eccf76d09cc4c33dcc051da4ab2a78282c5b40a2e728eb3de4f0aa893"
+      "bytes": 38825,
+      "sha256": "f75b016d9f9176de9d2ad1e6f9217b74a32b46edf8c1c57f38bee1f2abf63ed4"
     },
     {
       "path": "battle-skip/initial-inspection/REPORT_ja.md",
@@ -325,6 +325,91 @@
       "path": "episode-title/map-overlay-review/validation.json",
       "bytes": 508,
       "sha256": "58ce7b9f5f45ef62bc3134b5dab9631281830ae5a278758b6640ee8af5b65601"
+    },
+    {
+      "path": "episode-title/native-map-overlay/REPORT_ja.md",
+      "bytes": 5382,
+      "sha256": "7a7eab46498080fb910c0373e263446268d2328a1eeb549e9809be16a58a8b47"
+    },
+    {
+      "path": "episode-title/native-map-overlay/SHA256SUMS.json",
+      "bytes": 894,
+      "sha256": "26d0c09e2981eb0de381c8cbe41ef7817081743b562c9b6db73e6774fbe8ad36"
+    },
+    {
+      "path": "episode-title/native-map-overlay/analyze_native.py",
+      "bytes": 10816,
+      "sha256": "e3a1372be68377f202020444e1982b4d990273bff76505f67bc91616bad15c9d"
+    },
+    {
+      "path": "episode-title/native-map-overlay/build_native.py",
+      "bytes": 7514,
+      "sha256": "a5605b2aad1d19569a9cc5bcfec12b3e4858100a57711bc1e8298f7e4caec5e8"
+    },
+    {
+      "path": "episode-title/native-map-overlay/evidence.json",
+      "bytes": 9636,
+      "sha256": "d28ed17551e62294e192fce3f85e4899f8ee18345321625941dfd06d833d8533"
+    },
+    {
+      "path": "episode-title/native-map-overlay/observe_entry.lua",
+      "bytes": 247,
+      "sha256": "71c0e664882ad44f7f327a5fc7baf1cf12e2ef3e5f07ad383772fdeed01dcc81"
+    },
+    {
+      "path": "episode-title/native-map-overlay/observe_native.lua",
+      "bytes": 14683,
+      "sha256": "fee715f9d765f70b7748545bfa98b2e8e48d20ce7ea13c4c1f9438a3203e642e"
+    },
+    {
+      "path": "episode-title/native-map-overlay/render_preview.py",
+      "bytes": 3120,
+      "sha256": "9e3450f0355d7e86baba5915ca21304363ba1fb6029273dc4076e6493c2636fd"
+    },
+    {
+      "path": "episode-title/native-map-overlay/run_native.py",
+      "bytes": 6689,
+      "sha256": "fab77d1bcaca402343b6eea55da525e04d1fee2b436e1d2fe0fc5b358ba0e079"
+    },
+    {
+      "path": "episode-title/native-map-overlay/test_native.py",
+      "bytes": 3005,
+      "sha256": "e578be6e2d207ca3c62946ec0387efdbcf41e82fe1e9afea802fb80d101ee16e"
+    },
+    {
+      "path": "episode-title/native-map-overlay/validation.json",
+      "bytes": 908,
+      "sha256": "b77cf7d033e1ba200e71e2687bf9f890ccd3d5a65593ec7eedc170c96b70ffff"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/REPORT_ja.md",
+      "bytes": 5304,
+      "sha256": "4371f6f93d67f2142eb0c7d3460e92dc6f8bf09de930c38b7cbc7568bab14dc4"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/SHA256SUMS.json",
+      "bytes": 659,
+      "sha256": "f81b660bb6b81dba4f7f3b2123d53f367b68efbb72978b7733466145edd2fb19"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/audit_native_title.py",
+      "bytes": 26030,
+      "sha256": "ab3e3742df07496adfdf65dcc91d1a3a3ff6bd1c3d5fb6b1239e8173ae94dc77"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/evidence.json",
+      "bytes": 7693,
+      "sha256": "e2220ad8efa5f4c8e226ab3f801a720d5aed7d159902c20dc37e52fd2f6030a2"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/test_native_title.py",
+      "bytes": 3661,
+      "sha256": "678b53b81b49e9b9bcb254004fb5385665287cd12e3ce04c249a8d29471db5ed"
+    },
+    {
+      "path": "episode-title/native-map-overlay-review/validation.json",
+      "bytes": 675,
+      "sha256": "da39aec189399d68728e2d2d73eea40f61a08a7b24fdc9c579c68b8cab33427c"
     },
     {
       "path": "episode-title/overlay-boundary/REPORT_ja.md",

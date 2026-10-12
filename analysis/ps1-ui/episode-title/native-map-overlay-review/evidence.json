@@ -1,0 +1,206 @@
+{
+  "limits": [
+    "No new emulator execution by auditor; one producer cold boot only.",
+    "No CPU fixture, all-scenario, cancel/skip/save-load, real-hardware, or unique hardware input-enable claim.",
+    "84/00 is first-map setup; host override release and game input samples are recorded separately.",
+    "Audio command and BGM control verification only; preview has no audio.",
+    "180 is the F delay operand, measured in the Third consumer; not equal full-title readable duration.",
+    "Whole RAM is not equal; 7656-byte state window equality and six known SCE redirects in the larger window are separately reported."
+  ],
+  "result": "PASS one frozen native first-episode cold boot; no wider compatibility claim",
+  "runtime": {
+    "BIOS_reset_observed": true,
+    "auditor_new_game_runs": 0,
+    "capture_interval_vsyncs": 2,
+    "dense_title_samples": 212,
+    "events_sha256": "2fda84af9d3fad7a922d0811dcc11720b1de92554dec6dff23122049e44189ae",
+    "existing_placements": 9,
+    "frame_asset_runtime": {
+      "UI_map_decodes": 27,
+      "atlas_loads": 6,
+      "unique_map_records": 1
+    },
+    "frames": {
+      "child_cleanup": 10485,
+      "event_call": 10852,
+      "event_return": 12272,
+      "first_setup": 12283,
+      "root_cleanup": 10484,
+      "signal14": 10482,
+      "signal15": 10483,
+      "stop": 12284,
+      "title_entry": 10139,
+      "title_return": 10562
+    },
+    "generated_placements": 16,
+    "glyph_job_nodes": 95,
+    "hold": {
+      "decrements": 179,
+      "elapsed_vsyncs": 180,
+      "load_frame": 10302,
+      "operand": 180,
+      "resume_frame": 10482,
+      "stored_counter": 179
+    },
+    "identical_state_window": [
+      "0x8019a218",
+      "0x8019c000"
+    ],
+    "injected_bytes": 0,
+    "larger_pool_excluded_scenario_redirect_addresses": [
+      "0x801922d6",
+      "0x801922d8",
+      "0x801922da",
+      "0x801922dc",
+      "0x801922de",
+      "0x801922e0"
+    ],
+    "larger_pool_scope": [
+      "0x8019141c",
+      "0x8019c000"
+    ],
+    "map_palette_sha256": "70283aca5c96f268a6a66e166e06aa4c4017d64af80b121d5ddbd1daf6c19014",
+    "matching_other_audio_commands": 12,
+    "natural_scene_block_bytes": 10880,
+    "natural_whole_EXE_bytes": 1228800,
+    "natural_whole_job_bytes": 53889,
+    "opening": {
+      "callback_interval_and_other_events_exactly_equal": 14928,
+      "callbacks": 2387,
+      "compared_to_previous_integrated_run": true,
+      "events": 15528,
+      "logical_updates": 2447,
+      "post_cleanup_tail_field_differences": {
+        "cd_pending": 69,
+        "cd_state": 73,
+        "cpu_pc": 114,
+        "cycles": 250,
+        "pad_held": 70,
+        "pad_pressed": 12,
+        "sp": 14,
+        "vm_argument": 86,
+        "vm_depth": 84,
+        "vm_opcode": 86
+      },
+      "tail_difference_frame_range": [
+        8831,
+        9094
+      ]
+    },
+    "opening_events_sha256": "63d6c3761a5c88b6e2353c21216ac21e1ccc45d0252a7908f03c900fc263dd63",
+    "post_setup_input": {
+      "host_circle_override_cleared": true,
+      "pad_held": 0,
+      "pad_pressed": 0
+    },
+    "recorded_cold_boot_launches": 1,
+    "run_sha256": "ceb18a84d824c315ba99d69063c61a4f64f1de44f87f2687578aea553f3777bd",
+    "state_comparisons": {
+      "event-call": {
+        "identical_window_bytes": 7656,
+        "identical_window_sha256": "b8d45b5eec9651f7501e1664be88b3e8f3f59ba5f9175c5d5ca69a93d7d28028",
+        "larger_pool_differences": 6,
+        "native_frame": 10852,
+        "reference_frame": 1654,
+        "whole_RAM_differing_bytes": 74465
+      },
+      "event-return": {
+        "identical_window_bytes": 7656,
+        "identical_window_sha256": "111fa888cc202609a4aff48ab48e111adc08bc7eec146ea66ecc8f2a0e2837c4",
+        "larger_pool_differences": 6,
+        "native_frame": 12272,
+        "reference_frame": 3072,
+        "whole_RAM_differing_bytes": 77573
+      },
+      "final": {
+        "identical_window_bytes": 7656,
+        "identical_window_sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+        "larger_pool_differences": 6,
+        "native_frame": 12284,
+        "reference_frame": 3084,
+        "whole_RAM_differing_bytes": 77553
+      },
+      "loop-setup": {
+        "identical_window_bytes": 7656,
+        "identical_window_sha256": "a9b7a58cfcb9b961727fe91b4b1bbc5147ed87cc01354434ce0878bf74fc97c9",
+        "larger_pool_differences": 6,
+        "native_frame": 12283,
+        "reference_frame": 3083,
+        "whole_RAM_differing_bytes": 77635
+      }
+    },
+    "title_voice_commands": 0,
+    "verified_callee_commits": 25,
+    "visual": {
+      "all_other_pixels_reference_sha256": "420f719818beb25d55cde2bbc91b87671e19beedefb7a73916ac69fc829c2b28",
+      "excluded_animated_ship_rectangle_xyxy": [
+        30,
+        95,
+        110,
+        195
+      ],
+      "first_frame": 10361,
+      "interpretation": "67 samples at two-VSync intervals match the clear-title reference outside the declared ship rectangle. First/last unsampled exact legibility boundaries and real-hardware seconds are not proven; this is not a claim of identical F readable duration.",
+      "last_frame": 10493,
+      "manual_views": [
+        "title+240",
+        "title+300",
+        "title+330",
+        "title+360",
+        "frames10359/10361/10493/10495"
+      ],
+      "matching_dense_samples": 67,
+      "reference": "title-0300",
+      "sampled_span_vsyncs": 132
+    }
+  },
+  "schema": 1,
+  "static": {
+    "EDC_ECC_syndrome_checks": 6,
+    "EXE_changed_bytes": 8,
+    "ISO_entries": 25,
+    "base_disc_sha256": "b6601c21660834f73426fae91face69429d24d188eae3be1e982686fabac1a4a",
+    "byte_differences_by_region": {
+      "ecc_p": 42,
+      "ecc_q": 90,
+      "edc": 12,
+      "header": 0,
+      "payload": 9
+    },
+    "callback_bytes_preserved": 416,
+    "candidate_disc_sha256": "b22afca1d2488c4bcb5d76084729f1ef28b1904b04a3233da4b723488ad61c6a",
+    "candidate_exe_sha256": "02c0839a5ba8fdc6ff7526a8300d379c70161d5b35efd6258418b5fcf46c321d",
+    "candidate_job_sha256": "c221549fe2bd45003858b33aa56a53c2ca1ac80d19134cc7991de0b1f63bc7a1",
+    "changed_sectors": [
+      230044,
+      230342,
+      232431
+    ],
+    "compared_sectors": 246255,
+    "decoded_UI_maps_preserved": 71,
+    "job_changed_bytes": 1,
+    "job_delay": [
+      102,
+      180
+    ],
+    "logical_payload_differences": 9,
+    "other_sectors_files_headers_padding_identical": true,
+    "protected_builder_inputs": {
+      "base_cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+      "base_disc": "b6601c21660834f73426fae91face69429d24d188eae3be1e982686fabac1a4a",
+      "base_exe": "5e971df4b44a5d6cf75644d0b0df42270dc79d3fa03c38c016c389526255cd84",
+      "base_manifest": "7a304836f17ad863f74609e64842d9c00daf8ac00f1c7198a7facc8934626f03",
+      "base_sce": "64a4bbc15bf793802a1228bba4fb3a64ddbd46a00a8dfcbff0b0df2c2e563db5",
+      "builder": "a5605b2aad1d19569a9cc5bcfec12b3e4858100a57711bc1e8298f7e4caec5e8",
+      "decoder": "9cf47913ceb38ae2b726f289419d9da65dffcfd5270231a28ef6e96db89e5f9e",
+      "delay_evidence": "bfb4aab1e6a23f43a8675233df9babbd5742cdd7806f6fa34a00bb721abef819",
+      "disc_helper": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+      "disc_reference": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42",
+      "map_eff": "cdd3edd8bf77dcc9f434c1ed4063081bfdf0a5b6ca928b1b4c288f1ff3fbd538",
+      "original_disc": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "raw_font_bytes_preserved": 90112,
+    "scenario_sha256": "64a4bbc15bf793802a1228bba4fb3a64ddbd46a00a8dfcbff0b0df2c2e563db5"
+  }
+}
