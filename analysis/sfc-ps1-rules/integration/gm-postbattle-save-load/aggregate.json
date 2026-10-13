@@ -1,0 +1,96 @@
+{
+  "schema": "gm-postbattle-save-load-finite-v1",
+  "status": "BLOCKED_NEXT_ENEMY_REACTION_PROMPT",
+  "finite_observation_valid": true,
+  "postbattle_game_save_completed": false,
+  "cold_gamecard_load_executed": false,
+  "postload_resource_check_executed": false,
+  "postload_map_cursor_check_executed": false,
+  "game_processes": 1,
+  "frames": 300,
+  "controller_actions": [
+    {
+      "frame": 30,
+      "button": "CROSS",
+      "down": true
+    },
+    {
+      "frame": 40,
+      "button": "CROSS",
+      "down": false
+    }
+  ],
+  "counts": {
+    "actual_entries": 0,
+    "commit_entries": 0,
+    "damage_entries": 15,
+    "prediction_entries": 15
+  },
+  "save_load_exec_counts": {
+    "save_pack": 0,
+    "load_read": 0,
+    "unpack": 0
+  },
+  "fixed_rows": {
+    "62": {
+      "en": 91,
+      "hp": 443,
+      "raw_index": 22,
+      "robot_id": 224,
+      "unit_index": 62
+    },
+    "7": {
+      "ammo": 7,
+      "en": 80,
+      "hp": 575,
+      "raw_index": 9,
+      "robot_id": 211,
+      "unit_index": 7
+    }
+  },
+  "candidate_function_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "source_snapshot_sha256": "52d2dcbfe163350b0d1a71249e35efc60ae953a504761f5a9d46b45df523e30e",
+  "source_cards_sha256": {
+    "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  },
+  "source_card_origin": "Phase66 disposable cards previously saved before the diagnostic battle; no Phase67 game save occurred.",
+  "visual_result": "Enemy reaction-choice prompt: counterattack start / weapon / evade / defend. No map system-save menu reached.",
+  "stopping_reason": "Continuing this prompt would start another battle beyond this finite task scope; stopped without confirmation input.",
+  "checks": {
+    "one_bounded_snapshot_slice": true,
+    "source_snapshot_pinned": true,
+    "source_cards_pinned": true,
+    "copy_cards_unchanged": true,
+    "protected_inputs_unchanged": true,
+    "observer_sources_unchanged": true,
+    "only_cross_input": true,
+    "snapshot_initial_fixed_rows": true,
+    "final_fixed_rows": true,
+    "fixed_row_ram_independently_confirmed": true,
+    "candidate_guest_code_identical": true,
+    "no_actual_or_commit": true,
+    "prediction_only_observed": true,
+    "no_game_save_or_load": true,
+    "not_cold_boot": true,
+    "source_snapshot_copy_exact": true,
+    "card_bytes_independently_confirmed": true,
+    "private_visual_review": true
+  },
+  "artifacts_distributable": false,
+  "private_evidence_sha256": {
+    "run.json": "97bbfddba119ad9278e88b73e00f47334ce5fc9c8da1fbe0978180e9ee209229",
+    "provenance.json": "0840a841ea5a8b2c2907850a36109fd87ba1a4e206107beb997376d50efa8b53",
+    "initial-resources.json": "6d10bcaefc33c2f72d79c93b593602c1a55c3ec9ce0f707c7b5fc1b64465e332",
+    "final-resources.json": "b007ca17fef88ab4c33aac4c1e56933cc8d42d74ccf7b64b4927109330ab3ed1",
+    "events.jsonl": "6325cdb44e61e9a3b2b0af2a64ef0c5e4b8fb870bb43024447101b5122d7f20d",
+    "visual-review.json": "5788e99cde4425547203c9f68ca68099cc39f56217d9b50d7340a027e453a646",
+    "final.pixels": "8865b7318ff67cf5879eb52b16462c748e369b8e5bbfaffb367822cf31e4509d",
+    "final.png": "256b9359c3737e56cb59fe2077c046e6b667ba35d60c351cc681f4af18fa54b6",
+    "initial.ram": "679ea8ea936c61ed22d1130bb749b9ae1b49047b82afce3f97700080e6a56394",
+    "final.ram": "48d3c1a254f9fcaaa745a7902506512d4bfa5a0d6a5fff539504eb0c01e2e47f",
+    "input.snapshot": "52d2dcbfe163350b0d1a71249e35efc60ae953a504761f5a9d46b45df523e30e",
+    "new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "gm-postbattle-save-load-freeze-v1",
+  "public_source_files": {
+    "README.md": "b90b9280b038405fec0da811893f5e4257d14145a1280727a223dc7466c91640",
+    "aggregate.json": "492ea9a7e73dd7dc70c8cb999aefa0b050713e40ab732bdff917cab6af8e7350",
+    "observer.lua": "3b15ce22a38582f0cf98a4c11527be27697c06109364a656d95fff8379d69d45",
+    "run_slice.py": "35e60088d884176910805276d88ab87a39f526057ff31cc3ed31fa2b73b7d228",
+    "summarize.py": "4d494e67f64d3120b75a859fc6b272edcab38bb111523b7f671865252335c5a7",
+    "test_observer.lua": "b41b5c161c3d63756d1ed856d2dd2bc2f4630f3e793ca6430509d204bc40fafb",
+    "test_summary.py": "aa16bb57be949c4c548bd1523c9c8c156df6e092037b2281b0135fc0ee571c65",
+    "validation.json": "4cd93f0f294cec8e2a7e6d20a9ab590bbb5adfb7e6394a0b42c4e093a7d5970d"
+  },
+  "private_run_snapshot_sha256": "79ee2398a1b1192a4a1eadfd92980c009f80a6c9d5da652bdd6509d9e2f42df6",
+  "private_initial_summarizer_sha256": "2dee4ac05ed183d0971c3314136f9500a7319508c00ec798215bc99b5b799cbe",
+  "private_test_log_sha256": {
+    "test-normal-final.log": "7d77a6e028dbc64c1a97a623e97d04aa85ee827ff5286f9e92cc78dcdd99477e",
+    "test-optimized-final.log": "e4babea4140968a069dbad18a6435e77e8601dca68079a3c4b656bd058aeb307",
+    "test-observer.log": "974a0a4ba24e4288d2e1d9d0d0b7e60b8436ebc4ff4847845ff61c6295d70675"
+  },
+  "new_execution_allowed_by_this_manifest": false
+}
