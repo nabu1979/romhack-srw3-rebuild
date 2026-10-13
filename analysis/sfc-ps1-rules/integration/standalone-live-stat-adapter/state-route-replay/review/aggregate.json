@@ -1,0 +1,191 @@
+{
+  "authority_evidence_sha256": {
+    "parent_authorization": "40ba37e530a0113e6d1bdf61e98c158dba194a61f3e623a509e8bed58135e0e6",
+    "phase79_save_readback": "4c37fb257c2cf8010c4ed03b01b08002b9b794c2665a1b77e620ca727a774b6d"
+  },
+  "checks_passed": 8892,
+  "checks_total": 8892,
+  "completed_boundaries": 3,
+  "conclusion": "The unchanged selected-state gate correctly stopped at row4 because60 bytes in main_pool differ, despite an exact image. Cause and significance of those bytes remain unclassified. No arithmetic, original-writer, commit, or map-return acceptance was reached. No state omissions, tolerance changes, or restart occurred.",
+  "dma": {
+    "aggregate_lines": 44,
+    "open_groups": 0,
+    "per_channel": {
+      "0": 4,
+      "2": 28917,
+      "3": 2765,
+      "4": 138,
+      "6": 8373
+    },
+    "raw_register_lines": 8380,
+    "readback_admitted": 2,
+    "readback_preflights": 2,
+    "total_admitted": 40197,
+    "total_register": 48577,
+    "unadmitted_start_count": 0
+  },
+  "evidence_limits": [
+    "DMA groups retain count and first/last register/admission samples. Intermediate admitted transfer ranges and linked-list payload bytes are checked by the frozen observer but are not independently reconstructible from raw events.",
+    "Copy source reads, per-word values, cache synchronization, and clear-store bytes are not logged individually. They are source-checked observer predicates plus exact ordered 208 destination writes, checkpoints, counters, and available terminal byte comparison.",
+    "Two FIFO getter reads and their unchanged PC/cycles/register checks are enforced in frozen owner source. Each event contains the agreed F value, not two separately timestamped getter returns.",
+    "Retired carrier memory is reusable after original_clear_done. Its later contents are not required to remain zero and are not a failure condition.",
+    "Image differences are diagnostic observations without visual equivalence or cosmetic-normality claims. Exact state identity covers only the nine fixed ranges at 42 boundaries; seven animation boundaries retain execution-point guards rather than state equality.",
+    "No new original-code/TIM analysis, emulator execution, guest mutation, or snapshot reload is performed by this verifier.",
+    "Scope is one finite fixed exchange on the selected emulator/getter build, not all hardware, actors, weapons, encounters, or physical-bus behavior.",
+    "Current OS process/PID is not exposed in this verifier shell. Single launch is established by exclusive launch marker, fixed source single Popen/no-restart path, reset-vector arming, monotonic cycles, and no resume/reset/reload rejection; no independent PID receipt is available in this report."
+  ],
+  "failed_boundary": {
+    "accepted": false,
+    "actual_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea",
+    "difference_bbox": false,
+    "different_bytes": 0,
+    "different_pixels": 0,
+    "frame": 12000,
+    "height": 232,
+    "label": "04-dialogue-1",
+    "reason": "state_route_selected_state_mismatch",
+    "receipt_sha256": "dfefcb48ad1ca12ef0e0702fae463d0aa2259eaad5af94de4f2d978e5af0eb44",
+    "reference_equal": true,
+    "reference_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea",
+    "row": 4,
+    "selected_ranges": [
+      {
+        "address": 2148777256,
+        "bytes": 4,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_unit"
+      },
+      {
+        "address": 2148777276,
+        "bytes": 4,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_state"
+      },
+      {
+        "address": 2148777280,
+        "bytes": 4,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_scenario"
+      },
+      {
+        "address": 2149127196,
+        "bytes": 191460,
+        "different_bytes": 60,
+        "equal": false,
+        "name": "main_pool"
+      },
+      {
+        "address": 2149318656,
+        "bytes": 7808,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "save_input"
+      },
+      {
+        "address": 2149343232,
+        "bytes": 7808,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "save_output"
+      },
+      {
+        "address": 2148778260,
+        "bytes": 2,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_side0_d4"
+      },
+      {
+        "address": 2148778252,
+        "bytes": 2,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_side1_d4"
+      },
+      {
+        "address": 2148889640,
+        "bytes": 4,
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_special"
+      }
+    ],
+    "selected_state_all_equal": false,
+    "state_required": true,
+    "width": 320
+  },
+  "fixed_input": {
+    "executed_edges": 44,
+    "expected_edges": 224,
+    "full_route_executed": false,
+    "held_at_terminal": [],
+    "prefix_equal": true
+  },
+  "native_attempts": 1,
+  "normal_optimized_identical": true,
+  "owner": {
+    "checkpoints": [
+      "copy_end",
+      "flush_return",
+      "original_clear_done",
+      "heap_return"
+    ],
+    "clear_stores": 512,
+    "dma_native_callbacks": 0,
+    "first_use": false,
+    "flush_calls": 1,
+    "owner_access_counts": {
+      "Exec": 0,
+      "Read": 0,
+      "Write": 208
+    },
+    "pre_epoch_access_counts": {
+      "Exec": 0,
+      "Read": 0,
+      "Write": 208,
+      "dma_starts": 616
+    },
+    "reads": 208,
+    "stores": 208
+  },
+  "protected_changed": [],
+  "protected_sha256_count": 1677,
+  "reports_sha256": {
+    "evidence-hashes-normal.json": "05cba744f45d715792942b7edd25d00d56f834487c4ba94166ab019ac6091ad5",
+    "evidence-hashes-optimized.json": "05cba744f45d715792942b7edd25d00d56f834487c4ba94166ab019ac6091ad5",
+    "independent-review-normal.json": "3599449b4867fe8036337b38c6bd1687cdae7977050fd152df8d9b7bbb51e1b3",
+    "independent-review-optimized.json": "3599449b4867fe8036337b38c6bd1687cdae7977050fd152df8d9b7bbb51e1b3"
+  },
+  "run": "private/phase80-state-route-gate/prepared-01",
+  "schema": "phase80-independent-aggregate-v1",
+  "semantic_reached": {
+    "display_points": 0,
+    "guest_results_stored": 0,
+    "live_actual_calls": 0,
+    "map_return": false,
+    "native_commits": 0,
+    "resource_commits": 0,
+    "resource_store_pairs": 0,
+    "sfc_paths": 0
+  },
+  "status": "FAILED_CLOSED_FIXED_EXCHANGE_NOT_COMPLETED",
+  "terminal_all9_ranges_identical_to_boundary_capture": true,
+  "terminal_capture": {
+    "ch2": {
+      "bcr": 0,
+      "chcr": 1025,
+      "madr": 16777215
+    },
+    "cycles": 6772733086,
+    "pc": 2148519952,
+    "ram_bytes": 2097152,
+    "ram_sha256": "58002a29f7c4d04f5ea0ae0bbe0b10f0c8a75178e7d0194eb5656541669c4062",
+    "registers_sha256": "359bc027d189f776b199abb7dfe693ac83e4cdcfddc63c0a58eeec7facf8f329",
+    "stable_pc_cycles": true
+  },
+  "terminal_frame": 12000,
+  "verifier_sha256": "85a9da34c4feb50ec09e8d2076bf5df86459b511dd5d734eae28b5479d5bb637"
+}

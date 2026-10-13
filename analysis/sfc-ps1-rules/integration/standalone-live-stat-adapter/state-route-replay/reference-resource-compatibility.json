@@ -1,0 +1,441 @@
+{
+  "compatible": true,
+  "method": "Existing saved RAM and unchanged existing resource addresses only",
+  "native_executed": false,
+  "rows": [
+    {
+      "index": 19,
+      "label": "battle01-system",
+      "source_sha256": "dcd589fa756a83b208940fd39bea22a4fa05e8dcc3c45f109757893be389de2d",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 20,
+      "label": "battle02-system",
+      "source_sha256": "805cffa59eefe78ae88a506784b2f9c2f61f110c930d85d93122504d7aeabe56",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 21,
+      "label": "battle03-phase-confirm",
+      "source_sha256": "49f98a2658d14cd3908342c15c0840c5edb8303ebf7ea775cfb60a40c2fc8dc6",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 22,
+      "label": "battle04-enemy-phase",
+      "source_sha256": "8f6217641bf6a97a9d3f03c4f5f75a82d643fdeafad80181d7cf9d6f3a55ccf9",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 23,
+      "label": "battle05-enemy-dialogue",
+      "source_sha256": "ffb0178dd97913659d2a7dedfed7814b24c44759dd8c77e3e565c6a65b809917",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 24,
+      "label": "battle06-enemy-dialogue",
+      "source_sha256": "f7b6c60fe41c6f87827010b9a964d0d185db8d775fb3dafe35da8fca2ea8a524",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 25,
+      "label": "battle07-enemy-dialogue",
+      "source_sha256": "eb71267934f5b60f2c0573b6540148abc62646fa707c2fef8dc2a92d7c085f24",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 26,
+      "label": "battle08-enemy-dialogue",
+      "source_sha256": "bd935d936ce3adefca9f7c9a28bdf795b2a741129526367a4ef96463d84017bd",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 27,
+      "label": "battle09-enemy-dialogue",
+      "source_sha256": "61b02fa67dc04563c3227dd3b1a95b75c453ea4abbccd40337f85070036c0907",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 28,
+      "label": "battle10-enemy-dialogue",
+      "source_sha256": "3826ea1779a6a099a271cf52a897ae28a538fd5ab9907c4b327c05f84bcb27e7",
+      "values": {
+        "enemy_en": 100,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 29,
+      "label": "battle11-enemy-dialogue",
+      "source_sha256": "2f01a085ddad1962df8cd237767340ec8292ebb8d3f37fb70e71146d8f54a03f",
+      "values": {
+        "enemy_en": 90,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 30,
+      "label": "battle12-enemy-move",
+      "source_sha256": "b69b5328ea8b5bc1b5dedb72c63886254b1de2db0539fa8f1bd6c40f165a82b1",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 31,
+      "label": "battle13-player-phase",
+      "source_sha256": "88ca5c2715d4bf74cc01c8b98dfb27b672f13001320cf69b6b199e3f889e72a3",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 32,
+      "label": "battle14-gundam-select",
+      "source_sha256": "46dfefc57ad5b539749550cdc34c7f8c8e35487cca1440b68e49acb344d9fc01",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 33,
+      "label": "battle15-cursor",
+      "source_sha256": "52338646c10333307fe4ae9cf82e0bb53641cf42f4451c2b03f44491d2ffde08",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 34,
+      "label": "battle16-gundam-select",
+      "source_sha256": "73dedf4502c798a6431726beecbf5fe1a7596388cd76755b9286775406c7f200",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 35,
+      "label": "battle17-gundam-status",
+      "source_sha256": "685c95ec42a61aba299fca3a80f3dd70be78b8c31c203f86c16b56772c4aeb0d",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 36,
+      "label": "battle18-move-range",
+      "source_sha256": "e4ccd9c575eb811d18da435fa2fc36b08c809f7c874dec798290198de3dec59c",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 37,
+      "label": "battle19-move-east",
+      "source_sha256": "fa75b710b040a8fffeabefeabfe39338a00e2cb8ecd13c527987c3814a9f13b3",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 38,
+      "label": "battle20-wait-system",
+      "source_sha256": "189d2cea5041392abc3c1d5afa2886a2312013bc2adfff9d4cd3120b534c84b7",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 39,
+      "label": "battle21-enemy-phase",
+      "source_sha256": "0b053b0500c9ff586f7be56cc821c117f044f8410ea1e108baef383acc1c4ca4",
+      "values": {
+        "enemy_en": 95,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 40,
+      "label": "battle22-enemy-move",
+      "source_sha256": "57e5edf53585ce8a224c5c045bb8e4c5916d1055b0987bd9220cdac0fe6bd993",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 41,
+      "label": "battle23-first-attack-prompt",
+      "source_sha256": "447719e2f81ac7d43497e0f5fdad76a2ccfafe964f5f8e673c5e05479a36a46a",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 0,
+        "result1_damage": 0
+      }
+    },
+    {
+      "index": 42,
+      "label": "battle24-start-one-battle",
+      "source_sha256": "fa7c220a0919b81a45fb8a45f41eb9b170a43f35edca6d80e7f0bda02055aead",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 43,
+      "label": "battle25-animation",
+      "source_sha256": "f729f06fee87ee7e892bf1e61ab14b75005ec5426a51fa1d6e17bca8019053ba",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 44,
+      "label": "battle26-animation",
+      "source_sha256": "d349084a5b25a6230d682175d8054dcc6ec18908b4d961477bad344176cca720",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 45,
+      "label": "battle27-counter-animation",
+      "source_sha256": "18100343b0164a2b4c9b8843bc4be3c71009a90f80528f4fa28c59a930d7081a",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 46,
+      "label": "battle28-counter-animation",
+      "source_sha256": "ba67e5292b9beec40e8208cffc35d7611e97303f99aced8c6411e96743745e3d",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 47,
+      "label": "battle29-counter-hit",
+      "source_sha256": "07aac29f7bcfd2a8fd2902ae7f24ebb3a309575cb79328617a2a94e45062c777",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 48,
+      "label": "battle30-battle-return",
+      "source_sha256": "fe8da1a758895278aeaf04b6810231da0e8389cec1548ecfce53e439958fe6c7",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 800,
+        "gm_ammo": 8,
+        "gm_en": 80,
+        "gm_hp": 900,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    },
+    {
+      "index": 49,
+      "label": "battle31-map-return",
+      "source_sha256": "679ea8ea936c61ed22d1130bb749b9ae1b49047b82afce3f97700080e6a56394",
+      "values": {
+        "enemy_en": 91,
+        "enemy_hp": 443,
+        "gm_ammo": 7,
+        "gm_en": 80,
+        "gm_hp": 575,
+        "result0_damage": 325,
+        "result1_damage": 357
+      }
+    }
+  ]
+}

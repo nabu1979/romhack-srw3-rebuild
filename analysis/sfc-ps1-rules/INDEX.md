@@ -173,3 +173,6 @@ python integration/ps1-terrain-runtime/run_probe.py --redux-root /path/to/redux/
 
 続く[第5境界だけの限定比較](integration/standalone-live-stat-adapter/bounded-visual-route/README.md)はframe13,800を通過したが、第6境界frame14,400で同じ右上領域内280 pixelsの差により停止した。両境界の既知9状態は一致し、戦闘は依然未到達。完全画像一致を算術実証の必須条件としていた検査を見直し、全画像差を記録しつつ、既存42境界の9状態一致と戦闘実行点の意味条件を必須にする一貫した次案へ進む。画像差が正常との認定やnative成功ではない。
 
+
+[42境界の状態比較版](integration/standalone-live-stat-adapter/state-route-replay/README.md)は第4境界frame12,000で停止。画面一致・8範囲一致に対し、広いmain_pool採取範囲だけ60 bytesが異なった。戦闘は未到達。全領域一致を一戦の意味条件と同一視せず、広いpool/save bufferは観測し、既知のactor・能力・資源・制御と厳格な実行点へ検査目的を戻す。60 bytesの用途や全ゲーム安全は未確認のまま保持する。
+
