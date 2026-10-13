@@ -1,0 +1,108 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 5129,
+      "sha256": "c24f18de49215e7bc49438dac0eee73bde726b7d764144a768d74332d12c647c"
+    },
+    "owner/owner-observer.diff": {
+      "bytes": 3758,
+      "sha256": "2f7ee6518c41c807d6762517ee9d48be6f8177571fb0a64860511f41ab41d30a"
+    },
+    "owner/owner_observer.lua": {
+      "bytes": 23087,
+      "sha256": "fbf4ec7a99849ca7e17a015b3a25e2eb40731c4c23d2b44a316472899353b926"
+    },
+    "owner/run_host_tests.py": {
+      "bytes": 1256,
+      "sha256": "e79e8b8b7cee7b9eb71bf13337fc2c49de6917ac041a78e183bde6cd3e9bae91"
+    },
+    "owner/test_gpu_readback.lua": {
+      "bytes": 9931,
+      "sha256": "c2d56ee6a2487db09fc9955b78c0ef2861e83763d02ae3039e625c65be176159"
+    },
+    "owner/test_owner_observer.lua": {
+      "bytes": 21550,
+      "sha256": "d200360a864277507c2fafc0ed3cf1dfc594b0679d4f44eec43e41efbf274103"
+    },
+    "owner/test_owner_observer_phase76.lua": {
+      "bytes": 21418,
+      "sha256": "8acfe573439e1d750eaf430fbcff030136064faaec3c654fd90fd6f21597ea6a"
+    },
+    "owner/verify_gate.py": {
+      "bytes": 4658,
+      "sha256": "b89131df15afbc90e441203f76666eb6b5d8710e99eab37e3cd1139b4a6a319d"
+    },
+    "review/REVIEW.md": {
+      "bytes": 4315,
+      "sha256": "31ca2bb1e62711109102609b18df23a24cf78a5895a7898bc2a5a3851b98c458"
+    },
+    "review/aggregate.json": {
+      "bytes": 8592,
+      "sha256": "86c86d04d8c5c3671416f9f8f3a7c571ea8f0967c50d2be692cdb17cf4a4eb54"
+    },
+    "review/saved-temporal-comparison.json": {
+      "bytes": 1752,
+      "sha256": "8e6e11fb38d27e1117dcf37825feb99783e0d6b06749835c0996029342da3ace"
+    },
+    "review/verify_run.py": {
+      "bytes": 35193,
+      "sha256": "17012bac09cd81f3237ca64652962e783b04182b3c61fac93b7c480f47da2937"
+    },
+    "runner/continuous_glue.lua": {
+      "bytes": 14870,
+      "sha256": "ea7e54c237a32614ee8a04f698226b2186bc8cc24a513abc2b1c82d652ef44e7"
+    },
+    "runner/continuous_glue_v2.lua": {
+      "bytes": 15542,
+      "sha256": "6516aafed28136ad4fabdbde947538932c56ab03cc3f160cda05e57a42452708"
+    },
+    "runner/run_continuous.py": {
+      "bytes": 17480,
+      "sha256": "0d5e78881aaa45955c9ad08aa5a9a3103e0c08ebc89fcd3c893dbd530c7c1b24"
+    },
+    "runner/run_continuous_v2.py": {
+      "bytes": 17483,
+      "sha256": "ecd20200f35f5df30a003f33107e53d7fd90395b6bd8fd676ae332a1c0a7be11"
+    },
+    "runner/run_lua_tests.py": {
+      "bytes": 1566,
+      "sha256": "56a4bf4ea5f4a86290b754538692b0d6268340c018f6a2fc9cf0147e53a557a0"
+    },
+    "runner/test_combined_install.lua": {
+      "bytes": 3435,
+      "sha256": "dfbfb6d513422ee37b30122fc9e3fc1b7e4b4c7222f031b735e876f066973576"
+    },
+    "runner/test_combined_install_v2.lua": {
+      "bytes": 5386,
+      "sha256": "cc9eee6716371ff04c5fddf427ecfd13154336180fba3addb825408fd0d46101"
+    },
+    "runner/test_continuous_glue.lua": {
+      "bytes": 11111,
+      "sha256": "d5d08eb8e12ceefdc09ae71c5291fd357ac0ffc2f3f6ec0b341732e681bf03f8"
+    },
+    "runner/test_continuous_glue_v2.lua": {
+      "bytes": 13246,
+      "sha256": "9c4d6e561da0570d0268d6810e9d2dae0765fe2a2c28480359a9ac8f1c9bdbb7"
+    },
+    "runner/test_runner.py": {
+      "bytes": 11230,
+      "sha256": "c865cc1290ff6cc100f70e039d2bb754eb67c991e57d7117823b246199cc93f6"
+    },
+    "runner/test_runner_v2.py": {
+      "bytes": 11254,
+      "sha256": "e74a287898339e379e92b717e3d0f557dfa01f9d5e7f4e0c5fb58993c37cd679"
+    }
+  },
+  "private_input_contract": "Recreate the recorded phase76/77/78 workspace layout with authorized unchanged originals and locally generated manifests. Raw runtime evidence is intentionally excluded.",
+  "public_contains_original_binary_or_ram": false,
+  "reused_inputs": {
+    "private/phase78-continuous-battle/native_observer.lua": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1",
+    "private/phase78-continuous-battle/resource_observer.lua": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5",
+    "private/phase78-continuous-battle/test_native_observer.lua": "e97c0afdda86adf8d983688448c1d38a2bdae28cb459a6b0ea96ccdb20dd578a",
+    "private/phase78-continuous-battle/test_resource_gate.lua": "faea4b599a8a89c52066a4dc24e4a4f6da6beb6acb10aa1719af1f223bcdc566",
+    "private/phase78-owner-observer/generate_manifest.py": "0fa154ffa9b5fedfc0beb4695cb1c5cec439e72c17b72a5a93c72a1a5ae306aa",
+    "private/phase78-owner-observer/owner_manifest.json": "b043084d4e43dc447b6dc2e107371308a110ea8c1d1f817b783871370d57763e",
+    "private/phase78-owner-observer/owner_manifest.lua": "f802a14359775adc5dfd1dec9d1476eb9d2a2a385e6371e93bae645e799a1ea5"
+  },
+  "schema": "phase78-source-publication-v1"
+}

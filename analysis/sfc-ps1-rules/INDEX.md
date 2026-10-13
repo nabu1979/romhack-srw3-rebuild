@@ -165,3 +165,8 @@ python integration/ps1-terrain-runtime/run_probe.py --redux-root /path/to/redux/
 
 `build_probe.py` が作る数値manifest（元/派生hash、helper位置、人工入力）だけを `results/probe-manifest.json` に保存した。生の派生EXEは保存対象ではない。
 
+
+## 2026-10-13: GPU読戻し対応後の連続起動検証
+
+[限定再試行の記録](integration/standalone-live-stat-adapter/gpu-readback-replay/README.md)では、読取専用FIFO APIを使う監視へ更新し、前回停止したGPU→RAM転送を4回通過した。連続coldbootは第5境界・frame13,800で、右上34×22領域内264 pixelsの画像差により停止。領域外全画素と既知9状態範囲207,096 bytesは一致したが、live能力計算・戦闘確定には未到達。旧区間snapshot継続とのアニメ位相差に整合する推定であり、原因確定ではない。次の検査は当該境界だけの領域内差を記録し、領域外と9状態の一致を要求する計画。任意の画像差を許容せず、所有権・戦闘guardは維持する。
+

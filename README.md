@@ -292,3 +292,8 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 残る戻り分岐・caller継続の解析が環境側の内容審査で中断したため、同解析と後続実行は保留。native通常／□戦闘比較は未成立で、未知Readを許可して先へ進めていない。完了済みsource・集約のみ保存した。約6.974 guest秒の起動増があるwrapperは製品搬入に不採用のまま。
 
+
+## 2026-10-13: GPU読戻し対応後の連続起動検証
+
+[限定再試行の記録](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/gpu-readback-replay/README.md)では、読取専用FIFO APIを使う監視へ更新し、前回停止したGPU→RAM転送を4回通過した。連続coldbootは第5境界・frame13,800で、右上34×22領域内264 pixelsの画像差により停止。領域外全画素と既知9状態範囲207,096 bytesは一致したが、live能力計算・戦闘確定には未到達。旧区間snapshot継続とのアニメ位相差に整合する推定であり、原因確定ではない。次の検査は当該境界だけの領域内差を記録し、領域外と9状態の一致を要求する計画。任意の画像差を許容せず、所有権・戦闘guardは維持する。
+

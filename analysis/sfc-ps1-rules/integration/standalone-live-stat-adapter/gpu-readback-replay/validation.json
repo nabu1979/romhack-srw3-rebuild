@@ -1,0 +1,348 @@
+{
+  "independent_report_sha256": "2dff480b1c1e93b91cbf78572ed80a595376b47f17520e6043ae3cb087c82103",
+  "install_smoke": {
+    "guest_instructions": 0,
+    "hooks": 24,
+    "listeners": 5,
+    "normal_pass": true,
+    "optimized_pass": true,
+    "protected_files": 1735
+  },
+  "owner_host": {
+    "external_writes": 0,
+    "game_runs": 0,
+    "generator_unchanged": true,
+    "host_cases": 312,
+    "manifest_and_payloads_unchanged": true,
+    "manifest_json_sha256": "b043084d4e43dc447b6dc2e107371308a110ea8c1d1f817b783871370d57763e",
+    "manifest_lua_sha256": "f802a14359775adc5dfd1dec9d1476eb9d2a2a385e6371e93bae645e799a1ea5",
+    "native_module_runs": 0,
+    "new_cases": 156,
+    "normal_optimized_identical": true,
+    "original_cases_preserved": 156,
+    "passed": true,
+    "production_scope_only_ch2_branch_and_access_kind": true,
+    "protected_files": 1411,
+    "protected_unchanged": true,
+    "schema": "phase78-owner-host-gate-v1",
+    "software_installs": 0,
+    "source_sha256": "fbf4ec7a99849ca7e17a015b3a25e2eb40731c4c23d2b44a316472899353b926",
+    "status": "HOST_PASS_NATIVE_FINAL_MODULE_NOT_RUN"
+  },
+  "runner_host": {
+    "changed_production_scope": "Only known preflight log pairing in new glue v2; runner v2 selects that new filename. V1 files remain byte-identical. All guest/owner/battle rules and inputs unchanged.",
+    "combined_real_module_mock_checks": 18,
+    "combined_real_owner_dma_callback": {
+      "emitted_order": [
+        "owner_dma_register",
+        "owner_gpu_readback_preflight",
+        "owner_dma_admitted"
+      ],
+      "getter_observations": 2,
+      "guest_instructions_executed": 0,
+      "passed": true,
+      "unexecuted_sw_and_unchanged_ram_registers": true
+    },
+    "continuous_glue_mock_cases": 41,
+    "continuous_glue_mock_checks": 444,
+    "freeze_sha256": "66ab22740a53b9f6c2924a1910c63801ea0a49c23a97def59f04070429951600",
+    "fresh_cards_absent": true,
+    "game_launched_for_this_preparation": false,
+    "getter_binary_sha256": "8e0e8f4388f8b5174a193a2028e40e21407464de6a284c7f0e49be9395c37ffe",
+    "known_preflight_negative_cases": [
+      "no_register",
+      "wrong_channel",
+      "wrong_mode",
+      "wrong_madr",
+      "duplicate",
+      "missing_preflight",
+      "then_reject",
+      "unknown_event_flush"
+    ],
+    "launch_marker_absent": true,
+    "log_sha256": {
+      "lua-combined-v2.log": "efb59468a89f4c9dc197f71055fdba9b46cee2f66e66cae310258a8a9de87611",
+      "lua-core-v2.log": "690eb870963fce4433acd39ad7187288e3388e3069ee2b4eac50e0bc09ffa217",
+      "lua-glue-v2.log": "8dc781970fcee133741093ca64a0cb84620aaa7bb122a11d2630002d346b0490",
+      "lua-optimized-v2.log": "690eb870963fce4433acd39ad7187288e3388e3069ee2b4eac50e0bc09ffa217",
+      "preparation-v2.log": "841756737a844d621dc5f89d4f69fa62fc33ad10689a5fa02754c9f73f5ab561",
+      "python-normal-v2.log": "ba5566067e8ce87d676ba2fbdb7aa3b3ca8eae15ff31fead074208238d83612f",
+      "python-optimized-v2.log": "10df9332edb51ac59573623afa0fc235777a15c25ca99ef340b6d99926458d1b"
+    },
+    "logging_preflight_pairing_gate_pass": true,
+    "media_manifest_sha256": "772f130a1c5d66c5ef1d83e77f8242fad6ef43b27a9227f0c47350c875257a73",
+    "native_executed_for_this_preparation": false,
+    "native_observer_mock_cases": 48,
+    "native_observer_mock_checks": 4134,
+    "owner_module_sha256": "fbf4ec7a99849ca7e17a015b3a25e2eb40731c4c23d2b44a316472899353b926",
+    "parent_authorization_created": false,
+    "prepared_path": "private/phase78-continuous-battle/prepared-02",
+    "prior_815_protected_files_unchanged": true,
+    "prior_attempt": "prepared-01 was stopped on explicit parent request, not a natural game failure; consumed permanently",
+    "prior_causal_receipt": "private/phase78-continuous-battle/prepared-01/parent-stop-causal-receipt.json",
+    "protected_files_changed": [],
+    "protected_files_verified": 820,
+    "python_normal_tests": 27,
+    "python_optimized_tests": 27,
+    "resource_mock_cases": 5,
+    "resource_mock_checks": 214,
+    "schema": "phase78-continuous-host-gate-v2",
+    "source_sha256": {
+      "continuous_glue.lua": "ea7e54c237a32614ee8a04f698226b2186bc8cc24a513abc2b1c82d652ef44e7",
+      "continuous_glue_v2.lua": "6516aafed28136ad4fabdbde947538932c56ab03cc3f160cda05e57a42452708",
+      "native_observer.lua": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1",
+      "resource_observer.lua": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5",
+      "run_continuous.py": "0d5e78881aaa45955c9ad08aa5a9a3103e0c08ebc89fcd3c893dbd530c7c1b24",
+      "run_continuous_v2.py": "ecd20200f35f5df30a003f33107e53d7fd90395b6bd8fd676ae332a1c0a7be11",
+      "run_lua_tests.py": "56a4bf4ea5f4a86290b754538692b0d6268340c018f6a2fc9cf0147e53a557a0",
+      "test_combined_install.lua": "dfbfb6d513422ee37b30122fc9e3fc1b7e4b4c7222f031b735e876f066973576",
+      "test_combined_install_v2.lua": "cc9eee6716371ff04c5fddf427ecfd13154336180fba3addb825408fd0d46101",
+      "test_continuous_glue.lua": "d5d08eb8e12ceefdc09ae71c5291fd357ac0ffc2f3f6ec0b341732e681bf03f8",
+      "test_continuous_glue_v2.lua": "9c4d6e561da0570d0268d6810e9d2dae0765fe2a2c28480359a9ac8f1c9bdbb7",
+      "test_native_observer.lua": "e97c0afdda86adf8d983688448c1d38a2bdae28cb459a6b0ea96ccdb20dd578a",
+      "test_resource_gate.lua": "faea4b599a8a89c52066a4dc24e4a4f6da6beb6acb10aa1719af1f223bcdc566",
+      "test_runner.py": "c865cc1290ff6cc100f70e039d2bb754eb67c991e57d7117823b246199cc93f6",
+      "test_runner_v2.py": "e74a287898339e379e92b717e3d0f557dfa01f9d5e7f4e0c5fb58993c37cd679"
+    },
+    "status": "PASS_PREPARED_02_NOT_LAUNCHED",
+    "terminal_readonly_capture_gate_pass": true,
+    "verified_at_utc": "2026-10-13T16:14:18.015368+00:00"
+  },
+  "runtime": {
+    "checks_passed": 8843,
+    "checks_total": 8843,
+    "dma": {
+      "aggregate_lines": 54,
+      "open_groups": 0,
+      "per_channel": {
+        "0": 4,
+        "2": 34438,
+        "3": 3121,
+        "4": 139,
+        "6": 8373
+      },
+      "raw_register_lines": 8380,
+      "readback_admitted": 4,
+      "readback_aggregate_samples": [
+        {
+          "bcr": 55574544,
+          "cycles": 6702802078,
+          "fifo_bytes": 54272,
+          "frame": 11876,
+          "madr": 1835008,
+          "pc": 2148558852,
+          "requested_bytes": 54272
+        },
+        {
+          "bcr": 45088784,
+          "cycles": 6703366642,
+          "fifo_bytes": 44032,
+          "frame": 11877,
+          "madr": 1601564,
+          "pc": 2148558852,
+          "requested_bytes": 44032
+        },
+        {
+          "bcr": 45088784,
+          "cycles": 7134004991,
+          "fifo_bytes": 44032,
+          "frame": 12640,
+          "madr": 1601564,
+          "pc": 2148558852,
+          "requested_bytes": 44032
+        },
+        {
+          "bcr": 45088784,
+          "cycles": 7292051035,
+          "fifo_bytes": 44032,
+          "frame": 12920,
+          "madr": 1601564,
+          "pc": 2148558852,
+          "requested_bytes": 44032
+        }
+      ],
+      "readback_preflights": 4,
+      "total_admitted": 46075,
+      "total_register": 54455,
+      "unadmitted_start_count": 0
+    },
+    "historical_attempt": {
+      "classification": "PARENT_REQUESTED_EARLY_HOST_STOP_NOT_GAME_FAILURE",
+      "frame": 3340,
+      "not_merged_with_current_semantics": true,
+      "preserved": true
+    },
+    "input": {
+      "executed_edges": 44,
+      "expected_edges": 224,
+      "full_route_executed": false,
+      "held_at_terminal": [],
+      "prefix_equal": true
+    },
+    "limits": [
+      "DMA groups retain count and first/last register/admission samples. Intermediate admitted transfer ranges and linked-list payload bytes are checked by the frozen observer but are not independently reconstructible from raw events.",
+      "Copy source reads, per-word values, cache synchronization, and clear-store bytes are not logged individually. They are source-checked observer predicates plus exact ordered 208 destination writes, checkpoints, counters, and available terminal byte comparison.",
+      "Two FIFO getter reads and their unchanged PC/cycles/register checks are enforced in frozen owner source. Each event contains the agreed F value, not two separately timestamped getter returns.",
+      "Retired carrier memory is reusable after original_clear_done. Its later contents are not required to remain zero and are not a failure condition.",
+      "No new original-code/TIM analysis, emulator execution, guest mutation, or snapshot reload is performed by this verifier.",
+      "Scope is one finite fixed exchange on the selected emulator/getter build, not all hardware, actors, weapons, encounters, or physical-bus behavior.",
+      "Current OS process/PID is not exposed in this verifier shell. Single launch is established by exclusive launch marker, fixed source single Popen/no-restart path, reset-vector arming, monotonic cycles, and no resume/reset/reload rejection; no independent PID receipt is available in this report."
+    ],
+    "native_and_resource": {
+      "display_points": 0,
+      "guest_results_stored": 0,
+      "live_actual_calls": 0,
+      "map_return": false,
+      "native_commits": 0,
+      "resource_commits": 0,
+      "resource_store_pairs": 0,
+      "sfc_paths": 0
+    },
+    "normal_optimized_reports_byte_identical": true,
+    "outcome": "The known GPU-readback barrier was passed, but the immutable visual route gate stopped before any battle calculation. The live-stat adapter, 325/357 results, resource writers, commit, and final map remain unproven.",
+    "owner": {
+      "checkpoints": [
+        "copy_end",
+        "flush_return",
+        "original_clear_done",
+        "heap_return"
+      ],
+      "clear_stores": 512,
+      "dma_native_callbacks": 0,
+      "first_use": false,
+      "flush_calls": 1,
+      "owner_access_counts": {
+        "Exec": 0,
+        "Read": 0,
+        "Write": 208
+      },
+      "pre_epoch_access_counts": {
+        "Exec": 0,
+        "Read": 0,
+        "Write": 208,
+        "dma_starts": 616
+      },
+      "reads": 208,
+      "stores": 208
+    },
+    "pixel_difference": {
+      "actual_sha256": "2d2030aba264e072925f9fa7b22c7c0fe6a663087ce79d8519d513bd7738184e",
+      "different_bytes": 500,
+      "different_pixel_percent": 0.35560344827586204,
+      "different_pixels": 264,
+      "height": 232,
+      "inclusive_difference_bbox_xyxy": [
+        240,
+        0,
+        273,
+        21
+      ],
+      "inference": "An animation-phase difference is consistent with the localized sprite difference. The reference used a new-process snapshot continuation whereas this replay stayed continuous. Neither observation establishes the cause. No timing tolerance or relaxed gate was introduced.",
+      "outside_bbox_byte_identical": true,
+      "reference_sha256": "d7d8c04ad74c599433463734b6f09c80f5b3400a15bd79a22024c31e984f3381",
+      "selected_state_all_equal": true,
+      "selected_state_total_bytes": 207096,
+      "stop_capture_identical": true,
+      "stored_bytes_per_pixel": 2,
+      "total_pixels": 74240,
+      "visual_observation": "Difference is localized to a ship-like sprite clipped by the upper image edge; all map/dialogue pixels outside the exact difference rectangle match.",
+      "width": 320
+    },
+    "preselected_state_ranges": [
+      {
+        "bytes": 4,
+        "current_sha256": "366211a7b8f2c91f20020a660042a5527fb814216da8a555969dce4571074dbe",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_unit",
+        "reference_sha256": "366211a7b8f2c91f20020a660042a5527fb814216da8a555969dce4571074dbe"
+      },
+      {
+        "bytes": 4,
+        "current_sha256": "b3ed039017f3c68124026795632a11e71049aed1949a14aa1327446eb1b7833b",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_state",
+        "reference_sha256": "b3ed039017f3c68124026795632a11e71049aed1949a14aa1327446eb1b7833b"
+      },
+      {
+        "bytes": 4,
+        "current_sha256": "d07dbcda14021a673afec71c368f7f150e75a945a57d66fa268cc7e91f7a03fe",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "pointer_scenario",
+        "reference_sha256": "d07dbcda14021a673afec71c368f7f150e75a945a57d66fa268cc7e91f7a03fe"
+      },
+      {
+        "bytes": 191460,
+        "current_sha256": "f7cb791498b11b7ea069f5ff023dcc4c5e8cd9b01d16230875629bea34e3342e",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "main_pool",
+        "reference_sha256": "f7cb791498b11b7ea069f5ff023dcc4c5e8cd9b01d16230875629bea34e3342e"
+      },
+      {
+        "bytes": 7808,
+        "current_sha256": "63a0289a4a2f546cf5502d71aa308c695ccb5385d862c1e9a434236ee2ed7372",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "save_input",
+        "reference_sha256": "63a0289a4a2f546cf5502d71aa308c695ccb5385d862c1e9a434236ee2ed7372"
+      },
+      {
+        "bytes": 7808,
+        "current_sha256": "4b53d9d1031c4a2935f864838426cc52a9000c187641d7b3a2a54cad8e32c4b9",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "save_output",
+        "reference_sha256": "4b53d9d1031c4a2935f864838426cc52a9000c187641d7b3a2a54cad8e32c4b9"
+      },
+      {
+        "bytes": 2,
+        "current_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_side0_d4",
+        "reference_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      },
+      {
+        "bytes": 2,
+        "current_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_side1_d4",
+        "reference_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      },
+      {
+        "bytes": 4,
+        "current_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "different_bytes": 0,
+        "equal": true,
+        "name": "result_special",
+        "reference_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+      }
+    ],
+    "schema": "phase78-independent-aggregate-v1",
+    "status": "FAILED_CLOSED_FIXED_EXCHANGE_NOT_COMPLETED",
+    "terminal": {
+      "boundary_label": "05-map-arrival",
+      "captured_ram_bytes": 2097152,
+      "cycles": 7788649496,
+      "first_stop_boundary": 5,
+      "first_stop_frame": 13800,
+      "frames_remaining_unexecuted": 23100,
+      "pc": "0x800FD058",
+      "reason": "route_boundary_pixel_mismatch",
+      "stable_paused_capture": true,
+      "successful_boundaries": 4
+    },
+    "unchanged": {
+      "candidate_media": true,
+      "fixed_input_plan": true,
+      "observer_source": true,
+      "prior_parent_stopped_attempt_preserved": true,
+      "protected_files": 820
+    }
+  },
+  "schema": "phase78-validation-v1"
+}

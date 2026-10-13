@@ -1,0 +1,61 @@
+{
+  "scope": "Saved reference temporal samples only. No emulator execution.",
+  "rows": [
+    {
+      "file": "final.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 500,
+      "outside_region_equal_reference": true
+    },
+    {
+      "file": "frame-0300.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 1494,
+      "outside_region_equal_reference": false
+    },
+    {
+      "file": "frame-0600.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 1338,
+      "outside_region_equal_reference": false
+    },
+    {
+      "file": "frame-0900.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 1050,
+      "outside_region_equal_reference": false
+    },
+    {
+      "file": "frame-1200.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 601,
+      "outside_region_equal_reference": false
+    },
+    {
+      "file": "frame-1500.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 777,
+      "outside_region_equal_reference": true
+    },
+    {
+      "file": "frame-1800.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 500,
+      "outside_region_equal_reference": true
+    },
+    {
+      "file": "initial.pixels",
+      "whole_equal_candidate": false,
+      "region_equal_candidate": false,
+      "region_different_bytes": 1494,
+      "outside_region_equal_reference": false
+    }
+  ]
+}

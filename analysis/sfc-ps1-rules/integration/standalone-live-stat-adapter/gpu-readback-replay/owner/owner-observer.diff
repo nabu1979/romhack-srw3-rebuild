@@ -1,0 +1,45 @@
+--- private/phase76-owner-observer/owner_observer.lua	2026-10-13 23:17:14.394023243 +0900
++++ private/phase78-owner-observer/owner_observer.lua	2026-10-14 01:00:20.414278688 +0900
+@@ -112,7 +112,7 @@
+   local p=M.normalize(a,n);if not overlap(p,n,op,832) then return end
+   need(c=='Lua Breakpoint' or c:match('^DMA channel [0-6] '..string.lower(kind)..'$'),'unknown_owner_access_cause')
+   local raw=a;if c=='DMA channel 6 write' then raw=a-4 end
+-  out('access',{kind=kind,raw_address=raw,normalized_address=p,width=n,cause=c,pc=pc(),otc_corrected=c=='DMA channel 6 write'})
++  out('access',{access_kind=kind,raw_address=raw,normalized_address=p,width=n,cause=c,pc=pc(),otc_corrected=c=='DMA channel 6 write'})
+   if not s.epoch then s.pre_epoch[kind]=s.pre_epoch[kind]+1;return end
+   s.owner[kind]=s.owner[kind]+1
+   if c~='Lua Breakpoint' then s.dma_native_callbacks=s.dma_native_callbacks+1;error('foreign_dma_owner_access:'..c,0) end
+@@ -181,8 +181,31 @@
+    eq(rd(t.address-4,4),t.command,'mdec_source_command');verify_blob(t.address,t.expected,'mdec_constant_table');dma_raw(madr,128,'mdec_constant_table')
+    s.mdec_uploads=s.mdec_uploads+1;s.mdec_total=s.mdec_total+1;bytes=128
+   elseif ch==2 then
+-   need(command~=0x01000200,'unsupported_gpu_to_ram')
+-   if command==0x01000401 then nodes=chain(madr)
++   if command==0x01000200 then
++    -- Two fresh, non-consuming native observations in this starting-SW callback.
++    -- Protect all requested bytes, including the empty-FIFO fill tail.
++    local lo=bcr%65536;local hi=floor(bcr/65536);local words=hi*lo
++    need(lo>0 and hi>0,'gpu_readback_zero_count');need(words<=floor(0x7fffffff/4),'gpu_readback_count_overflow')
++    bytes=4*words;dma_raw(madr,bytes,'gpu_to_ram')
++    local gpu=PCSX.GPU
++    need(type(gpu)=='table' and type(gpu.getReadFifoSize)=='function','unsupported_gpu_to_ram:missing_fifo_getter')
++    local getter=gpu.getReadFifoSize;local raw_pc=pc();local cycle=tonumber(PCSX.getCPUCycles());local start_at,start_word=instruction()
++    eq(start_at,at,'gpu_fifo_stale_instruction')
++    local function current()
++     integrity();need(PCSX.GPU==gpu and gpu.getReadFifoSize==getter,'gpu_fifo_stale_api')
++     eq(pc(),raw_pc,'gpu_fifo_stale_pc');eq(tonumber(PCSX.getCPUCycles()),cycle,'gpu_fifo_stale_cycle')
++     local here,word=instruction();eq(here,start_at,'gpu_fifo_stale_instruction');eq(word,start_word,'gpu_fifo_stale_instruction')
++     local value,site=mmio_store(a,n,c,addr);eq(value,command,'gpu_fifo_stale_command');eq(site,at,'gpu_fifo_stale_sw')
++     eq(rd(addr,4),old,'gpu_fifo_stale_chcr');eq(rd(addr-8,4),madr,'gpu_fifo_stale_madr');eq(rd(addr-4,4),bcr,'gpu_fifo_stale_bcr')
++     eq(rd(0x1f8010f0,4),dpcr,'gpu_fifo_stale_dpcr');need(not s.stopped,'gpu_fifo_stale_stop')
++    end
++    current();local ok,f=pcall(getter);need(ok,'gpu_fifo_getter_error');current()
++    local confirm_ok,confirm=pcall(getter);need(confirm_ok,'gpu_fifo_getter_error');current()
++    local function fifo_integer(v) return type(v)=='number' and v>=0 and v<=0x1fffffffffffff and v==floor(v) end
++    need(fifo_integer(f) and fifo_integer(confirm),'gpu_fifo_invalid');eq(f,confirm,'gpu_fifo_inconsistent')
++    need(f%4==0,'gpu_fifo_unaligned');need(f<=bytes,'gpu_fifo_excess')
++    out('gpu_readback_preflight',{madr=madr,words=words,bytes_upper_bound=bytes,fifo_bytes=f,pre_start=true})
++   elseif command==0x01000401 then nodes=chain(madr)
+    else eq(command,0x01000201,'gpu_mode');local lo=bcr%65536;local hi=floor(bcr/65536);need(lo>0 and hi>0,'gpu_zero_count');bytes=4*lo*hi;dma_raw(madr,bytes,'gpu_ram_to_gpu') end
+   elseif ch==3 then
+    eq(command,0x11000000,'cd_mode');bytes=4*(bcr%65536);need(bytes>0,'cd_zero_count');dma_raw(madr,bytes,'cd_requested_upper_bound')
