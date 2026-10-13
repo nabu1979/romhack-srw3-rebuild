@@ -176,3 +176,6 @@ python integration/ps1-terrain-runtime/run_probe.py --redux-root /path/to/redux/
 
 [42境界の状態比較版](integration/standalone-live-stat-adapter/state-route-replay/README.md)は第4境界frame12,000で停止。画面一致・8範囲一致に対し、広いmain_pool採取範囲だけ60 bytesが異なった。戦闘は未到達。全領域一致を一戦の意味条件と同一視せず、広いpool/save bufferは観測し、既知のactor・能力・資源・制御と厳格な実行点へ検査目的を戻す。60 bytesの用途や全ゲーム安全は未確認のまま保持する。
 
+
+[段階別field比較版](integration/standalone-live-stat-adapter/semantic-route-replay/README.md)は過去の画像・pool停止点を通過し、第13境界まで進んだ。frame20,744で自作owner監視の累積MDEC epoch2回上限により停止、戦闘は未到達。ゲーム不良・所有領域衝突の観測ではない。既知の2定数table/各128B uploadを毎回全条件で検査し、根拠のない累積上限だけを回数記録へ変える次の限定修正を行う。decode・未知転送を許可する変更ではない。
+

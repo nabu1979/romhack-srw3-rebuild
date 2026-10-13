@@ -1,0 +1,92 @@
+{
+  "all_completed_narrow_gates_pass": true,
+  "captured_inventories_identical": true,
+  "checks_passed": 11234,
+  "checks_total": 11234,
+  "completed_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "evidence_limits": [
+    "DMA groups retain count and first/last register/admission samples. Intermediate admitted transfer ranges and linked-list payload bytes are checked by the frozen observer but are not independently reconstructible from raw events.",
+    "Copy source reads, per-word values, cache synchronization, and clear-store bytes are not logged individually. They are source-checked observer predicates plus exact ordered 208 destination writes, checkpoints, counters, and available terminal byte comparison.",
+    "Two FIFO getter reads and their unchanged PC/cycles/register checks are enforced in frozen owner source. Each event contains the agreed F value, not two separately timestamped getter returns.",
+    "Retired carrier memory is reusable after original_clear_done. Its later contents are not required to remain zero and are not a failure condition.",
+    "Image differences are diagnostic observations without visual equivalence or cosmetic-normality claims. Hard route identity covers six narrow ranges totaling20bytes at42boundaries, plus independently reconstructed row41/49 predicates. All49 images and nine ranges are measured. Broad differences are not equivalent-state claims; seven animation boundaries retain unchanged execution-point guards.",
+    "Stage fields within the nine capture ranges are crosschecked directly against captured bytes. Original/current source and descriptor fields outside those ranges retain frozen read-only observer predicates and serialized raw receipts; a boundary-wide full-RAM snapshot is not available there.",
+    "No new original-code/TIM analysis, emulator execution, guest mutation, or snapshot reload is performed by this verifier.",
+    "Scope is one finite fixed exchange on the selected emulator/getter build, not all hardware, actors, weapons, encounters, or physical-bus behavior.",
+    "Current OS process/PID is not exposed in this verifier shell. Single launch is established by exclusive launch marker, fixed source single Popen/no-restart path, reset-vector arming, monotonic cycles, and no resume/reset/reload rejection; no independent PID receipt is available in this report."
+  ],
+  "freeze_sha256": "8c61675ca288588c75c3010a43d78254f1d7078c0b6cbf61c485feaebe041a92",
+  "no_gameplay_success": true,
+  "normal_optimized_identical": true,
+  "normal_report_sha256": "2aa9e2213740041dc94aed8b34e97dd362c696cbad34458ecfa52a5bbc185b23",
+  "old_stop_rows_passed": [
+    4,
+    5,
+    6
+  ],
+  "optimized_report_sha256": "2aa9e2213740041dc94aed8b34e97dd362c696cbad34458ecfa52a5bbc185b23",
+  "owner_stop": {
+    "another_epoch_rejected": true,
+    "guard": "mdec_epoch < 2 before increment",
+    "guard_source": "private/phase78-owner-observer/owner_observer.lua:292",
+    "mdec_completed_epochs": 2,
+    "reason": "too_many_mdec_epochs",
+    "source_unchanged": true,
+    "total_uploads": 4,
+    "uploads_in_current_epoch": 2
+  },
+  "protected_changed": [],
+  "protected_files": 2235,
+  "readiness41_reached": false,
+  "reviewer_launched_or_restarted": false,
+  "schema": "phase81-independent-runtime-aggregate-v1",
+  "semantic_reached": {
+    "display_points": 0,
+    "guest_results_stored": 0,
+    "live_actual_calls": 0,
+    "map_return": false,
+    "native_commits": 0,
+    "resource_commits": 0,
+    "resource_store_pairs": 0,
+    "sfc_paths": 0
+  },
+  "status": "FAILED_CLOSED_FIXED_EXCHANGE_NOT_COMPLETED",
+  "terminal": {
+    "capture": {
+      "ch2": {
+        "bcr": 0,
+        "chcr": 1025,
+        "madr": 16777215
+      },
+      "cycles": 11707848751,
+      "pc": 2148572192,
+      "ram_bytes": 2097152,
+      "ram_sha256": "a3de957133c6df7fbca7372dcc32ffd553852f7837e29f02bec94be15b72bc51",
+      "registers_sha256": "e3a985108e4d5d5480b730141c6055861b2fe78301f00f8e9fdaaa32fd53a12b",
+      "stable_pc_cycles": true
+    },
+    "completed_boundaries": 13,
+    "cycles": 11707848751,
+    "detail": null,
+    "frame": 20744,
+    "last_event_kind": "owner_reject",
+    "pc": 2148572192,
+    "pixel_mismatch": false,
+    "reason": "too_many_mdec_epochs"
+  },
+  "verifier_sha256": "f27ddd09536e5ce75bdcc253d5b5bb13bd0fb79f241f960f3905995c7badafb8"
+}

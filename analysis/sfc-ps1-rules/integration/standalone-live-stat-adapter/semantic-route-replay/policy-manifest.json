@@ -1,0 +1,56 @@
+{
+  "schema": "phase81-policy-publication-summary-v1",
+  "private_policy_sha256": "d5479779d9dcbe3cb1d015fed8ec0a39091225c875743eb8796119ab19502b1c",
+  "private_policy_bytes": 361966,
+  "reference_rows": 49,
+  "derived_ranges": 441,
+  "range_descriptors": [
+    {
+      "address": 2148777256,
+      "bytes": 4,
+      "name": "pointer_unit"
+    },
+    {
+      "address": 2148777276,
+      "bytes": 4,
+      "name": "pointer_state"
+    },
+    {
+      "address": 2148777280,
+      "bytes": 4,
+      "name": "pointer_scenario"
+    },
+    {
+      "address": 2149127196,
+      "bytes": 191460,
+      "name": "main_pool"
+    },
+    {
+      "address": 2149318656,
+      "bytes": 7808,
+      "name": "save_input"
+    },
+    {
+      "address": 2149343232,
+      "bytes": 7808,
+      "name": "save_output"
+    },
+    {
+      "address": 2148778260,
+      "bytes": 2,
+      "name": "result_side0_d4"
+    },
+    {
+      "address": 2148778252,
+      "bytes": 2,
+      "name": "result_side1_d4"
+    },
+    {
+      "address": 2148889640,
+      "bytes": 4,
+      "name": "result_special"
+    }
+  ],
+  "private_original_retained": true,
+  "purpose": "49 images and9 ranges recorded. Six narrow20bytes are hard at42 boundaries; broad3 ranges observed. Stage41/49 source/body fields from current manifest and saved stage evidence."
+}

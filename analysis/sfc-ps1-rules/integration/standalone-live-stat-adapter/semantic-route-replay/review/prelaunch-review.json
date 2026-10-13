@@ -1,0 +1,104 @@
+{
+  "checks_passed": 3770,
+  "checks_total": 3770,
+  "config_sha256": "b65b6a0cf0c7ddf178e45a5c99af5ca4bd11e2cd3c868caafd7bfbcd6c6b4f64",
+  "evidence_sha256": {
+    "gate-host.log": "4dcb1354e5c89a2e6febe77033ef67318056cccaac9ae8847c623958f18cd486",
+    "prelaunch-normal.json": "24c7eed3af5776a153740fc84f1cc0d37277f562337dcab41c8026a2abac4b42",
+    "prelaunch-normal.log": "6ead5b5d861ada8e1178dc9a671749bb08401d34e20034fb0c6822a4a60d4d45",
+    "prelaunch-optimized.json": "24c7eed3af5776a153740fc84f1cc0d37277f562337dcab41c8026a2abac4b42",
+    "prelaunch-optimized.log": "6ead5b5d861ada8e1178dc9a671749bb08401d34e20034fb0c6822a4a60d4d45",
+    "verify_prelaunch.py": "2e00758d0c4849575171cd53f96aec3692818c1d65771de5597c3ed2ea43aeba"
+  },
+  "freeze_sha256": "8c61675ca288588c75c3010a43d78254f1d7078c0b6cbf61c485feaebe041a92",
+  "host_gate_sha256": "c6c2262041a58fe57d5d5cc73ef00af62d79c782ab6c2cb7ec3d9434c37f3590",
+  "host_suite_results": {
+    "combined_install_checks": 18,
+    "glue_cases": 54,
+    "glue_checks": 12810,
+    "native_cases": 48,
+    "native_checks": 4134,
+    "python_normal": 36,
+    "python_optimized": 36,
+    "resource_cases": 5,
+    "resource_checks": 214
+  },
+  "independent_gate_rerun": {
+    "cases": 1193,
+    "checks": 1490,
+    "guest_instructions": 0
+  },
+  "old_capture_checks": [
+    {
+      "case": "phase78-row5",
+      "different_bytes": 500,
+      "different_pixels": 264,
+      "range_differences": {}
+    },
+    {
+      "case": "phase79-row5",
+      "different_bytes": 500,
+      "different_pixels": 264,
+      "range_differences": {}
+    },
+    {
+      "case": "phase79-row6",
+      "different_bytes": 557,
+      "different_pixels": 280,
+      "range_differences": {}
+    },
+    {
+      "case": "phase80-row4",
+      "different_bytes": 0,
+      "different_pixels": 0,
+      "range_differences": {
+        "main_pool": 60
+      }
+    }
+  ],
+  "owner_sha256": "fbf4ec7a99849ca7e17a015b3a25e2eb40731c4c23d2b44a316472899353b926",
+  "protected_count": 2235,
+  "reviewer_guest_writes": false,
+  "reviewer_launched_game": false,
+  "schema": "phase81-independent-prelaunch-v1",
+  "scope": "Exact approved field predicates only; saved old current-source bytes are separately distinguished. Broad differences remain observed and unclassified. No new one-battle success.",
+  "source_sha256": {
+    "private/phase81-semantic-route-gate/continuous_glue.lua": "40744c35807d7b677898aad4815103e4bf40abc60a3b70bf9f83a030e0e37d76",
+    "private/phase81-semantic-route-gate/native_observer.lua": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1",
+    "private/phase81-semantic-route-gate/offline_replay.py": "10c028c6ecdfd0f7da008dd3f68c16cd04453000aba9cadaef4671968415f49f",
+    "private/phase81-semantic-route-gate/resource_observer.lua": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5",
+    "private/phase81-semantic-route-gate/run_continuous.py": "ca0f0d0490c0c63f1c998abaca83aa15a12bde475186e7dc73eef67fcbc4a2cb",
+    "private/phase81-semantic-route-gate/run_lua_tests.py": "4e55cf7f33fa753c18d47e09b20c985c0e0cba2c5ed0768b099de18ed74dc0bd",
+    "private/phase81-semantic-route-gate/stage_evidence.py": "3b90e4bacedd9f7dfae0df8769f9a8efc59f89b664bdb3919958951876d4fbdc",
+    "private/phase81-semantic-route-gate/state_route_gate.lua": "a52d00fec8a60dee24e298a1ea9673ff9a45c8294a6ed56051b2cebfefa0e0c4",
+    "private/phase81-semantic-route-gate/test_combined_install.lua": "120d975c5051eede5c419a316958238b8a5d97cddef9fa03a530562f6f6002be",
+    "private/phase81-semantic-route-gate/test_continuous_glue.lua": "2ad86885a4b9b47c689ef1c71cce2a1c5c27cb615678b06b401c21635378fd5b",
+    "private/phase81-semantic-route-gate/test_native_observer.lua": "e97c0afdda86adf8d983688448c1d38a2bdae28cb459a6b0ea96ccdb20dd578a",
+    "private/phase81-semantic-route-gate/test_resource_gate.lua": "faea4b599a8a89c52066a4dc24e4a4f6da6beb6acb10aa1719af1f223bcdc566",
+    "private/phase81-semantic-route-gate/test_runner.py": "f1cd4de93805a78eed4079dffab9a816e9e685aeea091599d14e93e755c04434",
+    "private/phase81-semantic-route-gate/test_state_route_gate.lua": "c83d98d8d18be8cc334be009f9c442c6b9457d7def7bef054296c988ed7bc142"
+  },
+  "stage_provenance": [
+    {
+      "current_manifest_fields": 40,
+      "field_count": 499,
+      "old_table_mismatches": 30,
+      "row": 41,
+      "saved_established_fields": 459,
+      "source_sha256": "447719e2f81ac7d43497e0f5fdad76a2ccfafe964f5f8e673c5e05479a36a46a"
+    },
+    {
+      "current_manifest_fields": 40,
+      "field_count": 462,
+      "old_table_mismatches": 30,
+      "row": 49,
+      "saved_established_fields": 422,
+      "source_sha256": "679ea8ea936c61ed22d1130bb749b9ae1b49047b82afce3f97700080e6a56394"
+    }
+  ],
+  "status": "READY_FOR_SEPARATE_ROOT_AUTHORIZED_SINGLE_LAUNCH",
+  "unchanged_modules": {
+    "native_observer.lua": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1",
+    "resource_observer.lua": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5"
+  }
+}
