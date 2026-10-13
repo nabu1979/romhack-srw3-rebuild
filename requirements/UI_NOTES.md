@@ -2,6 +2,14 @@
 
 PS1単品版『第3次』とFの比較から、本人が指定した変更を蓄積する。本人の観察、確定した要件、解析・実装の完了は分ける。Fの全UIやゲームルールを一括採用する記録ではない。
 
+## 2026-10-13 現在の追加範囲
+
+本人指定「今実装済みのものに加えて、戦闘関連はスキップのみの変更とする」（message 1791932227.511209）。以下の既得UI成果を保持し、戦闘関連の追加対象はUI-004の演出skipだけとする。SFC能力値・計算式等の移植と未実装の武器改造除外は当面対象外。過去の限定診断結果は履歴として残す。
+
+UI-004は代表反撃1往復の外部スクリプト試作まで成立し、native常設は未完成。本文末尾に記した安全停止は継続し、今回の範囲縮小を停止解除と扱わない。新たなUI項目や戦闘仕様の変更を広げず、各成果の未確認範囲も保持する。
+
+本人の期待は完成保証ではなく、何をどこまでできるかの確認（message 1791932306.656629）。この更新では新実装・ゲーム実行は行っていない。 以下の各段階に残る「次は」「継続」等は記録当時の予定であり、現行scopeや安全停止を上書きしない。
+
 ## 確認物の渡し方
 
 2026-10-12 本人指定。見た目の変更は前後比較画像を数点、動きの確認は必要に応じた短い動画を優先する。ゲームイメージは毎回再包装せず、操作確認や統合の節目に渡す。確認物は既存の非公開Drive成果領域へ保存する。画像による見た目確認と、native起動・状態遷移の動作検証は分ける。
@@ -143,11 +151,11 @@ SFCの「ブリーフィング→暗転→タイトル→回転しながらmap�
 
 producer解析器は顔差の集計のみ、外周良好1枚のみでもpassする弱点があるため、今回の受入は別decoderと全capture強制検査を持つ独立auditを根拠にする。原版Fからの期待値再計算と破壊負対照を含む。
 
-[固定pool再配置](../analysis/ps1-ui/frames/repack-assessment/REPORT_ja.md)は旧record形式を保ち67bytes余る。font90,112bytesとresource1..70はdecoded不変。resource0とbank7のテーマ置換、70table words、font参照のLUI/LW符号carry更新を必要とする。元resource0を別途保持する余裕はなく、RAM試作のtemplate限定dispatchと同一契約ではない。次はこの1案の自然ロード/表示を限定確認する。
+[固定pool再配置](../analysis/ps1-ui/frames/repack-assessment/REPORT_ja.md)は旧record形式を保ち67bytes余る。font90,112bytesとresource1..70はdecoded不変。resource0とbank7のテーマ置換、70table words、font参照のLUI/LW符号carry更新を必要とする。元resource0を別途保持する余裕はなく、RAM試作のtemplate限定dispatchと同一契約ではない。当時はこの1案の自然ロード/表示を次の限定確認とした。後続結果は次節に保存済み。
 
 ### 固定pool案のnative限定確認
 
-[枠native](../analysis/ps1-ui/frames/native-prototype/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/frames/native-review/REPORT_ja.md)で、枠だけを反映した媒体の自然起動1回が成立。RAM/PC/GPR注入・外部EXE・snapshotなし。元font90,112bytesと他70logical UI mapsを保持し、119標本画面はRAM候補と全画素一致、F外周1,070,524画素・顔291,200画素・文字色分類182,005画素に差なし。VSync非同期PCの685差を開示し、住所移動以外の入力frame/VM/BGM/state等は一致した。初回bootからresource0/bank7を置換するので元map fallbackはない。menu3枚は候補側観測だけで、全画面/恒久所有/他native変更との統合はこの単位では未確認。次は既存導入テロップ版との衝突検査と代表1起動の統合確認を行う。
+[枠native](../analysis/ps1-ui/frames/native-prototype/REPORT_ja.md)と[独立監査](../analysis/ps1-ui/frames/native-review/REPORT_ja.md)で、枠だけを反映した媒体の自然起動1回が成立。RAM/PC/GPR注入・外部EXE・snapshotなし。元font90,112bytesと他70logical UI mapsを保持し、119標本画面はRAM候補と全画素一致、F外周1,070,524画素・顔291,200画素・文字色分類182,005画素に差なし。VSync非同期PCの685差を開示し、住所移動以外の入力frame/VM/BGM/state等は一致した。初回bootからresource0/bank7を置換するので元map fallbackはない。menu3枚は候補側観測だけで、全画面/恒久所有/他native変更との統合はこの単位では未確認。当時は既存導入テロップ版との統合確認を次の対象とした。後続結果は次節に保存済み。
 
 ### 導入テロップとの統合確認
 
