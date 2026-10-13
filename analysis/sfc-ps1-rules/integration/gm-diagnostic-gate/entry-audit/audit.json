@@ -1,0 +1,1370 @@
+{
+  "schema_version": 1,
+  "kind": "BOUNDED_READ_ONLY_STATIC_ENCODING_AND_CFG_AUDIT",
+  "source": {
+    "path": "private/inputs/ps1-original.exe",
+    "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "unchanged": true,
+    "bytes": 1230848,
+    "load_address": "80010000",
+    "load_payload_bytes": 1228800,
+    "source_words_decoded_directly": 413,
+    "external_listing_required": false
+  },
+  "boundaries": [
+    {
+      "name": "whole_normal_damage",
+      "start": "8007B598",
+      "end_exclusive": "8007BC0C",
+      "bytes": 1652,
+      "sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c"
+    },
+    {
+      "name": "prologue_saved_arguments",
+      "start": "8007B598",
+      "end_exclusive": "8007B608",
+      "bytes": 112,
+      "sha256": "3dd5ded1af68feaea9a00dce7dfb820a3c7dffa5d68ffb9192ec1c9fe714b1e1"
+    },
+    {
+      "name": "existing_arithmetic",
+      "start": "8007B994",
+      "end_exclusive": "8007BACC",
+      "bytes": 312,
+      "sha256": "70416c640f886f119b795ee8c88b0e7297d4c200eb348929c5808ba05518bb5f"
+    },
+    {
+      "name": "existing_tail_epilogue",
+      "start": "8007BACC",
+      "end_exclusive": "8007BC0C",
+      "bytes": 320,
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98"
+    },
+    {
+      "name": "actual_caller_prefix",
+      "start": "8009510C",
+      "end_exclusive": "80095284",
+      "bytes": 376,
+      "sha256": "8ad925b486a6129d9701731bfaed879ee25f12f772db17a1801fbf2a2ec87c40"
+    }
+  ],
+  "scope": {
+    "semantic_decoding": [
+      "[8007B598,8007BC0C)",
+      "[8009510C,80095284)"
+    ],
+    "whole_exe_operation": "direct-target encoding recognition only",
+    "native_execution_count": 0,
+    "new_native_bytes_emitted": false,
+    "patch_generated": false,
+    "unknown_RAM_search": false,
+    "other_helper_bodies_read": false
+  },
+  "conclusions": {
+    "external_direct_entry_encoding_count": 5,
+    "external_direct_interior_encoding_count": 0,
+    "internal_direct_encoding_count": 33,
+    "indirect_call_count_inside_function": 0,
+    "indirect_return_count_inside_function": 1,
+    "core_live_in_direct_computation": [
+      "s0",
+      "s3",
+      "s7",
+      "sp"
+    ],
+    "core_live_through_to_tail_under_explicit_call_ABI": [
+      "fp",
+      "s0",
+      "s3",
+      "s4",
+      "s5",
+      "s7",
+      "sp"
+    ],
+    "tail_live_in_under_explicit_call_ABI": [
+      "fp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "sp"
+    ],
+    "proposed_guard_scratch_dead_at_core_entry": [
+      "a0",
+      "t0",
+      "t1",
+      "v0",
+      "v1"
+    ],
+    "function_reconstruction_safe": null,
+    "native_fallback_equivalence_proven": false
+  },
+  "direct_encoding_scan": {
+    "total_file_aligned_words": 307712,
+    "mapped_payload_words": 307200,
+    "nonloaded_header_words": 512,
+    "trailing_bytes": 0,
+    "all_match_count": 38,
+    "references": [
+      {
+        "file_offset": "0x6BDDC",
+        "source": "8007B5DC",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B600",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BDF8",
+        "source": "8007B5F8",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B608",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BEDC",
+        "source": "8007B6DC",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007B6F8",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BEF0",
+        "source": "8007B6F0",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B708",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BF6C",
+        "source": "8007B76C",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B790",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BF88",
+        "source": "8007B788",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B794",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BFB4",
+        "source": "8007B7B4",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B7CC",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BFBC",
+        "source": "8007B7BC",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B82C",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6BFC4",
+        "source": "8007B7C4",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B8F0",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C000",
+        "source": "8007B800",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007B868",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C024",
+        "source": "8007B824",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B8EC",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C060",
+        "source": "8007B860",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B884",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C07C",
+        "source": "8007B87C",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B8EC",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C0A4",
+        "source": "8007B8A4",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B8D0",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C0C8",
+        "source": "8007B8C8",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B8EC",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C0F4",
+        "source": "8007B8F4",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B928",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C0FC",
+        "source": "8007B8FC",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B914",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C104",
+        "source": "8007B904",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007B930",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C10C",
+        "source": "8007B90C",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B938",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C118",
+        "source": "8007B918",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007B934",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C120",
+        "source": "8007B920",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B934",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C128",
+        "source": "8007B928",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007B934",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C2C0",
+        "source": "8007BAC0",
+        "mapped": true,
+        "kind": "bgez",
+        "target": "8007BACC",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C2D4",
+        "source": "8007BAD4",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BAE0",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C300",
+        "source": "8007BB00",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BB2C",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C33C",
+        "source": "8007BB3C",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BB78",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C350",
+        "source": "8007BB50",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BB7C",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C368",
+        "source": "8007BB68",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BB74",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C394",
+        "source": "8007BB94",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007BBB8",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C3A8",
+        "source": "8007BBA8",
+        "mapped": true,
+        "kind": "beq",
+        "target": "8007BBB8",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C3B0",
+        "source": "8007BBB0",
+        "mapped": true,
+        "kind": "j",
+        "target": "8007BBD4",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C3B8",
+        "source": "8007BBB8",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007BBD8",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6C3CC",
+        "source": "8007BBCC",
+        "mapped": true,
+        "kind": "bne",
+        "target": "8007BBD8",
+        "target_class": "interior",
+        "source_class": "inside_function"
+      },
+      {
+        "file_offset": "0x6CE94",
+        "source": "8007C694",
+        "mapped": true,
+        "kind": "jal",
+        "target": "8007B598",
+        "target_class": "entry",
+        "source_class": "outside_function"
+      },
+      {
+        "file_offset": "0x7DDA0",
+        "source": "8008D5A0",
+        "mapped": true,
+        "kind": "jal",
+        "target": "8007B598",
+        "target_class": "entry",
+        "source_class": "outside_function"
+      },
+      {
+        "file_offset": "0x84704",
+        "source": "80093F04",
+        "mapped": true,
+        "kind": "jal",
+        "target": "8007B598",
+        "target_class": "entry",
+        "source_class": "outside_function"
+      },
+      {
+        "file_offset": "0x8482C",
+        "source": "8009402C",
+        "mapped": true,
+        "kind": "jal",
+        "target": "8007B598",
+        "target_class": "entry",
+        "source_class": "outside_function"
+      },
+      {
+        "file_offset": "0x85A7C",
+        "source": "8009527C",
+        "mapped": true,
+        "kind": "jal",
+        "target": "8007B598",
+        "target_class": "entry",
+        "source_class": "outside_function"
+      }
+    ],
+    "method": "Canonical MIPS-I J/JAL, BEQ/BNE, BLEZ/BGTZ, BLTZ/BGEZ/BLTZAL/BGEZAL and BC0..3F/T. Each mapped aligned word is treated as a candidate regardless of code/data. File header words are screened with the load-address affine projection but have no runtime address; none match.",
+    "limitations": [
+      "Not a reachability proof or exhaustive caller proof. Data may encode apparent transfers.",
+      "Computed targets, function pointers, dynamically generated/loaded code, other files and indirect-entry aliases are not excluded.",
+      "Unmapped header branch projections have no execution meaning."
+    ]
+  },
+  "cfg": {
+    "model": "MIPS-I delayed transfers; two successors for conditional branches; opaque calls assumed to return at pc+8; JR ra exits",
+    "instruction_count": 413,
+    "reachable_instruction_count": 413,
+    "delay_context_node_count": 43,
+    "conditional_branch_count": 22,
+    "direct_jump_count": 11,
+    "direct_external_call_count": 9,
+    "indirect_transfers": [
+      {
+        "pc": "8007BC04",
+        "kind": "jr",
+        "delay_slot": "8007BC08",
+        "target_registers": [
+          "ra"
+        ]
+      }
+    ],
+    "transfers": [
+      {
+        "pc": "8007B5DC",
+        "kind": "beq",
+        "delay_slot": "8007B5E0",
+        "target": "8007B600",
+        "target_inside_function": true,
+        "continuation": "8007B5E4"
+      },
+      {
+        "pc": "8007B5F8",
+        "kind": "j",
+        "delay_slot": "8007B5FC",
+        "target": "8007B608",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B61C",
+        "kind": "jal",
+        "delay_slot": "8007B620",
+        "target": "800B627C",
+        "target_inside_function": false,
+        "continuation": "8007B624"
+      },
+      {
+        "pc": "8007B63C",
+        "kind": "jal",
+        "delay_slot": "8007B640",
+        "target": "800B627C",
+        "target_inside_function": false,
+        "continuation": "8007B644"
+      },
+      {
+        "pc": "8007B678",
+        "kind": "jal",
+        "delay_slot": "8007B67C",
+        "target": "800B3E90",
+        "target_inside_function": false,
+        "continuation": "8007B680"
+      },
+      {
+        "pc": "8007B6B4",
+        "kind": "jal",
+        "delay_slot": "8007B6B8",
+        "target": "800B3E90",
+        "target_inside_function": false,
+        "continuation": "8007B6BC"
+      },
+      {
+        "pc": "8007B6DC",
+        "kind": "bne",
+        "delay_slot": "8007B6E0",
+        "target": "8007B6F8",
+        "target_inside_function": true,
+        "continuation": "8007B6E4"
+      },
+      {
+        "pc": "8007B6F0",
+        "kind": "j",
+        "delay_slot": "8007B6F4",
+        "target": "8007B708",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B76C",
+        "kind": "beq",
+        "delay_slot": "8007B770",
+        "target": "8007B790",
+        "target_inside_function": true,
+        "continuation": "8007B774"
+      },
+      {
+        "pc": "8007B788",
+        "kind": "j",
+        "delay_slot": "8007B78C",
+        "target": "8007B794",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B7B4",
+        "kind": "beq",
+        "delay_slot": "8007B7B8",
+        "target": "8007B7CC",
+        "target_inside_function": true,
+        "continuation": "8007B7BC"
+      },
+      {
+        "pc": "8007B7BC",
+        "kind": "beq",
+        "delay_slot": "8007B7C0",
+        "target": "8007B82C",
+        "target_inside_function": true,
+        "continuation": "8007B7C4"
+      },
+      {
+        "pc": "8007B7C4",
+        "kind": "j",
+        "delay_slot": "8007B7C8",
+        "target": "8007B8F0",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B800",
+        "kind": "bne",
+        "delay_slot": "8007B804",
+        "target": "8007B868",
+        "target_inside_function": true,
+        "continuation": "8007B808"
+      },
+      {
+        "pc": "8007B824",
+        "kind": "j",
+        "delay_slot": "8007B828",
+        "target": "8007B8EC",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B860",
+        "kind": "beq",
+        "delay_slot": "8007B864",
+        "target": "8007B884",
+        "target_inside_function": true,
+        "continuation": "8007B868"
+      },
+      {
+        "pc": "8007B87C",
+        "kind": "j",
+        "delay_slot": "8007B880",
+        "target": "8007B8EC",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B88C",
+        "kind": "jal",
+        "delay_slot": "8007B890",
+        "target": "800697BC",
+        "target_inside_function": false,
+        "continuation": "8007B894"
+      },
+      {
+        "pc": "8007B8A4",
+        "kind": "beq",
+        "delay_slot": "8007B8A8",
+        "target": "8007B8D0",
+        "target_inside_function": true,
+        "continuation": "8007B8AC"
+      },
+      {
+        "pc": "8007B8C8",
+        "kind": "j",
+        "delay_slot": "8007B8CC",
+        "target": "8007B8EC",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B8F4",
+        "kind": "beq",
+        "delay_slot": "8007B8F8",
+        "target": "8007B928",
+        "target_inside_function": true,
+        "continuation": "8007B8FC"
+      },
+      {
+        "pc": "8007B8FC",
+        "kind": "beq",
+        "delay_slot": "8007B900",
+        "target": "8007B914",
+        "target_inside_function": true,
+        "continuation": "8007B904"
+      },
+      {
+        "pc": "8007B904",
+        "kind": "beq",
+        "delay_slot": "8007B908",
+        "target": "8007B930",
+        "target_inside_function": true,
+        "continuation": "8007B90C"
+      },
+      {
+        "pc": "8007B90C",
+        "kind": "j",
+        "delay_slot": "8007B910",
+        "target": "8007B938",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B918",
+        "kind": "bne",
+        "delay_slot": "8007B91C",
+        "target": "8007B934",
+        "target_inside_function": true,
+        "continuation": "8007B920"
+      },
+      {
+        "pc": "8007B920",
+        "kind": "j",
+        "delay_slot": "8007B924",
+        "target": "8007B934",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B928",
+        "kind": "j",
+        "delay_slot": "8007B92C",
+        "target": "8007B934",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007B940",
+        "kind": "jal",
+        "delay_slot": "8007B944",
+        "target": "8007BC0C",
+        "target_inside_function": false,
+        "continuation": "8007B948"
+      },
+      {
+        "pc": "8007B970",
+        "kind": "jal",
+        "delay_slot": "8007B974",
+        "target": "8007BC0C",
+        "target_inside_function": false,
+        "continuation": "8007B978"
+      },
+      {
+        "pc": "8007BAC0",
+        "kind": "bgez",
+        "delay_slot": "8007BAC4",
+        "target": "8007BACC",
+        "target_inside_function": true,
+        "continuation": "8007BAC8"
+      },
+      {
+        "pc": "8007BAD4",
+        "kind": "beq",
+        "delay_slot": "8007BAD8",
+        "target": "8007BAE0",
+        "target_inside_function": true,
+        "continuation": "8007BADC"
+      },
+      {
+        "pc": "8007BAE0",
+        "kind": "jal",
+        "delay_slot": "8007BAE4",
+        "target": "800B3E88",
+        "target_inside_function": false,
+        "continuation": "8007BAE8"
+      },
+      {
+        "pc": "8007BAEC",
+        "kind": "jal",
+        "delay_slot": "8007BAF0",
+        "target": "800B3E88",
+        "target_inside_function": false,
+        "continuation": "8007BAF4"
+      },
+      {
+        "pc": "8007BB00",
+        "kind": "beq",
+        "delay_slot": "8007BB04",
+        "target": "8007BB2C",
+        "target_inside_function": true,
+        "continuation": "8007BB08"
+      },
+      {
+        "pc": "8007BB3C",
+        "kind": "beq",
+        "delay_slot": "8007BB40",
+        "target": "8007BB78",
+        "target_inside_function": true,
+        "continuation": "8007BB44"
+      },
+      {
+        "pc": "8007BB50",
+        "kind": "beq",
+        "delay_slot": "8007BB54",
+        "target": "8007BB7C",
+        "target_inside_function": true,
+        "continuation": "8007BB58"
+      },
+      {
+        "pc": "8007BB68",
+        "kind": "beq",
+        "delay_slot": "8007BB6C",
+        "target": "8007BB74",
+        "target_inside_function": true,
+        "continuation": "8007BB70"
+      },
+      {
+        "pc": "8007BB94",
+        "kind": "bne",
+        "delay_slot": "8007BB98",
+        "target": "8007BBB8",
+        "target_inside_function": true,
+        "continuation": "8007BB9C"
+      },
+      {
+        "pc": "8007BBA8",
+        "kind": "beq",
+        "delay_slot": "8007BBAC",
+        "target": "8007BBB8",
+        "target_inside_function": true,
+        "continuation": "8007BBB0"
+      },
+      {
+        "pc": "8007BBB0",
+        "kind": "j",
+        "delay_slot": "8007BBB4",
+        "target": "8007BBD4",
+        "target_inside_function": true
+      },
+      {
+        "pc": "8007BBB8",
+        "kind": "bne",
+        "delay_slot": "8007BBBC",
+        "target": "8007BBD8",
+        "target_inside_function": true,
+        "continuation": "8007BBC0"
+      },
+      {
+        "pc": "8007BBCC",
+        "kind": "bne",
+        "delay_slot": "8007BBD0",
+        "target": "8007BBD8",
+        "target_inside_function": true,
+        "continuation": "8007BBD4"
+      },
+      {
+        "pc": "8007BC04",
+        "kind": "jr",
+        "delay_slot": "8007BC08",
+        "target_registers": [
+          "ra"
+        ]
+      }
+    ],
+    "direct_target_to_delay_slot_count": 0,
+    "immediate_load_consumers": [],
+    "loop_free_under_this_model": true,
+    "structural_paths_not_runtime_reachability": true
+  },
+  "helpers": {
+    "bodies_not_inspected": true,
+    "path_variants": [
+      {
+        "calls": [
+          {
+            "pc": "8007B61C",
+            "target": "800B627C"
+          },
+          {
+            "pc": "8007B63C",
+            "target": "800B627C"
+          },
+          {
+            "pc": "8007B678",
+            "target": "800B3E90"
+          },
+          {
+            "pc": "8007B6B4",
+            "target": "800B3E90"
+          },
+          {
+            "pc": "8007B88C",
+            "target": "800697BC"
+          },
+          {
+            "pc": "8007B940",
+            "target": "8007BC0C"
+          },
+          {
+            "pc": "8007B970",
+            "target": "8007BC0C"
+          },
+          {
+            "pc": "8007BAE0",
+            "target": "800B3E88"
+          },
+          {
+            "pc": "8007BAEC",
+            "target": "800B3E88"
+          }
+        ]
+      },
+      {
+        "calls": [
+          {
+            "pc": "8007B61C",
+            "target": "800B627C"
+          },
+          {
+            "pc": "8007B63C",
+            "target": "800B627C"
+          },
+          {
+            "pc": "8007B678",
+            "target": "800B3E90"
+          },
+          {
+            "pc": "8007B6B4",
+            "target": "800B3E90"
+          },
+          {
+            "pc": "8007B940",
+            "target": "8007BC0C"
+          },
+          {
+            "pc": "8007B970",
+            "target": "8007BC0C"
+          },
+          {
+            "pc": "8007BAE0",
+            "target": "800B3E88"
+          },
+          {
+            "pc": "8007BAEC",
+            "target": "800B3E88"
+          }
+        ]
+      }
+    ],
+    "order": "800B627C twice, 800B3E90 twice, optionally 800697BC, 8007BC0C twice, then 800B3E88 twice. Preserve call count/order and supplied arguments, including both delay-slot arguments and possible global effects.",
+    "ABI_assumption": "Opaque calls preserve s0..s7, fp, sp, gp per existing call contract, and may clobber standard caller-saved registers and HI/LO. Argument-use sets are declared call-site contracts; helper bodies and their memory effects were not independently audited.",
+    "declared_argument_use": {
+      "8007B61C": [
+        "a0",
+        "a1",
+        "a2"
+      ],
+      "8007B63C": [
+        "a0",
+        "a1",
+        "a2"
+      ],
+      "8007B678": [
+        "a0",
+        "a1"
+      ],
+      "8007B6B4": [
+        "a0",
+        "a1"
+      ],
+      "8007B88C": [
+        "a0",
+        "a1"
+      ],
+      "8007B940": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "8007B970": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "8007BAE0": [
+        "a0"
+      ],
+      "8007BAEC": [
+        "a0"
+      ]
+    }
+  },
+  "liveness": {
+    "method": "Fixed-point may-read-before-write register dataflow on delay-context CFG, with explicit opaque-call ABI. Immediate load consumers checked absent before applying ordinary def/use.",
+    "core_entry": "8007B994",
+    "core_exit": "8007BACC",
+    "old_core_reads_before_write": [
+      "s0",
+      "s3",
+      "s7",
+      "sp"
+    ],
+    "core_entry_plus_downstream_tail": [
+      "fp",
+      "s0",
+      "s3",
+      "s4",
+      "s5",
+      "s7",
+      "sp"
+    ],
+    "old_core_clobbers": [
+      "HI",
+      "LO",
+      "a0",
+      "a1",
+      "s1",
+      "s2",
+      "t1",
+      "v0",
+      "v1"
+    ],
+    "old_core_memory_reads": [
+      {
+        "pc": "8007B994",
+        "kind": "read",
+        "width": 2,
+        "base": "s3",
+        "offset": 48,
+        "register": "s1"
+      },
+      {
+        "pc": "8007B9B0",
+        "kind": "read",
+        "width": 2,
+        "base": "s3",
+        "offset": 50,
+        "register": "v1"
+      },
+      {
+        "pc": "8007B9CC",
+        "kind": "read",
+        "width": 1,
+        "base": "v0",
+        "offset": 0,
+        "register": "v1"
+      },
+      {
+        "pc": "8007B9E8",
+        "kind": "read",
+        "width": 1,
+        "base": "sp",
+        "offset": 889,
+        "register": "a0"
+      },
+      {
+        "pc": "8007BA00",
+        "kind": "read",
+        "width": 2,
+        "base": "sp",
+        "offset": 478,
+        "register": "a0"
+      },
+      {
+        "pc": "8007BA08",
+        "kind": "read",
+        "width": 1,
+        "base": "sp",
+        "offset": 937,
+        "register": "v0"
+      },
+      {
+        "pc": "8007BA34",
+        "kind": "read",
+        "width": 1,
+        "base": "sp",
+        "offset": 976,
+        "register": "a0"
+      },
+      {
+        "pc": "8007BA50",
+        "kind": "read",
+        "width": 1,
+        "base": "sp",
+        "offset": 977,
+        "register": "a0"
+      }
+    ],
+    "old_core_memory_writes": 0,
+    "tail_entry_reads_before_write": [
+      "fp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "sp"
+    ],
+    "tail_entry_required_outputs": {
+      "s1": "selected nonnegative core damage",
+      "s2": "0x51EB851F"
+    },
+    "tail_memory_reads_before_epilogue": [
+      {
+        "pc": "8007BACC",
+        "kind": "read",
+        "width": 1,
+        "base": "sp",
+        "offset": 984,
+        "register": "t0"
+      },
+      {
+        "pc": "8007BB2C",
+        "kind": "read",
+        "width": 2,
+        "base": "s3",
+        "offset": 50,
+        "register": "v0"
+      },
+      {
+        "pc": "8007BB44",
+        "kind": "read",
+        "width": 4,
+        "base": "sp",
+        "offset": 868,
+        "register": "v0"
+      },
+      {
+        "pc": "8007BB58",
+        "kind": "read",
+        "width": 2,
+        "base": "sp",
+        "offset": 470,
+        "register": "a0"
+      },
+      {
+        "pc": "8007BB5C",
+        "kind": "read",
+        "width": 2,
+        "base": "sp",
+        "offset": 474,
+        "register": "v1"
+      },
+      {
+        "pc": "8007BB88",
+        "kind": "read",
+        "width": 1,
+        "base": "v0",
+        "offset": 78,
+        "register": "v0"
+      },
+      {
+        "pc": "8007BB9C",
+        "kind": "read",
+        "width": 4,
+        "base": "sp",
+        "offset": 868,
+        "register": "v0"
+      }
+    ],
+    "preserve_contract": "Until final SFC selection, preserve the original PS1 fallback inputs, prepared memory and conservative s0/s1/s2/s3..s7/fp/sp/gp contract. SFC core must establish s1 and s2, preserve all tail inputs and saved slots, and retain ordinary restore/return.",
+    "preserved_registers_not_directly_read": [
+      "gp",
+      "s6"
+    ],
+    "candidate_guard_not_audited": true,
+    "complete_candidate_liveness_verified": false,
+    "limitations": [
+      "This verifies the original boundary contract, not a candidate guard or reconstructed implementation.",
+      "No helper memory-alias proof. Original saved slots are written once directly, but opaque helpers must retain their existing ABI and memory contract.",
+      "Signed multiply/HI/LO, load delay, branch delay, division rounding, exception behavior and helper timing must be separately preserved by a candidate."
+    ]
+  },
+  "frame": {
+    "bytes": 1032,
+    "allocation_pc": "8007B598",
+    "deallocation_pc": "8007BC00",
+    "saved_register_slots": [
+      {
+        "register": "s0",
+        "offset": "0x3E0",
+        "store": "8007B5D8",
+        "restore": "8007BBFC"
+      },
+      {
+        "register": "s1",
+        "offset": "0x3E4",
+        "store": "8007B5D4",
+        "restore": "8007BBF8"
+      },
+      {
+        "register": "s2",
+        "offset": "0x3E8",
+        "store": "8007B5B4",
+        "restore": "8007BBF4"
+      },
+      {
+        "register": "s3",
+        "offset": "0x3EC",
+        "store": "8007B5D0",
+        "restore": "8007BBF0"
+      },
+      {
+        "register": "s4",
+        "offset": "0x3F0",
+        "store": "8007B5A8",
+        "restore": "8007BBEC"
+      },
+      {
+        "register": "s5",
+        "offset": "0x3F4",
+        "store": "8007B5CC",
+        "restore": "8007BBE8"
+      },
+      {
+        "register": "s6",
+        "offset": "0x3F8",
+        "store": "8007B5C8",
+        "restore": "8007BBE4"
+      },
+      {
+        "register": "s7",
+        "offset": "0x3FC",
+        "store": "8007B5C4",
+        "restore": "8007BBE0"
+      },
+      {
+        "register": "fp",
+        "offset": "0x400",
+        "store": "8007B5A0",
+        "restore": "8007BBDC"
+      },
+      {
+        "register": "ra",
+        "offset": "0x404",
+        "store": "8007B5C0",
+        "restore": "8007BBD8"
+      }
+    ],
+    "direct_memory_writes": [
+      {
+        "pc": "8007B5A0",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1024,
+        "register": "fp"
+      },
+      {
+        "pc": "8007B5A8",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1008,
+        "register": "s4"
+      },
+      {
+        "pc": "8007B5B4",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1000,
+        "register": "s2"
+      },
+      {
+        "pc": "8007B5C0",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1028,
+        "register": "ra"
+      },
+      {
+        "pc": "8007B5C4",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1020,
+        "register": "s7"
+      },
+      {
+        "pc": "8007B5C8",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1016,
+        "register": "s6"
+      },
+      {
+        "pc": "8007B5CC",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1012,
+        "register": "s5"
+      },
+      {
+        "pc": "8007B5D0",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 1004,
+        "register": "s3"
+      },
+      {
+        "pc": "8007B5D4",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 996,
+        "register": "s1"
+      },
+      {
+        "pc": "8007B5D8",
+        "kind": "write",
+        "width": 4,
+        "base": "sp",
+        "offset": 992,
+        "register": "s0"
+      },
+      {
+        "pc": "8007B5E0",
+        "kind": "write",
+        "width": 1,
+        "base": "sp",
+        "offset": 984,
+        "register": "t0"
+      },
+      {
+        "pc": "8007B958",
+        "kind": "write",
+        "width": 1,
+        "base": "sp",
+        "offset": 976,
+        "register": "v0"
+      },
+      {
+        "pc": "8007B97C",
+        "kind": "write",
+        "width": 1,
+        "base": "sp",
+        "offset": 977,
+        "register": "v0"
+      }
+    ],
+    "half_flag": {
+      "store": "8007B5E0",
+      "offset": "0x3D8",
+      "source": "original a0 & 0x80",
+      "tail_read": "8007BACC"
+    },
+    "builder_results": {
+      "attacker": "sp+0x10",
+      "defender": "sp+0x1C0",
+      "attacker_pilot": "sp+0x370",
+      "defender_pilot": "sp+0x3A0",
+      "attack_factor_byte": "sp+0x3D0",
+      "defense_factor_byte": "sp+0x3D1"
+    },
+    "saved_ra": {
+      "offset": "0x404",
+      "store": "8007B5C0",
+      "restore": "8007BBD8",
+      "actual_value": "80095284",
+      "current_ra_not_caller_identity": true
+    },
+    "saved_original_s3": {
+      "offset": "0x3EC",
+      "store": "8007B5D0",
+      "restore": "8007BBF0",
+      "current_s3_at_core": "sp+0x10+20*(s4&0xFF); selected weapon-relative pointer"
+    }
+  },
+  "caller_provenance": {
+    "prefix_only": true,
+    "frame_bytes": 504,
+    "result_pointer": {
+      "source": "caller incoming a0",
+      "assignment": "80095114: s3 = a0",
+      "s3_assignment_count_in_prefix": 1,
+      "hit_store": "80095218: u16(s3+0) |= 0x02",
+      "critical_call": "80095224",
+      "critical_store": "80095244: bit0x04 replaced from critical result before damage call",
+      "callee_saved_location": "sp+0x3EC",
+      "helper_preservation_is_ABI_assumption": true
+    },
+    "linked": {
+      "incoming_read": "80095150: u8(caller_sp+0x218), equivalent to pre-prologue sp+0x20",
+      "local_store": "80095174: u8(caller_sp+0x1C8)",
+      "local_read": "8009524C",
+      "comparison": "80095254 compares linked byte with 0xFF",
+      "linked_branch_delay": "80095260 sets a1|0x80 only on the non-FF path",
+      "unlinked": "80095264 masks a1 to 0xFF",
+      "callee_relative_offset": "0x5D0",
+      "offset_equation": "0x408 + 0x1C8 = 0x5D0"
+    },
+    "call": {
+      "pc": "8009527C",
+      "target": "8007B598",
+      "delay": "80095280",
+      "return_address": "80095284"
+    },
+    "safe_dereference_preconditions": [
+      "Read callee saved ra at sp+0x404 first; require 80095284.",
+      "Require supported pair/slot/profile and exact expected saved s3 result pointer before result dereference.",
+      "Only this authenticated actual-caller path may read caller-local sp+0x5D0.",
+      "Then require half=0, linked=0xFF and resolved result flags 2 or 3; do not infer future special-helper neutrality."
+    ],
+    "fixed_result_addresses": "8013C110 for 62->7/slot1 and 8013C108 for 7->62/slot2 are imported design/live evidence, not independently established by this bounded prefix.",
+    "scope_limit": "Prefix contains an out-of-range branch to another caller path, left opaque. Caller suffix, helper internals and actual runtime path are outside this audit."
+  },
+  "verification": {
+    "pinned_source_and_spans": true,
+    "listing_match": true,
+    "register_sets_checked": true,
+    "direct_counts_checked": true,
+    "source_hash_after_audit": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "python_optimized_compatible": true
+  }
+}

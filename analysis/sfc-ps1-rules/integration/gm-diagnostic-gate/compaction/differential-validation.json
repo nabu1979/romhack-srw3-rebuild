@@ -1,0 +1,87 @@
+{
+  "host_interpreter_only": true,
+  "native_game_cpu_execution": false,
+  "synthetic_memory_only": true,
+  "opaque_helpers_may_clobber_all_gprs_except_zero_sp_ra": true,
+  "equal_registers_except_relocated_ra_and_explicit_dead_v0": true,
+  "read_write_trace_width_address_order_and_value_equal": true,
+  "hilo_equal": true,
+  "cases": 36864,
+  "blocks": [
+    {
+      "name": "linked_selection",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 26624,
+      "replacement_host_steps": 26624,
+      "equal": true
+    },
+    {
+      "name": "attacker_pilot_load_schedule",
+      "cases": 4096,
+      "opaque_helper_calls": 4096,
+      "original_host_steps": 61440,
+      "replacement_host_steps": 53248,
+      "equal": true
+    },
+    {
+      "name": "defender_pilot_load_schedule",
+      "cases": 4096,
+      "opaque_helper_calls": 4096,
+      "original_host_steps": 61440,
+      "replacement_host_steps": 53248,
+      "equal": true
+    },
+    {
+      "name": "unit_selection_join",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 33771,
+      "replacement_host_steps": 35861,
+      "equal": true
+    },
+    {
+      "name": "tile_default_first",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 28672,
+      "replacement_host_steps": 26624,
+      "equal": true
+    },
+    {
+      "name": "terrain_adaptation_shared",
+      "cases": 4096,
+      "opaque_helper_calls": 826,
+      "original_host_steps": 120881,
+      "replacement_host_steps": 102159,
+      "equal": true
+    },
+    {
+      "name": "tail_flag_bit_test",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 24576,
+      "replacement_host_steps": 20480,
+      "equal": true
+    },
+    {
+      "name": "tail_clamp_copy",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 12288,
+      "replacement_host_steps": 8192,
+      "equal": true
+    },
+    {
+      "name": "epilogue_return_delay",
+      "cases": 4096,
+      "opaque_helper_calls": 0,
+      "original_host_steps": 12288,
+      "replacement_host_steps": 8192,
+      "equal": true
+    }
+  ],
+  "not_a_global_cfg_or_native_equivalence_proof": true,
+  "normal_and_optimized_python_passed": true,
+  "missing_input_behavior_checked": true
+}

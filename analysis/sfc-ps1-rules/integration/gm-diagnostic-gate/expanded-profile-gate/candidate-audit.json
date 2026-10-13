@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "function_capacity": 1652,
+  "complete_candidate_bytes": 2092,
+  "excess_bytes": 440,
+  "guard_bytes": 604,
+  "sfc_core_bytes": 80,
+  "compaction_saving_bytes": 244,
+  "compacted_builder_bytes": 788,
+  "original_fallback_bytes": 312,
+  "compacted_tail_bytes": 308,
+  "original_instruction_bytes_retained": 952,
+  "self_compaction_blocks": [
+    {
+      "name": "linked_selection",
+      "start": "0x8007b5dc",
+      "bytes": 36,
+      "sha256": "7db06bd0d6254cdca077a8670e3940b20bf2853d64b0793ec5ddbaaf67721017",
+      "original_start": "0x8007b5dc",
+      "original_end": "0x8007b608"
+    },
+    {
+      "name": "attacker_pilot_load_schedule",
+      "start": "0x8007b63c",
+      "bytes": 52,
+      "sha256": "b09ce26575e252410f6c28ef4af217c5da2c482aa4cf3c98e69e934e1a9922e3",
+      "original_start": "0x8007b644",
+      "original_end": "0x8007b680"
+    },
+    {
+      "name": "defender_pilot_load_schedule",
+      "start": "0x8007b670",
+      "bytes": 52,
+      "sha256": "ffcf0368a0048d8a0fee6ec80820ea719e2ea3f8d5e796ad4fdcf8c86f8c4962",
+      "original_start": "0x8007b680",
+      "original_end": "0x8007b6bc"
+    },
+    {
+      "name": "unit_selection_join",
+      "start": "0x8007b6bc",
+      "bytes": 36,
+      "sha256": "091d9fa6cdcae0edbb8a79b8beaff9568a71ba4192b60ab8589101b7a2ba8053",
+      "original_start": "0x8007b6d4",
+      "original_end": "0x8007b708"
+    },
+    {
+      "name": "tile_default_first",
+      "start": "0x8007b744",
+      "bytes": 32,
+      "sha256": "a7249cd1932dd6eddebe1304191e824fbfa3d572cc9632f86a0fe3e6d1db235a",
+      "original_start": "0x8007b76c",
+      "original_end": "0x8007b794"
+    },
+    {
+      "name": "terrain_adaptation_shared",
+      "start": "0x8007b77c",
+      "bytes": 212,
+      "sha256": "9162e0eab408201f098136bf1fd0b560ff9b0e9d35327c883564bd5afcbbb47a",
+      "original_start": "0x8007b7ac",
+      "original_end": "0x8007b938"
+    },
+    {
+      "name": "tail_flag_bit_test",
+      "start": "0x8007bcf0",
+      "bytes": 20,
+      "sha256": "9f91bd0352a6b05aa8d9b7d6c4f417fcffeb7df03d2ba56b202dc83763717541",
+      "original_start": "0x8007bb2c",
+      "original_end": "0x8007bb44"
+    },
+    {
+      "name": "tail_clamp_copy",
+      "start": "0x8007bd80",
+      "bytes": 8,
+      "sha256": "92aba4b3703071f6e26da7124e5a6f7f683263164bd966a5a4c53109b254f458",
+      "original_start": "0x8007bbc0",
+      "original_end": "0x8007bbcc"
+    },
+    {
+      "name": "epilogue_return_delay",
+      "start": "0x8007bdbc",
+      "bytes": 8,
+      "sha256": "c8388bead16ca63365059e2f34fd25f34d9cf544fab41431beca2e03fe63f078",
+      "original_start": "0x8007bc00",
+      "original_end": "0x8007bc0c"
+    }
+  ],
+  "full_candidate_sha256": "3a5ae4bf91695399a3ff0a85ffc2b746079e216dde703a7165ed52c835e887cd",
+  "self_added_sha256": "606bba2bed4c2a691751fe82b52a5cb876948ec6affcce0a24566017ee9d63ea",
+  "candidate_fits": false,
+  "installable_candidate_emitted": false,
+  "native_execution_count": 0,
+  "game_execution_count": 0,
+  "generator_executes_original_words": false,
+  "source_spans": {
+    "builder": {
+      "start": "0x8007b598",
+      "end": "0x8007b994",
+      "sha256": "9afae9e4db6b259dcca7f3c8805e0dbefdcd7184842f2168797d28b19f5d4be0",
+      "bytes": 1020
+    },
+    "fallback": {
+      "start": "0x8007b994",
+      "end": "0x8007bacc",
+      "sha256": "70416c640f886f119b795ee8c88b0e7297d4c200eb348929c5808ba05518bb5f",
+      "bytes": 312
+    },
+    "tail": {
+      "start": "0x8007bacc",
+      "end": "0x8007bc0c",
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98",
+      "bytes": 320
+    }
+  },
+  "relocations": [
+    {
+      "pc": 2147988960,
+      "op": "beq",
+      "target": "join",
+      "resolved": 2147988988
+    },
+    {
+      "pc": 2147989096,
+      "op": "jal",
+      "target": 2148220560,
+      "resolved": 2148220560
+    },
+    {
+      "pc": 2147989148,
+      "op": "jal",
+      "target": 2148220560,
+      "resolved": 2148220560
+    },
+    {
+      "pc": 2147989188,
+      "op": "beq",
+      "target": "load_base",
+      "resolved": 2147989200
+    },
+    {
+      "pc": 2147989320,
+      "op": "beq",
+      "target": "join",
+      "resolved": 2147989348
+    },
+    {
+      "pc": 2147989384,
+      "op": "beq",
+      "target": "grade_ready",
+      "resolved": 2147989540
+    },
+    {
+      "pc": 2147989416,
+      "op": "bne",
+      "target": "grade_six",
+      "resolved": 2147989468
+    },
+    {
+      "pc": 2147989424,
+      "op": "beq",
+      "target": "grade_four",
+      "resolved": 2147989476
+    },
+    {
+      "pc": 2147989436,
+      "op": "jal",
+      "target": 2147915708,
+      "resolved": 2147915708
+    },
+    {
+      "pc": 2147989460,
+      "op": "j",
+      "target": "extract",
+      "resolved": 2147989480
+    },
+    {
+      "pc": 2147989468,
+      "op": "j",
+      "target": "extract",
+      "resolved": 2147989480
+    },
+    {
+      "pc": 2147989504,
+      "op": "beq",
+      "target": "load_byte",
+      "resolved": 2147989524
+    },
+    {
+      "pc": 2147989516,
+      "op": "j",
+      "target": "apply_shift",
+      "resolved": 2147989532
+    },
+    {
+      "pc": 2147989544,
+      "op": "beq",
+      "target": "done",
+      "resolved": 2147989580
+    },
+    {
+      "pc": 2147990780,
+      "op": "beq",
+      "target": 2147990392,
+      "resolved": 2147990840
+    },
+    {
+      "original_pc": "0x8007bbb0",
+      "candidate_pc": "0x8007bd70",
+      "target": "0x8007bbd4",
+      "new_target": "0x8007bd90"
+    },
+    {
+      "original_pc": "0x8007bbb8",
+      "candidate_pc": "0x8007bd78",
+      "target": "0x8007bbd8",
+      "new_target": "0x8007bd94"
+    }
+  ],
+  "raw_check_count": 19,
+  "new_memory_stores": 0,
+  "new_frame_bytes": 0,
+  "new_persistent_state_bytes": 0,
+  "constant_tables": 0,
+  "labels": {
+    "fallback": "0x8007bb58",
+    "tail": "0x8007bc90",
+    "guard": "0x8007b8ac",
+    "enemy": "0x8007b910",
+    "direction_ready": "0x8007b940",
+    "sfc": "0x8007bb08",
+    "zero_core": "0x8007bb4c"
+  },
+  "scope": "Complete over-capacity in-memory candidate, not a patch or an executable; oversize addresses are layout counters only, never installation destinations",
+  "fallback_core_relocated_byte_identical": true,
+  "full_layout_instructions": 523,
+  "load_delay_full_layout": "pass",
+  "hilo_read_to_write_delay_full_layout": "pass",
+  "branch_delay_full_layout": "pass",
+  "helper_target_order_unchanged": true,
+  "helper_path_target_sequences_unchanged": true,
+  "original_store_abi_sequence_unchanged": true,
+  "original_store_instruction_count": 13,
+  "new_memory_owner": false,
+  "added_guard_static": {
+    "control_paths": 56,
+    "load_delay": "pass",
+    "mfhilo_two_instruction": "pass",
+    "branch_delay": "pass",
+    "fallback_preserves_all_s_registers": true,
+    "added_stores": 0,
+    "extra_frame_bytes": 0,
+    "generated_words_only": true
+  },
+  "original_core_host_semantics_evaluated": true,
+  "original_core_host_span": {
+    "start": "0x8007b994",
+    "end_exclusive": "0x8007bacc",
+    "bytes": 312
+  },
+  "host_core_comparison_cases": 502,
+  "native_gate": "FAIL_CAPACITY",
+  "next_game_execution_authorized": false,
+  "valid_patch_difference_bytes": null,
+  "known_limitations": [
+    "Capacity fails by420 bytes; generated layout offsets are never installation destinations.",
+    "Unknown indirect entries are not ruled out by an aligned direct-encoding scan.",
+    "Opaque helpers are assumed to preserve normal ABI and not inspect return PC; helper bodies are not newly evaluated.",
+    "HP/EN/ammo current values and neutral outer modifiers are observer acceptance conditions, not native all-state guards.",
+    "No full-function game execution, display/HP/resource commit, or fresh boot has run."
+  ]
+}

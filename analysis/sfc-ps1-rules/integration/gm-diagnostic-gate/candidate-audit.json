@@ -1,0 +1,1181 @@
+{
+  "schema_version": 1,
+  "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "function_capacity": 1652,
+  "complete_candidate_bytes": 1652,
+  "active_candidate_bytes": 1644,
+  "padding_bytes": 8,
+  "excess_bytes": 0,
+  "remaining_bytes": 8,
+  "guard_bytes": 168,
+  "sfc_core_bytes": 68,
+  "compaction_saving_bytes": 244,
+  "compacted_builder_bytes": 788,
+  "original_fallback_bytes": 312,
+  "compacted_tail_bytes": 308,
+  "original_instruction_bytes_retained": 952,
+  "self_compaction_blocks": [
+    {
+      "name": "linked_selection",
+      "start": "0x8007b5dc",
+      "bytes": 36,
+      "sha256": "7db06bd0d6254cdca077a8670e3940b20bf2853d64b0793ec5ddbaaf67721017",
+      "original_start": "0x8007b5dc",
+      "original_end": "0x8007b608"
+    },
+    {
+      "name": "attacker_pilot_load_schedule",
+      "start": "0x8007b63c",
+      "bytes": 52,
+      "sha256": "b09ce26575e252410f6c28ef4af217c5da2c482aa4cf3c98e69e934e1a9922e3",
+      "original_start": "0x8007b644",
+      "original_end": "0x8007b680"
+    },
+    {
+      "name": "defender_pilot_load_schedule",
+      "start": "0x8007b670",
+      "bytes": 52,
+      "sha256": "ffcf0368a0048d8a0fee6ec80820ea719e2ea3f8d5e796ad4fdcf8c86f8c4962",
+      "original_start": "0x8007b680",
+      "original_end": "0x8007b6bc"
+    },
+    {
+      "name": "unit_selection_join",
+      "start": "0x8007b6bc",
+      "bytes": 36,
+      "sha256": "091d9fa6cdcae0edbb8a79b8beaff9568a71ba4192b60ab8589101b7a2ba8053",
+      "original_start": "0x8007b6d4",
+      "original_end": "0x8007b708"
+    },
+    {
+      "name": "tile_default_first",
+      "start": "0x8007b744",
+      "bytes": 32,
+      "sha256": "a7249cd1932dd6eddebe1304191e824fbfa3d572cc9632f86a0fe3e6d1db235a",
+      "original_start": "0x8007b76c",
+      "original_end": "0x8007b794"
+    },
+    {
+      "name": "terrain_adaptation_shared",
+      "start": "0x8007b77c",
+      "bytes": 212,
+      "sha256": "9162e0eab408201f098136bf1fd0b560ff9b0e9d35327c883564bd5afcbbb47a",
+      "original_start": "0x8007b7ac",
+      "original_end": "0x8007b938"
+    },
+    {
+      "name": "tail_flag_bit_test",
+      "start": "0x8007bb30",
+      "bytes": 20,
+      "sha256": "9f91bd0352a6b05aa8d9b7d6c4f417fcffeb7df03d2ba56b202dc83763717541",
+      "original_start": "0x8007bb2c",
+      "original_end": "0x8007bb44"
+    },
+    {
+      "name": "tail_clamp_copy",
+      "start": "0x8007bbc0",
+      "bytes": 8,
+      "sha256": "92aba4b3703071f6e26da7124e5a6f7f683263164bd966a5a4c53109b254f458",
+      "original_start": "0x8007bbc0",
+      "original_end": "0x8007bbcc"
+    },
+    {
+      "name": "epilogue_return_delay",
+      "start": "0x8007bbfc",
+      "bytes": 8,
+      "sha256": "c8388bead16ca63365059e2f34fd25f34d9cf544fab41431beca2e03fe63f078",
+      "original_start": "0x8007bc00",
+      "original_end": "0x8007bc0c"
+    }
+  ],
+  "full_candidate_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "self_added_sha256": "951cf6705ac69990e66d0e59b0fb78d46f963b46de1adc93311ffe1ac98e9737",
+  "candidate_fits": true,
+  "installable_candidate_emitted": false,
+  "native_execution_count": 0,
+  "game_execution_count": 0,
+  "generator_executes_original_words": false,
+  "source_spans": {
+    "builder": {
+      "start": "0x8007b598",
+      "end": "0x8007b994",
+      "sha256": "9afae9e4db6b259dcca7f3c8805e0dbefdcd7184842f2168797d28b19f5d4be0",
+      "bytes": 1020
+    },
+    "fallback": {
+      "start": "0x8007b994",
+      "end": "0x8007bacc",
+      "sha256": "70416c640f886f119b795ee8c88b0e7297d4c200eb348929c5808ba05518bb5f",
+      "bytes": 312
+    },
+    "tail": {
+      "start": "0x8007bacc",
+      "end": "0x8007bc0c",
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98",
+      "bytes": 320
+    }
+  },
+  "relocations": [
+    {
+      "pc": 2147988960,
+      "op": "beq",
+      "target": "join",
+      "resolved": 2147988988
+    },
+    {
+      "pc": 2147989096,
+      "op": "jal",
+      "target": 2148220560,
+      "resolved": 2148220560
+    },
+    {
+      "pc": 2147989148,
+      "op": "jal",
+      "target": 2148220560,
+      "resolved": 2148220560
+    },
+    {
+      "pc": 2147989188,
+      "op": "beq",
+      "target": "load_base",
+      "resolved": 2147989200
+    },
+    {
+      "pc": 2147989320,
+      "op": "beq",
+      "target": "join",
+      "resolved": 2147989348
+    },
+    {
+      "pc": 2147989384,
+      "op": "beq",
+      "target": "grade_ready",
+      "resolved": 2147989540
+    },
+    {
+      "pc": 2147989416,
+      "op": "bne",
+      "target": "grade_six",
+      "resolved": 2147989468
+    },
+    {
+      "pc": 2147989424,
+      "op": "beq",
+      "target": "grade_four",
+      "resolved": 2147989476
+    },
+    {
+      "pc": 2147989436,
+      "op": "jal",
+      "target": 2147915708,
+      "resolved": 2147915708
+    },
+    {
+      "pc": 2147989460,
+      "op": "j",
+      "target": "extract",
+      "resolved": 2147989480
+    },
+    {
+      "pc": 2147989468,
+      "op": "j",
+      "target": "extract",
+      "resolved": 2147989480
+    },
+    {
+      "pc": 2147989504,
+      "op": "beq",
+      "target": "load_byte",
+      "resolved": 2147989524
+    },
+    {
+      "pc": 2147989516,
+      "op": "j",
+      "target": "apply_shift",
+      "resolved": 2147989532
+    },
+    {
+      "pc": 2147989544,
+      "op": "beq",
+      "target": "done",
+      "resolved": 2147989580
+    },
+    {
+      "pc": 2147990332,
+      "op": "beq",
+      "target": 2147990392,
+      "resolved": 2147990392
+    },
+    {
+      "original_pc": "0x8007bbb0",
+      "candidate_pc": "0x8007bbb0",
+      "target": "0x8007bbd4",
+      "new_target": "0x8007bbd0"
+    },
+    {
+      "original_pc": "0x8007bbb8",
+      "candidate_pc": "0x8007bbb8",
+      "target": "0x8007bbd8",
+      "new_target": "0x8007bbd4"
+    }
+  ],
+  "raw_check_count": 1,
+  "new_memory_stores": 0,
+  "new_frame_bytes": 0,
+  "new_persistent_state_bytes": 0,
+  "constant_tables": 0,
+  "labels": {
+    "fallback": "0x8007b998",
+    "tail": "0x8007bad0",
+    "guard": "0x8007b8ac",
+    "enemy": "0x8007b908",
+    "direction_ready": "0x8007b934",
+    "sfc": "0x8007b954",
+    "divide_core": "0x8007b984"
+  },
+  "scope": "Fixed-input diagnostic-only in-memory candidate; no EXE/media patch emitted and no arbitrary-state profile safety claim",
+  "guard_additional_temporaries": [
+    "a2",
+    "a3"
+  ],
+  "old_core_read_before_write": [
+    "s0",
+    "s3",
+    "s7",
+    "sp"
+  ],
+  "original_tail_read_before_write": [
+    "fp",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "sp"
+  ],
+  "a2_a3_old_values_dead_at_both_boundaries": true,
+  "fallback_core_relocated_byte_identical": true,
+  "full_layout_instructions": 413,
+  "load_delay_full_layout": "pass",
+  "hilo_read_to_write_delay_full_layout": "pass",
+  "branch_delay_full_layout": "pass",
+  "helper_target_order_unchanged": true,
+  "helper_path_target_sequences_unchanged": true,
+  "original_store_abi_sequence_unchanged": true,
+  "original_store_instruction_count": 13,
+  "new_memory_owner": false,
+  "added_guard_static": {
+    "control_paths": 14,
+    "load_delay": "pass",
+    "mfhilo_two_instruction": "pass",
+    "branch_delay": "pass",
+    "fallback_preserves_all_s_registers": true,
+    "added_stores": 0,
+    "extra_frame_bytes": 0,
+    "generated_words_only": true
+  },
+  "original_core_host_semantics_evaluated": true,
+  "original_core_host_span": {
+    "start": "0x8007b994",
+    "end_exclusive": "0x8007bacc",
+    "bytes": 312
+  },
+  "host_core_comparison_cases": 502,
+  "native_gate": "PASS_DIAGNOSTIC_STATIC_ONLY",
+  "live_observer_wired": false,
+  "valid_patch_difference_bytes": 1211,
+  "byte_difference": {
+    "comparison": "In-memory candidate versus original same 1652-byte span; no EXE/media write",
+    "different_bytes": 1211,
+    "contiguous_span_count": 176,
+    "spans": [
+      {
+        "start": "0x8007b5dc",
+        "end_exclusive": "0x8007b5f3",
+        "bytes": 23
+      },
+      {
+        "start": "0x8007b5f4",
+        "end_exclusive": "0x8007b5fc",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007b600",
+        "end_exclusive": "0x8007b619",
+        "bytes": 25
+      },
+      {
+        "start": "0x8007b61a",
+        "end_exclusive": "0x8007b636",
+        "bytes": 28
+      },
+      {
+        "start": "0x8007b637",
+        "end_exclusive": "0x8007b63e",
+        "bytes": 7
+      },
+      {
+        "start": "0x8007b63f",
+        "end_exclusive": "0x8007b644",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b646",
+        "end_exclusive": "0x8007b647",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b648",
+        "end_exclusive": "0x8007b64d",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b64e",
+        "end_exclusive": "0x8007b65b",
+        "bytes": 13
+      },
+      {
+        "start": "0x8007b65c",
+        "end_exclusive": "0x8007b65f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b660",
+        "end_exclusive": "0x8007b661",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b662",
+        "end_exclusive": "0x8007b663",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b664",
+        "end_exclusive": "0x8007b682",
+        "bytes": 30
+      },
+      {
+        "start": "0x8007b683",
+        "end_exclusive": "0x8007b685",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b686",
+        "end_exclusive": "0x8007b687",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b689",
+        "end_exclusive": "0x8007b68b",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b68c",
+        "end_exclusive": "0x8007b697",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b698",
+        "end_exclusive": "0x8007b6a9",
+        "bytes": 17
+      },
+      {
+        "start": "0x8007b6aa",
+        "end_exclusive": "0x8007b6ab",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b6b0",
+        "end_exclusive": "0x8007b6bd",
+        "bytes": 13
+      },
+      {
+        "start": "0x8007b6be",
+        "end_exclusive": "0x8007b6c6",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007b6c7",
+        "end_exclusive": "0x8007b6cb",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007b6cd",
+        "end_exclusive": "0x8007b6ea",
+        "bytes": 29
+      },
+      {
+        "start": "0x8007b6eb",
+        "end_exclusive": "0x8007b703",
+        "bytes": 24
+      },
+      {
+        "start": "0x8007b704",
+        "end_exclusive": "0x8007b708",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007b709",
+        "end_exclusive": "0x8007b712",
+        "bytes": 9
+      },
+      {
+        "start": "0x8007b713",
+        "end_exclusive": "0x8007b733",
+        "bytes": 32
+      },
+      {
+        "start": "0x8007b734",
+        "end_exclusive": "0x8007b73b",
+        "bytes": 7
+      },
+      {
+        "start": "0x8007b73c",
+        "end_exclusive": "0x8007b749",
+        "bytes": 13
+      },
+      {
+        "start": "0x8007b74a",
+        "end_exclusive": "0x8007b75b",
+        "bytes": 17
+      },
+      {
+        "start": "0x8007b75e",
+        "end_exclusive": "0x8007b75f",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b761",
+        "end_exclusive": "0x8007b773",
+        "bytes": 18
+      },
+      {
+        "start": "0x8007b774",
+        "end_exclusive": "0x8007b77f",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b780",
+        "end_exclusive": "0x8007b785",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b786",
+        "end_exclusive": "0x8007b78e",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007b790",
+        "end_exclusive": "0x8007b7a5",
+        "bytes": 21
+      },
+      {
+        "start": "0x8007b7a6",
+        "end_exclusive": "0x8007b7a9",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b7aa",
+        "end_exclusive": "0x8007b7af",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b7b0",
+        "end_exclusive": "0x8007b7b1",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b7b2",
+        "end_exclusive": "0x8007b7b4",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b7b5",
+        "end_exclusive": "0x8007b7c9",
+        "bytes": 20
+      },
+      {
+        "start": "0x8007b7ca",
+        "end_exclusive": "0x8007b7d2",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007b7d3",
+        "end_exclusive": "0x8007b7ef",
+        "bytes": 28
+      },
+      {
+        "start": "0x8007b7f0",
+        "end_exclusive": "0x8007b7f3",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b7f5",
+        "end_exclusive": "0x8007b7fa",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b7fb",
+        "end_exclusive": "0x8007b801",
+        "bytes": 6
+      },
+      {
+        "start": "0x8007b802",
+        "end_exclusive": "0x8007b813",
+        "bytes": 17
+      },
+      {
+        "start": "0x8007b814",
+        "end_exclusive": "0x8007b819",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b81a",
+        "end_exclusive": "0x8007b829",
+        "bytes": 15
+      },
+      {
+        "start": "0x8007b82a",
+        "end_exclusive": "0x8007b82e",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007b82f",
+        "end_exclusive": "0x8007b847",
+        "bytes": 24
+      },
+      {
+        "start": "0x8007b848",
+        "end_exclusive": "0x8007b891",
+        "bytes": 73
+      },
+      {
+        "start": "0x8007b892",
+        "end_exclusive": "0x8007b89f",
+        "bytes": 13
+      },
+      {
+        "start": "0x8007b8a0",
+        "end_exclusive": "0x8007b8a5",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b8a6",
+        "end_exclusive": "0x8007b8bd",
+        "bytes": 23
+      },
+      {
+        "start": "0x8007b8be",
+        "end_exclusive": "0x8007b8c1",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b8c2",
+        "end_exclusive": "0x8007b8c7",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b8c8",
+        "end_exclusive": "0x8007b8cd",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b8ce",
+        "end_exclusive": "0x8007b8d3",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b8d4",
+        "end_exclusive": "0x8007b8e1",
+        "bytes": 13
+      },
+      {
+        "start": "0x8007b8e2",
+        "end_exclusive": "0x8007b8e5",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b8e6",
+        "end_exclusive": "0x8007b8e9",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b8ea",
+        "end_exclusive": "0x8007b8f5",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b8f6",
+        "end_exclusive": "0x8007b901",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b902",
+        "end_exclusive": "0x8007b905",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b906",
+        "end_exclusive": "0x8007b911",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b912",
+        "end_exclusive": "0x8007b915",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b917",
+        "end_exclusive": "0x8007b919",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b91a",
+        "end_exclusive": "0x8007b91e",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007b920",
+        "end_exclusive": "0x8007b955",
+        "bytes": 53
+      },
+      {
+        "start": "0x8007b956",
+        "end_exclusive": "0x8007b959",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b95a",
+        "end_exclusive": "0x8007b95f",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b960",
+        "end_exclusive": "0x8007b961",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b962",
+        "end_exclusive": "0x8007b963",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b964",
+        "end_exclusive": "0x8007b96f",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b970",
+        "end_exclusive": "0x8007b979",
+        "bytes": 9
+      },
+      {
+        "start": "0x8007b97a",
+        "end_exclusive": "0x8007b983",
+        "bytes": 9
+      },
+      {
+        "start": "0x8007b984",
+        "end_exclusive": "0x8007b995",
+        "bytes": 17
+      },
+      {
+        "start": "0x8007b996",
+        "end_exclusive": "0x8007b999",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b99a",
+        "end_exclusive": "0x8007b99d",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b99e",
+        "end_exclusive": "0x8007b9ae",
+        "bytes": 16
+      },
+      {
+        "start": "0x8007b9af",
+        "end_exclusive": "0x8007b9b1",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b9b2",
+        "end_exclusive": "0x8007b9b5",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b9b6",
+        "end_exclusive": "0x8007b9bb",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007b9bc",
+        "end_exclusive": "0x8007b9cb",
+        "bytes": 15
+      },
+      {
+        "start": "0x8007b9cc",
+        "end_exclusive": "0x8007b9d7",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b9d8",
+        "end_exclusive": "0x8007b9db",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b9dc",
+        "end_exclusive": "0x8007b9de",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007b9e4",
+        "end_exclusive": "0x8007b9e5",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b9e6",
+        "end_exclusive": "0x8007b9e7",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007b9e8",
+        "end_exclusive": "0x8007b9f3",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007b9f4",
+        "end_exclusive": "0x8007b9f7",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b9f8",
+        "end_exclusive": "0x8007b9fb",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007b9fc",
+        "end_exclusive": "0x8007b9ff",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba00",
+        "end_exclusive": "0x8007ba11",
+        "bytes": 17
+      },
+      {
+        "start": "0x8007ba12",
+        "end_exclusive": "0x8007ba13",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba14",
+        "end_exclusive": "0x8007ba17",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba18",
+        "end_exclusive": "0x8007ba1a",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007ba20",
+        "end_exclusive": "0x8007ba21",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba22",
+        "end_exclusive": "0x8007ba23",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba24",
+        "end_exclusive": "0x8007ba27",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba28",
+        "end_exclusive": "0x8007ba2a",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007ba30",
+        "end_exclusive": "0x8007ba31",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba32",
+        "end_exclusive": "0x8007ba33",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba34",
+        "end_exclusive": "0x8007ba3f",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007ba40",
+        "end_exclusive": "0x8007ba43",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba44",
+        "end_exclusive": "0x8007ba47",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba48",
+        "end_exclusive": "0x8007ba4b",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba4c",
+        "end_exclusive": "0x8007ba4f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba50",
+        "end_exclusive": "0x8007ba5b",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007ba5c",
+        "end_exclusive": "0x8007ba5f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba60",
+        "end_exclusive": "0x8007ba62",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007ba68",
+        "end_exclusive": "0x8007ba69",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba6a",
+        "end_exclusive": "0x8007ba6b",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba6c",
+        "end_exclusive": "0x8007ba6f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba70",
+        "end_exclusive": "0x8007ba72",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007ba78",
+        "end_exclusive": "0x8007ba79",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba7a",
+        "end_exclusive": "0x8007ba7b",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007ba7c",
+        "end_exclusive": "0x8007ba7f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba80",
+        "end_exclusive": "0x8007ba83",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba84",
+        "end_exclusive": "0x8007ba87",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba88",
+        "end_exclusive": "0x8007ba8b",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba8c",
+        "end_exclusive": "0x8007ba8f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba90",
+        "end_exclusive": "0x8007ba93",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba94",
+        "end_exclusive": "0x8007ba97",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007ba99",
+        "end_exclusive": "0x8007ba9f",
+        "bytes": 6
+      },
+      {
+        "start": "0x8007baa0",
+        "end_exclusive": "0x8007baa6",
+        "bytes": 6
+      },
+      {
+        "start": "0x8007baac",
+        "end_exclusive": "0x8007baad",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007baae",
+        "end_exclusive": "0x8007baaf",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bab0",
+        "end_exclusive": "0x8007bab3",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bab4",
+        "end_exclusive": "0x8007bab7",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bab8",
+        "end_exclusive": "0x8007babb",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007babc",
+        "end_exclusive": "0x8007babf",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bac0",
+        "end_exclusive": "0x8007bac5",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007bac6",
+        "end_exclusive": "0x8007baca",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007bacc",
+        "end_exclusive": "0x8007bad5",
+        "bytes": 9
+      },
+      {
+        "start": "0x8007bad7",
+        "end_exclusive": "0x8007bad9",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007badb",
+        "end_exclusive": "0x8007badf",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007bae0",
+        "end_exclusive": "0x8007bae8",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007baea",
+        "end_exclusive": "0x8007baf8",
+        "bytes": 14
+      },
+      {
+        "start": "0x8007bafa",
+        "end_exclusive": "0x8007bb05",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007bb06",
+        "end_exclusive": "0x8007bb0e",
+        "bytes": 8
+      },
+      {
+        "start": "0x8007bb14",
+        "end_exclusive": "0x8007bb15",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bb16",
+        "end_exclusive": "0x8007bb17",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bb18",
+        "end_exclusive": "0x8007bb1b",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bb1c",
+        "end_exclusive": "0x8007bb1f",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bb20",
+        "end_exclusive": "0x8007bb23",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bb24",
+        "end_exclusive": "0x8007bb27",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bb28",
+        "end_exclusive": "0x8007bb31",
+        "bytes": 9
+      },
+      {
+        "start": "0x8007bb32",
+        "end_exclusive": "0x8007bb37",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007bb38",
+        "end_exclusive": "0x8007bb3a",
+        "bytes": 2
+      },
+      {
+        "start": "0x8007bbb0",
+        "end_exclusive": "0x8007bbb1",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbb8",
+        "end_exclusive": "0x8007bbb9",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbc4",
+        "end_exclusive": "0x8007bbc5",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbc6",
+        "end_exclusive": "0x8007bbc7",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbc8",
+        "end_exclusive": "0x8007bbcd",
+        "bytes": 5
+      },
+      {
+        "start": "0x8007bbce",
+        "end_exclusive": "0x8007bbd9",
+        "bytes": 11
+      },
+      {
+        "start": "0x8007bbda",
+        "end_exclusive": "0x8007bbdb",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbdc",
+        "end_exclusive": "0x8007bbdf",
+        "bytes": 3
+      },
+      {
+        "start": "0x8007bbe0",
+        "end_exclusive": "0x8007bbe1",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbe2",
+        "end_exclusive": "0x8007bbe3",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbe4",
+        "end_exclusive": "0x8007bbe5",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbe6",
+        "end_exclusive": "0x8007bbe7",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbe8",
+        "end_exclusive": "0x8007bbe9",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbea",
+        "end_exclusive": "0x8007bbeb",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbec",
+        "end_exclusive": "0x8007bbed",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbee",
+        "end_exclusive": "0x8007bbef",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbf0",
+        "end_exclusive": "0x8007bbf1",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbf2",
+        "end_exclusive": "0x8007bbf3",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbf4",
+        "end_exclusive": "0x8007bbf5",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbf6",
+        "end_exclusive": "0x8007bbf7",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbf8",
+        "end_exclusive": "0x8007bbf9",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbfa",
+        "end_exclusive": "0x8007bbfb",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bbfc",
+        "end_exclusive": "0x8007bc00",
+        "bytes": 4
+      },
+      {
+        "start": "0x8007bc04",
+        "end_exclusive": "0x8007bc05",
+        "bytes": 1
+      },
+      {
+        "start": "0x8007bc06",
+        "end_exclusive": "0x8007bc08",
+        "bytes": 2
+      }
+    ]
+  },
+  "known_limitations": [
+    "Diagnostic-only: fixed source and before-arithmetic profile observer are mandatory; arbitrary-state profile guard is absent.",
+    "Unknown indirect entries are not ruled out by an aligned direct-encoding scan.",
+    "Opaque helpers are assumed to preserve normal ABI and not inspect return PC; helper bodies are not newly evaluated.",
+    "HP/EN/ammo current values and neutral outer modifiers are observer acceptance conditions, not native all-state guards.",
+    "No full-function game execution, display/HP/resource commit, or fresh boot has run."
+  ]
+}

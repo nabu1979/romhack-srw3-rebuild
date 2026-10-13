@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_DIAGNOSTIC_STATIC_HOST_ONLY",
+  "artifact_files": [
+    {
+      "path": "README.md",
+      "bytes": 6632,
+      "sha256": "2ffb681f531f3f5b71f7b6fdcd1a3e25e33bdf485bb3d37a97e06aedd6d3a871"
+    },
+    {
+      "path": "generate_candidate.py",
+      "bytes": 11467,
+      "sha256": "4809ca657f24db18df57512881ce4d79aef1d105add89270395281b05afbe521"
+    },
+    {
+      "path": "host_model.py",
+      "bytes": 7957,
+      "sha256": "3ddc4f844a8c16cffd654bc588f7ea5009067df6a7fcecc8c775b687cfe8f44c"
+    },
+    {
+      "path": "observer_contract.py",
+      "bytes": 2976,
+      "sha256": "e5afb1dff1a28034e5236f7ee67ea6717ac7703a5f6af30cdc1f7ec1497664a2"
+    },
+    {
+      "path": "test_candidate.py",
+      "bytes": 7367,
+      "sha256": "4af8fca26f31fe75647c9d604793e84d545ab4a992c64ceb370d80fe2277e710"
+    },
+    {
+      "path": "audit_candidate.py",
+      "bytes": 5610,
+      "sha256": "580259f975cf7c604ce3576f3a0047433f575016b42d14dd24f48c1abf9808f4"
+    },
+    {
+      "path": "run_checks.py",
+      "bytes": 3747,
+      "sha256": "262a705ef771f680c0702b638635cc32f61e94a0a33a0c272d754ff6b827c9fd"
+    },
+    {
+      "path": "candidate-audit.json",
+      "bytes": 27091,
+      "sha256": "340f7bcc036b97a89180d419a032e7ff46296c0cdf95b2cb59a1821db494763e"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2386,
+      "sha256": "b49696d23e9164d59a9fc9f4744968ab8c0da72f1d2c22596d1d3283953a32aa"
+    },
+    {
+      "path": "validation-optimized.json",
+      "bytes": 2386,
+      "sha256": "e1913060f64a2afe6a95d77d132fa148fb3e2e06fad69024362f6b4a593ad016"
+    },
+    {
+      "path": "entry-audit/audit.py",
+      "bytes": 23102,
+      "sha256": "8e7d041034d9e99c73d50c1e309fe09ccdd1fd396a96e2ac362e076375f77703"
+    },
+    {
+      "path": "entry-audit/test_audit.py",
+      "bytes": 5880,
+      "sha256": "ce7a2ab84dd63c44fba88719d50259ce7466f87886d2902b4c9401981f527046"
+    },
+    {
+      "path": "entry-audit/audit.json",
+      "bytes": 35136,
+      "sha256": "481c3a1dde1b3d35baa5a0073985cd2be18dd773c9a353b41a016c3eca11895c"
+    },
+    {
+      "path": "compaction/README.md",
+      "bytes": 12209,
+      "sha256": "3f597032716bba298480c8dbdabdd9acf95dbd1e0ece93b7a37ff5eac86edd96"
+    },
+    {
+      "path": "compaction/replacements.py",
+      "bytes": 9688,
+      "sha256": "46ccf101ad590ce00d621b71ea998d08fde6b3b88af010a31466189f808a1bf7"
+    },
+    {
+      "path": "compaction/source_input.py",
+      "bytes": 1373,
+      "sha256": "4e8f64423304ba61f8e4fd88cf2b1441ad87c8bf150543daa552c13550eee2b3"
+    },
+    {
+      "path": "compaction/test_compaction.py",
+      "bytes": 9810,
+      "sha256": "f31127d8c883dfe8b92a1232e2111902c00e025d2c5cad9be9ee518875f89d7e"
+    },
+    {
+      "path": "compaction/validation.json",
+      "bytes": 3639,
+      "sha256": "39ee098431a8c5038bd7cbb40394323c47e8c2f27e183d5c5e14158154e831dd"
+    },
+    {
+      "path": "compaction/differential.py",
+      "bytes": 10113,
+      "sha256": "53e8c2f4b8596eae109d1a4d0f45dde1d827b2120ecfe742aaf43db7d8058fcb"
+    },
+    {
+      "path": "compaction/differential-validation.json",
+      "bytes": 2313,
+      "sha256": "08298c4f771344f2fafc5287b7548706a73eb33b1226cbcdf43e2533299dd0f5"
+    },
+    {
+      "path": "compaction/whole_function_test.py",
+      "bytes": 19347,
+      "sha256": "7c0ee9cb174c915a8c1e0105bbdf3e57de612ae1c7c41c6803da491f2235ebda"
+    },
+    {
+      "path": "compaction/whole-function-validation.json",
+      "bytes": 64047,
+      "sha256": "731578bf541039de4120c4d0a9f1875480c88e5f1f185dc8c2e1a25996cb9239"
+    },
+    {
+      "path": "expanded-profile-gate/README.md",
+      "bytes": 6941,
+      "sha256": "f1adbdee44ac025ca578faed130130cf09b540b6569571eb5f2445128d7327c3"
+    },
+    {
+      "path": "expanded-profile-gate/candidate-audit.json",
+      "bytes": 7798,
+      "sha256": "da9fe82803307e2ed8aef945835b84405b2a4573ca736a80c7411729203c8353"
+    }
+  ],
+  "save_allowlist": [
+    "README.md",
+    "generate_candidate.py",
+    "host_model.py",
+    "observer_contract.py",
+    "test_candidate.py",
+    "audit_candidate.py",
+    "run_checks.py",
+    "candidate-audit.json",
+    "validation.json",
+    "validation-optimized.json",
+    "entry-audit/audit.py",
+    "entry-audit/test_audit.py",
+    "entry-audit/audit.json",
+    "compaction/README.md",
+    "compaction/replacements.py",
+    "compaction/source_input.py",
+    "compaction/test_compaction.py",
+    "compaction/validation.json",
+    "compaction/differential.py",
+    "compaction/differential-validation.json",
+    "compaction/whole_function_test.py",
+    "compaction/whole-function-validation.json",
+    "expanded-profile-gate/README.md",
+    "expanded-profile-gate/candidate-audit.json",
+    "freeze-manifest.json"
+  ],
+  "excluded": [
+    "__pycache__",
+    "logs",
+    "duplicate optimized candidate-audit (identical content)",
+    "superseded expanded-profile generator/model/tests",
+    "EXE/RAM/raw listing/binary/private URL"
+  ],
+  "candidate": {
+    "footprint_bytes": 1652,
+    "active_bytes": 1644,
+    "padding_bytes": 8,
+    "different_bytes": 1211,
+    "contiguous_difference_spans": 176,
+    "sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1"
+  },
+  "tests_each_normal_and_optimized": {
+    "candidate_observer_unittest": 17,
+    "entry_unittest": 12,
+    "compaction_scalar_static_unittest": 10,
+    "total_unittest": 39,
+    "skipped_with_inputs": 0,
+    "core_same_input_cases": 502,
+    "sfc_direct_core_cases": 408,
+    "compaction_differential_cases": 36864,
+    "whole_function_cases": 287,
+    "whole_function_sfc_cases": 2,
+    "whole_function_fallback_cases": 285
+  },
+  "verified_input_sha256": {
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "saved_ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878"
+  },
+  "native_cpu_execution_count": 0,
+  "game_emulator_launch_count": 0,
+  "generated_executable_count": 0,
+  "source_input_write_count": 0,
+  "observer_live_wiring": false,
+  "distribution_allowed": false,
+  "limitations": [
+    "Bounded synthetic host helpers; no native helper or observer execution.",
+    "Fixed-input diagnostic only; arbitrary-state profile safety is not claimed.",
+    "Only README/audit of superseded expanded-profile candidate are archival deliverables."
+  ]
+}

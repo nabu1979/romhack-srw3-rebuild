@@ -1,0 +1,111 @@
+{
+  "scope": "Self-authored scalar identities and static assembly inspection only",
+  "original_instructions_executed": false,
+  "game_or_native_cpu_executed": false,
+  "exe_or_media_written": false,
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_span_sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c",
+  "source_input_status": "verified",
+  "tests_run": 11,
+  "tests_skipped": 0,
+  "tests_passed": 11,
+  "tests_successful": true,
+  "terrain_low_byte_cases": 524288,
+  "terrain_full_weapon_cases": 262144,
+  "helper_byte_cases": 65536,
+  "prefix_original_bytes": 1020,
+  "prefix_reclaimed_bytes": 232,
+  "tail_original_bytes": 320,
+  "tail_reclaimed_bytes": 12,
+  "total_reclaimed_bytes": 244,
+  "whole_original_bytes": 1652,
+  "whole_retained_baseline_bytes": 1408,
+  "preserves_original_helper_return_pc_literals": false,
+  "native_execution_equivalence_proven": false,
+  "blocks": [
+    {
+      "name": "linked_selection",
+      "start": "8007B5DC",
+      "end": "8007B608",
+      "original_size": 44,
+      "replacement_size": 36,
+      "saving": 8,
+      "condition": "Same all registers and store/load sequence at end; branch fallthrough only."
+    },
+    {
+      "name": "attacker_pilot_load_schedule",
+      "start": "8007B644",
+      "end": "8007B680",
+      "original_size": 60,
+      "replacement_size": 52,
+      "saving": 8,
+      "condition": "Identical registers at helper entry except relocated ra; same ordered reads."
+    },
+    {
+      "name": "defender_pilot_load_schedule",
+      "start": "8007B680",
+      "end": "8007B6BC",
+      "original_size": 60,
+      "replacement_size": 52,
+      "saving": 8,
+      "condition": "Identical registers at helper entry except relocated ra; same ordered reads."
+    },
+    {
+      "name": "unit_selection_join",
+      "start": "8007B6D4",
+      "end": "8007B708",
+      "original_size": 52,
+      "replacement_size": 36,
+      "saving": 16,
+      "condition": "v0 difference is killed by original lw at 8007B708 before any use; other registers equal."
+    },
+    {
+      "name": "tile_default_first",
+      "start": "8007B76C",
+      "end": "8007B794",
+      "original_size": 40,
+      "replacement_size": 32,
+      "saving": 8,
+      "condition": "Original following lui v0 at 8007B794 separates final lbu from any s7 consumer."
+    },
+    {
+      "name": "terrain_adaptation_shared",
+      "start": "8007B7AC",
+      "end": "8007B938",
+      "original_size": 396,
+      "replacement_size": 212,
+      "saving": 184,
+      "condition": "Same helper predicate/order and entire live register state; byte/halfword read widths retained."
+    },
+    {
+      "name": "tail_flag_bit_test",
+      "start": "8007BB2C",
+      "end": "8007BB44",
+      "original_size": 24,
+      "replacement_size": 20,
+      "saving": 4,
+      "condition": "Only nonzero v0 differs (512 versus 1), killed by original lw at 8007BB44 before use."
+    },
+    {
+      "name": "tail_clamp_copy",
+      "start": "8007BBC0",
+      "end": "8007BBCC",
+      "original_size": 12,
+      "replacement_size": 8,
+      "saving": 4,
+      "condition": "Identical v0/v1 and other register state at end."
+    },
+    {
+      "name": "epilogue_return_delay",
+      "start": "8007BC00",
+      "end": "8007BC0C",
+      "original_size": 12,
+      "replacement_size": 8,
+      "saving": 4,
+      "condition": "Same return state; preceding lw s0 uses jr as its load-delay separator."
+    }
+  ],
+  "normal_and_optimized_python_passed": true,
+  "missing_input_behavior_checked": true,
+  "requires_whole_function_cfg_entry_and_relocation_audit": true
+}

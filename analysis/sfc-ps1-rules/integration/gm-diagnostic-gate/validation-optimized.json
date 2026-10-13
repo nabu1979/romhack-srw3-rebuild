@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "input_roots_supplied": true,
+  "tests": [
+    {
+      "label": "candidate_observer",
+      "tests_run": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "successful": true,
+      "log": ".................\n----------------------------------------------------------------------\nRan 17 tests in 4.133s\n\nOK\n"
+    },
+    {
+      "label": "original_entry",
+      "tests_run": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "successful": true,
+      "log": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.122s\n\nOK\n"
+    }
+  ],
+  "input_backed_complete": true,
+  "native_cpu_execution_count": 0,
+  "game_emulator_launch_count": 0,
+  "generated_executable_count": 0,
+  "original_source_written": false,
+  "host_original_instruction_semantics_evaluated": true,
+  "candidate_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "active_bytes": 1644,
+  "footprint_bytes": 1652,
+  "padding_bytes": 8,
+  "different_bytes": 1211,
+  "difference_spans": 176,
+  "same_input_core_comparisons": 502,
+  "sfc_direct_core_comparisons": 408,
+  "observer_live_wiring": false,
+  "diagnostic_only": true,
+  "distribution_allowed": false,
+  "input_sha256": {
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "saved_ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "gm_design": "522f4b49811f60ea1613a5c74e63d2a5a6c6988b69ef4d26a3ccb51efc4677c5",
+    "gm_inputs": "fdb1307153b0fb4bc398387b6c72741404c2bdc5a9d3aa24d0a2144e37b6728d",
+    "live_adapter": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55",
+    "live_evidence": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a"
+  },
+  "additional_finite_comparisons": {
+    "compaction": {
+      "report": "compaction/differential-validation.json",
+      "cases": 36864,
+      "candidate_sha256": null,
+      "status": "passed",
+      "note": "Separate report; not included in unittest count"
+    },
+    "whole_function": {
+      "report": "compaction/whole-function-validation.json",
+      "cases": 287,
+      "candidate_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+      "status": "passed",
+      "note": "Separate report; not included in unittest count"
+    }
+  }
+}
