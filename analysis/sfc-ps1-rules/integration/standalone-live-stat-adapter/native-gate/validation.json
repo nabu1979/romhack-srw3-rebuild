@@ -1,0 +1,197 @@
+{
+  "adoption": "diagnostic only; no release build",
+  "component_tests": {
+    "adapter_bootstrap_each_python_mode": 38,
+    "api_exec_callbacks": 2496,
+    "api_nonoverlap_no_hit": 144,
+    "api_read_write_callbacks": 35136,
+    "final_same_source_native_install_smokes": 2,
+    "media_new_each_python_mode": 17,
+    "media_pinned_each_python_mode": 20,
+    "native_api_cases": 6,
+    "native_api_corrupted_evidence_all_rejected": 18,
+    "owner_host_each_mode": 156,
+    "runner": {
+      "combined_actual_module_install_mock_checks": 10,
+      "glue_mock_checks": 139,
+      "glue_mock_scenarios": 26,
+      "lua_normal_optimized_results_equal": true,
+      "native_mock_cases": 48,
+      "native_mock_checks": 4134,
+      "python_normal": 19,
+      "python_optimized": 19,
+      "resource_mock_cases": 5,
+      "resource_mock_checks": 214
+    }
+  },
+  "date": "2026-10-13",
+  "dma_observation_until_stop": {
+    "admitted_counts": {
+      "0": 4,
+      "2": 28538,
+      "3": 2727,
+      "4": 138,
+      "6": 8373
+    },
+    "admitted_notifications": 39780,
+    "event_rows": 8888,
+    "gpu_linked_list_nodes_checked": 6578877,
+    "native_dma_owner_callback_hits": 0,
+    "raw_register_notifications": 48161,
+    "successful_group_rows": 32
+  },
+  "independent_runtime_review": {
+    "checks_passed": 204,
+    "dma_counts_reconciled": true,
+    "event_sequence_and_cycle_monotonic": true,
+    "fixed_controller_prefix_equal": true,
+    "open_aggregate_groups": 10,
+    "original_private_report_sha256": "e665c2f78dec1ea96eb9bbfd5303f436c05a48b94c1ae1ca1f04fb76fcd6b03d",
+    "portable_verifier_recheck_same_except_timestamp": true,
+    "protected_file_hashes_equal": 79,
+    "reached_boundary_images_equal": 3,
+    "status": "FAILED_CLOSED_FIXED_EXCHANGE_NOT_REACHED",
+    "verifier_optimized_mode_explicitly_rejected": true
+  },
+  "independent_runtime_review_pending": false,
+  "interpretation": [
+    "Natural boot transport, copy/flush/startup/heap and initial three route images established for this diagnostic.",
+    "A deliberate unsupported DMA stop is not evidence of an owner collision or damaged game.",
+    "No battle adapter call occurred, so this run does not establish live-stat damage/HP/EN/ammo/display/map completion.",
+    "All-byte checks supplement architectural access monitoring; neither proves every physical bus/cache/host access.",
+    "BCR and destination alone must not be used to approve this unsupported transfer.",
+    "Central event-kind logging overwrites the access direction field; copy writes are identified by stage/PC/address/width and owner-state counts. This is a logging limitation, not relaxed admission."
+  ],
+  "media_build_stage": {
+    "both_endian_root_fields_only": true,
+    "candidate_sha256": {
+      "bin": "50f9a6e7a094bda3de8fd350eaf609e6f4988a32798e1e758171e86447fe8060",
+      "cue": "0d9aec2e4385d99f58842e2b0751f0c83b37dd844f9d74be482cade9a948db5d",
+      "exe": "63955e075e7d32005c9f13c9a468d642a4355f8d5ce78d073e2ed7d012ddf6e1"
+    },
+    "carrier_sha256": "ee18de79ac6caa4668aacf2767d74ca9d60992484f58876ebd8d9c3be50a485b",
+    "changed_raw_sectors": [
+      22,
+      230042,
+      230179,
+      230257,
+      230258,
+      230642,
+      230643,
+      232455
+    ],
+    "cue_only_file_basename_changed": true,
+    "exe_candidate_length": 1232896,
+    "exe_changed_bytes_before_append": 1350,
+    "exe_original_length": 1230848,
+    "full_sectors_compared": 246255,
+    "game_runs": 0,
+    "independent_edc_p_q_checked": true,
+    "limits": [
+      "Static media consistency does not establish runtime lifetime or transport execution.",
+      "A fixed ISO-unassigned sector does not prove absence of every direct reader.",
+      "Owner-observer gate and representative native battle remain separate."
+    ],
+    "native_loader_or_cache_execution_verified": false,
+    "native_runs": 0,
+    "normal_and_optimized_tests_pass": true,
+    "normal_optimized_media_proof_byte_identical": true,
+    "original_inputs_modified": false,
+    "other_iso_entries_unchanged": 23,
+    "owner_lifetime_verified": false,
+    "protected_file_count": 788,
+    "protected_sha256_size_mtime_unchanged": true,
+    "raw_changed_bytes": 3311,
+    "raw_image_length_unchanged": 579191760,
+    "schema": "srw3-standalone-media-public-aggregate-v1",
+    "status": "MEDIA_INTEGRITY_PASS_NATIVE_NOT_RUN",
+    "test_counts": {
+      "adapter_bootstrap": 38,
+      "new_media": 17,
+      "pinned_transport": 20,
+      "total_each_python_mode": 75
+    },
+    "title_cache_ui_changed": false,
+    "tracks_pregap_audio_unchanged": true
+  },
+  "native": {
+    "accepted": false,
+    "carrier_clear_stores": 512,
+    "checkpoint_names": [
+      "copy_end",
+      "flush_return",
+      "original_clear_done",
+      "heap_return"
+    ],
+    "completed_boundaries": 3,
+    "copy_reads": 208,
+    "copy_stores": 208,
+    "display_or_map_result_verified": false,
+    "final_stop_owner_full_byte_dump_taken": false,
+    "first_three_reference_pixels_equal": true,
+    "flush_calls": 1,
+    "frame": 11876,
+    "heap_base": "8015DCB4",
+    "heap_returned": true,
+    "heap_size": "0009A350",
+    "last_full_owner_byte_checkpoint_frame": 1032,
+    "native_battle_counts": {
+      "actual_count": 0,
+      "commit_count": 0,
+      "completed_count": 0,
+      "entry_count": 0,
+      "fallback_count": 0,
+      "sfc_count": 0,
+      "stopped": false,
+      "version": 1
+    },
+    "observed_controller_edges": 44,
+    "owner_access_counts_epoch": {
+      "Exec": 0,
+      "Read": 0,
+      "Write": 208
+    },
+    "owner_first_use": false,
+    "planned_boundaries": 49,
+    "planned_controller_edges": 224,
+    "planned_frames": 36900,
+    "process_returncode": 255,
+    "protected_file_count": 79,
+    "protected_input_observer_sha256_unchanged": true,
+    "resource_observer_activated": false,
+    "save_load_verified_on_this_candidate": false,
+    "stop_reason": "unsupported_gpu_to_ram",
+    "wall_seconds": 286.04589118900185
+  },
+  "private_evidence": "Detailed event logs, generated identities, media and state remain private; no original bytes included here.",
+  "schema": "srw3-standalone-live-stat-native-gate-v1",
+  "scope": {
+    "controller_adjustment": false,
+    "guest_result_injection": false,
+    "native_attempts": 1,
+    "original_based_combat_only_media": true,
+    "same_fixed_exchange": true,
+    "snapshot_load": false,
+    "stopped_tim_analysis_resumed": false,
+    "title_cache_ui_integrated": false
+  },
+  "source_pins": {
+    "media_manifest_sha256": "772f130a1c5d66c5ef1d83e77f8242fad6ef43b27a9227f0c47350c875257a73",
+    "owner_manifest_sha256": "f802a14359775adc5dfd1dec9d1476eb9d2a2a385e6371e93bae645e799a1ea5",
+    "owner_module_sha256": "d3c77996a1201f84e012fa25531c5f259dfd97af165b8bba6726a74f7df50eaf",
+    "redux_commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+    "run_freeze_sha256": "7e54125bcfe15aad46b3e76e5492782325420fe4d76ce68cc6b31e228daa02d1"
+  },
+  "status": "STOPPED_UNSUPPORTED_GPU_TO_RAM_BEFORE_BATTLE",
+  "stopping_transfer": {
+    "actual_game_after_stop_chcr_readback_taken": false,
+    "bcr": "03500010",
+    "channel": 2,
+    "madr": "001C0000",
+    "old_chcr": "00000401",
+    "pc": "80106804",
+    "pending_chcr": "01000200",
+    "pre_start_barrier_basis": "CHCR prehook source/control-flow plus separate native self-fixture; no claim of an after-stop guest-register dump",
+    "reason": "GPU-to-RAM deliberately unsupported: requested BCR span is not by itself the FIFO-derived actual transfer extent"
+  }
+}

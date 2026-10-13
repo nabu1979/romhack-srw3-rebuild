@@ -17,7 +17,9 @@
 
 [通常startup所有・disc搬入の有限確認](standalone-owner-plan/README.md)から、次は戦闘adapterだけの別診断媒体を優先する。元heap先頭832 Bの明示予約と既存BOOT+1sector／SYSTEM.CNFだけの移設契約を使い、Z_SMAPを動かさない。UI/cache統合版への追加は広い再配置が必要なため後続。新住所の再assembly・搬入・owner寿命は次gateで、今回新媒体/nativeは0。
 
-[単体live能力adapterのassembly・host gate](standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。全範囲CPU/DMA監視は未実装で、新媒体/nativeは0。次は明示した未対応停止条件でobserverを検証する。
+[単体live能力adapterのassembly・host gate](standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。これはhost段階の記録で、当時は監視未実装・新媒体/native 0。後続の実行結果は次項へ。
+
+[単体媒体の搬入・監視・有限実行](standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。
 
 ## 1. 維持するものと、今回の移植対象
 

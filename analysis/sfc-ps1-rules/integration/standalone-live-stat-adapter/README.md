@@ -1,5 +1,7 @@
 # 独立通常戦闘adapter: 新owner再assembly・startup局所host gate
 
+後続の[単体媒体・監視・有限実行結果](native-gate/README.md): 起動搬入は成立したが、未対応GPU→RAM DMAで一戦前に停止した。本書の「実行0」はこのhost検証時点の記録である。
+
 2026-10-13。[単体owner紙上案](../standalone-owner-plan/README.md)を自作codeと有限host試験にした。原版のみを基にする通常戦闘診断であり、title/cacheとの統合や新媒体は作らない。
 
 ## 結果
