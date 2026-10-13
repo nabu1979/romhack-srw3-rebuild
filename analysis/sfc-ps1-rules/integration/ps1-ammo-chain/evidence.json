@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_unchanged": true,
+  "instruction_gate_count": 59,
+  "selected_weapons": [
+    {
+      "weapon_id": 1,
+      "name": "ビームサーベル",
+      "source_count_offset": "0x0c",
+      "base_capacity": 0,
+      "base_en_cost": 0,
+      "record_file": "0x1da28",
+      "mount_word": "0x1",
+      "mount_group_byte": 0,
+      "weapon_slot": 0,
+      "mapped_ammo_index": 255,
+      "natural_current_count": null,
+      "full_weapon_usable": null,
+      "total_battle_en_cost": null
+    },
+    {
+      "weapon_id": 2,
+      "name": "ビームライフル",
+      "source_count_offset": "0x0c",
+      "base_capacity": 10,
+      "base_en_cost": 0,
+      "record_file": "0x1da39",
+      "mount_word": "0x802",
+      "mount_group_byte": 1,
+      "weapon_slot": 1,
+      "mapped_ammo_index": 0,
+      "natural_current_count": null,
+      "full_weapon_usable": null,
+      "total_battle_en_cost": null
+    },
+    {
+      "weapon_id": 3,
+      "name": "バルカン",
+      "source_count_offset": "0x0c",
+      "base_capacity": 5,
+      "base_en_cost": 0,
+      "record_file": "0x1da4a",
+      "mount_word": "0x1003",
+      "mount_group_byte": 2,
+      "weapon_slot": 2,
+      "mapped_ammo_index": 1,
+      "natural_current_count": null,
+      "full_weapon_usable": null,
+      "total_battle_en_cost": null
+    }
+  ],
+  "spans": {
+    "capacity_pack": {
+      "start": "0x800b8718",
+      "end_exclusive": "0x800b8730",
+      "sha256": "bb4bd64c8a24a98e6b00638096564e4342851367b64a6f171d4832ddc5f2a489"
+    },
+    "capacity_reader": {
+      "start": "0x80079eac",
+      "end_exclusive": "0x80079ec8",
+      "sha256": "b2b363593814066d896b2a667b92e5e198d1ccc7b6aebc47aa5524b1f4002a26"
+    },
+    "mount_builder": {
+      "start": "0x800b81a4",
+      "end_exclusive": "0x800b84b8",
+      "sha256": "a12471264632ebdf5f158a1099e68beeef906ab1f61eaa80ab8c212382e599be"
+    },
+    "mapping_wrapper": {
+      "start": "0x8007cc54",
+      "end_exclusive": "0x8007cd28",
+      "sha256": "01ed70614ceca99c36d4b7536accc85012d6aeabc42dc11a2a0447f66edd2f8d"
+    },
+    "list_pointer_helper": {
+      "start": "0x800b61d4",
+      "end_exclusive": "0x800b627c",
+      "sha256": "8d8fbe810c4d1a62caf7641c38681da76099770640f16b4d3b9d321a4726d59e"
+    },
+    "count_initializer": {
+      "start": "0x80079f0c",
+      "end_exclusive": "0x80079fc4",
+      "sha256": "7786d641541ed759457270aa0a7dc5c0f7bb69c5418d12dc2e8165022296f354"
+    },
+    "consume_helper": {
+      "start": "0x80079fc4",
+      "end_exclusive": "0x8007a0d0",
+      "sha256": "7bec608b735213a191b2f10100ae2052ab0a2aa45ce2ec5da6c7073749f9df47"
+    },
+    "resource_gate": {
+      "start": "0x8008c9a0",
+      "end_exclusive": "0x8008ca64",
+      "sha256": "3f9ac8f1a2a795ad8f8a721b36d625c469a078221a65abf4d1c824613d2c8b4f"
+    },
+    "commit_call": {
+      "start": "0x80095a68",
+      "end_exclusive": "0x80095aa0",
+      "sha256": "61a99835fbf53264cc9e4aa74d39c24710fc9ca90123ced079771667b2aaed32"
+    }
+  },
+  "storage": {
+    "base_pointer_cell": "0x8013bd3c",
+    "relative_address": "266 + 18*unit_index + mapped_index",
+    "count_width": 1,
+    "unmanaged_mapping": 255,
+    "effective_weapon_capacity_halfword_offset": "0x08",
+    "effective_capacity_reader": "(halfword >> 5) & 0x3ff",
+    "source_inserted_bits": "5..12 (u8 source)",
+    "weapon_stride": 20,
+    "slot_map_length": 18
+  },
+  "conditions": {
+    "selected_mounts": "No conditional flags; groups0/1/2 map to255/0/1",
+    "mount_builder_initialization": "input unit argument bit80; mapping-only call does not request this",
+    "resource_gate": "Within reached gate: mapped count0 adds denied bit1000/reason1; insufficient EN reason2",
+    "consumption": "Mapped count subtract1 wraps to u8; no local zero clamp",
+    "commit_helper_call": "FB/FC/FD skipped at local call gate; other selected slot OR80 suppresses helper EN write"
+  },
+  "not_established": [
+    "All caller paths and exactly-once consumption",
+    "Natural active unit and resource state",
+    "All eligibility/range/target conditions and cancelled battles",
+    "All special resource contributions",
+    "Final capacity after every modifier",
+    "Native resource adapter"
+  ],
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "resource_adapter_ready": false
+}

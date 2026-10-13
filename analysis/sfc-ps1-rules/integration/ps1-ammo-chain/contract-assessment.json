@@ -1,0 +1,18 @@
+{
+  "existing_state_fields": [
+    "revision",
+    "hp",
+    "applied_exchange_ids"
+  ],
+  "consumption_still_unresolved": true,
+  "can_add_independent_synthetic_resource_projection": true,
+  "can_enable_native_or_integrated_resource_commit": false,
+  "missing": [
+    "Natural actor/slot mapping and current resources",
+    "Complete SFC cost/action rules",
+    "Action-qualified exactly-once consume boundary including miss/cancel",
+    "Explicit ownership avoiding existing PS1 EN/count double application",
+    "SP/morale/flags/events/save and other existing native blockers"
+  ],
+  "existing_hp_contract_modified": false
+}

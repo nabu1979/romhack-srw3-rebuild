@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [PS1の3武器の弾数経路とHP契約への判定](integration/ps1-ammo-chain/README.md): 容量field・装備map・資源検査・1減算、helper EN抑止。host26 tests。人工projectionは可能、自然／native資源commitは未解禁。
+
 - [SFCの3武器の弾数・EN消費経路](integration/sfc-resource-chain/README.md): record+7初期弾数、装備groupの使用検査／1減算、別record+8のEN寄与と0飽和。host27 tests、自然接続・全資格は未確認。
 
 - [PS1武器EN寄与の入力連鎖](integration/ps1-en-chain/README.md): 原EXEの限定静的dataflow、3武器base寄与0、descriptor加算と元/解決後rowの別減算。host21 tests、総消費・資格・原CPU実行は未確認。

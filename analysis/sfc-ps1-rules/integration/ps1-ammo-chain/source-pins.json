@@ -1,0 +1,40 @@
+{
+  "commit": "4a6a465e42a0cbdcf274dafe2717f12fc79ac186",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/scripts/mips_scan.py",
+      "sha256": "abbfbae0b32b0623bc013b49d5bd589cc58d8d26b78aa86b2493f8323ffc09d4",
+      "git_blob_sha": "51521a7f6509fbc60829e424886b226c38283a40"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/space_table.py",
+      "sha256": "15742e194d1c0bd7325eae2bef85796b834d2d4ccabcb4d346e01e864f094670",
+      "git_blob_sha": "c1e2aed17a03b1e843e519037935d183bda312a8"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/resource_chain.py",
+      "sha256": "1fa92959e382e8d27b07853acfe7d96822bca7f6f94a3c232ec8e0da0b26d908",
+      "git_blob_sha": "ace5e3332b4ff83faea57288ab85bf190d87e299"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/evidence.json",
+      "sha256": "73c94a8aaf2923f1ce6a8e648a2e8b87d18f97f67b1dd0c78ac44f93b7eef6f1",
+      "git_blob_sha": "b8df22604bd0e1edd74dd0856d7d156fca58a488"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/ps1-en-chain/evidence.json",
+      "sha256": "f9a89a7bcde7e49a0de1ad74245d911247e7e28549b9ab0a02ee41557a190b7c",
+      "git_blob_sha": "9bade0c84655718f1aec72e3edc1f85bb20bf446"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/shadow-handoff/handoff.py",
+      "sha256": "30381e18cf55fe2949ae3eaa4bdbba3df1c14b02476079521839608a531afe99",
+      "git_blob_sha": "53eb66dd9f1bda56dea819d582b5c2b76793f621"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/shadow-handoff/README.md",
+      "sha256": "fb1c30e3708a75724ae8d875ff1b3be27d61cffff174dc7d4d75feb23fc79f5d",
+      "git_blob_sha": "0a7d912fc46989586aec3b83f9ad512c19e2b82e"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "phase": "PS1 selected ammo chain",
+  "source_commit": "4a6a465e42a0cbdcf274dafe2717f12fc79ac186",
+  "original_hash_gate_passed": true,
+  "original_unchanged_before_after": true,
+  "instruction_gates": 59,
+  "hashed_spans": 9,
+  "host_tests": {
+    "normal": 26,
+    "optimized": 26,
+    "passed": true
+  },
+  "independent_host_audit": {
+    "normal": 26,
+    "optimized": 26,
+    "additional_checks": 66203,
+    "passed": true
+  },
+  "independent_original_audit": {
+    "passed": true,
+    "limits": [
+      "10-bit capacity reader and separate refill helper are author-only source checks",
+      "Descriptor EN writer comes from prior pinned result, not new independent source audit"
+    ]
+  },
+  "repeated_extraction_full_json_equal": true,
+  "hp_contract_assessment": "Independent synthetic projection possible; integrated/native resource commit blocked",
+  "existing_hp_contract_modified": false,
+  "new_cpu_or_game_execution": false,
+  "original_binary_or_private_url_in_publication": false,
+  "remaining": [
+    "Natural actor/slot/current resources",
+    "Complete SFC consumption/action rules",
+    "Exactly-once and miss/cancel boundaries",
+    "Ownership against existing PS1 resource writers",
+    "Other native output prerequisites"
+  ],
+  "review_change": "Added three original instruction gates and bounded span for the10-bit capacity reader after reviewer noted attribution gap"
+}
