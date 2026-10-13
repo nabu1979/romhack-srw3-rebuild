@@ -1,0 +1,50 @@
+{
+  "status": "planned, not executed in this static checkpoint",
+  "goal": "one natural SFC weapon/target-selection episode; stop before battle consumption",
+  "identity": {
+    "scenario": 0,
+    "pilot": 45,
+    "robot": 36,
+    "weapon": 34,
+    "equipment_slot_zero_based": 4,
+    "runtime_unit_index": null,
+    "runtime_cache_index": null
+  },
+  "inputs_not_substituted": [
+    "PS1 EN175",
+    "PS1 unit4/raw2/slot0",
+    "static equipment slot4 as runtime cache index"
+  ],
+  "starting_conditions": [
+    "Exact original SFC hash; existing approved bsnes only",
+    "Disposable emulator state/card/save; originals and user saves unchanged",
+    "Ordinary controller path, no RAM/register injection; no existing natural SFC checkpoint found"
+  ],
+  "records": [
+    "Actual actor/unit identity and controller history",
+    "Runtime list count/order and selected weapon34 entry/cache index, selected reject bit",
+    "Natural currentEN1786+unit index and resource gate; record9=0 bypasses threshold gate",
+    "Selected cache20/40/60/80/A0 with verified index",
+    "0E82 actor index; source1487 and1506; map selector0E9B; actual M/X/D and bank/context",
+    "All candidate1586/1306/1506 values read by this call, with actual byte index; target identity separately",
+    "0098C7 entry/return carry and accepted candidate-vector prefix based on observed writes",
+    "First selected weapon/target UI acceptance or refusal"
+  ],
+  "expected_discriminating_results": [
+    "If weapon34 appears, close actual mount-to-list/cache membership for this episode",
+    "Read natural currentEN and compare to5; low EN rejection is a valid result",
+    "Compare observed call result to bounded predicate only when field domain and CPU-state assumptions are met",
+    "Acceptance closes this one natural input only; rejection is located to the observed stage without forcing success"
+  ],
+  "stop": [
+    "First omission/refusal of weapon34 or target acceptance, before combat execution/consumption",
+    "No broad target search or repeat attempts to force success",
+    "If no supported approved runtime or no bounded natural approach/observer, report exact missing capability",
+    "If unknown category0A/0C/0E or field binding occurs, keep it unknown; do not widen analysis during this observation"
+  ],
+  "not_proven": [
+    "General eligibility or all category names",
+    "SFC totalEN, surcharge/script order or once-commit",
+    "Native integration or chosen product specification"
+  ]
+}

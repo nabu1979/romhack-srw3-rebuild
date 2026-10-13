@@ -1,0 +1,59 @@
+{
+  "phase": 61,
+  "scope": "weapon34 normal target-selection callee; static and host only",
+  "baseline_commit": "f5d67ab91248812dd385940d520cbee1756a745c",
+  "tests": {
+    "normal": {
+      "run": 19,
+      "passed": 19,
+      "skipped": 0,
+      "log_sha256": "56c3aa6667a2ca379fc5364ed7da7bd40cb0eb82d17006b1cd6592588932aa12"
+    },
+    "optimized": {
+      "run": 19,
+      "passed": 19,
+      "skipped": 0,
+      "log_sha256": "d0f3b501a8e76e7e039b701376bdd03806ad5b80422929be6e7d3487d16cd4aa"
+    },
+    "without_original_default_repo": {
+      "run": 19,
+      "passed": 18,
+      "skipped": 1,
+      "log_sha256": "9006cd80786bd1da19b3652fd7c482b34245f493e6ecf4427ac60561ede33803"
+    }
+  },
+  "independent_audit": {
+    "blocking_findings": 0,
+    "two_wording_findings_resolved": true,
+    "private_receipt_sha256": "615f1ba9190680c0db783f92ef8a26caa58069e4e21e230eb9525ddb3f1d2ed9",
+    "predicate_host_comparisons": 1048576,
+    "binary_distance_host_comparisons": 10000,
+    "invalid_field_rejections": 37,
+    "not_original_cpu_execution": true
+  },
+  "saved_input_audit": {
+    "private_receipt_sha256": "c38103c7786867d9988910851d8dae6a98925a8bcdeac1085bad8ecf45d1ded7",
+    "manifests_read": 97,
+    "all_identified_ps1": true,
+    "sfc_natural_capture_found": false,
+    "no_claim_for_unavailable_external_storage": true
+  },
+  "source_pins": {
+    "count": 7,
+    "immutable_commit_full_body_compared": true
+  },
+  "original_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "original_unchanged": true,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "natural_observation": "planned separately; no outcome claimed here",
+  "artifacts": {
+    "README.md": "b65c914e82429cf37849e3c05a3a2752650371156397c8958f70b6fae19b34f2",
+    "evidence.json": "c63676b9b787f4d68f693826753cb329b75b090eb66edce296a7b9de3ce86681",
+    "observation-plan.json": "2013352cf82334667067a4b80b5feb7339ae6303781274dffb3023a615792492",
+    "selection.py": "19aa721669682dc0c75f9c3b0ff264aef8025ea7d572cc0e905f7f9da02d80e6",
+    "source-pins.json": "09fd1fa8ed7d5563084c0a9e0dcfaafeabee8fa4f0bd0d17737fd92d53c3bfe7",
+    "test_selection.py": "97a1f2f9ccd378573414e1334ff1ee44ddb482952ffd5f578ac5c447a11356b1"
+  }
+}

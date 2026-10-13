@@ -1,0 +1,79 @@
+{
+  "kind": "bounded static evidence and host projection; not CPU/game execution",
+  "input_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "weapon_id": 34,
+  "initial_robot_id": 36,
+  "mount_slot": 4,
+  "fields": {
+    "record0": 0,
+    "record4": 1,
+    "record10_11_word": 452
+  },
+  "normal_branch_reason": "M16 load7F7C1F has weapon record0 as high byte; N=0, independent of preceding cache byte",
+  "spans": {
+    "normal_callee": {
+      "file_start": "0x18c7",
+      "file_end_exclusive": "0x1934",
+      "sha256": "57f59c557a1853009a966ed80daf9a35928bd9aa8668d45509e8e604228d5354"
+    },
+    "normal_candidate": {
+      "file_start": "0x19ef",
+      "file_end_exclusive": "0x1a40",
+      "sha256": "a5fd3b74bf5962d1fa565b52cb6e06ccad8c5f100b94c1c53013ca7350cb968a"
+    },
+    "distance": {
+      "file_start": "0x10be",
+      "file_end_exclusive": "0x10df",
+      "sha256": "b9eb1d00d78bcff6c815da485c2ba4f49548b7bad84569ee6e901124c06e3bae"
+    },
+    "mask_table": {
+      "file_start": "0x1a40",
+      "file_end_exclusive": "0x1a4a",
+      "sha256": "e791a73563861637efa8610a8547b2e141a68477e74634cc9aa67d56fefcf6ce"
+    },
+    "existing_cache_copy": {
+      "file_start": "0x17c0",
+      "file_end_exclusive": "0x17ea",
+      "sha256": "ab125286d9451745b179f4170462a77ec182be144a3556b0f6776bc48a48cadc"
+    }
+  },
+  "semantic_anchor_count": 58,
+  "mask_table_words": [
+    28672,
+    3584,
+    448,
+    56,
+    7
+  ],
+  "mask_offsets_passing_freeze34": [
+    4,
+    8
+  ],
+  "map_selector3_effect": "any nonzero selector becomes6, which fails FreezeBeam mask",
+  "normal_loop": "64 even unit indices0..126; write accepted indices to scratch7F7D00; Cset iff no accepted candidates; restore selected-slot X",
+  "distance": "binary 8-bit abs(dx)+abs(dy), sum truncated to uint8; selected maximum1, no explicit minimum check in this path",
+  "entry_assumptions": [
+    "M16/X16 inherited from saved selector; normal binary arithmetic D=0",
+    "selected runtime cache corresponds to weapon34"
+  ],
+  "raw_fields_not_newly_named": [
+    "1487 source relation bits",
+    "1586 candidate presence",
+    "1306 bit4000/exclusion and relation bits",
+    "1307&0E target category"
+  ],
+  "natural_sfc_current_en": null,
+  "natural_runtime_list_membership": null,
+  "natural_candidate_inputs": null,
+  "full_weapon_usable": null,
+  "unresolved_mask_offsets": [
+    10,
+    12,
+    14
+  ],
+  "observed_boundary_is_adopted_spec": false,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "original_unchanged": true
+}
