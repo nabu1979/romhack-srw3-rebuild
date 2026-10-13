@@ -17,6 +17,8 @@
 
 [通常startup所有・disc搬入の有限確認](standalone-owner-plan/README.md)から、次は戦闘adapterだけの別診断媒体を優先する。元heap先頭832 Bの明示予約と既存BOOT+1sector／SYSTEM.CNFだけの移設契約を使い、Z_SMAPを動かさない。UI/cache統合版への追加は広い再配置が必要なため後続。新住所の再assembly・搬入・owner寿命は次gateで、今回新媒体/nativeは0。
 
+[単体live能力adapterのassembly・host gate](standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。全範囲CPU/DMA監視は未実装で、新媒体/nativeは0。次は明示した未対応停止条件でobserverを検証する。
+
 ## 1. 維持するものと、今回の移植対象
 
 - 維持: PS1単品版のマップ・配置。地図の作り直し、SFC座標の移植、配置event変換は対象外。

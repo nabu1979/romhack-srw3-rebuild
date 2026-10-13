@@ -1,0 +1,37 @@
+{
+  "bounded_plan": {
+    "boot_end_after": 230644,
+    "boot_sectors_after": 602,
+    "boot_sectors_before": 601,
+    "boot_start": 230042,
+    "system_bytes": 61,
+    "system_from": 230643,
+    "system_to": 232455,
+    "z_smap_start_unchanged": 230644
+  },
+  "disc_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+  "embedded_original_boot_full_match": true,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "existing_reader_sha256": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+  "game_runs": 0,
+  "input_image_metadata_unchanged": true,
+  "iso_entries": 25,
+  "limits": [
+    "Existing media contract only; no output has been generated.",
+    "Static ISO-unassigned extent is not proof against every direct reader.",
+    "New native loader/copy/owner lifetime remain to be observed."
+  ],
+  "media_outputs": 0,
+  "metadata_sectors": [
+    16,
+    17,
+    22,
+    232089
+  ],
+  "passed": true,
+  "schema": "srw3-standalone-original-transport-readonly-v1",
+  "selected_iso_unassigned_and_original_zero_form1": true,
+  "selected_original_raw_sector_sha256": "55b489fdeb5ccf8016adc5d94e01f53e899fc321b9e4273bbae41b2a2834b880",
+  "selected_sector": 232455,
+  "system_sha256": "0480f482dba3c8f59f2f570924cb5e7328a35fd99e9c3c04eea46950fba8272c"
+}
