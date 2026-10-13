@@ -231,6 +231,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
+- [SFC正EN武器1件の静的連鎖](analysis/sfc-ps1-rules/integration/sfc-positive-en/README.md): ハンドビームID323・基本EN5、実装備group8を確認。局所不足判定→OR準備→byte減算の条件付きfixture。PS1自然EN5例との幅・飽和差を比較し、自然全資格・追加消費順・採用仕様は未確定。
 - [SFCの3武器の弾数・EN消費経路](analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md): サーベルは弾数groupで迂回、ライフル10／バルカン5を1減算。基本EN0と総消費を区別し、SFCの0飽和を確認。host27 tests、自然戦闘と全使用資格は未確認。
 - [PS1武器EN寄与から現在ENへの経路](analysis/sfc-ps1-rules/integration/ps1-en-chain/README.md): record+0Dのu16→effective武器→descriptor加算→現在EN減算を確認。3武器のbase寄与は0、総消費/使用可否は未完成。host21 tests、原CPU実行なし。
 - [方式候補・未決事項・判断に必要な比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)

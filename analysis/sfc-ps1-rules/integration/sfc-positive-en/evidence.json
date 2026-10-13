@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "scope": "One mounted SFC positive-EN record; finite static slices and conditional host-only baseline",
+  "source": {
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "bytes": 1572864,
+    "unchanged": true
+  },
+  "saved_source_pin_count": 12,
+  "legacy_source_pin_count": 5,
+  "instruction_gate_count": 69,
+  "code_spans": {
+    "selection": {
+      "file_start": "0x179a",
+      "file_end_exclusive": "0x18b7",
+      "sha256": "88f25def8ed53efb404fd5f6284d18304931fa61fca782cddddd4f1cdcc19cc9",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "weapon_prepare_prefix": {
+      "file_start": "0x1c66",
+      "file_end_exclusive": "0x1c86",
+      "sha256": "2323d1af13192e78d1b4b600175f653a7840d3a73445a383ef4863e635db1b26",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "normal_counter_prepare": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x151b2",
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "normal_counter_commit": {
+      "file_start": "0x151b2",
+      "file_end_exclusive": "0x15266",
+      "sha256": "7880178c04fdb424a63e8916ef12d53f114c3c0558aaeaebec79287b22a9b756",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "additional_flag_cost": {
+      "file_start": "0x1553c",
+      "file_end_exclusive": "0x1557f",
+      "sha256": "82f059558d2d2e3761fcd78a042948cf804320375e5c38e2ec8dfb988e59e7e3",
+      "entry_m8": false,
+      "entry_x8": false
+    }
+  },
+  "selected_weapon": {
+    "weapon_id": 323,
+    "name": "ハンドビーム",
+    "record_file": "0x24115",
+    "record_pointer_file": "0x231a7",
+    "name_file": "0x37180",
+    "name_sha256": "67bed2903da4325c9156e7811ad8b24324952c58510aa94be94b0eedccc4dfc5",
+    "base_ammo": 0,
+    "base_en_cost": 5,
+    "record9_threshold": 0
+  },
+  "selected_mount": {
+    "robot_record_id": 28,
+    "robot_name": null,
+    "slot": 0,
+    "robot_pointer_file": "0x20ffa",
+    "robot_record_file": "0x21448",
+    "mount_file": "0x2145e",
+    "weapon_id": 323,
+    "ammo_group": 8,
+    "conditional_tail_bit15": false,
+    "mount_sha256": "e8587c7a3951cfa2c372e2edcc4e31d7e1de736f9f2cd0eb5d047bea7d729c64",
+    "natural_runtime_selected": null
+  },
+  "chain": {
+    "record_cost_offset": 8,
+    "selection_copy": "record+8/+9 -> 7F7C80+slot*2",
+    "en_gate": "1786+unit_index low byte >= record+8; only if cost is nonzero",
+    "preparation": "record+8/+9 -> 0EDC; mask low byte; M16 TSB at 0E98 or 0E99",
+    "clean_pair": "M16 STZ 0E98 clears both cost bytes",
+    "commit": "M8 SEC/SBC; carry failure sets 0; byte STA 1786+unit_index",
+    "selected_prepared_word": 5,
+    "selected_clean_base_cost": 5,
+    "total_battle_cost": null,
+    "surcharge_caller_order": null
+  },
+  "synthetic_baseline_cases": [
+    {
+      "current_en": 0,
+      "local_resource_gate": {
+        "ammo_group": 8,
+        "ammo_gate": "bypassed_by_actual_mount",
+        "record9_gate": "bypassed_by_zero_threshold",
+        "base_en_gate_passed": false,
+        "resource_slice_passed": false,
+        "full_weapon_usable": null
+      },
+      "prepared_cost": null,
+      "en_after_one_commit": null,
+      "adjacent_byte_after": null,
+      "natural_observation": false
+    },
+    {
+      "current_en": 4,
+      "local_resource_gate": {
+        "ammo_group": 8,
+        "ammo_gate": "bypassed_by_actual_mount",
+        "record9_gate": "bypassed_by_zero_threshold",
+        "base_en_gate_passed": false,
+        "resource_slice_passed": false,
+        "full_weapon_usable": null
+      },
+      "prepared_cost": null,
+      "en_after_one_commit": null,
+      "adjacent_byte_after": null,
+      "natural_observation": false
+    },
+    {
+      "current_en": 5,
+      "local_resource_gate": {
+        "ammo_group": 8,
+        "ammo_gate": "bypassed_by_actual_mount",
+        "record9_gate": "bypassed_by_zero_threshold",
+        "base_en_gate_passed": true,
+        "resource_slice_passed": true,
+        "full_weapon_usable": null
+      },
+      "prepared_cost": 5,
+      "en_after_one_commit": 0,
+      "adjacent_byte_after": 165,
+      "natural_observation": false
+    },
+    {
+      "current_en": 6,
+      "local_resource_gate": {
+        "ammo_group": 8,
+        "ammo_gate": "bypassed_by_actual_mount",
+        "record9_gate": "bypassed_by_zero_threshold",
+        "base_en_gate_passed": true,
+        "resource_slice_passed": true,
+        "full_weapon_usable": null
+      },
+      "prepared_cost": 5,
+      "en_after_one_commit": 1,
+      "adjacent_byte_after": 165,
+      "natural_observation": false
+    },
+    {
+      "current_en": 255,
+      "local_resource_gate": {
+        "ammo_group": 8,
+        "ammo_gate": "bypassed_by_actual_mount",
+        "record9_gate": "bypassed_by_zero_threshold",
+        "base_en_gate_passed": true,
+        "resource_slice_passed": true,
+        "full_weapon_usable": null
+      },
+      "prepared_cost": 5,
+      "en_after_one_commit": 250,
+      "adjacent_byte_after": 165,
+      "natural_observation": false
+    }
+  ],
+  "order_diagnostic": {
+    "kind": "Synthetic demonstration of unresolved ordering, not natural totals",
+    "surcharge_then_tsb": 21,
+    "tsb_then_surcharge": 25
+  },
+  "model_preconditions": [
+    "65816 native mode; known M/X widths",
+    "Binary arithmetic D=0",
+    "Caller direct-page/data-bank context, side index, and selected mount are correct",
+    "Baseline only: cleared cost pair, no other contributions, exactly one commit"
+  ],
+  "not_established": [
+    "Natural current EN or full weapon eligibility",
+    "Game meaning and full caller order of bit20 +20 cost",
+    "All contributions, all hit/miss/cancel/special paths, exactly-once runtime ownership",
+    "Cross-version weapon correspondence or adopted product behavior"
+  ],
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "design_adoption": false
+}

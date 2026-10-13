@@ -1,0 +1,76 @@
+{
+  "validation_date_utc": "2026-10-13",
+  "normal_tests": {
+    "count": 21,
+    "status": "passed"
+  },
+  "optimized_tests": {
+    "count": 21,
+    "status": "passed"
+  },
+  "test_kind": "self-authored host models and read-only exact-original extraction; no CPU execution",
+  "coverage": {
+    "en_gate_values": 256,
+    "debit_cost5_en_and_adjacent_byte_pairs": 65536,
+    "known_code_ranges": 5,
+    "instruction_gates": 69
+  },
+  "source_unchanged": true,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "design_adoption": false,
+  "artifacts": [
+    {
+      "path": "positive_en.py",
+      "sha256": "fe2349af224573c9be4cddd5ab9493cd97bf102560fe5e149d8c875f597745ca"
+    },
+    {
+      "path": "test_positive_en.py",
+      "sha256": "5dcd0a59b63d95a3863e66510ed88182a36f0e11f10e35e0a2847ed79c3fa233"
+    },
+    {
+      "path": "README.md",
+      "sha256": "691327768516e6ee4b056934e2969b171906131b84bc2eec4d078dc6e04b7065"
+    },
+    {
+      "path": "source-pins.json",
+      "sha256": "8fd070e971ca1521cfbbeaa8db174fa14ab70c760f3df86144813222249a3032"
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "d041b4fcb6d346c7e32c378a11beb1d0eb687407fbdd4e9a703f966bda2e10bc"
+    }
+  ],
+  "source_inputs_via_environment": [
+    "SFC_REPO",
+    "SFC_ROM"
+  ],
+  "independent_review": {
+    "verdict": "pass_for_one_named_weapon_conditional_static_en_chain_only",
+    "blocking_findings": 0,
+    "additional_finite_assertions": 794,
+    "source_pin_tamper_rejected": true,
+    "code_sha256": "fe2349af224573c9be4cddd5ab9493cd97bf102560fe5e149d8c875f597745ca",
+    "reviewed_frozen_readme_sha256": "7b5f65cc741e1165e99a32e51a53bb8d7d5021e990bf79e7056088de74e1f94f",
+    "post_review_doc_changes": "Added verified source commit anchoring and explicit bug/adoption classification only; code, tests, pins and evidence unchanged"
+  },
+  "staged_verification": {
+    "normal_passed": 21,
+    "optimized_passed": 21,
+    "exact_source_extraction_byte_equal": true,
+    "without_original_normal": {
+      "passed": 20,
+      "skipped": 1
+    },
+    "without_original_optimized": {
+      "passed": 20,
+      "skipped": 1
+    },
+    "source_pin_tree_commit": "f6d1b1a27b0a051612c309c4f71013e8637c1f29",
+    "direct_source_pins": 12,
+    "inherited_source_pins": 5,
+    "unique_source_files": 15,
+    "sha256_and_git_blob_sha_verified": true
+  }
+}
