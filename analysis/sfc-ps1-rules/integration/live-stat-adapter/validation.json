@@ -1,0 +1,501 @@
+{
+  "layout": {
+    "schema_version": 1,
+    "status": "FAIL_CAPACITY",
+    "function_capacity_bytes": 1652,
+    "code_bytes": 2296,
+    "data_bytes": 40,
+    "data_source_bytes": 38,
+    "complete_candidate_bytes": 2336,
+    "excess_bytes": 684,
+    "compacted_builder_bytes": 788,
+    "native_guard_and_lookup_bytes": 764,
+    "sfc_core_bytes": 124,
+    "original_fallback_bytes": 312,
+    "compacted_tail_bytes": 308,
+    "candidate_sha256": "0d1feea4944d29fe859712c712ad0dbad37bddccb2cffab99e1119acc3af01ac",
+    "new_stores": 0,
+    "new_stack_bytes": 0,
+    "new_persistent_state_bytes": 0,
+    "supported_levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supported_space_mode": 9,
+    "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "candidate_fits": false,
+    "installable_candidate_emitted": false,
+    "exe_media_writes": 0,
+    "native_runs": 0,
+    "abstract_layout_only": true,
+    "table_formats": [
+      "8 rows: u8 attack,u8 joint,u16 defense",
+      "2 u16 weapon base power",
+      "2 u8 weapon percent",
+      "2 bytes alignment"
+    ],
+    "byte_sections": [
+      {
+        "name": "saved_actual_caller",
+        "category": "required_native_selection",
+        "start": 2147989676,
+        "bytes": 20
+      },
+      {
+        "name": "direction_slot_result_weapon_setup",
+        "category": "required_native_selection",
+        "start": 2147989696,
+        "bytes": 112
+      },
+      {
+        "name": "saved_result_pointer",
+        "category": "previous_native_diagnostic",
+        "start": 2147989808,
+        "bytes": 16
+      },
+      {
+        "name": "half_linked_neutrality",
+        "category": "previous_observer_profile",
+        "start": 2147989824,
+        "bytes": 32
+      },
+      {
+        "name": "result_flags",
+        "category": "previous_native_diagnostic",
+        "start": 2147989856,
+        "bytes": 16
+      },
+      {
+        "name": "selected_weapon_id",
+        "category": "required_native_selection",
+        "start": 2147989872,
+        "bytes": 16
+      },
+      {
+        "name": "existing_live_base_loads",
+        "category": "required_native_selection",
+        "start": 2147989888,
+        "bytes": 20
+      },
+      {
+        "name": "enemy_packed_actor_row_and_space",
+        "category": "required_native_selection",
+        "start": 2147989908,
+        "bytes": 20
+      },
+      {
+        "name": "enemy_neutral_status",
+        "category": "previous_observer_profile",
+        "start": 2147989928,
+        "bytes": 16
+      },
+      {
+        "name": "enemy_robot_id_and_zero_variant_hp",
+        "category": "required_native_selection",
+        "start": 2147989944,
+        "bytes": 20
+      },
+      {
+        "name": "enemy_zero_other_upgrades_and_parts",
+        "category": "required_native_selection",
+        "start": 2147989964,
+        "bytes": 40
+      },
+      {
+        "name": "enemy_pilot_row_and_id",
+        "category": "required_native_selection",
+        "start": 2147990004,
+        "bytes": 32
+      },
+      {
+        "name": "enemy_level_range",
+        "category": "required_native_selection",
+        "start": 2147990036,
+        "bytes": 24
+      },
+      {
+        "name": "enemy_level_row_address",
+        "category": "prepared_stat_lookup",
+        "start": 2147990060,
+        "bytes": 16
+      },
+      {
+        "name": "enemy_live_morale_domain",
+        "category": "bounded_source_numeric_domain",
+        "start": 2147990076,
+        "bytes": 20
+      },
+      {
+        "name": "gm_packed_actor_row_and_space",
+        "category": "required_native_selection",
+        "start": 2147990096,
+        "bytes": 20
+      },
+      {
+        "name": "gm_neutral_status",
+        "category": "previous_observer_profile",
+        "start": 2147990116,
+        "bytes": 16
+      },
+      {
+        "name": "gm_robot_id_and_zero_variant_hp",
+        "category": "required_native_selection",
+        "start": 2147990132,
+        "bytes": 32
+      },
+      {
+        "name": "gm_zero_other_upgrades_and_parts",
+        "category": "required_native_selection",
+        "start": 2147990164,
+        "bytes": 40
+      },
+      {
+        "name": "gm_pilot_row_and_id",
+        "category": "required_native_selection",
+        "start": 2147990204,
+        "bytes": 32
+      },
+      {
+        "name": "gm_level_range",
+        "category": "required_native_selection",
+        "start": 2147990236,
+        "bytes": 24
+      },
+      {
+        "name": "gm_level_row_address",
+        "category": "prepared_stat_lookup",
+        "start": 2147990260,
+        "bytes": 16
+      },
+      {
+        "name": "gm_live_morale_domain",
+        "category": "bounded_source_numeric_domain",
+        "start": 2147990276,
+        "bytes": 20
+      },
+      {
+        "name": "space_mode_tile_and_factor",
+        "category": "required_native_selection",
+        "start": 2147990296,
+        "bytes": 52
+      },
+      {
+        "name": "attacker_defender_row_selection",
+        "category": "prepared_stat_lookup",
+        "start": 2147990348,
+        "bytes": 68
+      },
+      {
+        "name": "prepared_raw_morale_agreement",
+        "category": "previous_observer_profile",
+        "start": 2147990416,
+        "bytes": 24
+      },
+      {
+        "name": "sfc_scalar_arithmetic",
+        "category": "arithmetic",
+        "start": 2147990440,
+        "bytes": 124
+      }
+    ],
+    "labels": {
+      "fallback": "0x8007bc24",
+      "tail": "0x8007bd5c",
+      "guard": "0x8007b8ac",
+      "enemy": "0x8007b908",
+      "direction_ready": "0x8007b930",
+      "enemy_prepared": "0x8007bb78",
+      "prepared_ready": "0x8007bb90",
+      "sfc": "0x8007bba8",
+      "divide_core": "0x8007bc14"
+    }
+  },
+  "static": {
+    "code_instructions": 574,
+    "data_not_decoded_as_code": true,
+    "load_branch_hilo_delays": "pass",
+    "helper_target_order_unchanged": true,
+    "original_store_abi_sequence_unchanged": true,
+    "fallback_bytes_identical": true,
+    "temporary_liveness": "pass",
+    "new_stores": 0
+  },
+  "finite": {
+    "arithmetic_cases": 224,
+    "negative_cases": 61,
+    "negative_case_names": [
+      "caller_0x8007c69c",
+      "caller_0x8008d5a8",
+      "caller_0x80093f0c",
+      "caller_0x80094034",
+      "caller_0x87654320",
+      "result_0x0",
+      "result_0xdeadbeef",
+      "result_0x8013c108",
+      "flags_0",
+      "flags_1",
+      "flags_4",
+      "flags_6",
+      "flags_7",
+      "flags_65535",
+      "half",
+      "linked",
+      "weapon_id",
+      "attacker",
+      "defender",
+      "weapon_slot",
+      "tile",
+      "factor",
+      "enemy_unit",
+      "enemy_status",
+      "enemy_robot",
+      "enemy_variant_hp",
+      "enemy_upgrade_part_4",
+      "enemy_upgrade_part_6",
+      "enemy_upgrade_part_18",
+      "enemy_upgrade_part_19",
+      "enemy_upgrade_part_20",
+      "enemy_upgrade_part_21",
+      "enemy_pilot_row",
+      "enemy_pilot",
+      "enemy_level_0",
+      "enemy_level_5",
+      "enemy_level_99",
+      "enemy_level_255",
+      "enemy_morale_201",
+      "enemy_morale_255",
+      "gm_unit",
+      "gm_status",
+      "gm_robot",
+      "gm_variant_hp",
+      "gm_upgrade_part_4",
+      "gm_upgrade_part_6",
+      "gm_upgrade_part_18",
+      "gm_upgrade_part_19",
+      "gm_upgrade_part_20",
+      "gm_upgrade_part_21",
+      "gm_pilot_row",
+      "gm_pilot",
+      "gm_level_0",
+      "gm_level_5",
+      "gm_level_99",
+      "gm_level_255",
+      "gm_morale_201",
+      "gm_morale_255",
+      "terrain_mode",
+      "prepared_attack_mismatch",
+      "prepared_defense_mismatch"
+    ],
+    "representative": [
+      {
+        "side": 0,
+        "gm_level": 2,
+        "enemy_level": 4,
+        "ma": 100,
+        "md": 100,
+        "core": 325
+      },
+      {
+        "side": 1,
+        "gm_level": 2,
+        "enemy_level": 4,
+        "ma": 100,
+        "md": 100,
+        "core": 357
+      }
+    ]
+  },
+  "fallback": {
+    "cases": 500,
+    "known_callers": 5,
+    "all_original_core_and_live_registers_equal": true
+  },
+  "whole": {
+    "cases": 81,
+    "sfc_cases": 32,
+    "fallback_cases": 49,
+    "helper_order_arguments_equal": true,
+    "all_writes_equal": true,
+    "callee_stack_return_restored": true,
+    "host_abstract_coordinates_only": true
+  },
+  "source_bundle": {
+    "schema_version": 1,
+    "source_sha256": {
+      "sfc_rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "ps1_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "terrain": {
+      "semantic": "space",
+      "ps1_slot": 3,
+      "sfc_slot": 1
+    },
+    "growth_terms_policy": "L",
+    "weapon_upgrade_policy": "excluded",
+    "actors": [
+      {
+        "ps1_robot_id": 211,
+        "ps1_pilot_id": 170,
+        "ps1_weapon_id": 784,
+        "sfc_robot_id": 115,
+        "sfc_pilot_alias_ids": [
+          20
+        ],
+        "sfc_weapon_id": 178,
+        "pilot_identity_policy": "shared_record_alias_set",
+        "pilot_unique_record_count": 1,
+        "source_record_offsets": {
+          "robot": 139025,
+          "pilot": 131866,
+          "weapon": 146029
+        },
+        "space_ranks": {
+          "pilot": 6,
+          "robot": 6,
+          "weapon": 7
+        },
+        "rows": [
+          {
+            "level": 1,
+            "attack_byte": 14,
+            "defense_value": 185,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 2,
+            "attack_byte": 16,
+            "defense_value": 187,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 3,
+            "attack_byte": 18,
+            "defense_value": 189,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 4,
+            "attack_byte": 20,
+            "defense_value": 191,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          }
+        ]
+      },
+      {
+        "ps1_robot_id": 224,
+        "ps1_pilot_id": 322,
+        "ps1_weapon_id": 825,
+        "sfc_robot_id": 135,
+        "sfc_pilot_alias_ids": [
+          161,
+          169
+        ],
+        "sfc_weapon_id": 51,
+        "pilot_identity_policy": "shared_record_alias_set",
+        "pilot_unique_record_count": 1,
+        "source_record_offsets": {
+          "robot": 139671,
+          "pilot": 134744,
+          "weapon": 144505
+        },
+        "space_ranks": {
+          "pilot": 6,
+          "robot": 7,
+          "weapon": 7
+        },
+        "rows": [
+          {
+            "level": 1,
+            "attack_byte": 12,
+            "defense_value": 167,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 2,
+            "attack_byte": 14,
+            "defense_value": 169,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 3,
+            "attack_byte": 16,
+            "defense_value": 171,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 4,
+            "attack_byte": 17,
+            "defense_value": 173,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          }
+        ]
+      }
+    ],
+    "table_layout": {
+      "row_format": "<BBH",
+      "row_fields": [
+        "attack_byte",
+        "joint_percent",
+        "defense_value"
+      ],
+      "row_size": 4,
+      "actor_order_ps1_robot_ids": [
+        211,
+        224
+      ],
+      "actor_row_offsets": [
+        0,
+        16
+      ],
+      "level_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weapon_base_power_format": "<HH",
+      "weapon_base_power_offset": 32,
+      "weapon_percent_format": "<BB",
+      "weapon_percent_offset": 36,
+      "total_bytes": 38
+    }
+  },
+  "native_execution": false,
+  "media_created": false,
+  "helper_bodies_executed": false,
+  "unit_tests": {
+    "normal": 19,
+    "optimized": 19,
+    "normal_optimized_aggregates_identical": true
+  },
+  "independent_review": {
+    "added_instructions": 222,
+    "syntactic_paths": 72,
+    "current_layout": "pass_with_scope",
+    "future_padding_bug": "fixed_and_regression_tested"
+  }
+}

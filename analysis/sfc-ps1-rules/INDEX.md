@@ -8,6 +8,8 @@
 
 ## ファイル
 
+- live ID/levelからSFC準備値を生成する[限定adapter](integration/live-stat-adapter/README.md)は、2機体・2pilot・2武器の宇宙/L1〜4でhost比較が成立し、旧325/357を再現した。19 tests（通常/-O）、224算術条件・61拒否条件・5caller対象外500条件・全関数81条件を確認。ただしcode/data2336Bは元1652Bを684B超え、native起動・媒体生成は0。容量不成立はこの案の結果であり、移植一般の不可能性とは扱わない。
+
 - [正EN武器の自然1往復](ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
 
 - [固定actorと資源writerのhost shadow契約](integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。

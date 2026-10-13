@@ -200,6 +200,8 @@ SFC版『第3次』は容量が小さいため通常のZIPのまま保管する�
 
 **2026-10-13 録画訂正:** 旧動画の10ms粒度PCM時刻による不均等なコマ間隔を確認。[新規の全VSync収録・実音声の訂正版](analysis/ps1-ui/episode-title/recording-correction/README.md)は原版／改造版の取得あり・なし4起動で負荷を比較し、3365／3205枚を欠落なく等間隔に表示した。音声速度は変更せず、約33msの短期同期残差と約1.5%のwall遅延は明示する。演出確認用で、実機性能の合格ではない。
 
+訂正版の映像は2026-10-13に本人が「とても良い」と肯定した。演出・音楽・滑らかさの確認は受入れ済み。実機性能やsample-exact同期の保証とは分ける。
+
 [統合実装・限定照合・動画検証](analysis/ps1-ui/episode-title/native-title-cache-integration/REPORT_ja.md)、[前段cache単独A/Bと失敗経緯](analysis/ps1-ui/episode-title/index-cache-native/REPORT_ja.md)、[前段の全RAM差と限界](analysis/ps1-ui/episode-title/index-cache-native-differences/REPORT_ja.md)。repoには自作code・集約・hashのみを保存し、原binaryや詳細frame/call記録は含めない。
 
 ## リポジトリ上の扱い
@@ -233,6 +235,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
+- live ID/levelからSFC準備値を生成する[限定adapter](analysis/sfc-ps1-rules/integration/live-stat-adapter/README.md)は、2機体・2pilot・2武器の宇宙/L1〜4でhost比較が成立し、旧325/357を再現した。19 tests（通常/-O）、224算術条件・61拒否条件・5caller対象外500条件・全関数81条件を確認。ただしcode/data2336Bは元1652Bを684B超え、native起動・媒体生成は0。容量不成立はこの案の結果であり、移植一般の不可能性とは扱わない。
 - [追加1交戦後の通常save/card load]( analysis/sfc-ps1-rules/integration/gm-one-exchange-save-load/README.md): 固定native診断の続きに元fallbackの1交戦（335/330、commit1）だけを通し、通常save→snapshotなしcold起動を起点にしたcard load→map cursor操作を確認。保存前後はGM HP240/EN80/弾数6、元敵443/96、追加敵470/94が一致。追加交戦後の実値であり、575/443のまま保存した試験ではない。単一processを無snapshotで通したという意味でもない。
 - [GM診断後の通常保存への到達確認](analysis/sfc-ps1-rules/integration/gm-postbattle-save-load/README.md): 戦闘後snapshot/cardを保全して300 frames進めたところ、次の敵の反撃選択へ到達。新actual/commitは0、固定HP575/443・EN80/91・弾数7とcardsは不変。通常save/cold loadは未到達。当時の停止記録を保存成功には扱わない。その後、追加1交戦を元fallbackで通す限定継続は上記の続編で確認。
 - [固定GM一往復のnative接続](analysis/sfc-ps1-rules/integration/gm-native-diagnostic/README.md): 別名媒体の新規起動から固定1往復を実行し、SFC由来係数×実気力で325/357を本体計算。表示HP900→575／800→443、元HP writer各1回・commit1回、EN91/80維持、弾数8→7一回とmap帰還を確認。外部結果注入なし。命中/予測等はPS1に残る配布不可の診断版で、汎用移植は未完了。戦闘後の通常保存は上記の追加1交戦後の続編を参照。
