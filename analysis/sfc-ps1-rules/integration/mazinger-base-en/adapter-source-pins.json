@@ -1,0 +1,32 @@
+{
+  "basis": "Saved self-authored evidence only; no original ROM/RAM reads by adapter",
+  "repo_sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/resource-shadow/resource_shadow.py",
+      "sha256": "0c4e842b899a07e061e2b3d784308580ba73564206dd09b15ae155a4fb668a1a"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/resource-shadow/results.json",
+      "sha256": "bf73b2ad41e631131f5f1301e610b3cdacaef2fd144f88b24b3c73d89c8331c7"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-positive-en/evidence.json",
+      "sha256": "d041b4fcb6d346c7e32c378a11beb1d0eb687407fbdd4e9a703f966bda2e10bc"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-en-surcharge/flag-evidence.json",
+      "sha256": "d99d195e8f9f0a30ea182acf69fb03ca07cbb7ccc3580790d28b5c1d6014cc75"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-en-surcharge/order-evidence.json",
+      "sha256": "f638191dacc5c5519be27fa49c2dbc81c49a6c89f8890b104adb3f9cc820b6e7"
+    }
+  ],
+  "sibling_sources": [
+    {
+      "path": "mapping-evidence.json",
+      "sha256": "978fdbb9eac53168ec184db30eff176468a60055f66ea487b56917cb25b1accf"
+    }
+  ],
+  "delegated_ps1_source_files": 7
+}

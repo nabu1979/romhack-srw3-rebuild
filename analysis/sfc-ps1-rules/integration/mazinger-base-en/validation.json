@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scope": "Same-name fixed-table match and conditional EN-only host connection",
+  "baseline_commit": "437242fe55cd52db4f3db6d43fb961dfb90c9b4a",
+  "stage_tests": {
+    "with_original_normal": {
+      "tests": 54,
+      "passed": 54,
+      "skipped": 0
+    },
+    "with_original_optimized": {
+      "tests": 54,
+      "passed": 54,
+      "skipped": 0
+    },
+    "without_original_normal": {
+      "tests": 54,
+      "passed": 53,
+      "skipped": 1
+    },
+    "without_original_optimized": {
+      "tests": 54,
+      "passed": 53,
+      "skipped": 1
+    },
+    "unchanged_resource_shadow_each_mode": 86
+  },
+  "independent_review": {
+    "blocking_findings": 0,
+    "additional_checks": 5,
+    "audit_sha256": "ad4b7617fd0cbbb941b2073d754f8bc84cd78511a0c525574a78e0074e1fbb81",
+    "original_extraction_in_review": false
+  },
+  "original_extraction": "root and mapping author verified; reviewer skipped original",
+  "root_saved_source_pins_verified_against_baseline_tree": 19,
+  "adapter_result_full_text_regenerated_equal": true,
+  "root_five_selected_glyph_visual_check": true,
+  "original_sfc_sha256_unchanged": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "natural_sfc_total_en": null,
+  "design_adoption": false,
+  "artifacts": [
+    {
+      "path": "README-adapter.md",
+      "sha256": "762697f5c39a8bf6be1f2c5d97e7f1a8517f855666be0a55ac09bc403479c210"
+    },
+    {
+      "path": "README-mapping.md",
+      "sha256": "e5a6757f620239d7dd6e9160a3f0ce51fab7cb7ed72b9f40bd2bd6af742f0836"
+    },
+    {
+      "path": "README.md",
+      "sha256": "830edb74151394a1715bb8fe58e1a2f050c31ba3c80374bd49de354972b81291"
+    },
+    {
+      "path": "adapter-results.json",
+      "sha256": "e07a0f8b3fb598d0245441bc91c3b60e4b021335d1261199efdf8e1476b1aef6"
+    },
+    {
+      "path": "adapter-source-pins.json",
+      "sha256": "fd70ee7018cd3f19633f428851171ba91314871565dc841cc7020d1edeb969a4"
+    },
+    {
+      "path": "adapter-validation.json",
+      "sha256": "4cc81d8d3320c9d012b0cb9e7b41e83a5555414dfb2fac943042dc9daa19f8b1"
+    },
+    {
+      "path": "adapter.py",
+      "sha256": "898ce3da7325bc550f1238ab16ebc95589fad101c4ecea5d1d44cab2ec4a9f0d"
+    },
+    {
+      "path": "mapping-evidence.json",
+      "sha256": "978fdbb9eac53168ec184db30eff176468a60055f66ea487b56917cb25b1accf"
+    },
+    {
+      "path": "mapping-validation.json",
+      "sha256": "84bb6fc37414ca23477c7f24674a42aeedfe219f304b6728411d273ad170a44e"
+    },
+    {
+      "path": "mapping.py",
+      "sha256": "2783adc4ae2d02a58154776c4db0203142306ef72afba331db3c2b52642e9f3f"
+    },
+    {
+      "path": "source-pins.json",
+      "sha256": "710cdea15b0757e4487351c6e3fec7ce34293053497779065f6da37d7fb69c72"
+    },
+    {
+      "path": "test_adapter.py",
+      "sha256": "08fd6e20e7b48a324eee4d36105a6a73d86ff6b57ee898dcf0920d000372cc1e"
+    },
+    {
+      "path": "test_mapping.py",
+      "sha256": "41afec4be8e23869913ac408b9e1b4675e9d0fbf352d2293ca7d7cff2652d564"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "scope": "SRW3 conditional HOST basic-EN-only candidate; no natural SFC battle claim",
+  "sources": {
+    "saved_ps1_source_files": 7,
+    "adapter_pins": 6,
+    "ps1_en_before": 175,
+    "ps1_en_after": 170,
+    "sfc_common_base_en": 5,
+    "sfc_robot_variant": null,
+    "natural_sfc_current_en": null,
+    "natural_sfc_total_en": null,
+    "adopted_spec": "not_confirmed"
+  },
+  "common_projection": {
+    "robot_candidates": [
+      36,
+      37
+    ],
+    "weapon_id": 34,
+    "base_en": 5,
+    "robot_slots": [
+      [
+        36,
+        4
+      ],
+      [
+        37,
+        3
+      ]
+    ],
+    "mapping_kind": "common_base_en_only_variant_unresolved"
+  },
+  "assumptions": {
+    "cleared_cost_pair": "explicit_host_fixture_assumption_not_natural_observation",
+    "no_additional_defense_en": "explicit_host_fixture_assumption_not_natural_observation",
+    "no_other_en_contributions": "explicit_host_fixture_assumption_not_natural_observation",
+    "full_ordinary_eligibility_assumed": "explicit_host_fixture_assumption_not_natural_observation",
+    "no_special_behavior": "explicit_host_fixture_assumption_not_natural_observation",
+    "one_ordinary_commit": "explicit_host_fixture_assumption_not_natural_observation"
+  },
+  "comparison": {
+    "shared_ps1_before_en": 175,
+    "saved_ps1_receipt_after_en": 170,
+    "conditional_sfc_candidate_after_en": 170,
+    "independent_branches": true,
+    "equality_proves_natural_total": false
+  },
+  "candidate": {
+    "en_write": {
+      "target": {
+        "side": 0,
+        "entity_token": "fixture:mazinger4:row2",
+        "unit_index": 4,
+        "raw_row": 2,
+        "weapon_slot": 0,
+        "ammo_mapping": 255,
+        "raw_robot_word": 30,
+        "pilot_row_index": 2
+      },
+      "before": 175,
+      "cost": 5,
+      "after": 170,
+      "modeled_en_bits": 8,
+      "writer": "host-sfc-basic-en-only"
+    },
+    "hp_before": [
+      3000,
+      800
+    ],
+    "hp_after": [
+      3000,
+      800
+    ],
+    "enemy_en_passthrough": 95,
+    "enemy_sfc_rule_evaluated": false,
+    "commit_count": 1,
+    "applied_observation_ids": [
+      "fixture:positive-en-handoff:clean-mazinger:commit1"
+    ]
+  },
+  "original_ps1_profile_modified": false,
+  "natural_sfc_current_en": null,
+  "natural_sfc_total_en": null,
+  "adopted_spec": "not_confirmed",
+  "native_output_available": false
+}

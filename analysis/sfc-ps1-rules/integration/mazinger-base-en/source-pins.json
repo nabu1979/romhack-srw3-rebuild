@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/name_evidence.py",
+      "sha256": "8405119db5896b70af56263c638ec61037fab9289ee95a5bc0d8a9ab2e265ea4"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "sha256": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/terrain_contract.py",
+      "sha256": "872a024be6ce7b7c7e2b34c24e7aaf1214361da28f56931a19e0266d4f792950"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/spirit-hit/REPORT_ja.md",
+      "sha256": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-positive-en/positive_en.py",
+      "sha256": "fe2349af224573c9be4cddd5ab9493cd97bf102560fe5e149d8c875f597745ca"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-positive-en/README.md",
+      "sha256": "691327768516e6ee4b056934e2969b171906131b84bc2eec4d078dc6e04b7065"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/README.md",
+      "sha256": "2e117a0bdc0e06c04cbe780e05e8a0d012ad8c3fb4d15fec7a308268fdf2c1d9"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/clean-mazinger.json",
+      "sha256": "1c24614a4e290210695e12beb1880832b0df3801842c76f8edeb1812c23a17c0"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/selected-weapon-fields.json",
+      "sha256": "20262e95206803631825962dcb635f3b1f3dd19ccc16aaf7b38c55537de12384"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "normal_tests": {
+    "count": 20,
+    "passed": 20,
+    "skipped": 0,
+    "log_sha256": "61821b9f166aaf567e913070bfad2e35bdf8a5472ff30cdd063f1f6bac6538a9"
+  },
+  "optimized_tests": {
+    "count": 20,
+    "passed": 20,
+    "skipped": 0,
+    "log_sha256": "78e31b46359adc651f513d6ea931939f1ac38588a56c2a0ead46f466d36b28cc"
+  },
+  "original_extraction_repeated_and_equal": true,
+  "original_hash_before_after": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_pin_count": 10,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "publication_allowlist": [
+    "mapping.py",
+    "test_mapping.py",
+    "mapping-evidence.json",
+    "source-pins.json",
+    "README-mapping.md",
+    "mapping-validation.json"
+  ],
+  "artifacts": [
+    {
+      "path": "mapping.py",
+      "sha256": "2783adc4ae2d02a58154776c4db0203142306ef72afba331db3c2b52642e9f3f"
+    },
+    {
+      "path": "test_mapping.py",
+      "sha256": "41afec4be8e23869913ac408b9e1b4675e9d0fbf352d2293ca7d7cff2652d564"
+    },
+    {
+      "path": "mapping-evidence.json",
+      "sha256": "978fdbb9eac53168ec184db30eff176468a60055f66ea487b56917cb25b1accf"
+    },
+    {
+      "path": "source-pins.json",
+      "sha256": "710cdea15b0757e4487351c6e3fec7ce34293053497779065f6da37d7fb69c72"
+    },
+    {
+      "path": "README-mapping.md",
+      "sha256": "e5a6757f620239d7dd6e9160a3f0ce51fab7cb7ed72b9f40bd2bd6af742f0836"
+    }
+  ]
+}
