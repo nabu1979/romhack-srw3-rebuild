@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [PS1武器EN寄与の入力連鎖](integration/ps1-en-chain/README.md): 原EXEの限定静的dataflow、3武器base寄与0、descriptor加算と元/解決後rowの別減算。host21 tests、総消費・資格・原CPU実行は未確認。
+
 - [3武器の分類role・使用資格・消費field](integration/amuro-weapon-fields/README.md): 固定15値と既得consumer意味の対応。資格/消費は未完成、具体的な追加解析対象を記録。host22 tests。
 
 - [アムロ／ガンダム／3武器の宇宙適応表](integration/amuro-space-table/README.md): 同じ正本の固定12値、SFC合成100/PS1合成120、武器100。旧人工L8との純計算一致。host24 tests、自然接続の証明なし。

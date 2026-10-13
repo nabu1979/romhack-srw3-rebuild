@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-10-13",
+  "tests": {
+    "unique_host_tests": 21,
+    "normal_passed": 21,
+    "optimized_passed": 21,
+    "independent_normal_passed": 21,
+    "independent_optimized_passed": 21,
+    "modular_subtraction_combinations_inside_one_test": 48,
+    "source_pins": 5
+  },
+  "static_verification": {
+    "instruction_gates": 57,
+    "span_hashes": 4,
+    "descriptor_pointers": 4,
+    "exact_source_runs": 2,
+    "full_evidence_json_equal": true,
+    "source_unchanged": true,
+    "independent_main_span_words": 924,
+    "independent_caller_snippet_words": 64
+  },
+  "read_only_scope": "Selected weapon builder, descriptor builder/caller initialization, EN commit handler; no TIM/native-skip/parser work",
+  "selected_weapon_base_en_costs": [
+    0,
+    0,
+    0
+  ],
+  "total_battle_consumption_complete": false,
+  "resource_adapter_ready": false,
+  "new_original_code_analysis": true,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "review_notes": [
+    "Aliased role rows subtract sequentially",
+    "No local clamp or once-only guarantee",
+    "Descriptor starts cleared but later contributions remain unproved",
+    "CLI writes new evidence only; original-input writes prohibited"
+  ],
+  "source_files": {
+    "README.md": "dcab00d4ad5748c05e0c42e764a4c680cf46fe1e9a3a75fc00253056a3502576",
+    "en_chain.py": "4aaaf82716a0184006be832394a018b7a10375edf6288a6eb7a914d83209b2ab",
+    "evidence.json": "f9a89a7bcde7e49a0de1ad74245d911247e7e28549b9ab0a02ee41557a190b7c",
+    "model-cases.json": "b572e08bf1dc10cf96eb2885fc179d3d1023ff97a75b11c2b159dc73833f380c",
+    "source-pins.json": "136a57d525a145a4511f880c826883a90cea7d489cc90794181a6c372178b1e8",
+    "test_en_chain.py": "e4f2df6d133c73bc20e048e39dfdaf2c07df67d6ecc1fc315a65cdbc70a2b238"
+  }
+}

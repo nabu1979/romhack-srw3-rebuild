@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_unchanged": true,
+  "instruction_gates": {
+    "weapon_cost_field": 10,
+    "descriptor_initialization": 8,
+    "descriptor_weapon_addition": 13,
+    "commit_original_side": 16,
+    "commit_resolved_side": 10
+  },
+  "instruction_gate_count": 57,
+  "spans": {
+    "weapon_builder": {
+      "start": "0x800b84b8",
+      "end_exclusive": "0x800b8888",
+      "sha256": "01164300350aef117c071964031c722966e9236cb30f7cf55e1193c3b7d56ec3"
+    },
+    "descriptor_builder": {
+      "start": "0x80094c70",
+      "end_exclusive": "0x8009510c",
+      "sha256": "c916cc888728c5961df0a821b0f356a8040de1fe8d1ad49bbaf56a0cf45e187c"
+    },
+    "descriptor_caller": {
+      "start": "0x8009426c",
+      "end_exclusive": "0x80094c70",
+      "sha256": "79d049a94afc6e47bba9425ebee7a92f7c4100d36771c5982a88d587f87ec7ff"
+    },
+    "commit_handler": {
+      "start": "0x800957a8",
+      "end_exclusive": "0x80095dac",
+      "sha256": "b248219f1c6c86a77487dbf863acdb151ebb26fd76826b6bfc47ebaed6002dd1"
+    }
+  },
+  "selected_weapons": [
+    {
+      "weapon_id": 1,
+      "name": "ビームサーベル",
+      "record_file": "0x1da28",
+      "base_weapon_en_cost": 0,
+      "qualification_raw": 0,
+      "total_battle_en_cost": null,
+      "ammo_cost": null,
+      "usable_now": null
+    },
+    {
+      "weapon_id": 2,
+      "name": "ビームライフル",
+      "record_file": "0x1da39",
+      "base_weapon_en_cost": 0,
+      "qualification_raw": 0,
+      "total_battle_en_cost": null,
+      "ammo_cost": null,
+      "usable_now": null
+    },
+    {
+      "weapon_id": 3,
+      "name": "バルカン",
+      "record_file": "0x1da4a",
+      "base_weapon_en_cost": 0,
+      "qualification_raw": 0,
+      "total_battle_en_cost": null,
+      "ammo_cost": null,
+      "usable_now": null
+    }
+  ],
+  "descriptor_pointer_table": [
+    "0x8015a428",
+    "0x801557c0",
+    "0x8015d948",
+    "0x80156278"
+  ],
+  "chain": {
+    "source_offset": "0x0d",
+    "source_width": 2,
+    "effective_weapon_offset": "0x0a",
+    "descriptor_total_offset": "0x16",
+    "descriptor_mirror_offset": "0x18",
+    "descriptor_secondary_offset": "0x1a",
+    "raw_current_en_offset": "0x18",
+    "raw_row_stride": 30,
+    "weapon_slot_stride": 20,
+    "base_cost_field_semantic": "Contribution to EN decrement, not a complete use/resource contract"
+  },
+  "conditions": {
+    "weapon_addition": "special_mode==255 and action not in FB/FC/FD",
+    "selected_later_weapon_bonus": "qualification byte0 excludes the33..50 branch",
+    "commit_order": "loop i=0,1 consumes descriptor j=1-i; original-row charge then resolved-row charge",
+    "subtraction": "uint16 wrapping, no clamp in either store slice",
+    "descriptor_initialization": "Four descriptors total/mirror/secondary cleared before preparation"
+  },
+  "not_established": [
+    "All contributions/changes after descriptor preparation",
+    "Weapon availability and insufficient-resource rejection",
+    "Ammo storage and decrement",
+    "Miss/cancel and all special-battle consumption rules",
+    "Caller-level exactly-once guarantee",
+    "SFC equivalent rules and live port connection"
+  ],
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "resource_adapter_ready": false
+}

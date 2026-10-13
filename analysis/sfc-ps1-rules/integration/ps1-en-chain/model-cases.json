@@ -1,0 +1,140 @@
+{
+  "scope": "Pure synthetic arithmetic examples, not observed game outcomes",
+  "store_pairs": [
+    {
+      "name": "zero_selected_base",
+      "input": {
+        "current_en": {
+          "4": 100
+        },
+        "original_row": 4,
+        "resolved_row": 4,
+        "total": 0,
+        "secondary": 0
+      },
+      "output": {
+        "state": {
+          "4": 100
+        },
+        "stores": [
+          {
+            "role": "original",
+            "row": 4,
+            "before": 100,
+            "cost": 0,
+            "after": 100
+          },
+          {
+            "role": "resolved",
+            "row": 4,
+            "before": 100,
+            "cost": 0,
+            "after": 100
+          }
+        ]
+      }
+    },
+    {
+      "name": "same_row_two_contributions",
+      "input": {
+        "current_en": {
+          "4": 100
+        },
+        "original_row": 4,
+        "resolved_row": 4,
+        "total": 7,
+        "secondary": 3
+      },
+      "output": {
+        "state": {
+          "4": 90
+        },
+        "stores": [
+          {
+            "role": "original",
+            "row": 4,
+            "before": 100,
+            "cost": 7,
+            "after": 93
+          },
+          {
+            "role": "resolved",
+            "row": 4,
+            "before": 93,
+            "cost": 3,
+            "after": 90
+          }
+        ]
+      }
+    },
+    {
+      "name": "distinct_roles",
+      "input": {
+        "current_en": {
+          "4": 100,
+          "7": 200
+        },
+        "original_row": 4,
+        "resolved_row": 7,
+        "total": 7,
+        "secondary": 3
+      },
+      "output": {
+        "state": {
+          "4": 93,
+          "7": 197
+        },
+        "stores": [
+          {
+            "role": "original",
+            "row": 4,
+            "before": 100,
+            "cost": 7,
+            "after": 93
+          },
+          {
+            "role": "resolved",
+            "row": 7,
+            "before": 200,
+            "cost": 3,
+            "after": 197
+          }
+        ]
+      }
+    },
+    {
+      "name": "insufficient_synthetic_wrap",
+      "input": {
+        "current_en": {
+          "4": 2
+        },
+        "original_row": 4,
+        "resolved_row": 4,
+        "total": 5,
+        "secondary": 1
+      },
+      "output": {
+        "state": {
+          "4": 65532
+        },
+        "stores": [
+          {
+            "role": "original",
+            "row": 4,
+            "before": 2,
+            "cost": 5,
+            "after": 65533
+          },
+          {
+            "role": "resolved",
+            "row": 4,
+            "before": 65533,
+            "cost": 1,
+            "after": 65532
+          }
+        ]
+      }
+    }
+  ],
+  "new_cpu_execution": false
+}
