@@ -1,0 +1,58 @@
+{
+  "scope": "host-only saved ordinary GM/Hayato exchange; observation regression, not adopted design",
+  "sources": {
+    "verified_files": 4,
+    "observation_id": "fixture:resource-handoff:battle31-map-return:commit1",
+    "source_sha256": "8b03815f6cb9fc6a448140fe596cd6959d119835b1e857ff1f5c661fce79f170",
+    "counts": {
+      "hp_stores": 2,
+      "ammo_stores": 1,
+      "primary_en_stores": 2,
+      "secondary_en_stores": 2,
+      "helper_en_stores": 0,
+      "changing_stores": 3,
+      "same_value_en_stores": 4,
+      "absent_ammo_writers": 1,
+      "absent_helper_en_writers": 2
+    },
+    "final_fixed_resources": [
+      {
+        "unit_index": 62,
+        "hp": 474,
+        "en": 91,
+        "ammo": "observed_unmanaged_ff"
+      },
+      {
+        "unit_index": 7,
+        "hp": 564,
+        "en": 80,
+        "ammo": 7
+      }
+    ]
+  },
+  "display_steps": [
+    21,
+    21
+  ],
+  "bound_units_after_commit": [
+    62,
+    7
+  ],
+  "latest_selected_units": [
+    63,
+    8
+  ],
+  "writer_counts": {
+    "hp_stores": 2,
+    "ammo_stores": 1,
+    "primary_en_stores": 2,
+    "secondary_en_stores": 2,
+    "helper_en_stores": 0,
+    "changing_stores": 3,
+    "same_value_en_stores": 4,
+    "absent_ammo_writers": 1,
+    "absent_helper_en_writers": 2
+  },
+  "native_output_available": false,
+  "sfc_resource_rules_ported": false
+}

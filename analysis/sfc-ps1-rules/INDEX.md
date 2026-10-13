@@ -1,10 +1,14 @@
 # 比較の入口
 
+2026-10-13の[現行再構成原則](../../requirements/RECONSTRUCTION_PRINCIPLES.md)を優先する。SFC戦闘・育成設計の再現が目的で、不具合の複製ではない。以下の原版回帰結果は採用仕様と区別する。
+
 最初に [現在の戦闘移植範囲・依存項目・未決点](integration/COMBAT_PORT_SCOPE.md)、次に [REPORT.md](REPORT.md) を読む。[以前の方式比較](integration/IMPLEMENTATION_COST_AND_GATES.md)は調査履歴として残す。詳細は [SFC](sfc/REPORT_ja.md)、[PS1](ps1/REPORT.md)、[SFC当否](sfc/hit-resolution/REPORT_ja.md)。SFCのゲーム体験を正本にし、PS1単品版SLPS-02530を第一候補として比較した。
 
 追加の入口は[同一対象と境界](integration/NAME_AND_BOUNDARY_REPORT.md)、[戦闘境界](integration/COMBAT_BOUNDARY_REPORT.md)。
 
 ## ファイル
+
+- [固定actorと資源writerのhost shadow契約](integration/resource-shadow/README.md): 観測1往復の固定対象と遅いglobal選択を分離し、古い対象・二重確定・writer共用を拒否。42 tests、native出力不可。原版のstore数は採用仕様ではない。
 
 - [自然戦闘のactor・slot・弾数/EN確定](ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 

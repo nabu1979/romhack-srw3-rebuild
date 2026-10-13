@@ -4,6 +4,8 @@ PS1単品版『第3次スーパーロボット大戦』のマップ・配置を�
 
 ## 目的
 
+**2026-10-13更新: 再現するのはSFC版の戦闘・育成の設計であり、原実装の不具合の複製を目的としない。** 原挙動の回帰確認と、移植版への採用判断を分ける。明確な不具合・疑い・意図不明を根拠で区別し、曖昧でbalanceに影響する変更は無断補正しない。[現行の再構成原則と境界ケースの採否](requirements/RECONSTRUCTION_PRINCIPLES.md)を過去の「原挙動を保持」という記述より優先する。
+
 目標は、後年のシステムや独自のバランス調整を追加した「現代化版」を作ることではない。
 
 **現在の範囲は、PS1版のマップ・配置を変えず、戦闘に関わる能力値・計算式等をSFC版に基づいて移植すること（2026-10-11方針更新）。**
@@ -14,7 +16,7 @@ PS1単品版『第3次スーパーロボット大戦』のマップ・配置を�
 
 ### 第3次スーパーロボット大戦（SFC）
 
-戦闘能力値・計算規則の正本。
+戦闘能力値・計算規則の設計基準。原実装の不具合まで複製する要件ではない。
 
 - 戦闘に関わるゲームルール
 - 戦闘システム
@@ -64,7 +66,7 @@ Complete Boxは必要に応じた追加比較対象とし、現時点のベー�
 - 独自の現代向けバランス調整は目的にしない。PS1のマップ・配置を維持した組合せの難易度は別途評価する。
 - 単なるバランス改善より、SFC版の戦闘・育成構造を保つことを採否基準にする。PS1の追加要素を残すためにSFC側の報酬等を調整するのではなく、その追加要素の持込みを見直す。
 - 武器改造は敵味方とも除外する。計算上の威力加算だけでなく、改造menu・費用支払い・関連表示も対象。機体改造とは区別し、武器改造維持のための報酬調整はしない（2026-10-11決定）。
-- 戦闘の規則と数値の正本はSFC版『第3次』とする。配置が持つ初期条件や、戦闘外の仕様は未決点を分離する。
+- 戦闘の規則と数値はSFC版『第3次』の設計に基づく。原挙動の観測値と採用仕様は分け、不具合の忠実再現を目的にしない。配置が持つ初期条件や、戦闘外の仕様は未決点を分離する。
 - F/F完結編のUI・演出は比較候補として残す。追加指定された冒頭テロップ・各話タイトル・枠・戦闘アニメ省略は下記要件に従い、F全体のUIを一括採用しない。
 - 完成物がPS1上で動くことを必須とする。
 - 実装方式は解析結果から決める。
@@ -225,6 +227,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [HP表示と1回確定のshadow契約](analysis/sfc-ps1-rules/integration/shadow-handoff/README.md): 純計算結果から表示/HP確定を分離し、未知値・二重適用・古いstateを拒否。host33 tests、実PS1出力は未確認のため拒否。
 - [アムロ／ガンダム／3武器の宇宙適応表](analysis/sfc-ps1-rules/integration/amuro-space-table/README.md): 正本の固定12値をread-only再抽出。SFC合成100%、PS1合成120%、選択武器は両版100%。旧人工L8の100入力と数値一致、host24 tests。自然環境・live接続は未確認。
 - [3武器の分類role・使用資格・消費field](analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md): 既知固定15値を確認。攻撃operandと環境参照先を区別し、資格/消費の未確定値はnull。host22 tests、次に必要な消費consumer調査を特定。
+- [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 観測1往復の固定対象と遅いglobal選択を分離し、古い対象・二重確定・writer共用を拒否。42 tests、native出力不可。原版のstore数は採用仕様ではない。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
 - [SFCの3武器の弾数・EN消費経路](analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md): サーベルは弾数groupで迂回、ライフル10／バルカン5を1減算。基本EN0と総消費を区別し、SFCの0飽和を確認。host27 tests、自然戦闘と全使用資格は未確認。

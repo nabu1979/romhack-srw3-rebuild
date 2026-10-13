@@ -1,0 +1,55 @@
+{
+  "scope": "saved self-authored files and host-only tests; no original ROM/RAM, game run, install or native write",
+  "python": "3.12.14",
+  "tests": {
+    "normal": {
+      "command": "python -B -m unittest -q test_resource_shadow",
+      "passed": 42,
+      "failed": 0
+    },
+    "optimized": {
+      "command": "python -B -O -m unittest -q test_resource_shadow",
+      "passed": 42,
+      "failed": 0
+    }
+  },
+  "check_contract": "passed; source hashes and used evidence projection match; native output rejected",
+  "hashes": {
+    "resource_shadow.py": "2a8c4f6e3fdf2806517f32f97b844bfbe56f6a0cd981ae75fc3ef8dc7801606f",
+    "test_resource_shadow.py": "0619105dc8ef3ecb9ba7ae39656e97866d2ed5944b50fe5d7587816cf990cefc",
+    "check_contract.py": "9ba5368ad9250bc5f88bdf4ce78bcc394776cb52d72088bf3f72b2d5c066df34",
+    "README.md": "01ca9460dc0600572a12fe56a5f1dc542696ab13383aa4d5221371419716ec65",
+    "results.json": "94b873720ae63060deea1abee9b81d04e1386ce5a6c98edcbdf3a62c5e57f9ff"
+  },
+  "unchanged_dependencies": [
+    "integration/shadow-handoff/handoff.py",
+    "integration/shadow-handoff/display_math.py"
+  ],
+  "limits": [
+    "Serialized host API with latest inherited state/ledger only",
+    "No global replay prevention across independently reset or stale state copies",
+    "No native atomicity, save/crash/concurrency guarantee",
+    "Observed 7 stores are regression evidence, not an adopted specification",
+    "No SFC resource rules ported; no positive EN or unobserved actions admitted"
+  ],
+  "existing_hp_regression": {
+    "normal_passed": 33,
+    "optimized_passed": 33,
+    "model_modified": false
+  },
+  "independent_review": {
+    "blocking_findings": 0,
+    "additional_checks_passed": 136,
+    "scope": "frozen self-authored host model and saved aggregate evidence only",
+    "covered": [
+      "both actor fingerprints",
+      "mutation-free rejection",
+      "immutable receipts",
+      "inherited ledger/revision",
+      "observed event order",
+      "source pin failures",
+      "conflicting imports"
+    ],
+    "source_sha256": "2a8c4f6e3fdf2806517f32f97b844bfbe56f6a0cd981ae75fc3ef8dc7801606f"
+  }
+}
