@@ -1,0 +1,506 @@
+[
+  {
+    "Package": "libcapstone-dev",
+    "Version": "5.0.7-1~deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/c/capstone/libcapstone-dev_5.0.7-1~deb13u1_amd64.deb",
+    "SHA256": "f60112ad947ab758befa869f8ab57e5b78c5a261c0c8a9ea8efb5f2b7a755a93",
+    "Size": "867024",
+    "Depends": "libcapstone5 (= 5.0.7-1~deb13u1)"
+  },
+  {
+    "Package": "libcapstone5",
+    "Version": "5.0.7-1~deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/c/capstone/libcapstone5_5.0.7-1~deb13u1_amd64.deb",
+    "SHA256": "775187a7be26bb0b076d1979a02163b943dbc13eb4adb0efc503223a03c75422",
+    "Size": "778216",
+    "Depends": "libc6 (>= 2.14)"
+  },
+  {
+    "Package": "libfreetype-dev",
+    "Version": "2.13.3+dfsg-1+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/freetype/libfreetype-dev_2.13.3+dfsg-1+deb13u1_amd64.deb",
+    "SHA256": "f58107859d9fa44206e64cf35bdbd4febdec66a33e456ce2e5e3712f01b6c895",
+    "Size": "622868",
+    "Depends": "libfreetype6 (= 2.13.3+dfsg-1+deb13u1), libbrotli-dev, libbz2-dev, libc6-dev | libc-dev, libpng-dev, zlib1g-dev | libz-dev"
+  },
+  {
+    "Package": "libfreetype6",
+    "Version": "2.13.3+dfsg-1+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/freetype/libfreetype6_2.13.3+dfsg-1+deb13u1_amd64.deb",
+    "SHA256": "e4947f3291528f03d574f2b01d5c5fc45c58c47480f32888a5cdf0f231ab584e",
+    "Size": "452308",
+    "Depends": "libbrotli1 (>= 0.6.0), libbz2-1.0, libc6 (>= 2.33), libpng16-16t64 (>= 1.6.46), zlib1g (>= 1:1.1.4)"
+  },
+  {
+    "Package": "libavcodec-dev",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavcodec-dev_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "36f190f54441bd3bac0eddcfa4713e41c3b41da6476ac9bb868cc3c9f027fe02",
+    "Size": "6449272",
+    "Depends": "libavcodec61 (= 7:7.1.5-0+deb13u1), libavutil-dev (= 7:7.1.5-0+deb13u1), libswresample-dev (= 7:7.1.5-0+deb13u1)"
+  },
+  {
+    "Package": "libavcodec61",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavcodec61_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "6c07da16b276827973463bdd22607721df1c2877641c753d2418cf6bf49a0f2e",
+    "Size": "5821268",
+    "Depends": "libaom3 (>= 3.2.0), libavutil59 (= 7:7.1.5-0+deb13u1), libc6 (>= 2.35), libcairo2 (>= 1.2.4), libcodec2-1.2 (>= 1.2.0), libdav1d7 (>= 1.1.0), libglib2.0-0t64 (>= 2.12.0), libgsm1 (>= 1.0.18), libjxl0.11 (>= 0.8.0), liblzma5 (>= 5.1.1alpha+20120614), libmp3lame0 (>= 3.100), libopenjp2-7 (>= 2.0.0), libopus0 (>= 1.1), librav1e0.7 (>= 0.5.1), librsvg2-2 (>= 2.52.5), libshine3 (>= 3.1.0), libsnappy1v5 (>= 1.2.2), libspeex1 (>= 1.2~), libsvtav1enc2 (>= 2.2.1), libswresample5 (>= 7:7.1.5), libtheoradec1 (>= 1.0), libtheoraenc1 (>= 1.0), libtwolame0 (>= 0.3.10), libva2 (>= 2.9.0), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvpl2 (>= 1:2.14.0), libvpx9 (>= 1.12.0), libwebp7 (>= 1.5.0), libwebpmux3 (>= 1.5.0), libx264-164 (>= 2:0.164.3108+git31e19f9), libx265-215 (>= 4.1), libxvidcore4 (>= 1.2.2), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.2.0)"
+  },
+  {
+    "Package": "libavformat-dev",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavformat-dev_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "73edfc824646be309a8379b2e7dd2faa3b9806815ae815651b8ec15f1088da0e",
+    "Size": "1411016",
+    "Depends": "libavcodec-dev (= 7:7.1.5-0+deb13u1), libavformat61 (= 7:7.1.5-0+deb13u1), libavutil-dev (= 7:7.1.5-0+deb13u1), libswresample-dev (= 7:7.1.5-0+deb13u1)"
+  },
+  {
+    "Package": "libavformat61",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavformat61_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "4b580060cebbd33a25589ba71074e3106caf2826bcdb82cf8936b52960f34fb2",
+    "Size": "1203340",
+    "Depends": "libavcodec61 (= 7:7.1.5-0+deb13u1), libavutil59 (= 7:7.1.5-0+deb13u1), libbluray2 (>= 1:0.2.2), libbz2-1.0, libc6 (>= 2.35), libchromaprint1 (>= 1.3.2), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libgme0 (>= 0.5.5), libgnutls30t64 (>= 3.8.1), libopenmpt0t64 (>= 0.3.0), librabbitmq4 (>= 0.6.0), librist4 (>= 0.2.6+dfsg), libsrt1.5-gnutls (>= 1.5.4), libssh-4 (>= 0.8.0), libxml2 (>= 2.7.4), libzmq5 (>= 4.0.1+dfsg), zlib1g (>= 1:1.2.0.2)"
+  },
+  {
+    "Package": "libavutil-dev",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavutil-dev_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "71aae526cbdb5fb55cb8269427769eca120308393f70590843ba4d1a1b6befdd",
+    "Size": "580148",
+    "Depends": "libavutil59 (= 7:7.1.5-0+deb13u1)"
+  },
+  {
+    "Package": "libavutil59",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libavutil59_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "bb5fe4ea1eef338c8346bf67cc728dac20b94451ad31db391d03d1f2b3fa37c1",
+    "Size": "424956",
+    "Depends": "libc6 (>= 2.35), libdrm2 (>= 2.4.66), libva-drm2 (>= 1.3), libva-x11-2 (>= 1.3), libva2 (>= 2.21.0), libvdpau1 (>= 0.2), libvpl2 (>= 1:2.14.0), libx11-6, ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1"
+  },
+  {
+    "Package": "libswresample-dev",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libswresample-dev_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "f1dc861dcdbcf61d757a0b7e7f189cf1695433a0935c3ceabcaf58709af2b51b",
+    "Size": "123620",
+    "Depends": "libavutil-dev (= 7:7.1.5-0+deb13u1), libswresample5 (= 7:7.1.5-0+deb13u1)"
+  },
+  {
+    "Package": "libswresample5",
+    "Version": "7:7.1.5-0+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/f/ffmpeg/libswresample5_7.1.5-0+deb13u1_amd64.deb",
+    "SHA256": "abe0f2f6a27db64a0d2d344e333880be997b2ec5431fc187a100078075680d94",
+    "Size": "109260",
+    "Depends": "libavutil59 (>= 7:7.1.5), libc6 (>= 2.29), libsoxr0 (>= 0.1.0)"
+  },
+  {
+    "Package": "libuv1-dev",
+    "Version": "1.50.0-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libu/libuv1/libuv1-dev_1.50.0-2_amd64.deb",
+    "SHA256": "a638490607f08b4369b2515c013ced6b33dabecbf985b0a1629d4ad53ec9c9d2",
+    "Size": "189372",
+    "Depends": "libuv1t64 (= 1.50.0-2)"
+  },
+  {
+    "Package": "libuv1t64",
+    "Version": "1.50.0-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libu/libuv1/libuv1t64_1.50.0-2_amd64.deb",
+    "SHA256": "5fec8035002e0c745b64d1c5b3e1dc42790d1a77574315b976cf3e4aab9ddc0a",
+    "Size": "153752",
+    "Depends": "libc6 (>= 2.38)"
+  },
+  {
+    "Package": "libsdl3-dev",
+    "Version": "3.2.10+ds-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libs/libsdl3/libsdl3-dev_3.2.10+ds-1_amd64.deb",
+    "SHA256": "3d56d1d11760173b067a2868a3ec7805e55beabc6d49f77d007bfbf2c8b1c6fb",
+    "Size": "1511080",
+    "Depends": "libasound2-dev, libdbus-1-dev, libdecor-0-dev (>= 0.2.0), libdrm-dev, libegl-dev, libgbm-dev, libgl-dev, libgles-dev, libibus-1.0-dev, libpipewire-0.3-dev (>= 0.3.44), libpulse-dev, libsdl3-0 (= 3.2.10+ds-1), libsndio-dev, libudev-dev, libwayland-dev, libx11-dev, libxcursor-dev, libxext-dev, libxfixes-dev, libxi-dev, libxinerama-dev, libxkbcommon-dev, libxrandr-dev, libxss-dev, libxt-dev, libxv-dev, libxxf86vm-dev"
+  },
+  {
+    "Package": "libsdl3-0",
+    "Version": "3.2.10+ds-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libs/libsdl3/libsdl3-0_3.2.10+ds-1_amd64.deb",
+    "SHA256": "61a129998d64240b912b1cf0339e7033af1aa9fd4095a2430f2f7ce2fd3ab3e4",
+    "Size": "916080",
+    "Depends": "libasound2t64 (>= 1.0.27), libc6 (>= 2.38), libdecor-0-0 (>= 0.2.0), libdrm2 (>= 2.4.112), libgbm1 (>= 17.1.0~rc2), libpipewire-0.3-0t64 (>= 0.3.75), libpulse0 (>= 5.0), libsndio7.0 (>= 1.8.1), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-egl1 (>= 1.15.0), libx11-6 (>= 2:1.2.99.901), libxcursor1 (>> 1.1.2), libxext6, libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.6.99.1), libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.2.99.3), libxss1"
+  },
+  {
+    "Package": "libgl-dev",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libgl-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "2c5044a44bc7cd7a196d554ca6ff78ae0358fbb98b7d2cce49176bdc6a816fe4",
+    "Size": "100680",
+    "Depends": "libgl1 (= 1.7.0-1+b2), libglx-dev"
+  },
+  {
+    "Package": "libglx-dev",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libglx-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "93d456321c07009491b942783db8c57065b616db713ef5f6a0c629ca078c4ea0",
+    "Size": "15804",
+    "Depends": "libglx0 (= 1.7.0-1+b2), libx11-dev"
+  },
+  {
+    "Package": "libx11-dev",
+    "Version": "2:1.8.12-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libx11/libx11-dev_1.8.12-1_amd64.deb",
+    "SHA256": "530de60c9c6dadd997ae7d74eca2a41b25e849373a5ad5dcdb619aa05713d6e0",
+    "Size": "894476",
+    "Depends": "libx11-6 (= 2:1.8.12-1), libxau-dev, libxdmcp-dev, x11proto-dev (>= 2019.2-1), xtrans-dev, libxcb1-dev"
+  },
+  {
+    "Package": "libxcb1-dev",
+    "Version": "1.17.0-2+b1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxcb/libxcb1-dev_1.17.0-2+b1_amd64.deb",
+    "SHA256": "669949f8d5dff76616630d839b9047b76af553c62c376458094bd759f8fdb903",
+    "Size": "181152",
+    "Depends": "libxcb1 (= 1.17.0-2+b1), libxau-dev, libxdmcp-dev"
+  },
+  {
+    "Package": "libxau-dev",
+    "Version": "1:1.0.11-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxau/libxau-dev_1.0.11-1_amd64.deb",
+    "SHA256": "1e29410af794a3d3790aab9fa0c1b0ec9324697502e982fce4dcdd4610ce3e8a",
+    "Size": "23580",
+    "Depends": "libxau6 (= 1:1.0.11-1), x11proto-dev"
+  },
+  {
+    "Package": "libxdmcp-dev",
+    "Version": "1:1.1.5-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxdmcp/libxdmcp-dev_1.1.5-1_amd64.deb",
+    "SHA256": "bc845297d20cf63388c6b248d9ee169a3890347cb1c29bcd9f771684bf17b528",
+    "Size": "44336",
+    "Depends": "libxdmcp6 (= 1:1.1.5-1), x11proto-dev"
+  },
+  {
+    "Package": "x11proto-dev",
+    "Version": "2024.1-1",
+    "Architecture": "all",
+    "Filename": "pool/main/x/xorgproto/x11proto-dev_2024.1-1_all.deb",
+    "SHA256": "6a6764500eb8171d3cd6d793c09902974f8ea87bd20c68d9eac5f1eeaf3fc407",
+    "Size": "602628",
+    "Depends": "xorg-sgml-doctools (>= 1:1.5)"
+  },
+  {
+    "Package": "xtrans-dev",
+    "Version": "1.4.0-1",
+    "Architecture": "all",
+    "Filename": "pool/main/x/xtrans/xtrans-dev_1.4.0-1_all.deb",
+    "SHA256": "9ce1af9464faee0c679348dd11cdf63934c12e734a64e0903692b0cb5af38e06",
+    "Size": "98740",
+    "Depends": null
+  },
+  {
+    "Package": "libpng-dev",
+    "Version": "1.6.48-1+deb13u5",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libp/libpng1.6/libpng-dev_1.6.48-1+deb13u5_amd64.deb",
+    "SHA256": "9027d5ace59ce266124c87054302805f49f9cb1ec4a6c8264a64596c7916fbff",
+    "Size": "367368",
+    "Depends": "libpng16-16t64 (= 1.6.48-1+deb13u5), zlib1g-dev"
+  },
+  {
+    "Package": "libpng16-16t64",
+    "Version": "1.6.48-1+deb13u5",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libp/libpng1.6/libpng16-16t64_1.6.48-1+deb13u5_amd64.deb",
+    "SHA256": "2465b4e9fa85cff54dc10a6da3e64074d8d9292c86e4a8f989b809d6b158e97e",
+    "Size": "283204",
+    "Depends": "libc6 (>= 2.29), zlib1g (>= 1:1.2.3.4)"
+  },
+  {
+    "Package": "libbz2-dev",
+    "Version": "1.0.8-6",
+    "Architecture": "amd64",
+    "Filename": "pool/main/b/bzip2/libbz2-dev_1.0.8-6_amd64.deb",
+    "SHA256": "b395471bf69087a18a6baa04d68a9d50497b20f8a2602d9729c7069f820bbe6b",
+    "Size": "31368",
+    "Depends": "libbz2-1.0 (= 1.0.8-6), libc6-dev | libc-dev"
+  },
+  {
+    "Package": "libbrotli-dev",
+    "Version": "1.1.0-2+b7",
+    "Architecture": "amd64",
+    "Filename": "pool/main/b/brotli/libbrotli-dev_1.1.0-2+b7_amd64.deb",
+    "SHA256": "7149124783ccc38764f8b869ea2e4bde319c3d0872b248b7ab472b47d41c5176",
+    "Size": "315872",
+    "Depends": "libbrotli1 (= 1.1.0-2+b7)"
+  },
+  {
+    "Package": "libgl1",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libgl1_1.7.0-1+b2_amd64.deb",
+    "SHA256": "87fa2f6e5abaed4ed385fac879c8dd735af719ee2300222d901793c66e041678",
+    "Size": "89504",
+    "Depends": "libc6 (>= 2.34), libglvnd0 (= 1.7.0-1+b2), libglx0 (= 1.7.0-1+b2)"
+  },
+  {
+    "Package": "libglx0",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libglx0_1.7.0-1+b2_amd64.deb",
+    "SHA256": "2721fdca0fe3bd963cb39482eabc253af52b88f4a7f6dbb69e475549daf5af3b",
+    "Size": "34892",
+    "Depends": "libc6 (>= 2.38), libglvnd0 (= 1.7.0-1+b2), libx11-6 (>= 2:1.4.99.1), libglx-mesa0"
+  },
+  {
+    "Package": "libglvnd0",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libglvnd0_1.7.0-1+b2_amd64.deb",
+    "SHA256": "887f74008166549ce9e100c906aa937e95d6e5ce1c8d86efe8c95fd953359b9c",
+    "Size": "51960",
+    "Depends": "libc6 (>= 2.38)"
+  },
+  {
+    "Package": "libx11-6",
+    "Version": "2:1.8.12-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libx11/libx11-6_1.8.12-1_amd64.deb",
+    "SHA256": "b5a3fd3bf8c8fd0364bfb9bea00dcba7fc301229bd02dded084632d31f5b0fb3",
+    "Size": "815292",
+    "Depends": "libc6 (>= 2.38), libxcb1 (>= 1.11.1), libx11-data"
+  },
+  {
+    "Package": "libxcb1",
+    "Version": "1.17.0-2+b1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_amd64.deb",
+    "SHA256": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b",
+    "Size": "144340",
+    "Depends": "libc6 (>= 2.38), libxau6 (>= 1:1.0.9), libxdmcp6"
+  },
+  {
+    "Package": "libxau6",
+    "Version": "1:1.0.11-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxau/libxau6_1.0.11-1_amd64.deb",
+    "SHA256": "689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f",
+    "Size": "20392",
+    "Depends": "libc6 (>= 2.33)"
+  },
+  {
+    "Package": "libxdmcp6",
+    "Version": "1:1.1.5-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_amd64.deb",
+    "SHA256": "0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b",
+    "Size": "27756",
+    "Depends": "libc6 (>= 2.36)"
+  },
+  {
+    "Package": "libbrotli1",
+    "Version": "1.1.0-2+b7",
+    "Architecture": "amd64",
+    "Filename": "pool/main/b/brotli/libbrotli1_1.1.0-2+b7_amd64.deb",
+    "SHA256": "0fb79f88db210afbd69282ab9649e525f393ec6950ca34da1a6b359250b8d7db",
+    "Size": "306624",
+    "Depends": "libc6 (>= 2.29)"
+  },
+  {
+    "Package": "libasound2-dev",
+    "Version": "1.2.14-1+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/a/alsa-lib/libasound2-dev_1.2.14-1+deb13u1_amd64.deb",
+    "SHA256": "dfa8e8a133ef8704093d03464d86a3e86d26232baf1e3827aa030cb68c437e1c",
+    "Size": "120152",
+    "Depends": "libasound2t64 (= 1.2.14-1+deb13u1)"
+  },
+  {
+    "Package": "libpipewire-0.3-dev",
+    "Version": "1.4.2-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/p/pipewire/libpipewire-0.3-dev_1.4.2-1_amd64.deb",
+    "SHA256": "6f7f4c555b6ce362ff556e7f063f92e878510564de434d56a0ded73788e83bd1",
+    "Size": "73604",
+    "Depends": "libpipewire-0.3-0t64 (= 1.4.2-1), libspa-0.2-dev (= 1.4.2-1)"
+  },
+  {
+    "Package": "libspa-0.2-dev",
+    "Version": "1.4.2-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/p/pipewire/libspa-0.2-dev_1.4.2-1_amd64.deb",
+    "SHA256": "7d8d46d5a98a031373d01eb74c2a1e40152294bbcaf6fb9320f88648cfde44bd",
+    "Size": "118724",
+    "Depends": null
+  },
+  {
+    "Package": "libpulse-dev",
+    "Version": "17.0+dfsg1-2+b1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/p/pulseaudio/libpulse-dev_17.0+dfsg1-2+b1_amd64.deb",
+    "SHA256": "bcbd91aae55d1794f8fe8b1e766ec810173a6415b2165642bf756858e20ab7c4",
+    "Size": "90596",
+    "Depends": "libpulse0 (= 17.0+dfsg1-2+b1), libpulse-mainloop-glib0 (= 17.0+dfsg1-2+b1), libglib2.0-dev"
+  },
+  {
+    "Package": "libsndio-dev",
+    "Version": "1.10.0-0.1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/s/sndio/libsndio-dev_1.10.0-0.1_amd64.deb",
+    "SHA256": "df8c30f4b63f53a7507740c89e7eada80df05a434d5090bc5bd9a9776ab08925",
+    "Size": "25104",
+    "Depends": "libsndio7.0 (= 1.10.0-0.1)"
+  },
+  {
+    "Package": "libxext-dev",
+    "Version": "2:1.3.4-1+b3",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxext/libxext-dev_1.3.4-1+b3_amd64.deb",
+    "SHA256": "e6bd898976d762a6955ec465870e7f12a3b149f4c5b231b0687e293ed5726532",
+    "Size": "104436",
+    "Depends": "libxext6 (= 2:1.3.4-1+b3), x11proto-dev, libx11-dev"
+  },
+  {
+    "Package": "libxcursor-dev",
+    "Version": "1:1.2.3-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxcursor/libxcursor-dev_1.2.3-1_amd64.deb",
+    "SHA256": "57f2fc575496edc9f3dd286423494499d231a8b1cdb417bb8401f6b66b584a26",
+    "Size": "51164",
+    "Depends": "libxcursor1 (= 1:1.2.3-1), x11proto-dev, libx11-dev, libxrender-dev, libxfixes-dev"
+  },
+  {
+    "Package": "libxi-dev",
+    "Version": "2:1.8.2-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxi/libxi-dev_1.8.2-1_amd64.deb",
+    "SHA256": "be3ca6202327858845aa0a8d70374b08dae5c89250ad8997256e02b2833501d3",
+    "Size": "240828",
+    "Depends": "libxi6 (= 2:1.8.2-1), libx11-dev, libxext-dev, libxfixes-dev, x11proto-dev (>= 2021.5), xorg-sgml-doctools"
+  },
+  {
+    "Package": "libxfixes-dev",
+    "Version": "1:6.0.0-2+b4",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxfixes/libxfixes-dev_6.0.0-2+b4_amd64.deb",
+    "SHA256": "1070e0721765992c5355a9585f6eae9e0d11437a7d2b4a2c28123e6e5b0c0b2f",
+    "Size": "22356",
+    "Depends": "libxfixes3 (= 1:6.0.0-2+b4), libx11-dev, x11proto-dev"
+  },
+  {
+    "Package": "libxrandr-dev",
+    "Version": "2:1.5.4-1+b3",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxrandr/libxrandr-dev_1.5.4-1+b3_amd64.deb",
+    "SHA256": "e408e4f8c77135725e9055d445635587225839a929d348c04b85adfa84bdefb1",
+    "Size": "44396",
+    "Depends": "libxrandr2 (= 2:1.5.4-1+b3), libx11-dev, libxext-dev, x11proto-dev, libxrender-dev"
+  },
+  {
+    "Package": "libxss-dev",
+    "Version": "1:1.2.3-1+b3",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxss/libxss-dev_1.2.3-1+b3_amd64.deb",
+    "SHA256": "81d21bf2c9afff27392faba0d52d4b0dec7246f6146eaa05e7c461be620b21cc",
+    "Size": "22676",
+    "Depends": "libxss1 (= 1:1.2.3-1+b3), libx11-dev, libxext-dev, x11proto-scrnsaver-dev (>= 1.2.0)"
+  },
+  {
+    "Package": "libdrm-dev",
+    "Version": "2.4.124-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libd/libdrm/libdrm-dev_2.4.124-2_amd64.deb",
+    "SHA256": "83b84b1207c4dda3d64ebad7725a7ad237c69c870668db3b01eabad1052f0dcb",
+    "Size": "296368",
+    "Depends": "libdrm2 (= 2.4.124-2), libdrm-intel1 (= 2.4.124-2), libdrm-radeon1 (= 2.4.124-2), libdrm-nouveau2 (= 2.4.124-2), libdrm-amdgpu1 (= 2.4.124-2), libpciaccess-dev"
+  },
+  {
+    "Package": "libgbm-dev",
+    "Version": "25.0.7-2+deb13u1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/m/mesa/libgbm-dev_25.0.7-2+deb13u1_amd64.deb",
+    "SHA256": "8e3f9958fbcd4838953ebc7cb11e661e26652059473278d8f7e130c246f97c2a",
+    "Size": "23764",
+    "Depends": "libgbm1 (= 25.0.7-2+deb13u1)"
+  },
+  {
+    "Package": "libwayland-dev",
+    "Version": "1.23.1-3",
+    "Architecture": "amd64",
+    "Filename": "pool/main/w/wayland/libwayland-dev_1.23.1-3_amd64.deb",
+    "SHA256": "66055b7df9a6c4b15fe0b52a42a76680bb4d0f4d1083800e7cd7ba26e59e68ed",
+    "Size": "73892",
+    "Depends": "libwayland-client0 (= 1.23.1-3), libwayland-server0 (= 1.23.1-3), libwayland-cursor0 (= 1.23.1-3), libwayland-egl1 (= 1.23.1-3), libwayland-bin (= 1.23.1-3), libffi-dev"
+  },
+  {
+    "Package": "libegl-dev",
+    "Version": "1.7.0-1+b2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libg/libglvnd/libegl-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "97fcfff08a5de0a510066d55260a30fbd3ccbd87da6c2f317e6efe17566b9f5a",
+    "Size": "19520",
+    "Depends": "libegl1 (= 1.7.0-1+b2), libgl-dev, libx11-dev"
+  },
+  {
+    "Package": "libxkbcommon-dev",
+    "Version": "1.7.0-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxkbcommon/libxkbcommon-dev_1.7.0-2_amd64.deb",
+    "SHA256": "b62327152ae59bec442c0d7ae893520a3a3a2381100c83332e4a3497157ce5ec",
+    "Size": "53644",
+    "Depends": "libxkbcommon0 (= 1.7.0-2)"
+  },
+  {
+    "Package": "libdecor-0-dev",
+    "Version": "0.2.2-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libd/libdecor-0/libdecor-0-dev_0.2.2-2_amd64.deb",
+    "SHA256": "f02b9409ff31d546beb5bf2f2eddbc432ed051696a632c82dc9e4ba76c9e60c4",
+    "Size": "7580",
+    "Depends": "libdecor-0-0 (= 0.2.2-2), libwayland-dev"
+  },
+  {
+    "Package": "libxrender-dev",
+    "Version": "1:0.9.12-1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libx/libxrender/libxrender-dev_0.9.12-1_amd64.deb",
+    "SHA256": "55121741c44e03cbeb03dabb5721ded1341c987f055d7cae991de7431c9edfa6",
+    "Size": "38956",
+    "Depends": "libxrender1 (= 1:0.9.12-1), libx11-dev, x11proto-dev"
+  },
+  {
+    "Package": "libffi-dev",
+    "Version": "3.4.8-2",
+    "Architecture": "amd64",
+    "Filename": "pool/main/libf/libffi/libffi-dev_3.4.8-2_amd64.deb",
+    "SHA256": "76b2b80193a656733e1408ebec5371334be5fd48eb5f50ab99d6baf6081d0f1b",
+    "Size": "61136",
+    "Depends": "libffi8 (= 3.4.8-2)"
+  },
+  {
+    "Package": "libsndio7.0",
+    "Version": "1.10.0-0.1",
+    "Architecture": "amd64",
+    "Filename": "pool/main/s/sndio/libsndio7.0_1.10.0-0.1_amd64.deb",
+    "SHA256": "4ddb8b7c9cafbea65b65727dbba207e3a33c08457ef6c179b23296cb9d5b52dc",
+    "Size": "27612",
+    "Depends": "libasound2t64 (>= 1.0.17), libbsd0 (>= 0.0), libc6 (>= 2.38)"
+  }
+]

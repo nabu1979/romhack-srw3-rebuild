@@ -1,0 +1,118 @@
+{
+  "schema": "phase77-fifo-public-summary-v1",
+  "date": "2026-10-13",
+  "status": "FINITE_GETTER_COMPONENT_PASS_GAME_NOT_RUN",
+  "game_runs": 0,
+  "game_observer_modified": false,
+  "fixture_only_gate": true,
+  "original_binary_sha256": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+  "openbios_sha256": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+  "host_tests": {
+    "passed": true,
+    "cases": 49,
+    "normal_optimized_equal": true,
+    "native_binary_required": false,
+    "external_input_required": false
+  },
+  "original_fifo_control": {
+    "passed": true,
+    "cases": 26,
+    "corrupt_evidence_rejected": 16,
+    "fixture_generated_fifo_bytes": [
+      0,
+      8,
+      16,
+      18,
+      20
+    ],
+    "native_getter_observed": false,
+    "normal_optimized_equal": true,
+    "dangerous_dma_runs": 0,
+    "live_status_equal_for_fixture_F8_and_F20": true,
+    "artificial_observation_faults": [
+      "unknown",
+      "getter_error",
+      "stale",
+      "changed"
+    ]
+  },
+  "original_legacy_api": {
+    "passed": true,
+    "cases": 6,
+    "data_callbacks": 35136,
+    "exec_callbacks": 2496,
+    "nonoverlap_accesses": 144,
+    "corrupt_evidence_rejected": 18,
+    "normal_optimized_equal": true
+  },
+  "original_unchanged_observer_install": {
+    "passed": true,
+    "hooks": 24,
+    "listeners": 5,
+    "guest_instructions_executed": 0,
+    "all_handles_enabled": true
+  },
+  "protected_files": {
+    "entries": 1411,
+    "all_unchanged": true
+  },
+  "pending": [],
+  "scope_note": "The getter returned exact byte lengths without observable mutation in the finite self-authored fixtures. Original/control sizes remain setup values, not native metadata observations. No game state was tested and the fixture gate has not been integrated into the game observer. These statements describe this fixture unit only; they do not determine the separate project-level integration or game-run authorization.",
+  "same_toolchain_control": {
+    "binary_sha256": "98de683d57bc92056e2eae007c988a93bbc08821dd5983a2412bf567725f8282",
+    "fifo_cases": 26,
+    "fifo_passed": true,
+    "legacy_api_cases": 6,
+    "legacy_api_passed": true,
+    "unchanged_observer_install_passed": true,
+    "original_comparison_all_guest_states_and_bytes_equal": true,
+    "fixture_generated_fifo_bytes": [
+      0,
+      8,
+      16,
+      18,
+      20
+    ],
+    "native_getter_observed": false,
+    "normal_optimized_equal": true
+  },
+  "getter": {
+    "binary_sha256": "8e0e8f4388f8b5174a193a2028e40e21407464de6a284c7f0e49be9395c37ffe",
+    "fifo_cases": 26,
+    "passed": true,
+    "native_getter_observed": true,
+    "observed_initial_fifo_bytes": [
+      0,
+      8,
+      16,
+      18,
+      20
+    ],
+    "all_observed_fifo_bytes_including_consumption": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      18,
+      20
+    ],
+    "repeated_getter_calls_per_stop": 64,
+    "repeated_probe_calls": 1664,
+    "total_recorded_successful_getter_calls": 1779,
+    "all_repeated_calls_nondestructive_in_finite_tests": true,
+    "corrupt_evidence_rejected": 18,
+    "normal_optimized_equal": true,
+    "original_and_control_comparison_all_guest_states_and_bytes_equal": true,
+    "legacy_api_cases": 6,
+    "legacy_api_passed": true,
+    "legacy_corrupt_evidence_rejected": 18,
+    "legacy_normal_optimized_equal": true,
+    "legacy_all_callback_logs_and_RAM_VRAM_bytes_equal_to_original_and_control": true,
+    "unchanged_observer_install_passed": true,
+    "install_full_result_and_RAM_equal_to_original_and_control": true
+  },
+  "accepted_native_processes": 99,
+  "fixture_result_alone_authorizes_game_resume": false,
+  "separate_integration_and_game_run_authorization_outside_this_report": true
+}

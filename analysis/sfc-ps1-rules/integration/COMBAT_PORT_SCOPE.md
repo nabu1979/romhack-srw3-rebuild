@@ -19,7 +19,9 @@
 
 [単体live能力adapterのassembly・host gate](standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。これはhost段階の記録で、当時は監視未実装・新媒体/native 0。後続の実行結果は次項へ。
 
-[単体媒体の搬入・監視・有限実行](standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。
+[単体媒体の搬入・監視・有限実行](standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。この記述は当時の停止段階。後続は次項を参照。
+
+[GPU FIFO読取APIの最小追加と検証](standalone-live-stat-adapter/gpu-readback-getter/README.md)では、公式同commitの3file・6行だけを追加し、元396・無変更control・getterで各26条件/旧6 API/installが一致した。getterは残量を消費せず取得でき、危険な範囲は開始命令前に停止。ゲーム再開0・媒体変更0の段階で、既存CH2監視の1枝への反映と同一coldboot一戦を次条件とする。
 
 ## 1. 維持するものと、今回の移植対象
 
@@ -106,3 +108,4 @@ PS1のマップ・配置を残すので、SFC版全体と同じ難易度・攻�
 ## 既得入力を次の作業へ分ける
 
 [戦闘能力入力の有限作業表](COMBAT_INPUT_WORKLIST.md)で、6領域の確定対応・技術未確認・本人判断を整理した。最初の資料単位はアムロ／ガンダム／既存3武器。これは既存計画の整理で、新しい能力値やゲーム実行結果を追加したものではない。
+

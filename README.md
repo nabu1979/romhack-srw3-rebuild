@@ -247,7 +247,9 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 - [単体live能力adapterのassembly・host gate](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。これはhost段階の記録で、当時は監視未実装・新媒体/native 0。後続の実行結果は次項へ。
 
-- [単体媒体の搬入・監視・有限実行](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。
+- [単体媒体の搬入・監視・有限実行](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。この記述は当時の停止段階。後続は次項を参照。
+
+[GPU FIFO読取APIの最小追加と検証](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/gpu-readback-getter/README.md)では、公式同commitの3file・6行だけを追加し、元396・無変更control・getterで各26条件/旧6 API/installが一致した。getterは残量を消費せず取得でき、危険な範囲は開始命令前に停止。ゲーム再開0・媒体変更0の段階で、既存CH2監視の1枝への反映と同一coldboot一戦を次条件とする。
 - [追加1交戦後の通常save/card load]( analysis/sfc-ps1-rules/integration/gm-one-exchange-save-load/README.md): 固定native診断の続きに元fallbackの1交戦（335/330、commit1）だけを通し、通常save→snapshotなしcold起動を起点にしたcard load→map cursor操作を確認。保存前後はGM HP240/EN80/弾数6、元敵443/96、追加敵470/94が一致。追加交戦後の実値であり、575/443のまま保存した試験ではない。単一processを無snapshotで通したという意味でもない。
 - [GM診断後の通常保存への到達確認](analysis/sfc-ps1-rules/integration/gm-postbattle-save-load/README.md): 戦闘後snapshot/cardを保全して300 frames進めたところ、次の敵の反撃選択へ到達。新actual/commitは0、固定HP575/443・EN80/91・弾数7とcardsは不変。通常save/cold loadは未到達。当時の停止記録を保存成功には扱わない。その後、追加1交戦を元fallbackで通す限定継続は上記の続編で確認。
 - [固定GM一往復のnative接続](analysis/sfc-ps1-rules/integration/gm-native-diagnostic/README.md): 別名媒体の新規起動から固定1往復を実行し、SFC由来係数×実気力で325/357を本体計算。表示HP900→575／800→443、元HP writer各1回・commit1回、EN91/80維持、弾数8→7一回とmap帰還を確認。外部結果注入なし。命中/予測等はPS1に残る配布不可の診断版で、汎用移植は未完了。戦闘後の通常保存は上記の追加1交戦後の続編を参照。
@@ -289,3 +291,4 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 [新配置媒体](analysis/ps1-ui/battle-skip/native-build/shifted-layout/public/README_ja.md)は原BOOT・素材を保ち、旧版との差3sectorで生成・監査した。[実行診断](analysis/ps1-ui/battle-skip/native-build/shifted-runtime/REPORT_ja.md)では、最初のmap前に背景画像列の次header候補とhelper先頭が一致し、原処理が4 B読もうとする地点で停止した。書込み衝突とは区別し、読取りの安全性・新配置の採用は未認定。101入力pinは不変。
 
 残る戻り分岐・caller継続の解析が環境側の内容審査で中断したため、同解析と後続実行は保留。native通常／□戦闘比較は未成立で、未知Readを許可して先へ進めていない。完了済みsource・集約のみ保存した。約6.974 guest秒の起動増があるwrapperは製品搬入に不採用のまま。
+

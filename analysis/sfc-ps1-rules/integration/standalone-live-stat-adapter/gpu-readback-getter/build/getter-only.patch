@@ -1,0 +1,53 @@
+diff --git a/src/core/gpu.h b/src/core/gpu.h
+index cf76acde..4665467e 100644
+--- a/src/core/gpu.h
++++ b/src/core/gpu.h
+@@ -95,6 +95,8 @@ class GPU {
+     }
+ 
+     uint32_t readStatus();
++    // Unread FIFO bytes; observing the count does not consume GPU data.
++    size_t getReadFifoSize() { return m_readFifo->size(); }
+     void dma(uint32_t madr, uint32_t bcr, uint32_t chcr);
+     static void gpuInterrupt();
+ 
+diff --git a/src/core/pcsxffi.lua b/src/core/pcsxffi.lua
+index 7b34d4bb..0ec2f3f8 100644
+--- a/src/core/pcsxffi.lua
++++ b/src/core/pcsxffi.lua
+@@ -83,6 +83,7 @@ typedef struct {
+ 
+ LuaScreenShot takeScreenShot();
+ double getGuestFPS();
++uint64_t getGPUReadFifoSize();
+ void startGPUDump(LuaFile*);
+ void stopGPUDump();
+ bool isGPUDumpArmed();
+@@ -224,6 +225,7 @@ PCSX = {
+             }
+         end,
+         getGuestFPS = function() return C.getGuestFPS() end,
++        getReadFifoSize = function() return tonumber(C.getGPUReadFifoSize()) end,
+         getVRAM = function() return Support.File._createSliceWrapper(C.getVRAM()) end,
+         startDump = function(file)
+             if type(file) == 'string' then file = Support.File.open(file, 'TRUNCATE') end
+diff --git a/src/core/pcsxlua.cc b/src/core/pcsxlua.cc
+index 0ffb0f16..d2a5de54 100644
+--- a/src/core/pcsxlua.cc
++++ b/src/core/pcsxlua.cc
+@@ -108,6 +108,7 @@ LuaScreenShot takeScreenShot() {
+ }
+ 
+ double getGuestFPS() { return PCSX::g_emulator->m_gpuLogger->getGuestFPS(); }
++uint64_t getGPUReadFifoSize() { return PCSX::g_emulator->m_gpu->getReadFifoSize(); }
+ 
+ void startGPUDump(PCSX::LuaFFI::LuaFile* file) { PCSX::g_emulator->m_gpuDumper->start(file->file); }
+ void stopGPUDump() { PCSX::g_emulator->m_gpuDumper->stop(); }
+@@ -188,6 +189,7 @@ static void registerAllSymbols(PCSX::Lua L) {
+     REGISTER(L, invalidateCache);
+     REGISTER(L, takeScreenShot);
+     REGISTER(L, getGuestFPS);
++    REGISTER(L, getGPUReadFifoSize);
+     REGISTER(L, startGPUDump);
+     REGISTER(L, stopGPUDump);
+     REGISTER(L, isGPUDumpArmed);

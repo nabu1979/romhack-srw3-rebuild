@@ -20,7 +20,9 @@
 
 - [単体live能力adapterのassembly・host gate](integration/standalone-live-stat-adapter/README.md)は元heap先頭8015D974へ移し、元関数1540/1652 B・外部820/832 B、新住所の797条件と325/357が成立した。起動copyは実寸76 B、208 words、FlushCache1回、SP/RA復元をhost照合。通常/-O各38 testsと原版transport再照合が合格。これはhost段階の記録で、当時は監視未実装・新媒体/native 0。後続の実行結果は次項へ。
 
-- [単体媒体の搬入・監視・有限実行](integration/standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。
+- [単体媒体の搬入・監視・有限実行](integration/standalone-live-stat-adapter/native-gate/README.md)は、全媒体独立照合とowner/runner正負試験後に1回だけcoldboot。起動copy208語・FlushCache・clear・heap帰還、先頭3境界画像一致まで成立した。frame11876の未対応GPU→RAM DMAで停止し、戦闘actual/SFC/result/commitは全0。入力44件は固定計画の正確なprefix、原入力等79hash不変。予約領域の衝突を検出したわけではなく、一戦接続は未成立。再開せず公式GPU/DMA契約による実extent取得の計画へ進む。この記述は当時の停止段階。後続は次項を参照。
+
+[GPU FIFO読取APIの最小追加と検証](integration/standalone-live-stat-adapter/gpu-readback-getter/README.md)では、公式同commitの3file・6行だけを追加し、元396・無変更control・getterで各26条件/旧6 API/installが一致した。getterは残量を消費せず取得でき、危険な範囲は開始命令前に停止。ゲーム再開0・媒体変更0の段階で、既存CH2監視の1枝への反映と同一coldboot一戦を次条件とする。
 
 - [正EN武器の自然1往復](ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
 
@@ -162,3 +164,4 @@ python integration/ps1-terrain-runtime/run_probe.py --redux-root /path/to/redux/
 `run_probe.py` は古い `results/runtime.json` があると停止する。保存済み結果は消さず、**別の作業コピー**を作り、そのコピー内のresultを別名へ移してから実行する。観測logとprivate EXEは公開しない。GDB/HTTP serverなし、更新checkなし、1CPU、memory/time limitあり。フルゲームboot/互換性検査や市販BIOSは必要としない。
 
 `build_probe.py` が作る数値manifest（元/派生hash、helper位置、人工入力）だけを `results/probe-manifest.json` に保存した。生の派生EXEは保存対象ではない。
+

@@ -1,0 +1,63 @@
+{
+  "schema": "phase77-fixture-source-freeze-v1",
+  "new_binary_execution_pending": true,
+  "game_runs": 0,
+  "files": {
+    "common.py": {
+      "sha256": "c2da2ce5c5c1f3e88c6a61ff6a1e17289db736b7d43e3d43de8ba0f93901642a",
+      "bytes": 4004
+    },
+    "cases.py": {
+      "sha256": "1dec9225c65a90347d0856ad70d67e5bc5a2697e859d9102d2d279d90313d925",
+      "bytes": 3311
+    },
+    "fifo_gate.lua": {
+      "sha256": "54e6772066aad1f646be986435c63032cbe5f381390a9697e46486b461c449b1",
+      "bytes": 2274
+    },
+    "fifo_fixture.lua": {
+      "sha256": "fa60708cdafdff415291c6b9d130a9a38765c702eff7459d70496022e58b52c0",
+      "bytes": 6340
+    },
+    "test_fifo_gate.lua": {
+      "sha256": "22842a50f4fbd1917afff16e4d310bf27320ce7e9aeed89a2c902964bcf5c3fb",
+      "bytes": 3705
+    },
+    "run_host_tests.py": {
+      "sha256": "6a30e9b48b9d2a55416ca0f730496e27de64138b286201e6ba8c74c9380c6441",
+      "bytes": 912
+    },
+    "run_fifo.py": {
+      "sha256": "642f2da39b2f6226466daf2a4b5f7a651724ab6f7939ba08f7d6a473eba63e2b",
+      "bytes": 1950
+    },
+    "verify_fifo.py": {
+      "sha256": "0ae0083bf06875c42a8c7bd7858c721c92d6d62291fd2357e78356de568da6a5",
+      "bytes": 12329
+    },
+    "run_legacy.py": {
+      "sha256": "773fb977bcab4941861d01711beb87ca7adc97caea2902460ff59b6012c53dbe",
+      "bytes": 1802
+    },
+    "legacy_fixture.lua": {
+      "sha256": "8f8b1a8dcc8840ba9684601d9d4ac56c48b13a734a55e87b875bb4f47123d588",
+      "bytes": 7340
+    },
+    "legacy_run_fixtures.py": {
+      "sha256": "55c9ba409510f002b8b0a9d88108276719ffa982c7f3ea1f8d06ac4416c296fb",
+      "bytes": 6964
+    },
+    "legacy_verify_fixtures.py": {
+      "sha256": "e2de55c107b74e2e8b4c0cfc2d153c761f77c25fd722913cd4799ea34fb3f8dd",
+      "bytes": 9431
+    },
+    "run_install_smoke.py": {
+      "sha256": "091d49b0e1682c8d6f69264ede7ed3023bbcd25c29079a0caef25430b4dbb9c5",
+      "bytes": 2004
+    },
+    "install_smoke.lua": {
+      "sha256": "1ff5e8d5212e388c36ddca041e8a471e1f73b1009a6849189f9471a832552ca0",
+      "bytes": 2798
+    }
+  }
+}

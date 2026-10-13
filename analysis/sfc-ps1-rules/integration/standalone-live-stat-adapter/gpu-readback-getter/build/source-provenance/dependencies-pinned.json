@@ -1,0 +1,229 @@
+[
+  {
+    "path": "src/mips",
+    "sha": "7ffc2b14b3ec4b912e7e79f6e31101ff3f24cc30",
+    "populated": false
+  },
+  {
+    "path": "third_party/ELFIO",
+    "sha": "8ae6cec5d60495822ecd57d736f66149da9b1830",
+    "url": "https://github.com/serge1/ELFIO.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/PEGTL",
+    "sha": "d7b821b1e5ed6ab321625f50427c4ae0b78909d5",
+    "url": "https://github.com/taocpp/PEGTL.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/SDL",
+    "sha": "d9d5536704d585616d4db3c8ba3c4ff6fc2757e1",
+    "populated": false
+  },
+  {
+    "path": "third_party/capstone",
+    "sha": "3aff9546cef55c4b85d846fc64959806f584edfe",
+    "populated": false
+  },
+  {
+    "path": "third_party/cueparser",
+    "sha": "7c413c2f331ae6adcc0e89a8da40eb7b2da0a21c",
+    "url": "https://github.com/pcsx-redux/cueparser.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/curl",
+    "sha": "5ce164e0e9290c96eb7d502173426c0a135ec008",
+    "populated": false
+  },
+  {
+    "path": "third_party/expected",
+    "sha": "292eff8bd8ee230a7df1d6a1c00c4ea0eb2f0362",
+    "url": "https://github.com/TartanLlama/expected.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/fmt",
+    "sha": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f",
+    "url": "https://github.com/fmtlib/fmt.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/freetype",
+    "sha": "920c5502cc3ddda88f6c7d85ee834ac611bb11cc",
+    "populated": false
+  },
+  {
+    "path": "third_party/ftxui",
+    "sha": "f921fad208912747c17d129a8ef75ec7624b6eec",
+    "url": "https://github.com/ArthurSonzogni/FTXUI",
+    "populated": true
+  },
+  {
+    "path": "third_party/googletest",
+    "sha": "703bd9caab50b139428cea1aaff9974ebee5742e",
+    "url": "https://github.com/google/googletest.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/iec-60908b",
+    "sha": "62f7068397b7fae3abcd44e3d1c85c793de8938a",
+    "url": "https://github.com/pcsx-redux/iec-60908b.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/imgui",
+    "sha": "b48d1afbe8ee8b238e2961dc363a949dd7304e23",
+    "url": "https://github.com/ocornut/imgui.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/imgui_md",
+    "sha": "193314702e08c9e338a0b9d9346cb93ed4d8b758",
+    "url": "https://github.com/grumpycoders/imgui_md.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/implot",
+    "sha": "d65a2bef53d32502407de3a4be80f191e2f412d7",
+    "url": "https://github.com/epezent/implot.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/libcester",
+    "sha": "0e0c97dfbad6b256646d62ce32824836d87eebb9",
+    "populated": false
+  },
+  {
+    "path": "third_party/libuv",
+    "sha": "e9f29cb984231524e3931aa0ae2c5dae1a32884e",
+    "populated": false
+  },
+  {
+    "path": "third_party/luacov",
+    "sha": "b90d98ac4d9bc5b832bae94c5632e74c916da164",
+    "url": "https://github.com/grumpycoders/luacov.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luafilesystem",
+    "sha": "7f89bc0c6529497e0bc45b33467bf6cbcf6e989d",
+    "url": "https://github.com/nicolasnoble/luafilesystem.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luajit",
+    "sha": "07c36331bb4e1140322a6f8d91d53b9c2767ed46",
+    "url": "https://github.com/grumpycoders/LuaJIT.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luaunit",
+    "sha": "86f68228d73345dabd62a9596feac1f8f8fcaca2",
+    "url": "https://github.com/bluebird75/luaunit.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luv",
+    "sha": "7233e6dea92498a244feb51b790c1ba51e8abbff",
+    "url": "https://github.com/luvit/luv.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luv/deps/libuv",
+    "sha": "e9f29cb984231524e3931aa0ae2c5dae1a32884e",
+    "populated": false
+  },
+  {
+    "path": "third_party/luv/deps/lua",
+    "sha": "6443185167c77adcc8552a3fee7edab7895db1a9",
+    "populated": false
+  },
+  {
+    "path": "third_party/luv/deps/lua-compat-5.3",
+    "sha": "11062dd41e77c9b03daf79f5838bedba6421753c",
+    "url": "https://github.com/keplerproject/lua-compat-5.3.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/luv/deps/luajit",
+    "sha": "0d313b243194a0b8d2399d8b549ca5a0ff234db5",
+    "populated": false
+  },
+  {
+    "path": "third_party/magic_enum",
+    "sha": "e55b9b54d5cf61f8e117cafb17846d7d742dd3b4",
+    "url": "https://github.com/Neargye/magic_enum.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/md4c",
+    "sha": "729e6b8b320caa96328968ab27d7db2235e4fb47",
+    "url": "https://github.com/mity/md4c.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/multipart-parser-c",
+    "sha": "772639cf10db6d9f5a655ee9b7eb20b815fab396",
+    "url": "https://github.com/iafonov/multipart-parser-c",
+    "populated": true
+  },
+  {
+    "path": "third_party/stb",
+    "sha": "ae721c50eaf761660b4f90cc590453cdb0c2acd0",
+    "url": "https://github.com/nothings/stb.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/thorvg",
+    "sha": "e4925951e038f8c514b880305c66fb95c7da4296",
+    "url": "https://github.com/pcsx-redux/thorvg.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/tracy",
+    "sha": "075395620a504c0cdcaf9bab3d196db16a043de7",
+    "url": "https://github.com/wolfpld/tracy.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/ucl",
+    "sha": "d72326a913206ddf73d756feafff2d2dd42a733a",
+    "url": "https://github.com/Distrotech/ucl.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/uriparser",
+    "sha": "c78bf61a24303e30634a86b9dbbf741cb6658e34",
+    "url": "https://github.com/uriparser/uriparser.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/vixl",
+    "sha": "53ad192b26ddf6edd228a24ae1cffc363b442c01",
+    "populated": false
+  },
+  {
+    "path": "third_party/xbyak",
+    "sha": "6207534cb62880c54ce9f6d480ff6d22a9a7b31b",
+    "url": "https://github.com/herumi/xbyak",
+    "populated": true
+  },
+  {
+    "path": "third_party/zep",
+    "sha": "1c107cbe1ed39e5d453cb5d9fb5811abfe644571",
+    "url": "https://github.com/grumpycoders/zep.git",
+    "populated": true
+  },
+  {
+    "path": "third_party/zep/vcpkg",
+    "sha": "71d3fa60b67540e9bf5fde2bf2188f579ff09433",
+    "populated": false
+  },
+  {
+    "path": "third_party/zlib",
+    "sha": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
+    "populated": false
+  }
+]
