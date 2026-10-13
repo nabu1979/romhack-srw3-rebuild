@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-10-13",
+  "scope": "Fixed space stat tables and host-only arithmetic comparison",
+  "tests": {
+    "unique_tests": 24,
+    "normal_passed": 24,
+    "optimized_passed": 24,
+    "independent_review_passed": true,
+    "independent_review_normal_passed": 24,
+    "independent_review_optimized_passed": 24
+  },
+  "original_extractions": {
+    "runs": 2,
+    "full_json_equal": true,
+    "source_inputs_unchanged": true,
+    "selected_rank_scalars": 12
+  },
+  "restoration": {
+    "archive_parts_count": 4,
+    "all_part_hashes_match_prior_inventory": true,
+    "joined_zip_hash_matches": true,
+    "zip_crc_passed": true,
+    "chd_hash_matches": true,
+    "raw_cd_hash_matches": true,
+    "boot_hash_matches": true,
+    "sfc_rom_hash_matches": true,
+    "tools": [
+      {
+        "package": "mame-tools",
+        "version": "0.276+dfsg.1-1+deb13u1",
+        "sha256": "94df5413aaa598c973b914ef07541104006d14002d153ab8d3a3c18c70e9ac02",
+        "official_source": "https://packages.debian.org/trixie/amd64/mame-tools/download"
+      },
+      {
+        "package": "libutf8proc3",
+        "version": "2.9.0-1+b2",
+        "sha256": "d26d6916c35a74bc6a0d51e6efef222c3c096405a8fb65a229fd33ebad3ad500",
+        "official_source": "https://packages.debian.org/trixie/amd64/libutf8proc3/download"
+      }
+    ],
+    "dependency_recovery": "First chdman start lacked libutf8proc.so.3. Official dependency extracted locally; chdman0.276 then extracted successfully. No system/security setting change."
+  },
+  "new_original_code_analysis": false,
+  "new_game_execution": false,
+  "native_connection": false,
+  "natural_input_proven": false,
+  "review_fixes": [
+    "Corrected scalar count from11 to12",
+    "Reject selected mount slot collisions including unrelated weapon entries"
+  ],
+  "source_files": {
+    "README.md": "de3bd68ff193a034330be1246c04639b4046bd347b07df09f8f701445d3462e3",
+    "compare_fixture.py": "7df4a773879c45382b4919ec2210a6a0c9b9f33241cc435997bca643f8e3ecc2",
+    "comparison.json": "529680b5f32dc0bd9ebdc6a24e80b221d170e347450a0e790f938ac645af6e86",
+    "evidence.json": "ee74222b9af26923742c326360c667fd8dce4c3c9901f4b37d395c4fba963537",
+    "source-pins.json": "86b907588eed7c0d7c38cb60fae45b3a4c90b3aa019dccd7df33b8cf673d40ac",
+    "space_table.py": "15742e194d1c0bd7325eae2bef85796b834d2d4ccabcb4d346e01e864f094670",
+    "test_space_table.py": "d60f3e435332ac922debf81714acaf3c8b448238a1be96f423e8bde0552f08c7"
+  }
+}

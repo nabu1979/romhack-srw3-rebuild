@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "source_pin_count": 7,
+  "factors": {
+    "sfc": {
+      "joint_percent_by_pilot": {
+        "3": 100
+      },
+      "weapon_percent_by_id": {
+        "52": 100,
+        "56": 100,
+        "362": 100
+      }
+    },
+    "ps1": {
+      "joint_percent_by_pilot": {
+        "151": 120,
+        "181": 120,
+        "10": 120
+      },
+      "weapon_percent_by_id": {
+        "1": 100,
+        "2": 100,
+        "3": 100
+      }
+    }
+  },
+  "case": "Saved synthetic L8 beam-rifle mirror; both actors Amuro/Gundam",
+  "retained_artificial_controls": {
+    "level_input": 8,
+    "morale_both": 100,
+    "current_hp_both": 1500,
+    "upgrades": 0,
+    "parts": 0,
+    "tile_damage_percent": 100,
+    "tile_hit_percent": 100,
+    "size_percent": 100,
+    "hit": true,
+    "natural_critical": false
+  },
+  "synthetic_100_core": {
+    "damage_core": 650,
+    "hit_core": 57
+  },
+  "table_space_core": {
+    "damage_core": 650,
+    "hit_core": 57
+  },
+  "prepared_equal": true,
+  "final_cases": [
+    {
+      "name": "ordinary",
+      "synthetic_100_final": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "table_space_final": {
+        "after_defend": 650,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "equal": true
+    },
+    {
+      "name": "defend",
+      "synthetic_100_final": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "table_space_final": {
+        "after_defend": 325,
+        "after_critical": 325,
+        "before_hp_cap": 325,
+        "damage_result": 325,
+        "lethal_flag": false,
+        "result_flags": 256
+      },
+      "equal": true
+    },
+    {
+      "name": "heat",
+      "synthetic_100_final": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "table_space_final": {
+        "after_defend": 650,
+        "after_critical": 1300,
+        "before_hp_cap": 1300,
+        "damage_result": 1300,
+        "lethal_flag": false,
+        "result_flags": 16
+      },
+      "equal": true
+    },
+    {
+      "name": "defend_heat",
+      "synthetic_100_final": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "table_space_final": {
+        "after_defend": 325,
+        "after_critical": 650,
+        "before_hp_cap": 650,
+        "damage_result": 650,
+        "lethal_flag": false,
+        "result_flags": 272
+      },
+      "equal": true
+    }
+  ],
+  "negative_control": {
+    "kind": "Deliberately wrong PS1 joint120 inserted into SFC arithmetic",
+    "not_actual_ps1_damage": true,
+    "sfc_model_must_reject": true,
+    "manual_wrong_damage_core": 780
+  },
+  "natural_input_proven": false,
+  "native_connection": false,
+  "new_game_execution": false
+}

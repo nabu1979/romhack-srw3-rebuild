@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [アムロ／ガンダム／3武器の宇宙適応表](integration/amuro-space-table/README.md): 同じ正本の固定12値、SFC合成100/PS1合成120、武器100。旧人工L8との純計算一致。host24 tests、自然接続の証明なし。
+
 - [HP表示・1回確定のshadow契約](integration/shadow-handoff/README.md): 4人工2対象caseと旧PS1の別HP投影、33 host tests。未知final/flags・重複・表示未完了・stale stateを拒否。自然adapterは未成立。
 
 - [アムロL8の独立純計算fixture](integration/amuro-pure-fixture/README.md): 既得準備値と丸め/最終補正を固定。保存18 core/77最終ケースと照合、後者にcritical10・接続4を含む。新規host23 tests、原入力解析・実行なし。

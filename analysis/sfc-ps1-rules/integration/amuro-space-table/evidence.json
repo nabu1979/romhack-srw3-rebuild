@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "scope": "Selected fixed-table space ranks, not a live environment or natural battle",
+  "source_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "sources_unchanged": true,
+  "tables": {
+    "sfc": {
+      "pilot": [
+        {
+          "id": 3,
+          "record_file": "0x20182",
+          "pointer_file": "0x20006",
+          "field_offset": "0x7",
+          "width_bytes": 2,
+          "shift_bits": 3,
+          "mask": 7,
+          "space_slot": 1,
+          "rank": 7,
+          "joint_percent_with_gundam": 100
+        }
+      ],
+      "robot": [
+        {
+          "id": 39,
+          "record_file": "0x215dc",
+          "pointer_file": "0x21010",
+          "field_offset": "0x8",
+          "width_bytes": 2,
+          "shift_bits": 3,
+          "mask": 7,
+          "space_slot": 1,
+          "rank": 7
+        }
+      ],
+      "weapon": [
+        {
+          "id": 52,
+          "record_file": "0x23485",
+          "pointer_file": "0x22f89",
+          "field_offset": "0xa",
+          "width_bytes": 2,
+          "shift_bits": 3,
+          "mask": 7,
+          "space_slot": 1,
+          "rank": 7,
+          "weapon_percent": 100
+        },
+        {
+          "id": 56,
+          "record_file": "0x234b5",
+          "pointer_file": "0x22f91",
+          "field_offset": "0xa",
+          "width_bytes": 2,
+          "shift_bits": 3,
+          "mask": 7,
+          "space_slot": 1,
+          "rank": 7,
+          "weapon_percent": 100
+        },
+        {
+          "id": 362,
+          "record_file": "0x242e9",
+          "pointer_file": "0x231f5",
+          "field_offset": "0xa",
+          "width_bytes": 2,
+          "shift_bits": 3,
+          "mask": 7,
+          "space_slot": 1,
+          "rank": 7,
+          "weapon_percent": 100
+        }
+      ],
+      "selected_mounted_weapons": [
+        {
+          "weapon_id": 52,
+          "slot": 0
+        },
+        {
+          "weapon_id": 56,
+          "slot": 1
+        },
+        {
+          "weapon_id": 362,
+          "slot": 2
+        }
+      ]
+    },
+    "ps1": {
+      "pilot": [
+        {
+          "id": 151,
+          "record_file": "0x1a456",
+          "pointer_file": "0x188cc",
+          "field_offset": "0x9",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 7,
+          "space_slot": 3,
+          "rank": 4,
+          "joint_percent_with_gundam": 120
+        },
+        {
+          "id": 181,
+          "record_file": "0x1a9b8",
+          "pointer_file": "0x18944",
+          "field_offset": "0x9",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 7,
+          "space_slot": 3,
+          "rank": 4,
+          "joint_percent_with_gundam": 120
+        },
+        {
+          "id": 10,
+          "record_file": "0x18e6b",
+          "pointer_file": "0x18698",
+          "field_offset": "0x9",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 7,
+          "space_slot": 3,
+          "rank": 4,
+          "joint_percent_with_gundam": 120
+        }
+      ],
+      "robot": [
+        {
+          "id": 1,
+          "record_file": "0x122f2",
+          "pointer_file": "0x11c60",
+          "field_offset": "0x1a",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 7,
+          "space_slot": 3,
+          "rank": 4
+        }
+      ],
+      "weapon": [
+        {
+          "id": 1,
+          "record_file": "0x1da28",
+          "pointer_file": "0x1c560",
+          "field_offset": "0xb",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 3,
+          "space_slot": 3,
+          "rank": 3,
+          "weapon_percent": 100
+        },
+        {
+          "id": 2,
+          "record_file": "0x1da39",
+          "pointer_file": "0x1c564",
+          "field_offset": "0xb",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 3,
+          "space_slot": 3,
+          "rank": 3,
+          "weapon_percent": 100
+        },
+        {
+          "id": 3,
+          "record_file": "0x1da4a",
+          "pointer_file": "0x1c568",
+          "field_offset": "0xb",
+          "width_bytes": 1,
+          "shift_bits": 0,
+          "mask": 3,
+          "space_slot": 3,
+          "rank": 3,
+          "weapon_percent": 100
+        }
+      ],
+      "selected_mounted_weapons": [
+        {
+          "weapon_id": 1,
+          "slot": 0
+        },
+        {
+          "weapon_id": 2,
+          "slot": 1
+        },
+        {
+          "weapon_id": 3,
+          "slot": 2
+        }
+      ]
+    }
+  },
+  "weapon_id_correspondence": [
+    {
+      "sfc": 52,
+      "ps1": 1,
+      "name": "ビームサーベル"
+    },
+    {
+      "sfc": 56,
+      "ps1": 2,
+      "name": "ビームライフル"
+    },
+    {
+      "sfc": 362,
+      "ps1": 3,
+      "name": "バルカン"
+    }
+  ],
+  "space_mapping_basis": "Previously established SFC slot1 / PS1 slot3 labels",
+  "ps1_pilot_variant_selected": null,
+  "natural_input_proven": false,
+  "new_game_execution": false,
+  "native_connection": false
+}

@@ -1,0 +1,40 @@
+{
+  "evidence_commit": "baeeae01f6847f30c74e6aceb2c411a06d5e599a",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "git_blob_sha": "6bcb60a4d0c93b01a6b2c453a2a51bfd61960991",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522",
+      "sha256": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/terrain_contract.py",
+      "git_blob_sha": "c91f6a2a8f7a5e8bc84a41669346ad0a20539032",
+      "sha256": "872a024be6ce7b7c7e2b34c24e7aaf1214361da28f56931a19e0266d4f792950"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/name_evidence.py",
+      "git_blob_sha": "d9a5a660aaa2c32831933598199001efffb403b3",
+      "sha256": "8405119db5896b70af56263c638ec61037fab9289ee95a5bc0d8a9ab2e265ea4"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-input/input-contract.json",
+      "git_blob_sha": "a3b533c74bc77faba120c1f16f200e295aab6201",
+      "sha256": "fbbf9c3e47104eb82de5d3f8e54bf33a633f76fda7aaea4759e8ae071b1a6a75"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py",
+      "git_blob_sha": "7c3ad4601b390a3c20b69fadae2c8703121020d4",
+      "sha256": "1df2f682f8b2ae541eb9cafe349b24f0dfdc58e0e7e142fc28f976805e92c53b"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/pure_model.py",
+      "git_blob_sha": "26c25392a21971bb0936bbcfcaa5fae815817a07",
+      "sha256": "4cd6d2fe2ec79daf625c9cf3b610e3741c33071f0245367481c6c76bb3390c77"
+    }
+  ]
+}
