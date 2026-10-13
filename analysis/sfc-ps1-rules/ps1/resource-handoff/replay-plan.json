@@ -1,0 +1,2085 @@
+{
+  "source_commit": "8ff0767769932ce81820d5e59673946e4f8d0211",
+  "phase": [
+    {
+      "label": "01-openbios-direct",
+      "frames": 6600,
+      "actions": [
+        {
+          "frame": 3900,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 3930,
+          "button": "START",
+          "down": false
+        },
+        {
+          "frame": 4500,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 4530,
+          "button": "START",
+          "down": false
+        },
+        {
+          "frame": 5400,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 5430,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 6600,
+          "pixels_sha256": "4f80ed86cb28097fe8ed979af4c68baa4886db82ecc2b38ab5e96fe728cb6b1b"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "9d6bf2ab90a1b2bba147e4fac28f865e2db9556850a812c560db64ff83d78844"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "9d6bf2ab90a1b2bba147e4fac28f865e2db9556850a812c560db64ff83d78844"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "9d6bf2ab90a1b2bba147e4fac28f865e2db9556850a812c560db64ff83d78844"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "9d6bf2ab90a1b2bba147e4fac28f865e2db9556850a812c560db64ff83d78844"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "693943cbe23e56e09ca06d54d6aa40edf4d163207836e3aa22d94f407e7f3704"
+        },
+        {
+          "label": "frame-2100",
+          "frame": 2100,
+          "pixels_sha256": "9d69a334b41c7079ec292a007f5a6b66f86b58af2ff2b8e1b862876390678cd0"
+        },
+        {
+          "label": "frame-2400",
+          "frame": 2400,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-2700",
+          "frame": 2700,
+          "pixels_sha256": "c2eee498539d03b1ebb572c8e454fcddba138e0e0af7491cf44110b4bb49f728"
+        },
+        {
+          "label": "frame-3000",
+          "frame": 3000,
+          "pixels_sha256": "bab8f128adc230b1bad7810aa8a9d3d6cb86bbb3c53d388d9158034fe6eeb64b"
+        },
+        {
+          "label": "frame-3300",
+          "frame": 3300,
+          "pixels_sha256": "81388c264292c1558cbbd8de4b0055a79a1415c747f3208b9280d59651eb39e9"
+        },
+        {
+          "label": "frame-3600",
+          "frame": 3600,
+          "pixels_sha256": "81388c264292c1558cbbd8de4b0055a79a1415c747f3208b9280d59651eb39e9"
+        },
+        {
+          "label": "frame-3900",
+          "frame": 3900,
+          "pixels_sha256": "fbd8ffa1c00cf162e194ff1ed3072969a31d7480aa96a43347a0fe794ea4b49f"
+        },
+        {
+          "label": "frame-4200",
+          "frame": 4200,
+          "pixels_sha256": "144fa1c3dce61bc5ff179e4ceaff0bfade94586ff1e4b4cf6f864b47d6d23742"
+        },
+        {
+          "label": "frame-4500",
+          "frame": 4500,
+          "pixels_sha256": "76ab672303121cba583f7b2060827414dc9d24889c8f99e6222a570e52ebe2c5"
+        },
+        {
+          "label": "frame-4800",
+          "frame": 4800,
+          "pixels_sha256": "1fb1db28efd7638acd09374fe9ed38d1fed546d2fc044811665129dcd96806a4"
+        },
+        {
+          "label": "frame-5100",
+          "frame": 5100,
+          "pixels_sha256": "592502f9d3b6f5a2f4fad3183f6cb3a7bad639d6f1f92f0690c5662b164ac85d"
+        },
+        {
+          "label": "frame-5400",
+          "frame": 5400,
+          "pixels_sha256": "c8aa40170b08a19f66cc5539febcd6e6a33ce627d80a9d09e5a4aa0b36788afd"
+        },
+        {
+          "label": "frame-5700",
+          "frame": 5700,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-6000",
+          "frame": 6000,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-6300",
+          "frame": 6300,
+          "pixels_sha256": "a7ef23dc5c1ca5ce44e5368b7d6cfeb7c7d88e0817c6a404edb283fcb3b4d3da"
+        },
+        {
+          "label": "frame-6600",
+          "frame": 6600,
+          "pixels_sha256": "4f80ed86cb28097fe8ed979af4c68baa4886db82ecc2b38ab5e96fe728cb6b1b"
+        }
+      ]
+    },
+    {
+      "label": "02-direct-continue",
+      "frames": 1800,
+      "actions": [],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1800,
+          "pixels_sha256": "516a86e0e433c50da33b7d8e2bd4e254b7d67f9004ee8dbe4ea5970361919eed"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "b0291cf278630b74f1e0c549fe4a49884148c706308d717c21c3f73660f6fd7a"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "1da1093b3ef9857cd30d9f54c398e69d86244e201914d16ecdb220563456b104"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "d7cde8dea6e50e38d24c8877ccf07746cb37eac78e1297a8a3b2a2600827456b"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "09723728e5b73740343d7736137fac8287d41a1920efd3d631ba2b5c391bafeb"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "7096dd4b72af91452f8ce5387066019e51d92eb249087a4f47e06b62e432a5ad"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "516a86e0e433c50da33b7d8e2bd4e254b7d67f9004ee8dbe4ea5970361919eed"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "4f80ed86cb28097fe8ed979af4c68baa4886db82ecc2b38ab5e96fe728cb6b1b"
+        }
+      ]
+    },
+    {
+      "label": "03-intro-skip",
+      "frames": 2400,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 45,
+          "button": "START",
+          "down": false
+        },
+        {
+          "frame": 300,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 315,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 600,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 615,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 900,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 915,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1200,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1215,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 1500,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1515,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 2400,
+          "pixels_sha256": "e058b90a4c23eccb2378bd988e18e5723d702073585bf6375125fc2c730e6468"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "d234f1c1efb65d8c93b2cc91fbd58cb949ef0673f0ae9787e59088d678dd6fc7"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "40f0342c366342792f43bf6fa4fc7fbff3c7774fbc9adc25e642f27635b2731b"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "74dd1a4389fd57fa4a8e82c2673bd9744d37bfb2ff928d0ace9c34641f820c93"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "c434c857d7f4fd7bb69574ce4641e922770af19be98e4517150d6c0c9c040623"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "4f16d8e30b239842130a658c0dfa407f99d241cde12e642f887530609240845b"
+        },
+        {
+          "label": "frame-2100",
+          "frame": 2100,
+          "pixels_sha256": "b083f70b5ac3ff9c3a0da60756eb7ced86c96d96683be5bc2a4b48dbb401fbee"
+        },
+        {
+          "label": "frame-2400",
+          "frame": 2400,
+          "pixels_sha256": "e058b90a4c23eccb2378bd988e18e5723d702073585bf6375125fc2c730e6468"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "516a86e0e433c50da33b7d8e2bd4e254b7d67f9004ee8dbe4ea5970361919eed"
+        }
+      ]
+    },
+    {
+      "label": "04-dialogue-1",
+      "frames": 1200,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 270,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 280,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 350,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 360,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 430,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 440,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 510,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 520,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 590,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 600,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 670,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 680,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 750,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 760,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 830,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 840,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 920,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 990,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1000,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1200,
+          "pixels_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "5b9d15c9c8b7bc9e3ece6225f6025efd77d61bb747fe9fb1ee846cb3fc1e834e"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "de04da0219a480ab5187a3cfeddd2088dd5fafda10b95c260f5593a40d7f4884"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "e058b90a4c23eccb2378bd988e18e5723d702073585bf6375125fc2c730e6468"
+        }
+      ]
+    },
+    {
+      "label": "05-map-arrival",
+      "frames": 1800,
+      "actions": [],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1800,
+          "pixels_sha256": "d7d8c04ad74c599433463734b6f09c80f5b3400a15bd79a22024c31e984f3381"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "5c4e7db603beee6b3c8a434ff631a228ed6a6e2c194d11c2f30ae341cd90233c"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "d8deec066a446c8ba96289da9e3030a84663a82e5c76642f76589b67387ecdb5"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "29d0fe4fcb42abe1e9e8a0551b1dd06ac3a5a06b0f2ccb77c7429ea16cb4628b"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "3fba4bf88200ed944faaa1c23f01de4b24d296955a41d57e70ca295ac475d3c6"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "9c0f040db1f51fd8a9f610c414b3728bf07e71d572ed2b3ece37e4eeb047e85a"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "d7d8c04ad74c599433463734b6f09c80f5b3400a15bd79a22024c31e984f3381"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "320a3c1c1bf31b757c7b05c1142f2c49ceb765fc2350a20f908e323b30bf05ea"
+        }
+      ]
+    },
+    {
+      "label": "06-map-menu",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 45,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 600,
+          "pixels_sha256": "3ea31ec5affa0f4f1b25d6bb6425fbb9a68eebb92a6ad18a2683967b2b8824d4"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "2f4bbb3bc0d1235a9c2bb7bd25ca530243a4c425cfd579c01fd1592cb8f76668"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "3ea31ec5affa0f4f1b25d6bb6425fbb9a68eebb92a6ad18a2683967b2b8824d4"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "d7d8c04ad74c599433463734b6f09c80f5b3400a15bd79a22024c31e984f3381"
+        }
+      ]
+    },
+    {
+      "label": "07-map-dialogue-2",
+      "frames": 1200,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 270,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 280,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 350,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 360,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 430,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 440,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 510,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 520,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 590,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 600,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 670,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 680,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 750,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 760,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 830,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 840,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 910,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 920,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 990,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 1000,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1200,
+          "pixels_sha256": "d7885d2325447e64e44cd11a6cc363b4dc1bdd6663360bd4161a105fec3e7280"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "f8d3e07448be9f745cd8ea1cf3284134279bcd574b30ed9114ac4a9326d4f41f"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "a7beb9460e0c02eba345eebc1077905f3373a58315108d56a8e9f543b1c8d135"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "eb97ac459ae3bcad7569a7f4350f515fdf5a522acaac98dd0987829d0843375a"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "d7885d2325447e64e44cd11a6cc363b4dc1bdd6663360bd4161a105fec3e7280"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "3ea31ec5affa0f4f1b25d6bb6425fbb9a68eebb92a6ad18a2683967b2b8824d4"
+        }
+      ]
+    },
+    {
+      "label": "08-system-menu",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 120,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 150,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 200,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 210,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 600,
+          "pixels_sha256": "e3982869b6f65ebf6e687c73cf874a2e8cbce16c4fac6255a7da0cab730753a2"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "826285468a0ee6ab7ccc3230e2b8389c4bb5e8d023845044b3ef2ec2cf1e179f"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "e3982869b6f65ebf6e687c73cf874a2e8cbce16c4fac6255a7da0cab730753a2"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "d7885d2325447e64e44cd11a6cc363b4dc1bdd6663360bd4161a105fec3e7280"
+        }
+      ]
+    },
+    {
+      "label": "09-save-highlight",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 230,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 240,
+          "button": "DOWN",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 300,
+          "pixels_sha256": "5b19c998dc66b46bdf76d6fd0765daff58b5cf913ed0cb41181fa24a19588ee9"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "5b19c998dc66b46bdf76d6fd0765daff58b5cf913ed0cb41181fa24a19588ee9"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "e3982869b6f65ebf6e687c73cf874a2e8cbce16c4fac6255a7da0cab730753a2"
+        }
+      ]
+    },
+    {
+      "label": "10-save-enter",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 600,
+          "pixels_sha256": "e786d4dccfcff9a971f87d32cd63dedaeefc1495a30413e87ee6506b1f68f25a"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "4db547dd44cb7af645a960db476c1d02fb601a63e545faeb8535514a85bf6ee1"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "e786d4dccfcff9a971f87d32cd63dedaeefc1495a30413e87ee6506b1f68f25a"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "5b19c998dc66b46bdf76d6fd0765daff58b5cf913ed0cb41181fa24a19588ee9"
+        }
+      ]
+    },
+    {
+      "label": "11-save-confirm",
+      "frames": 900,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 900,
+          "pixels_sha256": "5c1f27391970035b5ac56446cfffbe09e7a6c19915f61bbf9657694979215ffc"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "b788f2de9b8d2fbf24ca02f0294177e0d1eeb2a98003bd069ae70c57fe3c6bdc"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "310c41533b70823d431a64f2b3a4d02df0b3b90f57c6e10604dff7995e357b2a"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "5c1f27391970035b5ac56446cfffbe09e7a6c19915f61bbf9657694979215ffc"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "e786d4dccfcff9a971f87d32cd63dedaeefc1495a30413e87ee6506b1f68f25a"
+        }
+      ]
+    },
+    {
+      "label": "12-create-system-data",
+      "frames": 900,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 900,
+          "pixels_sha256": "e1d1b73346b693981db5d6a8e399ab69d211b1f4b25487752cbabb52eb153cfd"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "9a032fecd5c920533889e1a28577a6ee7879317b0edcafaeb5d1beabff624de1"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "57bf67e3d2e235acd1417e5ea929d47b7bd9744676deaeca2e827c9271243d37"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "e1d1b73346b693981db5d6a8e399ab69d211b1f4b25487752cbabb52eb153cfd"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "5c1f27391970035b5ac56446cfffbe09e7a6c19915f61bbf9657694979215ffc"
+        }
+      ]
+    },
+    {
+      "label": "13-return-title",
+      "frames": 1800,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 100,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1800,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "9187aad61a2effe3383820e9f9f5f565ffa99cd3034b47df664f40cd37af8ec3"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "6e141116d533f65fda5c07bf7d4ce0268b5f9f631a67a8cf3f1465ce48c9e43b"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "e1d1b73346b693981db5d6a8e399ab69d211b1f4b25487752cbabb52eb153cfd"
+        }
+      ]
+    },
+    {
+      "label": "14-finish-exit",
+      "frames": 1200,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 900,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 910,
+          "button": "START",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1200,
+          "pixels_sha256": "aa564eeed939e8d8d1b65f8e7cebd55433239f84478c44298da80228db119e1c"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "206e3a4a713dd044608b67e771ce23cc0a85c932bcc57058f11620a197c3b4cb"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "aa564eeed939e8d8d1b65f8e7cebd55433239f84478c44298da80228db119e1c"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "7988ebcaeda524917db7f957748c76ff3e18abca7d7ad8944734879a323fd4b6"
+        }
+      ]
+    },
+    {
+      "label": "15-title-wait",
+      "frames": 1800,
+      "actions": [
+        {
+          "frame": 900,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 910,
+          "button": "START",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1800,
+          "pixels_sha256": "d239a42a3dcf739dad7b82bbbd4b31e5ba1611df30bd52bee94ac9f8b9e35826"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "1fb1db28efd7638acd09374fe9ed38d1fed546d2fc044811665129dcd96806a4"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "592502f9d3b6f5a2f4fad3183f6cb3a7bad639d6f1f92f0690c5662b164ac85d"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "c8aa40170b08a19f66cc5539febcd6e6a33ce627d80a9d09e5a4aa0b36788afd"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "ec020c6b74fc58bbe09d4a8f671dc94940e1c06555250582000bb340b6169007"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "8c8e19fd8a5cfcd7312c3fe368feef79c2135bb29289634eb4ebb7322ba71e28"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "d239a42a3dcf739dad7b82bbbd4b31e5ba1611df30bd52bee94ac9f8b9e35826"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "aa564eeed939e8d8d1b65f8e7cebd55433239f84478c44298da80228db119e1c"
+        }
+      ]
+    },
+    {
+      "label": "16-continue-highlight",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 100,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 300,
+          "pixels_sha256": "4d3ecf3b87e3f86d19585f0b63eb36acc0f36a45461d0c7c2c569bddf768747f"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "4d3ecf3b87e3f86d19585f0b63eb36acc0f36a45461d0c7c2c569bddf768747f"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "d239a42a3dcf739dad7b82bbbd4b31e5ba1611df30bd52bee94ac9f8b9e35826"
+        }
+      ]
+    },
+    {
+      "label": "17-continue-load",
+      "frames": 1800,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 1800,
+          "pixels_sha256": "4641569fc07d7fa32f8670c0b216e8fe37fc51b7c68bc2f7c2b9e6dc0c69620a"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "085bbbbf3aefba9b5a3b0a937e6ef732784956de75456f89b57dc8e2e041947c"
+        },
+        {
+          "label": "frame-0600",
+          "frame": 600,
+          "pixels_sha256": "76729054429e44b77122ea89246165164e80e50af549203248688f593449bca8"
+        },
+        {
+          "label": "frame-0900",
+          "frame": 900,
+          "pixels_sha256": "4641569fc07d7fa32f8670c0b216e8fe37fc51b7c68bc2f7c2b9e6dc0c69620a"
+        },
+        {
+          "label": "frame-1200",
+          "frame": 1200,
+          "pixels_sha256": "c1498ae90e095053b8fdc9bb5b3b70afec115652593cd6d8fff921ead255940b"
+        },
+        {
+          "label": "frame-1500",
+          "frame": 1500,
+          "pixels_sha256": "2ea1128a25c5994d3d1236435c465807147ce64e0e7db3f65982bf6e3d1d0e6f"
+        },
+        {
+          "label": "frame-1800",
+          "frame": 1800,
+          "pixels_sha256": "4641569fc07d7fa32f8670c0b216e8fe37fc51b7c68bc2f7c2b9e6dc0c69620a"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "4d3ecf3b87e3f86d19585f0b63eb36acc0f36a45461d0c7c2c569bddf768747f"
+        }
+      ]
+    },
+    {
+      "label": "18-loaded-menu",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_captures": [
+        {
+          "label": "final",
+          "frame": 300,
+          "pixels_sha256": "3de9bc4c8616fc0699e6840576b9850f0323133ba213a966cccb1dfffbe86f40"
+        },
+        {
+          "label": "frame-0300",
+          "frame": 300,
+          "pixels_sha256": "3de9bc4c8616fc0699e6840576b9850f0323133ba213a966cccb1dfffbe86f40"
+        },
+        {
+          "label": "initial",
+          "frame": 0,
+          "pixels_sha256": "4641569fc07d7fa32f8670c0b216e8fe37fc51b7c68bc2f7c2b9e6dc0c69620a"
+        }
+      ]
+    }
+  ],
+  "battle": [
+    {
+      "label": "battle01-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "be7c37c4cd2a4b8f1a46859ef89297bcdf91f55eb079e9878abe4cb16a3d2df3"
+    },
+    {
+      "label": "battle02-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 110,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "b0d4a007be1c0c1ee0a386618c59f51ccd17409f6c2c5617e94ea9a30ddc2a8d"
+    },
+    {
+      "label": "battle03-phase-confirm",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "86fe165a8439de15c20f5daaf043c7b8db14d18016a957b1177bd91cae69beaa"
+    },
+    {
+      "label": "battle04-enemy-phase",
+      "frames": 900,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "333fdda6e6e854591813867585ffb6a2258461b477f8b272850611e80c72b400"
+    },
+    {
+      "label": "battle05-enemy-dialogue",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "fd7f9332d61a07f53dd8ed84de8dfdcf5f50922acd9e31f86ae910ef9c94ce9b"
+    },
+    {
+      "label": "battle06-enemy-dialogue",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "559269dd98087461db07608d4b3dbbfced0a650a49a1d03366012c0d38a6ef7f"
+    },
+    {
+      "label": "battle07-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "ffed5f67629e2407bbe402542e71ea28fe23ed8c6205a17cf57b4add3d6bc0f8"
+    },
+    {
+      "label": "battle08-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "4b9e66886e236d4f3d23131183cdd283d00c4c4d77d463e641cea8b0f041deda"
+    },
+    {
+      "label": "battle09-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "62d73d05f08263ab0bc8f50457e31e00adaf93819476583f6d36bbc3fd062399"
+    },
+    {
+      "label": "battle10-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "00375b1075cb47acb2bcfdfbdeeee5033dc78d6451de31852ed2e466ae084a15"
+    },
+    {
+      "label": "battle11-enemy-dialogue",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "7b1a557bb4c169e5c01615e32f77aa1881c7b1481a4f5582d40f2efa99c8e81e"
+    },
+    {
+      "label": "battle12-enemy-move",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "0d932ab667939e97c015e7cd282324fdc834b8559606bb83700a15fc7add0268"
+    },
+    {
+      "label": "battle13-player-phase",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "38f0405745151ab0638556cbb995c217923aadbe3294c042d2da9623c70a899b"
+    },
+    {
+      "label": "battle14-gundam-select",
+      "frames": 450,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 230,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 240,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 270,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 280,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 310,
+          "button": "UP",
+          "down": true
+        },
+        {
+          "frame": 320,
+          "button": "UP",
+          "down": false
+        },
+        {
+          "frame": 350,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 360,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "94e1f318ad1d7c9d293b8dbedbd589f8a1ade92f00e8d01e677755954f6522a6"
+    },
+    {
+      "label": "battle15-cursor",
+      "frames": 150,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CROSS",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "58261a7bdb19821508a7d5490923bee85098ca6b3ef5e6e353e5e4ff9393ec0b"
+    },
+    {
+      "label": "battle16-gundam-select",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 50,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 52,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 72,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "LEFT",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "LEFT",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 112,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 152,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 170,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 172,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 192,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "d9cab8126e5b3c7656d7d9d021f54237e6efd4b0c1733ea37abb57dd454cf8ac"
+    },
+    {
+      "label": "battle17-gundam-status",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 60,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 62,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "cdb17f85244b41865b36e598e3d082e02073903376a2e3f894d8d864cef81628"
+    },
+    {
+      "label": "battle18-move-range",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 72,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 112,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 152,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "a44b2fffd23b75b10a91fecc12a83ce708309887c635d4271db33b49bcba4d5f"
+    },
+    {
+      "label": "battle19-move-east",
+      "frames": 600,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 55,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 57,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 82,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 105,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 107,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 155,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 157,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 180,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 182,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "90f6174f4ab11d0b043c536345f52275a54c5375d627679ee57fc0df85904c67"
+    },
+    {
+      "label": "battle20-wait-system",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 82,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 130,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 132,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "56c61e0bfa17743f88c467f7409cbacf64888a31f1af67d546933f112482c7da"
+    },
+    {
+      "label": "battle21-enemy-phase",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 92,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "f0f4ec0a52cfd6bdd69e83a649202dcecf85391a74e107fd69c38e3772e53f1d"
+    },
+    {
+      "label": "battle22-enemy-move",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "54b426bfca250e6660232ba48dbd1341ed552debc00ad5293eac2b79a1c1d7f7"
+    },
+    {
+      "label": "battle23-first-attack-prompt",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "3984398d558c4e61f5eb23501d848b4086978298fe8624876710178f7137b4b8"
+    },
+    {
+      "label": "battle24-start-one-battle",
+      "frames": 300,
+      "actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 32,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "expected_final_pixel_sha256": "0c5cc90b079d0d9c1ded1376357d23a9782a704a83e01731f50ccd162e246492"
+    },
+    {
+      "label": "battle25-animation",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "877d92638ea00c9259c39d6159aa116bbe78956b7bb32cbeb306f1e962b0cf1d"
+    },
+    {
+      "label": "battle26-animation",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "5e1d9af169a19f4cbe9d01675424047f1c21fb93426ae2adb142e9bd9ab8cae4"
+    },
+    {
+      "label": "battle27-counter-animation",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "74308da630aa29f78bd9e4e1287a768aca7a98c9a480a0e5af8a6ae0067b591e"
+    },
+    {
+      "label": "battle28-counter-animation",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "2502995fc04919296f887e6642bbf70f30502ad1dae152ee852eb1e995956223"
+    },
+    {
+      "label": "battle29-counter-hit",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "8bd645c578234a725264a2fe3089b754b86ebe99d7d86c9c23cd440b37127dac"
+    },
+    {
+      "label": "battle30-battle-return",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "0c5cc90b079d0d9c1ded1376357d23a9782a704a83e01731f50ccd162e246492"
+    },
+    {
+      "label": "battle31-map-return",
+      "frames": 300,
+      "actions": [],
+      "expected_final_pixel_sha256": "5a68f3ed0c9550e806f75fe068c1bcaa81f3e763ef4f3bac8b2c273058bec4d2"
+    }
+  ]
+}

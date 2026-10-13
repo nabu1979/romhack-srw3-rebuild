@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [自然戦闘のactor・slot・弾数/EN確定](ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
+
 - [PS1の3武器の弾数経路とHP契約への判定](integration/ps1-ammo-chain/README.md): 容量field・装備map・資源検査・1減算、helper EN抑止。host26 tests。人工projectionは可能、自然／native資源commitは未解禁。
 
 - [SFCの3武器の弾数・EN消費経路](integration/sfc-resource-chain/README.md): record+7初期弾数、装備groupの使用検査／1減算、別record+8のEN寄与と0飽和。host27 tests、自然接続・全資格は未確認。
