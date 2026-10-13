@@ -306,3 +306,6 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 [段階別field比較版](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/semantic-route-replay/README.md)は過去の画像・pool停止点を通過し、第13境界まで進んだ。frame20,744で自作owner監視の累積MDEC epoch2回上限により停止、戦闘は未到達。ゲーム不良・所有領域衝突の観測ではない。既知の2定数table/各128B uploadを毎回全条件で検査し、根拠のない累積上限だけを回数記録へ変える次の限定修正を行う。decode・未知転送を許可する変更ではない。
 
+
+
+[累積MDEC上限の修正検証](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/mdec-epoch-replay/README.md)では既知2表の第3回初期化を通過したが、frame21,791でLua監視がstack overflowを返して停止した。第13境界まで・戦闘未到達。転送毎の全条件は維持し、原本等2,929対象hashは不変。停止RAM/registerの受動取得は成功したが、ログ1採番と最終summaryが欠けた不完全な記録として保持する。guest stack破損やゲーム不具合と認定せず、自作監視単体の長期イベント試験で原因を切り分ける。

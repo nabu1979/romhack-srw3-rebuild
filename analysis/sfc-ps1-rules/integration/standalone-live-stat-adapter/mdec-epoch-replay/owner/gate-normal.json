@@ -1,0 +1,22 @@
+{
+  "game_runs": 0,
+  "guest_instructions": 0,
+  "host_cases": 373,
+  "legacy_cases": 156,
+  "manifest_and_payloads_unchanged": true,
+  "manifest_json_sha256": "b043084d4e43dc447b6dc2e107371308a110ea8c1d1f817b783871370d57763e",
+  "manifest_lua_sha256": "f802a14359775adc5dfd1dec9d1476eb9d2a2a385e6371e93bae645e799a1ea5",
+  "new_cases": 61,
+  "normal_optimized_identical": true,
+  "old_source_and_evidence_unchanged": true,
+  "passed": true,
+  "prior_cases": 312,
+  "prior_owner_files": 27,
+  "production_scope_only_cumulative_caps_and_count_logs": true,
+  "schema": "phase82-owner-host-gate-v1",
+  "software_installs": 0,
+  "sole_prior_test_change": "third reset epoch negative becomes complete-three-epochs positive",
+  "source_diff_exactly_verified": true,
+  "source_sha256": "0bb8ba96e699943bc6354243105c1ac33a0740deb73f306a34e5137b2e1cfcc9",
+  "status": "HOST_PASS_NATIVE_NOT_RUN"
+}

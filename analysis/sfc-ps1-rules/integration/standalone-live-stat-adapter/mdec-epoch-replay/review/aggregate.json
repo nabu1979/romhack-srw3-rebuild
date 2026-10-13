@@ -1,0 +1,174 @@
+{
+  "authorization_sha256": "b16cc4c7aa92101e48011a99170bf84fc68b1f6463acab22f06b7d335a078dc7",
+  "events": {
+    "counts": {
+      "continuous_armed": 1,
+      "controller": 106,
+      "native_observer_armed": 1,
+      "owner_access": 416,
+      "owner_armed": 1,
+      "owner_checkpoint": 3,
+      "owner_dma_log_aggregate": 96,
+      "owner_dma_register": 10544,
+      "owner_epoch_started": 1,
+      "owner_flush_entered": 1,
+      "owner_gpu_readback_preflight": 4,
+      "owner_heap_entry": 1,
+      "owner_mdec_epoch_started": 3,
+      "owner_mdec_table_uploaded": 6,
+      "owner_original_entry": 1,
+      "owner_reject": 1,
+      "resource_observer_armed": 1,
+      "route_boundary": 13,
+      "state_route_gate": 13
+    },
+    "last_sequence": 11214,
+    "missing_sequences": [
+      11212
+    ],
+    "retained_lines": 11213,
+    "sha256": "fac995a0f72199118f818b3ddbb443e775345085ba59266ecc7f6242f89a1dd0"
+  },
+  "evidence_checks_passed": 3407,
+  "evidence_checks_total": 3407,
+  "evidence_sha256": {
+    "evidence-hashes-normal.json": "461da773a85e7c1bc8468afbeb9e23a08a3c835ea7106b78cae5004f55b32052",
+    "evidence-hashes-optimized.json": "461da773a85e7c1bc8468afbeb9e23a08a3c835ea7106b78cae5004f55b32052",
+    "partial-terminal-normal.json": "8491c829ba628fe65e77a787e8ac8d2901e60a3cac43589a493eaea3d12364bc",
+    "partial-terminal-optimized.json": "8491c829ba628fe65e77a787e8ac8d2901e60a3cac43589a493eaea3d12364bc",
+    "prelaunch-review.json": "88b4d5106d271eae4fc54aa89f014ec1d6e72268283011eb56693956e2590a10",
+    "verify_partial_terminal.py": "4d047d0cadad8884aed26d59da4c711059e4c96cbc0fa122cf3607f202bccddf"
+  },
+  "exception_analysis": {
+    "domain": "host-side Lua protected callback / diagnostic logging path; not evidence of guest stack overflow",
+    "exact_leaf_operation": "unresolved: no traceback was captured; copy, field/API access, JSON formatting or file operation within that emission cannot be uniquely selected",
+    "guest_stack_diagnosis": "none; saved SP is an observation only",
+    "narrowed_initial_path": "owner safe callback -> dma register event -> glue emit -> flush_pending_dma -> raw_emit, after sequence increment and before durable event publication",
+    "run_failure_field": "result.failure is null because the host process exited before the polling loop observed a stop marker; returncode71 and passed_runtime_gates=false remain explicit",
+    "self_authored_locations": {
+      "dma_register_before_admission_checks": "owner_observer.lua:166-169",
+      "owner_error_record_and_pause": "owner_observer.lua:60-63",
+      "owner_protected_callback": "owner_observer.lua:73-79",
+      "pending_register_flush_in_dma_emit": "continuous_glue.lua:64-67",
+      "raw_emit_allocates_sequence_before_copy_json_io": "continuous_glue.lua:28-38",
+      "stop_capture_and_suppressed_terminal_serialization": "continuous_glue.lua:111-126"
+    },
+    "stop_receipt_failure": "The stop routine protected-calls terminal summary/copy/JSON/write/rename and suppresses its exception. Paused capture succeeded, but neither pending nor final stop receipt exists; the exact second failing operation was not preserved."
+  },
+  "fixed_exchange_completed": false,
+  "fixed_input": {
+    "executed_prefix_edges": 106,
+    "full_edges": 224,
+    "held_at_stop": [],
+    "prefix_exact": true
+  },
+  "freeze_sha256": "c1cd62e61d84505e884f49fe25410363821a6eb69777f5dbbda5cc0f5906d63b",
+  "image_captures": 13,
+  "limitations": [
+    "Missing stop/module summary prevents reconciliation of cumulative owner/native/resource counters and unflushed DMA groups after frame20700. No substitute state is fabricated.",
+    "The known event gap and missing stop receipt mean this is partial failure evidence, not a full independent runtime pass.",
+    "MDEC log rows are pre-start admissions. Frozen code still validates command/caller/register/source bytes and extent; those raw values were not individually logged.",
+    "All retained images/ranges are measured; broad state/image differences remain unclassified. No visual or full-state equivalence claim.",
+    "No new original-code/TIM research, emulator rerun, state exception, guard relaxation or external write occurred."
+  ],
+  "mdec": {
+    "dma_completion_claim": false,
+    "epochs": [
+      {
+        "epoch": 1,
+        "events": [
+          430,
+          433,
+          434
+        ],
+        "frame": 1223,
+        "uploads": 2
+      },
+      {
+        "epoch": 2,
+        "events": [
+          436,
+          439,
+          440
+        ],
+        "frame": 1228,
+        "uploads": 2
+      },
+      {
+        "epoch": 3,
+        "events": [
+          10721,
+          10724,
+          10725
+        ],
+        "frame": 20744,
+        "uploads": 2
+      }
+    ],
+    "logged_prestart_admissions": 6,
+    "prior_frame20744_stop_passed": true
+  },
+  "missing_terminal_artifacts": [
+    "stop.json",
+    "stop.json.pending",
+    "complete.json",
+    "observer-state.json",
+    "final.snapshot"
+  ],
+  "normal_optimized_equal": true,
+  "owner_sha256": "0bb8ba96e699943bc6354243105c1ac33a0740deb73f306a34e5137b2e1cfcc9",
+  "persisted_dma_aggregates": {
+    "admitted_channels": {
+      "0": 4,
+      "2": 54906,
+      "3": 3469,
+      "4": 141,
+      "6": 10018
+    },
+    "complete_terminal_reconciliation": false,
+    "groups": 96,
+    "last_flush_frame": 20700
+  },
+  "protected_sha256_count": 2929,
+  "protected_unchanged": true,
+  "range_captures": 117,
+  "reviewer_guest_mutation": false,
+  "reviewer_launched_game": false,
+  "route_rows_passed": 13,
+  "runtime_result": {
+    "failure": null,
+    "frames_limit": 36900,
+    "native_attempts": 1,
+    "passed_runtime_gates": false,
+    "protected_inputs_unchanged": true,
+    "returncode": 71,
+    "schema": "phase82-continuous-run-v1",
+    "semantic_review_pending": false,
+    "wall_seconds": 517.5110585639995
+  },
+  "semantic_reached": {
+    "logged_actual_calls": 0,
+    "logged_native_commits": 0,
+    "logged_resource_store_pairs": 0,
+    "logged_result_stores": 0,
+    "logged_sfc_paths": 0,
+    "map_return": false,
+    "readiness_row41": false
+  },
+  "source": "partial-terminal-normal.json",
+  "status": "FAILED_CLOSED_PARTIAL_TERMINAL_EVIDENCE",
+  "terminal": {
+    "completed_boundaries": 13,
+    "cycles": 12298823515,
+    "frame": 21791,
+    "full_owner832_equal": true,
+    "guest_sp_hex": "0x801fff78",
+    "guest_sp_observed": 2149580664,
+    "next_boundary_frame": 21900,
+    "pc": 2148557012,
+    "pc_hex": "0x801060d4",
+    "ram_bytes": 2097152,
+    "recorded_error": "stack overflow",
+    "stable_paused_capture": true
+  }
+}

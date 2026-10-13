@@ -1,0 +1,79 @@
+{
+  "checks_passed": 5208,
+  "checks_total": 5208,
+  "config_sha256": "ff86a66e37fdeccbd6f3680f2fac97c8b116fa3ded56f1c8e8d30924ac7c0cf3",
+  "current_protected_count": 2929,
+  "evidence_sha256": {
+    "host-review-normal.json": "705eb41091639c55f07fc6c0910876db186feb66399efb90aa7fc912e5bacda9",
+    "host-review-optimized.json": "705eb41091639c55f07fc6c0910876db186feb66399efb90aa7fc912e5bacda9",
+    "prelaunch-normal.json": "f6130257fa4d0f64534183d6ee1c56abee79e9292024f4e2e345a1f6476e47de",
+    "prelaunch-optimized.json": "f6130257fa4d0f64534183d6ee1c56abee79e9292024f4e2e345a1f6476e47de",
+    "run_host_review.py": "4176a6dd3a879b08641ced13aa9d4459c9adf3a70d6260d2a4986fd68dbddb85",
+    "verify_prelaunch.py": "3b9f75f1ee7598c70ad95030df3fe32e565c5a18fdf3b658940f5561654b8147"
+  },
+  "freeze_sha256": "c1cd62e61d84505e884f49fe25410363821a6eb69777f5dbbda5cc0f5906d63b",
+  "host_gate_sha256": "aa55caf1a18a196b40b04fff6f093016185fa67999b2e73e0936d3eb7fcb1421",
+  "host_suites": [
+    {
+      "cases": 156,
+      "label": "legacy156",
+      "log_sha256": "c85216fbee197dca3beda5103d2c2c9613161e1d95972e5cae26ebb6c2a99b98",
+      "summary_sha256": "85224f2ccd2fc37cebb9d9ccb5050cbb983e7631586844ddd6f6cc3a4d49f3f9"
+    },
+    {
+      "cases": 312,
+      "label": "phase78_312",
+      "log_sha256": "1a7b6a8e90000b75d1e1fe37c5867292ace028b187aa98232b2b53eeae72d165",
+      "summary_sha256": "8b62add848c1f8f4dd3c674f7e67b00cdccd12226aafcc91155e766d2b4f31de"
+    },
+    {
+      "cases": 373,
+      "label": "phase82_full",
+      "log_sha256": "b4bf29d36496f7ba8cd9387021b0a52a0100fee3ce769dd258b96a64ae2c221e",
+      "summary_sha256": "7d46c6a6bc07c2f5525e1162c767fa031ce1de5ea3daac0de3c803ffe45b30f4"
+    },
+    {
+      "label": "test_state_route_gate.lua",
+      "log_sha256": "4dcb1354e5c89a2e6febe77033ef67318056cccaac9ae8847c623958f18cd486",
+      "result": "semantic route gate mocks: 1193 cases, 1490 checks passed; no native/game execution"
+    },
+    {
+      "label": "test_native_observer.lua",
+      "log_sha256": "984209d2e66b45925319b2c30c35053a8f198a1d005ad34edffdec737dee4db2",
+      "result": "native observer table mocks: 48 cases, 4134 checks passed; no guest/native/game execution"
+    },
+    {
+      "label": "test_resource_gate.lua",
+      "log_sha256": "c0e6e51bcb91bcbc265dde61dd02238b24e0b2360b6d01c421f5598cbbc5b83a",
+      "result": "resource_fixed_gate: 5 scenarios, 214 checks passed"
+    },
+    {
+      "label": "test_continuous_glue.lua",
+      "log_sha256": "61087ecc6e6977bf1e2e09f40e98ab71a8ba4364a84dbdfb484960267a2c4227",
+      "result": "continuous glue mocks: 54 scenarios, 12810 checks passed; no native/game execution"
+    },
+    {
+      "label": "test_combined_install.lua",
+      "log_sha256": "5afd24c0837ff2fd09f93c0c0e9c543cdb9f1ab16cc6aa10fd66b717e95bb9d3",
+      "result": "combined real-module installation mock: 1962 checks passed; zero guest instructions, no emulator/game process"
+    }
+  ],
+  "legacy_cases": 156,
+  "limits": [
+    "Host callback evidence only; no guest instructions or game launch by reviewer.",
+    "Upload events are pre-start admissions, not completed DMA receipts.",
+    "Root authorization is still required for any single trial. Unknown conditions retain existing fail-closed behavior."
+  ],
+  "new_epoch_logging": "Reset and pre-start transfer counters verified; transfer event follows dma_admitted and leaves no pending DMA pair.",
+  "normal_optimized_reports_equal": true,
+  "owner_cases": 373,
+  "owner_sha256": "0bb8ba96e699943bc6354243105c1ac33a0740deb73f306a34e5137b2e1cfcc9",
+  "phase78_cases": 312,
+  "preserved_scope": "Two known 128-byte tables; two uploads per epoch; prior epoch must be complete; exact command, PCs, caller, registers, BCR, source command/bytes and full-span checks unchanged; no DMA1 or decode admission. Native/resource/stage/image/range/input/media/getter contracts unchanged.",
+  "prior_protected_count": 2235,
+  "reviewer_guest_writes": false,
+  "reviewer_launched_game": false,
+  "schema": "phase82-independent-prelaunch-v1",
+  "scope": "Only lifetime MDEC count caps removed; unchanged per-epoch table and safety predicates. Counters log reset and admission; upload events are pre-start observations. Finite host readiness only.",
+  "status": "READY_FOR_SEPARATE_ROOT_AUTHORIZED_SINGLE_LAUNCH"
+}

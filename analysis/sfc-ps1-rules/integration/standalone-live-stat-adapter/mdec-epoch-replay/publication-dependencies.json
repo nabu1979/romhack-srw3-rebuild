@@ -1,0 +1,150 @@
+{
+  "changed_self_authored_sources": [
+    {
+      "baseline": "private/phase78-owner-observer/owner_observer.lua",
+      "bytes": 23310,
+      "path": "private/phase82-owner-observer/owner_observer.lua",
+      "sha256": "0bb8ba96e699943bc6354243105c1ac33a0740deb73f306a34e5137b2e1cfcc9"
+    },
+    {
+      "baseline": null,
+      "bytes": 7464,
+      "path": "private/phase82-owner-observer/test_mdec_epochs.lua",
+      "sha256": "b388df2c0d534fa0437bc6d06f9ac46aeb9c26cabddedac55cfe10e8e55a16b5"
+    },
+    {
+      "baseline": "private/phase78-owner-observer/test_owner_observer.lua",
+      "bytes": 21778,
+      "path": "private/phase82-owner-observer/test_owner_observer.lua",
+      "sha256": "33e728d493af1c1792d5cfd9c6e3868558f1759c6439f85c7ba029f776116081"
+    },
+    {
+      "baseline": "private/phase78-owner-observer/test_owner_observer_phase76.lua",
+      "bytes": 21499,
+      "path": "private/phase82-owner-observer/test_owner_observer_phase76.lua",
+      "sha256": "e27e8551882ff49ac6d6445296fce5adf83b4c55cd3c4d4184c486b75797cdf6"
+    },
+    {
+      "baseline": "private/phase78-owner-observer/verify_gate.py",
+      "bytes": 4734,
+      "path": "private/phase82-owner-observer/verify_gate.py",
+      "sha256": "1c2f056b550c609cd201ace3ff304ff30203a84c1a2fa719cb3b5ec9d2cdb928"
+    },
+    {
+      "baseline": "private/phase81-semantic-route-gate/run_continuous.py",
+      "bytes": 22614,
+      "path": "private/phase82-semantic-replay/run_continuous.py",
+      "sha256": "374bfb8b4df01646625500c57a18e23cfe481b174d3412d477b22c6e16de2b0f"
+    },
+    {
+      "baseline": "private/phase81-semantic-route-gate/continuous_glue.lua",
+      "bytes": 17484,
+      "path": "private/phase82-semantic-replay/continuous_glue.lua",
+      "sha256": "3f84075a9b179c80389fb575c7075478973d0cdc6319724f9ab678b2676c4986"
+    },
+    {
+      "baseline": "private/phase81-semantic-route-gate/test_runner.py",
+      "bytes": 22566,
+      "path": "private/phase82-semantic-replay/test_runner.py",
+      "sha256": "5cfddcb9b9c07bdd4603568dd8d274168dd96d8078fe5c9661badc47183a5374"
+    },
+    {
+      "baseline": "private/phase81-semantic-route-gate/test_combined_install.lua",
+      "bytes": 10125,
+      "path": "private/phase82-semantic-replay/test_combined_install.lua",
+      "sha256": "86987deda7a59992a4ca20301c2050e445db4b17754d52f969d844ff1f950f77"
+    }
+  ],
+  "compact_evidence_candidates": [
+    "private/phase82-owner-observer/gate-normal.json",
+    "private/phase82-semantic-replay/host-gate.json",
+    "private/phase82-semantic-replay/completion-receipt.json"
+  ],
+  "exclude": [
+    "owner_manifest.json and owner_manifest.lua: raw expected owner/carrier/table constants",
+    "host-fixture-config.lua and prepared config.lua: embedded raw identity/constants",
+    "reference-ranges, saved RAM/register dumps, images/pixels, memory cards, media/BIOS/binaries",
+    "complete copied prior inputs, inventories, full runtime/event logs and superseded preparation"
+  ],
+  "external_writes_performed": false,
+  "optional_minimal_diffs": [
+    "private/phase82-owner-observer/owner_observer.lua.diff",
+    "private/phase82-semantic-replay/source-changes.diff"
+  ],
+  "private_runtime_dependencies": "Existing immutable manifests, media/BIOS/getter closure, route plan/policy, saved reference ranges and exact prepared config remain local runtime dependencies. Reference their verified hashes where needed; do not publish their raw contents. State-route-policy differs only by reference path relocation from phase81.",
+  "schema": "phase82-minimal-publication-dependencies-v1",
+  "unchanged_sources_reference_prior_publication": [
+    {
+      "baseline_path": "private/phase78-owner-observer/run_host_tests.py",
+      "byte_identical": true,
+      "phase82_role": "run_host_tests.py",
+      "sha256": "e79e8b8b7cee7b9eb71bf13337fc2c49de6917ac041a78e183bde6cd3e9bae91"
+    },
+    {
+      "baseline_path": "private/phase78-owner-observer/test_gpu_readback.lua",
+      "byte_identical": true,
+      "phase82_role": "test_gpu_readback.lua",
+      "sha256": "c2d56ee6a2487db09fc9955b78c0ef2861e83763d02ae3039e625c65be176159"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/native_observer.lua",
+      "byte_identical": true,
+      "phase82_role": "native_observer.lua",
+      "sha256": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/resource_observer.lua",
+      "byte_identical": true,
+      "phase82_role": "resource_observer.lua",
+      "sha256": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/state_route_gate.lua",
+      "byte_identical": true,
+      "phase82_role": "state_route_gate.lua",
+      "sha256": "a52d00fec8a60dee24e298a1ea9673ff9a45c8294a6ed56051b2cebfefa0e0c4"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/run_lua_tests.py",
+      "byte_identical": true,
+      "phase82_role": "run_lua_tests.py",
+      "sha256": "4e55cf7f33fa753c18d47e09b20c985c0e0cba2c5ed0768b099de18ed74dc0bd"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/test_state_route_gate.lua",
+      "byte_identical": true,
+      "phase82_role": "test_state_route_gate.lua",
+      "sha256": "c83d98d8d18be8cc334be009f9c442c6b9457d7def7bef054296c988ed7bc142"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/test_native_observer.lua",
+      "byte_identical": true,
+      "phase82_role": "test_native_observer.lua",
+      "sha256": "e97c0afdda86adf8d983688448c1d38a2bdae28cb459a6b0ea96ccdb20dd578a"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/test_resource_gate.lua",
+      "byte_identical": true,
+      "phase82_role": "test_resource_gate.lua",
+      "sha256": "faea4b599a8a89c52066a4dc24e4a4f6da6beb6acb10aa1719af1f223bcdc566"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/test_continuous_glue.lua",
+      "byte_identical": true,
+      "phase82_role": "test_continuous_glue.lua",
+      "sha256": "2ad86885a4b9b47c689ef1c71cce2a1c5c27cb615678b06b401c21635378fd5b"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/stage_evidence.py",
+      "byte_identical": true,
+      "phase82_role": "stage_evidence.py",
+      "sha256": "3b90e4bacedd9f7dfae0df8769f9a8efc59f89b664bdb3919958951876d4fbdc"
+    },
+    {
+      "baseline_path": "private/phase81-semantic-route-gate/offline_replay.py",
+      "byte_identical": true,
+      "phase82_role": "offline_replay.py",
+      "sha256": "10c028c6ecdfd0f7da008dd3f68c16cd04453000aba9cadaef4671968415f49f"
+    }
+  ]
+}
