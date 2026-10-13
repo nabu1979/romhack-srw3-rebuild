@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "whole_observer_status": "partial",
+  "whole_observer_valid": false,
+  "valid_en_pair_count": 4,
+  "en_pair_validation": "exact_pre_post_pairs_only",
+  "rejections": [
+    {
+      "where": "commit_hp",
+      "error": "post_without_pre",
+      "seq": 9
+    }
+  ],
+  "issues": [
+    "contract_reject"
+  ],
+  "returncode": 6,
+  "actors": [
+    {
+      "side": 0,
+      "actor_byte": 1,
+      "unit_index": 1,
+      "raw_index": 3,
+      "robot_id": 234,
+      "pilot_index": 3,
+      "weapon_slot": 3,
+      "current_en": 97
+    },
+    {
+      "side": 1,
+      "actor_byte": 63,
+      "unit_index": 63,
+      "raw_index": 21,
+      "robot_id": 224,
+      "pilot_index": 21,
+      "weapon_slot": 1,
+      "current_en": 95
+    }
+  ],
+  "reviewed_ui_current_en": 97,
+  "reviewed_base_weapon_en_cost": 10,
+  "prepared_descriptors": [
+    {
+      "side": 0,
+      "role": "primary",
+      "total_en": 10,
+      "extra_en": 0
+    },
+    {
+      "side": 0,
+      "role": "secondary",
+      "total_en": 0,
+      "extra_en": 0
+    },
+    {
+      "side": 1,
+      "role": "primary",
+      "total_en": 0,
+      "extra_en": 0
+    },
+    {
+      "side": 1,
+      "role": "secondary",
+      "total_en": 0,
+      "extra_en": 0
+    }
+  ],
+  "writers": [
+    {
+      "order": 1,
+      "iteration": 1,
+      "loop_index": 0,
+      "descriptor_side": 1,
+      "row_role": "original",
+      "cost_source": "primary_descriptor_total_u16",
+      "raw_index": 21,
+      "before": 95,
+      "cost": 0,
+      "after": 95,
+      "same_value_write": true,
+      "pre_seq": 15,
+      "post_seq": 16
+    },
+    {
+      "order": 2,
+      "iteration": 1,
+      "loop_index": 0,
+      "descriptor_side": 1,
+      "row_role": "resolved",
+      "cost_source": "primary_descriptor_extra_u8",
+      "raw_index": 21,
+      "before": 95,
+      "cost": 0,
+      "after": 95,
+      "same_value_write": true,
+      "pre_seq": 17,
+      "post_seq": 18
+    },
+    {
+      "order": 3,
+      "iteration": 2,
+      "loop_index": 1,
+      "descriptor_side": 0,
+      "row_role": "original",
+      "cost_source": "primary_descriptor_total_u16",
+      "raw_index": 3,
+      "before": 97,
+      "cost": 10,
+      "after": 87,
+      "same_value_write": false,
+      "pre_seq": 21,
+      "post_seq": 22
+    },
+    {
+      "order": 4,
+      "iteration": 2,
+      "loop_index": 1,
+      "descriptor_side": 0,
+      "row_role": "resolved",
+      "cost_source": "primary_descriptor_extra_u8",
+      "raw_index": 3,
+      "before": 87,
+      "cost": 0,
+      "after": 87,
+      "same_value_write": true,
+      "pre_seq": 23,
+      "post_seq": 24
+    }
+  ],
+  "helpers": [
+    {
+      "helper_id": 1,
+      "iteration": 1,
+      "unit_index": 1,
+      "weapon_slot": 3,
+      "flag80": true,
+      "ammo_mapping": 255,
+      "ammo_managed": false,
+      "helper_en_store_executed": false,
+      "ammo_store_executed": false
+    }
+  ],
+  "commit_count": 1,
+  "commit_loop_count": 2,
+  "final_fixed_rows": [
+    {
+      "side": 0,
+      "raw_index": 3,
+      "final_en": 87
+    },
+    {
+      "side": 1,
+      "raw_index": 21,
+      "final_en": 95
+    }
+  ],
+  "paired_hp_store_count": 0,
+  "producer_count_in_commit_window": 0,
+  "normal_enqueue_count": 4,
+  "map_return_proved_by_extractor": false,
+  "limits": [
+    "Bounded PS1 observation only; not an adopted SFC product rule or a general exactly-once guarantee.",
+    "Skipped counter after enemy death is not classified as a bug.",
+    "UI weapon cost and visual map return require separately reviewed screenshots.",
+    "A partial run remains invalid as whole-observer evidence, even when all four EN pairs validate."
+  ],
+  "hashes": {
+    "producer_capture": {
+      "run.json": "5f3bc190e6d1e4fe506685c9ea0d9eca1a5fce0e678a5fc16c58a2f00a35a043",
+      "events.jsonl": "10650f9ed6ff4fef3e983afd3c16729177e0f0dea34fc1fecd406fa46f45f6a2",
+      "initial.json": "5074f69f5ae4f83682acd672e00ea9965509e586852937fc2487bf559e5f6a4f",
+      "final.json": "568139a93f1cfa71ce89375d5de0201405f7883ec86fcad05d20683195ef8871",
+      "final.ram": "5744c093f54e76c759e47defb3fe84037f9f3861e951d818f89406b18124fe51"
+    },
+    "commit_capture": {
+      "run.json": "ec48f0c7cc6f2e17cb80f834a8e89504f181ea715e501c519822fc1b8b49b01f",
+      "events.jsonl": "9ff429fe1397bc167d08e4f413cc71dcb6b4aead3e0d3181232224772000b163",
+      "initial.json": "759ca2934ff625fe93363b70eba41d9bb3a2f05d3bbfd7dbd1ace3d107371547",
+      "final.json": "a6bf6235d1ee64f449e28d20be6eb68bae18097d40fecffe6da8bd01fe32bbb0",
+      "final.ram": "beca32106342082c5633aa163ce950becf2be8a14fb3416bdc81accf274cb82f"
+    },
+    "runner_recorded_inputs": {
+      "instruction_gates": "3760487d2e757d827391719a5af6daac78656f655a445246e4d1cb4c74c1fe0b",
+      "contract": "ee155776531838f9c782ddc0cab0e725bbe959a8344ad240ad9b31e86d86c06b",
+      "cue": "20a837649d603c305ecdaca045c6a7d8e796f500880d5030a8e931ae8d147090",
+      "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+      "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f",
+      "card1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+      "card2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+      "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+      "observer": "41efcc8b06c10c37e3e037c5b41b4a2ff15691001275cdc0d8f44be7cbb6ce55",
+      "runner": "b177d6e2364143600e5bb90d29b4b63a57657b7e2504fe9bebf78cd40a729fe8"
+    },
+    "extractor_sha256": "5ca2af61d33aa02371dfe1f7e0e59626c80791efdaeeff8f8d93f8a4a05bff80",
+    "source_pins_verified": {
+      "observer": "41efcc8b06c10c37e3e037c5b41b4a2ff15691001275cdc0d8f44be7cbb6ce55",
+      "contract": "ee155776531838f9c782ddc0cab0e725bbe959a8344ad240ad9b31e86d86c06b",
+      "runner": "b177d6e2364143600e5bb90d29b4b63a57657b7e2504fe9bebf78cd40a729fe8"
+    }
+  },
+  "controller_setup": {
+    "selected_run_ids": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "discarded_or_exploratory_run_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "snapshot_links_verified": 16,
+    "ram_links_verified": 16,
+    "card_files_unchanged": 34,
+    "controller_press_count": 53,
+    "selected_chain_manifest_sha256": "73ac3d081c8c7b6eb8244a16ba300f9549522036618550973cd6342b5ccff5ae",
+    "external_start_snapshot_sha256": "f15b678c6f52d8409948616dce5b47a3bf369ced509d249489227c4d6632e035"
+  }
+}

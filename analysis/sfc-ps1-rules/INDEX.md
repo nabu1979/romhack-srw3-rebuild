@@ -8,6 +8,8 @@
 
 ## ファイル
 
+- [正EN武器の自然1往復](ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
+
 - [固定actorと資源writerのhost shadow契約](integration/resource-shadow/README.md): 観測1往復の固定対象と遅いglobal選択を分離し、古い対象・二重確定・writer共用を拒否。42 tests、native出力不可。原版のstore数は採用仕様ではない。
 
 - [自然戦闘のactor・slot・弾数/EN確定](ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。

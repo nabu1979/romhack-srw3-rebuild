@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scope": "Original limited PS1 observation plus host-only extraction validation; no game or BIOS binary is published.",
+  "synthetic_tests": {
+    "normal": {
+      "tests": 32,
+      "passed": 32
+    },
+    "optimized": {
+      "tests": 32,
+      "passed": 32
+    }
+  },
+  "actual_capture_regeneration": {
+    "clean_mazinger": {
+      "normal_and_optimized_equal": true,
+      "whole_observer_status": "clean"
+    },
+    "partial_getter": {
+      "normal_and_optimized_equal": true,
+      "whole_observer_status": "partial",
+      "whole_observer_valid": false
+    }
+  },
+  "actual_capture_mutation_negative_controls": {
+    "helper_mapping_wrong_acting_unit": {
+      "rejected": true,
+      "reason": "Helper acting-unit fingerprint mismatch"
+    },
+    "helper_skip_branch_gate_contradiction": {
+      "rejected": true,
+      "reason": "Helper EN bypass branch gate mismatch"
+    },
+    "terminal_scope_contradiction": {
+      "rejected": true,
+      "reason": "Terminal commit/helper scope mismatch"
+    },
+    "partial_getter_cannot_pass_clean": {
+      "rejected": true,
+      "reason": "Whole-run status does not match explicitly requested status"
+    }
+  },
+  "private_detail_projection_check": "passed",
+  "self_authored_source_pins": {
+    "observer": "41efcc8b06c10c37e3e037c5b41b4a2ff15691001275cdc0d8f44be7cbb6ce55",
+    "contract": "ee155776531838f9c782ddc0cab0e725bbe959a8344ad240ad9b31e86d86c06b",
+    "runner": "b177d6e2364143600e5bb90d29b4b63a57657b7e2504fe9bebf78cd40a729fe8"
+  },
+  "artifact_sha256": {
+    "extract_positive_en.py": "5ca2af61d33aa02371dfe1f7e0e59626c80791efdaeeff8f8d93f8a4a05bff80",
+    "test_positive_en.py": "e0b9f6ff62a9a1459fba5ae994ffe5b254d0137726295ad498f6f256808e565c",
+    "clean-mazinger.json": "1c24614a4e290210695e12beb1880832b0df3801842c76f8edeb1812c23a17c0",
+    "partial-getter.json": "3298d628ebb53932bc25fd418f409bd7c9405e6233fbb2df044dddc68325f813",
+    "selected-weapon-fields.json": "20262e95206803631825962dcb635f3b1f3dd19ccc16aaf7b38c55537de12384",
+    "extract_selected_weapons.py": "31376715b65dd8c0f2d7361f75295909c46bc8d8dc98a912fdeb5e4f0083d198",
+    "controller-plan.json": "79735b139dc80c56fb1cb711d725882d31de1fb4f49faf47ca4bd5fa9d82ca05",
+    "test_selected_weapons.py": "ed2c7caba4d4b4ad4d8b88077e213282945bf8a55e434ed751c10feb187dedcd",
+    "README.md": "2e117a0bdc0e06c04cbe780e05e8a0d012ad8c3fb4d15fec7a308268fdf2c1d9"
+  },
+  "code_frozen": true,
+  "limits": [
+    "No automated screenshot/map-return claim.",
+    "No SFC product-rule adoption.",
+    "No general unknown-branch acceptance."
+  ],
+  "selected_field_tests": {
+    "normal": 12,
+    "optimized": 12,
+    "synthetic_only": true,
+    "original_extraction_twice_equal": true
+  },
+  "final_staged_tests": {
+    "normal": 44,
+    "optimized": 44,
+    "clean_and_partial_regeneration_byte_equal": true
+  },
+  "independent_review": {
+    "original_clean_run": "verified",
+    "original_partial_run": "retained as whole-observer invalid",
+    "three_reported_false_accepts_fixed_and_retested": true,
+    "partial_to_clean_rejected": true,
+    "clean_chain_snapshot_card_pixel_links_including_external_anchor": 9,
+    "clean_chain_full_ram_links": 8,
+    "visual_map_return_reviewed": true
+  },
+  "review_history": [
+    "Initial aggregate checker falsely accepted changed helper identity, contradicted helper EN bypass gate, and inconsistent terminal scope. Original recorded game observation was unchanged. All three negative controls now reject."
+  ]
+}
