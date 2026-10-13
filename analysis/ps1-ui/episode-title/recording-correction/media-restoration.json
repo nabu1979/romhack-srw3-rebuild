@@ -1,0 +1,44 @@
+{
+  "candidate": {
+    "cue": {
+      "bytes": 128,
+      "sha256": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0"
+    },
+    "disc": {
+      "bytes": 579191760,
+      "sha256": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f"
+    },
+    "exe": {
+      "bytes": 1232896,
+      "sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+    },
+    "job": {
+      "bytes": 53889,
+      "sha256": "77adaac8dac57fc89dd36d74dfbdb856a16b45acbc9f7dde3545402d281106b2"
+    }
+  },
+  "external_writes": 0,
+  "historical_media_identity_reproduced": true,
+  "historical_private_build_and_frozen_run_records_reproduced": false,
+  "historical_summary_path": "analysis/ps1-ui/episode-title/native-title-cache-integration/media-summary-01.json",
+  "independent_payload_readback_matches": true,
+  "new_patch_design": false,
+  "original_inputs": {
+    "bin": {
+      "bytes": 579191760,
+      "sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7"
+    },
+    "cue": {
+      "bytes": 136,
+      "sha256": "20a837649d603c305ecdaca045c6a7d8e796f500880d5030a8e931ae8d147090"
+    },
+    "exe": {
+      "bytes": 1230848,
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    }
+  },
+  "recording_or_runtime_performed": false,
+  "schema": "srw3-historical-title-media-restoration-summary-v1",
+  "source_commit": "7fa37235f3d51624682de4f92887855aafc713a6",
+  "source_note": "Source and output hashes only. Raw media, patch payload, and private runtime data are excluded."
+}

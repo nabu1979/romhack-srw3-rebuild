@@ -1,0 +1,557 @@
+{
+  "purpose": "Title/music/smoothness viewing correction from new full-VSync recordings; not real-time hardware performance certification",
+  "fixed_redux_commit": "9272f4405b38affe1cf0a866691f43e628cb4a99",
+  "fixed_redux_build": 396,
+  "media_definition": {
+    "A": "Original PS1 media with original English title and fade",
+    "B": "Restored previously delivered native Japanese-title/native-cache media; not battle diagnostic candidate"
+  },
+  "runs": {
+    "a-off": {
+      "first_vsync": 9000,
+      "last_vsync": 12364,
+      "interval_vsyncs": 3364,
+      "guest_seconds": 56.05852235685941,
+      "host_seconds": 56.895374323,
+      "marked_pcm_seconds": 56.05,
+      "marked_guest_seconds": 56.05852235685941,
+      "marked_host_seconds": 56.8953768015,
+      "guest_per_wall": 0.9852913883404703,
+      "guest_per_pcm": 1.0001520491857165,
+      "pcm_per_wall": 0.9851415554474768,
+      "observed_vsync_per_wall": 59.12607202304846,
+      "observed_vsync_per_pcm": 60.0178412132025,
+      "ideal_vsync_hz": 60.008717252718824,
+      "fixed_guest_cycle_residual": {
+        "min": -2,
+        "p50": 6.0,
+        "p95": 20.0,
+        "p99": 50.0,
+        "max": 164,
+        "sum": 25594
+      },
+      "pcm_minus_guest_drift_seconds": {
+        "min": -0.022300996787606664,
+        "p50": -0.007603354709940113,
+        "p95": 0.0040381796815955415,
+        "p99": 0.011073439862055806,
+        "max": 0.011161836262282065,
+        "sum": -0.45517340443127774
+      },
+      "pcm_guest_drift_peak_to_peak_seconds": 0.03346283304988873,
+      "audio_mark_bracket_seconds": {
+        "min": 1.31e-05,
+        "p50": 2.0431e-05,
+        "p95": 3.552695e-05,
+        "p99": 5.8403580000000017e-05,
+        "max": 7.934e-05,
+        "sum": 0.001421506
+      },
+      "wall_vsync_gap_seconds": {
+        "min": 0.001700417,
+        "p50": 0.020566617000000002,
+        "p95": 0.023935160749999997,
+        "p99": 0.026031420179999994,
+        "max": 0.054653563,
+        "sum": 56.895374323
+      },
+      "capture_seconds": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "sum": 0.0
+      },
+      "enqueue_seconds": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "sum": 0.0
+      },
+      "gates": {
+        "fixed_guest_clock_within_one_scanline": true,
+        "guest_vs_wall_within_one_percent": false,
+        "guest_vs_pcm_within_one_percent": true,
+        "pcm_vs_wall_within_one_percent": false,
+        "pcm_guest_drift_within_20ms_plus_brackets": false
+      },
+      "clock_gates_passed": false,
+      "audio_underflow_count": "not exposed by pinned Lua API",
+      "sample_exact_event_sync_proven": false,
+      "media_label": "A",
+      "capture": false,
+      "terminal_passed": true,
+      "source_pcm_total_sample_frames": 9094743,
+      "raw_frame_count": 0,
+      "raw_bytes": 0,
+      "natural_speed_and_coarse_clock_passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "process_wall_seconds": 209.88400310099678,
+      "inputs_unchanged": true,
+      "sources_unchanged": true,
+      "input_sha256": {
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "cue": "20a837649d603c305ecdaca045c6a7d8e796f500880d5030a8e931ae8d147090",
+        "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+        "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f"
+      },
+      "guest_memory_or_register_writes": 0,
+      "snapshot_restore": false
+    },
+    "a-on": {
+      "first_vsync": 9000,
+      "last_vsync": 12364,
+      "interval_vsyncs": 3364,
+      "guest_seconds": 56.05852235685941,
+      "host_seconds": 56.983219604,
+      "marked_pcm_seconds": 56.03,
+      "marked_guest_seconds": 56.05852235685941,
+      "marked_host_seconds": 56.9831010405,
+      "guest_per_wall": 0.9837724640066551,
+      "guest_per_pcm": 1.0005090550929754,
+      "pcm_per_wall": 0.9832739702982715,
+      "observed_vsync_per_wall": 59.03492332265235,
+      "observed_vsync_per_pcm": 60.039264679635906,
+      "ideal_vsync_hz": 60.008717252718824,
+      "fixed_guest_cycle_residual": {
+        "min": -2,
+        "p50": 6.0,
+        "p95": 20.0,
+        "p99": 50.0,
+        "max": 164,
+        "sum": 25594
+      },
+      "pcm_minus_guest_drift_seconds": {
+        "min": -0.032300996787604674,
+        "p50": -0.013753690712398736,
+        "p95": -0.00021555384306497122,
+        "p99": 0.0011868628354120593,
+        "max": 0.0014526643990926402,
+        "sum": -0.8551734044312661
+      },
+      "pcm_guest_drift_peak_to_peak_seconds": 0.033753661186697315,
+      "audio_mark_bracket_seconds": {
+        "min": 1.4461e-05,
+        "p50": 2.1266999999999998e-05,
+        "p95": 3.525185e-05,
+        "p99": 4.845580000000001e-05,
+        "max": 6.0241e-05,
+        "sum": 0.001428481
+      },
+      "wall_vsync_gap_seconds": {
+        "min": 0.001818306,
+        "p50": 0.020382360500000002,
+        "p95": 0.024047184849999997,
+        "p99": 0.0259447378,
+        "max": 0.032554462,
+        "sum": 56.983219604
+      },
+      "capture_seconds": {
+        "min": 1.6185e-05,
+        "p50": 3.4031e-05,
+        "p95": 7.075099999999995e-05,
+        "p99": 0.00016765352000000012,
+        "max": 0.001076183,
+        "sum": 0.135113208
+      },
+      "enqueue_seconds": {
+        "min": 9.895e-06,
+        "p50": 2.1412e-05,
+        "p95": 3.427399999999999e-05,
+        "p99": 7.95429600000001e-05,
+        "max": 0.002118689,
+        "sum": 0.084906196
+      },
+      "gates": {
+        "fixed_guest_clock_within_one_scanline": true,
+        "guest_vs_wall_within_one_percent": false,
+        "guest_vs_pcm_within_one_percent": true,
+        "pcm_vs_wall_within_one_percent": false,
+        "pcm_guest_drift_within_20ms_plus_brackets": false
+      },
+      "clock_gates_passed": false,
+      "audio_underflow_count": "not exposed by pinned Lua API",
+      "sample_exact_event_sync_proven": false,
+      "media_label": "A",
+      "capture": true,
+      "terminal_passed": true,
+      "source_pcm_total_sample_frames": 9094743,
+      "raw_frame_count": 3365,
+      "raw_bytes": 499635200,
+      "natural_speed_and_coarse_clock_passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "process_wall_seconds": 210.01042436100397,
+      "inputs_unchanged": true,
+      "sources_unchanged": true,
+      "input_sha256": {
+        "bin": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+        "cue": "20a837649d603c305ecdaca045c6a7d8e796f500880d5030a8e931ae8d147090",
+        "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+        "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f"
+      },
+      "guest_memory_or_register_writes": 0,
+      "snapshot_restore": false
+    },
+    "b-off": {
+      "first_vsync": 9000,
+      "last_vsync": 12204,
+      "interval_vsyncs": 3204,
+      "guest_seconds": 53.39224229969766,
+      "host_seconds": 54.165107782,
+      "marked_pcm_seconds": 53.37,
+      "marked_guest_seconds": 53.39224229969766,
+      "marked_host_seconds": 54.1651043765,
+      "guest_per_wall": 0.9857313035282249,
+      "guest_per_pcm": 1.0004167565991693,
+      "pcm_per_wall": 0.9853207265885938,
+      "observed_vsync_per_wall": 59.152471603956535,
+      "observed_vsync_per_pcm": 60.03372681281619,
+      "ideal_vsync_hz": 60.008717252718824,
+      "fixed_guest_cycle_residual": {
+        "min": -18,
+        "p50": -10.0,
+        "p95": 0.0,
+        "p99": 30.920000000000073,
+        "max": 214,
+        "sum": -28192
+      },
+      "pcm_minus_guest_drift_seconds": {
+        "min": -0.022881501558956074,
+        "p50": -0.007094139739230343,
+        "p95": 0.00803027860449886,
+        "p99": 0.010947402919501005,
+        "max": 0.011452930130385397,
+        "sum": -0.40388664493578885
+      },
+      "pcm_guest_drift_peak_to_peak_seconds": 0.03433443168934147,
+      "audio_mark_bracket_seconds": {
+        "min": 1.3981e-05,
+        "p50": 2.0231e-05,
+        "p95": 4.696129999999999e-05,
+        "p99": 5.272928000000001e-05,
+        "max": 5.4721e-05,
+        "sum": 0.001443471
+      },
+      "wall_vsync_gap_seconds": {
+        "min": 0.00169378,
+        "p50": 0.020823340000000003,
+        "p95": 0.023708978800000002,
+        "p99": 0.025386079149999987,
+        "max": 0.04673366,
+        "sum": 54.165107782
+      },
+      "capture_seconds": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "sum": 0.0
+      },
+      "enqueue_seconds": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "sum": 0.0
+      },
+      "gates": {
+        "fixed_guest_clock_within_one_scanline": true,
+        "guest_vs_wall_within_one_percent": false,
+        "guest_vs_pcm_within_one_percent": true,
+        "pcm_vs_wall_within_one_percent": false,
+        "pcm_guest_drift_within_20ms_plus_brackets": false
+      },
+      "clock_gates_passed": false,
+      "audio_underflow_count": "not exposed by pinned Lua API",
+      "sample_exact_event_sync_proven": false,
+      "media_label": "B",
+      "capture": false,
+      "terminal_passed": true,
+      "source_pcm_total_sample_frames": 8978319,
+      "raw_frame_count": 0,
+      "raw_bytes": 0,
+      "natural_speed_and_coarse_clock_passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "process_wall_seconds": 207.08006664000277,
+      "inputs_unchanged": true,
+      "sources_unchanged": true,
+      "input_sha256": {
+        "bin": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+        "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f"
+      },
+      "guest_memory_or_register_writes": 0,
+      "snapshot_restore": false
+    },
+    "b-on": {
+      "first_vsync": 9000,
+      "last_vsync": 12204,
+      "interval_vsyncs": 3204,
+      "guest_seconds": 53.39224229969766,
+      "host_seconds": 54.20158683,
+      "marked_pcm_seconds": 53.37,
+      "marked_guest_seconds": 53.39224229969766,
+      "marked_host_seconds": 54.2015220575,
+      "guest_per_wall": 0.9850678812625763,
+      "guest_per_pcm": 1.0004167565991693,
+      "pcm_per_wall": 0.9846586954399937,
+      "observed_vsync_per_wall": 59.112660484445826,
+      "observed_vsync_per_pcm": 60.03372681281619,
+      "ideal_vsync_hz": 60.008717252718824,
+      "fixed_guest_cycle_residual": {
+        "min": -18,
+        "p50": -10.0,
+        "p95": 0.0,
+        "p99": 30.920000000000073,
+        "max": 214,
+        "sum": -28192
+      },
+      "pcm_minus_guest_drift_seconds": {
+        "min": -0.03230076058201092,
+        "p50": -0.016077688019652925,
+        "p95": 1.4547311980349925e-05,
+        "p99": 0.0007643920068027395,
+        "max": 0.0010171898620559006,
+        "sum": -0.9138866449357764
+      },
+      "pcm_guest_drift_peak_to_peak_seconds": 0.033317950444066824,
+      "audio_mark_bracket_seconds": {
+        "min": 1.1908e-05,
+        "p50": 1.99e-05,
+        "p95": 4.0477499999999986e-05,
+        "p99": 0.00027217606000000085,
+        "max": 0.000557822,
+        "sum": 0.001811948
+      },
+      "wall_vsync_gap_seconds": {
+        "min": 0.001741329,
+        "p50": 0.0201606515,
+        "p95": 0.02411930285,
+        "p99": 0.02562911784999999,
+        "max": 0.033444146,
+        "sum": 54.20158683
+      },
+      "capture_seconds": {
+        "min": 1.1788e-05,
+        "p50": 3.3351e-05,
+        "p95": 7.405599999999998e-05,
+        "p99": 0.00014198612000000004,
+        "max": 0.001591513,
+        "sum": 0.129650835
+      },
+      "enqueue_seconds": {
+        "min": 1.1808e-05,
+        "p50": 2.1152e-05,
+        "p95": 3.4672e-05,
+        "p99": 9.239416000000002e-05,
+        "max": 0.000607157,
+        "sum": 0.077887323
+      },
+      "gates": {
+        "fixed_guest_clock_within_one_scanline": true,
+        "guest_vs_wall_within_one_percent": false,
+        "guest_vs_pcm_within_one_percent": true,
+        "pcm_vs_wall_within_one_percent": false,
+        "pcm_guest_drift_within_20ms_plus_brackets": false
+      },
+      "clock_gates_passed": false,
+      "audio_underflow_count": "not exposed by pinned Lua API",
+      "sample_exact_event_sync_proven": false,
+      "media_label": "B",
+      "capture": true,
+      "terminal_passed": true,
+      "source_pcm_total_sample_frames": 8976996,
+      "raw_frame_count": 3205,
+      "raw_bytes": 475878400,
+      "natural_speed_and_coarse_clock_passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "process_wall_seconds": 207.1617922919977,
+      "inputs_unchanged": true,
+      "sources_unchanged": true,
+      "input_sha256": {
+        "bin": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f",
+        "cue": "461661cc6297a2ea43aac8ecfebd3dcf6ef0547e452e142f641f11a198b84ba0",
+        "exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+        "app": "bfb13a206f9ac14c8e371709fda11d7dade53fba6b7c8d84570b2b468d9a3cec",
+        "bios": "23993a04308bc8ac2ce990b4309ce0a2c403b2aac378508c6acfe6c5f9d4ae0f"
+      },
+      "guest_memory_or_register_writes": 0,
+      "snapshot_restore": false
+    }
+  },
+  "videos": {
+    "a": {
+      "purpose": "Viewing correction for title/music/smoothness; not real-time hardware-performance proof",
+      "media_label": "A",
+      "source_sha256": {
+        "frames.raw": "724a8755d5ec5467ea3862af1563948d17701701b2a27bc0002a492996f4e681",
+        "game-audio.f32le": "14afd019df124867aa1b1a45d53fb55ead7bcd3503865a5c83cdd6c97d84faa7",
+        "timeline.csv": "1e8ff58652977aec5d449dd8c6aeba33f7529b99691348a8c9cbd439f47751a3",
+        "audio-marks.jsonl": "19065fba77dda2c69cb30dfe173761a7ac6cd5f0bec70e920ed54c7925644fd2",
+        "events.jsonl": "68e0c0398fcb063a5cbd780436442ceea2c889d5be4c2371e347cd56d11ef66f",
+        "run.json": "0686b4496affe746d787dede81763a452066a1d2a520916c07138b68b9fc9ba4"
+      },
+      "video": "srw3-title-original-game-audio-evenframes-20261013.mp4",
+      "video_sha256": "ca64aabf28c1b618ccc80b5d583cdb821904383bb1d1a4221c7296b4b2b38d05",
+      "video_bytes": 10177764,
+      "source_first_vsync": 9000,
+      "source_last_vsync": 12364,
+      "source_and_encoded_frames": 3365,
+      "fps_rational": "16934400/282199",
+      "frame_period_rational": "282199/16934400",
+      "source_clock": "Redux396 ideal NTSC guest-cycle period, verified against actual per-VSync cycles",
+      "raw_dimensions": [
+        320,
+        232
+      ],
+      "rgb_mapping_validation": {
+        "basis_cases": 8,
+        "exhaustive_rgb555_words": 65536,
+        "mapping": "R0..4/G5..9/B10..14; bit15 ignored; 5bit*255//31",
+        "passed": true
+      },
+      "pcm_start_sample": 6613677,
+      "pcm_end_sample_exclusive": 9084600,
+      "pcm_clipped_at": "Observed first capture VSync and terminal VSync, independent of video duration; shutdown tail remains in original PCM",
+      "pcm_sha256": "b9d90f7111c92afe35341a155264988d91dd7c07e8c095efb21b6e50d47975e8",
+      "pcm_duration_seconds": 56.03,
+      "video_duration_seconds": 56.07518630716175,
+      "video_minus_pcm_duration_seconds": 0.04518630716175359,
+      "container_video_duration_seconds": 56.075186,
+      "container_audio_duration_seconds": 56.03,
+      "audio_codec": "AAC (lossy encoding of untouched same-run PCM excerpt)",
+      "audio_stretch_or_resample": false,
+      "frame_omission_duplication_or_interpolation": false,
+      "source_frame_count_equals_encoded_packet_count": true,
+      "encoded_pts_exact_arithmetic_progression": true,
+      "full_av_decode_passed": true,
+      "source_clock_diagnostics": {
+        "guest_seconds": 56.05852235685941,
+        "host_seconds": 56.983219604,
+        "marked_pcm_seconds": 56.03,
+        "pcm_guest_drift_peak_to_peak_seconds": 0.033753661186697315,
+        "gates": {
+          "fixed_guest_clock_within_one_scanline": true,
+          "guest_vs_wall_within_one_percent": false,
+          "guest_vs_pcm_within_one_percent": true,
+          "pcm_vs_wall_within_one_percent": false,
+          "pcm_guest_drift_within_20ms_plus_brackets": false
+        },
+        "sample_exact_event_sync_proven": false,
+        "audio_underflow_count": "not exposed by pinned Lua API"
+      },
+      "source_pcm_metrics": {
+        "sample_frames": 2470923,
+        "channels": 2,
+        "sample_rate": 44100,
+        "finite": true,
+        "peak": 1.0,
+        "rms": 0.11207477896239094,
+        "nonzero_samples": 4809730
+      },
+      "audio_time_base": "1/44100",
+      "audio_presentation_duration_matches_pcm_within_one_sample": true
+    },
+    "b": {
+      "purpose": "Viewing correction for title/music/smoothness; not real-time hardware-performance proof",
+      "media_label": "B",
+      "source_sha256": {
+        "frames.raw": "480c856ad80a9100e405332658a3ed09b1aec6a7042099820125b06969b43cb7",
+        "game-audio.f32le": "a54baa3b0aad376803b3ce7e96cc6f6c33ba141523ab65ed4a0ca9b213fc8e7f",
+        "timeline.csv": "1927b72f3d764635b79a3b5466c565fd0c185b40d61c7a005b5b955c85f7f75b",
+        "audio-marks.jsonl": "5035973966893ee36a0c9864e4732baeb0eaae5c90fb13496e4bf96575404707",
+        "events.jsonl": "75ea3b04c2607fa69457c1b1ac636df352d01c67250feb3efdf93041f8e748c8",
+        "run.json": "1ac72a669c780a48f40e4692d53dad27cb9286dd7fa8724e5809a877afe9f8a4"
+      },
+      "video": "srw3-title-native-cache-game-audio-corrected-20261013.mp4",
+      "video_sha256": "9909565820f1108a2cc0699b6041597421a5157b13a0763b1361478a456d1202",
+      "video_bytes": 8453765,
+      "source_first_vsync": 9000,
+      "source_last_vsync": 12204,
+      "source_and_encoded_frames": 3205,
+      "fps_rational": "16934400/282199",
+      "frame_period_rational": "282199/16934400",
+      "source_clock": "Redux396 ideal NTSC guest-cycle period, verified against actual per-VSync cycles",
+      "raw_dimensions": [
+        320,
+        232
+      ],
+      "rgb_mapping_validation": {
+        "basis_cases": 8,
+        "exhaustive_rgb555_words": 65536,
+        "mapping": "R0..4/G5..9/B10..14; bit15 ignored; 5bit*255//31",
+        "passed": true
+      },
+      "pcm_start_sample": 6614118,
+      "pcm_end_sample_exclusive": 8967735,
+      "pcm_clipped_at": "Observed first capture VSync and terminal VSync, independent of video duration; shutdown tail remains in original PCM",
+      "pcm_sha256": "b14cbf23d37fc7a28d4eb798a7e6f48b84b97f113b79957c8bb7c1d7a6f3c1bf",
+      "pcm_duration_seconds": 53.37,
+      "video_duration_seconds": 53.40890701766818,
+      "video_minus_pcm_duration_seconds": 0.03890701766817838,
+      "container_video_duration_seconds": 53.408907,
+      "container_audio_duration_seconds": 53.37,
+      "audio_codec": "AAC (lossy encoding of untouched same-run PCM excerpt)",
+      "audio_stretch_or_resample": false,
+      "frame_omission_duplication_or_interpolation": false,
+      "source_frame_count_equals_encoded_packet_count": true,
+      "encoded_pts_exact_arithmetic_progression": true,
+      "full_av_decode_passed": true,
+      "source_clock_diagnostics": {
+        "guest_seconds": 53.39224229969766,
+        "host_seconds": 54.20158683,
+        "marked_pcm_seconds": 53.37,
+        "pcm_guest_drift_peak_to_peak_seconds": 0.033317950444066824,
+        "gates": {
+          "fixed_guest_clock_within_one_scanline": true,
+          "guest_vs_wall_within_one_percent": false,
+          "guest_vs_pcm_within_one_percent": true,
+          "pcm_vs_wall_within_one_percent": false,
+          "pcm_guest_drift_within_20ms_plus_brackets": false
+        },
+        "sample_exact_event_sync_proven": false,
+        "audio_underflow_count": "not exposed by pinned Lua API"
+      },
+      "source_pcm_metrics": {
+        "sample_frames": 2353617,
+        "channels": 2,
+        "sample_rate": 44100,
+        "finite": true,
+        "peak": 0.9894711375236511,
+        "rms": 0.11248355404111188,
+        "nonzero_samples": 4666478
+      },
+      "audio_time_base": "1/44100",
+      "audio_presentation_duration_matches_pcm_within_one_sample": true
+    }
+  },
+  "original_diagnostic_gates_not_relaxed": true,
+  "approval_scope": "New original/candidate OFF/ON captures; no memory/register patches, no source media edits, no software install; user-owned originals and cards untouched",
+  "capture_cost": {
+    "a": {
+      "host_seconds_on_minus_off": 0.08784528099999989,
+      "host_duration_on_vs_off_ratio": 1.0015439793137013,
+      "pcm_seconds_on_minus_off": -0.01999999999999602,
+      "one_pair_only_no_statistical_upper_bound": true
+    },
+    "b": {
+      "host_seconds_on_minus_off": 0.036479047999996794,
+      "host_duration_on_vs_off_ratio": 1.0006734787300122,
+      "pcm_seconds_on_minus_off": 0.0,
+      "one_pair_only_no_statistical_upper_bound": true
+    }
+  }
+}

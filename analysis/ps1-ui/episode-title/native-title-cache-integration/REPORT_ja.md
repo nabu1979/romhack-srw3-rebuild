@@ -40,6 +40,8 @@ bootstrap追加は1410 cycles（title copy1400を含む）。fade shimは46が2�
 
 ## 確認用の実音声動画
 
+**2026-10-13訂正:** 以下は旧VFR動画の生成検査であり、自然速度・滑らかさを保証する検査ではなかった。2 VSyncごとの画像を10ms粒度のPCM位置へ結び付けたため、実納品は主に30/40msの不均等間隔となった。旧rawは現在の復旧環境では未発見。新規の全VSync収録・元音声無伸縮の訂正版と、約33msの同期残差／wall遅延の限界は[録画時刻の訂正](../recording-correction/README.md)を参照。「画面変化の省略0」は取得済み画像列内の処理であり、未撮影の中間VSyncを含む保証ではない。
+
 無cutの1本を非公開保存用に作成した。実PCM56.700秒、video56.710秒、H.264 960×696・AAC stereo44.1kHz。音声は同じrunの実SPU/CD mixだけで、追加BGM・音声差替え・画像補間はない。video/audioの厳密全decode、ffprobe、PCM offsetに対するencoded PTSを検査した。
 
 元1603 captureは不変。PCM位置同値の4組はすべて同一画像、最大group2、逆転0だったため、表示時間0の重複4件だけencode時に束ねた。画面変化/音声sampleの省略は0。異画像の同値と時刻逆転は拒否する。

@@ -1,0 +1,26 @@
+{
+  "root_independent_checks": {
+    "all_four_run_clock_arithmetic_and_frame_contiguity": true,
+    "original_and_candidate_OFF_ON_guest_duration_matches": true,
+    "final_two_MP4_full_sha256_and_sizes": true,
+    "final_video_all_PTS_and_duration_exact": true,
+    "final_audio_timebase_1_over_44100_and_PCM_duration_within_one_sample": true,
+    "full_video_audio_decode": true,
+    "beginning_title_and_unit_map_visual_review": true,
+    "same_run_PCM_finite_and_nonzero": true,
+    "Drive_full_byte_download_SHA256_matches": true,
+    "owner_private_access_metadata_verified": true
+  },
+  "host_tests": {
+    "clock_normal": 10,
+    "clock_optimized": 10,
+    "old_video_audit_normal": 6,
+    "old_video_audit_optimized": 6
+  },
+  "limitations": [
+    "not a new game execution",
+    "no listening claim",
+    "no sample-exact game-event synchronization proof",
+    "no hardware performance guarantee"
+  ]
+}

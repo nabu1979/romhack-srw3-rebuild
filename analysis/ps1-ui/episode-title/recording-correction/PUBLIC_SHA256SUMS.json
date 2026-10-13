@@ -1,0 +1,28 @@
+{
+  "allowlist": {
+    "README.md": "d6c1a92a6ec59c6d617519acd2f80ff76b38067f02d7a0ead0c1785480e13b03",
+    "analyze_clock.py": "84e57a8a1f99f0dd477e30514378df9943996ff88d2434e3de2a0ba4da0db282",
+    "api-sources.json": "3584b0fa0a7bd014b4ee9772331b02798eb66fd04a158824587dbeaf0ec542fc",
+    "audit_video.py": "64339e0a4ce19dad7f05a1e2b0bfbef3fe9c94740880a0074d99f56857123c11",
+    "encode_preview.py": "b7de344ef1c2c7dd08261aab6a0adb15b24794e3a112764271d482a1e04e9284",
+    "first-frame-visual-check.json": "db00a51b8f6d88aa4c464ef288fdd22dc3551a4fdda2c73ca4bab22f2c15837e",
+    "independent-validation.json": "4bf247f54e05889849c628cd71ede08d8ea71097825cf6be59078f55929d9750",
+    "media-restoration.json": "299736cdd426563ad33cfd2ab17c4f667ecd9e387f447bf006d348131c8975c2",
+    "observer.lua": "aeb3af47ffb1a8297231c61a4b5eaf6a1669a7a8943a9e92e213d2dd5a83f495",
+    "old-video-audit.json": "0d78b4f2de9f4cfdd895e40ec627dd488dbf7dd0d1abbe01e5ec821e1f87a6c8",
+    "recording-summary.json": "eb26ab85b92f01fdb43262960fbe2cbf5734807fce3e147c716e5e18c465418b",
+    "run_bench.py": "1eb8591b971d3cc8e9f5c55276458ec1de31bb99f0728e452b18f39c5819a4df",
+    "test_audit_video.py": "ea02f307fd4cfcb50bb4fc7ba884810f427ba588177b9ad501569e367c7289e6",
+    "test_clock.py": "505f8306de4e779a1bd1dd4f95fb8ac9932fa3965a895b8459600ab6e6c3bc3c",
+    "test_observer.py": "2bbcad8ce6ba900d7e7211dcd0a21b6c90c9aad3d834a2f617b0070d00866e88",
+    "validation-summary.json": "c80fdcdcc4487c5dacd8657b762da806359a1a419ebf78f6b83d2fe4b89e9c89"
+  },
+  "excluded": [
+    "original media and BIOS bytes",
+    "RAM and raw per-frame/event/call data",
+    "images and PCM",
+    "private paths, links and credentials",
+    "official source full copies"
+  ],
+  "scope": "Self-authored recording implementation, aggregate audit, and correction. No gameplay change."
+}

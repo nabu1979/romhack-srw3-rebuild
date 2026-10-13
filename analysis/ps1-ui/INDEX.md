@@ -14,6 +14,8 @@
 
 全RAMは一致せず、今回対照との差296〜635 Bを全て計数した。意図したcode/命令差に加え、heap5〜346 B・その他7〜10 Bの影響は未証明。実音声のPCMもsample完全同値・聴感同値を主張しない。実機・他話・reset/reload・helper内部IRQは未検証。原媒体/本人saveは不変で、配布用ゲームimageの再包装は行わない。
 
+**2026-10-13 録画訂正:** 旧動画の10ms粒度PCM時刻による不均等なコマ間隔を確認。[新規の全VSync収録・実音声の訂正版](episode-title/recording-correction/README.md)は原版／改造版の取得あり・なし4起動で負荷を比較し、3365／3205枚を欠落なく等間隔に表示した。音声速度は変更せず、約33msの短期同期残差と約1.5%のwall遅延は明示する。演出確認用で、実機性能の合格ではない。
+
 [統合実装・限定照合・動画検証](episode-title/native-title-cache-integration/REPORT_ja.md)、[前段cache単独A/Bと失敗経緯](episode-title/index-cache-native/REPORT_ja.md)、[前段の全RAM差と限界](episode-title/index-cache-native-differences/REPORT_ja.md)。repoには自作code・集約・hashのみを保存し、原binaryや詳細frame/call記録は含めない。
 
 [残るRAM差の分類](episode-title/index-cache-differences/REPORT_ja.md)では、全差分を保持したまま、主成分を消費済みGPU software queue、音声内部状態、clock、palette循環と同定した。未分類は0〜15Bだが、音声・stackの影響とrandom/frame由来値の下流用途も未解決であり、これを未解決全量や安全保証と扱わない。[native接続計画](episode-title/index-cache-native-plan/REPORT_ja.md)はglobal tableを書かないlocal-pointer adapterと2KiB明示予約に絞った。400B一時carrierでは現在案が収まらず、EXEの1sector拡張とSYSTEM.CNFのみの再配置が次の検査候補。計画段階では媒体生成・native実行0、全scene保証なし。
