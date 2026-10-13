@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "phase": "sfc selected resource chain",
+  "source_commit": "fe4dae91b35095aaa59c9f3dbef4844c47bd461f",
+  "original_hash_gate_passed": true,
+  "original_unchanged_before_after": true,
+  "independent_exact_source_audit": {
+    "passed": true,
+    "limits": [
+      "Initialization-tail and selection-tail source spans were reviewed by author only",
+      "Native M/X width assumptions and D=0 stated",
+      "No runtime or full eligibility proof"
+    ]
+  },
+  "host_tests": {
+    "normal": 27,
+    "optimized": 27,
+    "passed": true,
+    "low_byte_en_subcases": 1280
+  },
+  "independent_host_audit": {
+    "normal_tests": 27,
+    "optimized_tests": 27,
+    "invalid_input_rejections": 120,
+    "arithmetic_gating_cases": 196608,
+    "passed": true
+  },
+  "repeated_extraction_full_json_equal": true,
+  "new_cpu_or_game_execution": false,
+  "original_binary_or_private_url_in_publication": false,
+  "pending": [
+    "All contributions/caller order",
+    "PS1 ammo counterpart",
+    "Natural exactly-once resource commit",
+    "Full qualification and special battle paths"
+  ],
+  "development_corrections": [
+    "Self-decoder text column index corrected from29 to28 before successful extraction",
+    "Third selected weapon label kept as previously verified Vulcan, not bazooka"
+  ]
+}

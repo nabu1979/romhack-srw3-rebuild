@@ -1,0 +1,65 @@
+{
+  "kind": "synthetic host inputs, not natural game observations",
+  "ammo": [
+    {
+      "input": {
+        "mount": 8244,
+        "ammo_word": 44031,
+        "base_ammo": 0
+      },
+      "expected": {
+        "ammo_word": 44031,
+        "written": false
+      }
+    },
+    {
+      "input": {
+        "mount": 56,
+        "ammo_word": 44031,
+        "base_ammo": 10
+      },
+      "expected": {
+        "ammo_word": 43785,
+        "written": true
+      }
+    },
+    {
+      "input": {
+        "mount": 1386,
+        "ammo_word": 44031,
+        "base_ammo": 5
+      },
+      "expected": {
+        "ammo_word": 43780,
+        "written": true
+      }
+    },
+    {
+      "input": {
+        "mount": 56,
+        "ammo_word": 43776,
+        "base_ammo": 10
+      },
+      "expected": {
+        "ammo_word": 43776,
+        "written": false
+      }
+    }
+  ],
+  "en": [
+    {
+      "input": {
+        "en_word": 43778,
+        "accumulated_cost": 5
+      },
+      "expected": 43776
+    },
+    {
+      "input": {
+        "en_word": 43876,
+        "accumulated_cost": 20
+      },
+      "expected": 43856
+    }
+  ]
+}

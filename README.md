@@ -225,6 +225,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [HP表示と1回確定のshadow契約](analysis/sfc-ps1-rules/integration/shadow-handoff/README.md): 純計算結果から表示/HP確定を分離し、未知値・二重適用・古いstateを拒否。host33 tests、実PS1出力は未確認のため拒否。
 - [アムロ／ガンダム／3武器の宇宙適応表](analysis/sfc-ps1-rules/integration/amuro-space-table/README.md): 正本の固定12値をread-only再抽出。SFC合成100%、PS1合成120%、選択武器は両版100%。旧人工L8の100入力と数値一致、host24 tests。自然環境・live接続は未確認。
 - [3武器の分類role・使用資格・消費field](analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md): 既知固定15値を確認。攻撃operandと環境参照先を区別し、資格/消費の未確定値はnull。host22 tests、次に必要な消費consumer調査を特定。
+- [SFCの3武器の弾数・EN消費経路](analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md): サーベルは弾数groupで迂回、ライフル10／バルカン5を1減算。基本EN0と総消費を区別し、SFCの0飽和を確認。host27 tests、自然戦闘と全使用資格は未確認。
 - [PS1武器EN寄与から現在ENへの経路](analysis/sfc-ps1-rules/integration/ps1-en-chain/README.md): record+0Dのu16→effective武器→descriptor加算→現在EN減算を確認。3武器のbase寄与は0、総消費/使用可否は未完成。host21 tests、原CPU実行なし。
 - [方式候補・未決事項・判断に必要な比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)
 - [確認済みの差分と根拠](analysis/sfc-ps1-rules/REPORT.md)

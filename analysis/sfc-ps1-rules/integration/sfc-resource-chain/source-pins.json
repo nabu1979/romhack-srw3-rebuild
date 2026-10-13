@@ -1,0 +1,30 @@
+{
+  "commit": "fe4dae91b35095aaa59c9f3dbef4844c47bd461f",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/disasm65816.py",
+      "sha256": "587c4c2fa4310bbad04e0956ae88abc2b5465bacb74c77a656e7f508627594df",
+      "git_blob_sha": "de17d9c325f2e75a74a1667074f17c50bcda75fc"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "sha256": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/space_table.py",
+      "sha256": "15742e194d1c0bd7325eae2bef85796b834d2d4ccabcb4d346e01e864f094670",
+      "git_blob_sha": "c1e2aed17a03b1e843e519037935d183bda312a8"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-weapon-fields/evidence.json",
+      "sha256": "fc39fe86fa5f502485d5252a19598b4bb8f207e3ed892260fea6697787effc98",
+      "git_blob_sha": "bd22624e778c0cd21f65c786a324e3ec7b77df0c"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/ps1-en-chain/evidence.json",
+      "sha256": "f9a89a7bcde7e49a0de1ad74245d911247e7e28549b9ab0a02ee41557a190b7c",
+      "git_blob_sha": "9bade0c84655718f1aec72e3edc1f85bb20bf446"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_unchanged": true,
+  "instruction_gate_count": 60,
+  "selected_weapons": [
+    {
+      "weapon_id": 52,
+      "name": "ビームサーベル",
+      "record_file": "0x23485",
+      "mount_word": "0x2034",
+      "ammo_group": 8,
+      "ammo_storage_offset": null,
+      "base_ammo": 0,
+      "base_en_cost": 0,
+      "record9_threshold": 0,
+      "total_battle_en_cost": null,
+      "natural_current_ammo": null,
+      "full_weapon_usable": null
+    },
+    {
+      "weapon_id": 56,
+      "name": "ビームライフル",
+      "record_file": "0x234b5",
+      "mount_word": "0x38",
+      "ammo_group": 0,
+      "ammo_storage_offset": 0,
+      "base_ammo": 10,
+      "base_en_cost": 0,
+      "record9_threshold": 0,
+      "total_battle_en_cost": null,
+      "natural_current_ammo": null,
+      "full_weapon_usable": null
+    },
+    {
+      "weapon_id": 362,
+      "name": "バルカン",
+      "record_file": "0x242e9",
+      "mount_word": "0x56a",
+      "ammo_group": 1,
+      "ammo_storage_offset": 1,
+      "base_ammo": 5,
+      "base_en_cost": 0,
+      "record9_threshold": 0,
+      "total_battle_en_cost": null,
+      "natural_current_ammo": null,
+      "full_weapon_usable": null
+    }
+  ],
+  "spans": {
+    "selection": {
+      "file_start": "0x179a",
+      "file_end_exclusive": "0x18b7",
+      "sha256": "88f25def8ed53efb404fd5f6284d18304931fa61fca782cddddd4f1cdcc19cc9",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "weapon_prepare_prefix": {
+      "file_start": "0x1c66",
+      "file_end_exclusive": "0x1c86",
+      "sha256": "2323d1af13192e78d1b4b600175f653a7840d3a73445a383ef4863e635db1b26",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "initialization_tail": {
+      "file_start": "0x25df",
+      "file_end_exclusive": "0x2642",
+      "sha256": "3ebfb40b4117094bca8a0e3b56d4b9de0ab81c880e7681af32d7d288a8cbb5e2",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "normal_counter_prepare": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x151b2",
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "normal_counter_commit": {
+      "file_start": "0x151b2",
+      "file_end_exclusive": "0x15266",
+      "sha256": "7880178c04fdb424a63e8916ef12d53f114c3c0558aaeaebec79287b22a9b756",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "additional_flag_cost": {
+      "file_start": "0x1553c",
+      "file_end_exclusive": "0x1557f",
+      "sha256": "82f059558d2d2e3761fcd78a042948cf804320375e5c38e2ec8dfb988e59e7e3",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "ammo_decrement": {
+      "file_start": "0x15e86",
+      "file_end_exclusive": "0x15ed4",
+      "sha256": "11e4373693c4aa192cef3cebcdfcd3f6cd45064119818bbf672f1f8338f05c99",
+      "entry_m8": false,
+      "entry_x8": false
+    }
+  },
+  "ammo_slot_offsets": [
+    0,
+    1,
+    128,
+    129,
+    256,
+    257,
+    384,
+    385
+  ],
+  "chain": {
+    "ammo_initial_source_offset": 7,
+    "base_en_source_offset": 8,
+    "ammo_index": "(mount >> 10) & 15; groups >=8 bypass this counter",
+    "ammo_address": "0x1b06 + unit_index + slot_offsets[group]",
+    "current_en_byte": "0x1786 + unit_index",
+    "en_cost_accumulator_bytes": [
+      "0x0e98",
+      "0x0e99"
+    ],
+    "normal_selection_rejection_bit": "0x8000",
+    "en_commit": "8-bit subtract, floor zero"
+  },
+  "not_established": [
+    "All resource contributions and caller order",
+    "All hit/miss/cancel/special-battle paths",
+    "Natural state and exactly-once invocation",
+    "All range/target/qualification gates",
+    "Gameplay meaning of bit20 extra EN cost",
+    "Native resource adapter"
+  ],
+  "model_preconditions": [
+    "Native-mode 65816 M/X widths as stated",
+    "Ordinary binary arithmetic D=0",
+    "Direct-page/data-bank context established by game caller; not emulated here"
+  ],
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "resource_adapter_ready": false
+}
