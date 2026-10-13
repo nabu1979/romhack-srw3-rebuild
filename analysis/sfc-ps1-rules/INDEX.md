@@ -6,6 +6,8 @@
 
 ## ファイル
 
+- [3武器の分類role・使用資格・消費field](integration/amuro-weapon-fields/README.md): 固定15値と既得consumer意味の対応。資格/消費は未完成、具体的な追加解析対象を記録。host22 tests。
+
 - [アムロ／ガンダム／3武器の宇宙適応表](integration/amuro-space-table/README.md): 同じ正本の固定12値、SFC合成100/PS1合成120、武器100。旧人工L8との純計算一致。host24 tests、自然接続の証明なし。
 
 - [HP表示・1回確定のshadow契約](integration/shadow-handoff/README.md): 4人工2対象caseと旧PS1の別HP投影、33 host tests。未知final/flags・重複・表示未完了・stale stateを拒否。自然adapterは未成立。

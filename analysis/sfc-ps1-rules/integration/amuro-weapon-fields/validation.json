@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-10-13",
+  "tests": {
+    "unique_tests": 22,
+    "normal_passed": 22,
+    "optimized_passed": 22,
+    "independent_normal_passed": 22,
+    "independent_optimized_passed": 22,
+    "source_pins": 7
+  },
+  "original_table_read": {
+    "selected_weapons": 3,
+    "scalar_fields_per_weapon": 5,
+    "selected_scalars": 15,
+    "extraction_runs": 3,
+    "all_json_equal": true,
+    "sources_unchanged": true
+  },
+  "review_fix": "Validator originally covered scalars and nulls only; now rejects changes to schema, source hashes, names/record correspondence, layout, mounts and added semantic fields. Negative tests added.",
+  "new_original_code_analysis": false,
+  "new_game_execution": false,
+  "resource_adapter_ready": false,
+  "resource_usage_semantics_complete": false,
+  "source_files": {
+    "README.md": "a6056701d54bbf1ed3b0b66c1cb1e3ef89f0234b4bdeee858f9030421f1957b2",
+    "evidence.json": "fc39fe86fa5f502485d5252a19598b4bb8f207e3ed892260fea6697787effc98",
+    "source-pins.json": "af78f57a21100954ce61a3f35dc13dfeefd8617f013b829c3782b3cea7416b59",
+    "test_weapon_fields.py": "162901a1ecb1eb3f01db337f84375cc1c41dc96ee6b222c9467f60c77ee32823",
+    "weapon_fields.py": "6ed37894f4efbaa302ad27ba8d4dc1e3b4d50e251902e3261b91db33f82aec2e"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "sources_unchanged": true,
+  "scope": "Previously established selected scalar fields; no inferred EN/ammo usage rule",
+  "layout": {
+    "sfc": {
+      "range_labeled_raw": {
+        "offset": "0x04",
+        "width": 1
+      },
+      "ammo_labeled_raw": {
+        "offset": "0x07",
+        "width": 1
+      }
+    },
+    "ps1": {
+      "pilot_attack_selector": {
+        "offset": "0x01",
+        "width": 1,
+        "shift": 4,
+        "mask": 1
+      },
+      "environment_source_class": {
+        "offset": "0x00",
+        "width": 1,
+        "shift": 6,
+        "mask": 3
+      },
+      "qualification_candidate_raw": {
+        "offset": "0x10",
+        "width": 1
+      }
+    }
+  },
+  "selected_mounts": {
+    "sfc": [
+      {
+        "weapon_id": 52,
+        "slot": 0
+      },
+      {
+        "weapon_id": 56,
+        "slot": 1
+      },
+      {
+        "weapon_id": 362,
+        "slot": 2
+      }
+    ],
+    "ps1": [
+      {
+        "weapon_id": 1,
+        "slot": 0
+      },
+      {
+        "weapon_id": 2,
+        "slot": 1
+      },
+      {
+        "weapon_id": 3,
+        "slot": 2
+      }
+    ]
+  },
+  "weapons": [
+    {
+      "name": "ビームサーベル",
+      "sfc_id": 52,
+      "ps1_id": 1,
+      "sfc_record_file": "0x23485",
+      "ps1_record_file": "0x1da28",
+      "sfc": {
+        "range_labeled_raw": 1,
+        "ammo_labeled_raw": 0
+      },
+      "ps1": {
+        "pilot_attack_selector": 0,
+        "attack_operand_role": "pilot_attack_operand_0",
+        "environment_source_class": 1,
+        "environment_owner_role": "defender",
+        "qualification_candidate_raw": 0
+      },
+      "unresolved": {
+        "sfc_weapon_type_label": null,
+        "ps1_weapon_type_label": null,
+        "sfc_range_rule": null,
+        "ps1_range_rule": null,
+        "sfc_ammo_zero_rule": null,
+        "sfc_ammo_per_use": null,
+        "ps1_ammo_field": null,
+        "ps1_ammo_per_use": null,
+        "sfc_en_cost": null,
+        "ps1_en_cost": null,
+        "sfc_use_qualification": null,
+        "ps1_use_qualification": null,
+        "consumption_commit_boundary": null
+      },
+      "use_allowed": null,
+      "resource_delta": null
+    },
+    {
+      "name": "ビームライフル",
+      "sfc_id": 56,
+      "ps1_id": 2,
+      "sfc_record_file": "0x234b5",
+      "ps1_record_file": "0x1da39",
+      "sfc": {
+        "range_labeled_raw": 4,
+        "ammo_labeled_raw": 10
+      },
+      "ps1": {
+        "pilot_attack_selector": 1,
+        "attack_operand_role": "pilot_attack_operand_1",
+        "environment_source_class": 0,
+        "environment_owner_role": "attacker",
+        "qualification_candidate_raw": 0
+      },
+      "unresolved": {
+        "sfc_weapon_type_label": null,
+        "ps1_weapon_type_label": null,
+        "sfc_range_rule": null,
+        "ps1_range_rule": null,
+        "sfc_ammo_zero_rule": null,
+        "sfc_ammo_per_use": null,
+        "ps1_ammo_field": null,
+        "ps1_ammo_per_use": null,
+        "sfc_en_cost": null,
+        "ps1_en_cost": null,
+        "sfc_use_qualification": null,
+        "ps1_use_qualification": null,
+        "consumption_commit_boundary": null
+      },
+      "use_allowed": null,
+      "resource_delta": null
+    },
+    {
+      "name": "バルカン",
+      "sfc_id": 362,
+      "ps1_id": 3,
+      "sfc_record_file": "0x242e9",
+      "ps1_record_file": "0x1da4a",
+      "sfc": {
+        "range_labeled_raw": 1,
+        "ammo_labeled_raw": 5
+      },
+      "ps1": {
+        "pilot_attack_selector": 1,
+        "attack_operand_role": "pilot_attack_operand_1",
+        "environment_source_class": 0,
+        "environment_owner_role": "attacker",
+        "qualification_candidate_raw": 0
+      },
+      "unresolved": {
+        "sfc_weapon_type_label": null,
+        "ps1_weapon_type_label": null,
+        "sfc_range_rule": null,
+        "ps1_range_rule": null,
+        "sfc_ammo_zero_rule": null,
+        "sfc_ammo_per_use": null,
+        "ps1_ammo_field": null,
+        "ps1_ammo_per_use": null,
+        "sfc_en_cost": null,
+        "ps1_en_cost": null,
+        "sfc_use_qualification": null,
+        "ps1_use_qualification": null,
+        "consumption_commit_boundary": null
+      },
+      "use_allowed": null,
+      "resource_delta": null
+    }
+  ],
+  "natural_input_proven": false,
+  "new_game_execution": false,
+  "resource_adapter_ready": false
+}

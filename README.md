@@ -224,6 +224,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [L8戦闘の純計算fixture](analysis/sfc-ps1-rules/integration/amuro-pure-fixture/README.md): 準備→core→最終補正、保存18 core/77最終ケースの再照合。新規host23 tests、原CPU/ゲーム実行なし。
 - [HP表示と1回確定のshadow契約](analysis/sfc-ps1-rules/integration/shadow-handoff/README.md): 純計算結果から表示/HP確定を分離し、未知値・二重適用・古いstateを拒否。host33 tests、実PS1出力は未確認のため拒否。
 - [アムロ／ガンダム／3武器の宇宙適応表](analysis/sfc-ps1-rules/integration/amuro-space-table/README.md): 正本の固定12値をread-only再抽出。SFC合成100%、PS1合成120%、選択武器は両版100%。旧人工L8の100入力と数値一致、host24 tests。自然環境・live接続は未確認。
+- [3武器の分類role・使用資格・消費field](analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md): 既知固定15値を確認。攻撃operandと環境参照先を区別し、資格/消費の未確定値はnull。host22 tests、次に必要な消費consumer調査を特定。
 - [方式候補・未決事項・判断に必要な比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)
 - [確認済みの差分と根拠](analysis/sfc-ps1-rules/REPORT.md)
 - [解析コード・実行結果・再現入口](analysis/sfc-ps1-rules/INDEX.md)

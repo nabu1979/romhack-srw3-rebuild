@@ -1,0 +1,40 @@
+{
+  "evidence_commit": "c3e310814988845d98c0175d76de81dffc25437e",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/space_table.py",
+      "git_blob_sha": "c1e2aed17a03b1e843e519037935d183bda312a8",
+      "sha256": "15742e194d1c0bd7325eae2bef85796b834d2d4ccabcb4d346e01e864f094670"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "git_blob_sha": "6bcb60a4d0c93b01a6b2c453a2a51bfd61960991",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/name_evidence.py",
+      "git_blob_sha": "d9a5a660aaa2c32831933598199001efffb403b3",
+      "sha256": "8405119db5896b70af56263c638ec61037fab9289ee95a5bc0d8a9ab2e265ea4"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/REPORT.md",
+      "git_blob_sha": "a132c56ffd0480bd9e130ed7f1ab75842ffd15d5",
+      "sha256": "8d33f95da9152e5983a05dcaf5eecd297b22429de945b1c5ea420d3246714698"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob_sha": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "sha256": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/result-boundary/REPORT.md",
+      "git_blob_sha": "6bbbcb8daad6f19afef83a4e2cf75c688462b26f",
+      "sha256": "efea3b2d63155bae6c898ce4a14efe45f108420b7c086a9d12a1ca0af158a4a7"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/counter-policy/REPORT.md",
+      "git_blob_sha": "24cdf408b9f3b526756cd621d74eb8157743cdf9",
+      "sha256": "af68b019c6bad5dbae0cecd74ab4e002350f734bb0134e0de524146518a11f67"
+    }
+  ]
+}
