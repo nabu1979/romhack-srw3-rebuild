@@ -1,6 +1,6 @@
 # 通常damageの明示所有と配置分割: 実装前の有限確認
 
-2026-10-13。これは既存成果と限定read-only照合に基づく紙上案。新assembly・game実行・媒体生成・LBA変更は0。容量の実測は次のgateとする。
+2026-10-13。これは既存成果と限定read-only照合に基づく紙上案。この評価時点の新assembly・game実行・媒体生成・LBA変更は0。容量実測は後続の[配置分割assembly・host gate](../split-live-stat-adapter/README.md)で1540/1652 Bと820/832 Bを確認した。以下は紙上段階の判断と未解決の所有・媒体条件として保持する。
 
 ## 結論
 
