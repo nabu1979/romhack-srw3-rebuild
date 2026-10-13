@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "normal_tests": {
+    "count": 32,
+    "passed": 32,
+    "skipped": 0,
+    "log_sha256": "ff50c1c0409a0994bfe7c6e6ab0e2a8aa1d8ba3586a9381dcb16cec881200494"
+  },
+  "optimized_tests": {
+    "count": 32,
+    "passed": 32,
+    "skipped": 0,
+    "log_sha256": "0843b59f832a3c07efcfa6865d30b166b2b8dd4d2a082114c77bfc19f1d87302"
+  },
+  "original_extraction_repeated_and_equal": true,
+  "original_sha256_before_after": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "existing_capture_hashes_before_after_unchanged": true,
+  "source_pin_count": 10,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "new_ps1_original_read": false,
+  "repository_writes": false,
+  "publication_allowlist": [
+    "variant.py",
+    "test_variant.py",
+    "variant-evidence.json",
+    "variant-source-pins.json",
+    "REPORT-variant.md",
+    "variant-validation.json"
+  ],
+  "artifacts": [
+    {
+      "path": "variant.py",
+      "sha256": "eadba67e468027332c88ecb663c66adf736d18dc91a4d5414923b61ddc5d8a2f"
+    },
+    {
+      "path": "test_variant.py",
+      "sha256": "db9cfdd4df41318608dac84973ab67fa8117f48bfdae4c9afd45b0f848c0c16e"
+    },
+    {
+      "path": "variant-evidence.json",
+      "sha256": "14c58ddf434c08474f5a548092b9f0e1308188e537c7b183bb2411d2c45f2466"
+    },
+    {
+      "path": "variant-source-pins.json",
+      "sha256": "d07458b755acc276c213fd90ec7c89df87bbb82580129651c5b7b3e797de8ee1"
+    },
+    {
+      "path": "REPORT-variant.md",
+      "sha256": "e16628a6d6ec61d9cce945bf8a953afc04e84289a0ff378ffbcccb1736650887"
+    }
+  ]
+}

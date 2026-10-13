@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "scope": "Existing run46 plus selected fixed tables; no full eligibility or total-cost proof",
+  "source": {
+    "sfc_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "unchanged": true,
+    "saved_source_pin_count": 15,
+    "new_private_ram_reads": 0
+  },
+  "ps1_observation": {
+    "run": "46-freeze-full-exchange",
+    "actors": [
+      {
+        "side": 0,
+        "actor_byte": 4,
+        "unit_index": 4,
+        "raw_index": 2,
+        "robot_id": 30,
+        "pilot_index": 2,
+        "weapon_slot": 0,
+        "current_en": 175
+      },
+      {
+        "side": 1,
+        "actor_byte": 63,
+        "unit_index": 63,
+        "raw_index": 21,
+        "robot_id": 224,
+        "pilot_index": 21,
+        "weapon_slot": 1,
+        "current_en": 95
+      }
+    ],
+    "attack_selected_and_accepted": true,
+    "counter_executed": true,
+    "eligibility_scope": "This natural PS1 input only; no inferred general gate formula",
+    "saved_reviewed_context": {
+      "moved_before_attack": true,
+      "distance": 1,
+      "morale": 100
+    },
+    "observed_actor0_en": [
+      175,
+      170
+    ],
+    "observed_actor1_en": [
+      95,
+      95
+    ],
+    "descriptor_extra_en_both_sides": 0,
+    "zero_extra_en_implies_no_all_defense_effects": false
+  },
+  "ps1_counter_fixed_table": {
+    "robot_id": 224,
+    "weapon_slot": 1,
+    "weapon_id": 825,
+    "robot_record_address": "0x800253dc",
+    "mount_address": "0x80025410",
+    "weapon_record_address": "0x800308e0",
+    "base_en": 0,
+    "qualification_byte": 0,
+    "list_condition_mask": 0
+  },
+  "sfc_fixed_tables": [
+    {
+      "robot_id": 36,
+      "slot": 4,
+      "weapon_id": 34,
+      "robot_record_file": "0x21562",
+      "weapon_record_file": "0x233ad",
+      "mount_file": "0x21580",
+      "ammo_group": 8,
+      "mount_conditional_tail_bit15": false,
+      "record0": 0,
+      "record4": 1,
+      "record7": 0,
+      "record8": 5,
+      "record9": 0,
+      "incoming_weapon_bit20": false
+    },
+    {
+      "robot_id": 37,
+      "slot": 3,
+      "weapon_id": 34,
+      "robot_record_file": "0x21586",
+      "weapon_record_file": "0x233ad",
+      "mount_file": "0x215a2",
+      "ammo_group": 8,
+      "mount_conditional_tail_bit15": false,
+      "record0": 0,
+      "record4": 1,
+      "record7": 0,
+      "record8": 5,
+      "record9": 0,
+      "incoming_weapon_bit20": false
+    },
+    {
+      "robot_id": 135,
+      "slot": 0,
+      "weapon_id": 51,
+      "robot_record_file": "0x22197",
+      "weapon_record_file": "0x23479",
+      "mount_file": "0x221ad",
+      "ammo_group": 8,
+      "mount_conditional_tail_bit15": false,
+      "record0": 64,
+      "record4": 1,
+      "record7": 0,
+      "record8": 0,
+      "record9": 0,
+      "incoming_weapon_bit20": false
+    }
+  ],
+  "sfc_eligibility": {
+    "both_mazinger_variants": "Ammo group8 bypasses known ammo gate; record9=0 skips threshold gate",
+    "remaining_resource_gate": "current EN >= 5, for selected 0097F9..00985E slice only",
+    "natural_current_en": null,
+    "natural_full_eligibility": null,
+    "ps1_en175_is_sfc_runtime_evidence": false,
+    "record4_range_raw": 1,
+    "full_range_target_environment_rules": null,
+    "saved_meaning_coverage": {
+      "selection_span": "00979A..0098B7",
+      "modeled_gate_slice": "0097F9..00985E",
+      "known_copy": "record+6/+7 to 7F7C60+slot*2; record+8/+9 to 7F7C80+slot*2",
+      "known_rejection_marker": "bit8000, anchor 00988A",
+      "other_eligibility_gates_established_by_saved_meaning": false
+    },
+    "bounded_new_selector_tail": {
+      "file_start": "0x1860",
+      "file_end_exclusive": "0x18b7",
+      "sha256": "cef8922a39e0e5faa48d6831b76e1c8823ad95ac96d363d377b3059406fd4433",
+      "known_whole_selection_span_sha256": "88f25def8ed53efb404fd5f6284d18304931fa61fca782cddddd4f1cdcc19cc9",
+      "semantic_gate_count": 31,
+      "entry_m8": false,
+      "entry_x8": false,
+      "cache_copy": "Selected mount ID&03FF resolves weapon pointer; record+0/+1 to7F7C20; record+4/+5 to7F7C40",
+      "cache_copy_prefix": {
+        "file_start": "0x179a",
+        "file_end_exclusive": "0x17f9",
+        "sha256": "01bc7e52de25ab12a42d12942d4eb5376a3343fba3909516e66aa2d1fa5e6fd7"
+      },
+      "local_call_condition": "(word0E88==word0E8A) OR ((slot7F7C20&00C8)==0088) OR ((slot7F7C40&00FF)==1)",
+      "selected_record4_value": 1,
+      "selected_local_post_resource_gate_passes": true,
+      "selected_local_gate_precondition": "This verified mount is present in the runtime list, cache copied from its record, and prior resource gates passed",
+      "word0E88_0E8A_meaning_needed_for_selected_local_gate": false,
+      "local_condition_false": "Set bit8000 in selected 7F7C00 word",
+      "external_call": "0098C7",
+      "external_call_traced": false,
+      "external_result": "Carry clear proceeds; carry set marks the same selected entry rejected",
+      "list_result": "AND bit8000 across all counted entries; carry set iff all are marked rejected",
+      "remaining_inputs": [
+        "Runtime selection-list membership from009746, not observed in SFC",
+        "Natural current EN and prior resource gate result",
+        "Input requirements and eligibility meaning of0098C7"
+      ],
+      "natural_selected_gate_passed": null
+    },
+    "next_bounded_consumer_candidate": {
+      "first": "0098C7, reached from the selected tail; not followed",
+      "cache_origin": "Known prefix copies record+4/+5 to7F7C40; selected low byte1 closes the local OR gate",
+      "only_if_needed_after_tail": "009746..009797, previously identified list generation",
+      "required_inputs": [
+        "SFC unit identity, selected mount/slot and selection cache",
+        "Current EN byte1786+index and record9 comparison byte1607+index",
+        "Movement-completed state, attacker/target coordinates and environment, target identity"
+      ],
+      "remaining_input_addresses": "Movement/target/environment consumer fields not established here",
+      "stop": "Classify the selected weapon gate or report first unresolved external dependency; no menu expansion",
+      "external_call_analysis_performed": false
+    }
+  },
+  "known_defense_en20": {
+    "primary_incoming_weapon34": {
+      "incoming_weapon_bit20": false,
+      "fresh_known_bit2000_producer_forced_false": true,
+      "all_defense_effects_none": null,
+      "natural_total_en_cost": null
+    },
+    "counter_incoming_weapon51": {
+      "incoming_weapon_bit20": false,
+      "fresh_known_bit2000_producer_forced_false": true,
+      "all_defense_effects_none": null,
+      "natural_total_en_cost": null
+    },
+    "counter_mapping_basis": "Saved robot224/weapon825 same-name plus SFC135 actual mount51; run46 slot1 rechecked",
+    "defender_ability_and_en_needed_for_this_negative_gate": false,
+    "precondition": "Only the saved ordinary producer entered with fresh bit2000; no claim about unrelated writers or paths",
+    "primary_cost_owner_if_it_fired": "Counter participant E99, not freeze-beam user",
+    "counter_cost_owner_if_it_fired": "Primary participant E98",
+    "script_order_known": false
+  },
+  "remaining": [
+    "SFC current EN and this-input natural selection acceptance",
+    "Full range, target, environment, movement and other eligibility consumers",
+    "All defense/special effects and all cost writers",
+    "Natural SFC preparation/addition/commit order, total costs and exactly-once",
+    "Unique cross-version Mazinger variant is not chosen by this report"
+  ],
+  "adapter_changes": false,
+  "all_additional_effects_none": null,
+  "natural_sfc_total_en_cost": null,
+  "native_adapter_ready": false,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "new_codeflow_analysis": "Only already-hashed selector tail009860..0098B7 and prefix cache-copy mapping; external calls not followed",
+  "design_adoption": false
+}

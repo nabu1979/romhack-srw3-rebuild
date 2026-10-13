@@ -231,7 +231,8 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
-- [同名マジンガーZ／冷凍ビームの基本EN接続](analysis/sfc-ps1-rules/integration/mazinger-base-en/README.md): SFC武器34・同名機体36/37の実装備から共通EN5を確認。PS1由来before175からEN-only host分岐で1回170。variant・自然総消費未確認、UNKNOWN/追加効果/二重適用を拒否、native未接続。
+- [第1話のマジンガーvariant・資格・防御EN条件](analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/README.md): 初期配置はSFC機体36/甲児45/冷凍slot4と確認。両方向で既知防御EN20の必須bitは0。資格は資源sliceとlocal gateまで、残るcallee0098C7・自然入力を明示。新起動/native接続なし。
+- [同名マジンガーZ／冷凍ビームの基本EN接続](analysis/sfc-ps1-rules/integration/mazinger-base-en/README.md): SFC武器34・同名機体36/37の実装備から共通EN5を確認。PS1由来before175からEN-only host分岐で1回170。全般variant・自然総消費未確認、UNKNOWN/追加効果/二重適用を拒否、native未接続。
 - [SFC防御EN20の発動・所有者・順序境界](analysis/sfc-ps1-rules/integration/sfc-en-surcharge/README.md): 命中後の条件付きdamage無効化と被攻撃側の追加20を同定。完全entryの条件付き5/25と人工21を区別。実script順・自然総消費は未確定、baseENと防御ENを混同しない。
 - [SFC正EN武器1件の静的連鎖](analysis/sfc-ps1-rules/integration/sfc-positive-en/README.md): ハンドビームID323・基本EN5、実装備group8を確認。局所不足判定→OR準備→byte減算の条件付きfixture。PS1自然EN5例との幅・飽和差を比較し、自然全資格・追加消費順・採用仕様は未確定。
 - [SFCの3武器の弾数・EN消費経路](analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md): サーベルは弾数groupで迂回、ライフル10／バルカン5を1減算。基本EN0と総消費を区別し、SFCの0飽和を確認。host27 tests、自然戦闘と全使用資格は未確認。

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "host_tests": {
+    "normal": 13,
+    "optimized": 13,
+    "skipped": 0,
+    "failures": 0
+  },
+  "exact_source_readonly_extraction": {
+    "repeat_equal": true,
+    "optimized_equal": true,
+    "sources_unchanged": true
+  },
+  "coverage": "Selected tables and saved run46; bounded known selector tail and cache-copy prefix only; no external callee trace or game/CPU execution",
+  "native_adapter_ready": false,
+  "files": {
+    "conditions.py": "44c4a38ba9e466073639d5ff827354fd56b506e6c6ce2dafb9a7e6ab02eca4a4",
+    "test_conditions.py": "27f1af60b595a5e1a14454a3bee33669b458b1e36b85ad51ccab8b0d5f81ac80",
+    "conditions-evidence.json": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263",
+    "conditions-source-pins.json": "0c8514ce89e9692d2f0685a79ba1224c365dafdb1447d07e9222e07ade7c43f2",
+    "CONDITIONS_REPORT.md": "f7fff9d470eba4d18756c40b76f80644532d587b94a06c7bc4229ce93837c267"
+  }
+}

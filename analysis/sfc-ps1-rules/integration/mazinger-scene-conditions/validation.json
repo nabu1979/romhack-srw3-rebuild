@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "scope": "First-scenario initial variant and bounded eligibility/defense-EN conditions",
+  "baseline_commit": "1e73ae04cdb9964f0fff91b91bef9f5c0f56a14c",
+  "tests": {
+    "normal": {
+      "count": 45,
+      "passed": 45,
+      "skipped": 0
+    },
+    "optimized": {
+      "count": 45,
+      "passed": 45,
+      "skipped": 0
+    },
+    "without_originals_each_mode": {
+      "unittest_reported_tests": 34,
+      "host_tests_passed": 31,
+      "individually_skipped_tests": 3,
+      "skipped_exact_source_classes": 1,
+      "unexecuted_tests_in_skipped_class": 11
+    },
+    "unchanged_base_en_each_mode": 54
+  },
+  "independent_review": {
+    "blocking_findings": 0,
+    "tests_each_mode": 45,
+    "exact_source_tests_run": true,
+    "audit_sha256": "7e219a57c854caf4c034ded752371f1358f1e3fd7c299afae2f5dd9182ae5b61"
+  },
+  "source_pins_verified_sha256_and_baseline_git_blob": 20,
+  "unchanged_original_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "existing_captures_unchanged": true,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "new_static_interpretation": "Existing selector tail 009860..0098B7 (87 bytes) and its known cache-copy prefix; no callee traversal",
+  "initial_sfc_variant": 36,
+  "same_progress_state_established": false,
+  "all_scenario_variant_mapping_established": false,
+  "fresh_known_defense_en20_producer_both_directions": false,
+  "all_additional_effects_none": null,
+  "natural_sfc_full_eligibility": null,
+  "natural_sfc_total_en": null,
+  "native_adapter_ready": false,
+  "design_adoption": false,
+  "artifacts": [
+    {
+      "path": "CONDITIONS_REPORT.md",
+      "sha256": "f7fff9d470eba4d18756c40b76f80644532d587b94a06c7bc4229ce93837c267"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1d10366d34571fc51ca51c6a749a36b72cb38c7e63b6d31b1f1517f15c3c6030"
+    },
+    {
+      "path": "REPORT-variant.md",
+      "sha256": "e16628a6d6ec61d9cce945bf8a953afc04e84289a0ff378ffbcccb1736650887"
+    },
+    {
+      "path": "conditions-evidence.json",
+      "sha256": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263"
+    },
+    {
+      "path": "conditions-source-pins.json",
+      "sha256": "0c8514ce89e9692d2f0685a79ba1224c365dafdb1447d07e9222e07ade7c43f2"
+    },
+    {
+      "path": "conditions-validation.json",
+      "sha256": "8d421dd8c59fd8c1e5ffab7379f95924736a8c91979259a1e7b7e05b8beee139"
+    },
+    {
+      "path": "conditions.py",
+      "sha256": "44c4a38ba9e466073639d5ff827354fd56b506e6c6ce2dafb9a7e6ab02eca4a4"
+    },
+    {
+      "path": "test_conditions.py",
+      "sha256": "27f1af60b595a5e1a14454a3bee33669b458b1e36b85ad51ccab8b0d5f81ac80"
+    },
+    {
+      "path": "test_variant.py",
+      "sha256": "db9cfdd4df41318608dac84973ab67fa8117f48bfdae4c9afd45b0f848c0c16e"
+    },
+    {
+      "path": "variant-evidence.json",
+      "sha256": "14c58ddf434c08474f5a548092b9f0e1308188e537c7b183bb2411d2c45f2466"
+    },
+    {
+      "path": "variant-source-pins.json",
+      "sha256": "d07458b755acc276c213fd90ec7c89df87bbb82580129651c5b7b3e797de8ee1"
+    },
+    {
+      "path": "variant-validation.json",
+      "sha256": "5845dcfbf3f99ec59fadb33d567e4e8d373c99e2087956f9ba9fa48d4fbb8efc"
+    },
+    {
+      "path": "variant.py",
+      "sha256": "eadba67e468027332c88ecb663c66adf736d18dc91a4d5414923b61ddc5d8a2f"
+    }
+  ]
+}

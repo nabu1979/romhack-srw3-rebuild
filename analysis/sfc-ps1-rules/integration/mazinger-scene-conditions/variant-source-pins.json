@@ -1,0 +1,45 @@
+{
+  "repository_revision": "1e73ae04cdb9964f0fff91b91bef9f5c0f56a14c",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md",
+      "sha256": "7f340c7fe7325aeabf87cd2d8703611962a92029a2615ee4697aa3ea3ca59dc9"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/evidence.json",
+      "sha256": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/inspect_first_scenario.py",
+      "sha256": "d749d9a19dcc88c675a108125632fc6025a730c4e4f11e00ba2cc8aa1e6432c2"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/name_evidence.py",
+      "sha256": "8405119db5896b70af56263c638ec61037fab9289ee95a5bc0d8a9ab2e265ea4"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-base-en/mapping-evidence.json",
+      "sha256": "978fdbb9eac53168ec184db30eff176468a60055f66ea487b56917cb25b1accf"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/README.md",
+      "sha256": "2e117a0bdc0e06c04cbe780e05e8a0d012ad8c3fb4d15fec7a308268fdf2c1d9"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/clean-mazinger.json",
+      "sha256": "1c24614a4e290210695e12beb1880832b0df3801842c76f8edeb1812c23a17c0"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/controller-plan.json",
+      "sha256": "79735b139dc80c56fb1cb711d725882d31de1fb4f49faf47ca4bd5fa9d82ca05"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/selected-weapon-fields.json",
+      "sha256": "20262e95206803631825962dcb635f3b1f3dd19ccc16aaf7b38c55537de12384"
+    }
+  ]
+}

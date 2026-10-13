@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "scope": "First-scenario initial identity only; not all-scenario variant mapping",
+  "source": {
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "bytes": 1572864,
+    "unchanged": true
+  },
+  "saved_source_pin_count": 10,
+  "sfc_initial": {
+    "scenario_index": 0,
+    "roster": {
+      "file": "0x302fc",
+      "pilot_id": 45,
+      "level_raw": 6,
+      "unit_id": 36,
+      "unit_flags": "0x40"
+    },
+    "placement": {
+      "file": "0x30323",
+      "x": 4,
+      "y": 21,
+      "pilot_id": 45,
+      "unit_id": 36,
+      "level_raw": 6
+    },
+    "candidate_roster_occurrences": {
+      "36": 1,
+      "37": 0
+    },
+    "existing_consumer_anchors": {
+      "deployment_table_select": {
+        "start": "0xab34",
+        "end_exclusive": "0xab4f",
+        "bytes": 27,
+        "sha256": "ab5811828b64a9fb3c4a7eeba5387338c97927d40e907a7f0c1589efe34311a5"
+      },
+      "roster_and_carrier_consumer": {
+        "start": "0xac1d",
+        "end_exclusive": "0xacdf",
+        "bytes": 194,
+        "sha256": "bbaa91fcff84c3881f758c8980dab79329632f931078b49ada525aa312b1b0c9"
+      },
+      "pilot_placement_consumer": {
+        "start": "0xacdf",
+        "end_exclusive": "0xad6b",
+        "bytes": 140,
+        "sha256": "33ef923ee5b11c6090e76287b74c23225f5673ff0c31e4f4d1e3436a72e3d04d"
+      },
+      "pilot_id_roster_lookup": {
+        "start": "0x1002",
+        "end_exclusive": "0x101e",
+        "bytes": 28,
+        "sha256": "80e23e2178874a6ddd4aad89721f22dbbd9331d28b2fe450b29588b94507b719"
+      },
+      "unit_id_roster_lookup": {
+        "start": "0x101e",
+        "end_exclusive": "0x1042",
+        "bytes": 36,
+        "sha256": "0cd6e1ea25fb62832ce463ca48979cb14acad2b34d02615674244c9590b916cc"
+      },
+      "roster_field_writer": {
+        "start": "0x249f",
+        "end_exclusive": "0x2511",
+        "bytes": 114,
+        "sha256": "e39949d24a97a53792f287b4410d07df8106227da412ef474ef15b9bed655d42"
+      },
+      "friendly_field_writer": {
+        "start": "0x2511",
+        "end_exclusive": "0x2595",
+        "bytes": 132,
+        "sha256": "16375ead901a31c4cdb149666cee556a59055936edd1972a1e510f1b8c6c5fa6"
+      }
+    },
+    "original_cpu_executed": false
+  },
+  "sfc_pilot_names": [
+    {
+      "pilot_id": 45,
+      "category": 16,
+      "text": "兜甲児",
+      "pointer_file": "0x35393",
+      "string_file": "0x35606",
+      "string_sha256": "3d81ca233e8c784f6cae332d178b736c1f47d34863d75f103c4d170b98c44a74",
+      "string_length": 7
+    },
+    {
+      "pilot_id": 45,
+      "category": 17,
+      "text": "甲児",
+      "pointer_file": "0x35aa8",
+      "string_file": "0x35c84",
+      "string_sha256": "b3d7d2a17f567783421526d9fd2eb16d36909c282364080f05ebdd620d4f40d4",
+      "string_length": 5
+    }
+  ],
+  "sfc_pilot_stat_pointer_file": "0x2005a",
+  "sfc_pilot_stat_record_file": "0x2052d",
+  "new_selected_glyph_evidence": [
+    {
+      "code": "0x100",
+      "reading": "兜",
+      "file": "0x81856",
+      "length": 32,
+      "sha256": "bd944c328a320f23cf0d1ba21af1e293ed1d753c46f355822c45cda377e82453"
+    },
+    {
+      "code": "0x101",
+      "reading": "甲",
+      "file": "0x81876",
+      "length": 32,
+      "sha256": "ecda8b40c621b684d2f2be8e3512e9c1e674428825bf3c6b3c81b485564f33da"
+    },
+    {
+      "code": "0x102",
+      "reading": "児",
+      "file": "0x81896",
+      "length": 32,
+      "sha256": "975125d9f2e95b3449843ae4f560ee0174eb28d6184a435b0040a30e026801fd"
+    }
+  ],
+  "glyph_basis": "Three selected original SFC glyphs privately rendered and visually read; not an automatic visual re-proof",
+  "sfc_fixed_mounts": [
+    {
+      "robot_id": 36,
+      "weapon_slot": 4,
+      "weapon_id": 34,
+      "initial_roster_present": true
+    },
+    {
+      "robot_id": 37,
+      "weapon_slot": 3,
+      "weapon_id": 34,
+      "initial_roster_present": false
+    }
+  ],
+  "ps1_saved_identity": {
+    "existing_capture": "46-freeze-full-exchange",
+    "preceding_capture": "45-freeze-battle-prompt",
+    "initial_ram_sha256": "317c1dbff384814dd0ffdd2cb131ee05288f0a86afd713b4527d2126230f6979",
+    "preceding_final_ram_sha256": "317c1dbff384814dd0ffdd2cb131ee05288f0a86afd713b4527d2126230f6979",
+    "input_snapshot_sha256": "930eb586a563bd20b5cc51d7d3a3467ad56d778b9c51dd8773745d68eade6994",
+    "controller_chain_verified": true,
+    "captured_identity_addresses": {
+      "unit_address": "0x8019a258",
+      "robot_row_address": "0x8019ac64",
+      "pilot_row_address": "0x8019a6d0",
+      "pilot_id_field_offset": 0,
+      "pilot_id_field_width": 2,
+      "pilot_row_is_person_id": false
+    },
+    "pilot_short_name": "甲児",
+    "name_basis": "Previously reviewed natural UI and pinned positive-en README; pilot row +0 independently re-read",
+    "new_game_execution": false,
+    "new_ps1_original_read": false
+  },
+  "comparison": {
+    "scope": "first_scenario_initial_identity_only",
+    "sfc": {
+      "scenario_index": 0,
+      "pilot_id": 45,
+      "robot_id": 36,
+      "weapon_slot": 4,
+      "weapon_id": 34
+    },
+    "ps1": {
+      "unit_index": 4,
+      "raw_index": 2,
+      "pilot_row": 2,
+      "pilot_id": 85,
+      "robot_id": 30,
+      "weapon_slot": 0,
+      "weapon_id": 120
+    },
+    "initial_correspondence_established": true,
+    "all_scenario_variant_mapping_established": false,
+    "robot37_role": null,
+    "robot37_transition_conditions": null,
+    "coordinate_equivalence_established": false,
+    "same_gameplay_point_state_equivalence_established": false,
+    "later_sfc_variant_changes_checked": false,
+    "sfc_natural_weapon_selection_established": false,
+    "adopted_product_mapping": false,
+    "native_adapter_ready": false
+  },
+  "shared_selected_weapon": {
+    "name": "冷凍ビーム",
+    "sfc_weapon_id": 34,
+    "ps1_weapon_id": 120,
+    "base_en": 5,
+    "cost_alone_used_to_choose_variant": false
+  },
+  "not_established": [
+    "Meaning or transition conditions of SFC robot37",
+    "Global or all-scenario correspondence of PS1 robot30",
+    "Matching map coordinates or topology across versions",
+    "Natural SFC runtime selection or full weapon eligibility",
+    "Product adoption, state writeback or native integration"
+  ],
+  "new_game_execution": false,
+  "new_cpu_execution": false
+}
