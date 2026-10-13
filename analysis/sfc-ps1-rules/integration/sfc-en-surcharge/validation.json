@@ -1,0 +1,77 @@
+{
+  "scope": "One SFC positive-EN weapon and bounded hit/nullification surcharge/caller semantics; conditional HOST composition, not natural total or adopted spec",
+  "tests": {
+    "normal_passed": 20,
+    "optimized_passed": 20,
+    "failed": 0,
+    "without_original_normal": {
+      "passed": 19,
+      "skipped": 1
+    },
+    "without_original_optimized": {
+      "passed": 19,
+      "skipped": 1
+    }
+  },
+  "test_breakdown": {
+    "flag_model": 12,
+    "order_model": 3,
+    "connections": 4,
+    "source_pin_check": 1
+  },
+  "exact_reextraction": {
+    "normal": {
+      "flag-evidence.json": "full serialized UTF-8 JSON bytes equal",
+      "order-evidence.json": "full serialized UTF-8 JSON bytes equal"
+    },
+    "optimized": {
+      "flag-evidence.json": "full serialized UTF-8 JSON bytes equal",
+      "order-evidence.json": "full serialized UTF-8 JSON bytes equal"
+    },
+    "serialization": "json.dumps(value, ensure_ascii=False, indent=2) plus newline",
+    "original_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "original_unchanged": true
+  },
+  "source_pin_verification": {
+    "files": 12,
+    "sha256_and_git_blob_sha_match": true,
+    "immutable_baseline_commit": "a2e934e26adaeff214837cf4af3aa09cba89b2a8"
+  },
+  "independent_review": {
+    "verdict": "PASS for bounded static result and conditional host composition",
+    "blocking_findings": 0,
+    "code_and_readme_reviewed": true,
+    "artifact_hashes": {
+      "README.md": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a",
+      "flag_semantics.py": "7b339409ef4ca119dd2754e137e5f46aef17a86edf4937ef29fbaf110064961a",
+      "test_flag_semantics.py": "e2283549c6ac9b20d929cb5dc2d21a6a21421a15481857793d360a9924b9d009",
+      "flag-evidence.json": "d99d195e8f9f0a30ea182acf69fb03ca07cbb7ccc3580790d28b5c1d6014cc75",
+      "verify_order.py": "07d929c99a05743425b87ac2b63230313e707390c94980e1c730273161f06a10",
+      "test_order.py": "ea565313c4ea7bb41c15a57313e9b8422015213f46bc4deba4c32c68e69e4592",
+      "order-evidence.json": "f638191dacc5c5519be27fa49c2dbc81c49a6c89f8890b104adb3f9cc820b6e7",
+      "test_connections.py": "5aa782440ca0d56e5ca1afaf737bcbbca730c906d03aa5ecf788e92edda413f6",
+      "source-pins.json": "559b120d2e6cbcfa2fa4fdd1beda7d623be4834835c499449075e2ab97a198e0"
+    }
+  },
+  "instruction_gate_counts": {
+    "flag": 66,
+    "order": 76
+  },
+  "range_counts": {
+    "flag": 5,
+    "order_code_and_metadata": 9
+  },
+  "new_cpu_execution": false,
+  "new_game_execution": false,
+  "original_unchanged": true,
+  "natural_battle_script_order_verified": false,
+  "natural_total_en_verified": false,
+  "design_adoption": false,
+  "native_adapter_ready": false,
+  "limits": [
+    "Complete synchronous handlers and no other cost writer/reentry are model preconditions",
+    "Conditional complete-entry5/25 is distinct from scalar21, not a natural total",
+    "Outgoing selected weapon attribute can trigger target cost, not automatically shooter cost",
+    "Actual menu/script order, all writers and natural activation remain unverified"
+  ]
+}

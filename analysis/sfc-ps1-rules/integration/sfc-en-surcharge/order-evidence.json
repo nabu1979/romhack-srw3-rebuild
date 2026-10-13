@@ -1,0 +1,126 @@
+{
+  "source": {
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "bytes": 1572864,
+    "unchanged": true
+  },
+  "decoder_source_sha256": "587c4c2fa4310bbad04e0956ae88abc2b5465bacb74c77a656e7f508627594df",
+  "instruction_gate_count": 76,
+  "code_and_metadata_spans": {
+    "main_vm_short_dispatch": {
+      "file_start": "0x2fc",
+      "file_end_exclusive": "0x35c",
+      "sha256": "f63eb162f62a55019b3a622428a2eab948922bd15d478e7028e28b20c96e10c5",
+      "entry_m8": true,
+      "entry_x8": true
+    },
+    "main_vm_long_dispatch": {
+      "file_start": "0x35c",
+      "file_end_exclusive": "0x396",
+      "sha256": "68b7f2bfd09f1bdee9d662d45e16e2c0afd9b30876355d316b23715925473631",
+      "entry_m8": true,
+      "entry_x8": true
+    },
+    "handler_continuation": {
+      "file_start": "0x400",
+      "file_end_exclusive": "0x40b",
+      "sha256": "d186fd0f35fc4a8423f2ba3b3c9c347cb3a4533d438c61f6fd5dd3960daa54d1",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "resource_subcommand_dispatch": {
+      "file_start": "0x150f1",
+      "file_end_exclusive": "0x150fa",
+      "sha256": "e3aa5b6d1a434bf9a6eafa992b1ac8c3eb234705792bcdbe8bd3573f1f24d9be",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "normal_prepare": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x151b2",
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "surcharge": {
+      "file_start": "0x1553c",
+      "file_end_exclusive": "0x1557f",
+      "sha256": "82f059558d2d2e3761fcd78a042948cf804320375e5c38e2ec8dfb988e59e7e3",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "command40_entry": {
+      "file_start": "0x5f33",
+      "file_end_exclusive": "0x5f37",
+      "sha256": "c10ac904a9330f245143086cb31494f8b407212c3a2a5fbe6c7d68f6441ea585"
+    },
+    "continuation_vector": {
+      "file_start": "0x3a5",
+      "file_end_exclusive": "0x3a8",
+      "sha256": "e5134ecefd6e703de2408fe9b77aa90d519f41c43dce5230544ab7290748465a"
+    },
+    "resource_subcommand_table": {
+      "file_start": "0x150fa",
+      "file_end_exclusive": "0x1510c",
+      "sha256": "a50db114ba654c5324399d8325f47050d893f2abbe8ef58665965bf8b9c0b2e4"
+    }
+  },
+  "resource_vm_command": {
+    "opcode": "0x40",
+    "parameter_count": 1,
+    "dispatch": "0x02d0f1",
+    "subhandlers": {
+      "0": "0x2d10c",
+      "1": "0x2d1b2",
+      "7": "0x2d53c"
+    }
+  },
+  "normal_prepare_order": [
+    "clear both result flag words and cost pair",
+    "primary selected-weapon load and TSB",
+    "JSR 02D666",
+    "JSR 02DA6C",
+    "counter preparation gate",
+    "if enabled: counter selected-weapon load and TSB",
+    "if enabled: overwrite E86/E87 with EDA&00C0",
+    "if enabled: JSR 02DBE2",
+    "tail to shared script continuation"
+  ],
+  "counter_prepare_condition": "(E84_word & 0x0300)==0 and (E84_word & 0x0c00) in {0,0x0c00}",
+  "conditional_complete_entry_model": {
+    "preconditions": [
+      "Complete synchronous subcommands",
+      "Selected side base cost is 5",
+      "No intervening cost writer or VM reentry",
+      "The selected side surcharge bit20 and its applicable branch gate are satisfied"
+    ],
+    "sub7_before_sub0": {
+      "cost": 5,
+      "reason": "Sub0 reset discards the prior surcharge before TSB"
+    },
+    "sub0_before_sub7": {
+      "cost": 25,
+      "reason": "Sub0 prepares base5, then sub7 adds20"
+    },
+    "scalar_surcharge_then_tsb": {
+      "cost": 21,
+      "reason": "Different model: omits full sub0 reset and inserts surcharge between reset and TSB"
+    },
+    "natural_reachability_established": false,
+    "side_owner_caveat": "Weapon323 outgoing bit20 can trigger the target side surcharge; it alone does not prove a surcharge on the side paying its base5"
+  },
+  "surcharge_to_prepare_caller_order": null,
+  "normal_battle_script_entry": null,
+  "weapon323_total_natural_cost": null,
+  "nonfindings": [
+    "No 40/07 byte pair in documented bounded main-script corridor 006033..00707B; not exhaustive caller coverage",
+    "Six initial 40/00 matches in 006193..006AB5 align with apparent opcode08 payloads, not accepted callers"
+  ],
+  "limits": [
+    "No whole-ROM or all-opcode search",
+    "No CPU or game execution",
+    "Does not establish normal script reachability, order, or exactly-once behavior",
+    "Complete-entry conditional results5/25 and scalar diagnostic21 are distinct; none is a natural total",
+    "Original observations are not adopted specification or defect classification"
+  ]
+}

@@ -16,6 +16,7 @@
 
 - [PS1の3武器の弾数経路とHP契約への判定](integration/ps1-ammo-chain/README.md): 容量field・装備map・資源検査・1減算、helper EN抑止。host26 tests。人工projectionは可能、自然／native資源commitは未解禁。
 
+- [SFC防御EN20の発動・所有者・順序境界](integration/sfc-en-surcharge/README.md): 命中後の条件付きdamage無効化と被攻撃側の追加20を同定。完全entryの条件付き5/25と人工21を区別。実script順・自然総消費は未確定、baseENと防御ENを混同しない。
 - [SFC正EN武器1件の静的連鎖](integration/sfc-positive-en/README.md): ハンドビームID323・基本EN5、実装備group8を確認。局所不足判定→OR準備→byte減算の条件付きfixture。PS1自然EN5例との幅・飽和差を比較し、自然全資格・追加消費順・採用仕様は未確定。
 - [SFCの3武器の弾数・EN消費経路](integration/sfc-resource-chain/README.md): record+7初期弾数、装備groupの使用検査／1減算、別record+8のEN寄与と0飽和。host27 tests、自然接続・全資格は未確認。
 

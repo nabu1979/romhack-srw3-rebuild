@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scope": "One selected positive-EN weapon in the known ordinary resolution path; static only",
+  "source": {
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "bytes": 1572864,
+    "unchanged": true
+  },
+  "instruction_gate_count": 66,
+  "code_spans": {
+    "normal_preparation": {
+      "file_start": "0x1510c",
+      "file_end_exclusive": "0x151b2",
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "primary_hit_or_miss": {
+      "file_start": "0x15ab6",
+      "file_end_exclusive": "0x15ad4",
+      "sha256": "de160d4e3c5cf0c7f3c5a57b008ea13ff3c69e0ae8ddc3c4b96110f7d8d6f8ca",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "primary_flag_and_zero": {
+      "file_start": "0x15b39",
+      "file_end_exclusive": "0x15bd2",
+      "sha256": "a4a166b7e2730fcfc78eb60537dac3fdd8dea95689953e0a47c01810c5e9ab30",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "counter_hit_or_miss": {
+      "file_start": "0x15c2c",
+      "file_end_exclusive": "0x15c4a",
+      "sha256": "349b60e77b8f89e2683608dc4e49080d621b1dd9efecadaa04213a12f661697c",
+      "entry_m8": false,
+      "entry_x8": false
+    },
+    "counter_flag_and_zero": {
+      "file_start": "0x15caf",
+      "file_end_exclusive": "0x15d2b",
+      "sha256": "c53f727833f6094a317298c7df8795df3eef2386ce10aadc10fba09cd737b642",
+      "entry_m8": false,
+      "entry_x8": false
+    }
+  },
+  "selected_weapon": {
+    "id": 323,
+    "name": "ハンドビーム",
+    "record_file": "0x24115",
+    "record0": 32,
+    "base_en": 5,
+    "record0_bit20": true
+  },
+  "meaning": "Hit-conditioned, weapon/defender-ability/EN-gated damage nullification result",
+  "condition": {
+    "hit": true,
+    "incoming_weapon_record0_mask": "0x20",
+    "defender_1907_byte_mask": "0x80",
+    "defender_current_en_at_least": 20
+  },
+  "primary_attack": {
+    "flag_producer_cpu": "0x02db78",
+    "flag_byte": "0x0e85",
+    "flag_mask": "0x20",
+    "result_word": "0x0e84",
+    "result_word_mask": "0x2000",
+    "defender_index_byte": "0x0e8d",
+    "damage_zero_cpu": "0x02dbb5",
+    "damage_word": "0x0e92",
+    "cost_owner": "counter participant, the primary target",
+    "cost_byte": "0x0e99"
+  },
+  "counter_attack": {
+    "flag_producer_cpu": "0x02dcee",
+    "flag_byte": "0x0e87",
+    "flag_mask": "0x20",
+    "result_word": "0x0e86",
+    "result_word_mask": "0x2000",
+    "defender_index_byte": "0x0e8c",
+    "damage_zero_cpu": "0x02dd0e",
+    "damage_word": "0x0e94",
+    "cost_owner": "primary participant, the counter target",
+    "cost_byte": "0x0e98"
+  },
+  "producer_writes_current_en": false,
+  "clear_state_limit": "Normal entry clears both result words; this is not an all-transitive-writer proof. Local fresh-flag predicate assumes bit2000 clear when entering this producer.",
+  "consumer_from_saved_resource_chain": "D53C adds decimal20 with u8 saturation to E99 for E85 bit20; after E85&8F gate, E87 bit20 adds20 to E98",
+  "namespace_warning": "Result word bit0020 is a miss; bit2000 is the separate nullification flag",
+  "ui_ability_name": null,
+  "natural_activation_observed": false,
+  "total_battle_en_cost": null,
+  "surcharge_caller_order": null,
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "native_adapter_ready": false,
+  "design_adoption": false
+}
