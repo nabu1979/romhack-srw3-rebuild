@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "HOST_DESIGN_MODEL_ONLY",
+  "outcomes": [
+    {
+      "attacker": 62,
+      "defender": 7,
+      "attack_coefficient": 49400,
+      "defense_coefficient": 16830,
+      "core": 325,
+      "conditional_final": 325,
+      "conditional_target_hp_after": 575
+    },
+    {
+      "attacker": 7,
+      "defender": 62,
+      "attack_coefficient": 52200,
+      "defense_coefficient": 16435,
+      "core": 357,
+      "conditional_final": 357,
+      "conditional_target_hp_after": 443
+    }
+  ],
+  "source_pins_verified": true,
+  "native_execution_count": 0,
+  "native_guard_implemented": false,
+  "native_fallback_equivalence_proven": false,
+  "completed_candidate_bytes": null,
+  "new_native_bytes_emitted": false,
+  "extra_runtime_state_bytes_design": 0,
+  "complete_register_liveness_verified": false,
+  "critical_available_before_damage": true,
+  "later_special_neutrality": "acceptance observation required; not predicted by this guard",
+  "host_tests": {
+    "normal": {
+      "passed": 9,
+      "failed": 0
+    },
+    "optimized": {
+      "passed": 9,
+      "failed": 0
+    },
+    "morale_comparisons": 50
+  },
+  "public_reproduction": {
+    "private_inputs_required": false,
+    "source_copies_required": false,
+    "repository_paths": "analysis/sfc-ps1-rules/...",
+    "root_env": "GM_NATIVE_DESIGN_REPO",
+    "root_cli": "--repo",
+    "default": "ancestor repository discovery"
+  },
+  "input_worker_artifact": "../gm-native-inputs/README.md"
+}

@@ -1,0 +1,91 @@
+{
+  "base_commit": "65493574f71c467dd187e018e6182bbbe89bddc8",
+  "pin_scope": "Exact existing local sources; no new remote fetch or source analysis",
+  "sources": {
+    "ram": {
+      "scope": "private",
+      "relative_path": "resource-natural-battle/battle24-start-one-battle/initial.ram",
+      "sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878"
+    },
+    "exe": {
+      "scope": "private",
+      "relative_path": "inputs/ps1-original.exe",
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "rom": {
+      "scope": "private",
+      "relative_path": "inputs/sfc-original.sfc",
+      "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+    },
+    "sfc_initial": {
+      "scope": "private",
+      "relative_path": "phase62-natural-selection/replay_v2_on.wram",
+      "sha256": "447d1a81f652b1548439a610c916bf65103b97cb408c944370331cd5d2cb7b9e"
+    },
+    "sfc_initial_duplicate": {
+      "scope": "private",
+      "relative_path": "phase62-natural-selection/seg11_select_koji.wram",
+      "sha256": "447d1a81f652b1548439a610c916bf65103b97cb408c944370331cd5d2cb7b9e"
+    },
+    "live": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    "live_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "sha256": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5"
+    },
+    "gm": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/run46-profile-gate/gm-comparison.json",
+      "sha256": "c3a23f4110f2fadab97e9b8e40473a7abb7c4c9ec0de2758e7604d512621b98f"
+    },
+    "ps1_ammo": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/ps1-ammo-chain/ammo_chain.py",
+      "sha256": "5911feadf608df8fb2276e268775be6083cee64c56158b1ef1688c29aa329fc2"
+    },
+    "sfc_resource": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/resource_chain.py",
+      "sha256": "1fa92959e382e8d27b07853acfe7d96822bca7f6f94a3c232ec8e0da0b26d908"
+    },
+    "resources": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/ps1/resource-handoff/evidence.json",
+      "sha256": "8b03815f6cb9fc6a448140fe596cd6959d119835b1e857ff1f5c661fce79f170"
+    },
+    "resources_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md",
+      "sha256": "cec2d6029771a6e0747dfee4dc01e61663fbf87a897e6926737e2d65096c9af7"
+    },
+    "first_scene": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/sfc/first-scenario/evidence.json",
+      "sha256": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb"
+    },
+    "counter_policy": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/ps1/counter-policy/REPORT.md",
+      "sha256": "af68b019c6bad5dbae0cecd74ab4e002350f734bb0134e0de524146518a11f67"
+    },
+    "sfc_final": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "sha256": "b186eaa28dd66a85a8c90923bf3e1ef65a09612e483ccb728aec9402b7742c2a"
+    },
+    "sfc_spirit": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/sfc/spirit-hit/REPORT_ja.md",
+      "sha256": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+    },
+    "sfc_surcharge": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/sfc-en-surcharge/README.md",
+      "sha256": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a"
+    }
+  }
+}

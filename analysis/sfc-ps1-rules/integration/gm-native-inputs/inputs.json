@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "scope": "Inputs for one PS1-native prepared-stat/SFC-core connection diagnostic",
+  "new_game_execution": false,
+  "new_native_execution": false,
+  "new_original_branch_analysis": false,
+  "sources_unchanged": true,
+  "source_sha256": {
+    "ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "sfc_initial": "447d1a81f652b1548439a610c916bf65103b97cb408c944370331cd5d2cb7b9e",
+    "sfc_initial_duplicate": "447d1a81f652b1548439a610c916bf65103b97cb408c944370331cd5d2cb7b9e",
+    "live": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55",
+    "live_report": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5",
+    "gm": "c3a23f4110f2fadab97e9b8e40473a7abb7c4c9ec0de2758e7604d512621b98f",
+    "ps1_ammo": "5911feadf608df8fb2276e268775be6083cee64c56158b1ef1688c29aa329fc2",
+    "sfc_resource": "1fa92959e382e8d27b07853acfe7d96822bca7f6f94a3c232ec8e0da0b26d908",
+    "resources": "8b03815f6cb9fc6a448140fe596cd6959d119835b1e857ff1f5c661fce79f170",
+    "resources_report": "cec2d6029771a6e0747dfee4dc01e61663fbf87a897e6926737e2d65096c9af7",
+    "first_scene": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb",
+    "counter_policy": "af68b019c6bad5dbae0cecd74ab4e002350f734bb0134e0de524146518a11f67",
+    "sfc_final": "b186eaa28dd66a85a8c90923bf3e1ef65a09612e483ccb728aec9402b7742c2a",
+    "sfc_spirit": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35",
+    "sfc_surcharge": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a"
+  },
+  "ps1_live_actors": [
+    {
+      "side": 0,
+      "map_slot": 62,
+      "raw_robot_row": 22,
+      "robot_id": 224,
+      "pilot_row": 22,
+      "pilot_id": 322,
+      "level": 4,
+      "morale": 100,
+      "hp_current": 800,
+      "en_current": 91,
+      "unit_work_address": "0x8019a5f8",
+      "robot_work_address": "0x8019aebc",
+      "unit_status_word": 65535,
+      "packed_ps1_counter_policy": 0,
+      "active_special_ids": [
+        60
+      ],
+      "shield_eligible": true,
+      "coordinate": [
+        3,
+        19
+      ],
+      "weapon_id": 825,
+      "weapon_slot": 1,
+      "mount_address": "0x80025410",
+      "mount_word": 2873,
+      "group_byte": 0,
+      "mapped_ammo_index": 255,
+      "ammo_managed": false,
+      "current_ammo_address": null,
+      "current_ammo": null,
+      "source_capacity": 0,
+      "source_base_en": 0,
+      "source_count_address": "0x800308ec"
+    },
+    {
+      "side": 1,
+      "map_slot": 7,
+      "raw_robot_row": 9,
+      "robot_id": 211,
+      "pilot_row": 9,
+      "pilot_id": 170,
+      "level": 2,
+      "morale": 100,
+      "hp_current": 900,
+      "en_current": 80,
+      "unit_work_address": "0x8019a288",
+      "robot_work_address": "0x8019ad36",
+      "unit_status_word": 65535,
+      "packed_ps1_counter_policy": 0,
+      "active_special_ids": [],
+      "shield_eligible": true,
+      "coordinate": [
+        3,
+        20
+      ],
+      "weapon_id": 784,
+      "weapon_slot": 2,
+      "mount_address": "0x800250ce",
+      "mount_word": 4880,
+      "group_byte": 2,
+      "mapped_ammo_index": 1,
+      "ammo_managed": true,
+      "current_ammo_address": "0x8019bb49",
+      "current_ammo": 8,
+      "source_capacity": 8,
+      "source_base_en": 0,
+      "source_count_address": "0x80030633"
+    }
+  ],
+  "ps1_resource_state_base": "0x8019b9c0",
+  "sfc_fixed_weapon_resources": [
+    {
+      "robot_id": 135,
+      "weapon_id": 51,
+      "slot": 0,
+      "mount": 8243,
+      "ammo_group": 8,
+      "ammo_offset": null,
+      "base_capacity": 0,
+      "base_en": 0,
+      "threshold": 0,
+      "record0": 64,
+      "target_mask": 3576,
+      "known_en20_incoming_bit20": false
+    },
+    {
+      "robot_id": 115,
+      "weapon_id": 178,
+      "slot": 2,
+      "mount": 1202,
+      "ammo_group": 1,
+      "ammo_offset": 1,
+      "base_capacity": 8,
+      "base_en": 0,
+      "threshold": 0,
+      "record0": 32,
+      "target_mask": 511,
+      "known_en20_incoming_bit20": true
+    }
+  ],
+  "existing_ps1_resource_observation": {
+    "accepted_summary_source": "ps1/resource-handoff/evidence.json",
+    "event_sha256": "221b05306d81ec4ddae3d961627353408891ce59491b12ffcc3b3bf0c08f2216",
+    "stores": [
+      {
+        "label": "primary_en",
+        "address": 2149166414,
+        "width": 2,
+        "before": 80,
+        "after": 80,
+        "pre_pc": 2148097036,
+        "post_pc": 2148097040,
+        "seq": 13,
+        "commit_id": 1,
+        "iteration": 1,
+        "helper_id": 1
+      },
+      {
+        "label": "secondary_en",
+        "address": 2149166414,
+        "width": 2,
+        "before": 80,
+        "after": 80,
+        "pre_pc": 2148097100,
+        "post_pc": 2148097104,
+        "seq": 15,
+        "commit_id": 1,
+        "iteration": 1,
+        "helper_id": 1
+      },
+      {
+        "label": "ammo",
+        "address": 2149169993,
+        "width": 1,
+        "before": 8,
+        "after": 7,
+        "pre_pc": 2147983464,
+        "post_pc": 2147983468,
+        "seq": 24,
+        "commit_id": 1,
+        "iteration": 2,
+        "helper_id": 2
+      },
+      {
+        "label": "primary_en",
+        "address": 2149166804,
+        "width": 2,
+        "before": 91,
+        "after": 91,
+        "pre_pc": 2148097036,
+        "post_pc": 2148097040,
+        "seq": 27,
+        "commit_id": 1,
+        "iteration": 2,
+        "helper_id": 2
+      },
+      {
+        "label": "secondary_en",
+        "address": 2149166804,
+        "width": 2,
+        "before": 91,
+        "after": 91,
+        "pre_pc": 2148097100,
+        "post_pc": 2148097104,
+        "seq": 29,
+        "commit_id": 1,
+        "iteration": 2,
+        "helper_id": 2
+      }
+    ],
+    "original_ammo_writer_retained": true,
+    "new_native_ammo_writer": false,
+    "provenance_warning": "The accepted summary pins corrected events. Do not substitute the preserved first-attempt events file."
+  },
+  "explicit_ps1_to_sfc_ammo_projection": {
+    "before": 8,
+    "after": 7,
+    "local_resource_gate_passed": true,
+    "native_write": false,
+    "natural_sfc_observation": false,
+    "projection_adopted": false
+  },
+  "sfc_initial_reference": {
+    "rows": [
+      {
+        "byte_index": 72,
+        "coordinate": [
+          22,
+          15
+        ],
+        "identity_basis": "Unique original placement coordinate; no unknown runtime ID interpretation",
+        "robot_id": 135,
+        "pilot_id": 161,
+        "level_raw": 4,
+        "status1386": 256,
+        "state1306": 1856,
+        "ability1907": 0,
+        "known_en20_defense_bit80": false,
+        "current_en": 100,
+        "current_hp": 800,
+        "morale": 100,
+        "known_spirit_mask_0400_0800_1000_4000": 0,
+        "critical_delta_half_bit0100": true,
+        "scope": "Existing SFC initial selection snapshot; not PS1 battle24 current state"
+      },
+      {
+        "byte_index": 74,
+        "coordinate": [
+          22,
+          17
+        ],
+        "identity_basis": "Unique original placement coordinate; no unknown runtime ID interpretation",
+        "robot_id": 135,
+        "pilot_id": 161,
+        "level_raw": 4,
+        "status1386": 256,
+        "state1306": 1856,
+        "ability1907": 0,
+        "known_en20_defense_bit80": false,
+        "current_en": 100,
+        "current_hp": 800,
+        "morale": 100,
+        "known_spirit_mask_0400_0800_1000_4000": 0,
+        "critical_delta_half_bit0100": true,
+        "scope": "Existing SFC initial selection snapshot; not PS1 battle24 current state"
+      },
+      {
+        "byte_index": 10,
+        "coordinate": [
+          6,
+          21
+        ],
+        "identity_basis": "Unique original placement coordinate; no unknown runtime ID interpretation",
+        "robot_id": 115,
+        "pilot_id": 20,
+        "level_raw": 2,
+        "status1386": 320,
+        "state1306": 1733,
+        "ability1907": 0,
+        "known_en20_defense_bit80": false,
+        "current_en": 80,
+        "current_hp": 900,
+        "morale": 100,
+        "known_spirit_mask_0400_0800_1000_4000": 0,
+        "critical_delta_half_bit0100": false,
+        "scope": "Existing SFC initial selection snapshot; not PS1 battle24 current state"
+      }
+    ],
+    "gm_ammo_address": "0x1b11",
+    "gm_raw_ammo": 255,
+    "gm_raw_ammo_meaning": "Uninitialized sentinel, not 255 usable shots",
+    "gm_known_local_lazy_initialization": 8,
+    "lazy_initialization_executed_in_game": false,
+    "current_state_equivalence_with_ps1_battle24": false,
+    "initial_attribute_invariance_to_ps1_progress_proved": false
+  },
+  "prepared_core": {
+    "damage": [
+      325,
+      357
+    ],
+    "hit": [
+      99,
+      86
+    ],
+    "evidence_scope": "single_saved_battle24_gm_alternative",
+    "final_damage": null,
+    "conditional_neutral_hp_after_by_ps1_actor": [
+      443,
+      575
+    ]
+  },
+  "staged_minimum": {
+    "scope": "Actual caller8009527C and exact pair only; PS1 selection, hit/critical RNG and resource owners retained",
+    "current_ammo_input_resolved": true,
+    "original_ps1_state_guard": {
+      "unit_status_word": [
+        65535,
+        65535
+      ],
+      "current_ammo": [
+        null,
+        8
+      ],
+      "active_special_ids": [
+        [
+          60
+        ],
+        []
+      ],
+      "hp": [
+        800,
+        900
+      ],
+      "en": [
+        91,
+        80
+      ],
+      "selected_slots": [
+        1,
+        2
+      ]
+    },
+    "unknown_values_defaulted_to_zero": false,
+    "neutral_result_acceptance": "Require both resolved ordinary hits, no critical/kill/absorb, verified neutral helper/outer conditions, expected amount and descriptor EN; otherwise the verification observer must stop before raw commit and discard diagnostic; this is not an implemented native product guard",
+    "resource_owner": "Original PS1 helper/descriptor writers only; never also apply host projection",
+    "not_required_now": [
+      "A same-progress natural SFC snapshot",
+      "A native SFC RNG/status/action/defense-capability subsystem",
+      "Full SFC weapon-list/cache membership, all maps or all special abilities"
+    ]
+  },
+  "future_full_sfc_resolution": {
+    "required": [
+      "Translate current status and action semantics rather than copy packed words",
+      "Establish capability1907 provenance or explicitly scoped supported attribute policy",
+      "Own SFC hit/critical draws and special flags without duplicate PS1 effects",
+      "Select one native resource owner before enabling SFC resource writes"
+    ],
+    "enemy_initial_critical_threshold": 3,
+    "enemy_without_half_bit_threshold": 6,
+    "gm_initial_critical_threshold": 1,
+    "sfc_known_en20_fresh_path_in_initial_reference": false,
+    "sfc_known_en20_fresh_path_at_ps1_progress": null,
+    "initial_snapshot_attribute_auto_adoption": false
+  },
+  "native_input_design_ready_for_review": true,
+  "native_execution_verified": false,
+  "complete_sfc_battle_ready": false
+}

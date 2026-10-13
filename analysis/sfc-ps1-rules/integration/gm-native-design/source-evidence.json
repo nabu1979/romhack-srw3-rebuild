@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "source_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "source_exe_unchanged": true,
+  "boundaries": [
+    {
+      "name": "whole_normal_damage",
+      "start": "8007B598",
+      "end_exclusive": "8007BC0C",
+      "bytes": 1652,
+      "sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c"
+    },
+    {
+      "name": "prologue_saved_arguments",
+      "start": "8007B598",
+      "end_exclusive": "8007B608",
+      "bytes": 112,
+      "sha256": "3dd5ded1af68feaea9a00dce7dfb820a3c7dffa5d68ffb9192ec1c9fe714b1e1"
+    },
+    {
+      "name": "existing_arithmetic",
+      "start": "8007B994",
+      "end_exclusive": "8007BACC",
+      "bytes": 312,
+      "sha256": "70416c640f886f119b795ee8c88b0e7297d4c200eb348929c5808ba05518bb5f"
+    },
+    {
+      "name": "existing_tail_epilogue",
+      "start": "8007BACC",
+      "end_exclusive": "8007BC0C",
+      "bytes": 320,
+      "sha256": "c2ae99bcc9a77f4d10f5998d330fb61da8d785bfd2b6b28ea5ed72534cb9ba98"
+    },
+    {
+      "name": "actual_caller_prefix",
+      "start": "8009510C",
+      "end_exclusive": "80095284",
+      "bytes": 376,
+      "sha256": "8ad925b486a6129d9701731bfaed879ee25f12f772db17a1801fbf2a2ec87c40"
+    }
+  ],
+  "source_pins": {
+    "analysis/sfc-ps1-rules/integration/combat-port/connection-design/README.md": "adbda2fc3538c863ea3b1c9122a7d951e7668714a06a5493a5049c27bc2a51e8",
+    "analysis/sfc-ps1-rules/integration/combat-port/connection-design/design_core.py": "8dfe1ca32581110e42a67ae24883c0b1ca4890bbc516cfdd7a7197d875277ec0",
+    "analysis/sfc-ps1-rules/integration/combat-port/consumer-audit/REPORT.md": "b35f013c58b567d26fbce5267ae134f1730c392c64e4656eb403980a29452b56",
+    "analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/model.py": "db9918e5b072ddf800d39b45368eb9ae9bff084da7c2385125bd40fedaa9adea",
+    "analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/README.md": "f366ee045d7f9eaf639bb8052ea79edd693c04a28cf6c66fbde8321391349f09",
+    "analysis/sfc-ps1-rules/integration/run46-profile-gate/gm-comparison.json": "c3a23f4110f2fadab97e9b8e40473a7abb7c4c9ec0de2758e7604d512621b98f",
+    "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5",
+    "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a",
+    "analysis/sfc-ps1-rules/ps1/REPORT.md": "8d33f95da9152e5983a05dcaf5eecd297b22429de945b1c5ea420d3246714698"
+  },
+  "saved_original_caller": {
+    "location": "sp+0x404",
+    "type": "u32",
+    "store_pc": "8007B5C0",
+    "restore_pc": "8007BBD8",
+    "actual_caller_return": "80095284"
+  },
+  "original_argument_facts": {
+    "attacker_index": "fp = a0 & 0x7F",
+    "prediction_half": "u8(sp+0x3D8) = a0 & 0x80",
+    "weapon_slot": "s4 = original a2",
+    "resolved_defender": "s5, selected by original a1 bit0x80 branch",
+    "warning": "a1 bit0x80 is not the prediction-half flag; a late guard cannot assume original a1 is still live"
+  },
+  "complete_candidate_bytes": null,
+  "adapter_guard_bytes": null,
+  "new_native_bytes_emitted": false,
+  "native_execution_count": 0,
+  "function_span_is_free_space": false,
+  "no_extra_ram_design_goal": true,
+  "no_extra_ram_verified": false,
+  "expanded_region_entry_audit_complete": false,
+  "caller_state": {
+    "saved_result_pointer": {
+      "location": "u32(sp+0x3EC)",
+      "store_pc": "8007B5D0",
+      "source": "original caller s3"
+    },
+    "resolved_hit": {
+      "type": "u16(result+0) bit02",
+      "store_pc": "80095218"
+    },
+    "resolved_critical": {
+      "type": "u16(result+0) bit04",
+      "call_pc": "80095224",
+      "store_pc": "80095244",
+      "available_before_damage": true
+    },
+    "linked_input": {
+      "type": "u8",
+      "caller_offset": "0x1C8",
+      "callee_relative_offset": "0x5D0",
+      "store_pc": "80095174",
+      "read_pc": "8009524C",
+      "effect_pc": "80095260",
+      "ordinary_value": 255
+    },
+    "deref_order": "saved caller return, profile/pair, fixed side result pointer, linked/half, result flags; never dereference caller-only state for another caller",
+    "result_pointer_by_direction": {
+      "62->7/slot1": "8013C110",
+      "7->62/slot2": "8013C108"
+    }
+  }
+}

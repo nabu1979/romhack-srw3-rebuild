@@ -16,6 +16,7 @@
 
 - [PS1の3武器の弾数経路とHP契約への判定](integration/ps1-ammo-chain/README.md): 容量field・装備map・資源検査・1減算、helper EN抑止。host26 tests。人工projectionは可能、自然／native資源commitは未解禁。
 
+- [GM一往復の接続入力](integration/gm-native-inputs/README.md)と[通常damage内の最小設計](integration/gm-native-design/README.md): 実弾数8→7とSFC局所規則を照合し、actual callerの固定2方向だけ能力由来係数＋実気力を計算する案を整理。命中/criticalは算術前に確定済み。予測・当否・資源writerは元PS1を維持する段階で、完成nativeコード・容量・ABIは後続gate。14 host tests、ゲーム新実行なし。
 - [通常一戦候補の入力・資格gate](integration/run46-profile-gate/README.md)と[既存算術域の部品寸法](integration/inplace-battle-gate/README.md): 冷凍ビームは同定したSFC対象区分と不適合で候補から除外。252/157は資格を省いた算術診断。既存core208B＋final116Bはguard等の前で324Bとなり、312B内の完成接続は未成立。GMの既存往復を条件付き次候補とし、PS1上の移植一般の不可能とは判定しない。新ゲーム実行なし。
 - [自然SFC入力と冷凍ビーム対象拒否](integration/freeze-natural-selection/README.md): 実list6枠・現在EN200・対象候補0→carry set→拒否bitを観測。stock/受動hookが同一出力。未行動PS1現在EN180と時点を合わせ、最大ENは未確定。戦闘実行/native接続なし。
 - [冷凍ビームの対象候補判定](integration/freeze-selection/README.md): callee0098C7の通常枝を限定同定。距離上限1と候補maskを静的確認。当時未観測だった自然SFC EN/list所属は上の続編で確認。原境界の採用・native接続は未確定。
