@@ -1,0 +1,48 @@
+{
+  "original_rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "existing_33_objects_unchanged": true,
+  "existing_compile_apis_unchanged": true,
+  "host_tests": {
+    "normal_passed": 15,
+    "optimized_passed": 15
+  },
+  "frontend_selftests": {
+    "frame_guard_checks": 5,
+    "event_classifier_checks": 8
+  },
+  "launcher_negative_checks": 7,
+  "actual_trace_aggregate_normal_optimized_identical": true,
+  "stock_off_on_wram_pixels_state_frame_context_identical": true,
+  "candidate_builder_compile_only_passed": true,
+  "candidate_sources": {
+    "README.md": "d7fb004883e2aeb67d71dad08118827fb511a3b990200719245a67ce9da2ed1a",
+    "REPRODUCTION.md": "e4797e2c540d40b760746a5498cf6decff09d062f651776e0576f03fe657b992",
+    "aggregate.py": "c5bd916fcfae8e806c5a87c9b26ce18d13a093ca246a14462119f65b7443ad18",
+    "build_frontend.py": "cefd34f1f6aab7cf8d65c91b745b669516f0d42dd9b86d5c2b1bd601cfcbe74b",
+    "controller-plan.json": "8b49b98c6f927d3a97f07688d92b67109276124a385103f0fe67bbadbfc70245",
+    "evidence.json": "8f7788aa1183827a70d7ac0e4e88467d68c7a601668c5580cf931dcb7b06dcf4",
+    "frontend.cpp": "d3bae54bef9d59ae2605d2936a60f9757f09acff97dba45abd5a6f2dc358bf7f",
+    "initial-en-comparison.json": "65022a662d08b94ad36dc2580936faa9a21010552c42802844df0592f08917c1",
+    "observer.inc": "7c02790833f645e619e10e9deb66341513862355e8dbadb281813f8b98ba94cd",
+    "replay.py": "cf15a7b24c50c7ebcc7cd5303abf5c37f951cfe759d86ef49df033d9dbe556bb",
+    "test_aggregate.py": "23dc5966e59a6e81d7aa54435d6f9ee4be34c43bc05145608ab12bd5f20506f6"
+  },
+  "no_additional_game_input_after_first_refusal": true,
+  "root_independent_checks": {
+    "natural_segments": 13,
+    "snapshot_links": 12,
+    "private_file_hashes": 91,
+    "same_static_module_candidate_projection": {
+      "presence_zero": 39,
+      "relation_mask": 9,
+      "distance": 16
+    },
+    "actual_trace_aggregate_matches_saved": true,
+    "host_tests_each_mode": 15,
+    "ui_three_command_items_visually_checked": true,
+    "rom_core_objects_unchanged": true,
+    "initial_en_comparison_current_only": true,
+    "ps1_initial_current": 180,
+    "sfc_initial_current": 200
+  }
+}

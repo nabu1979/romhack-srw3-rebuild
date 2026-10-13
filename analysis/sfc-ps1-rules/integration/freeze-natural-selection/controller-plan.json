@@ -1,0 +1,152 @@
+{
+  "scope": "one cold-boot natural initial actor selection; no movement or battle execution",
+  "segments": [
+    {
+      "name": "seg00_boot",
+      "requested_frames": 240,
+      "completed_frames": 240,
+      "controller_ranges": [],
+      "parent_state_sha256": null,
+      "state_sha256": "8639bbc9b0784d1bde042a21f1bb04f3c1a1c565839966ef6ae6c44d3d714837"
+    },
+    {
+      "name": "seg01_title",
+      "requested_frames": 720,
+      "completed_frames": 720,
+      "controller_ranges": [
+        "120:128:0x1000",
+        "420:428:0x1000"
+      ],
+      "parent_state_sha256": "8639bbc9b0784d1bde042a21f1bb04f3c1a1c565839966ef6ae6c44d3d714837",
+      "state_sha256": "36a55e8e2054c44a58a4e8a64fd71d6813387d7e2062cea88c1ecb965dbc2a78"
+    },
+    {
+      "name": "seg02_start",
+      "requested_frames": 300,
+      "completed_frames": 300,
+      "controller_ranges": [
+        "0:8:0x80"
+      ],
+      "parent_state_sha256": "36a55e8e2054c44a58a4e8a64fd71d6813387d7e2062cea88c1ecb965dbc2a78",
+      "state_sha256": "937c925ef84db6757d1406acdc7ed644c4ea7b3d1b1fbff525a881ee2dad06c4"
+    },
+    {
+      "name": "seg03_prologue",
+      "requested_frames": 600,
+      "completed_frames": 600,
+      "controller_ranges": [
+        "0:8:0x1000",
+        "100:108:0x80",
+        "200:208:0x80",
+        "300:308:0x80",
+        "400:408:0x80",
+        "500:508:0x80"
+      ],
+      "parent_state_sha256": "937c925ef84db6757d1406acdc7ed644c4ea7b3d1b1fbff525a881ee2dad06c4",
+      "state_sha256": "e3f258eece8e78f5bc43c25c7b10d8ae0917a82374d7db94915151aaf865d543"
+    },
+    {
+      "name": "seg04_dialogue",
+      "requested_frames": 600,
+      "completed_frames": 600,
+      "controller_ranges": [
+        "0:5:0x80",
+        "60:65:0x80",
+        "120:125:0x80",
+        "180:185:0x80",
+        "240:245:0x80",
+        "300:305:0x80",
+        "360:365:0x80",
+        "420:425:0x80",
+        "480:485:0x80",
+        "540:545:0x80"
+      ],
+      "parent_state_sha256": "e3f258eece8e78f5bc43c25c7b10d8ae0917a82374d7db94915151aaf865d543",
+      "state_sha256": "85ac934a6137cc5029355fd8588550ec900fef0a3ef1badd75886bacb6fbc52b"
+    },
+    {
+      "name": "seg05_scene",
+      "requested_frames": 300,
+      "completed_frames": 300,
+      "controller_ranges": [],
+      "parent_state_sha256": "85ac934a6137cc5029355fd8588550ec900fef0a3ef1badd75886bacb6fbc52b",
+      "state_sha256": "7429ccac957e56ee70e6baba839c23af21282c7f7137781100394979ae87e685"
+    },
+    {
+      "name": "seg06_arrival",
+      "requested_frames": 600,
+      "completed_frames": 600,
+      "controller_ranges": [],
+      "parent_state_sha256": "7429ccac957e56ee70e6baba839c23af21282c7f7137781100394979ae87e685",
+      "state_sha256": "9fabdd4db536e8349858dfaea60dc3bb21f693f25db816a476a5c6ccc4e3d04a"
+    },
+    {
+      "name": "seg07_opening",
+      "requested_frames": 300,
+      "completed_frames": 300,
+      "controller_ranges": [],
+      "parent_state_sha256": "9fabdd4db536e8349858dfaea60dc3bb21f693f25db816a476a5c6ccc4e3d04a",
+      "state_sha256": "c635f4e5ec363b2e6d00569856db778ab853387b67492f6ae442afaebbb1e1d3"
+    },
+    {
+      "name": "seg08_opening_dialogue",
+      "requested_frames": 600,
+      "completed_frames": 600,
+      "controller_ranges": [
+        "0:5:0x80",
+        "80:85:0x80",
+        "160:165:0x80",
+        "240:245:0x80",
+        "320:325:0x80",
+        "400:405:0x80",
+        "480:485:0x80",
+        "560:565:0x80"
+      ],
+      "parent_state_sha256": "c635f4e5ec363b2e6d00569856db778ab853387b67492f6ae442afaebbb1e1d3",
+      "state_sha256": "02ff279c1e5412e1922a46587c31de8cfb879e575f2bfc765ae9059debf86554"
+    },
+    {
+      "name": "seg09_dialogue_end",
+      "requested_frames": 240,
+      "completed_frames": 240,
+      "controller_ranges": [
+        "0:5:0x80",
+        "80:85:0x80",
+        "160:165:0x80"
+      ],
+      "parent_state_sha256": "02ff279c1e5412e1922a46587c31de8cfb879e575f2bfc765ae9059debf86554",
+      "state_sha256": "3d48b4909dc6e7b1104b7c9fdb5eff720f96677f5522b173e5f6511133ee3eca"
+    },
+    {
+      "name": "seg10_cursor_koji",
+      "requested_frames": 90,
+      "completed_frames": 90,
+      "controller_ranges": [
+        "0:4:0x100",
+        "25:29:0x100",
+        "50:54:0x400"
+      ],
+      "parent_state_sha256": "3d48b4909dc6e7b1104b7c9fdb5eff720f96677f5522b173e5f6511133ee3eca",
+      "state_sha256": "1ebd4dcfa95d26ee26c35cbf4d25cffbf902de1ccaf47d4a595d005fb72140f4"
+    },
+    {
+      "name": "seg11_select_koji",
+      "requested_frames": 60,
+      "completed_frames": 2,
+      "controller_ranges": [
+        "0:4:0x80",
+        "arm"
+      ],
+      "parent_state_sha256": "1ebd4dcfa95d26ee26c35cbf4d25cffbf902de1ccaf47d4a595d005fb72140f4",
+      "state_sha256": "2630d2163a485aab7e4290636589dc1306dbffc1f7a5e033e83b68c891395a67"
+    },
+    {
+      "name": "seg12_refusal_ui",
+      "requested_frames": 45,
+      "completed_frames": 45,
+      "controller_ranges": [],
+      "parent_state_sha256": "2630d2163a485aab7e4290636589dc1306dbffc1f7a5e033e83b68c891395a67",
+      "state_sha256": "a823a16e8fd685f18157ab10af05bc4cfea1a06103a64f1bef417b31276eaf88"
+    }
+  ]
+}

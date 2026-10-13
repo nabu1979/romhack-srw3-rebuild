@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "scope": "Existing original-game captures only; same pre-action scenario1 stage; no new gameplay or rules adoption.",
+  "initial_current_en": {
+    "ps1": 180,
+    "sfc": 200,
+    "difference_sfc_minus_ps1": 20
+  },
+  "initial_runtime_max_en": {
+    "ps1": null,
+    "sfc": null
+  },
+  "ps1_identity": {
+    "unit_index": 4,
+    "raw_index": 2,
+    "robot_id": 30,
+    "pilot_row_index": 2,
+    "position": [
+      4,
+      24
+    ],
+    "known_weapon_slot": 0,
+    "known_weapon_id": 120
+  },
+  "sfc_identity": {
+    "unit_byte_index": 12
+  },
+  "field_evidence": {
+    "ps1_current": "raw row+0x18, LE u16",
+    "sfc_current": "0x7e1786+unit_byte_index, u8",
+    "ps1_static_base_max_en": 180,
+    "ps1_static_base_max_field": "robot30 record+0x22, LE u16; not an observed initial effective maximum",
+    "sfc_adjacent_byte": 200,
+    "sfc_adjacent_maximum_semantics_verified": false
+  },
+  "later_ps1_context": {
+    "run": "45-freeze-battle-prompt / 46-freeze-full-exchange",
+    "stage": "Second player turn, after movement",
+    "current_en": 175,
+    "ui_max_en": 180,
+    "is_initial_en": false
+  },
+  "verification": {
+    "phase_snapshot_chain_links": 17,
+    "restore_into_initial_ram_link_verified": true,
+    "whole_initial_pool_equals_loaded_snapshot_range": true,
+    "initial_current_180_also_in_runs": [
+      "05-map-arrival",
+      "06-map-menu",
+      "08-system-menu"
+    ],
+    "named_range_hashes_verified": 1098,
+    "sources_unchanged": true,
+    "new_game_execution": false,
+    "new_codeflow_analysis": false,
+    "maximum_value_inferred_from_current": false,
+    "balance_changes": false
+  },
+  "capture_receipt_hashes": [
+    {
+      "run": "08-system-menu",
+      "receipt_sha256": "94b2f91819c876f96880165d6b9018ef18c0117ba56ff5224ea81b933b7ea905"
+    },
+    {
+      "run": "18-loaded-menu",
+      "receipt_sha256": "9de5d3effa64f8f8e9854281e971585a4e14ddbfe6329021e4c0a31c84289540"
+    },
+    {
+      "run": "22-firstturn-status",
+      "receipt_sha256": "0e4f7f0b1643f592b35892d612770405562e73ec5ac6aaa3240955505657a87b"
+    },
+    {
+      "run": "seg10_cursor_koji",
+      "receipt_sha256": "a136b17656d47a7462629a460842dc01fa7108d2c37334f118b9986d7a22ad7e"
+    },
+    {
+      "run": "seg11_select_koji",
+      "receipt_sha256": "47201885a54f3679ed0ad1ef5a063f734376bddf1e948165373ae5606a162761"
+    }
+  ],
+  "existing_repository_source_pins": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/resource-handoff/resource_contract.lua",
+      "sha256": "ee155776531838f9c782ddc0cab0e725bbe959a8344ad240ad9b31e86d86c06b"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/resource-handoff/observe_resources.lua",
+      "sha256": "41efcc8b06c10c37e3e037c5b41b4a2ff15691001275cdc0d8f44be7cbb6ce55"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/REPORT.md",
+      "sha256": "8d33f95da9152e5983a05dcaf5eecd297b22429de945b1c5ea420d3246714698"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/README.md",
+      "sha256": "2e117a0bdc0e06c04cbe780e05e8a0d012ad8c3fb4d15fec7a308268fdf2c1d9"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/clean-mazinger.json",
+      "sha256": "1c24614a4e290210695e12beb1880832b0df3801842c76f8edeb1812c23a17c0"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/positive-en-handoff/selected-weapon-fields.json",
+      "sha256": "20262e95206803631825962dcb635f3b1f3dd19ccc16aaf7b38c55537de12384"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/conditions-evidence.json",
+      "sha256": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263"
+    }
+  ],
+  "limits": [
+    "Current EN comparison is before the selected Mazinger moves or attacks; world states are not claimed identical across versions.",
+    "Initial effective maximum fields remain unconfirmed. PS1 static base maximum180 and later displayed180 are kept separate.",
+    "SFC adjacent byte200 is not promoted to a maximum without its consumer.",
+    "175 must be described as PS1 post-movement second-turn EN, never initial EN."
+  ]
+}

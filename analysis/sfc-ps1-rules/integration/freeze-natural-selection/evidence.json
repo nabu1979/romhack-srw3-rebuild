@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "scope": "one natural initial SFC actor-selection input, rejected before attack command",
+  "actor": {
+    "initial_robot_id": 36,
+    "pilot_id": 45,
+    "unit_byte_index": 12,
+    "position": [
+      4,
+      21
+    ],
+    "identity_basis": "fixed first-scene placement plus pilot field and six-mount order; no direct runtime robot-ID claim"
+  },
+  "weapon": {
+    "id": 34,
+    "initial_equipment_slot": 4,
+    "runtime_cache_byte_index": 8,
+    "runtime_order_index": 4,
+    "actual_list_count_dp2e": 6,
+    "observed_list_ids": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "cache_scalar_fields": {
+      "mount": 8226,
+      "record01": 0,
+      "record45": 10241,
+      "record67": 140,
+      "record89": 5,
+      "record1011": 452
+    }
+  },
+  "current_en": {
+    "value": 200,
+    "cost": 5,
+    "comparison_passes": true,
+    "maximum_en": null,
+    "changes_in_two_frame_replay": 0
+  },
+  "cpu_context": {
+    "m8": false,
+    "x8": false,
+    "decimal": false,
+    "dp": 0,
+    "dbr": 1,
+    "emulation": false
+  },
+  "candidate_projection": {
+    "rows": 64,
+    "observed_probes": 64,
+    "rejection_counts": {
+      "distance": 16,
+      "presence_zero": 39,
+      "relation_mask": 9
+    },
+    "accepted_count": 0,
+    "unknown_count": 0,
+    "accepted_vector_writes": 0
+  },
+  "observed_return": {
+    "callee_return_pc": "00992F",
+    "caller_pc": "009884",
+    "carry_set": true,
+    "cache_reject_bit_before": false,
+    "cache_reject_bit_after": true
+  },
+  "consumption": {
+    "known_boundary_addresses": [
+      "02D1B2",
+      "02D53C",
+      "02DE86"
+    ],
+    "hits": 0,
+    "limit": "monitored two-frame selection replay only, plus unchanged natural before/after EN; not proof of all battle writers"
+  },
+  "ui": {
+    "command_items": [
+      "移動",
+      "精神",
+      "能力"
+    ],
+    "attack_item_present": false,
+    "freeze_weapon_name_menu_observed": false
+  },
+  "limitations": [
+    "No target acceptance or combat executed",
+    "No general weapon eligibility or category semantics",
+    "Current EN is not maximum EN",
+    "No native integration, total cost, surcharge order or exactly-once proof"
+  ],
+  "equivalence": {
+    "wram": {
+      "sha256": "447d1a81f652b1548439a610c916bf65103b97cb408c944370331cd5d2cb7b9e",
+      "stock_off_on_identical": true,
+      "matches_original_natural_episode": true
+    },
+    "ppm": {
+      "sha256": "5295363887b31cb5c56c7ed2d3ad3e703d79037eaee7855024a538592bd5e86f",
+      "stock_off_on_identical": true,
+      "matches_original_natural_episode": true
+    },
+    "state": {
+      "sha256": "2630d2163a485aab7e4290636589dc1306dbffc1f7a5e033e83b68c891395a67",
+      "stock_off_on_identical": true,
+      "matches_original_natural_episode": true
+    },
+    "jsonl": {
+      "sha256": "26db6bf64058287eb22b317c1d7548cb996186af5eeba1910eb521bd9c735b0a",
+      "stock_off_on_identical": true
+    }
+  },
+  "manifest_sha256": "f6078ed5860a027e5f844aa317f7fce152914221fb3bb0e0965dce7acef265bf",
+  "private_trace_sha256": "511735f1cc64d9dc219daa237cf6565b1798be6480c44fd34261fe76925df4c5",
+  "replay_input_sha256": "e94af8e2c06513f3dd700540c93ea451734fb335f38b0343f4bced154105f496",
+  "starting_snapshot_sha256": "1ebd4dcfa95d26ee26c35cbf4d25cffbf902de1ccaf47d4a595d005fb72140f4",
+  "ui_screenshot_sha256": "3bcdacf93f136040df99aeb592042fde467cf41fe034c5cf9e369234e4872f7a"
+}
