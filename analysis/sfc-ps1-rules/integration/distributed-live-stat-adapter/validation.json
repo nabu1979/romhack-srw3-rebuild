@@ -1,0 +1,321 @@
+{
+  "layout": {
+    "schema_version": 1,
+    "status": "FAIL_CAPACITY",
+    "code_bytes": 2296,
+    "data_bytes": 32,
+    "complete_candidate_bytes": 2328,
+    "capacity_bytes": 1652,
+    "excess_bytes": 676,
+    "initial_guard_bytes": 276,
+    "distributed_robot_pilot_guard_bytes": 308,
+    "mode_guard_added_bytes": 16,
+    "movement_accumulator_added_bytes": 4,
+    "final_guard_lookup_bytes": 216,
+    "sfc_core_bytes": 68,
+    "unchanged_base_compacted_bytes": 1408,
+    "candidate_sha256": "9b825ad8077a054435f4ba64aa03986c0c14eca9e0e8402c8e7cb4e9aaea5e78",
+    "new_stores": 0,
+    "new_frame_bytes": 0,
+    "new_persistent_state_bytes": 0,
+    "temporary_hold": "existing saved s6: native low2bits, failure mask4, GM level-index bits3..5, enemy level-index bits6..8",
+    "profile_sampling": "unit profile before robot helpers; robot/pilot identity and level before pilot helpers; mode at original read; morale after builders",
+    "temporal_assumption": "early-validated raw fields remain unchanged through builders; future native must observe and stop on mismatch",
+    "original_helper_order_and_stores_required": true,
+    "native_runs": 0,
+    "media_emitted": false,
+    "installable_candidate_emitted": false,
+    "original_fallback_bytes": 312,
+    "source_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "blocks": [
+      {
+        "name": "linked_selection",
+        "bytes": 36,
+        "start": "0x8007b5dc",
+        "original_start": "0x8007b5dc",
+        "original_end": "0x8007b608"
+      },
+      {
+        "name": "attacker_pilot_schedule_with_distributed_profile",
+        "bytes": 360,
+        "start": "0x8007b750",
+        "original_start": "0x8007b644",
+        "original_end": "0x8007b680"
+      },
+      {
+        "name": "defender_pilot_load_schedule",
+        "bytes": 52,
+        "start": "0x8007b8b8",
+        "original_start": "0x8007b680",
+        "original_end": "0x8007b6bc"
+      },
+      {
+        "name": "unit_selection_join",
+        "bytes": 36,
+        "start": "0x8007b904",
+        "original_start": "0x8007b6d4",
+        "original_end": "0x8007b708"
+      },
+      {
+        "name": "native_movement_into_accumulator",
+        "bytes": 8,
+        "start": "0x8007b934",
+        "original_start": "0x8007b714",
+        "original_end": "0x8007b718"
+      },
+      {
+        "name": "tile_default_first",
+        "bytes": 32,
+        "start": "0x8007b990",
+        "original_start": "0x8007b76c",
+        "original_end": "0x8007b794"
+      },
+      {
+        "name": "terrain_adaptation_shared_mode_guard",
+        "bytes": 228,
+        "start": "0x8007b9c8",
+        "original_start": "0x8007b7ac",
+        "original_end": "0x8007b938"
+      },
+      {
+        "name": "native_movement_helper_argument",
+        "bytes": 4,
+        "start": "0x8007bab0",
+        "original_start": "0x8007b93c",
+        "original_end": "0x8007b940"
+      },
+      {
+        "name": "tail_flag_bit_test",
+        "bytes": 20,
+        "start": "0x8007bdbc",
+        "original_start": "0x8007bb2c",
+        "original_end": "0x8007bb44"
+      },
+      {
+        "name": "tail_clamp_copy",
+        "bytes": 8,
+        "start": "0x8007be4c",
+        "original_start": "0x8007bbc0",
+        "original_end": "0x8007bbcc"
+      },
+      {
+        "name": "epilogue_return_delay",
+        "bytes": 8,
+        "start": "0x8007be88",
+        "original_start": "0x8007bc00",
+        "original_end": "0x8007bc0c"
+      }
+    ]
+  },
+  "static": {
+    "code_instructions": 574,
+    "data_not_decoded_as_code": true,
+    "load_branch_hilo_delays": "pass",
+    "helper_target_order_unchanged": true,
+    "original_store_abi_sequence_unchanged": true,
+    "fallback_bytes_identical": true,
+    "temporary_liveness": "pass",
+    "new_stores": 0
+  },
+  "tests": {
+    "total_cases": 797,
+    "ordinary_cases": 796,
+    "sfc_cases": 229,
+    "fallback_cases": 567,
+    "five_caller_scalar_cases": 500
+  },
+  "helper_order_arguments_equal": true,
+  "all_original_stores_equal": true,
+  "callee_saved_stack_return_restored": true,
+  "internal_s6_difference_intentional": true,
+  "source_bundle": {
+    "schema_version": 1,
+    "source_sha256": {
+      "sfc_rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "ps1_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "terrain": {
+      "semantic": "space",
+      "ps1_slot": 3,
+      "sfc_slot": 1
+    },
+    "growth_terms_policy": "L",
+    "weapon_upgrade_policy": "excluded",
+    "actors": [
+      {
+        "ps1_robot_id": 211,
+        "ps1_pilot_id": 170,
+        "ps1_weapon_id": 784,
+        "sfc_robot_id": 115,
+        "sfc_pilot_alias_ids": [
+          20
+        ],
+        "sfc_weapon_id": 178,
+        "pilot_identity_policy": "shared_record_alias_set",
+        "pilot_unique_record_count": 1,
+        "source_record_offsets": {
+          "robot": 139025,
+          "pilot": 131866,
+          "weapon": 146029
+        },
+        "space_ranks": {
+          "pilot": 6,
+          "robot": 6,
+          "weapon": 7
+        },
+        "rows": [
+          {
+            "level": 1,
+            "attack_byte": 14,
+            "defense_value": 185,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 2,
+            "attack_byte": 16,
+            "defense_value": 187,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 3,
+            "attack_byte": 18,
+            "defense_value": 189,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          },
+          {
+            "level": 4,
+            "attack_byte": 20,
+            "defense_value": 191,
+            "joint_percent": 90,
+            "weapon_base_power": 420,
+            "weapon_percent": 100
+          }
+        ]
+      },
+      {
+        "ps1_robot_id": 224,
+        "ps1_pilot_id": 322,
+        "ps1_weapon_id": 825,
+        "sfc_robot_id": 135,
+        "sfc_pilot_alias_ids": [
+          161,
+          169
+        ],
+        "sfc_weapon_id": 51,
+        "pilot_identity_policy": "shared_record_alias_set",
+        "pilot_unique_record_count": 1,
+        "source_record_offsets": {
+          "robot": 139671,
+          "pilot": 134744,
+          "weapon": 144505
+        },
+        "space_ranks": {
+          "pilot": 6,
+          "robot": 7,
+          "weapon": 7
+        },
+        "rows": [
+          {
+            "level": 1,
+            "attack_byte": 12,
+            "defense_value": 167,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 2,
+            "attack_byte": 14,
+            "defense_value": 169,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 3,
+            "attack_byte": 16,
+            "defense_value": 171,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          },
+          {
+            "level": 4,
+            "attack_byte": 17,
+            "defense_value": 173,
+            "joint_percent": 95,
+            "weapon_base_power": 350,
+            "weapon_percent": 100
+          }
+        ]
+      }
+    ],
+    "table_layout": {
+      "row_format": "<BBH",
+      "row_fields": [
+        "attack_byte",
+        "joint_percent",
+        "defense_value"
+      ],
+      "row_size": 4,
+      "actor_order_ps1_robot_ids": [
+        211,
+        224
+      ],
+      "actor_row_offsets": [
+        0,
+        16
+      ],
+      "level_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weapon_base_power_format": "<HH",
+      "weapon_base_power_offset": 32,
+      "weapon_percent_format": "<BB",
+      "weapon_percent_offset": 36,
+      "total_bytes": 38
+    }
+  },
+  "temporal_negative_control": {
+    "case": {
+      "name": "temporal_raw_level_negative",
+      "caller": "0x80095284",
+      "side": 0,
+      "path": "sfc",
+      "original_return": 336,
+      "candidate_core": 325,
+      "candidate_return": 325,
+      "helper_calls": 8,
+      "original_stores": 346,
+      "post_builder_gm_level": 5
+    },
+    "raw_stability_assumption_valid": false,
+    "native_fallback_claim": false,
+    "hypothetical_post_builder_observer_accepts": false,
+    "meaning": "Callee-save preservation alone does not prove raw-field stability; stop/discard required before SFC acceptance."
+  },
+  "native_execution": false,
+  "media_created": false,
+  "original_helper_bodies_executed": false,
+  "unit_tests": {
+    "normal": 19,
+    "optimized": 19,
+    "normal_optimized_validation_byte_identical": true
+  },
+  "same_compression_work_stopped": true
+}

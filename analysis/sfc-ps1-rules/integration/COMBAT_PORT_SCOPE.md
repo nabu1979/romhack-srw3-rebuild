@@ -7,7 +7,9 @@
 原本入力・本人saveは保全する。2026-10-13、[固定GM一往復のnative診断](gm-native-diagnostic/README.md)で、SFC由来の固定能力係数と実気力から325/357を本体で計算し、既存表示HP・単一commit・資源writer・map復帰へ接続できた。追加RAMなし、元通常damage関数内1652Bの別名媒体による配布不可の診断版である。命中/critical抽選・予測/AI・未対応補正は元PS1のまま。[通常保存の続編](gm-one-exchange-save-load/README.md)では、追加1交戦を元fallbackで通した後に通常save・cold起動由来のcard load・map操作を確認した。保存前後のGM HP240/EN80/弾数6、元敵443/96、追加敵470/94が一致。これは追加交戦後の実値で、診断直後の575/443をそのまま保存した試験ではない。汎用能力adapterと通常配布用patch、一般的なsave互換性は未完了。限定結果を全体互換性と扱わない。
 
 
-2026-10-13追加: live ID/levelからSFC準備値を生成する[限定adapter](live-stat-adapter/README.md)は、2機体・2pilot・2武器の宇宙/L1〜4でhost比較が成立し、旧325/357を再現した。19 tests（通常/-O）、224算術条件・61拒否条件・5caller対象外500条件・全関数81条件を確認。ただしcode/data2336Bは元1652Bを684B超え、native起動・媒体生成は0。容量不成立はこの案の結果であり、移植一般の不可能性とは扱わない。 既存builder後の再読をbuilder内の読取り点で減らす分散案は未実装。元helper順・store・fallbackとcallee/stack契約を保ち、容量とhost比較が成立した候補だけを次のnative診断へ渡す。
+2026-10-13追加: live ID/levelからSFC準備値を生成する[限定adapter](live-stat-adapter/README.md)は、2機体・2pilot・2武器の宇宙/L1〜4でhost比較が成立し、旧325/357を再現した。19 tests（通常/-O）、224算術条件・61拒否条件・5caller対象外500条件・全関数81条件を確認。ただしcode/data2336Bは元1652Bを684B超え、native起動・媒体生成は0。容量不成立はこの案の結果であり、移植一般の不可能性とは扱わない。
+
+2026-10-13追記: 続く[分散guard＋係数LUT案](distributed-live-stat-adapter/README.md)は2328Bで、1652B枠を676B超えた。通常/-O各19 tests、whole-host797件（通常796＋raw変更の負対照1）、既知5caller fallback500件を確認。早期判定後にhelperがraw levelを変える負対照では古い判定が残り、callee-saveだけではメモリ不変を保証しない。将来のnative診断にはbuilder後再照合・不一致停止が必要。この案もnative/媒体生成0で、同じ圧縮はここで打ち切る。通常damage用code/dataの明示所有拡張は次の紙上検討事項で、容量・配置の成立は未証明。
 
 ## 1. 維持するものと、今回の移植対象
 

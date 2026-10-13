@@ -10,6 +10,8 @@
 
 - live ID/levelからSFC準備値を生成する[限定adapter](integration/live-stat-adapter/README.md)は、2機体・2pilot・2武器の宇宙/L1〜4でhost比較が成立し、旧325/357を再現した。19 tests（通常/-O）、224算術条件・61拒否条件・5caller対象外500条件・全関数81条件を確認。ただしcode/data2336Bは元1652Bを684B超え、native起動・媒体生成は0。容量不成立はこの案の結果であり、移植一般の不可能性とは扱わない。
 
+- 続く[分散guard＋係数LUT案](integration/distributed-live-stat-adapter/README.md)は2328Bで、1652B枠を676B超えた。通常/-O各19 tests、whole-host797件（通常796＋raw変更の負対照1）、既知5caller fallback500件を確認。早期判定後にhelperがraw levelを変える負対照では古い判定が残り、callee-saveだけではメモリ不変を保証しない。将来のnative診断にはbuilder後再照合・不一致停止が必要。この案もnative/媒体生成0で、同じ圧縮はここで打ち切る。通常damage用code/dataの明示所有拡張は次の紙上検討事項で、容量・配置の成立は未証明。
+
 - [正EN武器の自然1往復](ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
 
 - [固定actorと資源writerのhost shadow契約](integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
