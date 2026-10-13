@@ -15,6 +15,8 @@
 
 [配置分割の再assembly・host gate](split-live-stat-adapter/README.md)は、元関数1540/1652 B、外部guard/table820/832 Bで成立した。通常/-O各20 tests、全関数797件（SFC229/fallback568）、既知5caller対象外500件を確認。builder中のlevel2→5変更は今回はpost-builder guardで拒否し、元336へ戻る。RA/SP・helper順・全storeを保つ有限host結果で、owner寿命・搬入・媒体LBAは未成立。native/媒体生成0のまま保持する。
 
+[通常startup所有・disc搬入の有限確認](standalone-owner-plan/README.md)から、次は戦闘adapterだけの別診断媒体を優先する。元heap先頭832 Bの明示予約と既存BOOT+1sector／SYSTEM.CNFだけの移設契約を使い、Z_SMAPを動かさない。UI/cache統合版への追加は広い再配置が必要なため後続。新住所の再assembly・搬入・owner寿命は次gateで、今回新媒体/nativeは0。
+
 ## 1. 維持するものと、今回の移植対象
 
 - 維持: PS1単品版のマップ・配置。地図の作り直し、SFC座標の移植、配置event変換は対象外。

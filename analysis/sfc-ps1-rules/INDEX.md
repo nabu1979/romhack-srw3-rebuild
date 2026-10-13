@@ -16,6 +16,8 @@
 
 - [配置分割の再assembly・host gate](integration/split-live-stat-adapter/README.md)は、元関数1540/1652 B、外部guard/table820/832 Bで成立した。通常/-O各20 tests、全関数797件（SFC229/fallback568）、既知5caller対象外500件を確認。builder中のlevel2→5変更は今回はpost-builder guardで拒否し、元336へ戻る。RA/SP・helper順・全storeを保つ有限host結果で、owner寿命・搬入・媒体LBAは未成立。native/媒体生成0のまま保持する。
 
+- [通常startup所有・disc搬入の有限確認](integration/standalone-owner-plan/README.md)から、次は戦闘adapterだけの別診断媒体を優先する。元heap先頭832 Bの明示予約と既存BOOT+1sector／SYSTEM.CNFだけの移設契約を使い、Z_SMAPを動かさない。UI/cache統合版への追加は広い再配置が必要なため後続。新住所の再assembly・搬入・owner寿命は次gateで、今回新媒体/nativeは0。
+
 - [正EN武器の自然1往復](ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
 
 - [固定actorと資源writerのhost shadow契約](integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。

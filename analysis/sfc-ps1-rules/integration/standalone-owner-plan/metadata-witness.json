@@ -1,0 +1,101 @@
+{
+  "inspected_spans": [
+    {
+      "begin": "8011D178",
+      "bytes": 4,
+      "end_exclusive": "8011D17C",
+      "name": "file16_name_slot",
+      "sha256": "03e5683b4c0c8d30dc2354cec410700efc9258bb42f61af293283345dcbf969e"
+    },
+    {
+      "begin": "800101E4",
+      "bytes": 12,
+      "end_exclusive": "800101F0",
+      "name": "file16_name",
+      "sha256": "f2dcfc1562f68dc76061abbdb94e0609d4eb2e038173de0b7929a9bc99b68856"
+    },
+    {
+      "begin": "800FFBDC",
+      "bytes": 668,
+      "end_exclusive": "800FFE78",
+      "name": "sdk_name_lookup",
+      "sha256": "58ddf5a21231e1a90f693ffe000a504fb9fcaa723c7938d35bf67f7b6d61c798"
+    },
+    {
+      "begin": "80100200",
+      "bytes": 668,
+      "end_exclusive": "8010049C",
+      "name": "sdk_directory_metadata",
+      "sha256": "59f9a9fe874a85b87107dcfb38299d5b14dc5caa64931775763ec4f3386346f0"
+    }
+  ],
+  "metadata_generation": {
+    "directory_buffer": [
+      "8013ED48",
+      "8013F548"
+    ],
+    "directory_cache_id_slot": "80125960",
+    "directory_read_requested_sectors": 1,
+    "directory_record_extent_and_size_big_endian_halves_checked_here": false,
+    "extent_argument_load_site": "80100308",
+    "extent_load_sites": [
+      "801002F4",
+      "801002F8"
+    ],
+    "iso_extent_le32_offset": 2,
+    "iso_name_length_offset": 32,
+    "iso_name_offset": 33,
+    "iso_size_le32_offset": 10,
+    "name_destination": "record+8",
+    "position_conversion_call_site": "8010030C",
+    "position_conversion_callee_uninspected": "800FE2BC",
+    "position_conversion_destination": "record+0",
+    "position_conversion_representation_proved_in_this_scope": false,
+    "record_advance_bytes": 24,
+    "record_limit": 64,
+    "same_directory_id_reuses_cached_records": true,
+    "size_destination": "record+4",
+    "size_load_sites": [
+      "8010031C",
+      "80100320"
+    ],
+    "size_store_sites": [
+      "80100328",
+      "8010032C"
+    ],
+    "successful_rebuild_publishes_directory_id_site": "80100424"
+  },
+  "observed_contract": {
+    "callee_inspected": true,
+    "copied_bytes": 24,
+    "existing_metadata_callee": "80100200",
+    "failure_return": 0,
+    "file_id_from_existing_inspection": 16,
+    "filename": "Z_SMAP.BIN",
+    "game_file_id_to_lba_initialization_proved": false,
+    "iso_extent_to_position_field_input_proved": true,
+    "matched_record_copy_begin": "800FFDD8",
+    "matched_record_copy_end_exclusive": "800FFE08",
+    "position_conversion_helper_inspected": false,
+    "sdk_cached_record_base": "8013D148",
+    "sdk_maximum_record_iterations": 64,
+    "sdk_record_name_offset": 8,
+    "sdk_record_stride": 24,
+    "size_field_copy_proved": true,
+    "success_return": "matched internal record pointer"
+  },
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "schema": "srw3-finite-disc-metadata-witness-v1",
+  "semantic_read_bytes": 1352,
+  "source_commit": "0eb35719a7315829c69d9b4dd1e3cb546eeb10e1",
+  "validation": {
+    "disc_content_reads": 0,
+    "game_runs": 0,
+    "media_outputs": 0,
+    "protected_input_metadata_unchanged": true,
+    "raw_dump_outputs": 0,
+    "stopped_tim_analysis_resumed": false,
+    "unknown_caller_traversals": 0
+  },
+  "whole_file_hash_read_is_identity_only": true
+}

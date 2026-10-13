@@ -1,0 +1,178 @@
+{
+  "current": {
+    "cache_init_target": 2148915636,
+    "clear": [
+      2148777584,
+      2148915568
+    ],
+    "entry": 2148777984,
+    "file_bytes": 1232896,
+    "heap_base": 2148918020,
+    "heap_end": 2149548036,
+    "heap_size": 630016,
+    "payload_end": 2148780032
+  },
+  "existing_startup_witnesses": [
+    {
+      "changed_word_sites": [],
+      "end_exclusive": 2147828376,
+      "integrated_sha256": "4a643ffca17367c30424b3ef2ae711b9588f43dc8b494ab4aeba9fbf6cd1e954",
+      "name": "clear",
+      "original_sha256": "4a643ffca17367c30424b3ef2ae711b9588f43dc8b494ab4aeba9fbf6cd1e954",
+      "start": 2147828340
+    },
+    {
+      "changed_word_sites": [
+        2147828424,
+        2147828488,
+        2147828492
+      ],
+      "end_exclusive": 2147828508,
+      "integrated_sha256": "04b9d65cf102340b40f921de9d79b5e5b93511d42ee472a397c747f9f27f300c",
+      "name": "stack_heap",
+      "original_sha256": "ef8b51f512d5e19eb54e0acac095afea38716651783ece12ae4dbe09286bc592",
+      "start": 2147828376
+    }
+  ],
+  "game_runs": 0,
+  "input_sha256": {
+    "integrated_title_cache_exe": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "original_exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+  },
+  "inputs_unchanged": true,
+  "integrated_plan_deferred": {
+    "additional_stack_or_mutable_state_bytes": 0,
+    "bootstrap_reserved_bytes": 176,
+    "bootstrap_source_budget_not_assembly": 164,
+    "bytes": 832,
+    "copies_before_original_clear": [
+      {
+        "bytes": 1920,
+        "destination": [
+          2148915636,
+          2148917556
+        ],
+        "name": "cache",
+        "source": [
+          2148778112,
+          2148780032
+        ]
+      },
+      {
+        "bytes": 400,
+        "destination": [
+          2148917620,
+          2148918020
+        ],
+        "name": "title",
+        "source": [
+          2148777584,
+          2148777984
+        ]
+      },
+      {
+        "bytes": 832,
+        "destination": [
+          2148918020,
+          2148918852
+        ],
+        "name": "combat_guard",
+        "source": [
+          2148780208,
+          2148781040
+        ]
+      }
+    ],
+    "disc_transport_proved": false,
+    "heap_argument_end": 2149548036,
+    "heap_base": 2148918852,
+    "heap_base_instruction_site": 2147828424,
+    "heap_base_operand_before_preserved_delay_plus4": 2148918848,
+    "heap_size": 629184,
+    "known_fixed_copy_distance": 104,
+    "native_allowed": false,
+    "new_bootstrap_assembled": false,
+    "new_sector_free_bytes": 1040,
+    "order": [
+      "BIOS declared flat payload load",
+      "save loader SP/RA",
+      "copy cache, title, combat guard",
+      "one FlushCache",
+      "restore SP/RA; enter original startup",
+      "original BSS clear",
+      "original stack setup; InitHeap with shortened argument window",
+      "existing cache metadata/tail init; original startup return"
+    ],
+    "owner_lifetime_proved": false,
+    "proposed_entry": 2148780032,
+    "proposed_file_bytes": 1234944,
+    "proposed_owner": [
+      2148918020,
+      2148918852
+    ],
+    "proposed_payload_end": 2148782080
+  },
+  "media_outputs": 0,
+  "new_instruction_assembly": false,
+  "not_proved": [
+    "Other CPU/DMA/IRQ/stack accesses across boot, battle and save/load",
+    "Re-entry/reload contracts beyond fresh boot",
+    "Disc extent movement and its LBA dependences",
+    "New bootstrap ABI/copy implementation and native result"
+  ],
+  "preferred_standalone_plan": {
+    "additional_exe_payload_bytes": 2048,
+    "base": "original game; no title or index-cache patches",
+    "bootstrap_budget": 76,
+    "bootstrap_entry": 2148777984,
+    "bootstrap_slot": 128,
+    "bootstrap_stack_bytes": 24,
+    "cache_metadata_initialization_installed": false,
+    "copy_words": 208,
+    "guard_code_bytes": 780,
+    "guard_extra_stack_or_mutable_state_bytes": 0,
+    "heap_base": 2148916404,
+    "heap_base_before_preserved_addi_plus4": 2148916400,
+    "heap_base_instruction_site": 2147828424,
+    "heap_end": 2149548036,
+    "heap_size": 631632,
+    "iso": {
+      "boot_end": 230644,
+      "boot_sectors": 602,
+      "boot_start": 230042,
+      "root_directory_lba": 22,
+      "system_bytes": 61,
+      "system_new_lba": 232455,
+      "system_original_lba": 230643,
+      "z_smap_lba_unchanged": 230644
+    },
+    "known_fixed_copy_distance": 2552,
+    "native_or_media_created": false,
+    "new_assembly_host_at_this_address_done": false,
+    "new_file_bytes": 1232896,
+    "next_gates": [
+      "Regenerate the already-tested split at the explicit heap head and rerun five callers/ABI",
+      "Verify the 76-byte bootstrap copy, delay, SP/RA and FlushCache locally",
+      "Check fresh-boot owner access and CD transfer contracts before one diagnostic battle",
+      "Stop on any unknown owner access or unsupported combat condition; no forced results"
+    ],
+    "original_post_heap_instructions_retained": true,
+    "other_owners_excluded": false,
+    "proposed_table_address": 2148916352,
+    "resident_bytes": 832,
+    "resident_owner": [
+      2148915572,
+      2148916404
+    ],
+    "sector_payload_unused_bytes": 1088,
+    "source_copy": [
+      2148778112,
+      2148778944
+    ],
+    "status": "preferred paper plan, not assembled or executed",
+    "table_bytes_with_alignment": 40,
+    "tail_padding_bytes": 12
+  },
+  "schema": "srw3-normal-startup-ownership-read-only-v1",
+  "source_commit": "0eb35719a7315829c69d9b4dd1e3cb546eeb10e1"
+}
