@@ -1,0 +1,71 @@
+{
+  "schema": "srw3-normal-damage-ownership-plan-v1",
+  "status": "PAPER_SPLIT_CANDIDATE_NATIVE_BLOCKED",
+  "source_commit": "fefd975cc484cd62b82d20aa6f8d7db771ae582a",
+  "original_exe_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "original_bin_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+  "read_only_original_hashes_unchanged": true,
+  "fixed_copy_witness": {
+    "begin": "800D4D9C",
+    "end_exclusive": "800D4E48",
+    "bytes": 172,
+    "sha256": "16058ae2afa48446e1bfec8554ffe51868956e6c889becc3725c48c7bc24e38c",
+    "source_expression": "0x801C0000 + word[0x801C0038] + 0x38",
+    "destination": "8015E6AC",
+    "destination_end_exclusive": "801606AC",
+    "copy_bytes": 8192,
+    "iteration_bytes": 16,
+    "role_consumer_lifetime": "not established in this bounded witness",
+    "new_caller_traversal": false,
+    "instruction_execution": false,
+    "partial_display_decode_attempts_before_unaligned_opcode_support": 2
+  },
+  "existing_integrated_owners": {
+    "cache": ["8015D974", "8015E174"],
+    "title": ["8015E174", "8015E304"],
+    "combined_bytes": 2448,
+    "heap_base": "8015E304",
+    "heap_size": "00099D00",
+    "heap_argument_end": "801F8004",
+    "bss": ["8013BE70", "8015D970"]
+  },
+  "rejected_full_function_extension": {
+    "bytes": 2336,
+    "owner": ["8015E304", "8015EC24"],
+    "known_fixed_copy_overlap_bytes": 1400
+  },
+  "paper_split": {
+    "inside_existing_function_bytes": 1540,
+    "existing_function_capacity_bytes": 1652,
+    "outside_guard_bytes": 764,
+    "outside_two_exit_transfer_bytes": 16,
+    "outside_table_bytes": 40,
+    "outside_total_bytes": 820,
+    "reservation_bytes": 832,
+    "relative_alignment_bytes": 16,
+    "owner": ["8015E304", "8015E644"],
+    "heap_size": "000999C0",
+    "gap_to_known_copy_bytes": 104,
+    "assembled": false,
+    "all_owner_safety_proved": false,
+    "new_compression": false
+  },
+  "disc_readback": {
+    "reader_sha256": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b",
+    "iso_record_count": 25,
+    "checked_descriptor_directory_lbas": [16, 17, 22, 232089],
+    "boot_lbas": [230042, 230643],
+    "boot_bytes": 1230848,
+    "system_lbas": [230643, 230644],
+    "system_bytes": 61,
+    "next_file": "Z_SMAP.BIN",
+    "next_file_lbas": [230644, 232089],
+    "next_file_bytes": 2958992,
+    "next_file_direct_lba_dependencies_proved": false,
+    "relocation_performed": false
+  },
+  "native_runs": 0,
+  "media_generated": false,
+  "stopped_tim_analysis_resumed": false,
+  "next_gate": "actual split assembly size and five-caller host ABI comparison only"
+}
