@@ -1,0 +1,580 @@
+{
+  "scope": "One fixed GM diagnostic, original PS1 selection/RNG/writers; no broad gameplay acceptance",
+  "phase65_readback_commit": "ebcdc97f811ef838fafb62a40d167eef45091c20",
+  "candidate_function_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "route_slices_completed": 49,
+  "route_frames_planned": 36900,
+  "failure": null,
+  "checks": {
+    "controller_replay_exact": true,
+    "process_route_complete": true,
+    "inputs_unchanged": true,
+    "no_rejections": true,
+    "native_cores": true,
+    "native_results": true,
+    "neutral_special_returns": true,
+    "single_commit": true,
+    "original_writer_values_counts": true,
+    "display_hp_transitions": true,
+    "fixed_final_resources": true,
+    "visual_review": true
+  },
+  "automated_checks_passed": true,
+  "map_visual_verification": "verified_from_final_pixels",
+  "native_cores": [
+    {
+      "side": 0,
+      "value": 325,
+      "frame": 32,
+      "slice": "battle24-start-one-battle"
+    },
+    {
+      "side": 1,
+      "value": 357,
+      "frame": 32,
+      "slice": "battle24-start-one-battle"
+    }
+  ],
+  "native_results": [
+    {
+      "side": 0,
+      "amount": 325,
+      "flags": 3,
+      "frame": 32,
+      "slice": "battle24-start-one-battle"
+    },
+    {
+      "side": 1,
+      "amount": 357,
+      "flags": 2,
+      "frame": 32,
+      "slice": "battle24-start-one-battle"
+    }
+  ],
+  "neutral_special_returns": [
+    {
+      "side": 0,
+      "helper": "barrier",
+      "value": 0
+    },
+    {
+      "side": 0,
+      "helper": "shield",
+      "value": 0
+    },
+    {
+      "side": 0,
+      "helper": "evasion",
+      "value": 0
+    },
+    {
+      "side": 1,
+      "helper": "barrier",
+      "value": 0
+    },
+    {
+      "side": 1,
+      "helper": "shield",
+      "value": 0
+    },
+    {
+      "side": 1,
+      "helper": "evasion",
+      "value": 0
+    }
+  ],
+  "original_writer_observations": [
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 1,
+      "label": "commit_hp",
+      "address": 2149166412,
+      "before": 900,
+      "after": 575,
+      "expected_matches": true,
+      "changed": true
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 1,
+      "label": "primary_en",
+      "address": 2149166414,
+      "before": 80,
+      "after": 80,
+      "expected_matches": true,
+      "changed": false
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 1,
+      "label": "secondary_en",
+      "address": 2149166414,
+      "before": 80,
+      "after": 80,
+      "expected_matches": true,
+      "changed": false
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 2,
+      "label": "commit_hp",
+      "address": 2149166802,
+      "before": 800,
+      "after": 443,
+      "expected_matches": true,
+      "changed": true
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 2,
+      "label": "ammo",
+      "address": 2149169993,
+      "before": 8,
+      "after": 7,
+      "expected_matches": true,
+      "changed": true
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 2,
+      "label": "primary_en",
+      "address": 2149166804,
+      "before": 91,
+      "after": 91,
+      "expected_matches": true,
+      "changed": false
+    },
+    {
+      "slice": "battle31-map-return",
+      "frame": 185,
+      "iteration": 2,
+      "label": "secondary_en",
+      "address": 2149166804,
+      "before": 91,
+      "after": 91,
+      "expected_matches": true,
+      "changed": false
+    }
+  ],
+  "display_hp_trajectories": {
+    "enemy": {
+      "address": "8015A428",
+      "initial": 800,
+      "expected_final": 443,
+      "steps": [
+        {
+          "before": 800,
+          "after": 711,
+          "frame": 116,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 711,
+          "after": 644,
+          "frame": 118,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 644,
+          "after": 594,
+          "frame": 120,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 594,
+          "after": 557,
+          "frame": 122,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 557,
+          "after": 529,
+          "frame": 124,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 529,
+          "after": 508,
+          "frame": 126,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 508,
+          "after": 492,
+          "frame": 128,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 492,
+          "after": 480,
+          "frame": 130,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 480,
+          "after": 471,
+          "frame": 132,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 471,
+          "after": 464,
+          "frame": 134,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 464,
+          "after": 459,
+          "frame": 136,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 459,
+          "after": 455,
+          "frame": 138,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 455,
+          "after": 452,
+          "frame": 140,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 452,
+          "after": 450,
+          "frame": 142,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 450,
+          "after": 449,
+          "frame": 144,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 449,
+          "after": 448,
+          "frame": 146,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 448,
+          "after": 447,
+          "frame": 148,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 447,
+          "after": 446,
+          "frame": 150,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 446,
+          "after": 445,
+          "frame": 152,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 445,
+          "after": 444,
+          "frame": 154,
+          "slice": "battle29-counter-hit"
+        },
+        {
+          "before": 444,
+          "after": 443,
+          "frame": 156,
+          "slice": "battle29-counter-hit"
+        }
+      ],
+      "final_observed": 443,
+      "total_decrement": 357,
+      "continuous": true
+    },
+    "gm": {
+      "address": "8015D948",
+      "initial": 900,
+      "expected_final": 575,
+      "steps": [
+        {
+          "before": 900,
+          "after": 819,
+          "frame": 284,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 819,
+          "after": 758,
+          "frame": 286,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 758,
+          "after": 713,
+          "frame": 288,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 713,
+          "after": 679,
+          "frame": 290,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 679,
+          "after": 653,
+          "frame": 292,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 653,
+          "after": 634,
+          "frame": 294,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 634,
+          "after": 620,
+          "frame": 296,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 620,
+          "after": 609,
+          "frame": 298,
+          "slice": "battle26-animation"
+        },
+        {
+          "before": 609,
+          "after": 601,
+          "frame": 0,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 601,
+          "after": 595,
+          "frame": 2,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 595,
+          "after": 590,
+          "frame": 4,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 590,
+          "after": 587,
+          "frame": 6,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 587,
+          "after": 584,
+          "frame": 8,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 584,
+          "after": 582,
+          "frame": 10,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 582,
+          "after": 581,
+          "frame": 12,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 581,
+          "after": 580,
+          "frame": 14,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 580,
+          "after": 579,
+          "frame": 16,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 579,
+          "after": 578,
+          "frame": 18,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 578,
+          "after": 577,
+          "frame": 20,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 577,
+          "after": 576,
+          "frame": 22,
+          "slice": "battle27-counter-animation"
+        },
+        {
+          "before": 576,
+          "after": 575,
+          "frame": 24,
+          "slice": "battle27-counter-animation"
+        }
+      ],
+      "final_observed": 575,
+      "total_decrement": 325,
+      "continuous": true
+    }
+  },
+  "display_pair_errors": [],
+  "display_nonstore_successor_visits": 643,
+  "display_post_classification": "A visit to the shared successor is an after-store proof only when paired to an immediately preceding observed store; unpaired visits retained and verified not to change either tracked descriptor HP",
+  "display_point_count": 731,
+  "display_last": {
+    "801557C0": {
+      "hp": 0,
+      "max_hp": 0
+    },
+    "80156278": {
+      "hp": 0,
+      "max_hp": 0
+    },
+    "8015A428": {
+      "hp": 443,
+      "max_hp": 800
+    },
+    "8015D948": {
+      "hp": 575,
+      "max_hp": 900
+    },
+    "queue": 0,
+    "result0_remaining": 0,
+    "result1_remaining": 0
+  },
+  "stops": [],
+  "native_event_counts": {
+    "native_entry": 49,
+    "native_guard": 49,
+    "native_tail": 49,
+    "native_return": 49,
+    "native_sfc": 2,
+    "native_outer_stage": 12,
+    "native_special_neutral": 6,
+    "native_result_accepted_before_store": 2,
+    "native_result_stored": 2,
+    "native_original_commit_accepted": 1
+  },
+  "native_caller_counts": {
+    "8007C69C": 0,
+    "8008D5A8": 47,
+    "80093F0C": 0,
+    "80094034": 0,
+    "80095284": 2
+  },
+  "native_caller_scope": "This run exercised one prediction caller47 times and the actual caller2 times. The other three callers were host-tested, not native-observed here.",
+  "source_log_count": 98,
+  "source_log_chain_sha256": "0fb715da584c83052e4c957b02e07c7a873c9af6b114b3cd14b7da6aa848eaa7",
+  "source_log_hashes": [
+    {
+      "slice": "battle24-start-one-battle",
+      "file": "native-events.jsonl",
+      "sha256": "ccf55078362315931e25d65bb7f6e12fc63a2d7466453118a447682ecd8fb790"
+    },
+    {
+      "slice": "battle26-animation",
+      "file": "native-events.jsonl",
+      "sha256": "a328225dc277fcf880ad17529795bfc014dbf2bc93509187760c8b7d136c3ab4"
+    },
+    {
+      "slice": "battle27-counter-animation",
+      "file": "native-events.jsonl",
+      "sha256": "d749b973ea961e2692efbb2921fb8f9a3a4d9b84366a443e8a07ec23672913a9"
+    },
+    {
+      "slice": "battle29-counter-hit",
+      "file": "native-events.jsonl",
+      "sha256": "8baf04775edd9c4bd4537f80a26d2cc2e6c18fc2b5b459480e9aed684e3c623b"
+    },
+    {
+      "slice": "battle31-map-return",
+      "file": "native-events.jsonl",
+      "sha256": "d835efadc2cf7efa49e0b00a30f1e3b4b93cd456399fce2cb4665e18b20d7886"
+    },
+    {
+      "slice": "battle31-map-return",
+      "file": "events.jsonl",
+      "sha256": "c945b03f508175edd5e680a5ad908ff282f4de3971dddcce3951bbfba8f15cb2"
+    }
+  ],
+  "private_result_sha256": "7aed86349c33c8c658a216e98ecacabe1d1a424b74a75b7e19e2c949bfd329f9",
+  "controller_plan_sha256": "a1b50661621098b8c280d76b2861832aabfac813381bd9bef1cffba7c5f5a851",
+  "controller_actions_observed": 224,
+  "controller_actions_expected": 224,
+  "generated_media_distributable": false,
+  "native_run_count": 1,
+  "emulator_processes": 49,
+  "native_fallback_count": 47,
+  "native_sfc_count": 2,
+  "observer_rejection_count": 0,
+  "final_fixed_resources": {
+    "enemy_hp": 443,
+    "gm_hp": 575,
+    "enemy_en": 91,
+    "gm_en": 80,
+    "gm_ammo": 7
+  },
+  "visual_confirmation": {
+    "method": "Manual visual inspection of existing emulator pixel captures after lossless RGB555-to-PNG rendering; no new game execution",
+    "map_return_verified": true,
+    "screens": [
+      {
+        "slice": "battle27-counter-animation",
+        "pixel_sha256": "df46e22bef7b7763900a1eae4bf4ca0ae335d049a150adf20492fa0677128971",
+        "png_sha256": "c7f3b3af798f3d3d2ba3105bb676d708c06b58dafea9a657acfcb30acf882b5f",
+        "hp": {
+          "enemy": 800,
+          "gm": 575
+        },
+        "en": {
+          "enemy": 91,
+          "gm": 80
+        },
+        "description": "Battle HP/EN shown"
+      },
+      {
+        "slice": "battle29-counter-hit",
+        "pixel_sha256": "e5369929929258c3c85a087b948eff7e7f40e3c59c28f1362f86c3294bacb236",
+        "png_sha256": "c35a5a8586ee507bdadd5d32b717c9a10094014537147635bcaa9dfd1d91a470",
+        "hp": {
+          "enemy": 443,
+          "gm": 575
+        },
+        "en": {
+          "enemy": 91,
+          "gm": 80
+        },
+        "description": "Battle HP/EN shown"
+      },
+      {
+        "slice": "battle31-map-return",
+        "pixel_sha256": "5a68f3ed0c9550e806f75fe068c1bcaa81f3e763ef4f3bac8b2c273058bec4d2",
+        "png_sha256": "2c0581e10bc9250f16032e88116c0018917c29324259a040a09e94c35e8d4e9b",
+        "hp": null,
+        "en": null,
+        "description": "Map visible after one exchange"
+      }
+    ]
+  },
+  "diagnostic_accepted": true,
+  "postprocessing_correction": "Initial aggregate incorrectly treated every shared-successor visit as paired. Corrected analysis accepts only observed before/after pairs and separately checks unchanged descriptor HP on unmatched successor visits. No guest rerun or observer changes."
+}

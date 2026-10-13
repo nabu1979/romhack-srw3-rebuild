@@ -1,0 +1,157 @@
+{
+  "schema": "phase66-selfcode-aggregate-allowlist-v1",
+  "root": "phase66-gm-native-diagnostic",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9125,
+      "sha256": "1e124356207a0c6af4b24a92f08b4e1edba7254baae76ddfce3c3f347405ca57"
+    },
+    {
+      "path": "aggregate-final.json",
+      "bytes": 14652,
+      "sha256": "cd329bd02fdf4a193af218ce68a26da1069abcab19fb32148298a48cd591ffff"
+    },
+    {
+      "path": "visual-review.json",
+      "bytes": 1308,
+      "sha256": "b39a6ec04927ffdc6d3c06bd164e0399a4be172209c7bb6a1e8de8046b4a6a47"
+    },
+    {
+      "path": "media-validation.json",
+      "bytes": 3429,
+      "sha256": "d195aa2d8d37617b698e1558ca79f51a96a891ffc65de553c838334619f760a3"
+    },
+    {
+      "path": "reproduction-validation.json",
+      "bytes": 895,
+      "sha256": "e25a691ec8787b39625e1e4ecee54fc1afdbe3df13b8463821dd2b1387a90333"
+    },
+    {
+      "path": "preparation-checks.json",
+      "bytes": 430,
+      "sha256": "87bb53c939b546d8607d87a6155d4ae1577faf249119990a05d40ed9e701602a"
+    },
+    {
+      "path": "observer-source-freeze.json",
+      "bytes": 1098,
+      "sha256": "79ee714c085acea3d786ad6c7ccea7b05427cbb83fd03e4b046ab59b92fd7481"
+    },
+    {
+      "path": "native_observer.lua",
+      "bytes": 23030,
+      "sha256": "e2abc3bcd6796c9a68ca712234ad7b34c59688e823eadf699dfe41b9fac029ab"
+    },
+    {
+      "path": "native-contract.json",
+      "bytes": 5896,
+      "sha256": "e3d700c50a148ee41c85c2341e4bc333d4576b86131ed9b393b772b580c17c16"
+    },
+    {
+      "path": "test_native_observer.lua",
+      "bytes": 14570,
+      "sha256": "b94ac88650ac719201840a5d756215ce8a3c88c21168b859516cd1bb223293ba"
+    },
+    {
+      "path": "glue.lua",
+      "bytes": 3914,
+      "sha256": "998e855adfc7b70b18c799053c6b42e39029146a0740bd3def8448e14d70cbb5"
+    },
+    {
+      "path": "run_diagnostic.py",
+      "bytes": 12115,
+      "sha256": "3471c24e45a89fa261ed14ca6786a5c4bc40af3c7e4b525ac0554fc4e85d909c"
+    },
+    {
+      "path": "run_diagnostic_as_run.py",
+      "bytes": 11024,
+      "sha256": "fd75da7dfc592350924453da97b1d5966594a08c0ae8f6991e50edd4d5393449"
+    },
+    {
+      "path": "test_runner.py",
+      "bytes": 2404,
+      "sha256": "23c28406b166c4bfa9d1209fbabcf72b6f25aa074ed7b88b3c3a7d32e6e3e039"
+    },
+    {
+      "path": "base_phase.lua",
+      "bytes": 5250,
+      "sha256": "b138c50eb7f77c68e8350437b40b7afc4d5f44691934a6c4d1d022fa148a8eec"
+    },
+    {
+      "path": "base_battle.lua",
+      "bytes": 8137,
+      "sha256": "7d5ac918ed7796e32cd5d5accb13a930965f97ea864b0ff8d8ea6fafdf913d86"
+    },
+    {
+      "path": "base_resources.lua",
+      "bytes": 21255,
+      "sha256": "787441125df26b57defa3c98f31c3224b78c84d9555ffd58c5f04eada1583616"
+    },
+    {
+      "path": "resource_contract.lua",
+      "bytes": 6909,
+      "sha256": "ee155776531838f9c782ddc0cab0e725bbe959a8344ad240ad9b31e86d86c06b"
+    },
+    {
+      "path": "test_resource_gate.lua",
+      "bytes": 4770,
+      "sha256": "836ee16a852b93f9bfe20cb5cf3b36d51916d60b109edea9c6c5b9f7714b5308"
+    },
+    {
+      "path": "run_lua_test.py",
+      "bytes": 1359,
+      "sha256": "626401e7a2606fa308f49a735145a28da7aa51fc86d1137b87af71d858e412f3"
+    },
+    {
+      "path": "summarize_diagnostic.py",
+      "bytes": 9913,
+      "sha256": "405197066e09e5e023d42f0f56ac4994f840e3e769fc07b7fde3716613ca10cc"
+    },
+    {
+      "path": "test_summary.py",
+      "bytes": 1754,
+      "sha256": "a2a7cc2e34b7b86dee369360f7a227739410a44e93eb5a5027f652b5dcd18dcc"
+    },
+    {
+      "path": "media/README.md",
+      "bytes": 4329,
+      "sha256": "3967c403caea0b3ecab4c27b092b3bd852747ff75d255da9e5a7d4b35493a1c9"
+    },
+    {
+      "path": "media/prepare_media.py",
+      "bytes": 17765,
+      "sha256": "b1ae9110ff53de6483551873ddbcaeadce33fbf5f170bb261b9e75b32b08dd22"
+    },
+    {
+      "path": "media/test_prepare_media.py",
+      "bytes": 8752,
+      "sha256": "8686b806ff0be39983aab050da6a6cabc68cebc8bec0f24f0a97ac331ea5e86b"
+    },
+    {
+      "path": "media/pinned/patch_disc.py",
+      "bytes": 22404,
+      "sha256": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b"
+    },
+    {
+      "path": "media/pinned/test_patch_disc.py",
+      "bytes": 17808,
+      "sha256": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42"
+    },
+    {
+      "path": "media/selftest-summary.json",
+      "bytes": 1702,
+      "sha256": "c5d533e3371cd2ea03173b4d74afd515511e6f9bc9de405bc1c7bae22d18ca19"
+    }
+  ],
+  "excluded": [
+    "generated-media",
+    "run-01",
+    "private-view",
+    "raw logs/RAM/snapshots/code-word configs",
+    "failed/intermediate summaries",
+    "test output directories"
+  ],
+  "external_writes_performed_by_worker": false,
+  "accepted_aggregate": "aggregate-final.json",
+  "post_freeze_document_clarification": "README visual-inspection wording and required private reproduction layout; no code/result changes."
+}

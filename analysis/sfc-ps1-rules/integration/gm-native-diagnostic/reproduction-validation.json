@@ -1,0 +1,39 @@
+{
+  "stage": "final read-only regeneration; no additional game execution",
+  "python_runner_as_run": {
+    "normal": 7,
+    "optimized": 7
+  },
+  "python_runner_final": {
+    "normal": 9,
+    "optimized": 9
+  },
+  "summary_tests": {
+    "normal": 6,
+    "optimized": 6
+  },
+  "native_lua": {
+    "cases": 39,
+    "checks": 3470
+  },
+  "resource_lua": {
+    "cases": 5,
+    "checks": 213
+  },
+  "media_host_tests": {
+    "normal": 23,
+    "optimized": 23
+  },
+  "aggregate_normal_optimized_byte_identical": true,
+  "aggregate_sha256": "cd329bd02fdf4a193af218ce68a26da1069abcab19fb32148298a48cd591ffff",
+  "diagnostic_accepted": true,
+  "game_runs": 1,
+  "native_caller_counts": {
+    "8007C69C": 0,
+    "8008D5A8": 47,
+    "80093F0C": 0,
+    "80094034": 0,
+    "80095284": 2
+  },
+  "final_wrapper_change": "metadata-only media-manifest portability, no Lua/candidate changes and no guest rerun"
+}

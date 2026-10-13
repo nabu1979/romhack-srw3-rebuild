@@ -1,0 +1,48 @@
+{
+  "status": "READY_FOR_EXPLICIT_GENERATION_AFTER_OBSERVER_GATE",
+  "tests": {
+    "normal": {
+      "tests": 23,
+      "wall_seconds": 8.488,
+      "passed": true,
+      "log_sha256": "fc40c02e4633a25661a709aab839ae5172d135afe6d5497e8c3b14380c75149f"
+    },
+    "optimized": {
+      "tests": 23,
+      "wall_seconds": 8.939,
+      "passed": true,
+      "log_sha256": "ba5a4c689d17af955ec395d11fb0366e964fdec175323ab22fa1482ce5c5925d"
+    }
+  },
+  "read_only_original_plan_passed": true,
+  "normal_optimized_plan_identical": true,
+  "protected_sources_unchanged": true,
+  "media_files_written": 0,
+  "emulator_launches": 0,
+  "candidate_function_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "candidate_exe_sha256": "d898f9eb960dcba5192920f44ecec85c96966d0399a29d3f16cbbfd910738a34",
+  "phase65_save_readback_commit_reported_by_parent": "ebcdc97f811ef838fafb62a40d167eef45091c20",
+  "observer_positive_negative_gate": "PENDING_PARENT_RELEASE",
+  "source_files": {
+    "prepare_media.py": {
+      "bytes": 17765,
+      "sha256": "b1ae9110ff53de6483551873ddbcaeadce33fbf5f170bb261b9e75b32b08dd22"
+    },
+    "test_prepare_media.py": {
+      "bytes": 8752,
+      "sha256": "8686b806ff0be39983aab050da6a6cabc68cebc8bec0f24f0a97ac331ea5e86b"
+    },
+    "README.md": {
+      "bytes": 4329,
+      "sha256": "3967c403caea0b3ecab4c27b092b3bd852747ff75d255da9e5a7d4b35493a1c9"
+    },
+    "pinned/patch_disc.py": {
+      "bytes": 22404,
+      "sha256": "250ef161562072a86f32e2edb5947d98e03e988b08a913104964073934ce331b"
+    },
+    "pinned/test_patch_disc.py": {
+      "bytes": 17808,
+      "sha256": "fffe7b1e80a07e20e5193e04c1b822ffe9d36fa135c36d0aae220213c6f49f42"
+    }
+  }
+}

@@ -77,7 +77,7 @@ Complete Boxは必要に応じた追加比較対象とし、現時点のベー�
 
 **PS1単品版第3次を中心となるベース候補として調査を進める。**
 
-PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。独立fixtureでSFC damage coreと既存HP表示/確定の限定接続を確認した。さらにSFC最終補正の原命令照合と自作MIPS候補、保存済み自然戦闘の能力入力追跡を進めた。通常ゲームへの常設変更や自然戦闘の移植は未実行。過去の別engine案は比較履歴として残すが、並行開発は行わない。
+PS1単品版のマップ・配置を維持した戦闘移植へ対象を絞った。既存処理の個別変更とSFC互換ロジックの接続は、粒度を比較する候補であり、詳細方式は未決。独立fixtureでSFC damage coreと既存HP表示/確定の限定接続を確認した。さらにSFC最終補正の原命令照合と自作MIPS候補、保存済み自然戦闘の能力入力追跡を進めた。後続では、固定1往復だけの診断媒体で能力由来計算から表示/HP・資源確定までをnative実行した。汎用能力adapterや通常配布用の常設実装は未完成。過去の別engine案は比較履歴として残すが、並行開発は行わない。
 
 **完成物はPS1で動くことを必須とする（2026-10-11決定）。** PS1以外の実行環境を必須とする案は対象外。[最新の戦闘移植範囲](analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)を先に参照し、[方式比較の履歴](analysis/sfc-ps1-rules/integration/IMPLEMENTATION_COST_AND_GATES.md)とは区別する。
 
@@ -231,7 +231,8 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
-- [固定GM一往復の診断コード・静的/host gate](analysis/sfc-ps1-rules/integration/gm-diagnostic-gate/README.md): 元通常damage関数1652B内に1644B＋padding8Bで収まり、実差分1211B。39 testsと全関数host287件で、対象2方向は336→325／326→357、対象外285件は元値一致。元fallback・stack/helper契約を有限に照合。原版コピーの固定新規入力だけで試す配布不可の診断候補で、能力・地形等は観測側条件。ゲーム/native実行と実observer配線は次工程。
+- [固定GM一往復のnative接続](analysis/sfc-ps1-rules/integration/gm-native-diagnostic/README.md): 別名媒体の新規起動から固定1往復を実行し、SFC由来係数×実気力で325/357を本体計算。表示HP900→575／800→443、元HP writer各1回・commit1回、EN91/80維持、弾数8→7一回とmap帰還を確認。外部結果注入なし。命中/予測等はPS1に残る配布不可の診断版で、汎用移植・戦闘後save/loadは未確認。
+- [固定GM一往復の診断コード・静的/host gate](analysis/sfc-ps1-rules/integration/gm-diagnostic-gate/README.md): 元通常damage関数1652B内に1644B＋padding8Bで収まり、実差分1211B。39 testsと全関数host287件で、対象2方向は336→325／326→357、対象外285件は元値一致。元fallback・stack/helper契約を有限に照合。原版コピーの固定新規入力だけで試す配布不可の診断候補で、能力・地形等は観測側条件。当時未実施だったゲーム/native実行と実observer配線は上記の続編で確認。
 - [GM一往復の接続入力](analysis/sfc-ps1-rules/integration/gm-native-inputs/README.md)と[通常damage内の最小設計](analysis/sfc-ps1-rules/integration/gm-native-design/README.md): 実弾数8→7とSFC局所規則を照合し、actual callerの固定2方向だけ能力由来係数＋実気力を計算する案を整理。命中/criticalは算術前に確定済み。予測・当否・資源writerは元PS1を維持する段階で、この時点では完成nativeコード・容量・ABIは未確認だった。後続の診断gateは上記を参照。14 host tests、ゲーム新実行なし。
 - [通常一戦候補の入力・資格gate](analysis/sfc-ps1-rules/integration/run46-profile-gate/README.md)と[既存算術域の部品寸法](analysis/sfc-ps1-rules/integration/inplace-battle-gate/README.md): 冷凍ビームは同定したSFC対象区分と不適合で候補から除外。252/157は資格を省いた算術診断。既存core208B＋final116Bはguard等の前で324Bとなり、312B内の完成接続は未成立。GMの既存往復を条件付き次候補とし、PS1上の移植一般の不可能とは判定しない。新ゲーム実行なし。
 - [自然SFC入力と冷凍ビーム対象拒否](analysis/sfc-ps1-rules/integration/freeze-natural-selection/README.md): 実list6枠・現在EN200・対象候補0→carry set→拒否bitを観測。stock/受動hookが同一出力。未行動PS1現在EN180と時点を合わせ、最大ENは未確定。戦闘実行/native接続なし。

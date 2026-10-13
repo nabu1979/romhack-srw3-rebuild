@@ -1,0 +1,111 @@
+{
+  "schema": "phase66-gm-diagnostic-media-v1",
+  "mode": "GENERATED_PRIVATE_DIAGNOSTIC",
+  "media_generated": true,
+  "emulator_launches": 0,
+  "encoder_repository_revision": "4099439b3a0b43a844a9874693a55290eb0daadd",
+  "protected_sources_unchanged": true,
+  "phase65_freeze_sha256": "12e26b3e4deb70fdb4987f6e618d2594c25ff09f1fb8fc204922610c9c07d5bd",
+  "function": {
+    "start": "0x8007b598",
+    "end_exclusive": "0x8007bc0c",
+    "bytes": 1652,
+    "original_sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c",
+    "candidate_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+    "active_bytes": 1644,
+    "padding_bytes": 8,
+    "changed_bytes": 1211
+  },
+  "exe": {
+    "bytes": 1230848,
+    "sha256": "d898f9eb960dcba5192920f44ecec85c96966d0399a29d3f16cbbfd910738a34",
+    "iso_path": "SLPS_025.30;1",
+    "lba": 230042,
+    "allowed_offsets": [
+      441752,
+      443404
+    ],
+    "outside_function_unchanged": true
+  },
+  "cue": {
+    "sha256": "839b9929e95c6795a2121ac6b05e39d9b97d4794e2189faef34f2cd0eb60a85f",
+    "only_file_basename_changed": true
+  },
+  "sectors": [
+    {
+      "lba": 230257,
+      "old_sha256": "375560cb628b7ab0d1750e85b082c3953ed837a88febd92f8a84643c76cfddb4",
+      "new_sha256": "80514a07300614e94dd4cb65dd19757673b9b8336018ceb56189810fd47e7d37",
+      "allowed_payload_raw_offsets": [
+        1456,
+        2072
+      ],
+      "changed_bytes": {
+        "payload": 488,
+        "edc": 4,
+        "ecc_p": 170,
+        "ecc_q": 103
+      }
+    },
+    {
+      "lba": 230258,
+      "old_sha256": "5252f8236b9633fde9cd2f5c800a2a232da58e544f6764e2b83e74379274d797",
+      "new_sha256": "f804f2848db8891fcdfcd08cee5e2ead448c2281e283f805db1cf47095a726bc",
+      "allowed_payload_raw_offsets": [
+        24,
+        1060
+      ],
+      "changed_bytes": {
+        "payload": 723,
+        "edc": 4,
+        "ecc_p": 171,
+        "ecc_q": 104
+      }
+    }
+  ],
+  "iso_layout_unchanged": true,
+  "normal_boot_required": true,
+  "whole_bin_verification": {
+    "original_sha256": "e4c3d13d42fc89d180ce87e0713765a00df4465bdb6843980e4ba8009971ebf7",
+    "output_sha256": "7782f7ae5ca257ff119b72b2e06e736ddf7d21604fa49423487deef81b23552b",
+    "compared_sectors": 246255,
+    "changed_sectors": [
+      {
+        "lba": 230257,
+        "old_sha256": "375560cb628b7ab0d1750e85b082c3953ed837a88febd92f8a84643c76cfddb4",
+        "new_sha256": "80514a07300614e94dd4cb65dd19757673b9b8336018ceb56189810fd47e7d37",
+        "allowed_payload_raw_offsets": [
+          1456,
+          2072
+        ],
+        "changed_bytes": {
+          "payload": 488,
+          "edc": 4,
+          "ecc_p": 170,
+          "ecc_q": 103
+        }
+      },
+      {
+        "lba": 230258,
+        "old_sha256": "5252f8236b9633fde9cd2f5c800a2a232da58e544f6764e2b83e74379274d797",
+        "new_sha256": "f804f2848db8891fcdfcd08cee5e2ead448c2281e283f805db1cf47095a726bc",
+        "allowed_payload_raw_offsets": [
+          24,
+          1060
+        ],
+        "changed_bytes": {
+          "payload": 723,
+          "edc": 4,
+          "ecc_p": 171,
+          "ecc_q": 104
+        }
+      }
+    ],
+    "all_undeclared_bytes_identical": true,
+    "headers_subheaders_unchanged": true,
+    "pregap_audio_unchanged": true,
+    "independent_edc_ecc_passed": true
+  },
+  "complete": true,
+  "source_manifest_sha256": "7ed049dd6bbf462cb79dc2110aefd8cc182e49d3cc824d15e746db5c089d6a58"
+}

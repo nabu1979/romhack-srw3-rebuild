@@ -1,0 +1,42 @@
+{
+  "method": "Manual visual inspection of existing emulator pixel captures after lossless RGB555-to-PNG rendering; no new game execution",
+  "map_return_verified": true,
+  "screens": [
+    {
+      "slice": "battle27-counter-animation",
+      "pixel_sha256": "df46e22bef7b7763900a1eae4bf4ca0ae335d049a150adf20492fa0677128971",
+      "png_sha256": "c7f3b3af798f3d3d2ba3105bb676d708c06b58dafea9a657acfcb30acf882b5f",
+      "hp": {
+        "enemy": 800,
+        "gm": 575
+      },
+      "en": {
+        "enemy": 91,
+        "gm": 80
+      },
+      "description": "Battle HP/EN shown"
+    },
+    {
+      "slice": "battle29-counter-hit",
+      "pixel_sha256": "e5369929929258c3c85a087b948eff7e7f40e3c59c28f1362f86c3294bacb236",
+      "png_sha256": "c35a5a8586ee507bdadd5d32b717c9a10094014537147635bcaa9dfd1d91a470",
+      "hp": {
+        "enemy": 443,
+        "gm": 575
+      },
+      "en": {
+        "enemy": 91,
+        "gm": 80
+      },
+      "description": "Battle HP/EN shown"
+    },
+    {
+      "slice": "battle31-map-return",
+      "pixel_sha256": "5a68f3ed0c9550e806f75fe068c1bcaa81f3e763ef4f3bac8b2c273058bec4d2",
+      "png_sha256": "2c0581e10bc9250f16032e88116c0018917c29324259a040a09e94c35e8d4e9b",
+      "hp": null,
+      "en": null,
+      "description": "Map visible after one exchange"
+    }
+  ]
+}

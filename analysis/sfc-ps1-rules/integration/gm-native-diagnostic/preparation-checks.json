@@ -1,0 +1,22 @@
+{
+  "python_tests": {
+    "normal": 7,
+    "optimized": 7
+  },
+  "resource_lua_tests": {
+    "scenarios": 5,
+    "assertions": 213,
+    "cpu_execution": false
+  },
+  "native_lua_tests": {
+    "scenarios": 39,
+    "assertions": 3470,
+    "cpu_execution": false
+  },
+  "media_tests": {
+    "normal": 23,
+    "optimized": 23
+  },
+  "game_execution_count": 0,
+  "phase65_readback_commit": "ebcdc97f811ef838fafb62a40d167eef45091c20"
+}
