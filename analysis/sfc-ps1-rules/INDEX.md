@@ -16,8 +16,9 @@
 
 - [PS1の3武器の弾数経路とHP契約への判定](integration/ps1-ammo-chain/README.md): 容量field・装備map・資源検査・1減算、helper EN抑止。host26 tests。人工projectionは可能、自然／native資源commitは未解禁。
 
-- [GM診断後の通常保存への到達確認](integration/gm-postbattle-save-load/README.md): 戦闘後snapshot/cardを保全して300 frames進めたところ、次の敵の反撃選択へ到達。新actual/commitは0、固定HP575/443・EN80/91・弾数7とcardsは不変。通常save/cold loadは未到達。追加1交戦を元fallbackで通す限定案を別の継続検証とし、この停止記録を保存成功には扱わない。
-- [固定GM一往復のnative接続](integration/gm-native-diagnostic/README.md): 別名媒体の新規起動から固定1往復を実行し、SFC由来係数×実気力で325/357を本体計算。表示HP900→575／800→443、元HP writer各1回・commit1回、EN91/80維持、弾数8→7一回とmap帰還を確認。外部結果注入なし。命中/予測等はPS1に残る配布不可の診断版で、汎用移植・戦闘後save/loadは未確認。
+- [追加1交戦後の通常save/card load]( integration/gm-one-exchange-save-load/README.md): 固定native診断の続きに元fallbackの1交戦（335/330、commit1）だけを通し、通常save→snapshotなしcold起動を起点にしたcard load→map cursor操作を確認。保存前後はGM HP240/EN80/弾数6、元敵443/96、追加敵470/94が一致。追加交戦後の実値であり、575/443のまま保存した試験ではない。単一processを無snapshotで通したという意味でもない。
+- [GM診断後の通常保存への到達確認](integration/gm-postbattle-save-load/README.md): 戦闘後snapshot/cardを保全して300 frames進めたところ、次の敵の反撃選択へ到達。新actual/commitは0、固定HP575/443・EN80/91・弾数7とcardsは不変。通常save/cold loadは未到達。当時の停止記録を保存成功には扱わない。その後、追加1交戦を元fallbackで通す限定継続は上記の続編で確認。
+- [固定GM一往復のnative接続](integration/gm-native-diagnostic/README.md): 別名媒体の新規起動から固定1往復を実行し、SFC由来係数×実気力で325/357を本体計算。表示HP900→575／800→443、元HP writer各1回・commit1回、EN91/80維持、弾数8→7一回とmap帰還を確認。外部結果注入なし。命中/予測等はPS1に残る配布不可の診断版で、汎用移植は未完了。戦闘後の通常保存は上記の追加1交戦後の続編を参照。
 - [固定GM一往復の診断コード・静的/host gate](integration/gm-diagnostic-gate/README.md): 元通常damage関数1652B内に1644B＋padding8Bで収まり、実差分1211B。39 testsと全関数host287件で、対象2方向は336→325／326→357、対象外285件は元値一致。元fallback・stack/helper契約を有限に照合。原版コピーの固定新規入力だけで試す配布不可の診断候補で、能力・地形等は観測側条件。当時未実施だったゲーム/native実行と実observer配線は上記の続編で確認。
 - [GM一往復の接続入力](integration/gm-native-inputs/README.md)と[通常damage内の最小設計](integration/gm-native-design/README.md): 実弾数8→7とSFC局所規則を照合し、actual callerの固定2方向だけ能力由来係数＋実気力を計算する案を整理。命中/criticalは算術前に確定済み。予測・当否・資源writerは元PS1を維持する段階で、この時点では完成nativeコード・容量・ABIは未確認だった。後続の診断gateは上記を参照。14 host tests、ゲーム新実行なし。
 - [通常一戦候補の入力・資格gate](integration/run46-profile-gate/README.md)と[既存算術域の部品寸法](integration/inplace-battle-gate/README.md): 冷凍ビームは同定したSFC対象区分と不適合で候補から除外。252/157は資格を省いた算術診断。既存core208B＋final116Bはguard等の前で324Bとなり、312B内の完成接続は未成立。GMの既存往復を条件付き次候補とし、PS1上の移植一般の不可能とは判定しない。新ゲーム実行なし。

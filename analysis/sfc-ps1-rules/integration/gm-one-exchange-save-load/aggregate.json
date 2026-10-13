@@ -1,0 +1,944 @@
+{
+  "schema": "gm-one-exchange-save-load-v1",
+  "complete": true,
+  "historical_phase67_save_load": "Not reached; separate frozen record remains unchanged.",
+  "additional_exchange": {
+    "actual_calls": 2,
+    "original_fallback_calls": 2,
+    "sfc_calls": 0,
+    "commit_count": 1,
+    "damage": [
+      335,
+      330
+    ],
+    "result_flags": [
+      3,
+      2
+    ],
+    "initial_tracked_rows": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 575,
+        "en": 80,
+        "ammo": 7
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 91
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 800,
+        "en": 89
+      }
+    },
+    "postexchange_tracked_rows": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 240,
+        "en": 80,
+        "ammo": 6
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 96
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 470,
+        "en": 94
+      }
+    }
+  },
+  "save_load": {
+    "ordinary_save": true,
+    "cold_boot_without_snapshot": true,
+    "gamecard_read_unpack": true,
+    "cold_chain_description": "12 boots in a fresh process with saved cards and no snapshot; 13 and14 continue only snapshots originating from that cold title, then the game reads/unpacks the card. This is not a single-process snapshot-free run.",
+    "save_before": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 240,
+        "en": 80,
+        "ammo": 6
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 96
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 470,
+        "en": 94
+      }
+    },
+    "saved": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 240,
+        "en": 80,
+        "ammo": 6
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 96
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 470,
+        "en": 94
+      }
+    },
+    "loaded": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 240,
+        "en": 80,
+        "ammo": 6
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 96
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 470,
+        "en": 94
+      }
+    },
+    "after_cursor": {
+      "7": {
+        "raw_index": 9,
+        "robot_id": 211,
+        "hp": 240,
+        "en": 80,
+        "ammo": 6
+      },
+      "62": {
+        "raw_index": 22,
+        "robot_id": 224,
+        "hp": 443,
+        "en": 96
+      },
+      "63": {
+        "raw_index": 21,
+        "robot_id": 224,
+        "hp": 470,
+        "en": 94
+      }
+    },
+    "card1_before_sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "card1_saved_sha256": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "card2_sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  },
+  "candidate_function_sha256": "8bc32a034d0a0823941939b6aab0a88cebea9a9e19a8dabe63f1777e470e69c1",
+  "checks": {
+    "single_bounded_original_fallback_exchange": true,
+    "actual_neutral_special_returns": true,
+    "one_way_phase67_origin": true,
+    "original_inputs_and_native_sources_unchanged": true,
+    "postexchange_boundary_rows": true,
+    "stage_02-map-control": true,
+    "stage_03-system-menu": true,
+    "stage_04-cancel-status": true,
+    "stage_05-empty-tile": true,
+    "stage_06-system-open": true,
+    "stage_07-cursor-east": true,
+    "stage_08-system-menu": true,
+    "stage_09-save-highlight": true,
+    "stage_10-save-enter": true,
+    "stage_11-save-confirm": true,
+    "stage_12-cold-boot": true,
+    "stage_13-continue-highlight": true,
+    "stage_14-card-load": true,
+    "stage_15-postload-cursor": true,
+    "linear_snapshot_card_source_chain": true,
+    "save_before_after_rows": true,
+    "game_save_pack_executed": true,
+    "game_save_card_changed": true,
+    "cold_process_without_snapshot": true,
+    "cold_boot_copied_saved_cards": true,
+    "game_card_load_read_and_unpack": true,
+    "postload_fixed_rows": true,
+    "loaded_cards_preserved": true,
+    "visual_review_complete": true,
+    "visual_08-system-menu": true,
+    "visual_11-save-confirm": true,
+    "visual_12-cold-boot": true,
+    "visual_14-card-load": true,
+    "visual_15-postload-cursor": true
+  },
+  "stages": [
+    {
+      "label": "02-map-control",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "run-01",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "run-01",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "run-01",
+          "sha256": "c7fa1279c361e941f97c51c7dd19cbae69ac43b28ee91ed3ef32f6a63bb20541"
+        }
+      }
+    },
+    {
+      "label": "03-system-menu",
+      "frames": 600,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 120,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 150,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 200,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 210,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "02-map-control",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "02-map-control",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "02-map-control",
+          "sha256": "553292a2b6cb6a40f993df46cbc084862dadfc555f56f66cf159dc6a533d7aab"
+        }
+      }
+    },
+    {
+      "label": "04-cancel-status",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "03-system-menu",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "03-system-menu",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "03-system-menu",
+          "sha256": "aa75342d4a8c877e418907ca8eb5fdea0d912632101029486b580f9e7464d687"
+        }
+      }
+    },
+    {
+      "label": "05-empty-tile",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 45,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "04-cancel-status",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "04-cancel-status",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "04-cancel-status",
+          "sha256": "c1fc95f6735c2b8e61c59b1a53a1a9ed4abaa9a56cd1ebe5ab01414ed0e8a30f"
+        }
+      }
+    },
+    {
+      "label": "06-system-open",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "05-empty-tile",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "05-empty-tile",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "05-empty-tile",
+          "sha256": "2a57e2d81f1b93a6d2c799f7890d32d697635bea2e87c22a70c6109fac48f4d5"
+        }
+      }
+    },
+    {
+      "label": "07-cursor-east",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CROSS",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CROSS",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 130,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "06-system-open",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "06-system-open",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "06-system-open",
+          "sha256": "8261787fbbf04d58d3284889823867184eba02087f07a95f639dcef7bf93020c"
+        }
+      }
+    },
+    {
+      "label": "08-system-menu",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "07-cursor-east",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "07-cursor-east",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "07-cursor-east",
+          "sha256": "cce47f73996af204ef34b58af78e023d2125b8790f5a630a0ac9bb5b1d9f39b4"
+        }
+      }
+    },
+    {
+      "label": "09-save-highlight",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 70,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 80,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 110,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 120,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 150,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 160,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 190,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 200,
+          "button": "DOWN",
+          "down": false
+        },
+        {
+          "frame": 230,
+          "button": "DOWN",
+          "down": true
+        },
+        {
+          "frame": 240,
+          "button": "DOWN",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "08-system-menu",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "08-system-menu",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "08-system-menu",
+          "sha256": "0996283064314bf0f5df7eb66ce341810bca3689eec466e06ed5fdd91be5ae9a"
+        }
+      }
+    },
+    {
+      "label": "10-save-enter",
+      "frames": 600,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "09-save-highlight",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "09-save-highlight",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "09-save-highlight",
+          "sha256": "04339a0b6d6266d368de25207af1621e7cac51dd312f60374be7bb547e5afb66"
+        }
+      }
+    },
+    {
+      "label": "11-save-confirm",
+      "frames": 900,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "10-save-enter",
+          "sha256": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4"
+        },
+        "card2": {
+          "label": "10-save-enter",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "10-save-enter",
+          "sha256": "937d487bbe6f0c4230ee60c1361b9b97586aa16db03e4d19a6179a9e6090619f"
+        }
+      }
+    },
+    {
+      "label": "12-cold-boot",
+      "frames": 6600,
+      "cold_boot": true,
+      "controller_actions": [
+        {
+          "frame": 3900,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 3930,
+          "button": "START",
+          "down": false
+        },
+        {
+          "frame": 4500,
+          "button": "START",
+          "down": true
+        },
+        {
+          "frame": 4530,
+          "button": "START",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "11-save-confirm",
+          "sha256": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6"
+        },
+        "card2": {
+          "label": "11-save-confirm",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        }
+      }
+    },
+    {
+      "label": "13-continue-highlight",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "RIGHT",
+          "down": false
+        },
+        {
+          "frame": 90,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 100,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "12-cold-boot",
+          "sha256": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6"
+        },
+        "card2": {
+          "label": "12-cold-boot",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "12-cold-boot",
+          "sha256": "a3778395c137e6bed7d8bf6e56702bf2b5bacc7a8d44c802681ccae5ad280be8"
+        }
+      }
+    },
+    {
+      "label": "14-card-load",
+      "frames": 1800,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "CIRCLE",
+          "down": true
+        },
+        {
+          "frame": 40,
+          "button": "CIRCLE",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "13-continue-highlight",
+          "sha256": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6"
+        },
+        "card2": {
+          "label": "13-continue-highlight",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "13-continue-highlight",
+          "sha256": "7af51bf603aa6a4074abf2ba97bbb034e3422594d43f1ee144b2cdc93f342dcd"
+        }
+      }
+    },
+    {
+      "label": "15-postload-cursor",
+      "frames": 300,
+      "cold_boot": false,
+      "controller_actions": [
+        {
+          "frame": 30,
+          "button": "RIGHT",
+          "down": true
+        },
+        {
+          "frame": 90,
+          "button": "RIGHT",
+          "down": false
+        }
+      ],
+      "card_sha256": {
+        "1": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+        "2": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+      },
+      "source": {
+        "card1": {
+          "label": "14-card-load",
+          "sha256": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6"
+        },
+        "card2": {
+          "label": "14-card-load",
+          "sha256": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+        },
+        "snapshot": {
+          "label": "14-card-load",
+          "sha256": "4bd5f0db0775b6d2404bb3ef98d6f49985b403ba906a96ded5b06c0bf1090878"
+        }
+      }
+    }
+  ],
+  "save_load_exec_events": [
+    [
+      "11-save-confirm",
+      "load_read"
+    ],
+    [
+      "11-save-confirm",
+      "save_pack"
+    ],
+    [
+      "14-card-load",
+      "load_read"
+    ],
+    [
+      "14-card-load",
+      "unpack"
+    ]
+  ],
+  "preexecution_gate_limit": "New wrapper accepted any positive mapped ammo decrement; the reused original resource observer checked live helper mapping and paired after-store value. Post-run exact audit verifies the sole address 0x8019BB49, 7 to 6. This is not claimed as an advance address/before literal gate.",
+  "phase_boundary_note": "Unit62 EN91 to96 and unit63 EN89 to94 were observed between battle and turn3. No new semantic explanation is asserted.",
+  "guest_result_injection": false,
+  "raw_artifacts_distributable": false,
+  "private_evidence_sha256": {
+    "run-01/run.json": "b5a2ba1547cb3c159cf8775838fdc214161f18a7f39c21df2108c656a21584a7",
+    "run-01/provenance.json": "028adcf297bf4045716f6b2a7a72c26bfa6937faed72179695bcc53bcfc3b9fd",
+    "run-01/events.jsonl": "63d2e0963c01b0e73001bcff55bdf0656b2658568fac7bd63ee29e952d5ef170",
+    "run-01/native-events.jsonl": "e0112a29ce05566e04a38a22a3de28aa1785e0ad63eb60b9776d5844d617712f",
+    "run-01/observer-state.json": "ab1700895d785b71e059effb36a773c59ec0829161a6b3f58b916e1b59acf8f5",
+    "run-01/initial.ram": "48d3c1a254f9fcaaa745a7902506512d4bfa5a0d6a5fff539504eb0c01e2e47f",
+    "run-01/final.ram": "0043618c30a951536d8d057085c0a7c7e97aded428410aff7f43c4b7181f421f",
+    "run-01/final.snapshot": "c7fa1279c361e941f97c51c7dd19cbae69ac43b28ee91ed3ef32f6a63bb20541",
+    "run-01/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "run-01/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "02-map-control/run.json": "a027917436ff2600889e5f6a2f45708dd33e29e6f3296d56b2c25c36e2fc78c8",
+    "02-map-control/provenance.json": "a309f1f30f1948d0b0dbf7cb6cefad7854713b911cec089e4f410a89f420c6d3",
+    "02-map-control/events.jsonl": "28b23251c665cbc222608a0979a446019322ca8f431b6db64901c6f22cc43077",
+    "02-map-control/initial.ram": "0043618c30a951536d8d057085c0a7c7e97aded428410aff7f43c4b7181f421f",
+    "02-map-control/final.ram": "7f608ea21af6ad4cd17e86207953e03a6a13fb9f1a976f966bf73e484330ba12",
+    "02-map-control/final.snapshot": "553292a2b6cb6a40f993df46cbc084862dadfc555f56f66cf159dc6a533d7aab",
+    "02-map-control/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "02-map-control/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "03-system-menu/run.json": "e66fbd6b780ac9a4334ef61589c8dfe2fef1979f07d3e064960261ca505ba72f",
+    "03-system-menu/provenance.json": "04e2127b0cafbfc8f4254769679aef3ef1410f73f9e465918d9393846ad20974",
+    "03-system-menu/events.jsonl": "18425f146756cc49ec176f6fc1002d70b2899de9d363313dd1390f9990fa97b2",
+    "03-system-menu/initial.ram": "7f608ea21af6ad4cd17e86207953e03a6a13fb9f1a976f966bf73e484330ba12",
+    "03-system-menu/final.ram": "4177404b5952df9e958245f6209b8a47dca8ff45eb8674cac81e13a8c681b934",
+    "03-system-menu/final.snapshot": "aa75342d4a8c877e418907ca8eb5fdea0d912632101029486b580f9e7464d687",
+    "03-system-menu/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "03-system-menu/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "04-cancel-status/run.json": "d5d5247a475bb9cfc264c668d2a7db16b8e00f0fb76bb6e25b39c670b9afaf3b",
+    "04-cancel-status/provenance.json": "afcb3c6424ecd30ff995757cec8dea447bbad8e0e68f16c7e9926671ad9663bb",
+    "04-cancel-status/events.jsonl": "0a0ff831b4839992dc70cd23077713cb57b1bc82814e4cdf7f0c962027ec0159",
+    "04-cancel-status/initial.ram": "4177404b5952df9e958245f6209b8a47dca8ff45eb8674cac81e13a8c681b934",
+    "04-cancel-status/final.ram": "143200de97f3541f6aaf30dba310ba1400597f7cb27f989d2ca6f101c1b737f8",
+    "04-cancel-status/final.snapshot": "c1fc95f6735c2b8e61c59b1a53a1a9ed4abaa9a56cd1ebe5ab01414ed0e8a30f",
+    "04-cancel-status/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "04-cancel-status/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "05-empty-tile/run.json": "8b7b860ef9fd24aa17f143b0f11199dc6d1fe87ec26ae2fb5099ad32d2adb483",
+    "05-empty-tile/provenance.json": "d1af04d4c3aa0786f00b671fea944882761737047116eceb30d1ad18e5a24fc5",
+    "05-empty-tile/events.jsonl": "7d0608afa38131cf971aa733df7fe2453975880e7666df83235a2bd50b96f4f9",
+    "05-empty-tile/initial.ram": "143200de97f3541f6aaf30dba310ba1400597f7cb27f989d2ca6f101c1b737f8",
+    "05-empty-tile/final.ram": "bb5980f8760f2d91a4819cb7ff97d288bbaa68804f6f186b7cfd931a381cd936",
+    "05-empty-tile/final.snapshot": "2a57e2d81f1b93a6d2c799f7890d32d697635bea2e87c22a70c6109fac48f4d5",
+    "05-empty-tile/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "05-empty-tile/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "06-system-open/run.json": "8e1af0094fc768c8e5b1f9447ed65bf00237beba283c81bd1956506fba165b61",
+    "06-system-open/provenance.json": "81e694bb52bb53efca314faa854e3ab9f2a882905ba79d0555ab00f75972924b",
+    "06-system-open/events.jsonl": "edcb02e9bfd7dd72398da556d9b95ccadb7e8c96b79dbb02f45c90b6eb9a74a9",
+    "06-system-open/initial.ram": "bb5980f8760f2d91a4819cb7ff97d288bbaa68804f6f186b7cfd931a381cd936",
+    "06-system-open/final.ram": "f10f2ffcac7b37d1b997a8bf6392122945c34ef4c5046ae34852c85078781fc8",
+    "06-system-open/final.snapshot": "8261787fbbf04d58d3284889823867184eba02087f07a95f639dcef7bf93020c",
+    "06-system-open/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "06-system-open/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "07-cursor-east/run.json": "a38e112ed224b90c2e40d6f1862b4acb5848a14aac099a7c8b2d2288058c9b1e",
+    "07-cursor-east/provenance.json": "fc326271d5abf7e4c0dd6675586ffb803a47b28acd2b555b7a7141daac44a6f7",
+    "07-cursor-east/events.jsonl": "8c7d86bc1cb232485c107765a66ae51c5b72eca596f163cc18a7274856c90fff",
+    "07-cursor-east/initial.ram": "f10f2ffcac7b37d1b997a8bf6392122945c34ef4c5046ae34852c85078781fc8",
+    "07-cursor-east/final.ram": "ac8ddabc568117b453a863a2850d44908c9887f56d65c9cc223b8e9c12e6f8f7",
+    "07-cursor-east/final.snapshot": "cce47f73996af204ef34b58af78e023d2125b8790f5a630a0ac9bb5b1d9f39b4",
+    "07-cursor-east/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "07-cursor-east/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "08-system-menu/run.json": "270f8340659f5a1c8b01c59a7996e30f0b241e88dc7a42c8b78132bdcb1e5ed9",
+    "08-system-menu/provenance.json": "67e80770264eba366e12dd9e491e985d15a03ee81e68d6e76ca3628f2857d29b",
+    "08-system-menu/events.jsonl": "2c2e117a69455492e2f1973c1dc5eb4e4c72a1dd34060dfddcc1bc5709d4a6e2",
+    "08-system-menu/initial.ram": "ac8ddabc568117b453a863a2850d44908c9887f56d65c9cc223b8e9c12e6f8f7",
+    "08-system-menu/final.ram": "77b247f92445245ed94e15dca919dbd4a65fc0542e0c14fe26f9fe91f74b3bee",
+    "08-system-menu/final.snapshot": "0996283064314bf0f5df7eb66ce341810bca3689eec466e06ed5fdd91be5ae9a",
+    "08-system-menu/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "08-system-menu/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "09-save-highlight/run.json": "67678cef8df532ffab9a635fe280e1edb884f735c162e019afb4f3fe239cbc68",
+    "09-save-highlight/provenance.json": "61fb716c11626db55bd7ffc08ed6fcd63e14ab89e8aec624670257f7e44fe075",
+    "09-save-highlight/events.jsonl": "6c0e3f462f43218f542e3d520759d5a7716ff8937e4bc5d1fe0e08ea4d101052",
+    "09-save-highlight/initial.ram": "77b247f92445245ed94e15dca919dbd4a65fc0542e0c14fe26f9fe91f74b3bee",
+    "09-save-highlight/final.ram": "7b32f3e85c88668ad5b9371344099bbff2d97c5db8acfc85150115ae1fff0668",
+    "09-save-highlight/final.snapshot": "04339a0b6d6266d368de25207af1621e7cac51dd312f60374be7bb547e5afb66",
+    "09-save-highlight/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "09-save-highlight/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "10-save-enter/run.json": "364e4e4ddda5f1cd84a514afc16834d120dd78efa692a01da6b653ebe53d7c23",
+    "10-save-enter/provenance.json": "786b05e10435ed7e3d89136f5a7ec8583f030da602ba12fbf5f2cd34d3b03cd0",
+    "10-save-enter/events.jsonl": "aa3a4b160567b57d0779c99652e878e4fa95dc22f4d13c7ffc5f2a146327863c",
+    "10-save-enter/initial.ram": "7b32f3e85c88668ad5b9371344099bbff2d97c5db8acfc85150115ae1fff0668",
+    "10-save-enter/final.ram": "d0faa13e4d61f8c005d93dafec47270c7e7f2e42da407de2d54a4da0e86259b8",
+    "10-save-enter/final.snapshot": "937d487bbe6f0c4230ee60c1361b9b97586aa16db03e4d19a6179a9e6090619f",
+    "10-save-enter/new-card1.mcd": "e57d3c36f43cb5ddec8d43177e57c0a3becaefc9f0679a3a78a8a4bcc2cce6d4",
+    "10-save-enter/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "11-save-confirm/run.json": "375fdbf4eca4523ba159fdc98d00270b1d34a3090043451ea9aa75747b94d2b3",
+    "11-save-confirm/provenance.json": "59ca8a5262e8ad93d657ec47516acfd3c913ff624dd35a7f6fd4c90095246fac",
+    "11-save-confirm/events.jsonl": "947ea246a2c6961a5f33a309c5b0807f6acf1d90052a61be2293432fe311c2b0",
+    "11-save-confirm/initial.ram": "d0faa13e4d61f8c005d93dafec47270c7e7f2e42da407de2d54a4da0e86259b8",
+    "11-save-confirm/final.ram": "3f7c2d18293e97cf818d9ef3b0765f573c02ac9234c5e422ecd758985f615321",
+    "11-save-confirm/final.snapshot": "a1b48082e6aece7c5fc42ef9479456d2bcb014adfe3626a8cecd30bff1d1d3fa",
+    "11-save-confirm/new-card1.mcd": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "11-save-confirm/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "12-cold-boot/run.json": "6c18c04d7969aac516e9b5a2322e5b25c437cec7e17dfcf387e9f64f0c4484d3",
+    "12-cold-boot/provenance.json": "62b3399066cea1eb6572ffa39422d00723292b3acad90135e008b435f940781c",
+    "12-cold-boot/events.jsonl": "e1fb1b36d0735c8f488a59e52e7f0220be901d1c845f827ee0a2925bcb4e11d9",
+    "12-cold-boot/final.ram": "bb0d7a07478efcaba18d821a221cc22bde974772781d7890f6d353588a52b043",
+    "12-cold-boot/final.snapshot": "a3778395c137e6bed7d8bf6e56702bf2b5bacc7a8d44c802681ccae5ad280be8",
+    "12-cold-boot/new-card1.mcd": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "12-cold-boot/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "13-continue-highlight/run.json": "5e6e376d900d6cb466c395cb83923c7c580d6e1550ecfd9268a084fd42cc9584",
+    "13-continue-highlight/provenance.json": "6a626e1969284df5749815b2163737d2a72a80e6996a178cef75151972b3a4af",
+    "13-continue-highlight/events.jsonl": "76a73a9518a02f833b2adc3df85e5f65d2fd65f8419fdcc9db075394dabb25aa",
+    "13-continue-highlight/initial.ram": "bb0d7a07478efcaba18d821a221cc22bde974772781d7890f6d353588a52b043",
+    "13-continue-highlight/final.ram": "3008d78dcc958585b75449e446d1a5eb47bc3f244ff4e9a2d61112a0cbfe3687",
+    "13-continue-highlight/final.snapshot": "7af51bf603aa6a4074abf2ba97bbb034e3422594d43f1ee144b2cdc93f342dcd",
+    "13-continue-highlight/new-card1.mcd": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "13-continue-highlight/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "14-card-load/run.json": "dcbc8e7c22952b75dba8a4976156486bf070f6c0146bced9dbf204d791db6d4e",
+    "14-card-load/provenance.json": "511c3e52971f01b614cd5dc997ad9d8724f731650daeec35fede68edfb1c1112",
+    "14-card-load/events.jsonl": "9f64caf871180e1ae52c800f2d1211fef2533cc40aae95e0c13cfed7fcec026a",
+    "14-card-load/initial.ram": "3008d78dcc958585b75449e446d1a5eb47bc3f244ff4e9a2d61112a0cbfe3687",
+    "14-card-load/final.ram": "6aaca1e6d014e07ac27c3ffafa54236816c71313629b67e224a5bce4ea609df2",
+    "14-card-load/final.snapshot": "4bd5f0db0775b6d2404bb3ef98d6f49985b403ba906a96ded5b06c0bf1090878",
+    "14-card-load/new-card1.mcd": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "14-card-load/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5",
+    "15-postload-cursor/run.json": "5fa00afbc8105aec4c4659c3a8e5dc84e12a3741151bec0aae1089dde09a8df8",
+    "15-postload-cursor/provenance.json": "3b31310abfa062cf648b4b9aee7829231e871482c9d7744e17d3ece55ee3a942",
+    "15-postload-cursor/events.jsonl": "df956d9fe9f833f7c6d7f7e746ba0388631a40a7e6b03da7b7410105193fb4d8",
+    "15-postload-cursor/initial.ram": "6aaca1e6d014e07ac27c3ffafa54236816c71313629b67e224a5bce4ea609df2",
+    "15-postload-cursor/final.ram": "6800c4778da7e04d4ca497ab5d94123719da32491e6e68e96e2c6d94d6b75548",
+    "15-postload-cursor/final.snapshot": "5aa20a95f282df6a2769ba7f6c2b660e1c6c3ef0234fdf37dc35d39393bef266",
+    "15-postload-cursor/new-card1.mcd": "77a92435f5d795aa9a8a0f8ede9da35c961848703709a0dbc73504d4d0184ed6",
+    "15-postload-cursor/new-card2.mcd": "ac0dbcb89e54bcddf7c698fb6fe52cb0ca71977dba2d28e521d6ed556c7a11b5"
+  }
+}

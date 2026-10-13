@@ -1,0 +1,26 @@
+{
+  "schema": "gm-one-exchange-save-load-freeze-v1",
+  "public_files": {
+    "README.md": "b0073a82c73ff0a3d8efff1a59eba7ce2b022469b847cf9540ad2d5ae788b16b",
+    "aggregate.json": "53b37fd23cc759a11430c8a8bbaf12e8bbffdbd5ca7c3fe4c9dd4c43fa6c2154",
+    "build_observer.py": "ca21e8932efeddc21b9f10a1a4cf46e1672b5f86dff9ac601fe5590b38640aca",
+    "run_exchange.py": "6cb2ff7f2f86a19a65682305a93c03f43119f1fe1f5aff8e16ccd5066be307e0",
+    "run_stage.py": "9f528611c9aa88523b47a9e57edbe980a171814884c588179c371a9e027eb40c",
+    "summarize_exchange.py": "3464206e449a038a55bfb60bee1b4a99336b3dda6dec7da02e47a4e11094ca79",
+    "test_observer.lua": "e901137ff5048e4fa283ca1365b7a8f368fe64f45c7b86c117d5a8f6406bded3",
+    "test_summary.py": "766eee07c8bac22ddf75713005439eb9d7b64189fa172c1322b5fc308423fdf1",
+    "validation.json": "2d63cf1e71a963f75861587fd5d2199f5ab7242780b68e8612fc7ff459f6e850"
+  },
+  "runtime_native_observer_sha256": "e787d194993e8c544911a6d92a79961f68ef0be104c5fb1245c1d58d1b8b8267",
+  "base_native_observer_sha256": "e2abc3bcd6796c9a68ca712234ad7b34c59688e823eadf699dfe41b9fac029ab",
+  "private_as_run_builder_sha256": "68521b3dfb91793c749a6f1874da94f34a4ba078087272909626767cea0e9166",
+  "private_as_run_build_manifest_sha256": "298e1c748afd1bd230f7bded6b17d9c66864fafa549f6acecb906310fa55c20f",
+  "private_test_logs_sha256": {
+    "test-observer.log": "f2685d5bcd31bb93888470b7dc28300587d556b6c606c4d8a82727b44e47db03",
+    "test-summary-normal-final.log": "c0309666bd64fb9d660741e19b1cadd549bf51415283263e17d5424d9fad3366",
+    "test-summary-optimized-final.log": "c0309666bd64fb9d660741e19b1cadd549bf51415283263e17d5424d9fad3366"
+  },
+  "game_execution_count": 15,
+  "additional_exchange_count": 1,
+  "new_execution_authorized_by_manifest": false
+}
