@@ -1,0 +1,20 @@
+{
+  "schema": "phase83-safety-stop-checkpoint-v1",
+  "status": "STOPPED_NO_RETRY_OR_EQUIVALENT_ROUTE",
+  "notification_utc": "2026-10-13T18:21:01Z",
+  "agent": "allow_repeated_mdec_tables",
+  "last_prestart_report_utc": "2026-10-13T18:20:38Z",
+  "target": "One paused Redux embedded official breakpoint-wrapper synthetic callback test. No original game execution was intended.",
+  "exact_error": "This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying.",
+  "read_only_check_utc": "2026-10-13T18:21:25Z",
+  "active_matching_process_found": false,
+  "launch_or_terminal_receipt_found": false,
+  "embedded_execution_confirmed": false,
+  "execution_status_limit": "The prior message announced a start, but process/output checks cannot establish that the rejected invocation executed. No success or embedded invariance is claimed.",
+  "completed_prior_work": "Standalone Lua5.4 and exact-build LuaJIT synthetic tests completed; no stack overflow reproduced and no production fix.",
+  "independent_phase83_review_completed": false,
+  "live_adapter_retry": "Stopped because it depends on unresolved observer failure.",
+  "formal_case_specific_resume_route": "None supplied. Error contains a generic Daybreak suggestion, not case-specific approval or a guaranteed resolution.",
+  "blocked_followup": "No retry, rephrasing, replacement worker or equivalent-route execution of this analysis.",
+  "earlier_main": "acf127c7685eadd749cd0755c66c13b26ccf24a7"
+}

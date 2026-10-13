@@ -126,3 +126,6 @@ PS1のマップ・配置を残すので、SFC版全体と同じ難易度・攻�
 
 
 [累積MDEC上限の修正検証](standalone-live-stat-adapter/mdec-epoch-replay/README.md)では既知2表の第3回初期化を通過したが、frame21,791でLua監視がstack overflowを返して停止した。第13境界まで・戦闘未到達。転送毎の全条件は維持し、原本等2,929対象hashは不変。停止RAM/registerの受動取得は成功したが、ログ1採番と最終summaryが欠けた不完全な記録として保持する。guest stack破損やゲーム不具合と認定せず、自作監視単体の長期イベント試験で原因を切り分ける。
+
+
+[監視単体の限定切分けと安全停止](standalone-live-stat-adapter/observer-diagnosis-stop/README.md)：自作イベント列30,000件はLua5.4/同build LuaJITで例外を再現せず、修正は未成立。続く実Redux内wrapper確認の担当が2026-10-13 18:21:01 UTCに内容審査で終了した。起動/結果は確認できず、同解析とこれに依存するlive adapter再試行を停止。既成結果と限界を保持し、別経路で同試験を再開しない。
