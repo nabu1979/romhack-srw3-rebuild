@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_ref": "30912795963b1986190432d82f09f050d7a34555",
+  "source_pins": {
+    "combat-port/connection-design/design_core.py": "8dfe1ca32581110e42a67ae24883c0b1ca4890bbc516cfdd7a7197d875277ec0",
+    "combat-boundary/ps1-final/sfc_candidate.py": "d0244765ad6357f3e0f2bac1c51fa6c3429af2fb9ff148eeea832e48eeb59c59"
+  },
+  "profile": "run46-freeze-beam",
+  "profile_gate": "BLOCKED_SFC_TARGET_CATEGORY",
+  "native_profile_accepted": false,
+  "native_expected_damage": null,
+  "span_bytes": 312,
+  "core_active_bytes": 208,
+  "core_padding_bytes": 104,
+  "core_sha256": "37b1eed12f7b0a7a138acb3cd7c5047c4c7052e60b92e6c578da7242e7cbd1df",
+  "final_bytes": 116,
+  "final_sha256": "41d9d2cf097643f16dea0c730268027887c2eb8b367c0e4b82a96794f5daa0df",
+  "core_plus_final_bytes_before_glue": 324,
+  "core_plus_final_overflow_before_glue": 12,
+  "verbatim_original_plus_core_bytes_before_glue": 520,
+  "load_delay": "pass",
+  "hilo_spacing": "pass",
+  "memory_writes": 0,
+  "complete_guarded_candidate_bytes": null,
+  "native_output_emitted": false,
+  "size_impossibility_proven": false,
+  "five_caller_fallback_proven": false,
+  "live_input_adapter_present": false,
+  "target_profile_guard_present": false,
+  "native_execution_count": 0,
+  "interpretation": "Encoded component lengths only; no complete guarded candidate or general 312-byte impossibility claim."
+}

@@ -1,0 +1,120 @@
+{
+  "repository_revision": "30912795963b1986190432d82f09f050d7a34555",
+  "sources": {
+    "rom": {
+      "scope": "private",
+      "relative_path": "inputs/sfc-original.sfc",
+      "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+    },
+    "exe": {
+      "scope": "private",
+      "relative_path": "inputs/ps1-original.exe",
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "ram": {
+      "scope": "private",
+      "relative_path": "positive-en-observation/46-freeze-full-exchange/initial.ram",
+      "sha256": "317c1dbff384814dd0ffdd2cb131ee05288f0a86afd713b4527d2126230f6979"
+    },
+    "events": {
+      "scope": "private",
+      "relative_path": "positive-en-observation/46-freeze-full-exchange/events.jsonl",
+      "sha256": "31bbca2380540574de6ffa6d550fb67a6dfb2275d80a393283b9f0b27f53a845"
+    },
+    "final": {
+      "scope": "private",
+      "relative_path": "positive-en-observation/46-freeze-full-exchange/final.json",
+      "sha256": "0df79ac9e66aeca77c13978ce2661947020f3d387be932483d5d09d9b8cfc04a"
+    },
+    "run": {
+      "scope": "private",
+      "relative_path": "positive-en-observation/46-freeze-full-exchange/run.json",
+      "sha256": "4f9705e7a4a3099104752100b7a7ef98349f50b2da75e01856a1fc0aa751de57"
+    },
+    "sfc_trace": {
+      "scope": "private",
+      "relative_path": "phase62-natural-selection/replay_v2_on.events.jsonl",
+      "sha256": "511735f1cc64d9dc219daa237cf6565b1798be6480c44fd34261fe76925df4c5"
+    },
+    "live_adapter": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "sha256": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55"
+    },
+    "sfc_rules": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "sha256": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c"
+    },
+    "sfc_final": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final_damage.py",
+      "sha256": "2645f8315e026d5b7d4747f786d46bbda09e3406efcf52b928469c29a45c92ec"
+    },
+    "ps1_final": {
+      "scope": "private",
+      "relative_path": "phase63-inplace-draft/source/combat-boundary/ps1-final/model.py",
+      "sha256": "db9918e5b072ddf800d39b45368eb9ae9bff084da7c2385125bd40fedaa9adea"
+    },
+    "variant": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/variant-evidence.json",
+      "sha256": "14c58ddf434c08474f5a548092b9f0e1308188e537c7b183bb2411d2c45f2466"
+    },
+    "conditions": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/conditions-evidence.json",
+      "sha256": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263"
+    },
+    "selection": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/freeze-selection/selection.py",
+      "sha256": "19aa721669682dc0c75f9c3b0ff264aef8025ea7d572cc0e905f7f9da02d80e6"
+    },
+    "natural": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/freeze-natural-selection/evidence.json",
+      "sha256": "8f7788aa1183827a70d7ac0e4e88467d68c7a601668c5580cf931dcb7b06dcf4"
+    },
+    "live_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "sha256": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5"
+    },
+    "space_contract": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/terrain_contract.py",
+      "sha256": "872a024be6ce7b7c7e2b34c24e7aaf1214361da28f56931a19e0266d4f792950"
+    },
+    "gm_ram": {
+      "scope": "private",
+      "relative_path": "resource-natural-battle/battle24-start-one-battle/initial.ram",
+      "sha256": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878"
+    },
+    "gm_saved": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "sha256": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a"
+    },
+    "first_scene": {
+      "scope": "private",
+      "relative_path": "mazinger-variant-draft/restored-first-scenario/evidence.json",
+      "sha256": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb"
+    },
+    "resources_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md",
+      "sha256": "db0ab3d688c4d65d7f74090d3ea3744bafac6902e7b444e0ad59aa971c629f75"
+    },
+    "surcharge_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/integration/sfc-en-surcharge/README.md",
+      "sha256": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a"
+    },
+    "spirit_report": {
+      "scope": "repository",
+      "relative_path": "analysis/sfc-ps1-rules/sfc/spirit-hit/REPORT_ja.md",
+      "sha256": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+    }
+  }
+}

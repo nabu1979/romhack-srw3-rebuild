@@ -231,6 +231,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
+- [通常一戦候補の入力・資格gate](analysis/sfc-ps1-rules/integration/run46-profile-gate/README.md)と[既存算術域の部品寸法](analysis/sfc-ps1-rules/integration/inplace-battle-gate/README.md): 冷凍ビームは同定したSFC対象区分と不適合で候補から除外。252/157は資格を省いた算術診断。既存core208B＋final116Bはguard等の前で324Bとなり、312B内の完成接続は未成立。GMの既存往復を条件付き次候補とし、PS1上の移植一般の不可能とは判定しない。新ゲーム実行なし。
 - [自然SFC入力と冷凍ビーム対象拒否](analysis/sfc-ps1-rules/integration/freeze-natural-selection/README.md): 実list6枠・現在EN200・対象候補0→carry set→拒否bitを観測。stock/受動hookが同一出力。未行動PS1現在EN180と時点を合わせ、最大ENは未確定。戦闘実行/native接続なし。
 - [冷凍ビームの対象候補判定](analysis/sfc-ps1-rules/integration/freeze-selection/README.md): callee0098C7の通常枝を限定同定。距離上限1と候補maskを静的確認。当時未観測だった自然SFC EN/list所属は上の続編で確認。原境界の採用・native接続は未確定。
 - [第1話のマジンガーvariant・資格・防御EN条件](analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/README.md): 初期配置はSFC機体36/甲児45/冷凍slot4と確認。両方向で既知防御EN20の必須bitは0。当時の資格確認は資源sliceとlocal gateまで。callee0098C7は上の続編で確認、自然入力は未観測。新起動/native接続なし。

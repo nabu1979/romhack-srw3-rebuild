@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "case": "single_saved_battle24_gm_alternative",
+  "result": "BETTER_CATEGORY_CANDIDATE_BUT_SFC_LEGALITY_UNPROVEN",
+  "recommendation": "Use this single existing exchange for the next bounded eligibility/status gate; do not generate a native profile yet",
+  "new_game_or_cpu_execution": false,
+  "new_original_code_branch_analysis": false,
+  "sources_unchanged": true,
+  "source_sha256": {
+    "rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "ram": "317c1dbff384814dd0ffdd2cb131ee05288f0a86afd713b4527d2126230f6979",
+    "events": "31bbca2380540574de6ffa6d550fb67a6dfb2275d80a393283b9f0b27f53a845",
+    "final": "0df79ac9e66aeca77c13978ce2661947020f3d387be932483d5d09d9b8cfc04a",
+    "run": "4f9705e7a4a3099104752100b7a7ef98349f50b2da75e01856a1fc0aa751de57",
+    "sfc_trace": "511735f1cc64d9dc219daa237cf6565b1798be6480c44fd34261fe76925df4c5",
+    "live_adapter": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55",
+    "sfc_rules": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c",
+    "sfc_final": "2645f8315e026d5b7d4747f786d46bbda09e3406efcf52b928469c29a45c92ec",
+    "ps1_final": "db9918e5b072ddf800d39b45368eb9ae9bff084da7c2385125bd40fedaa9adea",
+    "variant": "14c58ddf434c08474f5a548092b9f0e1308188e537c7b183bb2411d2c45f2466",
+    "conditions": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263",
+    "selection": "19aa721669682dc0c75f9c3b0ff264aef8025ea7d572cc0e905f7f9da02d80e6",
+    "natural": "8f7788aa1183827a70d7ac0e4e88467d68c7a601668c5580cf931dcb7b06dcf4",
+    "live_report": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5",
+    "space_contract": "872a024be6ce7b7c7e2b34c24e7aaf1214361da28f56931a19e0266d4f792950",
+    "gm_ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "gm_saved": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a",
+    "first_scene": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb",
+    "resources_report": "db0ab3d688c4d65d7f74090d3ea3744bafac6902e7b444e0ad59aa971c629f75",
+    "surcharge_report": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a",
+    "spirit_report": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+  },
+  "exact_old_extractor_reproduction": true,
+  "original_ps1": {
+    "actor_map_slots": [
+      62,
+      7
+    ],
+    "pilot_actual_ids": [
+      322,
+      170
+    ],
+    "robot_ids": [
+      224,
+      211
+    ],
+    "weapon_ids": [
+      825,
+      784
+    ],
+    "weapon_slots": [
+      1,
+      2
+    ],
+    "level": [
+      4,
+      2
+    ],
+    "morale": [
+      100,
+      100
+    ],
+    "hp_before": [
+      800,
+      900
+    ],
+    "en_before": [
+      91,
+      80
+    ],
+    "distance": 1,
+    "native_damage": [
+      336,
+      326
+    ],
+    "sfc_current_state_equivalence": false
+  },
+  "sfc_actors": [
+    {
+      "source_ps1_map_slot": 62,
+      "robot_candidates": [
+        {
+          "id": 135,
+          "text": "ドラッツェ",
+          "rom_offset": "0x363c4",
+          "sha256": "c51fb16a4bc48386f660be856ad8d28cdfda960bab7fea6f4de801b1f5451f4a"
+        }
+      ],
+      "pilot_candidates": [
+        {
+          "id": 161,
+          "text": "DC兵士",
+          "rom_offset": "0x359c6",
+          "sha256": "9fbb3664cbd11cd8fa367fe0f773e0517c8af55466cacb073f378a876f03bcc0"
+        },
+        {
+          "id": 169,
+          "text": "DC兵士",
+          "rom_offset": "0x359fa",
+          "sha256": "9fbb3664cbd11cd8fa367fe0f773e0517c8af55466cacb073f378a876f03bcc0"
+        }
+      ],
+      "pilot_unique_record_count": 1,
+      "pilot_record_alias_warning": true,
+      "weapon_same_name_candidate_ids": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        107
+      ],
+      "mounted_weapon_ids": [
+        51,
+        61
+      ],
+      "weapon_mounted_candidate_ids": [
+        51
+      ],
+      "records": {
+        "pilot": "0x20e58",
+        "robot": "0x22197",
+        "weapon": "0x23479"
+      },
+      "level_evaluated": 4,
+      "growth_terms": 4,
+      "level_policy": "Diagnostic evaluation at observed PS1 live level; campaign initial-level policy is not selected.",
+      "morale": 100,
+      "stats": {
+        "piloting": 34,
+        "accuracy": 61,
+        "attack": 17,
+        "reaction": 59,
+        "sp": 58,
+        "intuition": 160,
+        "hp_max": 800,
+        "en_max": 100,
+        "limit": 115,
+        "armor_raw": 8,
+        "weapon_base_power": 350,
+        "weapon_accuracy_unsigned": 130,
+        "size_bits_from_record_plus4": 16,
+        "size_percent": 100
+      },
+      "derived": {
+        "attack_byte": 17,
+        "attack_scaled": 170,
+        "defense_value": 173,
+        "accuracy_value": 221,
+        "evasion_value": 253
+      },
+      "terrain_rank_vectors": {
+        "pilot": [
+          6,
+          6,
+          6,
+          6,
+          0
+        ],
+        "robot": [
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        "weapon": [
+          0,
+          7,
+          7,
+          6,
+          0
+        ]
+      },
+      "terrain_translation": {
+        "ps1_slot": 3,
+        "ps1_ui_label": "宇",
+        "sfc_slot": 1,
+        "sfc_ui_label": "宇宙",
+        "tile_damage_percent": 100,
+        "tile_hit_percent": 100,
+        "sfc_exact_tile_class": null,
+        "sfc_reference_terrain_scope": {
+          "scenario_index": 0,
+          "tileset_selector": 2,
+          "raw_class_domain": "0..63 via original producer; relevant stream max49"
+        },
+        "sfc_tile_class_candidates": [
+          24,
+          36,
+          37,
+          38
+        ],
+        "tile_coefficient_basis": "Source-derived agreement of all same-label SFC space candidates; not neutral injection",
+        "joint_percent": 95,
+        "weapon_percent": 100,
+        "basis": "Original status-template labels plus original field output order; see terrain-semantics evidence. No numeric rank equality was assumed."
+      },
+      "weapon_stage_source": 3,
+      "weapon_upgrade_policy": "exclude_on_both_sides",
+      "weapon_upgrade_contribution_to_sfc_power": 0,
+      "weapon_power_for_sfc_core": 350,
+      "unresolved": [
+        "shield_and_other_final_rule_mapping"
+      ],
+      "prepared_numeric_core_complete": true,
+      "final_rules_complete": false
+    },
+    {
+      "source_ps1_map_slot": 7,
+      "robot_candidates": [
+        {
+          "id": 115,
+          "text": "GM",
+          "rom_offset": "0x36375",
+          "sha256": "dd61fb7f35d0c979a2d5ebf6bc89feecb7b6a9469d444fd9d2280c4bbd89186e"
+        }
+      ],
+      "pilot_candidates": [
+        {
+          "id": 20,
+          "text": "ハヤト コバヤシ",
+          "rom_offset": "0x35540",
+          "sha256": "914c255e3ca7066dc48cc6ea68c401299a30320b5770cbb89e78d064d7ad579c"
+        }
+      ],
+      "pilot_unique_record_count": 1,
+      "pilot_record_alias_warning": false,
+      "weapon_same_name_candidate_ids": [
+        178
+      ],
+      "mounted_weapon_ids": [
+        362,
+        51,
+        178
+      ],
+      "weapon_mounted_candidate_ids": [
+        178
+      ],
+      "records": {
+        "pilot": "0x2031a",
+        "robot": "0x21f11",
+        "weapon": "0x23a6d"
+      },
+      "level_evaluated": 2,
+      "growth_terms": 2,
+      "level_policy": "Diagnostic evaluation at observed PS1 live level; campaign initial-level policy is not selected.",
+      "morale": 100,
+      "stats": {
+        "piloting": 33,
+        "accuracy": 54,
+        "attack": 16,
+        "reaction": 54,
+        "sp": 54,
+        "intuition": 165,
+        "hp_max": 900,
+        "en_max": 80,
+        "limit": 105,
+        "armor_raw": 10,
+        "weapon_base_power": 420,
+        "weapon_accuracy_unsigned": 120,
+        "size_bits_from_record_plus4": 16,
+        "size_percent": 100
+      },
+      "derived": {
+        "attack_byte": 16,
+        "attack_scaled": 160,
+        "defense_value": 187,
+        "accuracy_value": 219,
+        "evasion_value": 252
+      },
+      "terrain_rank_vectors": {
+        "pilot": [
+          4,
+          6,
+          6,
+          3,
+          0
+        ],
+        "robot": [
+          3,
+          6,
+          6,
+          3,
+          0
+        ],
+        "weapon": [
+          7,
+          7,
+          7,
+          0,
+          0
+        ]
+      },
+      "terrain_translation": {
+        "ps1_slot": 3,
+        "ps1_ui_label": "宇",
+        "sfc_slot": 1,
+        "sfc_ui_label": "宇宙",
+        "tile_damage_percent": 100,
+        "tile_hit_percent": 100,
+        "sfc_exact_tile_class": null,
+        "sfc_reference_terrain_scope": {
+          "scenario_index": 0,
+          "tileset_selector": 2,
+          "raw_class_domain": "0..63 via original producer; relevant stream max49"
+        },
+        "sfc_tile_class_candidates": [
+          24,
+          36,
+          37,
+          38
+        ],
+        "tile_coefficient_basis": "Source-derived agreement of all same-label SFC space candidates; not neutral injection",
+        "joint_percent": 90,
+        "weapon_percent": 100,
+        "basis": "Original status-template labels plus original field output order; see terrain-semantics evidence. No numeric rank equality was assumed."
+      },
+      "weapon_stage_source": 0,
+      "weapon_upgrade_policy": "exclude_on_both_sides",
+      "weapon_upgrade_contribution_to_sfc_power": 0,
+      "weapon_power_for_sfc_core": 420,
+      "unresolved": [
+        "shield_and_other_final_rule_mapping"
+      ],
+      "prepared_numeric_core_complete": true,
+      "final_rules_complete": false
+    }
+  ],
+  "sfc_exchanges": [
+    {
+      "attacker_map_slot": 62,
+      "defender_map_slot": 7,
+      "damage_core_inputs": {
+        "attack_byte": 17,
+        "weapon_power": 350,
+        "weapon_percent": 100,
+        "attack_percent": 95,
+        "attack_morale": 100,
+        "defense_value": 187,
+        "defense_percent": 90,
+        "defense_morale": 100,
+        "tile_percent": 100
+      },
+      "hit_inputs": {
+        "weapon_accuracy": 130,
+        "attacker_accuracy": 221,
+        "defender_evasion": 252,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "sfc_core_before_tile": 325,
+      "pre_tile_scope": "Product subtraction and /10000 endpoint only; not a final battle result.",
+      "sfc_expected_damage_core": 325,
+      "sfc_expected_hit_core": 99,
+      "readiness": {
+        "prepared_damage_core": true,
+        "prepared_hit_core": true,
+        "final_damage_and_flags": false,
+        "hit_miss_resolution": false,
+        "live_game_connection": false
+      },
+      "final_damage": null,
+      "final_hit_miss": null,
+      "status": "Source-derived core inputs with user-selected exclusion of weapon upgrades on both sides. Final rules/RNG and live connection are separate gates."
+    },
+    {
+      "attacker_map_slot": 7,
+      "defender_map_slot": 62,
+      "damage_core_inputs": {
+        "attack_byte": 16,
+        "weapon_power": 420,
+        "weapon_percent": 100,
+        "attack_percent": 90,
+        "attack_morale": 100,
+        "defense_value": 173,
+        "defense_percent": 95,
+        "defense_morale": 100,
+        "tile_percent": 100
+      },
+      "hit_inputs": {
+        "weapon_accuracy": 120,
+        "attacker_accuracy": 219,
+        "defender_evasion": 253,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "sfc_core_before_tile": 357,
+      "pre_tile_scope": "Product subtraction and /10000 endpoint only; not a final battle result.",
+      "sfc_expected_damage_core": 357,
+      "sfc_expected_hit_core": 86,
+      "readiness": {
+        "prepared_damage_core": true,
+        "prepared_hit_core": true,
+        "final_damage_and_flags": false,
+        "hit_miss_resolution": false,
+        "live_game_connection": false
+      },
+      "final_damage": null,
+      "final_hit_miss": null,
+      "status": "Source-derived core inputs with user-selected exclusion of weapon upgrades on both sides. Final rules/RNG and live connection are separate gates."
+    }
+  ],
+  "sfc_weapon_eligibility_subset": [
+    {
+      "robot_id": 135,
+      "weapon_id": 51,
+      "slot": 0,
+      "mount": 8243,
+      "ammo_group": 8,
+      "initial_ammo": 0,
+      "base_en": 0,
+      "threshold_byte9": 0,
+      "range_record4": 1,
+      "record0": 64,
+      "target_mask": 3576,
+      "space_raw_mask_offset": 6,
+      "target_mask_word": 56,
+      "target_mask_intersection": 56,
+      "incoming_known_en20_attribute": false,
+      "ordinary_candidate_branch_sign_bit": false
+    },
+    {
+      "robot_id": 115,
+      "weapon_id": 178,
+      "slot": 2,
+      "mount": 1202,
+      "ammo_group": 1,
+      "initial_ammo": 8,
+      "base_en": 0,
+      "threshold_byte9": 0,
+      "range_record4": 3,
+      "record0": 32,
+      "target_mask": 511,
+      "space_raw_mask_offset": 6,
+      "target_mask_word": 56,
+      "target_mask_intersection": 56,
+      "incoming_known_en20_attribute": true,
+      "ordinary_candidate_branch_sign_bit": false
+    }
+  ],
+  "closed_subset": [
+    "Both mounted SFC weapons use the already-known normal target branch (record0 bit80 clear)",
+    "For SFC raw category offset6, both masks intersect0038; Freeze34 does not",
+    "The original PS1 pair is at distance1, within raw SFC maximum ranges1/3 if the same coordinate relation is retained",
+    "Base EN and record9 thresholds are0; Saber group8 bypasses the known ammo gate",
+    "Existing full actor/growth/core extractor reproduces325/357 damage cores and99/86 hit cores exactly"
+  ],
+  "not_closed": [
+    "SFC runtime selected-list/cache membership and natural target acceptance for this pair",
+    "SFC source relation fields, range/target state and full local gate/counter-caller preconditions at the corresponding progress point",
+    "GM weapon178 current ammo at1B06+unit_byte_index+offset[group1]; initial8 and native PS1 ammo are not that value",
+    "Incoming weapon178 bit20 is set: defender1907 bit80 and currentEN1786>=20 could trigger known damage-zero/EN20; total cost0 is not proved",
+    "Both original PS1 robots are shield-eligible, but only the enemy pilot has active special60 (GM pilot has no active special); original net outcomes do not prove all transformed-core modifiers neutral",
+    "SFC status, hit/critical RNG ownership, resolved outcomes, final flag/special mapping and exactly-once native connection"
+  ],
+  "unproven_scope_note": "The list above records gaps in existing evidence. It does not require replaying the identical natural SFC campaign state as a prerequisite for a PS1-map-preserving port.",
+  "next_bounded_design_questions": [
+    "Which existing PS1 live actor, action, ammo, status and defense fields can be mapped into the selected SFC rules without inventing values?",
+    "Can the already-observed PS1 current ammo be processed under the SFC resource rules with explicit ownership and legality checks?",
+    "Which target/defense and hit/critical conditions are strictly required for this one supported native exchange, and which belong only to generalization?"
+  ],
+  "native_minimum_requirements_status": "Separate follow-on design gate; not inferred from absence of a same-progress natural SFC snapshot",
+  "future_generalization_not_required_for_single_gate": [
+    "Other actor identities, arbitrary weapons, other map/category modes and all pilot aliases",
+    "Campaign-wide starting-level policy, maximum-EN rebalance and save-wide stage migration",
+    "All special abilities, all hit/miss/kill branches, arbitrary enemy and weapon search"
+  ],
+  "native_profile_accepted": false,
+  "native_expected_final_damage": null,
+  "conditional_neutral_damage": [
+    325,
+    357
+  ],
+  "conditional_neutral_hp_after_by_actor": [
+    443,
+    575
+  ],
+  "scope": "Only this existing GM/Saber exchange; no other weapon, enemy or fresh fixture search"
+}

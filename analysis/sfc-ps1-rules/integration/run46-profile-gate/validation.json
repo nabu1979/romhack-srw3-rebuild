@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "host_tests": {
+    "normal": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "optimized": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "exact_input_reextraction": true,
+  "independent_existing_sfc_core_model_agreement": true,
+  "run46_gate": "BLOCKED_SFC_TARGET_CATEGORY",
+  "gm_gate": "BETTER_CATEGORY_CANDIDATE_BUT_SFC_LEGALITY_UNPROVEN",
+  "new_game_execution": false,
+  "new_cpu_execution": false,
+  "originals_and_existing_save_unchanged": true,
+  "original_code_or_native_payload_written": false,
+  "only_self_authored_scalar_outputs": true,
+  "output_sha256": {
+    "derive_inputs.py": "6e88f9a20ba7c4eb9a194d3581768794770d476334dcec37b923d3a4f21608a4",
+    "compare_gm.py": "ff3c6dcc8cf1a1ebff2de1a68355ccda6ac0de4f41acf23662252d6f9e54730a",
+    "test_inputs.py": "65accb13d94e0f6856329bc7c7478da69447e031353baf842938834930a86d11",
+    "source-pins.json": "3cf3f34692155e905bfb3eaba7f7343b1271e5cbacba5dce0a6cd8695f2b9368",
+    "run46-profile.json": "afcb15d761334062c9daa497fbf167b6db4f864414b84f0cc13ec88fb45dbdd6",
+    "gm-comparison.json": "c3a23f4110f2fadab97e9b8e40473a7abb7c4c9ec0de2758e7604d512621b98f",
+    "README.md": "4ded631b371bd803a807cee0c32a0fe5a29e87bec6d2db887a81668e83d70632"
+  }
+}

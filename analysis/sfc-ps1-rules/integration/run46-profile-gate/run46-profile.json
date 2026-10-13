@@ -1,0 +1,884 @@
+{
+  "schema_version": 1,
+  "case": "run46_freeze_exchange_read_only_diagnostic",
+  "gate": "BLOCKED_SFC_TARGET_CATEGORY",
+  "native_profile_accepted": false,
+  "calculated_damage_is_eligibility_bypassed_diagnostic": true,
+  "native_expected_damage": null,
+  "source_sha256": {
+    "rom": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "exe": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "ram": "317c1dbff384814dd0ffdd2cb131ee05288f0a86afd713b4527d2126230f6979",
+    "events": "31bbca2380540574de6ffa6d550fb67a6dfb2275d80a393283b9f0b27f53a845",
+    "final": "0df79ac9e66aeca77c13978ce2661947020f3d387be932483d5d09d9b8cfc04a",
+    "run": "4f9705e7a4a3099104752100b7a7ef98349f50b2da75e01856a1fc0aa751de57",
+    "sfc_trace": "511735f1cc64d9dc219daa237cf6565b1798be6480c44fd34261fe76925df4c5",
+    "live_adapter": "e6e046750d285eaee070de0deea96fdfa36e907f05ad4160dcb57c0b8b88bc55",
+    "sfc_rules": "9af7be0ae4fa3c11fe6c6fba7b9dfc22044b5265b7ce3ec88b7cd16d2c77ad7c",
+    "sfc_final": "2645f8315e026d5b7d4747f786d46bbda09e3406efcf52b928469c29a45c92ec",
+    "ps1_final": "db9918e5b072ddf800d39b45368eb9ae9bff084da7c2385125bd40fedaa9adea",
+    "variant": "14c58ddf434c08474f5a548092b9f0e1308188e537c7b183bb2411d2c45f2466",
+    "conditions": "b02c32871167f1e76fce1bc1f4ee3d0568010337e323234f5f012565e2bd7263",
+    "selection": "19aa721669682dc0c75f9c3b0ff264aef8025ea7d572cc0e905f7f9da02d80e6",
+    "natural": "8f7788aa1183827a70d7ac0e4e88467d68c7a601668c5580cf931dcb7b06dcf4",
+    "live_report": "2239aa59080f6b07ab9ed92c4d467d57830f40b8f6f4c0978af5a2d74f299aa5",
+    "space_contract": "872a024be6ce7b7c7e2b34c24e7aaf1214361da28f56931a19e0266d4f792950",
+    "gm_ram": "80b650dc73976f26c4b113fcafabd72c03f2ed916a2227f4718c4bddbd512878",
+    "gm_saved": "67117fa7515a4102844d70bbeefc2d8f877b4ff71a3f4502134acf0d7b47fc1a",
+    "first_scene": "94745dd71a91a8cfe6816dd4a7d46ff70afd065333353327b88ffa53065350fb",
+    "resources_report": "db0ab3d688c4d65d7f74090d3ea3744bafac6902e7b444e0ad59aa971c629f75",
+    "surcharge_report": "6ddced5a90a4b0c5e3bd39d816ab4ba4009b2b997eb4dec98fcd32a97b684a7a",
+    "spirit_report": "12a02b8142d25f75e6625f19d23bfde32b78d72ef8b7608ae0ab1f951b4f6e35"
+  },
+  "inputs_unchanged": true,
+  "new_game_or_cpu_execution": false,
+  "new_original_code_branch_analysis": false,
+  "source_or_save_writes": false,
+  "ps1_actors": [
+    {
+      "map_slot": 4,
+      "robot_slot": 2,
+      "robot_id": 30,
+      "pilot_slot": 2,
+      "pilot_id": 85,
+      "level": 6,
+      "morale": 100,
+      "hp_current": 3000,
+      "en_current": 175,
+      "machine_upgrade_stages": {
+        "hp": 0,
+        "en": 0,
+        "armor": 0,
+        "limit": 0,
+        "dex": 0
+      },
+      "upper_status_bits": 0,
+      "status_word": 65535,
+      "pilot": {
+        "record_address": "0x8002939c",
+        "level": 6,
+        "growth_terms": 5,
+        "base_plus_growth": [
+          112,
+          94,
+          101,
+          102,
+          101,
+          161,
+          68
+        ],
+        "base_plus_growth_only": true,
+        "active_special_ids": [
+          78
+        ],
+        "terrain_ranks": [
+          4,
+          3,
+          4,
+          3
+        ]
+      },
+      "special_stat_dispatch": [
+        {
+          "id": 78,
+          "target": "0x800b4604",
+          "scope": "base-stat no-op only; final effects unresolved"
+        }
+      ],
+      "robot": {
+        "hp_max": 3000,
+        "en_max": 180,
+        "armor": 230,
+        "limit": 155,
+        "terrain_ranks": [
+          4,
+          3,
+          0,
+          3
+        ],
+        "shield_eligible": false
+      },
+      "weapon": {
+        "id": 120,
+        "slot": 0,
+        "stage": 0,
+        "base_power": 400,
+        "upgrade_gain": 0,
+        "effective_power": 400,
+        "pilot_attack_selector": 0,
+        "environment_source_class": 0,
+        "terrain_ranks": [
+          3,
+          0,
+          3,
+          2
+        ]
+      },
+      "terrain": {
+        "global_mode": 9,
+        "movement_state": 1,
+        "x": 4,
+        "y": 15,
+        "tile": 24,
+        "tile_class": 129,
+        "selected_native_slot": 3,
+        "native_tile_damage": 100,
+        "native_tile_hit": 100
+      }
+    },
+    {
+      "map_slot": 63,
+      "robot_slot": 21,
+      "robot_id": 224,
+      "pilot_slot": 21,
+      "pilot_id": 320,
+      "level": 4,
+      "morale": 100,
+      "hp_current": 800,
+      "en_current": 95,
+      "machine_upgrade_stages": {
+        "hp": 0,
+        "en": 0,
+        "armor": 0,
+        "limit": 0,
+        "dex": 0
+      },
+      "upper_status_bits": 0,
+      "status_word": 65535,
+      "pilot": {
+        "record_address": "0x8002b37b",
+        "level": 4,
+        "growth_terms": 3,
+        "base_plus_growth": [
+          76,
+          76,
+          93,
+          83,
+          108,
+          157,
+          25
+        ],
+        "base_plus_growth_only": true,
+        "active_special_ids": [
+          60
+        ],
+        "terrain_ranks": [
+          4,
+          2,
+          4,
+          4
+        ]
+      },
+      "special_stat_dispatch": [
+        {
+          "id": 60,
+          "target": "0x800b4604",
+          "scope": "base-stat no-op only; final effects unresolved"
+        }
+      ],
+      "robot": {
+        "hp_max": 800,
+        "en_max": 100,
+        "armor": 80,
+        "limit": 160,
+        "terrain_ranks": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "shield_eligible": true
+      },
+      "weapon": {
+        "id": 825,
+        "slot": 1,
+        "stage": 3,
+        "base_power": 350,
+        "upgrade_gain": 150,
+        "effective_power": 500,
+        "pilot_attack_selector": 0,
+        "environment_source_class": 1,
+        "terrain_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "terrain": {
+        "global_mode": 9,
+        "movement_state": 1,
+        "x": 3,
+        "y": 15,
+        "tile": 24,
+        "tile_class": 129,
+        "selected_native_slot": 3,
+        "native_tile_damage": 100,
+        "native_tile_hit": 100
+      }
+    }
+  ],
+  "original_ps1_reconstruction": [
+    {
+      "attacker_map_slot": 4,
+      "defender_map_slot": 63,
+      "attacker_environment_map_slot": 4,
+      "attacker_slot": 3,
+      "defender_and_weapon_slot": 3,
+      "inputs": {
+        "weapon_power": 400,
+        "weapon_percent": 70,
+        "pilot_attack": 112,
+        "attack_morale": 100,
+        "attack_percent": 100,
+        "armor": 80,
+        "defense_morale": 100,
+        "defense_percent": 120,
+        "tile_percent": 100
+      },
+      "model": {
+        "attack_steps": [
+          280,
+          313,
+          313,
+          313
+        ],
+        "defense_steps": [
+          80,
+          96
+        ],
+        "core_before_native_clamp": 217,
+        "ordinary_return": 217
+      }
+    },
+    {
+      "attacker_map_slot": 63,
+      "defender_map_slot": 4,
+      "attacker_environment_map_slot": 4,
+      "attacker_slot": 3,
+      "defender_and_weapon_slot": 3,
+      "inputs": {
+        "weapon_power": 500,
+        "weapon_percent": 100,
+        "pilot_attack": 76,
+        "attack_morale": 100,
+        "attack_percent": 120,
+        "armor": 230,
+        "defense_morale": 100,
+        "defense_percent": 100,
+        "tile_percent": 100
+      },
+      "model": {
+        "attack_steps": [
+          500,
+          380,
+          380,
+          456
+        ],
+        "defense_steps": [
+          230,
+          230
+        ],
+        "core_before_native_clamp": 226,
+        "ordinary_return": 226
+      }
+    }
+  ],
+  "original_ps1_observation": [
+    {
+      "side": 0,
+      "damage": 217,
+      "flags": 2,
+      "event_sequence": 5,
+      "observed_post_special_net_matches_native_core": true
+    },
+    {
+      "side": 1,
+      "damage": 226,
+      "flags": 3,
+      "event_sequence": 6,
+      "observed_post_special_net_matches_native_core": true
+    }
+  ],
+  "sfc_diagnostic_actors": [
+    {
+      "source_ps1_map_slot": 4,
+      "robot_id": 36,
+      "pilot_candidate_ids": [
+        45
+      ],
+      "pilot_record_alias_warning": false,
+      "weapon_id": 34,
+      "weapon_slot": 4,
+      "stat_record_offsets": {
+        "pilot": "0x2052d",
+        "robot": "0x21562",
+        "weapon": "0x233ad"
+      },
+      "level_evaluated": 6,
+      "growth_terms": 6,
+      "level_policy": "Observed PS1 current-level diagnostic only; no campaign initial-level policy",
+      "growth_evidence": {
+        "pilot_id": 45,
+        "record_rom_offset": "0x2052d",
+        "growth_descriptor": "0x928",
+        "fields": [
+          {
+            "record_offset": "0x11",
+            "group": 4,
+            "pattern": 0,
+            "base": 110,
+            "at_steps": {
+              "6": 122
+            }
+          },
+          {
+            "record_offset": "0x10",
+            "group": 3,
+            "pattern": 5,
+            "base": 50,
+            "at_steps": {
+              "6": 58
+            }
+          },
+          {
+            "record_offset": "0xf",
+            "group": 2,
+            "pattern": 4,
+            "base": 32,
+            "at_steps": {
+              "6": 49
+            }
+          },
+          {
+            "record_offset": "0xe",
+            "group": 1,
+            "pattern": 4,
+            "base": 55,
+            "at_steps": {
+              "6": 74
+            }
+          },
+          {
+            "record_offset": "0xd",
+            "group": 0,
+            "pattern": 0,
+            "base": 32,
+            "at_steps": {
+              "6": 38
+            }
+          }
+        ],
+        "note": "steps is the RAM level byte passed directly; visible level correspondence and names not asserted"
+      },
+      "morale": 100,
+      "stats": {
+        "piloting": 38,
+        "accuracy": 74,
+        "attack": 49,
+        "reaction": 58,
+        "sp": 122,
+        "intuition": 169,
+        "hp_max": 3000,
+        "en_max": 200,
+        "limit": 115,
+        "armor_raw": 30,
+        "weapon_base_power": 400,
+        "weapon_accuracy_unsigned": 140,
+        "size_percent": 100
+      },
+      "derived": {
+        "attack_byte": 49,
+        "attack_scaled": 490,
+        "defense_value": 396,
+        "accuracy_value": 243,
+        "evasion_value": 265
+      },
+      "terrain_rank_vectors": {
+        "pilot": [
+          6,
+          6,
+          7,
+          4,
+          0
+        ],
+        "robot": [
+          2,
+          5,
+          7,
+          4,
+          0
+        ],
+        "weapon": [
+          4,
+          0,
+          7,
+          0,
+          0
+        ]
+      },
+      "terrain_translation": {
+        "joint_percent": 85,
+        "weapon_percent": 0,
+        "semantic": "space",
+        "ps1_slot": 3,
+        "sfc_slot": 1,
+        "ps1_tile_label": "宇宙空間",
+        "sfc_tile_label": "宇宙",
+        "sfc_exact_tile_class": null,
+        "sfc_scope": {
+          "scenario_index": 0,
+          "tileset_selector": 2,
+          "raw_class_domain": "0..63 via original producer; relevant stream max49"
+        },
+        "sfc_same_label_class_candidates": [
+          24,
+          36,
+          37,
+          38
+        ],
+        "sfc_candidate_tile_damage_percent": 100,
+        "sfc_candidate_tile_hit_percent": 100,
+        "tile_damage_percent": 100,
+        "tile_hit_percent": 100,
+        "coefficient_basis": "Source-derived agreement of all same-label SFC space candidates; not neutral injection",
+        "scope": "Bounded semantic coefficient consensus proven; exact class remains nonunique.",
+        "source_sha256": {
+          "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+          "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+        },
+        "source_verification": "Exact source hashes and selected original pointer/coefficients assertions passed"
+      },
+      "weapon_power_for_sfc_core": 400,
+      "weapon_upgrade_policy": "exclude_on_both_sides",
+      "weapon_upgrade_contribution": 0
+    },
+    {
+      "source_ps1_map_slot": 63,
+      "robot_id": 135,
+      "pilot_candidate_ids": [
+        161,
+        169
+      ],
+      "pilot_record_alias_warning": true,
+      "weapon_id": 51,
+      "weapon_slot": 0,
+      "stat_record_offsets": {
+        "pilot": "0x20e58",
+        "robot": "0x22197",
+        "weapon": "0x23479"
+      },
+      "level_evaluated": 4,
+      "growth_terms": 4,
+      "level_policy": "Observed PS1 current-level diagnostic only; no campaign initial-level policy",
+      "growth_evidence": {
+        "pilot_id": 161,
+        "record_rom_offset": "0x20e58",
+        "growth_descriptor": "0xa00",
+        "fields": [
+          {
+            "record_offset": "0x11",
+            "group": 4,
+            "pattern": 0,
+            "base": 50,
+            "at_steps": {
+              "4": 58
+            }
+          },
+          {
+            "record_offset": "0x10",
+            "group": 3,
+            "pattern": 0,
+            "base": 55,
+            "at_steps": {
+              "4": 59
+            }
+          },
+          {
+            "record_offset": "0xf",
+            "group": 2,
+            "pattern": 0,
+            "base": 10,
+            "at_steps": {
+              "4": 17
+            }
+          },
+          {
+            "record_offset": "0xe",
+            "group": 1,
+            "pattern": 5,
+            "base": 50,
+            "at_steps": {
+              "4": 61
+            }
+          },
+          {
+            "record_offset": "0xd",
+            "group": 0,
+            "pattern": 0,
+            "base": 30,
+            "at_steps": {
+              "4": 34
+            }
+          }
+        ],
+        "note": "steps is the RAM level byte passed directly; visible level correspondence and names not asserted"
+      },
+      "morale": 100,
+      "stats": {
+        "piloting": 34,
+        "accuracy": 61,
+        "attack": 17,
+        "reaction": 59,
+        "sp": 58,
+        "intuition": 160,
+        "hp_max": 800,
+        "en_max": 100,
+        "limit": 115,
+        "armor_raw": 8,
+        "weapon_base_power": 350,
+        "weapon_accuracy_unsigned": 130,
+        "size_percent": 100
+      },
+      "derived": {
+        "attack_byte": 17,
+        "attack_scaled": 170,
+        "defense_value": 173,
+        "accuracy_value": 221,
+        "evasion_value": 253
+      },
+      "terrain_rank_vectors": {
+        "pilot": [
+          6,
+          6,
+          6,
+          6,
+          0
+        ],
+        "robot": [
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        "weapon": [
+          0,
+          7,
+          7,
+          6,
+          0
+        ]
+      },
+      "terrain_translation": {
+        "joint_percent": 95,
+        "weapon_percent": 100,
+        "semantic": "space",
+        "ps1_slot": 3,
+        "sfc_slot": 1,
+        "ps1_tile_label": "宇宙空間",
+        "sfc_tile_label": "宇宙",
+        "sfc_exact_tile_class": null,
+        "sfc_scope": {
+          "scenario_index": 0,
+          "tileset_selector": 2,
+          "raw_class_domain": "0..63 via original producer; relevant stream max49"
+        },
+        "sfc_same_label_class_candidates": [
+          24,
+          36,
+          37,
+          38
+        ],
+        "sfc_candidate_tile_damage_percent": 100,
+        "sfc_candidate_tile_hit_percent": 100,
+        "tile_damage_percent": 100,
+        "tile_hit_percent": 100,
+        "coefficient_basis": "Source-derived agreement of all same-label SFC space candidates; not neutral injection",
+        "scope": "Bounded semantic coefficient consensus proven; exact class remains nonunique.",
+        "source_sha256": {
+          "ps1": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+          "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+        },
+        "source_verification": "Exact source hashes and selected original pointer/coefficients assertions passed"
+      },
+      "weapon_power_for_sfc_core": 350,
+      "weapon_upgrade_policy": "exclude_on_both_sides",
+      "weapon_upgrade_contribution": 0
+    }
+  ],
+  "sfc_diagnostic_exchanges": [
+    {
+      "attacker_map_slot": 4,
+      "defender_map_slot": 63,
+      "damage_core_inputs": {
+        "attack_byte": 49,
+        "weapon_power": 400,
+        "weapon_percent": 0,
+        "attack_percent": 85,
+        "attack_morale": 100,
+        "defense_value": 173,
+        "defense_percent": 95,
+        "defense_morale": 100,
+        "tile_percent": 100
+      },
+      "hit_inputs": {
+        "weapon_accuracy": 140,
+        "attacker_accuracy": 243,
+        "defender_evasion": 253,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "sfc_core_before_tile": 252,
+      "pre_tile_scope": "Product subtraction and /10000 endpoint only; not a final battle result.",
+      "sfc_expected_damage_core": 252,
+      "sfc_expected_hit_core": 130,
+      "readiness": {
+        "prepared_damage_core": true,
+        "prepared_hit_core": true,
+        "final_damage_and_flags": false,
+        "hit_miss_resolution": false,
+        "live_game_connection": false
+      },
+      "final_damage": null,
+      "final_hit_miss": null,
+      "status": "Source-derived core inputs with user-selected exclusion of weapon upgrades on both sides. Final rules/RNG and live connection are separate gates."
+    },
+    {
+      "attacker_map_slot": 63,
+      "defender_map_slot": 4,
+      "damage_core_inputs": {
+        "attack_byte": 17,
+        "weapon_power": 350,
+        "weapon_percent": 100,
+        "attack_percent": 95,
+        "attack_morale": 100,
+        "defense_value": 396,
+        "defense_percent": 85,
+        "defense_morale": 100,
+        "tile_percent": 100
+      },
+      "hit_inputs": {
+        "weapon_accuracy": 130,
+        "attacker_accuracy": 221,
+        "defender_evasion": 265,
+        "size_percent": 100,
+        "tile_hit_percent": 100
+      },
+      "sfc_core_before_tile": 157,
+      "pre_tile_scope": "Product subtraction and /10000 endpoint only; not a final battle result.",
+      "sfc_expected_damage_core": 157,
+      "sfc_expected_hit_core": 86,
+      "readiness": {
+        "prepared_damage_core": true,
+        "prepared_hit_core": true,
+        "final_damage_and_flags": false,
+        "hit_miss_resolution": false,
+        "live_game_connection": false
+      },
+      "final_damage": null,
+      "final_hit_miss": null,
+      "status": "Source-derived core inputs with user-selected exclusion of weapon upgrades on both sides. Final rules/RNG and live connection are separate gates."
+    }
+  ],
+  "sfc_target_category_gate": {
+    "saved_relation_compatible_target_count": 16,
+    "all_selected_rows_verified": true,
+    "unique_observed_conditions": {
+      "flags_word_1306": 1856,
+      "selector_0e9b": 2,
+      "combat_decoded_slot": 1,
+      "target_mask_offset": 6,
+      "target_mask": 56,
+      "weapon_mask": 452,
+      "intersection": 0,
+      "natural_first_rejection": "distance",
+      "natural_target_mask_executed": false
+    },
+    "selected_dratze_initial_rows": [
+      {
+        "saved_unit_byte_index": 72,
+        "position": [
+          22,
+          15
+        ],
+        "first_scene_robot_id": 135,
+        "first_scene_pilot_id": 161,
+        "first_scene_level": 4,
+        "scene_record_file": "0x302c0",
+        "same_category_mask_intersection": 0,
+        "identity_basis": "Unique matching existing first-scene coordinates; not a newly decoded runtime robot-ID field"
+      },
+      {
+        "saved_unit_byte_index": 74,
+        "position": [
+          22,
+          17
+        ],
+        "first_scene_robot_id": 135,
+        "first_scene_pilot_id": 161,
+        "first_scene_level": 4,
+        "scene_record_file": "0x302c8",
+        "same_category_mask_intersection": 0,
+        "identity_basis": "Unique matching existing first-scene coordinates; not a newly decoded runtime robot-ID field"
+      }
+    ],
+    "shared_field": "SFC $1307+unit byte index; high byte of observed word1306",
+    "existing_combat_consumer": "009CD1..009D1E: Y=7-((byte>>1)&7); decoded slot=Y-3; mode3 override unchanged",
+    "existing_selection_consumer": "009A1C..009A3A: byte&0E selects mask, AND weapon mask01C4",
+    "ui_semantic": "Existing SFC status-template proof identifies decoded slot1 as space",
+    "result": "blocked",
+    "conditional": "With these same category fields, bringing a target within range still fails its target mask",
+    "natural_observation": "All 16 were rejected at distance before the target-mask consumer; no movement or acceptance was run",
+    "scope": "Same-field static connection plus saved natural rows, not general all-map category proof"
+  },
+  "conditional_final_equality": [
+    {
+      "core": 252,
+      "current_hp": 800,
+      "ps1_tail": 252,
+      "ps1_final": {
+        "input": 252,
+        "after_spirit": 252,
+        "after_critical": 252,
+        "after_defend": 252,
+        "after_special_gates": 252,
+        "after_positive_minimum": 252,
+        "after_mercy": 252,
+        "final_register": 252,
+        "stored_primary": 252,
+        "stored_secondary": 252,
+        "result_flags": 2
+      },
+      "sfc_final": {
+        "after_defend": 252,
+        "after_critical": 252,
+        "before_hp_cap": 252,
+        "damage_result": 252,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "conditional_equal": true,
+      "actual_natural_equivalence_proved": false
+    },
+    {
+      "core": 157,
+      "current_hp": 3000,
+      "ps1_tail": 157,
+      "ps1_final": {
+        "input": 157,
+        "after_spirit": 157,
+        "after_critical": 157,
+        "after_defend": 157,
+        "after_special_gates": 157,
+        "after_positive_minimum": 157,
+        "after_mercy": 157,
+        "final_register": 157,
+        "stored_primary": 157,
+        "stored_secondary": 157,
+        "result_flags": 3
+      },
+      "sfc_final": {
+        "after_defend": 157,
+        "after_critical": 157,
+        "before_hp_cap": 157,
+        "damage_result": 157,
+        "lethal_flag": false,
+        "result_flags": 0
+      },
+      "conditional_equal": true,
+      "actual_natural_equivalence_proved": false
+    }
+  ],
+  "resource_state": {
+    "ps1_before_hp": [
+      3000,
+      800
+    ],
+    "ps1_before_en": [
+      175,
+      95
+    ],
+    "original_ps1_after_hp": [
+      2774,
+      583
+    ],
+    "original_ps1_after_en": [
+      170,
+      95
+    ],
+    "sfc_base_hp": [
+      3000,
+      800
+    ],
+    "sfc_base_max_en": [
+      200,
+      100
+    ],
+    "sfc_natural_same_progress_current_en": null,
+    "sfc_current_en_policy_selected": false,
+    "initial_en200_or180_substituted": false,
+    "conditional_damage_only_after_hp": [
+      2843,
+      548
+    ]
+  },
+  "required_rejections": [
+    {
+      "field": "SFC selected weapon target category",
+      "value": "space slot1 / raw offset6 / mask0038 AND01C4=0",
+      "reason": "Known incompatibility; block, never bypass for pilot-term damage"
+    },
+    {
+      "field": "SFC status1386 focus0400/flash0800/sure-hit1000/heat4000",
+      "value": null,
+      "reason": "No live translated status; zero must not be invented"
+    },
+    {
+      "field": "SFC attacker1306 bit0100; hit/critical random draws",
+      "value": null,
+      "reason": "Conditional critical thresholds1/2 and counter hit86 do not establish resolved outcomes or stream ownership"
+    },
+    {
+      "field": "PS1 tail sp+3D8 prediction-half; weapon+32 bit9; defender sp+364 bits20/80; weapon type sp+4E+20*slot",
+      "value": null,
+      "reason": "Natural tail-entry prepared fields absent from saved run46 observer; neutral values are mathematical conditions only"
+    },
+    {
+      "field": "PS1 UNIT_WORK+8 bits27/17/22",
+      "value": [
+        65535,
+        65535
+      ],
+      "reason": "Observed clear, preserve/check rather than infer other prepared fields neutral"
+    },
+    {
+      "field": "PS1 result flags hit2/critical4/kill8/mode30/special180/absorb400",
+      "value": [
+        2,
+        3
+      ],
+      "reason": "Original outcome only, not revised SFC hit/critical resolution"
+    },
+    {
+      "field": "PS1 shield helper80098140 / barrier80097CEC / evasion80098034 results",
+      "value": null,
+      "reason": "Enemy shield eligibility and skill60 present; unchanged old damage proves only old net outcome, not new-core neutral behavior"
+    },
+    {
+      "field": "PS1 linked-target/opposite-FB action; full special and flag mapping",
+      "value": null,
+      "reason": "Neutral fixture adapters do not establish natural no-effect execution"
+    },
+    {
+      "field": "SFC special result2000/1000 and other final capabilities",
+      "value": null,
+      "reason": "Weapon34/51 bit20 false closes known EN20 producer only, not all final effects"
+    },
+    {
+      "field": "Native shared-five-caller coverage, commit owner, new-save/load",
+      "value": null,
+      "reason": "Outside data diagnostic; no native readiness claim"
+    }
+  ]
+}
