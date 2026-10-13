@@ -1,58 +1,273 @@
 {
-  "scope": "host-only saved ordinary GM/Hayato exchange; observation regression, not adopted design",
-  "sources": {
-    "verified_files": 4,
-    "observation_id": "fixture:resource-handoff:battle31-map-return:commit1",
-    "source_sha256": "8b03815f6cb9fc6a448140fe596cd6959d119835b1e857ff1f5c661fce79f170",
-    "counts": {
-      "hp_stores": 2,
-      "ammo_stores": 1,
-      "primary_en_stores": 2,
-      "secondary_en_stores": 2,
-      "helper_en_stores": 0,
-      "changing_stores": 3,
-      "same_value_en_stores": 4,
-      "absent_ammo_writers": 1,
-      "absent_helper_en_writers": 2
-    },
-    "final_fixed_resources": [
-      {
-        "unit_index": 62,
-        "hp": 474,
-        "en": 91,
-        "ammo": "observed_unmanaged_ff"
+  "scope": "Two exact saved HOST observation profiles; regression receipts, not adopted SFC design",
+  "profiles": [
+    {
+      "profile": "saved_en0",
+      "sources": {
+        "verified_files": 4,
+        "observation_id": "fixture:resource-handoff:battle31-map-return:commit1",
+        "source_sha256": "8b03815f6cb9fc6a448140fe596cd6959d119835b1e857ff1f5c661fce79f170",
+        "counts": {
+          "hp_stores": 2,
+          "ammo_stores": 1,
+          "primary_en_stores": 2,
+          "secondary_en_stores": 2,
+          "helper_en_stores": 0,
+          "changing_stores": 3,
+          "same_value_en_stores": 4,
+          "absent_ammo_writers": 1,
+          "absent_helper_en_writers": 2
+        },
+        "final_fixed_resources": [
+          {
+            "unit_index": 62,
+            "hp": 474,
+            "en": 91,
+            "ammo": "observed_unmanaged_ff"
+          },
+          {
+            "unit_index": 7,
+            "hp": 564,
+            "en": 80,
+            "ammo": 7
+          }
+        ]
       },
-      {
-        "unit_index": 7,
-        "hp": 564,
-        "en": 80,
-        "ammo": 7
-      }
-    ]
-  },
-  "display_steps": [
-    21,
-    21
+      "display_steps": [
+        21,
+        21
+      ],
+      "bound_units_after_commit": [
+        62,
+        7
+      ],
+      "latest_selected_units": [
+        63,
+        8
+      ],
+      "writer_counts": {
+        "hp_stores": 2,
+        "ammo_stores": 1,
+        "primary_en_stores": 2,
+        "secondary_en_stores": 2,
+        "helper_en_stores": 0,
+        "changing_stores": 3,
+        "same_value_en_stores": 4,
+        "absent_ammo_writers": 1,
+        "absent_helper_en_writers": 2
+      },
+      "host_receipt_writes": [
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 7,
+          "raw_row": 9,
+          "writer": "commit_hp",
+          "width": 2,
+          "before": 900,
+          "after": 564,
+          "same_value": false
+        },
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 7,
+          "raw_row": 9,
+          "writer": "primary_en",
+          "width": 2,
+          "before": 80,
+          "after": 80,
+          "same_value": true
+        },
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 7,
+          "raw_row": 9,
+          "writer": "secondary_en",
+          "width": 2,
+          "before": 80,
+          "after": 80,
+          "same_value": true
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 62,
+          "raw_row": 22,
+          "writer": "commit_hp",
+          "width": 2,
+          "before": 800,
+          "after": 474,
+          "same_value": false
+        },
+        {
+          "loop_side": 1,
+          "target_side": 1,
+          "unit_index": 7,
+          "raw_row": 9,
+          "writer": "ammo",
+          "width": 1,
+          "before": 8,
+          "after": 7,
+          "same_value": false
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 62,
+          "raw_row": 22,
+          "writer": "primary_en",
+          "width": 2,
+          "before": 91,
+          "after": 91,
+          "same_value": true
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 62,
+          "raw_row": 22,
+          "writer": "secondary_en",
+          "width": 2,
+          "before": 91,
+          "after": 91,
+          "same_value": true
+        }
+      ],
+      "native_output_available": false
+    },
+    {
+      "profile": "saved_mazinger_en5",
+      "sources": {
+        "verified_files": 7,
+        "profile": "saved_mazinger_en5",
+        "observation_id": "fixture:positive-en-handoff:clean-mazinger:commit1",
+        "source_sha256": "1c24614a4e290210695e12beb1880832b0df3801842c76f8edeb1812c23a17c0",
+        "counts": {
+          "hp_stores": 2,
+          "ammo_stores": 0,
+          "primary_en_stores": 2,
+          "secondary_en_stores": 2,
+          "helper_en_stores": 0,
+          "changing_stores": 3,
+          "same_value_en_stores": 3,
+          "absent_ammo_writers": 2,
+          "absent_helper_en_writers": 2
+        },
+        "hp_result_helper_scalars_source": "pinned positive-en-handoff/README.md",
+        "map_return_proved_by_extractor": false,
+        "late_global_selection_observed": false,
+        "final_fixed_resources": [
+          {
+            "unit_index": 4,
+            "hp": 2774,
+            "en": 170,
+            "ammo": "observed_unmanaged_ff"
+          },
+          {
+            "unit_index": 63,
+            "hp": 583,
+            "en": 95,
+            "ammo": "observed_unmanaged_ff"
+          }
+        ]
+      },
+      "display_steps": [
+        20,
+        20
+      ],
+      "bound_units_after_commit": [
+        4,
+        63
+      ],
+      "latest_selected_units": [
+        4,
+        63
+      ],
+      "writer_counts": {
+        "hp_stores": 2,
+        "ammo_stores": 0,
+        "primary_en_stores": 2,
+        "secondary_en_stores": 2,
+        "helper_en_stores": 0,
+        "changing_stores": 3,
+        "same_value_en_stores": 3,
+        "absent_ammo_writers": 2,
+        "absent_helper_en_writers": 2
+      },
+      "host_receipt_writes": [
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 63,
+          "raw_row": 21,
+          "writer": "commit_hp",
+          "width": 2,
+          "before": 800,
+          "after": 583,
+          "same_value": false
+        },
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 63,
+          "raw_row": 21,
+          "writer": "primary_en",
+          "width": 2,
+          "before": 95,
+          "after": 95,
+          "same_value": true
+        },
+        {
+          "loop_side": 0,
+          "target_side": 1,
+          "unit_index": 63,
+          "raw_row": 21,
+          "writer": "secondary_en",
+          "width": 2,
+          "before": 95,
+          "after": 95,
+          "same_value": true
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 4,
+          "raw_row": 2,
+          "writer": "commit_hp",
+          "width": 2,
+          "before": 3000,
+          "after": 2774,
+          "same_value": false
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 4,
+          "raw_row": 2,
+          "writer": "primary_en",
+          "width": 2,
+          "before": 175,
+          "after": 170,
+          "same_value": false
+        },
+        {
+          "loop_side": 1,
+          "target_side": 0,
+          "unit_index": 4,
+          "raw_row": 2,
+          "writer": "secondary_en",
+          "width": 2,
+          "before": 170,
+          "after": 170,
+          "same_value": true
+        }
+      ],
+      "native_output_available": false
+    }
   ],
-  "bound_units_after_commit": [
-    62,
-    7
-  ],
-  "latest_selected_units": [
-    63,
-    8
-  ],
-  "writer_counts": {
-    "hp_stores": 2,
-    "ammo_stores": 1,
-    "primary_en_stores": 2,
-    "secondary_en_stores": 2,
-    "helper_en_stores": 0,
-    "changing_stores": 3,
-    "same_value_en_stores": 4,
-    "absent_ammo_writers": 1,
-    "absent_helper_en_writers": 2
-  },
-  "native_output_available": false,
-  "sfc_resource_rules_ported": false
+  "sfc_resource_rules_ported": false,
+  "general_positive_en_admitted": false,
+  "native_output_available": false
 }

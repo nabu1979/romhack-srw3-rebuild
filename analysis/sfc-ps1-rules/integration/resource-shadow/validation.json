@@ -1,55 +1,69 @@
 {
-  "scope": "saved self-authored files and host-only tests; no original ROM/RAM, game run, install or native write",
+  "scope": "Two exact saved HOST profiles, EN0 and Mazinger EN5; no original ROM/RAM, game run, install or native write",
   "python": "3.12.14",
   "tests": {
     "normal": {
-      "command": "python -B -m unittest -q test_resource_shadow",
-      "passed": 42,
+      "command": "python -B -m unittest -v test_resource_shadow test_positive_profile",
+      "passed": 86,
       "failed": 0
     },
     "optimized": {
-      "command": "python -B -O -m unittest -q test_resource_shadow",
-      "passed": 42,
+      "command": "python -B -O -m unittest -v test_resource_shadow test_positive_profile",
+      "passed": 86,
       "failed": 0
-    }
+    },
+    "unchanged_old_profile_tests": 42,
+    "new_profile_tests": 44
   },
-  "check_contract": "passed; source hashes and used evidence projection match; native output rejected",
+  "check_contract": "passed for both profiles; saved source hashes and used projections match; native output rejected",
   "hashes": {
-    "resource_shadow.py": "2a8c4f6e3fdf2806517f32f97b844bfbe56f6a0cd981ae75fc3ef8dc7801606f",
+    "resource_shadow.py": "0c4e842b899a07e061e2b3d784308580ba73564206dd09b15ae155a4fb668a1a",
     "test_resource_shadow.py": "0619105dc8ef3ecb9ba7ae39656e97866d2ed5944b50fe5d7587816cf990cefc",
-    "check_contract.py": "9ba5368ad9250bc5f88bdf4ce78bcc394776cb52d72088bf3f72b2d5c066df34",
-    "README.md": "01ca9460dc0600572a12fe56a5f1dc542696ab13383aa4d5221371419716ec65",
-    "results.json": "94b873720ae63060deea1abee9b81d04e1386ce5a6c98edcbdf3a62c5e57f9ff"
+    "test_positive_profile.py": "d20063bdf5487121ff34163c77af1520ff92e6cc1ad0ff6dd976a7bb02114683",
+    "check_contract.py": "4dfabc2d5d2b385d6f3ebfd4200c0a00711174d55ff5278c121ff4bbdea1ae93",
+    "README.md": "1fb7980053dbdacf22378c969bf640cfc2f529504c5933aa47616298f3284655",
+    "results.json": "bf73b2ad41e631131f5f1301e610b3cdacaef2fd144f88b24b3c73d89c8331c7"
   },
-  "unchanged_dependencies": [
-    "integration/shadow-handoff/handoff.py",
-    "integration/shadow-handoff/display_math.py"
-  ],
-  "limits": [
-    "Serialized host API with latest inherited state/ledger only",
-    "No global replay prevention across independently reset or stale state copies",
-    "No native atomicity, save/crash/concurrency guarantee",
-    "Observed 7 stores are regression evidence, not an adopted specification",
-    "No SFC resource rules ported; no positive EN or unobserved actions admitted"
-  ],
+  "unchanged_dependencies": {
+    "integration/shadow-handoff/handoff.py": "30381e18cf55fe2949ae3eaa4bdbba3df1c14b02476079521839608a531afe99",
+    "integration/shadow-handoff/display_math.py": "96f6d72386adde65610598c8e99112c9f4cf55eed7fb6ea81f3803f6c67009e5"
+  },
   "existing_hp_regression": {
     "normal_passed": 33,
     "optimized_passed": 33,
     "model_modified": false
   },
+  "evidence_boundary": {
+    "structured_en_source": "ps1/positive-en-handoff/clean-mazinger.json",
+    "hp_damage_flags_helper_scalars_source": "pinned ps1/positive-en-handoff/README.md",
+    "en5_late_global_tuple_observed": false,
+    "individual_en5_hp_store_records_in_json": false,
+    "map_return_proved_by_extractor": false
+  },
+  "limits": [
+    "Exactly two saved ordinary profiles, no free positive EN or partial Getter profile",
+    "Secondary writer uses primary descriptor extra, fixed at zero; distinct secondary-role descriptor is not consumed",
+    "Serialized host API with latest inherited state/ledger only",
+    "No global replay prevention across independently reset or stale state copies",
+    "No native atomicity, save/crash/concurrency guarantee",
+    "Observed resource receipts are regression evidence, not an adopted specification",
+    "No SFC resource rules ported or native output admitted"
+  ],
   "independent_review": {
+    "status": "passed_no_blocking_findings",
     "blocking_findings": 0,
-    "additional_checks_passed": 136,
-    "scope": "frozen self-authored host model and saved aggregate evidence only",
-    "covered": [
-      "both actor fingerprints",
-      "mutation-free rejection",
-      "immutable receipts",
-      "inherited ledger/revision",
-      "observed event order",
-      "source pin failures",
-      "conflicting imports"
-    ],
-    "source_sha256": "2a8c4f6e3fdf2806517f32f97b844bfbe56f6a0cd981ae75fc3ef8dc7801606f"
+    "additional_checks_normal": 1705,
+    "additional_checks_optimized": 1705,
+    "structured_source_semantic_mutations": 24,
+    "count_note": "Includes rejection checks, post-rejection snapshot equality, acceptance output/report equality, immutability and freeze hash checks",
+    "source_sha256": "0c4e842b899a07e061e2b3d784308580ba73564206dd09b15ae155a4fb668a1a",
+    "scope": "Frozen self-authored host model and saved aggregate evidence only"
+  },
+  "staged_root_verification": {
+    "normal_passed": 86,
+    "optimized_passed": 86,
+    "hp_normal_passed": 33,
+    "hp_optimized_passed": 33,
+    "check_contract_normal_and_optimized_byte_equal": true
   }
 }

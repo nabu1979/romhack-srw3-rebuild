@@ -228,7 +228,7 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 - [アムロ／ガンダム／3武器の宇宙適応表](analysis/sfc-ps1-rules/integration/amuro-space-table/README.md): 正本の固定12値をread-only再抽出。SFC合成100%、PS1合成120%、選択武器は両版100%。旧人工L8の100入力と数値一致、host24 tests。自然環境・live接続は未確認。
 - [3武器の分類role・使用資格・消費field](analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md): 既知固定15値を確認。攻撃operandと環境参照先を区別し、資格/消費の未確定値はnull。host22 tests、次に必要な消費consumer調査を特定。
 - [正EN武器の自然1往復](analysis/sfc-ps1-rules/ps1/positive-en-handoff/README.md): 冷凍ビームEN5の通常攻撃・反撃で175→170を1回、追加writer170→170、helper EN抑止を確認。commit1、6 store対一致、map復帰。先の撃墜runはHP監視未成立として分離。SFC採用・native接続は未完。
-- [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 観測1往復の固定対象と遅いglobal選択を分離し、古い対象・二重確定・writer共用を拒否。42 tests、native出力不可。原版のstore数は採用仕様ではない。
+- [固定actorと資源writerのhost shadow契約](analysis/sfc-ps1-rules/integration/resource-shadow/README.md): 旧EN0/弾数8→7と、冷凍ビームEN5の観測2 profileを固定して表示・HP/資源確定を分離。対象違い・古い状態・二重確定・未知profileを拒否するhost-only契約。EN5の後続global選択は未観測で、初期選択だけを許可。native出力不可、原版の観測値は採用仕様と別。
 - [自然戦闘のactor・slot・弾数/EN確定](analysis/sfc-ps1-rules/ps1/resource-handoff/REPORT.md): GM/ハヤトの反撃1往復で弾数8→7を1回、EN同値store4回を確認。map復帰前のactor再利用を検出し、終了した戦闘の対象固定が必要。SFC資源移植の完了ではない。
 - [PS1の3武器の弾数経路と統合判定](analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md): 基本弾数0／10／5、装備groupの管理先、0拒否とbyte減算を確認。SFCとの差・helper EN抑止を固定し、HP-onlyの自然資源commitは未解禁。host26 tests。
 - [SFCの3武器の弾数・EN消費経路](analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md): サーベルは弾数groupで迂回、ライフル10／バルカン5を1減算。基本EN0と総消費を区別し、SFCの0飽和を確認。host27 tests、自然戦闘と全使用資格は未確認。
