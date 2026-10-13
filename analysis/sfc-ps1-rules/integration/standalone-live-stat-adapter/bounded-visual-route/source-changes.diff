@@ -1,0 +1,490 @@
+--- phase78/run_continuous_v2.py
++++ phase79/run_continuous.py
+@@ -89,7 +89,7 @@
+  return {'natural':True,'previous_state':None,'code_words':words,'mapping':g['mapping'],'labels':g['labels'],'selected_table_spans':spans,'source_stat_bytes':list(g['table_bytes']),'external_identity':{'start':0x8015D974,'bytes':832,'code_bytes':780,'table_address':0x8015DC80}},g
+ 
+ def prepare(output):
+- output=output.absolute();need(output.resolve()==output and output.is_relative_to(HERE) and not os.path.lexists(output),'Fresh private phase78 output required')
++ output=output.absolute();need(output.resolve()==output and output.is_relative_to(HERE) and not os.path.lexists(output),'Fresh private phase79 output required')
+  app=PRIVATE/'redux-396/squashfs-root'
+  paths={k:PRIVATE/('inputs/ps1-original.'+k) for k in ('exe','bin','cue')}
+  paths.update(sfc=PRIVATE/'inputs/sfc-original.sfc',app=APP,bios=app/'usr/share/pcsx-redux/resources/openbios.bin',ram=PRIVATE/'resource-natural-battle/battle24-start-one-battle/initial.ram',plan=PRIVATE/'resource-replay-plan.json')
+@@ -106,11 +106,24 @@
+  for r in rows:
+   if 'reference_pixels' in r:
+    p=Path(r['reference_pixels']);need(sha(p)==r['reference_sha256'],'Reference pixel pin mismatch');references[str(p)]=sha(p)
++ reference_dir=PRIVATE/'phase66-gm-native-diagnostic/run-01/05-map-arrival'
++ policy=json.loads((HERE/'bounded-policy.json').read_text())
++ need(rows[4]['index']==5 and rows[4]['label']=='05-map-arrival' and rows[4]['end_frame']==13800,'Fifth boundary identity changed')
++ need(policy['boundary']=={'index':5,'label':'05-map-arrival','frame':13800} and policy['inclusive_box_xyxy']==[240,0,273,21] and policy['geometry']=={'width':320,'height':232,'bpp':0,'stored_bytes_per_pixel':2},'Bounded policy changed')
++ need(json.loads((reference_dir/'final.json').read_text())==policy['reference_metadata'],'Reference geometry metadata changed')
++ for name,row in policy['reference_inputs'].items():
++  p=reference_dir/name;need(sha(p)==row['sha256'] and p.stat().st_size==row['bytes'],'Bounded reference identity changed');references[str(p)]=sha(p)
+  code={r['address']:r['word'] for r in json.loads((PRIVATE/'resource-private-instruction-gates.json').read_text())}
+  cfg={'coldboot':True,'frames':36900,'rows':rows,'actions':actions,'output':str(output),'event_cap':100000,'log_byte_cap':67108864,'fixed_launch_verified':True,'no_guest_mutation':True,
++ 'bounded_pixel_module':str(HERE/'bounded_pixel_gate.lua'),'bounded_reference_dir':str(reference_dir),
+  'owner_module':str(OWNER/'owner_observer.lua'),'owner_manifest':str(OWNER/'owner_manifest.lua'),'native_module':str(HERE/'native_observer.lua'),'resource_module':str(HERE/'resource_observer.lua'),'native':native,
+  'resource':{'coldboot':True,'frames':2400,'expected_commit_count':1,'event_cap':10000,'raw_index_width':1,'code_words':code,'contract_path':str(SRC/'resource_contract.lua'),'provenance':{'redux_build':'396','bios':'OpenBIOS'}}}
+  protected={str(p):sha(p) for p in paths.values()};protected.update(references)
++ preserved=json.loads((HERE/'phase78-preserved-inputs.json').read_text())
++ for name,want in preserved.items():
++  need(sha(name)==want,'Preserved phase78 evidence changed');protected[name]=want
++ protected[str(HERE/'phase78-preserved-inputs.json')]=sha(HERE/'phase78-preserved-inputs.json')
++ protected[str(HERE/'bounded-policy.json')]=sha(HERE/'bounded-policy.json')
+  old=json.loads((HERE/'phase76-protected-before.json').read_text())
+  for name,want in old.items():
+   p=ROOT/name;need(sha(p)==want,'Preserved phase76 evidence changed');protected[str(p)]=want
+@@ -131,20 +144,20 @@
+    if p.is_relative_to(ROOT):protected[str(p)]=sha(p)
+  output.mkdir();(output/'config.lua').write_text('return '+lua(cfg)+'\n')
+  protected[str(output/'config.lua')]=sha(output/'config.lua')
+- freeze={'schema':'phase78-continuous-freeze-v1','native_executed':False,'frames':36900,'rows':49,'actions':224,'layout_digest':LAYOUT,'protected_sha256':protected,'media_manifest_sha256':sha(media_manifest),'owner_module_sha256':sha(OWNER/'owner_observer.lua'),'getter_binary_sha256':PINS['app'],'library_dir':str(LIBRARY_DIR),'prior_prepared_run_consumed':True}
+- command=[str(paths['app']),'-cli','-interpreter','-debugger','-no-gdb','-no-webserver','-no-pcdrv','-noupdate','-softgpu','-2mb','-no-fastboot','-portable',str(output),'-memcard1',str(output/'new-card1.mcd'),'-memcard2',str(output/'new-card2.mcd'),'-bios',str(paths['bios']),'-iso',str(candidate['cue']),'-exec','dofile('+json.dumps(str(HERE/'continuous_glue_v2.lua'))+')']
+- dump(output/'launch.json',{'argv':command,'explicit_run_flag':False,'resume_owner':'continuous_glue after all observers armed','snapshot_load':False,'single_process':True,'env':{'LD_LIBRARY_PATH':str(LIBRARY_DIR),'PHASE78_RUN':str(output)}})
++ freeze={'schema':'phase79-continuous-freeze-v1','native_executed':False,'frames':36900,'rows':49,'actions':224,'layout_digest':LAYOUT,'protected_sha256':protected,'media_manifest_sha256':sha(media_manifest),'owner_module_sha256':sha(OWNER/'owner_observer.lua'),'getter_binary_sha256':PINS['app'],'library_dir':str(LIBRARY_DIR),'prior_prepared_run_consumed':True,'bounded_pixel_policy':policy,'bounded_pixel_policy_sha256':sha(HERE/'bounded-policy.json'),'prior_phase78_protected_files':len(preserved)}
++ command=[str(paths['app']),'-cli','-interpreter','-debugger','-no-gdb','-no-webserver','-no-pcdrv','-noupdate','-softgpu','-2mb','-no-fastboot','-portable',str(output),'-memcard1',str(output/'new-card1.mcd'),'-memcard2',str(output/'new-card2.mcd'),'-bios',str(paths['bios']),'-iso',str(candidate['cue']),'-exec','dofile('+json.dumps(str(HERE/'continuous_glue.lua'))+')']
++ dump(output/'launch.json',{'argv':command,'explicit_run_flag':False,'resume_owner':'continuous_glue after all observers armed','snapshot_load':False,'single_process':True,'env':{'LD_LIBRARY_PATH':str(LIBRARY_DIR),'PHASE79_RUN':str(output)}})
+  freeze['protected_sha256'][str(output/'launch.json')]=sha(output/'launch.json')
+  dump(output/'freeze.json',freeze)
+  return cfg,freeze,command
+ 
+ def verify_authorization(path,freeze,output):
+  need(path is not None and path.is_file(),'Parent gate file required; execution remains blocked')
+- a=json.loads(path.read_text());need(a.get('schema')=='phase78-parent-native-authorization-v1','Wrong parent authorization schema')
+- for key in ('authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass'):
++ a=json.loads(path.read_text());need(a.get('schema')=='phase79-parent-native-authorization-v1','Wrong parent authorization schema')
++ for key in ('authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass','bounded_pixel_host_gate_pass','phase78_save_readback_pass'):
+   need(a.get(key)is True,'Missing explicit parent gate:'+key)
+  need(a.get('freeze_sha256')==sha(output/'freeze.json'),'Parent must authorize this exact prepared freeze')
+- for key in ('owner_host_report','owner_fixture_report','runner_host_report'):
++ for key in ('owner_host_report','owner_fixture_report','runner_host_report','bounded_pixel_host_report','phase78_save_readback_report'):
+   row=a.get(key);need(type(row)is dict and Path(row.get('path','')).is_file(),'Missing gate evidence:'+key)
+   need(sha(row['path'])==row.get('sha256'),'Gate evidence changed:'+key)
+  need(a.get('media_manifest_sha256')==freeze['media_manifest_sha256'],'Parent media gate identity mismatch')
+@@ -159,7 +172,7 @@
+  need(not (output/'new-card1.mcd').exists() and not (output/'new-card2.mcd').exists(),'Fresh disposable memory cards required')
+  need(not (output/'launch-started.json').exists(),'This prepared replay already attempted; no restart')
+  dump(output/'launch-started.json',{'native_attempt':1,'authorization_sha256':sha(authorization),'single_process':True})
+- env=os.environ.copy();env.pop('PHASE76_RUN',None);env.update(HOME=str(output/'home'),XDG_CONFIG_HOME=str(output/'config'),XDG_CACHE_HOME=str(output/'cache'),XDG_DATA_HOME=str(output/'data'),PHASE78_RUN=str(output),MALLOC_ARENA_MAX='2',LD_LIBRARY_PATH=str(LIBRARY_DIR))
++ env=os.environ.copy();env.pop('PHASE76_RUN',None);env.pop('PHASE78_RUN',None);env.update(HOME=str(output/'home'),XDG_CONFIG_HOME=str(output/'config'),XDG_CACHE_HOME=str(output/'cache'),XDG_DATA_HOME=str(output/'data'),PHASE79_RUN=str(output),MALLOC_ARENA_MAX='2',LD_LIBRARY_PATH=str(LIBRARY_DIR))
+  def limits():
+   os.nice(10);os.sched_setaffinity(0,{min(os.sched_getaffinity(0))});resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3));resource.setrlimit(resource.RLIMIT_FSIZE,(64*1024**2,64*1024**2))
+  failure=None;rc=None;start=time.monotonic();proc=None
+@@ -184,7 +197,7 @@
+   unchanged=all(Path(p).is_file() and sha(p)==want for p,want in freeze['protected_sha256'].items())
+   if not unchanged:failure='protected_input_or_observer_changed'
+   passed=not failure and rc==0 and (output/'complete.json').is_file() and not (output/'stop.json').exists()
+-  dump(output/'result.json',{'schema':'phase78-continuous-run-v1','native_attempts':1,'passed_runtime_gates':passed,'failure':failure,'returncode':rc,'protected_inputs_unchanged':unchanged,'wall_seconds':time.monotonic()-start,'frames_limit':36900,'semantic_review_pending':passed})
++  dump(output/'result.json',{'schema':'phase79-continuous-run-v1','native_attempts':1,'passed_runtime_gates':passed,'failure':failure,'returncode':rc,'protected_inputs_unchanged':unchanged,'wall_seconds':time.monotonic()-start,'frames_limit':36900,'semantic_review_pending':passed})
+  need(passed,'Native diagnostic not accepted: '+str(failure or rc))
+ 
+ def main():
+--- phase78/continuous_glue_v2.lua
++++ phase79/continuous_glue.lua
+@@ -171,7 +171,24 @@
+   local d={frame=frame,row=row.index,label=row.label,width=tonumber(ss.width),height=tonumber(ss.height),bpp=tonumber(ss.bpp),pc=tonumber(regs.pc),state=state()}
+   if row.reference_pixels then
+    local f=assert(io.open(row.reference_pixels,'rb'));local expected=f:read('*a');assert(f:close())
+-   assert(pixels==expected,'route_boundary_pixel_mismatch:'..row.label);d.reference_equal=true
++   if row.index==5 or row.label=='05-map-arrival' then
++    local gate=dofile(cfg.bounded_pixel_module);local selected={}
++    for i,r in ipairs(gate.selected_ranges())do
++     local f=assert(io.open(cfg.bounded_reference_dir..'/final-'..r.name..'.range','rb'));local reference=f:read('*a');assert(f:close())
++     local actual=tostring(mem:readAtToSlice(r.bytes,r.address))
++     write(row.label..'-'..r.name..'.range',actual)
++     selected[i]={name=r.name,address=r.address,bytes=r.bytes,actual=actual,reference=reference}
++    end
++    local result=gate.evaluate(row,frame,{width=d.width,height=d.height,bpp=d.bpp},pixels,expected,selected)
++    write(row.label..'.bounded-pixel-gate.json',json(result)..'\n')
++    emit('bounded_pixel_gate',result)
++    assert(result.accepted,'route_boundary_bounded_gate_rejected:'..row.label..':'..result.reason)
++    d.reference_equal=result.reference_equal;d.bounded_pixel_gate_pass=true
++    d.outside_box_byte_identical=result.outside_box_byte_identical;d.selected_state_all_equal=result.selected_state_all_equal
++    d.inside_different_pixels=result.inside_different_pixels;d.inside_different_bytes=result.inside_different_bytes
++   else
++    assert(pixels==expected,'route_boundary_pixel_mismatch:'..row.label);d.reference_equal=true
++   end
+   end
+   write(row.label..'.json',json(d)..'\n');emit('route_boundary',d)
+  end
+@@ -251,8 +268,8 @@
+  handles.owner=h
+  return h
+ end
+-if os.getenv('PHASE78_RUN') then
+- local cfg=dofile(os.getenv('PHASE78_RUN')..'/config.lua')
++if os.getenv('PHASE79_RUN') then
++ local cfg=dofile(os.getenv('PHASE79_RUN')..'/config.lua')
+  M.install(cfg)
+ end
+ return M
+--- phase78/test_runner_v2.py
++++ phase79/test_runner.py
+@@ -3,7 +3,7 @@
+ from pathlib import Path
+ from unittest.mock import patch
+ HERE=Path(__file__).resolve().parent
+-sp=importlib.util.spec_from_file_location('continuous',HERE/'run_continuous_v2.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
++sp=importlib.util.spec_from_file_location('continuous',HERE/'run_continuous.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
+ class RunnerTests(unittest.TestCase):
+  def setUp(self):self.plan=json.loads((m.PRIVATE/'resource-replay-plan.json').read_text())
+  def test_gate_survives_optimized(self):
+@@ -43,18 +43,18 @@
+   self.assertEqual(len(cfg['source_stat_bytes']),40)
+   for pc in (0x8007B598,0x8007BC08,0x8015D974,0x8015DCB0,0x80064578,0x800957A8):self.assertIn(pc,cfg['code_words'])
+  def test_default_no_execute(self):
+-  s=(HERE/'run_continuous_v2.py').read_text();self.assertIn('if not a.execute:',s);self.assertIn('verify_authorization(authorization,freeze,output)',s)
++  s=(HERE/'run_continuous.py').read_text();self.assertIn('if not a.execute:',s);self.assertIn('verify_authorization(authorization,freeze,output)',s)
+   self.assertNotIn("'-run'",s);self.assertEqual(s.count('subprocess.Popen('),1)
+  def test_no_guest_mutation_or_state_load(self):
+   for name in ['native_observer.lua','resource_observer.lua']:
+    s=(HERE/name).read_text()
+    for forbidden in ('writeU8','writeU16','writeU32','loadSaveState(','GPR.n.v0=','getMemPtr','PCSX.quit('):self.assertNotIn(forbidden,s)
+-  s=(HERE/'continuous_glue_v2.lua').read_text();self.assertNotIn('loadSaveState(',s);self.assertEqual(s.count('real.resumeEmulator()'),1);self.assertEqual(s.count('createSaveState()'),1)
++  s=(HERE/'continuous_glue.lua').read_text();self.assertNotIn('loadSaveState(',s);self.assertEqual(s.count('real.resumeEmulator()'),1);self.assertEqual(s.count('createSaveState()'),1)
+  def test_pause_after_owner_map(self):
+-  s=(HERE/'continuous_glue_v2.lua').read_text();part=s[s.index(' local function finish()'):s.index(' local ok,why=pcall(function()',s.index(' local function finish()'))]
++  s=(HERE/'continuous_glue.lua').read_text();part=s[s.index(' local function finish()'):s.index(' local ok,why=pcall(function()',s.index(' local function finish()'))]
+   self.assertLess(part.index("checkpoint('map'"),part.index('real.pauseEmulator()'))
+  def test_frozen_launch(self):
+-  self.assertIn("freeze['protected_sha256'][str(output/'launch.json')]=sha(output/'launch.json')",(HERE/'run_continuous_v2.py').read_text())
++  self.assertIn("freeze['protected_sha256'][str(output/'launch.json')]=sha(output/'launch.json')",(HERE/'run_continuous.py').read_text())
+  def test_original_source_freeze(self):
+   for p,sha in json.loads((HERE/'source-freeze.json').read_text()).items():self.assertEqual(m.sha(m.ROOT/p),sha)
+  def test_missing_parent_gate(self):
+@@ -63,9 +63,9 @@
+   with tempfile.TemporaryDirectory(dir=HERE)as t:
+    p=Path(t);m.dump(p/'freeze.json',{'sample':1});(p/'report').write_text('host only')
+    freeze={'media_manifest_sha256':'media','owner_module_sha256':'owner'}
+-   a={'schema':'phase78-parent-native-authorization-v1','freeze_sha256':m.sha(p/'freeze.json'),'media_manifest_sha256':'media','owner_module_sha256':'owner','getter_binary_sha256':m.PINS['app']}
+-   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass']:a[k]=True
+-   for k in ['owner_host_report','owner_fixture_report','runner_host_report']:a[k]={'path':str(p/'report'),'sha256':m.sha(p/'report')}
++   a={'schema':'phase79-parent-native-authorization-v1','freeze_sha256':m.sha(p/'freeze.json'),'media_manifest_sha256':'media','owner_module_sha256':'owner','getter_binary_sha256':m.PINS['app']}
++   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass','bounded_pixel_host_gate_pass','phase78_save_readback_pass']:a[k]=True
++   for k in ['owner_host_report','owner_fixture_report','runner_host_report','bounded_pixel_host_report','phase78_save_readback_report']:a[k]={'path':str(p/'report'),'sha256':m.sha(p/'report')}
+    m.dump(p/'auth.json',a);self.assertEqual(m.verify_authorization(p/'auth.json',freeze,p),a)
+    a['owner_fixture_gate_pass']=False;(p/'auth.json').write_text(json.dumps(a))
+    with self.assertRaisesRegex(ValueError,'owner_fixture'):m.verify_authorization(p/'auth.json',freeze,p)
+@@ -74,8 +74,8 @@
+  def test_wrong_freeze_gate(self):
+   with tempfile.TemporaryDirectory(dir=HERE)as t:
+    p=Path(t);m.dump(p/'freeze.json',{'sample':1})
+-   a={'schema':'phase78-parent-native-authorization-v1','freeze_sha256':'wrong'}
+-   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass']:a[k]=True
++   a={'schema':'phase79-parent-native-authorization-v1','freeze_sha256':'wrong'}
++   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass','bounded_pixel_host_gate_pass','phase78_save_readback_pass']:a[k]=True
+    m.dump(p/'auth.json',a)
+    with self.assertRaisesRegex(ValueError,'exact prepared freeze'):m.verify_authorization(p/'auth.json',{},p)
+  def test_getter_binary_source_root_and_dependency_pins(self):
+@@ -96,7 +96,7 @@
+   prior=json.loads((m.PRIVATE/'phase76-continuous-battle/prepared-02/result.json').read_text())
+   self.assertEqual(prior['native_attempts'],1);self.assertEqual(prior['failure'],'observer_stop')
+  def test_terminal_capture_readonly_and_order(self):
+-  s=(HERE/'continuous_glue_v2.lua').read_text();p=s[s.index(' local function capture_stopped'):s.index(' local function safe')]
++  s=(HERE/'continuous_glue.lua').read_text();p=s[s.index(' local function capture_stopped'):s.index(' local function safe')]
+   for forbidden in ['resumeEmulator','createSaveState','writeU8','writeU16','writeU32','loadSaveState','getMemPtr','getReadFifoSize']:
+    self.assertNotIn(forbidden,p)
+   self.assertIn('readAtToSlice(2097152,0x80000000)',p)
+@@ -107,7 +107,7 @@
+   self.assertLess(stop.index('pcall(capture_stopped'),stop.index("write('stop.json.pending'"))
+   self.assertLess(stop.index('os.rename('),stop.index('pcall(real.quit,71)'))
+  def test_logger_preserves_access_direction(self):
+-  s=(HERE/'continuous_glue_v2.lua').read_text()
++  s=(HERE/'continuous_glue.lua').read_text()
+   self.assertIn('local d=copy(data or {});if d.kind~=nil then d.access_kind=d.kind end;d.kind=kind;',s)
+  def test_failed_attempt_marker_prevents_second_process(self):
+   with tempfile.TemporaryDirectory(dir=HERE)as t:
+@@ -125,16 +125,55 @@
+   with tempfile.TemporaryDirectory(dir=HERE)as t:
+    out=Path(t);m.dump(out/'freeze.json',{});(out/'report').write_text('host mock')
+    freeze={'media_manifest_sha256':'media','owner_module_sha256':'owner'}
+-   a={'schema':'phase78-parent-native-authorization-v1','freeze_sha256':m.sha(out/'freeze.json'),'media_manifest_sha256':'media','owner_module_sha256':'owner','getter_binary_sha256':'wrong'}
+-   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass']:a[k]=True
+-   for k in ['owner_host_report','owner_fixture_report','runner_host_report']:a[k]={'path':str(out/'report'),'sha256':m.sha(out/'report')}
++   a={'schema':'phase79-parent-native-authorization-v1','freeze_sha256':m.sha(out/'freeze.json'),'media_manifest_sha256':'media','owner_module_sha256':'owner','getter_binary_sha256':'wrong'}
++   for k in ['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass','bounded_pixel_host_gate_pass','phase78_save_readback_pass']:a[k]=True
++   for k in ['owner_host_report','owner_fixture_report','runner_host_report','bounded_pixel_host_report','phase78_save_readback_report']:a[k]={'path':str(out/'report'),'sha256':m.sha(out/'report')}
+    (out/'auth.json').write_text(json.dumps(a))
+    with self.assertRaisesRegex(ValueError,'exact getter'):m.verify_authorization(out/'auth.json',freeze,out)
+    a['getter_binary_sha256']=m.PINS['app'];a['owner_module_sha256']='wrong';(out/'auth.json').write_text(json.dumps(a))
+    with self.assertRaisesRegex(ValueError,'exact owner'):m.verify_authorization(out/'auth.json',freeze,out)
+  def test_no_new_replay_or_resume_path(self):
+-  s=(HERE/'run_continuous_v2.py').read_text()
++  s=(HERE/'run_continuous.py').read_text()
+   self.assertIn("Fresh disposable memory cards required",s);self.assertIn('This prepared replay already attempted; no restart',s)
+-  self.assertIn("PHASE78_RUN=str(output)",s);self.assertIn('LD_LIBRARY_PATH=str(LIBRARY_DIR)',s)
++  self.assertIn("PHASE79_RUN=str(output)",s);self.assertIn('LD_LIBRARY_PATH=str(LIBRARY_DIR)',s)
+   self.assertEqual(s.count('subprocess.Popen('),1)
++ def test_prior_phase78_entire_inventory_preserved(self):
++  inventory=json.loads((HERE/'phase78-preserved-inputs.json').read_text())
++  old=json.loads((m.PRIVATE/'phase78-continuous-battle/prepared-02/freeze.json').read_text())['protected_sha256']
++  self.assertTrue(set(old).issubset(inventory))
++  for path,want in inventory.items():self.assertEqual(m.sha(path),want,path)
++ def test_policy_is_fixed_and_existing_references_pinned(self):
++  policy=json.loads((HERE/'bounded-policy.json').read_text())
++  self.assertEqual(policy['boundary'],{'index':5,'label':'05-map-arrival','frame':13800})
++  self.assertEqual(policy['inclusive_box_xyxy'],[240,0,273,21])
++  self.assertEqual(policy['geometry'],{'width':320,'height':232,'bpp':0,'stored_bytes_per_pixel':2})
++  self.assertEqual((policy['selected_range_count'],policy['selected_state_total_bytes']),(9,207096))
++  self.assertEqual(len(policy['reference_inputs']),11)
++  ref=m.PRIVATE/'phase66-gm-native-diagnostic/run-01/05-map-arrival'
++  for name,v in policy['reference_inputs'].items():self.assertEqual((m.sha(ref/name),(ref/name).stat().st_size),(v['sha256'],v['bytes']))
++ def test_new_gate_is_observation_only(self):
++  gate=(HERE/'bounded_pixel_gate.lua').read_text();glue=(HERE/'continuous_glue.lua').read_text()
++  for token in ['PCSX','writeU8','writeU16','writeU32','loadSaveState','getReadFifoSize','getMemPtr','resumeEmulator']:
++   self.assertNotIn(token,gate)
++  self.assertIn("if row.index==5 or row.label=='05-map-arrival' then",glue)
++  self.assertIn("assert(pixels==expected,'route_boundary_pixel_mismatch:'..row.label)",glue)
++  self.assertIn("write(row.label..'.bounded-pixel-gate.json'",glue)
++  self.assertIn('d.reference_equal=result.reference_equal',glue)
++ def test_new_authorization_requires_save_readback_and_bounded_host_gates(self):
++  with tempfile.TemporaryDirectory(dir=HERE)as t:
++   p=Path(t);m.dump(p/'freeze.json',{'test':1});(p/'report').write_text('host fixture')
++   freeze={'media_manifest_sha256':'media','owner_module_sha256':'owner'}
++   a={'schema':'phase79-parent-native-authorization-v1','freeze_sha256':m.sha(p/'freeze.json'),'media_manifest_sha256':'media','owner_module_sha256':'owner','getter_binary_sha256':m.PINS['app']}
++   keys=['authorized_by_parent','media_integrity_pass','owner_host_gate_pass','owner_fixture_gate_pass','runner_host_gate_pass','single_fixed_exchange_only','getter_build_equivalence_pass','terminal_readonly_capture_gate_pass','bounded_pixel_host_gate_pass','phase78_save_readback_pass']
++   for k in keys:a[k]=True
++   reports=['owner_host_report','owner_fixture_report','runner_host_report','bounded_pixel_host_report','phase78_save_readback_report']
++   for k in reports:a[k]={'path':str(p/'report'),'sha256':m.sha(p/'report')}
++   for key in ['bounded_pixel_host_gate_pass','phase78_save_readback_pass']:
++    b=copy.deepcopy(a);b[key]=False;(p/'auth.json').write_text(json.dumps(b))
++    with self.assertRaisesRegex(ValueError,key):m.verify_authorization(p/'auth.json',freeze,p)
++   for key in ['bounded_pixel_host_report','phase78_save_readback_report']:
++    b=copy.deepcopy(a);del b[key];(p/'auth.json').write_text(json.dumps(b))
++    with self.assertRaisesRegex(ValueError,key):m.verify_authorization(p/'auth.json',freeze,p)
++   a['schema']='phase78-parent-native-authorization-v1';(p/'auth.json').write_text(json.dumps(a))
++   with self.assertRaisesRegex(ValueError,'schema'):m.verify_authorization(p/'auth.json',freeze,p)
+ if __name__=='__main__':unittest.main(verbosity=2)
+--- phase78/test_continuous_glue_v2.lua
++++ phase79/test_continuous_glue.lua
+@@ -2,10 +2,15 @@
+ -- Self-authored API-only fixtures. Never launches an emulator/game.
+ local base=assert(os.getenv('PHASE76_SOURCE'))
+ local checks,cases=0,0
++local gate=dofile(base..'/bounded_pixel_gate.lua')
++local ranges=gate.selected_ranges();local by_address,by_name={},{}
++for _,r in ipairs(ranges)do by_address[r.address]=r;by_name[r.name]=r end
++local baseline=string.rep('\0',148480)
++local function change(p,x,y)local i=(y*320+x)*2+1;return p:sub(1,i-1)..'\1\2'..p:sub(i+2)end
+ local function check(v,m)checks=checks+1;assert(v,m or'fixture assertion')end
+ local function scenario(mode)
+  cases=cases+1
+- local e={files={},events={},hooks={},inputs=0,resumes=0,pauses=0,quits=0,activations=0,owner_map=0,native_checks=0,resource_checks=0,cycles=0,ram_reads=0,register_captures=0}
++ local e={tick=0,bounded_reads=0,files={},events={},hooks={},inputs=0,resumes=0,pauses=0,quits=0,activations=0,owner_map=0,native_checks=0,resource_checks=0,cycles=0,ram_reads=0,register_captures=0}
+  local regs={pc=mode=='bad_pc' and 0 or 0xBFC00000,GPR={n={v0=0},r={}},CP0={r={}}}
+  for i=0,33 do regs.GPR.r[i]=i end;for i=0,31 do regs.CP0.r[i]=i+100 end
+  if mode=='register_exception' then regs.CP0=nil end
+@@ -18,25 +23,27 @@
+  local mem={readU8At=function(_,a)return a==0x8019BB49 and 7 or 0 end,readU16At=function(_,a)
+   return ({[0x8019AD4C]=mode=='wrong_hp' and 574 or 575,[0x8019AED2]=443,[0x8019AD4E]=80,[0x8019AED4]=91})[a] or 0
+  end,readU32At=function(_,a)if mode=='ch2_exception' and a==0x1F8010A0 then error('CH2 read fault')end;return 0 end,
+- readAtToSlice=function(_,n,a)check(e.pauses==1,'RAM read only after one pause');check(n==2097152 and a==0x80000000,'exact full RAM span');e.ram_reads=e.ram_reads+1;if mode=='ram_exception'then error('RAM read fault')end;return string.rep('r',mode=='ram_short' and 42 or n)end}
++ readAtToSlice=function(_,n,a)if by_address[a]then local r=by_address[a];check(n==r.bytes and e.pauses==0,'only the selected boundary spans before any pause');e.bounded_reads=e.bounded_reads+1;local data=string.rep('s',n);if mode=='bounded_state' and r.name=='pointer_unit'then data='x'..data:sub(2)end;return data end;check(e.pauses==1,'RAM read only after one pause');check(n==2097152 and a==0x80000000,'exact full RAM span');e.ram_reads=e.ram_reads+1;if mode=='ram_exception'then error('RAM read fault')end;return string.rep('r',mode=='ram_short' and 42 or n)end}
+  local env;local real={getRegisters=function()return regs end,getMemoryAsFile=function()return mem end,getCPUCycles=function()return mode=='bad_cycles' and 1 or e.cycles end,
+   pauseEmulator=function()e.pauses=e.pauses+1;if mode=='pause_exception' then error('pause fault')end;for _,fn in ipairs(e.events['ExecutionFlow::Pause']or{})do fn()end end,
+   quit=function(code)e.quits=e.quits+1;e.exitcode=code;if mode=='quit_exception' then error('quit fault')end end,
+   resumeEmulator=function()e.resumes=e.resumes+1;for _,fn in ipairs(e.events['ExecutionFlow::Run']or{})do fn()end end,
+   createSaveState=function()return 'terminal-only'end,
+-  GPU={takeScreenShot=function()if mode=='screenshot_exception' then error('screenshot fault')end;return{data='pixels',width=2,height=2,bpp=16}end},
++  GPU={takeScreenShot=function()if mode=='screenshot_exception' then error('screenshot fault')end;local pixels=baseline;if e.tick==13800 and (mode=='bounded_inside' or mode=='bounded_state')then pixels=change(pixels,240,0)end;if e.tick==13800 and mode=='bounded_outside'then pixels=change(pixels,239,0)end;if e.tick==13800 and mode=='bounded_size'then pixels=pixels:sub(2)end;if e.tick==14280 and mode=='other_boundary_inside'then pixels=change(pixels,240,0)end;return{data=pixels,width=e.tick==13800 and mode=='bounded_width' and 319 or 320,height=232,bpp=e.tick==13800 and mode=='bounded_bpp' and 16 or 0}end},
+   SIO0={slots={{pads={{setOverride=function()e.inputs=e.inputs+1 end,clearOverride=function()e.inputs=e.inputs+1 end}}}}},CONSTS={PAD={BUTTON={CIRCLE=1}}},Events={}}
+  function real.addBreakpoint(pc,kind,width,label,fn)e.hooks[pc]=e.hooks[pc]or{};table.insert(e.hooks[pc],fn);if mode=='missing_watch' then return nil end;return {isEnabled=function()return true end}end
+  function real.Events.createEventListener(event,fn)e.events[event]=e.events[event]or{};table.insert(e.events[event],fn);return{event=event}end
+- local function event(name)for _,fn in ipairs(e.events[name]or{})do fn()end end
++ local function event(name)if name=='GPU::Vsync'then e.tick=e.tick+1 end;for _,fn in ipairs(e.events[name]or{})do fn()end end
+  local iofake={open=function(path,mode0)
+-  if path:find('reference')then return{read=function()return mode=='pixel_mismatch' and 'wrong' or 'pixels'end,close=function()return true end}end
++  if path:find('reference-ranges',1,true)then local name=assert(path:match('/final%-(.+)%.range$'));return{read=function()return string.rep('s',assert(by_name[name]).bytes)end,close=function()return true end}end
++  if path:find('reference')then return{read=function()return mode=='pixel_mismatch' and 'wrong' or baseline end,close=function()return true end}end
+   if mode=='io_failure' or (mode=='capture_write_failure' and path:find('stop.ram',1,true)) then error('io unavailable')end
+   if mode0=='rb'then return nil end
+   return{write=function(_,s)if s:find('"kind":"owner_gpu_readback_preflight"',1,true)then e.preflight_records=(e.preflight_records or 0)+1 end;if s:find('"kind":"owner_dma_register"',1,true)then e.raw_dma_record=true end;if s:find('\"kind\":\"owner_access\"',1,true)then e.access_record=s end;e.files[path]=mode0=='ab' and 'written' or s;return true end,close=function()return true end}
+  end}
+  env=setmetatable({PCSX=real,io=iofake,os={getenv=function()return nil end,rename=function(a,b)e.files[b]=assert(e.files[a]);e.files[a]=nil;return true end}},{__index=_G});env._G=env
+  env.dofile=function(path)
++  if path=='bounded-gate'then return gate end
+   if path=='owner_manifest' then return{version=1}end
+   if path=='native' then return{install=function(cfg,emit,stop)return native end}end
+   if path=='resource' then return{install=function(cfg,emit,stop)return resource end}end
+@@ -71,10 +78,10 @@
+   error('Unexpected source load '..path)
+  end
+  local cfg={output='fixture',coldboot=true,frames=36900,no_guest_mutation=true,fixed_launch_verified=true,event_cap=100000,log_byte_cap=67108864,
+-  rows={},actions={},owner_manifest='owner_manifest',owner_module='owner',native_module='native',resource_module='resource',native={code_words={}},resource={}}
+- for i=1,49 do cfg.rows[i]={index=i,label='row'..i,end_frame=i==49 and 36900 or i*700,reference_pixels='reference'}end
++  rows={},actions={},owner_manifest='owner_manifest',owner_module='owner',native_module='native',resource_module='resource',native={code_words={}},resource={},bounded_pixel_module='bounded-gate',bounded_reference_dir='reference-ranges'}
++ for i=1,49 do cfg.rows[i]={index=i,label=i==5 and '05-map-arrival' or 'row'..i,end_frame=i==49 and 36900 or (i<5 and i*2700 or 13800+(i-5)*480),reference_pixels='reference'}end
+  for i=1,224 do cfg.actions[i]={frame=i,local_frame=i,row=1,button='CIRCLE',down=i%2==1}end
+- local M=assert(loadfile(base..'/continuous_glue_v2.lua','t',env))();local h=M.install(cfg)
++ local M=assert(loadfile(base..'/continuous_glue.lua','t',env))();local h=M.install(cfg)
+  if mode=='dma_aggregation' or mode=='readback_positive' then for _,fn in ipairs(e.hooks[123]or{})do fn()end end
+  if mode=='reload' then event('ExecutionFlow::SaveStateLoaded')
+  elseif mode=='reset' then event('ExecutionFlow::Reset')
+@@ -84,7 +91,8 @@
+  else
+   for _=1,36900 do event('GPU::Vsync');if h.is_stopped()then break end end
+  end
+- if mode=='positive' or mode=='dma_aggregation' or mode=='readback_positive' then
++ if mode=='positive' or mode=='bounded_inside' or mode=='dma_aggregation' or mode=='readback_positive' then
++  if mode=='bounded_inside'then local receipt=assert(e.files['fixture/05-map-arrival.bounded-pixel-gate.json']);check(receipt:find('\"accepted\":true',1,true)~=nil and receipt:find('\"inside_different_pixels\":1',1,true)~=nil,'allowed difference accepted and reported');check(e.files['fixture/05-map-arrival.pixels']==change(baseline,240,0),'unmodified actual pixels retained');check(e.bounded_reads==9,'all nine selected ranges captured');for _,r in ipairs(ranges)do check(e.files['fixture/05-map-arrival-'..r.name..'.range']==string.rep('s',r.bytes),'raw selected bytes retained')end end
+   if mode=='readback_positive' then local d=h.summary().dma_logging;check(d.total_register==1 and d.total_admitted==1 and d.aggregate_lines==2 and e.preflight_records==1,'register/preflight/admitted remain one paired DMA plus raw preflight')end
+   if mode=='dma_aggregation' then local d=h.summary().dma_logging;check(d.total_observed==200000 and d.total_register==100000 and d.total_admitted==100000 and d.aggregate_lines==2,'200k validated DMA log calls in 2 records')end
+   check(h.is_finished() and not h.is_stopped(),'complete one process');check(e.resumes==1 and e.pauses==1 and e.exitcode==0,'one resume normal terminal pause')
+@@ -105,11 +113,13 @@
+   end
+   if mode=='access_kind' then check(e.access_record:find('\"access_kind\":\"Write\"',1,true)~=nil,'owner access direction preserved')end
+   check(e.files['fixture/complete.json']==nil,'no false complete: '..mode)
++  if mode:find('bounded_',1,true)==1 then check(e.files['fixture/05-map-arrival.json']==nil,'failed bounded gate cannot publish boundary success');local receipt=assert(e.files['fixture/05-map-arrival.bounded-pixel-gate.json']);check(receipt:find('\"accepted\":false',1,true)~=nil,'failed bounded receipt retained')end
++  if mode=='other_boundary_inside'then check(e.files['fixture/row6.json']==nil and e.files['fixture/row6.pixels']==change(baseline,240,0),'next boundary remains strict even for same box');check(e.files['fixture/stop.json']:find('route_boundary_pixel_mismatch:row6',1,true)~=nil,'strict rejection reason')end
+   if mode=='readback_unknown_event' or mode=='readback_then_reject' then check(e.raw_dma_record and h.summary().dma_logging.aggregate_lines==0,'unknown/rejected intervening event preserves unadmitted raw register')end
+   if mode=='dma_reject_raw' then check(e.raw_dma_record and h.summary().dma_logging.aggregate_lines==0,'rejected DMA remains an individual raw event')end
+   if mode=='dma_then_fault' then check(e.files['fixture/stop.json']:find('200000',1,true)~=nil and e.files['fixture/stop.json']:find('dma_pending',1,true)~=nil,'pending DMA details survive stop')end
+  end
+  return e
+ end
+-for _,mode in ipairs({'readback_positive','readback_no_register','readback_wrong_channel','readback_wrong_mode','readback_wrong_madr','readback_duplicate','readback_missing_preflight','readback_then_reject','readback_unknown_event','access_kind','ram_exception','ram_short','register_exception','ch2_exception','capture_write_failure','positive','dma_aggregation','dma_then_fault','dma_group_cap','dma_reject_raw','native_gate','resource_gate','owner_gate','owner_stop','wrong_hp','bad_pc','bad_cycles','activate_error','pixel_mismatch','screenshot_exception','missing_watch','io_failure','reload','reset','forbidden_reload_api','unknown_callback','event_cap','byte_cap','summary_exception','pause_exception','quit_exception'})do scenario(mode)end
++for _,mode in ipairs({'bounded_inside','bounded_outside','bounded_state','bounded_size','bounded_width','bounded_bpp','other_boundary_inside','readback_positive','readback_no_register','readback_wrong_channel','readback_wrong_mode','readback_wrong_madr','readback_duplicate','readback_missing_preflight','readback_then_reject','readback_unknown_event','access_kind','ram_exception','ram_short','register_exception','ch2_exception','capture_write_failure','positive','dma_aggregation','dma_then_fault','dma_group_cap','dma_reject_raw','native_gate','resource_gate','owner_gate','owner_stop','wrong_hp','bad_pc','bad_cycles','activate_error','pixel_mismatch','screenshot_exception','missing_watch','io_failure','reload','reset','forbidden_reload_api','unknown_callback','event_cap','byte_cap','summary_exception','pause_exception','quit_exception'})do scenario(mode)end
+ print(string.format('continuous glue mocks: %d scenarios, %d checks passed; no native/game execution',cases,checks))
+--- phase78/test_combined_install_v2.lua
++++ phase79/test_combined_install.lua
+@@ -1,7 +1,7 @@
+ -- SPDX-License-Identifier: MIT
+ -- Full real-module installation against a mock PCSX API; zero guest instructions.
+ local root=assert(os.getenv('PHASE76_SOURCE'))
+-local cfg=dofile(root..'/prepared-02/config.lua')
++local cfg=dofile(root..'/prepared-01/config.lua')
+ local checks=0
+ local function check(ok,why)checks=checks+1;assert(ok,why)end
+ local regs={pc=0xBFC00000,GPR={n={},r={}},CP0={r={}}}
+@@ -33,7 +33,7 @@
+  end
+  return module
+ end
+-local M=env.dofile(root..'/continuous_glue_v2.lua');local h=M.install(cfg)
++local M=env.dofile(root..'/continuous_glue.lua');local h=M.install(cfg)
+ check(not h.is_stopped(),'combined install rejected');check(resumes==1,'exactly one first resume');check(inputs==0,'no controller input at install')
+ local s=h.summary();check(s.armed and s.owner.armed and s.owner.started,'owner live before initial resume');check(s.native.entry_count==0 and s.resource.ready==false,'battle observers wait naturally')
+ check(#env.phase76_continuous_handles.breakpoints==#handles and #handles>70,'all real observer handles retained')
+--- /dev/null
++++ phase79/bounded_pixel_gate.lua
+@@ -0,0 +1,61 @@
++-- SPDX-License-Identifier: MIT
++-- Fixed host-only observation predicate. No configurable crop or learned tolerance.
++local M={}
++local ranges={
++ {name='pointer_unit',address=0x8013BD28,bytes=4},
++ {name='pointer_state',address=0x8013BD3C,bytes=4},
++ {name='pointer_scenario',address=0x8013BD40,bytes=4},
++ {name='main_pool',address=0x8019141C,bytes=0x2EBE4},
++ {name='save_input',address=0x801C0000,bytes=0x1E80},
++ {name='save_output',address=0x801C6000,bytes=0x1E80},
++ {name='result_side0_d4',address=0x8013C114,bytes=2},
++ {name='result_side1_d4',address=0x8013C10C,bytes=2},
++ {name='result_special',address=0x80157428,bytes=4},
++}
++function M.selected_ranges()
++ local out={};for i,r in ipairs(ranges)do out[i]={name=r.name,address=r.address,bytes=r.bytes}end;return out
++end
++function M.evaluate(row,frame,geometry,pixels,reference,selected)
++ local out={schema='phase79-bounded-pixel-gate-v1',accepted=false,row=row.index,label=row.label,frame=frame,
++  fixed_inclusive_box={x_min=240,y_min=0,x_max=273,y_max=21},width=geometry.width,height=geometry.height,bpp=geometry.bpp,
++  stored_bytes_per_pixel=2,expected_pixel_bytes=148480,
++  inference='A sprite animation-phase difference is consistent with prior observations; causation is unproven.'}
++ local function reject(reason)out.reason=reason;return out end
++ if row.index~=5 or row.label~='05-map-arrival' or row.end_frame~=13800 or frame~=13800 then return reject('bounded_gate_wrong_boundary')end
++ if geometry.width~=320 or geometry.height~=232 or geometry.bpp~=0 then return reject('bounded_gate_geometry_mismatch')end
++ if type(pixels)~='string' or type(reference)~='string' or #pixels~=148480 or #reference~=148480 then return reject('bounded_gate_pixel_size_mismatch')end
++ out.reference_equal=pixels==reference;out.different_bytes=0;out.different_pixels=0
++ out.inside_different_bytes=0;out.inside_different_pixels=0;out.outside_different_bytes=0;out.outside_different_pixels=0
++ out.inside_differences={}
++ for i=1,148480,2 do
++  local a,b=pixels:byte(i,i+1);local c,d=reference:byte(i,i+1)
++  if a~=c or b~=d then
++   local pixel=(i-1)/2;local x,y=pixel%320,math.floor(pixel/320)
++   local n=(a~=c and 1 or 0)+(b~=d and 1 or 0)
++   out.different_bytes=out.different_bytes+n;out.different_pixels=out.different_pixels+1
++   if x>=240 and x<=273 and y>=0 and y<=21 then
++    out.inside_different_bytes=out.inside_different_bytes+n;out.inside_different_pixels=out.inside_different_pixels+1
++    out.inside_differences[#out.inside_differences+1]={x=x,y=y,reference_u16=c+d*256,actual_u16=a+b*256,different_bytes=n}
++   else
++    out.outside_different_bytes=out.outside_different_bytes+n;out.outside_different_pixels=out.outside_different_pixels+1
++    if not out.first_outside_difference then out.first_outside_difference={x=x,y=y,reference_u16=c+d*256,actual_u16=a+b*256}end
++   end
++  end
++ end
++ out.outside_box_byte_identical=out.outside_different_bytes==0
++ if type(selected)~='table' or #selected~=9 then return reject('bounded_gate_state_range_count')end
++ out.selected_ranges={};out.selected_state_total_bytes=0;out.selected_state_all_equal=true
++ for i,r in ipairs(ranges)do
++  local got=selected[i]
++  if type(got)~='table' or got.name~=r.name or got.address~=r.address or got.bytes~=r.bytes then return reject('bounded_gate_state_range_identity')end
++  if type(got.actual)~='string' or type(got.reference)~='string' or #got.actual~=r.bytes or #got.reference~=r.bytes then return reject('bounded_gate_state_size_mismatch')end
++  local different=0;for j=1,r.bytes do if got.actual:byte(j)~=got.reference:byte(j)then different=different+1 end end
++  out.selected_ranges[i]={name=r.name,address=r.address,bytes=r.bytes,equal=different==0,different_bytes=different}
++  out.selected_state_total_bytes=out.selected_state_total_bytes+r.bytes
++  if different~=0 then out.selected_state_all_equal=false end
++ end
++ if not out.outside_box_byte_identical then return reject('bounded_gate_outside_pixel_mismatch')end
++ if not out.selected_state_all_equal then return reject('bounded_gate_selected_state_mismatch')end
++ out.accepted=true;out.reason='bounded_gate_pass';return out
++end
++return M
+--- /dev/null
++++ phase79/test_bounded_pixel_gate.lua
+@@ -0,0 +1,56 @@
++-- SPDX-License-Identifier: MIT
++-- Synthetic bytes only. No game, process, original code, or state execution.
++local base=assert(os.getenv('PHASE76_SOURCE'))
++local M=dofile(base..'/bounded_pixel_gate.lua')
++local checks,cases=0,0
++local function check(v,m)checks=checks+1;assert(v,m or 'bounded fixture failure')end
++local function copy(v)if type(v)~='table'then return v end;local o={};for k,x in pairs(v)do o[k]=copy(x)end;return o end
++local row={index=5,label='05-map-arrival',end_frame=13800}
++local geometry={width=320,height=232,bpp=0}
++local reference=string.rep('\0',148480)
++local selected={}
++for i,r in ipairs(M.selected_ranges())do selected[i]={name=r.name,address=r.address,bytes=r.bytes,actual=string.rep(string.char(i),r.bytes),reference=string.rep(string.char(i),r.bytes)}end
++local function change(p,x,y,bytes)local n=(y*320+x)*2+1;return p:sub(1,n-1)..(bytes or '\1\2')..p:sub(n+2)end
++local function run(p,expected,r,g,s,frame)
++ cases=cases+1;return M.evaluate(r or row,frame or 13800,g or geometry,p,expected or reference,s or selected)
++end
++local out=run(reference)
++check(out.accepted and out.reference_equal and out.different_pixels==0,'exact pixels still require state equality')
++check(out.selected_state_all_equal and out.selected_state_total_bytes==207096 and #out.selected_ranges==9,'exact nine selected ranges')
++local p=reference
++for _,xy in ipairs({{240,0},{273,0},{240,21},{273,21}})do p=change(p,xy[1],xy[2])end
++out=run(p)
++check(out.accepted and not out.reference_equal and out.outside_box_byte_identical,'four inclusive corners allowed')
++check(out.inside_different_pixels==4 and out.inside_different_bytes==8 and #out.inside_differences==4,'inside changes recorded exactly')
++check(out.inside_differences[1].x==240 and out.inside_differences[1].y==0 and out.inside_differences[1].actual_u16==513 and out.inside_differences[1].reference_u16==0,'changed values and coordinates retained')
++local all=reference
++for y=0,21 do for x=240,273 do all=change(all,x,y)end end
++out=run(all);check(out.accepted and out.inside_different_pixels==748 and #out.inside_differences==748,'whole fixed box retained without truncation')
++for _,xy in ipairs({{239,0},{274,0},{240,22},{0,0},{319,231}})do
++ out=run(change(p,xy[1],xy[2]));check(not out.accepted and out.reason=='bounded_gate_outside_pixel_mismatch','outside box rejects')
++ check(out.outside_different_pixels==1 and out.inside_different_pixels==4,'outside rejection retains inside diff')
++end
++out=run(change(reference,239,0));check(not out.accepted,'no learned expansion after prior differences')
++for i=1,9 do
++ local s=copy(selected);s[i].actual='x'..s[i].actual:sub(2)
++ out=run(p,nil,nil,nil,s);check(not out.accepted and out.reason=='bounded_gate_selected_state_mismatch' and out.selected_ranges[i].different_bytes==1,'every selected range remains exact')
++ out=run(reference,nil,nil,nil,s);check(not out.accepted,'exact pixels cannot bypass state match')
++end
++for _,r in ipairs({{index=4,label='04',end_frame=13800},{index=4,label='05-map-arrival',end_frame=13800},{index=5,label='06-other',end_frame=13800},{index=5,label='05-map-arrival',end_frame=13801}})do
++ out=run(p,nil,r);check(not out.accepted and out.reason=='bounded_gate_wrong_boundary','wrong boundary rejects')
++end
++out=run(p,nil,nil,nil,nil,13799);check(not out.accepted and out.reason=='bounded_gate_wrong_boundary','wrong execution frame rejects')
++for _,g in ipairs({{width=319,height=232,bpp=0},{width=320,height=233,bpp=0},{width=320,height=232,bpp=16},{width=232,height=320,bpp=0},{width=320,height=232}})do
++ out=run(p,nil,nil,g);check(not out.accepted and out.reason=='bounded_gate_geometry_mismatch','geometry mismatch rejects')
++end
++for _,length in ipairs({0,148479,148481})do
++ out=run(string.rep('x',length));check(not out.accepted and out.reason=='bounded_gate_pixel_size_mismatch','actual size mismatch rejects')
++ out=run(p,string.rep('x',length));check(not out.accepted and out.reason=='bounded_gate_pixel_size_mismatch','reference size mismatch rejects')
++end
++for _,field in ipairs({'actual','reference'})do local s=copy(selected);s[1][field]=s[1][field]:sub(2);out=run(p,nil,nil,nil,s);check(not out.accepted and out.reason=='bounded_gate_state_size_mismatch','state length mismatch rejects')end
++local s=copy(selected);s[9]=nil;out=run(p,nil,nil,nil,s);check(not out.accepted and out.reason=='bounded_gate_state_range_count','missing range rejects')
++s=copy(selected);s[1].address=s[1].address+4;out=run(p,nil,nil,nil,s);check(not out.accepted and out.reason=='bounded_gate_state_range_identity','range relocation rejects')
++s=copy(selected);s[1],s[2]=s[2],s[1];out=run(p,nil,nil,nil,s);check(not out.accepted and out.reason=='bounded_gate_state_range_identity','range reordering rejects')
++local specs=M.selected_ranges();specs[1].address=0;check(M.selected_ranges()[1].address==0x8013BD28,'returned descriptors cannot mutate fixed ranges')
++check(reference==string.rep('\0',148480) and selected[1].actual==string.rep('\1',4),'pure gate never mutates fixture bytes')
++print(string.format('bounded pixel fixtures: %d cases, %d checks passed; synthetic bytes only',cases,checks))

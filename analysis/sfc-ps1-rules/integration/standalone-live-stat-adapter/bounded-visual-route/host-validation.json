@@ -1,0 +1,110 @@
+{
+  "boundary": {
+    "frame": 13800,
+    "index": 5,
+    "label": "05-map-arrival"
+  },
+  "bounded_pixel_cases": 48,
+  "bounded_pixel_checks": 58,
+  "bounded_pixel_host_gate_pass": true,
+  "cause": "Consistent with animation phase; unproven. No learned tolerance or future auto-expansion.",
+  "changed_scope": "One new bounded predicate and evidence receipt at boundary five. All other original exact-reference predicates, owner/native/resource guards, input sequence, media, getter, cards and coldboot session conditions remain unchanged. The new phase79 authorization also requires saved/readback phase78 evidence.",
+  "combined_real_module_mock_checks": 18,
+  "config_sha256": "76f4b182c9ffc073ab44e9a6da5adc957ca13588d22d7e95baf5a39ad8f7f291",
+  "continuous_glue_mock_cases": 48,
+  "continuous_glue_mock_checks": 685,
+  "exact_state_bytes": 207096,
+  "exact_state_ranges": 9,
+  "fixed_inclusive_box_xyxy": [
+    240,
+    0,
+    273,
+    21
+  ],
+  "freeze_sha256": "ff85eaa69457623739d361e1c966db3db572fbe8035d22f67838ba526d6d898b",
+  "fresh_cards_absent": true,
+  "game_launched_for_this_preparation": false,
+  "geometry": {
+    "bpp": 0,
+    "height": 232,
+    "stored_bytes_per_pixel": 2,
+    "width": 320
+  },
+  "getter_binary_sha256": "8e0e8f4388f8b5174a193a2028e40e21407464de6a284c7f0e49be9395c37ffe",
+  "getter_build_evidence_sha256": {
+    "private/phase77-redux-fifo-build/build-manifest.json": "74b47eb67320b0a3ec7f41e70e90b01da3806a290eff5973b1cadfef715c8792",
+    "private/phase77-redux-fifo-build/getter-only.patch": "d0b09b35a7dab52db949e3e16828782eb2d0c79b460f6ccffbca0b702b096f89",
+    "private/phase77-redux-fifo-build/source-contract.json": "eb1d9ca97c309bc7c4320fcf589e986be34315830d60f2136c84e6792bd5786e"
+  },
+  "guest_instructions_executed_by_tests": 0,
+  "independent_source_review": {
+    "blocking_findings": [],
+    "mode": "read-only source review and log inspection; no independent test rerun",
+    "nonblocking_note": "Unchanged Lua runner default omits bounded suite; mandatory full explicit invocation is documented and used in normal and optimized checks.",
+    "reviewed_sources": [
+      "bounded_pixel_gate.lua",
+      "continuous_glue.lua",
+      "run_continuous.py"
+    ]
+  },
+  "inside_differences_retained": true,
+  "launch_command_not_executed": "python -B private/phase79-bounded-pixel-gate/run_continuous.py --output private/phase79-bounded-pixel-gate/prepared-01 --execute --execute-prepared --parent-authorization private/phase79-bounded-pixel-gate/parent-authorization.json",
+  "launch_marker_absent": true,
+  "launch_sha256": "bde41ea4c151919668d6ae116fd3b8d89a155b1d55fee69bd6ae3850ec06e7c4",
+  "log_sha256": {
+    "lua-normal.log": "639ea58d6b20fec5e27559a9fb193941500d4c39a2b69af84b6c715dc6f54bf8",
+    "lua-optimized.log": "639ea58d6b20fec5e27559a9fb193941500d4c39a2b69af84b6c715dc6f54bf8",
+    "preparation.log": "8c8b67e115b9263d27ec31833368206effa89c0e6498c25b4640211b8e48c36b",
+    "python-normal.log": "054d4cb09513597261d4fc5537637e5ca090f22c6f3c8cec9462620e55f6e2e8",
+    "python-optimized.log": "9fbec0f930fe3eb658a6e49981c56591e6fa4a11c9db54042400ca783dc6d228"
+  },
+  "lua_normal_optimized_logs_byte_identical": true,
+  "mandatory_lua_suite_files": [
+    "test_bounded_pixel_gate.lua",
+    "test_native_observer.lua",
+    "test_resource_gate.lua",
+    "test_continuous_glue.lua",
+    "test_combined_install.lua"
+  ],
+  "media_manifest_sha256": "772f130a1c5d66c5ef1d83e77f8242fad6ef43b27a9227f0c47350c875257a73",
+  "native_executed_for_this_preparation": false,
+  "native_observer_mock_cases": 48,
+  "native_observer_mock_checks": 4134,
+  "outside_box_byte_identical_required": true,
+  "owner_module_sha256": "fbf4ec7a99849ca7e17a015b3a25e2eb40731c4c23d2b44a316472899353b926",
+  "parent_authorization_created": false,
+  "phase78_all_original_files_preserved": true,
+  "policy_sha256": "e0c05c5f6c9bbfcdc3956eca8b61f54a90ca327326967349aa3a0f8573c46984",
+  "prepared_path": "private/phase79-bounded-pixel-gate/prepared-01",
+  "prior_phase78_inventory_verified": 896,
+  "protected_files_changed": [],
+  "protected_files_verified": 924,
+  "python_normal_tests": 31,
+  "python_optimized_tests": 31,
+  "required_additional_authorization_fields": [
+    "bounded_pixel_host_gate_pass",
+    "phase78_save_readback_pass",
+    "bounded_pixel_host_report",
+    "phase78_save_readback_report"
+  ],
+  "resource_mock_cases": 5,
+  "resource_mock_checks": 214,
+  "schema": "phase79-bounded-pixel-host-gate-v1",
+  "source_sha256": {
+    "bounded_pixel_gate.lua": "01faf963c590bb71d04a7407e70e71652b72db8be1d07d9469dc94d6494ef718",
+    "continuous_glue.lua": "30218d872c98c371f10edfbe0a051529d9f1f861b77a69dacc92429101680b7f",
+    "native_observer.lua": "4927158a902b944d54568285ea8d2686d98fc31370584d78e6eea861d8623bc1",
+    "resource_observer.lua": "d341d6759cd6b713c8c93e075e7949ef812beed6a365ace7561165f520e616e5",
+    "run_continuous.py": "68e3ee44d0e20b7acbe4485b200438cf24be25d70dbf4cd99b0b79c4b8712c78",
+    "run_lua_tests.py": "56a4bf4ea5f4a86290b754538692b0d6268340c018f6a2fc9cf0147e53a557a0",
+    "test_bounded_pixel_gate.lua": "03d677bad69a7014ac198dbc82983a1bb70341a87f01bdcc8323e2aace0fd98c",
+    "test_combined_install.lua": "120d975c5051eede5c419a316958238b8a5d97cddef9fa03a530562f6f6002be",
+    "test_continuous_glue.lua": "74217b21ee8b47b694aeba918c3fdee5b8f8dbf4119a9f71d1cd5408e50272b7",
+    "test_native_observer.lua": "e97c0afdda86adf8d983688448c1d38a2bdae28cb459a6b0ea96ccdb20dd578a",
+    "test_resource_gate.lua": "faea4b599a8a89c52066a4dc24e4a4f6da6beb6acb10aa1719af1f223bcdc566",
+    "test_runner.py": "297c6986808334813fd6fb8760179e49cb556d4c3c8d175a91af021df1129735"
+  },
+  "status": "PASS_PREPARED_NOT_LAUNCHED",
+  "terminal_readonly_capture_gate_pass": true,
+  "verified_at_utc": "2026-10-13T16:39:27.658116+00:00"
+}

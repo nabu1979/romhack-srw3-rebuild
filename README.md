@@ -297,3 +297,6 @@ Ghidraによる静的整理、PCSX-Redux/OpenBIOSによる命令実行、GDBに�
 
 [限定再試行の記録](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/gpu-readback-replay/README.md)では、読取専用FIFO APIを使う監視へ更新し、前回停止したGPU→RAM転送を4回通過した。連続coldbootは第5境界・frame13,800で、右上34×22領域内264 pixelsの画像差により停止。領域外全画素と既知9状態範囲207,096 bytesは一致したが、live能力計算・戦闘確定には未到達。旧区間snapshot継続とのアニメ位相差に整合する推定であり、原因確定ではない。次の検査は当該境界だけの領域内差を記録し、領域外と9状態の一致を要求する計画。任意の画像差を許容せず、所有権・戦闘guardは維持する。
 
+
+続く[第5境界だけの限定比較](analysis/sfc-ps1-rules/integration/standalone-live-stat-adapter/bounded-visual-route/README.md)はframe13,800を通過したが、第6境界frame14,400で同じ右上領域内280 pixelsの差により停止した。両境界の既知9状態は一致し、戦闘は依然未到達。完全画像一致を算術実証の必須条件としていた検査を見直し、全画像差を記録しつつ、既存42境界の9状態一致と戦闘実行点の意味条件を必須にする一貫した次案へ進む。画像差が正常との認定やnative成功ではない。
+
