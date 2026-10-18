@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "new_source_files": {
+    "public/sfc-profile-session-production/profile_session.cpp": "d0aa04cc37859263a00ae4fe619caf2c8226627ca384f7c407bd17ff5bbb5def",
+    "public/sfc-profile-session-production/profile_session.hpp": "b8b81691331d9cb8864f9aa1f760b5cc915667d8026db83280445239275b07d1",
+    "public/sfc-profile-session-production/verify_migration.py": "913a605edd81787aeeb72ba0399b2db79022e123e079368efc47234224d886af",
+    "public/sfc-profile-boot-posix/boot_runtime.cpp": "3dc8e2c71ff42fcf9a2c08690b3b03d66816b835ae12f0b1bfb6ab518eed5b2f",
+    "public/sfc-profile-boot-posix/boot_runtime.hpp": "b1f958baa2935d2487dcfcbbec2ec6f63fa20f61791fc3b6e1a95540e9617135",
+    "public/sfc-profile-boot-posix/run_tests.sh": "90666873d5924bafca8b2a2347c3af5fff477778dc8f7f5683ffb1c95decc6fa",
+    "public/sfc-profile-boot-posix/test_boot_runtime.cpp": "2098415cac0a001aec16746328724faa03469d7d18e6a67fa0a0752d4c445089",
+    "public/sfc-profile-boot-posix/verify_sources.py": "ed32689c4de0db55b891d67075ce2236672f80bac4fe6e88396430ca3818808a"
+  },
+  "new_spdx_or_mit_grant_found": false,
+  "all_new_sources_private_no_new_license": true,
+  "existing_dependency_notices_preserved_in_original_files": true,
+  "notice_scope": "Existing dependency notices apply to original dependency files only. They are not copied into or asserted over these new authored files."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "files": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "8876cd539a75db330cbff74a6df856675a8d623af6058f28fde0e64c82edb0cb",
+    "boot_runtime.cpp": "3dc8e2c71ff42fcf9a2c08690b3b03d66816b835ae12f0b1bfb6ab518eed5b2f",
+    "boot_runtime.hpp": "b1f958baa2935d2487dcfcbbec2ec6f63fa20f61791fc3b6e1a95540e9617135",
+    "license-audit.json": "4ef5d30bd8400f2cdc49301832be04f04f7351de7fed530c7b58fe51c74037c0",
+    "run_tests.sh": "90666873d5924bafca8b2a2347c3af5fff477778dc8f7f5683ffb1c95decc6fa",
+    "source-pins.json": "4a900a888e11b44efa1c6eb84a4ed804a0707a9f331cd9f8fb6de407a0bc657f",
+    "test_boot_runtime.cpp": "2098415cac0a001aec16746328724faa03469d7d18e6a67fa0a0752d4c445089",
+    "tests.log": "60db1201577e64ca09be6e8ef59d7863cd935c7f150e81bebb2b13edb4115a23",
+    "validation.json": "a92047cb0353c4f0cf45120aceca7dde868c1431a0726bf10f5659e7b36842c1",
+    "verify_sources.py": "ed32689c4de0db55b891d67075ce2236672f80bac4fe6e88396430ca3818808a"
+  },
+  "scope": "authored isolated host implementation/tests/docs; source identity hashes only; no game/card/save payload",
+  "no_new_license_grant": true
+}

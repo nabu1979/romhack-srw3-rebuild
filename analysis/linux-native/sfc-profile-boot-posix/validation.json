@@ -1,0 +1,34 @@
+{
+  "schema": "profile-production-boot-host-validation-v1",
+  "validated_at_utc": "2026-10-18T20:52:43.253397+00:00",
+  "modes": [
+    "O0",
+    "O2_NDEBUG",
+    "ASan_UBSan"
+  ],
+  "checks_per_mode": {
+    "production_candidate": 9291,
+    "frozen_legacy_regression": 470088,
+    "combined": 479379
+  },
+  "all_modes_pass": true,
+  "entropy": "deterministic injected test words only; no getrandom invocation",
+  "storage": "new synthetic temporary roots only; no user seed/card/savestate access",
+  "native_game_execution": false,
+  "native_main_connected": false,
+  "product_default_adopted": false,
+  "lifetime_transition_body_exact_v2_copy": true,
+  "failure_rule": "Lifetime unchanged for every rejection; Runtime gains terminal restart_required only after post-rename directory-sync uncertainty; further same-Runtime attempts reject before I/O",
+  "lock_rule": "successful root flock retained with the sole Runtime/Lifetime until destruction",
+  "existing_record_cold_generation_test": true,
+  "same_process_card_ring_unchanged": true,
+  "source_dependency_pins": 16,
+  "new_license_grant": false,
+  "deployment_unverified": [
+    "actual getrandom",
+    "filesystem crash durability",
+    "all syscall partial/EINTR cases",
+    "handheld and FAT/exFAT ownership/permissions/flock/fsync",
+    "native action-origin and profile connection"
+  ]
+}

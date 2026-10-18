@@ -1,0 +1,16 @@
+{"exact_migration_files": 2, "frozen_source_pins": 4, "transition_bodies_unchanged": true}
+{"source_content_modified": false, "verified_source_pins": 16}
+=== production candidate debug ===
+PASS 9291 checks; injected entropy only; synthetic temporary roots; no guest execution
+=== preserved legacy debug ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected
+=== production candidate optimized ===
+PASS 9291 checks; injected entropy only; synthetic temporary roots; no guest execution
+=== preserved legacy optimized ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected
+=== production candidate sanitized ===
+PASS 9291 checks; injected entropy only; synthetic temporary roots; no guest execution
+=== preserved legacy sanitized ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected
+{"source_content_modified": false, "verified_source_pins": 16}
+{"exact_migration_files": 2, "frozen_source_pins": 4, "transition_bodies_unchanged": true}

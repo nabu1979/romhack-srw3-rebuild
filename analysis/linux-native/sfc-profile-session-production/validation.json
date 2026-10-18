@@ -1,0 +1,18 @@
+{
+  "schema": "production-lifetime-copy-validation-v1",
+  "exact_migration_files": 2,
+  "frozen_source_pins": 4,
+  "new_namespace": "srw3::profile_session_production",
+  "public_test_initializer": false,
+  "transition_bodies_unchanged": true,
+  "tested_by": "public/sfc-profile-boot-posix/run_tests.sh",
+  "test_log_sha256": "60db1201577e64ca09be6e8ef59d7863cd935c7f150e81bebb2b13edb4115a23",
+  "production_checks_per_mode": 9291,
+  "modes": [
+    "O0",
+    "O2_NDEBUG",
+    "ASan_UBSan"
+  ],
+  "guest_execution": false,
+  "new_license_grant": false
+}
