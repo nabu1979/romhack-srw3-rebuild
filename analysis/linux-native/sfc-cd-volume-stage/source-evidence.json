@@ -1,0 +1,26 @@
+{
+  "schema": "srw-cd-volume-source-evidence-v1",
+  "date": "2026-10-18",
+  "runtime_base_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "files": {
+    "psxrecomp/runtime/src/cdrom.c": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+    "psxrecomp/runtime/tests/test_cdrom_sector_fifo.c": "849dbcb1cc89a1b87e86276f5f6825be38bf3a4c1522a1c635e2f2d35056a495",
+    "psxrecomp/runtime/include/cdrom.h": "726ae7f96ff48f9560ab18e5fc9be5f4364ec4ca4996336d31b8ec84b8b20f9c",
+    "psxrecomp/runtime/src/cdrom_irq.h": "b0b0da0c3b0a81490c930ef1a5e1bcff735071730147ae4b4da5957f46d6d5ab",
+    "psxrecomp/runtime/src/cdrom_lid.h": "d08f30d1a71402335625aa7fa33805f678abd2e21e4a5ae2aa621a6b526be092",
+    "psxrecomp/runtime/include/pst_wire.h": "264991facb38195a8ff72b1a4ac96a1e395617237c4f2329c56f2fa6499dbd48",
+    "psxrecomp/runtime/include/boot_state.h": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19"
+  },
+  "source_spans": {
+    "runtime/src/cdrom.c": [
+      "1222-1246 matrix declaration and processing",
+      "1422-1428 XA call",
+      "1836-1840 CDDA call",
+      "2802-2892 initialization omits matrices",
+      "2949-2989 MMIO and pending/live latch",
+      "3344-3482 old emit/parse omit matrices",
+      "3484-3557 old lengths/validate/read"
+    ]
+  },
+  "all_originals_unchanged": true
+}

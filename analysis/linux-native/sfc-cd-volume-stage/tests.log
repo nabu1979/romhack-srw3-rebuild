@@ -1,0 +1,10 @@
+Pinned original CD source unchanged
+=== CD volume debug ===
+PASS: CD FIFO latching, pending IRQ, DMA continuation, and state compatibility
+CD volume stage: 29742 checks passed; existing controller FIFO regression also passed; runtime unconnected
+=== CD volume optimized ===
+PASS: CD FIFO latching, pending IRQ, DMA continuation, and state compatibility
+CD volume stage: 29742 checks passed; existing controller FIFO regression also passed; runtime unconnected
+=== CD volume sanitized ===
+PASS: CD FIFO latching, pending IRQ, DMA continuation, and state compatibility
+CD volume stage: 29742 checks passed; existing controller FIFO regression also passed; runtime unconnected

@@ -1,0 +1,24 @@
+{
+  "schema": "srw-cd-volume-validation-v1",
+  "date": "2026-10-18",
+  "new_checks_each": 29742,
+  "modes": [
+    "O0",
+    "O2",
+    "O1 ASan+UBSan"
+  ],
+  "total_new_checks": 89226,
+  "existing_synthetic_fifo_regression_passed_all_modes": true,
+  "runtime_connection_ready": false,
+  "game_executed": false,
+  "real_cd_controller_executed_only_in_synthetic_unit_test": true,
+  "original_runtime_or_saves_modified": false,
+  "independent_review": true,
+  "review_scope": "Parent read-only review of new source/test and cdrom.c matrix/MMIO spans; no must-fix. Unique valid handle and serialized lease required, including NDEBUG.",
+  "tests_log_sha256": "701dc4cff1a4e8d3c249bf4713540273ac1be05a5a497625bbb4740cefb09d03",
+  "binaries": {
+    "public/sfc-cd-volume-stage/.build/test-debug": "70205fd116e25f8885aec495ce3b223d1dc02e318fb830bc99b097882540466f",
+    "public/sfc-cd-volume-stage/.build/test-optimized": "fa9471c8e7bd2e2ea9e24f19722f26b2dab867b6378989d445bfb5721a21af40",
+    "public/sfc-cd-volume-stage/.build/test-sanitized": "ca152abb0ac85ec9131068eff8f1f1fb18b3683adf0a6c5203df0c2d5510ea95"
+  }
+}
