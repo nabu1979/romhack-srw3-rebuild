@@ -1,9 +1,13 @@
 # SRW3 PortMaster packaging prototype
 
 **Not a release, not ready to play, and not a claim of handheld compatibility.**
-The current ARM64 runtime needs GLIBC 2.38; it is deliberately absent here.
+The earlier ARM64 runtime required GLIBC 2.38. An isolated later rebuild passed static GLIBC 2.29 / GLIBCXX 3.4.26 gates and a QEMU fixed-state regression; physical handheld support remains untested. Both binaries are deliberately absent here.
 No actual game binary, disc/ROM/CHD, BIOS, generated game configuration, or game
 art is in this directory or the skeleton ZIP. Mock code is self-authored in tests.
+
+## Owner priority update, 2026-10-18
+
+Owner messages1792327520.349819 and1792327563.332829 explicitly narrow the acceptance scope: first provide an ARM64 PortMaster-format artifact the owner can try. Do not require advance compatibility with every device, CFW or older environment. If their trial fails on a specific environment, diagnose and adapt that environment then. Preserve existing ABI work, but do not let further compatibility expansion block game-rule integration or the playable trial package. Basic input, display and save/settings preservation remain required. No untested hardware is declared compatible. The package is still a prototype, not yet a playable delivery.
 
 ## What works in host mocks
 
