@@ -1,0 +1,210 @@
+{
+  "validated_at_utc": "2026-10-18T16:09:18.155423+00:00",
+  "profile": "experimental-two-owned-enemy-v1",
+  "revision": "native O2 v3",
+  "run": "private/lethal-native-run010",
+  "architecture": "x86_64",
+  "optimization": "O2, debug sections stripped",
+  "result": "fixed ordered enemy counterkill and original causal cleanup completed",
+  "exit_code": 0,
+  "exit_code_evidence": "parent normal-control runner report; exit code is not a lifecycle log field",
+  "binary_sha256": "0c908fdca73084548beb84d5218af08a3cd09c45bf34fac6a373158f200ecb85",
+  "build_validation_sha256": "fc5e2beefa38d260df9127fadba3d099312f4f06eab8c4977093142673939365",
+  "source_identity_sha256": "ec3336048ecc5f2e5a652259e0f36af88429b370d521218e004b09d26e5148d7",
+  "source_and_headers_identity_sha256": "2285e0fb0a2ac8d6051736a611c61f6e7d4b4e2dfe9f4de14f2b0b931674173c",
+  "rng_fixture": {
+    "sha256": "7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125",
+    "bytes": 160,
+    "kind": "explicit synthetic test seed",
+    "production_seed": false,
+    "one_time_load": true,
+    "per_battle_reset": false,
+    "draw_stream": [
+      99,
+      0,
+      100,
+      0,
+      100,
+      0,
+      0
+    ],
+    "byte_pointers": [
+      0,
+      6,
+      14
+    ]
+  },
+  "normal_controls": {
+    "initial_state_unchanged": true,
+    "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "sequence": [
+      "initial counter confirmation",
+      "first owned enemy miss / GM ordinary hit",
+      "one intervening explicit PS1 reference encounter",
+      "normal player-phase end after visible map",
+      "second fixed encounter and GM beam spray gun selected in normal menu",
+      "second owned ordinary enemy hit / critical GM counterkill",
+      "later ordinary counter prompt reached; quit normally"
+    ]
+  },
+  "existing_runtime_log": {
+    "sha256": "acf4b2f7fe2d37792ec7259925e1621d73c91414a529fc98d3369f9d5c8c1d99",
+    "host_lifecycle_events": [
+      "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+      "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1",
+      "SRW_SFC_LETHAL outcome=admitted route=reference owned_completed=1 reference_completed=0 cleanup_completed=1",
+      "SRW_SFC_LETHAL outcome=cleanup-completed route=reference owned_completed=1 reference_completed=1 cleanup_completed=2",
+      "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=1 reference_completed=1 cleanup_completed=2",
+      "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=2 reference_completed=1 cleanup_completed=3"
+    ],
+    "owned_completed": 2,
+    "reference_completed": 1,
+    "cleanup_completed": 3,
+    "fatal_rejections": 0,
+    "new_guest_value_logging": false
+  },
+  "visible_screenshots": {
+    "second_prompt": {
+      "sha256": "f8ccd018afeb1bfcb2133e3e4edab57f84766220b820eb381114dad20a60180f",
+      "enemy_hp_en_morale": [
+        443,
+        96,
+        101
+      ],
+      "gm_hp_en_morale": [
+        564,
+        80,
+        101
+      ]
+    },
+    "second_selected": {
+      "sha256": "f8ccd018afeb1bfcb2133e3e4edab57f84766220b820eb381114dad20a60180f",
+      "gm_weapon": "beam spray gun"
+    },
+    "after_lethal": {
+      "sha256": "d3a0b3d873289cce8f7a18d3a7b7d4a152be606602162b6aacecbd541751bacd",
+      "gm_hp_en_morale": [
+        236,
+        80,
+        106
+      ],
+      "other_enemy_displayed_hp": 474,
+      "other_enemy_hp_is_not_fixed_enemy_commit_endpoint": true,
+      "actor_identity_not_inferred_from_same_name_graphics": true
+    }
+  },
+  "source_recomputed_contract": {
+    "evaluator_log_sha256": "b06acfb6bad973c527ff3b42c3582684214ba4378b668db5405ecbfce2081bcc",
+    "first_damage": [
+      0,
+      357
+    ],
+    "first_final_hp": [
+      443,
+      900
+    ],
+    "second_admitted_hp": [
+      443,
+      564
+    ],
+    "second_admitted_morale": [
+      101,
+      101
+    ],
+    "second_core_damage": [
+      328,
+      361
+    ],
+    "second_critical_before_cap": [
+      328,
+      722
+    ],
+    "second_applied_damage": [
+      328,
+      443
+    ],
+    "second_generated_and_commit_flags": [
+      3,
+      14
+    ],
+    "second_final_hp": [
+      0,
+      236
+    ],
+    "second_outcome": "counter_kill",
+    "origin": "pinned-source pure evaluation plus existing runtime acceptance checks; these values were not dumped from guest RAM"
+  },
+  "checked_proof_chain": [
+    {
+      "boundary": "admission",
+      "establishes": "exact ordered fixed actors, live/domain/source bindings, fresh morale recomputation, both packets from retained RNG; no target eligibility fallback",
+      "source": [
+        "runtime_owner.cpp:admit/capture_raw",
+        "trial_model.cpp:prepare_owned/begin"
+      ]
+    },
+    {
+      "boundary": "publication and original commit",
+      "establishes": "both source-owned publications; normalized durable result flags/damage; exact admitted and projected raw HP; original return frame and unchanged EN; no host HP/death write",
+      "source": [
+        "runtime_owner.cpp:prepare_publication/commit_enter/commit_finish",
+        "trial_model.cpp:commit_enter/commit_finish"
+      ]
+    },
+    {
+      "boundary": "enemy removal scan",
+      "establishes": "before scan, removal set contains exactly the fixed killed enemy; after original scan, that slot is absent, robot/pilot IDs zero, HP equals zero; no other pending removal",
+      "source": [
+        "cleanup_guard.cpp:context/identities/removal_set/scan_enter/scan_finish"
+      ]
+    },
+    {
+      "boundary": "causal normal-script return",
+      "establishes": "matching actor/token/source through inner08 return and later outer08 return; decoded original calling opcode at173B2; witness side0_enemy_removed accepted before count2 emitted",
+      "source": [
+        "cleanup_guard.cpp:pop_enter/pop_finish/decoded",
+        "trial_model.cpp:complete_cleanup",
+        "runtime_bridge.cpp:srw_sfc_lethal_vm_decode_finish"
+      ]
+    }
+  ],
+  "v3_implementation_sha256": {
+    "runtime_bridge.cpp": "1ac6671a8247f2912a673c9f2ae9ea4fea3c5dd55c7a1bd9e87969f214efb45d",
+    "runtime_owner.cpp": "762d577363925a6ec0b7cebcc4f1b6e7ca2a8e19020fd578121c42bd840a4e74",
+    "runtime_owner.hpp": "4bd773a8f74250c4d6e90404304c30f75876390ef27067e1f8327877bf42d24a",
+    "trial_model.cpp": "d2bf251caa313ccc2ec90f0537967f005b20b979ed3cc2197158720ef439e9a6",
+    "trial_model.hpp": "a655ed008492db5d592af1db02a81709d68c9bed614019f0782870a727b8f3b0",
+    "cleanup_guard.cpp": "387429ab08d7fd00fce5d6879537f4bcb67e11d7b64fdfbfd3d21160e83a439a",
+    "cleanup_guard.hpp": "54ab48d1cb318854700506fac101af1dd2ecd5d47e15d960a3bfeebd745d38ff",
+    "lifecycle_outcome.hpp": "5574c02cf07204d809b3d0cb43faed9a68bee5c496439a0a1357f0579e187498",
+    "prepare_lethal_source.py": "b4f550b1a166c61a5762720929dec697ff10fedd3678ae895277da67a2830384",
+    "source-verification.json": "2ef589d269a8e9276ed174d6eb57218035bb0f45ffcc4113b090fe8f6b53d636"
+  },
+  "backend_scope": {
+    "owned_semantic_ranges": "existing statically generated native closure; four prepared shards,11 hooks",
+    "copied_title_scope": "hash-bound existing interpreter interval at8015DD00",
+    "overlay_cache_and_autocompile": "disabled in dedicated trial profile; existing runtime guards active",
+    "all_game_logic_native": false,
+    "visual_skip_bridge_combined": false
+  },
+  "limits": [
+    "one fixed ordered pair and at most two owned encounters; one observed intervening reference encounter",
+    "allied first-kill, reference deaths, linked/substituted actors and unknown special paths unsupported",
+    "enemy death result is inferred from checked code invariants plus fixed source/seed/input evidence, not a new guest-value dump",
+    "normal-script calling opcode decode is the causal endpoint; screenshot separately shows a later manual prompt, not completed following battle",
+    "v3 reaches terminal after owned death and rejects a further combat admission; ongoing post-death campaign continuation not tested",
+    "synthetic initial seed only; no production/campaign RNG seed or full SFC campaign claim",
+    "ARM/combined visual-skip integration not exercised by run010"
+  ],
+  "next_minimal_extension": {
+    "proposal": "explicit one subsequent nonlethal PS1-reference encounter after checked owned enemy death",
+    "required": [
+      "retain sealed removed-enemy identity and zero/absent tombstone checks; do not fake fixed_pair_alive",
+      "preserve owned RNG/ticket and completed death evidence; no new owned admission",
+      "recheck the next occupied actors, ordinary original calculation/commit and causal cleanup; reject reference death/specials",
+      "require separate opt-in bounded continuation and reject the next additional encounter after its budget",
+      "keep first-kill and arbitrary actor source mapping unsupported"
+    ],
+    "implemented_in_v3": false
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "srw-visual-wait-decision-validation-v1",
+  "status": "pure-and-fakehost-passed",
+  "native_guest_execution": false,
+  "admission_changed": false,
+  "duplicate_dedup_implemented": false,
+  "variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSAN",
+    "ASAN+UBSAN"
+  ],
+  "checks_per_variant": {
+    "planner_differential": 3351,
+    "runtime_fakehost": 165
+  },
+  "python_tests": {
+    "normal": 4,
+    "optimized": 4
+  },
+  "changed_translation_units": [
+    "wait_runtime.cpp",
+    "wait_plan.cpp"
+  ],
+  "guest_read_and_mutation_sites": "same sequence as frozen wait-v1; mutation suffix byte-identical",
+  "authored_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "f915c0850ffaf4b4cb205b7a7681964d0a4673119dd47260509113eb4440670f",
+    "audit.inc": "aa509f4822ed8c9aee1a02c1ca5e5aed9f1ef5c7a9a68dd94908bfb972ffa62e",
+    "prepare_wait_admission.py": "b525de2467a843dcf15bd0ad89c84b751e424b4534b85170aa07dc6dafce72e3",
+    "run_tests.sh": "79ff9987c0eec261dc1560f96750d710a91a1e8903bc6f5f4c385c5c642b54ac",
+    "test_equivalence.cpp": "7cef82b43b2bd690700c7888da34ba4720ca12728c7f9f0bbb1dcac964db4587",
+    "test_prepare.py": "638a8c872ad8a1c0dd1aa657ea51b19a294b441045b319e4b5a01d72883ee9d3",
+    "tests.log": "80341b3a831624659c679c28d8485f1ec8f9b44142f39312b87db16a944f0f6d",
+    "usable.inc": "8eefa7279f60dc926f87eaff39f8c184a791e0097fa41e7280af0d044bcbf840",
+    "wait_decisions.h": "1a7826c59346917a5f5638cfc91f2853dbca7c46a36da117c366a7f1cff3761c",
+    "wait_plan.cpp": "2661e4a427e7f42af5f3a3748fb09e2d7dfbbbacd2e98655cbf2b23175d8e988"
+  },
+  "output_sha256": {
+    "runtime/src/debug_server.c": "d33dbc7e7669bf8463744d46c8fce706f1b16fd836eb617739fe239fb7922379",
+    "runtime/include/debug_server.h": "6e308b6eaf5cfd0c9a2832515cfcda202f0a2b75ab0a3f74d138ed65d76f32c4",
+    "runtime/src/main.cpp": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+    "runtime/runtime.cmake": "3db9ade95a1c833c2655747d8636ed48a2a490fede0ec0de1dd5e812d81a2bf0",
+    "runtime/src/srw_visual_skip_scope.cpp": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f",
+    "runtime/include/visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "runtime/include/host_output_scope.h": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+    "runtime/include/drc_output_reset.h": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+    "runtime/include/srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "runtime/src/srw_visual_skip_runtime_host.inc": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+    "runtime/src/interrupts.c": "fc2997497b2d465ed4aa6c12eac747002e86e52bc55b2990a08b39042b7c90c8",
+    "runtime/src/psx_cycles.c": "0c0a739d60fb607f49fd1f5a18f0d07344811e6ff6605ffcb91a6f70821d0247",
+    "runtime/src/memory.c": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177",
+    "runtime/include/wait_runtime.h": "b446cdb26761c415c96bf9c3b4bd94c8a284e18ac8c9beaa85ac1cfe9425aa05",
+    "runtime/include/wait_plan.h": "314f5f6781f56df971098577b252490a536a9f97a05a84fe52bdbcd672ec236f",
+    "runtime/src/wait_runtime.cpp": "de014fa65a01ff1c2b2b4095a5f1599e1770ffc626bdb9ba0d2446825478be94",
+    "runtime/src/wait_plan.cpp": "2661e4a427e7f42af5f3a3748fb09e2d7dfbbbacd2e98655cbf2b23175d8e988",
+    "runtime/include/srw_visual_wait_expected.h": "c25e21a95141921fa77d751c3ef4410981a85788cd7c824c74ab3b9baafebf81",
+    "runtime/include/wait_decisions.h": "1a7826c59346917a5f5638cfc91f2853dbca7c46a36da117c366a7f1cff3761c"
+  },
+  "author_pins": {
+    "audit.inc": "aa509f4822ed8c9aee1a02c1ca5e5aed9f1ef5c7a9a68dd94908bfb972ffa62e",
+    "usable.inc": "8eefa7279f60dc926f87eaff39f8c184a791e0097fa41e7280af0d044bcbf840",
+    "wait_plan.cpp": "2661e4a427e7f42af5f3a3748fb09e2d7dfbbbacd2e98655cbf2b23175d8e988",
+    "wait_decisions.h": "1a7826c59346917a5f5638cfc91f2853dbca7c46a36da117c366a7f1cff3761c",
+    "../visual-skip-admission-v1/prepare_admission.py": "5e5f41f2727b3e062c3364de2b10d55d11eb93bc49d7067a2f5ad13f784c42ea"
+  }
+}

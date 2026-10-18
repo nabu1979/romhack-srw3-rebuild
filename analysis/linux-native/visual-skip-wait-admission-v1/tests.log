@@ -1,0 +1,21 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.110s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.119s
+
+OK
+planner o0: PASS 3351 checks; unchanged planner and duplicate-boundary reproduction
+runtime o0: PASS 165 checks
+planner o2: PASS 3351 checks; unchanged planner and duplicate-boundary reproduction
+runtime o2: PASS 165 checks
+planner ndebug: PASS 3351 checks; unchanged planner and duplicate-boundary reproduction
+runtime ndebug: PASS 165 checks
+planner ubsan: PASS 3351 checks; unchanged planner and duplicate-boundary reproduction
+runtime ubsan: PASS 165 checks
+planner asan: PASS 3351 checks; unchanged planner and duplicate-boundary reproduction
+runtime asan: PASS 165 checks
+PASS existing guards and fixed decision-only exact-opt-in audit
