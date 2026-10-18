@@ -1,0 +1,22 @@
+{
+  "purpose": "Alternative current SDL2 source build against old Bullseye sysroot; metadata only, archives not downloaded or executed by this task.",
+  "source_control_url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.32.4+dfsg-1.dsc",
+  "source_control_sha256": "b2259e51d2953963d4f81e4b9028d85ffa646d2ac2a657ae19cefc3589d961e7",
+  "source_control_signature_verified": false,
+  "source_archives": [
+    {
+      "filename": "libsdl2_2.32.4+dfsg.orig.tar.gz",
+      "sha256": "d364cded8bf41f3f503014d3fb6473f1a7077ff468da1638dae4a6bec6ef2277",
+      "size_bytes": 5230799,
+      "url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.32.4+dfsg.orig.tar.gz"
+    },
+    {
+      "filename": "libsdl2_2.32.4+dfsg-1.debian.tar.xz",
+      "sha256": "5a503739b28a4ada274e7bba0f9147fe6dff9466e65a7180c0b5a6f0cb64f4fc",
+      "size_bytes": 44100,
+      "url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.32.4+dfsg-1.debian.tar.xz"
+    }
+  ],
+  "debian_build_depends": "debhelper-compat (= 13), fcitx-libs-dev, libasound2-dev [linux-any], libdbus-1-dev, libdecor-0-dev (>= 0.1.1-2~) [linux-any], libdrm-dev [linux-any], libegl-dev [!hurd-any], libgbm-dev [linux-any], libgl-dev, libgles-dev [!hurd-any], libibus-1.0-dev, libpipewire-0.3-dev (>= 0.3.20) [linux-any] <!pkg.libsdl2.nopipewire>, libpulse-dev, libsamplerate0-dev, libsndio-dev <!pkg.libsdl2.nosndio>, libudev-dev [linux-any], libusb2-dev [kfreebsd-any], libusbhid-dev [kfreebsd-any], libvulkan-dev [linux-any], libwayland-dev (>= 1.18) [linux-any], libx11-dev, libxcursor-dev, libxext-dev, libxfixes-dev, libxi-dev, libxinerama-dev, libxkbcommon-dev (>= 0.5.0), libxrandr-dev, libxss-dev, libxt-dev, libxv-dev, libxxf86vm-dev, pkgconf, wayland-protocols",
+  "warning": "Verify matching signed Sources index/DSC; official full-feature Build-Depends are not a ready-to-use Bullseye build recipe."
+}

@@ -1,0 +1,264 @@
+{
+  "group": "toolchain",
+  "packages": [
+    {
+      "name": "binutils-aarch64-linux-gnu",
+      "version": "2.35.2-2",
+      "architecture": "amd64",
+      "sha256": "b5d852fa469ac600304a7737e4f05a1f32465eb79d362faedeb36856a5b69c45",
+      "url": "https://deb.debian.org/debian/pool/main/b/binutils/binutils-aarch64-linux-gnu_2.35.2-2_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/b/binutils/binutils-aarch64-linux-gnu_2.35.2-2_amd64.deb"
+    },
+    {
+      "name": "binutils-common",
+      "version": "2.35.2-2",
+      "architecture": "amd64",
+      "sha256": "47cd7cb9bf37f657993a6ef2f24d4943ded5ef616d866f2d43bdf5e5b3abb6ea",
+      "url": "https://deb.debian.org/debian/pool/main/b/binutils/binutils-common_2.35.2-2_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/b/binutils/binutils-common_2.35.2-2_amd64.deb"
+    },
+    {
+      "name": "cpp-10-aarch64-linux-gnu",
+      "version": "10.2.1-6cross1",
+      "architecture": "amd64",
+      "sha256": "d6767f29be8d81fe832e6b8c6d224ed0a95f079bd1d015899db88f592f49b9ba",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/cpp-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/cpp-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb"
+    },
+    {
+      "name": "g++-10-aarch64-linux-gnu",
+      "version": "10.2.1-6cross1",
+      "architecture": "amd64",
+      "sha256": "31360f3bea56e7032107762dbecca228adec19427e58150eebc74a86591bc5f4",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/g++-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/g++-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb"
+    },
+    {
+      "name": "gcc-10-aarch64-linux-gnu",
+      "version": "10.2.1-6cross1",
+      "architecture": "amd64",
+      "sha256": "05b3b40ef2f54e1852409cd9a59a98d962845ec3f2d1abc7ed40ccd949a7c1cd",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-aarch64-linux-gnu_10.2.1-6cross1_amd64.deb"
+    },
+    {
+      "name": "gcc-10-aarch64-linux-gnu-base",
+      "version": "10.2.1-6cross1",
+      "architecture": "amd64",
+      "sha256": "ca7a5cb17094e5cb3adab9a3597ea3f7eb203c5f3c669980d191a43a8337e3d7",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-aarch64-linux-gnu-base_10.2.1-6cross1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-aarch64-linux-gnu-base_10.2.1-6cross1_amd64.deb"
+    },
+    {
+      "name": "gcc-10-base",
+      "version": "10.2.1-6",
+      "architecture": "amd64",
+      "sha256": "be65535e94f95fbf04b104e8ab36790476f063374430f7dfc6c516cbe2d2cd1e",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/gcc-10-base_10.2.1-6_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10/gcc-10-base_10.2.1-6_amd64.deb"
+    },
+    {
+      "name": "gcc-10-cross-base",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "9555613216433c2db637fe15341d61e07dd20a81abcef9d72ec755dacc88957c",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-cross-base_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/gcc-10-cross-base_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libasan6-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "5d45a4be5239527f5075b4409f9c56ef21343090a16524ec7e5e208fba17cd88",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libasan6-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libasan6-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libatomic1-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "a0a6a99ff833bc589554d2864ecf74be21dd1d2e8ae5cfbc22a2d7f87f329ce0",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libatomic1-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libatomic1-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libc6",
+      "version": "2.31-13+deb11u14",
+      "architecture": "amd64",
+      "sha256": "718e3ed8c92207caf5b541e7332affad4f62501cbab3f0cffbe9e6db0b89eae9",
+      "url": "https://deb.debian.org/debian-security/pool/updates/main/g/glibc/libc6_2.31-13+deb11u14_amd64.deb",
+      "actual_download_url": "https://archive.debian.org/debian-security/pool/updates/main/g/glibc/libc6_2.31-13+deb11u14_amd64.deb"
+    },
+    {
+      "name": "libc6-arm64-cross",
+      "version": "2.31-9cross4",
+      "architecture": "all",
+      "sha256": "ccd237814281910e72422a6e86a6ef7570105fc69119ff8fc82f6a4827a8a015",
+      "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-arm64-cross_2.31-9cross4_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-arm64-cross_2.31-9cross4_all.deb"
+    },
+    {
+      "name": "libc6-dev-arm64-cross",
+      "version": "2.31-9cross4",
+      "architecture": "all",
+      "sha256": "4b88456f6913474587be547a865c6b42756b2031ca11ddf6285ea6ff4275a48d",
+      "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-dev-arm64-cross_2.31-9cross4_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-dev-arm64-cross_2.31-9cross4_all.deb"
+    },
+    {
+      "name": "libcc1-0",
+      "version": "10.2.1-6",
+      "architecture": "amd64",
+      "sha256": "762808789cccba7d6bc5baa369b0e230ca716c623d51a7ebde4ad06938ce81f6",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libcc1-0_10.2.1-6_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libcc1-0_10.2.1-6_amd64.deb"
+    },
+    {
+      "name": "libcrypt1",
+      "version": "1:4.4.18-4",
+      "architecture": "amd64",
+      "sha256": "f617952df0c57b4ee039448e3941bccd3f97bfff71e9b0f87ca6dae15cb3f5ef",
+      "url": "https://deb.debian.org/debian/pool/main/libx/libxcrypt/libcrypt1_4.4.18-4_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/libx/libxcrypt/libcrypt1_4.4.18-4_amd64.deb"
+    },
+    {
+      "name": "libgcc-10-dev-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "eca208337cfdecc8d625cddb6dbc0bffa00b48cfec2d1cc347bfbac3abcea4f5",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgcc-10-dev-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgcc-10-dev-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libgcc-s1",
+      "version": "10.2.1-6",
+      "architecture": "amd64",
+      "sha256": "e478f2709d8474165bb664de42e16950c391f30eaa55bc9b3573281d83a29daf",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libgcc-s1_10.2.1-6_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libgcc-s1_10.2.1-6_amd64.deb"
+    },
+    {
+      "name": "libgcc-s1-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "2966823a38c100f77786a49f734d240c892fc86c473dbf1c862c23424900fd83",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgcc-s1-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgcc-s1-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libgmp10",
+      "version": "2:6.2.1+dfsg-1+deb11u1",
+      "architecture": "amd64",
+      "sha256": "fc117ccb084a98d25021f7e01e4dfedd414fa2118fdd1e27d2d801d7248aebbc",
+      "url": "https://deb.debian.org/debian/pool/main/g/gmp/libgmp10_6.2.1+dfsg-1+deb11u1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gmp/libgmp10_6.2.1+dfsg-1+deb11u1_amd64.deb"
+    },
+    {
+      "name": "libgomp1-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "02fe4d1b883d5f5fe7e5b547ac9543e3a937271fce29b0c26eed6268483a2b95",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgomp1-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libgomp1-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libisl23",
+      "version": "0.23-1",
+      "architecture": "amd64",
+      "sha256": "41eeaf9557571044f75b31730c05c22df3039d3152afd27b9fd33206f2fd5f7e",
+      "url": "https://deb.debian.org/debian/pool/main/i/isl/libisl23_0.23-1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/i/isl/libisl23_0.23-1_amd64.deb"
+    },
+    {
+      "name": "libitm1-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "e5acba714cfea8c8d02f1d890ff2cc8e5afb8928bf4f3b57461fc810e4945e54",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libitm1-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libitm1-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "liblsan0-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "6bb9ff76e83f205e0c4d64efe5f47a7d7154954532a002e0ce88d6435e7ffd40",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/liblsan0-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/liblsan0-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libmpc3",
+      "version": "1.2.0-1",
+      "architecture": "amd64",
+      "sha256": "8ba77ec6878d3f5e9ebec240e9a2a867325ae47c0d728cfcc4c90830f903a3bc",
+      "url": "https://deb.debian.org/debian/pool/main/m/mpclib3/libmpc3_1.2.0-1_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/m/mpclib3/libmpc3_1.2.0-1_amd64.deb"
+    },
+    {
+      "name": "libmpfr6",
+      "version": "4.1.0-3",
+      "architecture": "amd64",
+      "sha256": "5d26306d12a45a8a03dca473490d56a765b58d61b53146c1c7784903cf59c45d",
+      "url": "https://deb.debian.org/debian/pool/main/m/mpfr4/libmpfr6_4.1.0-3_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/m/mpfr4/libmpfr6_4.1.0-3_amd64.deb"
+    },
+    {
+      "name": "libstdc++-10-dev-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "ce6e193cfa963ebd894c48ca4bfd21dd7a95a5e74293fea68789abdbf3904b23",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libstdc++-10-dev-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libstdc++-10-dev-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libstdc++6",
+      "version": "10.2.1-6",
+      "architecture": "amd64",
+      "sha256": "5c155c58935870bf3b4bfe769116841c0d286a74f59eccfd5645693ac23f06b1",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libstdc++6_10.2.1-6_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10/libstdc++6_10.2.1-6_amd64.deb"
+    },
+    {
+      "name": "libstdc++6-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "fe90e9cdf5250a3ea77961223a3953f1fd54bd3c579053b762ba990aa4f61c4f",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libstdc++6-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libstdc++6-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libtsan0-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "9a73a346575de632a567e9caafa83c0170a8b13592f2076daf34fe04e79a4109",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libtsan0-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libtsan0-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "libubsan1-arm64-cross",
+      "version": "10.2.1-6cross1",
+      "architecture": "all",
+      "sha256": "7aa11373aa2a6b9d46cd3856786caf535b7e88f5e01f663ddc576dfa6b205f08",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libubsan1-arm64-cross_10.2.1-6cross1_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/g/gcc-10-cross/libubsan1-arm64-cross_10.2.1-6cross1_all.deb"
+    },
+    {
+      "name": "linux-libc-dev-arm64-cross",
+      "version": "5.10.13-1cross4",
+      "architecture": "all",
+      "sha256": "3a5c7920a299c88f69b7d64eb60fb6e65631cd57721a30ed60a2f6b7adf931d3",
+      "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/linux-libc-dev-arm64-cross_5.10.13-1cross4_all.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/linux-libc-dev-arm64-cross_5.10.13-1cross4_all.deb"
+    },
+    {
+      "name": "zlib1g",
+      "version": "1:1.2.11.dfsg-2+deb11u2",
+      "architecture": "amd64",
+      "sha256": "03d2ab2174af76df6f517b854b77460fbdafc3dac0dca979317da67538159a3e",
+      "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.11.dfsg-2+deb11u2_amd64.deb",
+      "actual_download_url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.11.dfsg-2+deb11u2_amd64.deb"
+    }
+  ],
+  "extracted": true,
+  "package_scripts_executed": false,
+  "host_installation": false
+}

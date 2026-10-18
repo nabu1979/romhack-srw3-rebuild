@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-18",
+  "binary_sha256": "f71379cf424d2951fc3558c46090d8b8fc24226e87a3f03aae095f760e1f47a9",
+  "scope": "Unmodified baseline game rules, old-ABI ARM runtime under official Debian QEMU user mode; software renderer/dummy SDL audio and video",
+  "process_exit_0": true,
+  "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+  "visible_result": "frame700: next enemy manual counter prompt, GM HP564/900, EN80/80",
+  "screen_sha256": "cfb2ce9c1d902ce37b922fc01839880394a200c7ad5428b8f67d6e58322ba690",
+  "actual_handheld_test": false,
+  "compatibility_policy": "Existing ABI work is retained; universal or older hardware/CFW support is not a completion gate. Prioritize playable owner-trial PortMaster artifact; adapt actual device failures individually.",
+  "startup_cause": "Full-disc hash hypothesis only, not directly measured"
+}

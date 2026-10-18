@@ -1,0 +1,18 @@
+{
+  "method": "Host Python tests plus read-only ELF/metadata inspection; no target execution or build.",
+  "checks": {
+    "synthetic_definitions_separated": true,
+    "numeric_sort_not_lexical": true,
+    "same_executable_as_prior_audit": true,
+    "executable_glibc_238": true,
+    "closure_glibc_239": true,
+    "47_static_dependencies": true,
+    "libsystemd_exp10_glibc239": true,
+    "libcrypto_openssl_exports_not_needs": true,
+    "libstdcpp_exports_not_needs": true,
+    "version_node_check_passed": true,
+    "bullseye-toolchain-packages.json_dependency_versions_rechecked": true,
+    "bullseye-target-packages.json_dependency_versions_rechecked": true
+  },
+  "status": "pass"
+}

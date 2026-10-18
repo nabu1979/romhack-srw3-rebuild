@@ -1,0 +1,767 @@
+{
+  "schema_version": 2,
+  "scope": "Static ELF metadata only; no target ELF execution, ldd, build, package download, container launch or GitHub change.",
+  "correction": "Version requirements come only from .gnu.version_r. Exported .gnu.version_d nodes are separate.",
+  "executable": {
+    "path": "private/bullseye-sdl-build/libSDL2-2.0.so.0.3200.4",
+    "sha256": "33e69987aa33b106b9686468bad392d96b72ef6c7ef714f044ed3ec7fcf9fb13",
+    "bytes": 2159488,
+    "machine": "AArch64",
+    "needed": [
+      "libm.so.6",
+      "libdl.so.2",
+      "libpthread.so.0",
+      "libc.so.6"
+    ],
+    "version_needs_by_provider": {
+      "libdl.so.2": [
+        "GLIBC_2.17"
+      ],
+      "libm.so.6": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.27"
+      ],
+      "libc.so.6": [
+        "GLIBC_2.17"
+      ],
+      "libpthread.so.0": [
+        "GLIBC_2.17"
+      ]
+    },
+    "version_definitions": [],
+    "undefined_versioned_symbols": {
+      "GLIBC_2.17": [
+        "pthread_mutexattr_init",
+        "__libc_current_sigrtmax",
+        "nanosleep",
+        "scandir",
+        "fgets",
+        "pipe",
+        "dlclose",
+        "pthread_setcanceltype",
+        "pthread_mutex_lock",
+        "__isoc99_vsscanf",
+        "gethostname",
+        "sem_wait",
+        "clock_gettime",
+        "pthread_cond_init",
+        "mbstowcs",
+        "fileno",
+        "pthread_mutexattr_settype",
+        "iconv_open",
+        "setenv",
+        "readdir",
+        "strtod",
+        "qsort",
+        "pthread_cond_broadcast",
+        "readlink",
+        "getpid",
+        "pthread_getschedparam",
+        "strncasecmp",
+        "fprintf",
+        "sigaction",
+        "memcpy",
+        "inotify_rm_watch",
+        "__ctype_b_loc",
+        "strcasestr",
+        "fread",
+        "scalbn",
+        "realloc",
+        "cos",
+        "__libc_current_sigrtmin",
+        "strrchr",
+        "vfork",
+        "__ctype_toupper_loc",
+        "pthread_attr_setdetachstate",
+        "asinf",
+        "sinf",
+        "log10f",
+        "__cxa_atexit",
+        "__cxa_finalize",
+        "strstr",
+        "_Exit",
+        "sigaddset",
+        "shmat",
+        "_exit",
+        "sem_destroy",
+        "sched_getparam",
+        "acosf",
+        "atanf",
+        "pthread_sigmask",
+        "acos",
+        "wcsncasecmp",
+        "closedir",
+        "__isoc99_sscanf",
+        "strncmp",
+        "access",
+        "stderr",
+        "fmod",
+        "pthread_join",
+        "__isoc99_fscanf",
+        "scalbnf",
+        "atan2f",
+        "cosf",
+        "pthread_key_create",
+        "usleep",
+        "ferror",
+        "tanf",
+        "uname",
+        "fflush",
+        "pthread_mutex_destroy",
+        "inotify_add_watch",
+        "lround",
+        "tan",
+        "__errno_location",
+        "read",
+        "__xstat",
+        "alphasort",
+        "sigprocmask",
+        "stdin",
+        "perror",
+        "signal",
+        "strtoll",
+        "pthread_cond_wait",
+        "syscall",
+        "fork",
+        "shmdt",
+        "pthread_attr_setstacksize",
+        "unsetenv",
+        "setlocale",
+        "fopen",
+        "__fxstat",
+        "wcslen",
+        "sqrtf",
+        "write",
+        "wcscasecmp",
+        "pthread_cond_destroy",
+        "sem_trywait",
+        "pthread_attr_init",
+        "inotify_init",
+        "pthread_once",
+        "sched_setscheduler",
+        "__getauxval",
+        "poll",
+        "memcmp",
+        "fmodf",
+        "malloc",
+        "asin",
+        "wcsstr",
+        "sigemptyset",
+        "raise",
+        "sem_init",
+        "dlsym",
+        "dlerror",
+        "lroundf",
+        "pthread_mutex_init",
+        "waitpid",
+        "fclose",
+        "pthread_cond_signal",
+        "ioctl",
+        "atan",
+        "strtoul",
+        "sem_post",
+        "fseeko64",
+        "pthread_create",
+        "sem_getvalue",
+        "pthread_mutex_unlock",
+        "iconv_close",
+        "strcmp",
+        "strtol",
+        "sqrt",
+        "sin",
+        "wcsncpy",
+        "opendir",
+        "strtok_r",
+        "sched_getscheduler",
+        "strdup",
+        "calloc",
+        "getenv",
+        "vsnprintf",
+        "gettimeofday",
+        "pthread_mutex_trylock",
+        "pthread_detach",
+        "shmctl",
+        "strchr",
+        "setrlimit",
+        "mkdir",
+        "ftello64",
+        "log10",
+        "inotify_init1",
+        "sysconf",
+        "shmget",
+        "pthread_key_delete",
+        "getrlimit",
+        "wcscmp",
+        "atan2",
+        "pthread_cond_timedwait",
+        "free",
+        "puts",
+        "wcsncmp",
+        "strerror",
+        "pthread_getspecific",
+        "fwrite",
+        "pthread_setspecific",
+        "printf",
+        "memmove",
+        "dlopen",
+        "close",
+        "__ctype_tolower_loc",
+        "strlen",
+        "strcasecmp",
+        "fopen64",
+        "fcntl",
+        "pthread_self",
+        "sem_timedwait",
+        "wcsdup",
+        "iconv",
+        "open",
+        "setpriority",
+        "strtoull",
+        "execlp",
+        "memset"
+      ],
+      "GLIBC_2.27": [
+        "powf",
+        "logf",
+        "expf"
+      ],
+      "GLIBC_2.29": [
+        "exp",
+        "log",
+        "pow"
+      ]
+    },
+    "undefined_unversioned_symbols": [
+      {
+        "name": "__gmon_start__",
+        "binding": "WEAK"
+      },
+      {
+        "name": "_ITM_deregisterTMCloneTable",
+        "binding": "WEAK"
+      },
+      {
+        "name": "_ITM_registerTMCloneTable",
+        "binding": "WEAK"
+      }
+    ],
+    "numeric_version_floor": {
+      "GLIBC": "GLIBC_2.29",
+      "GLIBCXX": null,
+      "CXXABI": null,
+      "GCC": null,
+      "OPENSSL": null,
+      "ZLIB": null
+    },
+    "non_numeric_version_requirements": [],
+    "runpath": [],
+    "rpath": [],
+    "relr_tags": []
+  },
+  "interpreter": [],
+  "closure": {
+    "libm.so.6": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libm.so.6",
+      "sha256": "7f4bbd6ba34696d10446b74314f0fc3107ac11e39965646f965d163487862468",
+      "bytes": 633000,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libm.so.6",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.31"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memmove",
+          "fputs",
+          "__cxa_finalize",
+          "stderr",
+          "qsort",
+          "memset",
+          "__stack_chk_fail",
+          "__stack_chk_guard",
+          "fwrite",
+          "__assert_fail"
+        ],
+        "GLIBC_PRIVATE": [
+          "__strtold_nan",
+          "errno",
+          "__strtod_nan",
+          "__strtof_nan"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libdl.so.2": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libdl.so.2",
+      "sha256": "78ecab2fb2712b9f5ed69a27a88784f73b372f45a31eca6170c6586a12d23585",
+      "bytes": 14560,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libdl.so.2",
+        "GLIBC_2.17",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "__cxa_finalize",
+          "_libc_intl_domainname",
+          "calloc",
+          "__asprintf",
+          "strerror",
+          "__stack_chk_fail",
+          "__stack_chk_guard",
+          "_environ",
+          "strcmp",
+          "free",
+          "strcpy",
+          "__environ",
+          "environ",
+          "__dcgettext"
+        ],
+        "GLIBC_PRIVATE": [
+          "_dl_catch_error",
+          "_rtld_global_ro",
+          "_dl_signal_error",
+          "_dl_vsym",
+          "_dl_addr",
+          "_dl_sym",
+          "_dl_rtld_di_serinfo",
+          "_rtld_global"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_getspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_once",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_setspecific",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE",
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libpthread.so.0": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libpthread.so.0",
+      "sha256": "fd1c36ed25137517b4d6050b6611a59b9c00b4b6b9fd724ee4691d8afb84c1a0",
+      "bytes": 160200,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17",
+          "GLIBC_PRIVATE"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libpthread.so.0",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.28",
+        "GLIBC_2.30",
+        "GLIBC_2.31",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memcpy",
+          "_exit",
+          "strlen",
+          "exit",
+          "_setjmp",
+          "__getpid",
+          "__getpagesize",
+          "__cxa_finalize",
+          "sprintf",
+          "getuid",
+          "fclose",
+          "getpid",
+          "fopen",
+          "malloc",
+          "memset",
+          "__endmntent",
+          "calloc",
+          "realloc",
+          "__sched_getparam",
+          "__stack_chk_fail",
+          "__statfs",
+          "__stack_chk_guard",
+          "__getauxval",
+          "abort",
+          "__sched_get_priority_min",
+          "sched_setparam",
+          "strcmp",
+          "mmap",
+          "sched_yield",
+          "free",
+          "__setmntent",
+          "__getmntent_r",
+          "__fxstat64",
+          "strchr",
+          "__sched_setscheduler",
+          "munmap",
+          "getrlimit",
+          "__libc_stack_end",
+          "__clone",
+          "link",
+          "__isoc99_sscanf",
+          "__sched_getscheduler",
+          "__sched_get_priority_max",
+          "__assert_fail",
+          "prctl",
+          "__getdelim",
+          "unlink"
+        ],
+        "GLIBC_PRIVATE": [
+          "__tsearch",
+          "__getrlimit",
+          "__libc_dlclose",
+          "errno",
+          "__libc_fatal",
+          "__resp",
+          "__sigtimedwait",
+          "__mmap",
+          "__libc_system",
+          "__munmap",
+          "__pointer_chk_guard",
+          "__libc_fork",
+          "_IO_enable_locks",
+          "__write_nocancel",
+          "_dl_deallocate_tls",
+          "__call_tls_dtors",
+          "__twalk_r",
+          "__libc_thread_freeres",
+          "__mprotect",
+          "_rtld_global_ro",
+          "__clock_gettime",
+          "__libc_fcntl64",
+          "__libc_current_sigrtmax_private",
+          "__tdelete",
+          "__libc_dlopen_mode",
+          "__read_nocancel",
+          "_dl_make_stack_executable",
+          "__libc_pthread_init",
+          "__ctype_init",
+          "__libc_dlsym",
+          "__tfind",
+          "__open64_nocancel",
+          "__libc_current_sigrtmin_private",
+          "__madvise",
+          "__h_errno",
+          "__mktemp",
+          "_dl_allocate_tls",
+          "__tunable_get_val",
+          "_dl_get_tls_static_info",
+          "__libc_alloca_cutoff",
+          "_dl_allocate_tls_init",
+          "__close_nocancel",
+          "_rtld_global",
+          "__libc_allocate_rtsig_private",
+          "__libc_longjmp"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE",
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libc.so.6": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libc.so.6",
+      "sha256": "18981828b0d9a48b03d893445682cd118c65eb64a58155bef039fc7630d067be",
+      "bytes": 1450976,
+      "machine": "AArch64",
+      "needed": [
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17",
+          "GLIBC_PRIVATE"
+        ]
+      },
+      "version_definitions": [
+        "libc.so.6",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.22",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.26",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.30",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_PRIVATE": [
+          "_rtld_global",
+          "__libc_enable_secure",
+          "_dl_exception_create",
+          "_rtld_global_ro",
+          "__pointer_chk_guard",
+          "__tunable_get_val",
+          "_dl_find_dso_for_object",
+          "_dl_argv"
+        ],
+        "GLIBC_2.17": [
+          "__stack_chk_guard",
+          "__tls_get_addr"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__libpthread_freeres",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_dl_starting_up",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__libdl_freeres",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "ld-linux-aarch64.so.1": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1",
+      "sha256": "882880bbde22bc903c5cc4c5a707faf40f27405386da03c4835ee8a855696f6c",
+      "bytes": 145328,
+      "machine": "AArch64",
+      "needed": [],
+      "version_needs_by_provider": {},
+      "version_definitions": [
+        "ld-linux-aarch64.so.1",
+        "GLIBC_2.17",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {},
+      "undefined_unversioned_symbols": [],
+      "numeric_version_floor": {
+        "GLIBC": null,
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    }
+  },
+  "unresolved": [],
+  "dependency_edges": [
+    {
+      "consumer": "executable",
+      "provider": "libm.so.6"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libdl.so.2"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libpthread.so.0"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libm.so.6",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libm.so.6",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libdl.so.2",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libdl.so.2",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libpthread.so.0",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libpthread.so.0",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libc.so.6",
+      "provider": "ld-linux-aarch64.so.1"
+    }
+  ],
+  "limitations": [
+    "Fixed sysroot directory lookup, not actual runtime loader resolution or RUNPATH simulation.",
+    "DT_NEEDED only: dlopen-loaded video/audio drivers, OpenSSL providers, NSS and plugins are outside this closure.",
+    "Version-node presence is necessary but does not verify every symbol/type/binding or ABI behavior.",
+    "GLIBC_PRIVATE and GLIBC_ABI_DT_RELR are separate requirements; a numeric GLIBC maximum is not a complete compatibility test.",
+    "No PortMaster device, firmware, kernel, display, audio, input, game correctness or performance validation."
+  ],
+  "search_dirs": [
+    "usr/lib/aarch64-linux-gnu",
+    "usr/lib/aarch64-linux-gnu/pulseaudio",
+    "lib/aarch64-linux-gnu",
+    "usr/lib",
+    "lib"
+  ],
+  "closure_numeric_version_floor": {
+    "GLIBC": "GLIBC_2.29",
+    "GLIBCXX": null,
+    "CXXABI": null,
+    "GCC": null,
+    "OPENSSL": null,
+    "ZLIB": null
+  },
+  "missing_provider_version_definitions": [],
+  "machine_mismatches": [],
+  "static_version_node_check_passed": true
+}

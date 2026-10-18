@@ -1,0 +1,2588 @@
+{
+  "schema_version": 2,
+  "scope": "Static ELF metadata only; no target ELF execution, ldd, build, package download, container launch or GitHub change.",
+  "correction": "Version requirements come only from .gnu.version_r. Exported .gnu.version_d nodes are separate.",
+  "executable": {
+    "path": "private/project-bullseye/build/SRW3_UI_Native_Prototype",
+    "sha256": "f71379cf424d2951fc3558c46090d8b8fc24226e87a3f03aae095f760e1f47a9",
+    "bytes": 154638672,
+    "machine": "AArch64",
+    "needed": [
+      "libSDL2-2.0.so.0",
+      "libz.so.1",
+      "libdl.so.2",
+      "libwebp.so.6",
+      "libpthread.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "version_needs_by_provider": {
+      "libdl.so.2": [
+        "GLIBC_2.17"
+      ],
+      "libm.so.6": [
+        "GLIBC_2.27",
+        "GLIBC_2.29",
+        "GLIBC_2.17"
+      ],
+      "libgcc_s.so.1": [
+        "GCC_4.5.0",
+        "GCC_3.0"
+      ],
+      "libz.so.1": [
+        "ZLIB_1.2.0"
+      ],
+      "libc.so.6": [
+        "GLIBC_2.17"
+      ],
+      "libpthread.so.0": [
+        "GLIBC_2.17"
+      ],
+      "libstdc++.so.6": [
+        "GLIBCXX_3.4.14",
+        "GLIBCXX_3.4.18",
+        "CXXABI_1.3.8",
+        "GLIBCXX_3.4.19",
+        "CXXABI_1.3.5",
+        "GLIBCXX_3.4.11",
+        "CXXABI_1.3.3",
+        "GLIBCXX_3.4.22",
+        "CXXABI_1.3.9",
+        "CXXABI_1.3",
+        "GLIBCXX_3.4.20",
+        "GLIBCXX_3.4",
+        "GLIBCXX_3.4.21",
+        "GLIBCXX_3.4.26"
+      ]
+    },
+    "version_definitions": [],
+    "undefined_versioned_symbols": {
+      "GLIBCXX_3.4.26": [
+        "_ZNSt10filesystem6statusERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE17_S_to_string_viewESt17basic_string_viewIcS2_E",
+        "_ZNSt10filesystem7__cxx114path17replace_extensionERKS1_",
+        "_ZNKSt10filesystem7__cxx114path5_List13_Impl_deleterclEPNS2_5_ImplE",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4dataEv",
+        "_ZNSt10filesystem7__cxx114path5_ListC1Ev",
+        "_ZNSt10filesystem6statusERKNS_7__cxx114pathE",
+        "_ZNKSt10filesystem7__cxx114path13has_root_nameEv",
+        "_ZNSt10filesystem7__cxx1118directory_iterator9incrementERSt10error_code",
+        "_ZNSt10filesystem9file_sizeERKNS_7__cxx114pathE",
+        "_ZNKSt10filesystem7__cxx114path9root_pathEv",
+        "_ZNKSt10filesystem7__cxx1128recursive_directory_iterator5depthEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12__sv_wrapperC1ESt17basic_string_viewIcS2_E",
+        "_ZNKSt10filesystem7__cxx114path18lexically_relativeERKS1_",
+        "_ZNSt10filesystem7__cxx114pathdVERKS1_",
+        "_ZNKSt10filesystem7__cxx114path15has_parent_pathEv",
+        "_ZNSt12__shared_ptrINSt10filesystem7__cxx114_DirELN9__gnu_cxx12_Lock_policyE2EEC1Ev",
+        "_ZNSt10filesystem6renameERKNS_7__cxx114pathES3_",
+        "_ZNSt10filesystem15last_write_timeERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem18create_directoriesERKNS_7__cxx114pathE",
+        "_ZNSt10filesystem6renameERKNS_7__cxx114pathES3_RSt10error_code",
+        "_ZNSt10filesystem19temp_directory_pathB5cxx11Ev",
+        "_ZNKSt10filesystem7__cxx114path5_List3endEv",
+        "_ZNSt10filesystem10remove_allERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem8absoluteERKNS_7__cxx114pathE",
+        "_ZNSt10filesystem7__cxx1128recursive_directory_iterator25disable_recursion_pendingEv",
+        "_ZNSt10filesystem4copyERKNS_7__cxx114pathES3_NS_12copy_optionsERSt10error_code",
+        "_ZNSt10filesystem7__cxx1128recursive_directory_iterator9incrementERSt10error_code",
+        "_ZNSt10filesystem7__cxx114pathaSERKS1_",
+        "_ZNSt10filesystem7__cxx1128recursive_directory_iteratorD1Ev",
+        "_ZNSt10filesystem9canonicalERKNS_7__cxx114pathERSt10error_code",
+        "_ZNKSt10filesystem7__cxx114path17_M_find_extensionEv",
+        "_ZNKSt10filesystem7__cxx114path5_List5beginEv",
+        "_ZNSt12__shared_ptrINSt10filesystem7__cxx114_DirELN9__gnu_cxx12_Lock_policyE2EEC1EOS5_",
+        "_ZNSt10filesystem18create_directoriesERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem7__cxx1118directory_iteratorC1ERKNS0_4pathENS_17directory_optionsEPSt10error_code",
+        "_ZNSt10filesystem7__cxx1118directory_iteratorppEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ENS4_12__sv_wrapperERKS3_",
+        "_ZNSt10filesystem7__cxx114path14_M_split_cmptsEv",
+        "_ZNKSt10filesystem7__cxx1128recursive_directory_iteratordeEv",
+        "_ZNSt10filesystem15last_write_timeERKNS_7__cxx114pathENSt6chrono10time_pointINS_12__file_clockENS4_8durationIlSt5ratioILl1ELl1000000000EEEEEERSt10error_code",
+        "_ZNKSt10filesystem7__cxx1118directory_iteratordeEv",
+        "_ZNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEEC1Ev",
+        "_ZNSt10filesystem9file_sizeERKNS_7__cxx114pathERSt10error_code",
+        "_ZNKSt10filesystem7__cxx114path16lexically_normalEv",
+        "_ZNKSt10filesystem7__cxx114path11parent_pathEv",
+        "_ZNSt10filesystem12current_pathB5cxx11Ev",
+        "_ZNSt10filesystem7__cxx114path9_M_concatESt17basic_string_viewIcSt11char_traitsIcEE",
+        "_ZNKSt10filesystem7__cxx114path18has_root_directoryEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEcvSt17basic_string_viewIcS2_EEv",
+        "_ZNSt10filesystem7__cxx1128recursive_directory_iteratorC1ERKNS0_4pathENS_17directory_optionsEPSt10error_code",
+        "_ZNKSt10filesystem7__cxx114path7compareERKS1_",
+        "_ZNSt10filesystem7__cxx114path5_ListC1ERKS2_",
+        "_ZNSt10filesystem6removeERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem16weakly_canonicalERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem8absoluteERKNS_7__cxx114pathERSt10error_code",
+        "_ZNSt10filesystem10equivalentERKNS_7__cxx114pathES3_RSt10error_code"
+      ],
+      "GLIBC_2.17": [
+        "pthread_cond_broadcast",
+        "accept",
+        "setsockopt",
+        "__pthread_key_create",
+        "fopen",
+        "isalpha",
+        "strerror",
+        "strtof",
+        "__getauxval",
+        "_exit",
+        "memmove",
+        "timespec_get",
+        "ferror",
+        "strpbrk",
+        "floorf",
+        "llround",
+        "rename",
+        "setitimer",
+        "stderr",
+        "closedir",
+        "isgraph",
+        "localtime_r",
+        "pthread_attr_init",
+        "sin",
+        "makecontext",
+        "pthread_equal",
+        "sigemptyset",
+        "dlerror",
+        "snprintf",
+        "htons",
+        "pclose",
+        "bind",
+        "system",
+        "ldexp",
+        "time",
+        "opendir",
+        "exit",
+        "rewind",
+        "strtod",
+        "_setjmp",
+        "fputc",
+        "strtok_r",
+        "memset",
+        "clock_gettime",
+        "pthread_create",
+        "isspace",
+        "htonl",
+        "send",
+        "fdopen",
+        "strdup",
+        "fgets",
+        "__ctype_b_loc",
+        "ftell",
+        "setpgid",
+        "fopen64",
+        "fgetc",
+        "socket",
+        "strstr",
+        "open",
+        "fseeko64",
+        "__errno_location",
+        "cos",
+        "pthread_cond_timedwait",
+        "memcpy",
+        "inet_ntop",
+        "gmtime_r",
+        "strncmp",
+        "read",
+        "pthread_cond_wait",
+        "printf",
+        "getpid",
+        "malloc",
+        "lrintf",
+        "readdir",
+        "freeaddrinfo",
+        "gmtime",
+        "fmax",
+        "strchr",
+        "nice",
+        "fflush",
+        "mkdir",
+        "fwrite",
+        "strtoul",
+        "abort",
+        "pthread_mutex_unlock",
+        "calloc",
+        "execv",
+        "atol",
+        "atoi",
+        "__assert_fail",
+        "sprintf",
+        "pthread_cond_init",
+        "fork",
+        "dlopen",
+        "__libc_start_main",
+        "inet_pton",
+        "pthread_join",
+        "strtoull",
+        "hypot",
+        "__cxa_finalize",
+        "listen",
+        "sqrt",
+        "getcontext",
+        "qsort",
+        "atof",
+        "__isoc99_sscanf",
+        "strncpy",
+        "swapcontext",
+        "setvbuf",
+        "puts",
+        "prctl",
+        "memchr",
+        "ftello64",
+        "close",
+        "__cxa_atexit",
+        "sched_yield",
+        "link",
+        "tan",
+        "pthread_mutex_lock",
+        "fmin",
+        "pthread_detach",
+        "fmaxf",
+        "getaddrinfo",
+        "sqrtf",
+        "strcmp",
+        "kill",
+        "nanosleep",
+        "pthread_mutex_init",
+        "ceil",
+        "fread",
+        "ntohs",
+        "strrchr",
+        "waitpid",
+        "isalnum",
+        "realloc",
+        "access",
+        "getenv",
+        "dup2",
+        "fseek",
+        "atan",
+        "sigprocmask",
+        "__xstat",
+        "fclose",
+        "popen",
+        "fprintf",
+        "fsync",
+        "dlsym",
+        "execl",
+        "sigaction",
+        "stdout",
+        "raise",
+        "islower",
+        "strlen",
+        "signal",
+        "strftime",
+        "fileno",
+        "vsnprintf",
+        "tolower",
+        "setenv",
+        "select",
+        "atoll",
+        "acos",
+        "fcntl",
+        "fminf",
+        "lrint",
+        "longjmp",
+        "dlclose",
+        "floor",
+        "readlink",
+        "chdir",
+        "fputs",
+        "free",
+        "pipe",
+        "strtol",
+        "realpath",
+        "memcmp",
+        "remove",
+        "getppid",
+        "strtok",
+        "toupper",
+        "pthread_self",
+        "dladdr",
+        "lround",
+        "strtoll",
+        "pthread_attr_destroy",
+        "recv"
+      ],
+      "GLIBCXX_3.4.21": [
+        "_ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RNSt7__cxx1112basic_stringIS4_S5_T1_EES4_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findEPKcm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_S_copy_charsEPcPKcS7_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE8max_sizeEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEpLERKS4_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7_M_dataEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareERKS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6insertEmRKS4_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5c_strEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ERKS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7replaceEN9__gnu_cxx17__normal_iteratorIPKcS4_EES9_S9_S9_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEpLEPKc",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5frontEv",
+        "_ZNSt14basic_ofstreamIcSt11char_traitsIcEEC1ERKNSt7__cxx1112basic_stringIcS1_SaIcEEESt13_Ios_Openmode",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5eraseEN9__gnu_cxx17__normal_iteratorIPKcS4_EE",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13get_allocatorEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE8capacityEv",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEE4openERKNSt7__cxx1112basic_stringIcS1_SaIcEEESt13_Ios_Openmode",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5beginEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7_M_dataEPc",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4dataEv",
+        "_ZNSt13runtime_errorC1EPKc",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12find_last_ofEcm",
+        "_ZNSt13runtime_errorC1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5emptyEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4sizeEv",
+        "_ZStlsIcSt11char_traitsIcESaIcEERSt13basic_ostreamIT_T0_ES7_RKNSt7__cxx1112basic_stringIS4_S5_T1_EE",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKcm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1Ev",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEEcvbEv",
+        "_ZTINSt8ios_base7failureB5cxx11E",
+        "_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6assignEmc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEPKc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_M_local_dataEv",
+        "_ZStrsIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RNSt7__cxx1112basic_stringIS4_S5_T1_EE",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5eraseEN9__gnu_cxx17__normal_iteratorIPKcS4_EES9_",
+        "_ZNSt12out_of_rangeC1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+        "_ZNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEEC1ERKNS_12basic_stringIcS2_S3_EESt13_Ios_Openmode",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5beginEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6insertEmPKc",
+        "_ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RNSt7__cxx1112basic_stringIS4_S5_T1_EE",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6assignEPKcm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEOS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE3endEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5clearEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5frontEv",
+        "_ZNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEED1Ev",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6lengthEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12_M_constructEmc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE8pop_backEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13find_first_ofEPKcm",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findERKS4_m",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5rfindEPKcm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm",
+        "_ZNKSt7__cxx118numpunctIcE13decimal_pointEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEpLEc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5eraseEmm",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEEC1EOS2_",
+        "_ZNSt8ios_base7failureB5cxx11C1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+        "_ZSt9use_facetINSt7__cxx118numpunctIcEEERKT_RKSt6locale",
+        "_ZNSt3_V216generic_categoryEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEED1Ev",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEmc",
+        "_ZNKSt7__cxx118numpunctIcE8groupingEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ERKS3_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm",
+        "_ZNSt3_V215system_categoryEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE16find_last_not_ofEPKcm",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4backEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendERKS4_",
+        "_ZNSt8ios_base7failureB5cxx11D1Ev",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE17find_first_not_ofEPKcm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE2atEm",
+        "_ZNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEED1Ev",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEPKc",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12find_last_ofEPKcm",
+        "_ZNKSt7__cxx118numpunctIcE13thousands_sepEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1EOS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4rendEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE11_M_capacityEm",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6substrEmm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4backEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_S_copy_charsEPcN9__gnu_cxx17__normal_iteratorIS5_S4_EES8_",
+        "_ZNSt13runtime_errorC2EPKc",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE3endEv",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5rfindERKS4_m",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEEC1ERKNSt7__cxx1112basic_stringIcS1_SaIcEEESt13_Ios_Openmode",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEmmRKS4_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findEcm",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEixEm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6rbeginEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEixEm",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1EPKcmRKS3_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSERKS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_M_set_lengthEm",
+        "_ZNKSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEE3strEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9push_backEc",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4swapERS4_",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12_Alloc_hiderC1EPcRKS3_",
+        "_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEmmPKc",
+        "_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEC1ERKNS_12basic_stringIcS2_S3_EESt13_Ios_Openmode"
+      ],
+      "GLIBCXX_3.4": [
+        "_ZNSaIcEC1ERKS_",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEEntEv",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEEC1EPKcSt13_Ios_Openmode",
+        "_ZSt19__throw_logic_errorPKc",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEE4goodEv",
+        "_ZNSt9exceptionD2Ev",
+        "_ZSt17__throw_bad_allocv",
+        "_ZNSt9basic_iosIcSt11char_traitsIcEE10exceptionsESt12_Ios_Iostate",
+        "_ZNSi5tellgEv",
+        "_Znwm",
+        "_ZSt24__throw_invalid_argumentPKc",
+        "_ZNSaIcEC2ERKS_",
+        "_ZSt7nothrow",
+        "_ZNSolsEPSt15basic_streambufIcSt11char_traitsIcEE",
+        "_ZNKSt13runtime_error4whatEv",
+        "_ZNKSi6gcountEv",
+        "_ZTVSt9exception",
+        "_ZTISt9exception",
+        "_ZNSirsERj",
+        "_ZNSt14basic_ofstreamIcSt11char_traitsIcEEC1EPKcSt13_Ios_Openmode",
+        "_ZNSolsEi",
+        "_ZTISt12out_of_range",
+        "_ZNSt8ios_base6xallocEv",
+        "_ZSt16__throw_bad_castv",
+        "_ZNSi5seekgElSt12_Ios_Seekdir",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEEC1Ev",
+        "_ZdaPv",
+        "_ZNSolsEl",
+        "_ZNSt13runtime_errorD2Ev",
+        "_ZNKSt14basic_ifstreamIcSt11char_traitsIcEE5rdbufEv",
+        "_ZNSi4readEPcl",
+        "_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base",
+        "_ZNSo5writeEPKcl",
+        "_ZStlsIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_St5_Setw",
+        "_ZTISt9bad_alloc",
+        "_ZNSi5seekgESt4fposI11__mbstate_tE",
+        "_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc",
+        "_ZSt20__throw_length_errorPKc",
+        "_ZSt20__throw_out_of_rangePKc",
+        "_ZNSirsERl",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEE5closeEv",
+        "_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_c",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEE3badEv",
+        "_ZNSt6localeC1ERKS_",
+        "_ZStlsIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_St8_SetfillIS3_E",
+        "_ZNSt14basic_ofstreamIcSt11char_traitsIcEED1Ev",
+        "_ZNSt6localeC1Ev",
+        "_ZNSt14basic_ofstreamIcSt11char_traitsIcEE7is_openEv",
+        "_ZNSolsEj",
+        "_ZNSolsEd",
+        "_ZNSt13runtime_errorD1Ev",
+        "_ZNSt12out_of_rangeD1Ev",
+        "_ZSt28_Rb_tree_rebalance_for_erasePSt18_Rb_tree_node_baseRS_",
+        "_ZSt18_Rb_tree_incrementPKSt18_Rb_tree_node_base",
+        "_ZNSaIcED2Ev",
+        "_ZNSt14basic_ofstreamIcSt11char_traitsIcEE5closeEv",
+        "_ZNSt14basic_ifstreamIcSt11char_traitsIcEE7is_openEv",
+        "_ZNSaIcEC1Ev",
+        "_ZSt18_Rb_tree_incrementPSt18_Rb_tree_node_base",
+        "_ZTINSt6locale5facetE",
+        "_ZTISt13runtime_error",
+        "_ZNSt6localeD1Ev",
+        "_ZNSolsEPFRSoS_E",
+        "_ZnwmRKSt9nothrow_t",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEE4failEv",
+        "_ZSt18_Rb_tree_decrementPKSt18_Rb_tree_node_base",
+        "_ZNSolsEm",
+        "_ZnamRKSt9nothrow_t",
+        "_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_",
+        "_ZNSi4peekEv",
+        "_ZNSirsEPFRSt8ios_baseS0_E",
+        "_ZNSt8ios_base13_M_grow_wordsEib",
+        "_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate",
+        "_ZSt9terminatev",
+        "_ZNSt6locale5facetD2Ev",
+        "_ZNKSt6locale2id5_M_idEv",
+        "_ZNSirsERt",
+        "_ZNKSt9basic_iosIcSt11char_traitsIcEE3eofEv",
+        "_ZNSirsERi",
+        "_ZTVNSt6locale5facetE",
+        "_ZNSolsEPFRSt8ios_baseS0_E",
+        "_ZNSirsERd",
+        "_ZNSaIcED1Ev"
+      ],
+      "GLIBCXX_3.4.20": [
+        "_ZSt24__throw_out_of_range_fmtPKcz"
+      ],
+      "CXXABI_1.3": [
+        "__cxa_begin_catch",
+        "_ZTVN10__cxxabiv119__pointer_type_infoE",
+        "__cxa_bad_cast",
+        "__cxa_guard_acquire",
+        "_ZTVN10__cxxabiv117__class_type_infoE",
+        "__cxa_allocate_exception",
+        "__cxa_guard_abort",
+        "_ZTVN10__cxxabiv120__function_type_infoE",
+        "__cxa_guard_release",
+        "__gxx_personality_v0",
+        "__cxa_throw",
+        "__cxa_end_catch",
+        "__cxa_rethrow",
+        "_ZTVN10__cxxabiv120__si_class_type_infoE",
+        "__cxa_free_exception",
+        "__cxa_pure_virtual",
+        "__dynamic_cast"
+      ],
+      "ZLIB_1.2.0": [
+        "compressBound"
+      ],
+      "GCC_3.0": [
+        "__trunctfsf2",
+        "__netf2",
+        "__udivti3",
+        "_Unwind_Resume",
+        "__trunctfdf2",
+        "__getf2",
+        "__letf2",
+        "__gttf2",
+        "__umodti3"
+      ],
+      "CXXABI_1.3.9": [
+        "_ZdlPvm"
+      ],
+      "GLIBCXX_3.4.22": [
+        "_ZTVNSt6thread6_StateE",
+        "_ZNSt6thread6_StateD2Ev",
+        "_ZNSt6thread15_M_start_threadESt10unique_ptrINS_6_StateESt14default_deleteIS1_EEPFvvE",
+        "_ZTINSt6thread6_StateE"
+      ],
+      "CXXABI_1.3.3": [
+        "_ZSt17rethrow_exceptionNSt15__exception_ptr13exception_ptrE",
+        "_ZNSt15__exception_ptr13exception_ptrC1ERKS0_",
+        "_ZSt17current_exceptionv",
+        "_ZNSt15__exception_ptr13exception_ptrC1Ev",
+        "_ZNSt15__exception_ptr13exception_ptr4swapERS0_",
+        "_ZNSt15__exception_ptr13exception_ptrD1Ev"
+      ],
+      "GLIBCXX_3.4.11": [
+        "_ZNSt6thread4joinEv",
+        "_ZSt20__throw_system_errori",
+        "_ZNSt18condition_variable10notify_oneEv",
+        "_ZNSt18condition_variableD1Ev",
+        "_ZNSt18condition_variableC1Ev",
+        "_ZNSt18condition_variable10notify_allEv",
+        "_ZNSt18condition_variable4waitERSt11unique_lockISt5mutexE"
+      ],
+      "GLIBC_2.29": [
+        "pow"
+      ],
+      "CXXABI_1.3.5": [
+        "_ZSt11_Hash_bytesPKvmm"
+      ],
+      "GCC_4.5.0": [
+        "__unordtf2"
+      ],
+      "GLIBCXX_3.4.19": [
+        "_ZNSt6chrono3_V212system_clock3nowEv",
+        "_ZNSt6chrono3_V212steady_clock3nowEv"
+      ],
+      "CXXABI_1.3.8": [
+        "__cxa_throw_bad_array_new_length"
+      ],
+      "GLIBC_2.27": [
+        "powf"
+      ],
+      "GLIBCXX_3.4.18": [
+        "_ZNKSt8__detail20_Prime_rehash_policy14_M_need_rehashEmmm"
+      ],
+      "GLIBCXX_3.4.14": [
+        "_ZSt25__throw_bad_function_callv"
+      ]
+    },
+    "undefined_unversioned_symbols": [
+      {
+        "name": "SDL_QueueAudio",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_UnlockAudioDevice",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetKeyboardFocus",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowFullscreen",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderCopy",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_UpdateTexture",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "_ITM_deregisterTMCloneTable",
+        "binding": "WEAK"
+      },
+      {
+        "name": "SDL_SetWindowBordered",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetHintWithPriority",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetDisplayUsableBounds",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetAxis",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowTitle",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticOpenFromJoystick",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetTextureScaleMode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_JoystickGetDeviceInstanceID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_PumpEvents",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "WebPDecodeRGBAInto",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetAxisFromString",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticUpdateEffect",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticClose",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderGetLogicalSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CondSignal",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_PauseAudioDevice",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_WaitThread",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_ClearQueuedAudio",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetTextureBlendMode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetKeyFromScancode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetPerformanceCounter",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_MaximizeWindow",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowPosition",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_UnlockTexture",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_Quit",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_FreeSurface",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticNewEffect",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerClose",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_AtomicAdd",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GL_GetCurrentContext",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateTexture",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_LockAudioDevice",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "__gmon_start__",
+        "binding": "WEAK"
+      },
+      {
+        "name": "SDL_CreateRenderer",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateWindow",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerHasAxis",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticRunEffect",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetJoystick",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_Delay",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowPosition",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_InitSubSystem",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticStopEffect",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetRelativeMouseMode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_NumJoysticks",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_JoystickGetDeviceGUID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_DestroyWindow",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_JoystickInstanceID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowResizable",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_DestroyRenderer",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CondWaitTimeout",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetQueuedAudioSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderGetViewport",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateThread",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CondWait",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderSetVSync",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetScancodeName",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerRumble",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "compress2",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetAttached",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetDisplayMode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetButtonFromString",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderClear",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateRGBSurfaceFrom",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowDisplayIndex",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetBasePath",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetKeyName",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_DestroyTexture",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerOpen",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerUpdate",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetHint",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetTicks64",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderGetScale",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetCurrentDisplayMode",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetScancodeFromName",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_PushEvent",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_AtomicGet",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateMutex",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticQuery",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetSystemRAM",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_ShowCursor",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetKeyFromName",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetThreadPriority",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_OpenAudioDevice",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetWindowIcon",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerGetButton",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_UnlockMutex",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderSetLogicalSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetRendererOutputSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_JoystickGetGUIDString",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowFlags",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CloseAudioDevice",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_HapticStopAll",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GL_GetDrawableSize",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetModState",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_SetRenderDrawColor",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetMouseState",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_memset",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_WasInit",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_AtomicSet",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "_ITM_registerTMCloneTable",
+        "binding": "WEAK"
+      },
+      {
+        "name": "SDL_ShowSimpleMessageBox",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderPresent",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerName",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "uncompress",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GL_SetAttribute",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetError",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GameControllerFromInstanceID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetDisplayBounds",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_LockTexture",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RestoreWindow",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_CreateCond",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_PollEvent",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_LockMutex",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetTicks",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetWindowTitle",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "WebPGetFeaturesInternal",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_JoystickGetGUID",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_IsGameController",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetPerformanceFrequency",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetNumDisplayModes",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetCPUCount",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_free",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_GetKeyboardState",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_Init",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_FlushEvent",
+        "binding": "GLOBAL"
+      },
+      {
+        "name": "SDL_RenderReadPixels",
+        "binding": "GLOBAL"
+      }
+    ],
+    "numeric_version_floor": {
+      "GLIBC": "GLIBC_2.29",
+      "GLIBCXX": "GLIBCXX_3.4.26",
+      "CXXABI": "CXXABI_1.3.9",
+      "GCC": "GCC_4.5.0",
+      "OPENSSL": null,
+      "ZLIB": "ZLIB_1.2.0"
+    },
+    "non_numeric_version_requirements": [],
+    "runpath": [],
+    "rpath": [],
+    "relr_tags": []
+  },
+  "interpreter": [
+    "/lib/ld-linux-aarch64.so.1"
+  ],
+  "closure": {
+    "libSDL2-2.0.so.0": {
+      "path": "private/bullseye-target-root/usr/lib/aarch64-linux-gnu/libSDL2-2.0.so.0",
+      "sha256": "33e69987aa33b106b9686468bad392d96b72ef6c7ef714f044ed3ec7fcf9fb13",
+      "bytes": 2159488,
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libdl.so.2",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "version_needs_by_provider": {
+        "libdl.so.2": [
+          "GLIBC_2.17"
+        ],
+        "libm.so.6": [
+          "GLIBC_2.17",
+          "GLIBC_2.29",
+          "GLIBC_2.27"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.17"
+        ],
+        "libpthread.so.0": [
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "pthread_mutexattr_init",
+          "__libc_current_sigrtmax",
+          "nanosleep",
+          "scandir",
+          "fgets",
+          "pipe",
+          "dlclose",
+          "pthread_setcanceltype",
+          "pthread_mutex_lock",
+          "__isoc99_vsscanf",
+          "gethostname",
+          "sem_wait",
+          "clock_gettime",
+          "pthread_cond_init",
+          "mbstowcs",
+          "fileno",
+          "pthread_mutexattr_settype",
+          "iconv_open",
+          "setenv",
+          "readdir",
+          "strtod",
+          "qsort",
+          "pthread_cond_broadcast",
+          "readlink",
+          "getpid",
+          "pthread_getschedparam",
+          "strncasecmp",
+          "fprintf",
+          "sigaction",
+          "memcpy",
+          "inotify_rm_watch",
+          "__ctype_b_loc",
+          "strcasestr",
+          "fread",
+          "scalbn",
+          "realloc",
+          "cos",
+          "__libc_current_sigrtmin",
+          "strrchr",
+          "vfork",
+          "__ctype_toupper_loc",
+          "pthread_attr_setdetachstate",
+          "asinf",
+          "sinf",
+          "log10f",
+          "__cxa_atexit",
+          "__cxa_finalize",
+          "strstr",
+          "_Exit",
+          "sigaddset",
+          "shmat",
+          "_exit",
+          "sem_destroy",
+          "sched_getparam",
+          "acosf",
+          "atanf",
+          "pthread_sigmask",
+          "acos",
+          "wcsncasecmp",
+          "closedir",
+          "__isoc99_sscanf",
+          "strncmp",
+          "access",
+          "stderr",
+          "fmod",
+          "pthread_join",
+          "__isoc99_fscanf",
+          "scalbnf",
+          "atan2f",
+          "cosf",
+          "pthread_key_create",
+          "usleep",
+          "ferror",
+          "tanf",
+          "uname",
+          "fflush",
+          "pthread_mutex_destroy",
+          "inotify_add_watch",
+          "lround",
+          "tan",
+          "__errno_location",
+          "read",
+          "__xstat",
+          "alphasort",
+          "sigprocmask",
+          "stdin",
+          "perror",
+          "signal",
+          "strtoll",
+          "pthread_cond_wait",
+          "syscall",
+          "fork",
+          "shmdt",
+          "pthread_attr_setstacksize",
+          "unsetenv",
+          "setlocale",
+          "fopen",
+          "__fxstat",
+          "wcslen",
+          "sqrtf",
+          "write",
+          "wcscasecmp",
+          "pthread_cond_destroy",
+          "sem_trywait",
+          "pthread_attr_init",
+          "inotify_init",
+          "pthread_once",
+          "sched_setscheduler",
+          "__getauxval",
+          "poll",
+          "memcmp",
+          "fmodf",
+          "malloc",
+          "asin",
+          "wcsstr",
+          "sigemptyset",
+          "raise",
+          "sem_init",
+          "dlsym",
+          "dlerror",
+          "lroundf",
+          "pthread_mutex_init",
+          "waitpid",
+          "fclose",
+          "pthread_cond_signal",
+          "ioctl",
+          "atan",
+          "strtoul",
+          "sem_post",
+          "fseeko64",
+          "pthread_create",
+          "sem_getvalue",
+          "pthread_mutex_unlock",
+          "iconv_close",
+          "strcmp",
+          "strtol",
+          "sqrt",
+          "sin",
+          "wcsncpy",
+          "opendir",
+          "strtok_r",
+          "sched_getscheduler",
+          "strdup",
+          "calloc",
+          "getenv",
+          "vsnprintf",
+          "gettimeofday",
+          "pthread_mutex_trylock",
+          "pthread_detach",
+          "shmctl",
+          "strchr",
+          "setrlimit",
+          "mkdir",
+          "ftello64",
+          "log10",
+          "inotify_init1",
+          "sysconf",
+          "shmget",
+          "pthread_key_delete",
+          "getrlimit",
+          "wcscmp",
+          "atan2",
+          "pthread_cond_timedwait",
+          "free",
+          "puts",
+          "wcsncmp",
+          "strerror",
+          "pthread_getspecific",
+          "fwrite",
+          "pthread_setspecific",
+          "printf",
+          "memmove",
+          "dlopen",
+          "close",
+          "__ctype_tolower_loc",
+          "strlen",
+          "strcasecmp",
+          "fopen64",
+          "fcntl",
+          "pthread_self",
+          "sem_timedwait",
+          "wcsdup",
+          "iconv",
+          "open",
+          "setpriority",
+          "strtoull",
+          "execlp",
+          "memset"
+        ],
+        "GLIBC_2.27": [
+          "powf",
+          "logf",
+          "expf"
+        ],
+        "GLIBC_2.29": [
+          "exp",
+          "log",
+          "pow"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.29",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libz.so.1": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libz.so.1",
+      "sha256": "7fb37d1568085015270b83b794d78bece261bdd617b664d2263780fd1093d5f4",
+      "bytes": 104824,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libz.so.1",
+        "ZLIB_1.2.0",
+        "ZLIB_1.2.0.2",
+        "ZLIB_1.2.0.8",
+        "ZLIB_1.2.2",
+        "ZLIB_1.2.2.3",
+        "ZLIB_1.2.2.4",
+        "ZLIB_1.2.3.3",
+        "ZLIB_1.2.3.4",
+        "ZLIB_1.2.3.5",
+        "ZLIB_1.2.5.1",
+        "ZLIB_1.2.5.2",
+        "ZLIB_1.2.7.1",
+        "ZLIB_1.2.9"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memcpy",
+          "strlen",
+          "__cxa_finalize",
+          "snprintf",
+          "__snprintf_chk",
+          "__vsnprintf_chk",
+          "malloc",
+          "open",
+          "memset",
+          "lseek64",
+          "strerror",
+          "__stack_chk_fail",
+          "close",
+          "__stack_chk_guard",
+          "write",
+          "free",
+          "read",
+          "memchr",
+          "__errno_location"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libdl.so.2": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libdl.so.2",
+      "sha256": "78ecab2fb2712b9f5ed69a27a88784f73b372f45a31eca6170c6586a12d23585",
+      "bytes": 14560,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libdl.so.2",
+        "GLIBC_2.17",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "__cxa_finalize",
+          "_libc_intl_domainname",
+          "calloc",
+          "__asprintf",
+          "strerror",
+          "__stack_chk_fail",
+          "__stack_chk_guard",
+          "_environ",
+          "strcmp",
+          "free",
+          "strcpy",
+          "__environ",
+          "environ",
+          "__dcgettext"
+        ],
+        "GLIBC_PRIVATE": [
+          "_dl_catch_error",
+          "_rtld_global_ro",
+          "_dl_signal_error",
+          "_dl_vsym",
+          "_dl_addr",
+          "_dl_sym",
+          "_dl_rtld_di_serinfo",
+          "_rtld_global"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_getspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_once",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_setspecific",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE",
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libwebp.so.6": {
+      "path": "private/bullseye-target-root/usr/lib/aarch64-linux-gnu/libwebp.so.6",
+      "sha256": "c2441224ca2bff9d8edcfe0b067defed2ad8b0992d8f846c41de17ec649c43e8",
+      "bytes": 326176,
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17"
+        ],
+        "libpthread.so.0": [
+          "GLIBC_2.17"
+        ],
+        "libm.so.6": [
+          "GLIBC_2.17",
+          "GLIBC_2.29"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memcpy",
+          "memmove",
+          "__cxa_finalize",
+          "qsort",
+          "log10",
+          "__memcpy_chk",
+          "malloc",
+          "pthread_cond_signal",
+          "memset",
+          "calloc",
+          "__stack_chk_fail",
+          "pthread_mutex_init",
+          "pthread_create",
+          "__stack_chk_guard",
+          "pthread_join",
+          "free",
+          "pthread_cond_wait",
+          "pthread_mutex_destroy",
+          "pthread_cond_init",
+          "pthread_cond_destroy",
+          "pthread_mutex_lock",
+          "pthread_mutex_unlock"
+        ],
+        "GLIBC_2.29": [
+          "pow",
+          "log"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.29",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libpthread.so.0": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libpthread.so.0",
+      "sha256": "fd1c36ed25137517b4d6050b6611a59b9c00b4b6b9fd724ee4691d8afb84c1a0",
+      "bytes": 160200,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17",
+          "GLIBC_PRIVATE"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libpthread.so.0",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.28",
+        "GLIBC_2.30",
+        "GLIBC_2.31",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memcpy",
+          "_exit",
+          "strlen",
+          "exit",
+          "_setjmp",
+          "__getpid",
+          "__getpagesize",
+          "__cxa_finalize",
+          "sprintf",
+          "getuid",
+          "fclose",
+          "getpid",
+          "fopen",
+          "malloc",
+          "memset",
+          "__endmntent",
+          "calloc",
+          "realloc",
+          "__sched_getparam",
+          "__stack_chk_fail",
+          "__statfs",
+          "__stack_chk_guard",
+          "__getauxval",
+          "abort",
+          "__sched_get_priority_min",
+          "sched_setparam",
+          "strcmp",
+          "mmap",
+          "sched_yield",
+          "free",
+          "__setmntent",
+          "__getmntent_r",
+          "__fxstat64",
+          "strchr",
+          "__sched_setscheduler",
+          "munmap",
+          "getrlimit",
+          "__libc_stack_end",
+          "__clone",
+          "link",
+          "__isoc99_sscanf",
+          "__sched_getscheduler",
+          "__sched_get_priority_max",
+          "__assert_fail",
+          "prctl",
+          "__getdelim",
+          "unlink"
+        ],
+        "GLIBC_PRIVATE": [
+          "__tsearch",
+          "__getrlimit",
+          "__libc_dlclose",
+          "errno",
+          "__libc_fatal",
+          "__resp",
+          "__sigtimedwait",
+          "__mmap",
+          "__libc_system",
+          "__munmap",
+          "__pointer_chk_guard",
+          "__libc_fork",
+          "_IO_enable_locks",
+          "__write_nocancel",
+          "_dl_deallocate_tls",
+          "__call_tls_dtors",
+          "__twalk_r",
+          "__libc_thread_freeres",
+          "__mprotect",
+          "_rtld_global_ro",
+          "__clock_gettime",
+          "__libc_fcntl64",
+          "__libc_current_sigrtmax_private",
+          "__tdelete",
+          "__libc_dlopen_mode",
+          "__read_nocancel",
+          "_dl_make_stack_executable",
+          "__libc_pthread_init",
+          "__ctype_init",
+          "__libc_dlsym",
+          "__tfind",
+          "__open64_nocancel",
+          "__libc_current_sigrtmin_private",
+          "__madvise",
+          "__h_errno",
+          "__mktemp",
+          "_dl_allocate_tls",
+          "__tunable_get_val",
+          "_dl_get_tls_static_info",
+          "__libc_alloca_cutoff",
+          "_dl_allocate_tls_init",
+          "__close_nocancel",
+          "_rtld_global",
+          "__libc_allocate_rtsig_private",
+          "__libc_longjmp"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE",
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libstdc++.so.6": {
+      "path": "private/bullseye-target-root/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+      "sha256": "20a9317b0b33288ad1f004bfaf768c86168b2404f3f89bfb023046ed4b677cd6",
+      "bytes": 1854720,
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ],
+      "version_needs_by_provider": {
+        "libm.so.6": [
+          "GLIBC_2.17"
+        ],
+        "libgcc_s.so.1": [
+          "GCC_4.2.0",
+          "GCC_3.3",
+          "GCC_3.0"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.18",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libstdc++.so.6",
+        "GLIBCXX_3.4",
+        "GLIBCXX_3.4.1",
+        "GLIBCXX_3.4.2",
+        "GLIBCXX_3.4.3",
+        "GLIBCXX_3.4.4",
+        "GLIBCXX_3.4.5",
+        "GLIBCXX_3.4.6",
+        "GLIBCXX_3.4.7",
+        "GLIBCXX_3.4.8",
+        "GLIBCXX_3.4.9",
+        "GLIBCXX_3.4.10",
+        "GLIBCXX_3.4.11",
+        "GLIBCXX_3.4.12",
+        "GLIBCXX_3.4.13",
+        "GLIBCXX_3.4.14",
+        "GLIBCXX_3.4.15",
+        "GLIBCXX_3.4.16",
+        "GLIBCXX_3.4.17",
+        "GLIBCXX_3.4.18",
+        "GLIBCXX_3.4.19",
+        "GLIBCXX_3.4.20",
+        "GLIBCXX_3.4.21",
+        "GLIBCXX_3.4.22",
+        "GLIBCXX_3.4.23",
+        "GLIBCXX_3.4.24",
+        "GLIBCXX_3.4.25",
+        "GLIBCXX_3.4.26",
+        "GLIBCXX_3.4.27",
+        "GLIBCXX_3.4.28",
+        "CXXABI_1.3",
+        "CXXABI_1.3.1",
+        "CXXABI_1.3.2",
+        "CXXABI_1.3.3",
+        "CXXABI_1.3.4",
+        "CXXABI_1.3.5",
+        "CXXABI_1.3.6",
+        "CXXABI_1.3.7",
+        "CXXABI_1.3.8",
+        "CXXABI_1.3.9",
+        "CXXABI_1.3.10",
+        "CXXABI_1.3.11",
+        "CXXABI_1.3.12",
+        "CXXABI_TM_1"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "gettext",
+          "nanosleep",
+          "link",
+          "fchmodat",
+          "fchmod",
+          "pthread_mutex_lock",
+          "fdopen",
+          "lseek64",
+          "__strtod_l",
+          "__newlocale",
+          "clock_gettime",
+          "strtold_l",
+          "bind_textdomain_codeset",
+          "__lxstat",
+          "fileno",
+          "iconv_open",
+          "wctob",
+          "readdir",
+          "mbsrtowcs",
+          "rename",
+          "getcwd",
+          "__strtof_l",
+          "pthread_cond_broadcast",
+          "readlink",
+          "__strcoll_l",
+          "__strxfrm_l",
+          "stdout",
+          "fprintf",
+          "memcpy",
+          "fread",
+          "symlink",
+          "realloc",
+          "__towlower_l",
+          "__cxa_atexit",
+          "__cxa_finalize",
+          "get_nprocs",
+          "__freelocale",
+          "fputc",
+          "closedir",
+          "frexpl",
+          "strncmp",
+          "mbrtowc",
+          "stderr",
+          "abort",
+          "__wcsxfrm_l",
+          "wmemcpy",
+          "getwc",
+          "realpath",
+          "fflush",
+          "__fxstat64",
+          "remove",
+          "__assert_fail",
+          "writev",
+          "__errno_location",
+          "truncate",
+          "read",
+          "__xstat",
+          "stdin",
+          "putc",
+          "wmemchr",
+          "pthread_cond_wait",
+          "syscall",
+          "setlocale",
+          "wcrtomb",
+          "mbsnrtowcs",
+          "wcslen",
+          "write",
+          "pthread_cond_destroy",
+          "utimensat",
+          "__getauxval",
+          "poll",
+          "chdir",
+          "memcmp",
+          "malloc",
+          "wmemcmp",
+          "isspace",
+          "__strftime_l",
+          "putwc",
+          "fclose",
+          "pthread_cond_signal",
+          "ioctl",
+          "__duplocale",
+          "strtoul",
+          "setvbuf",
+          "fseeko64",
+          "pthread_mutex_unlock",
+          "floorl",
+          "iconv_close",
+          "strcmp",
+          "sendfile",
+          "opendir",
+          "__towupper_l",
+          "strdup",
+          "getenv",
+          "vsnprintf",
+          "gettimeofday",
+          "__wcscoll_l",
+          "strchr",
+          "__uselocale",
+          "mkdir",
+          "ftello64",
+          "wmemset",
+          "bindtextdomain",
+          "getc",
+          "btowc",
+          "memchr",
+          "statvfs",
+          "ungetwc",
+          "wcscmp",
+          "free",
+          "strerror",
+          "sprintf",
+          "__wctype_l",
+          "fwrite",
+          "__ctype_get_mb_cur_max",
+          "wmemmove",
+          "fputs",
+          "memmove",
+          "close",
+          "wcsnrtombs",
+          "aligned_alloc",
+          "strlen",
+          "fopen64",
+          "ungetc",
+          "__iswctype_l",
+          "__nl_langinfo_l",
+          "iconv",
+          "dgettext",
+          "open",
+          "memset",
+          "__wcsftime_l"
+        ],
+        "GCC_3.0": [
+          "_Unwind_GetRegionStart",
+          "_Unwind_SetGR",
+          "_Unwind_GetDataRelBase",
+          "__extendsftf2",
+          "__subtf3",
+          "__floatsitf",
+          "_Unwind_DeleteException",
+          "_Unwind_GetLanguageSpecificData",
+          "__eqtf2",
+          "_Unwind_RaiseException",
+          "__multf3",
+          "__addtf3",
+          "__divtf3",
+          "__fixunstfdi",
+          "_Unwind_GetTextRelBase",
+          "__letf2",
+          "_Unwind_Resume",
+          "_Unwind_SetIP",
+          "__lttf2"
+        ],
+        "GCC_3.3": [
+          "_Unwind_Resume_or_Rethrow"
+        ],
+        "GLIBC_2.18": [
+          "__cxa_thread_atexit_impl"
+        ],
+        "GCC_4.2.0": [
+          "__floatunditf",
+          "_Unwind_GetIPInfo"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_addUserCommitAction",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_memcpyRtWn",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_RU1",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_rwlock_rdlock",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_once",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ZGTtdlPv",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_getspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_rwlock_wrlock",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_RU8",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_memcpyRnWt",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_rwlock_unlock",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_key_delete",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ZGTtnam",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_detach",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_setspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_join",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.18",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": "GCC_4.2.0",
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libm.so.6": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libm.so.6",
+      "sha256": "7f4bbd6ba34696d10446b74314f0fc3107ac11e39965646f965d163487862468",
+      "bytes": 633000,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17"
+        ],
+        "libc.so.6": [
+          "GLIBC_PRIVATE",
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libm.so.6",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.31"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memmove",
+          "fputs",
+          "__cxa_finalize",
+          "stderr",
+          "qsort",
+          "memset",
+          "__stack_chk_fail",
+          "__stack_chk_guard",
+          "fwrite",
+          "__assert_fail"
+        ],
+        "GLIBC_PRIVATE": [
+          "__strtold_nan",
+          "errno",
+          "__strtod_nan",
+          "__strtof_nan"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libgcc_s.so.1": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libgcc_s.so.1",
+      "sha256": "4fe749ef03239678d5b1a49649d77a8579fe82ea49698ba1f113f8f0bd6bc445",
+      "bytes": 80200,
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6"
+      ],
+      "version_needs_by_provider": {
+        "libc.so.6": [
+          "GLIBC_2.17"
+        ]
+      },
+      "version_definitions": [
+        "libgcc_s.so.1",
+        "GLIBC_2.0",
+        "GCC_3.0",
+        "GCC_3.3",
+        "GCC_3.3.1",
+        "GCC_3.4",
+        "GCC_3.4.2",
+        "GCC_3.4.4",
+        "GCC_4.0.0",
+        "GCC_4.2.0",
+        "GCC_4.3.0",
+        "GCC_4.5.0",
+        "GCC_4.7.0",
+        "GCC_7.0.0"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_2.17": [
+          "memcpy",
+          "strlen",
+          "__cxa_finalize",
+          "malloc",
+          "memset",
+          "calloc",
+          "realloc",
+          "abort",
+          "dl_iterate_phdr",
+          "free",
+          "strchr",
+          "pthread_mutex_lock",
+          "pthread_mutex_unlock"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_deregisterTMCloneTable",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_getspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_key_create",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__gmon_start__",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_once",
+          "binding": "WEAK"
+        },
+        {
+          "name": "pthread_setspecific",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_ITM_registerTMCloneTable",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "libc.so.6": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/libc.so.6",
+      "sha256": "18981828b0d9a48b03d893445682cd118c65eb64a58155bef039fc7630d067be",
+      "bytes": 1450976,
+      "machine": "AArch64",
+      "needed": [
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_needs_by_provider": {
+        "ld-linux-aarch64.so.1": [
+          "GLIBC_2.17",
+          "GLIBC_PRIVATE"
+        ]
+      },
+      "version_definitions": [
+        "libc.so.6",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.22",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.26",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.30",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {
+        "GLIBC_PRIVATE": [
+          "_rtld_global",
+          "__libc_enable_secure",
+          "_dl_exception_create",
+          "_rtld_global_ro",
+          "__pointer_chk_guard",
+          "__tunable_get_val",
+          "_dl_find_dso_for_object",
+          "_dl_argv"
+        ],
+        "GLIBC_2.17": [
+          "__stack_chk_guard",
+          "__tls_get_addr"
+        ]
+      },
+      "undefined_unversioned_symbols": [
+        {
+          "name": "__libpthread_freeres",
+          "binding": "WEAK"
+        },
+        {
+          "name": "_dl_starting_up",
+          "binding": "WEAK"
+        },
+        {
+          "name": "__libdl_freeres",
+          "binding": "WEAK"
+        }
+      ],
+      "numeric_version_floor": {
+        "GLIBC": "GLIBC_2.17",
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [
+        "GLIBC_PRIVATE"
+      ],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    },
+    "ld-linux-aarch64.so.1": {
+      "path": "private/bullseye-target-root/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1",
+      "sha256": "882880bbde22bc903c5cc4c5a707faf40f27405386da03c4835ee8a855696f6c",
+      "bytes": 145328,
+      "machine": "AArch64",
+      "needed": [],
+      "version_needs_by_provider": {},
+      "version_definitions": [
+        "ld-linux-aarch64.so.1",
+        "GLIBC_2.17",
+        "GLIBC_PRIVATE"
+      ],
+      "undefined_versioned_symbols": {},
+      "undefined_unversioned_symbols": [],
+      "numeric_version_floor": {
+        "GLIBC": null,
+        "GLIBCXX": null,
+        "CXXABI": null,
+        "GCC": null,
+        "OPENSSL": null,
+        "ZLIB": null
+      },
+      "non_numeric_version_requirements": [],
+      "runpath": [],
+      "rpath": [],
+      "relr_tags": []
+    }
+  },
+  "unresolved": [],
+  "dependency_edges": [
+    {
+      "consumer": "executable",
+      "provider": "libSDL2-2.0.so.0"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libz.so.1"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libdl.so.2"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libwebp.so.6"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libpthread.so.0"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libstdc++.so.6"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libm.so.6"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libgcc_s.so.1"
+    },
+    {
+      "consumer": "executable",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libSDL2-2.0.so.0",
+      "provider": "libm.so.6"
+    },
+    {
+      "consumer": "libSDL2-2.0.so.0",
+      "provider": "libdl.so.2"
+    },
+    {
+      "consumer": "libSDL2-2.0.so.0",
+      "provider": "libpthread.so.0"
+    },
+    {
+      "consumer": "libSDL2-2.0.so.0",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libz.so.1",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libz.so.1",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libdl.so.2",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libdl.so.2",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libwebp.so.6",
+      "provider": "libm.so.6"
+    },
+    {
+      "consumer": "libwebp.so.6",
+      "provider": "libpthread.so.0"
+    },
+    {
+      "consumer": "libwebp.so.6",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libwebp.so.6",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libpthread.so.0",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libpthread.so.0",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libstdc++.so.6",
+      "provider": "libm.so.6"
+    },
+    {
+      "consumer": "libstdc++.so.6",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libstdc++.so.6",
+      "provider": "libgcc_s.so.1"
+    },
+    {
+      "consumer": "libm.so.6",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libm.so.6",
+      "provider": "ld-linux-aarch64.so.1"
+    },
+    {
+      "consumer": "libgcc_s.so.1",
+      "provider": "libc.so.6"
+    },
+    {
+      "consumer": "libc.so.6",
+      "provider": "ld-linux-aarch64.so.1"
+    }
+  ],
+  "limitations": [
+    "Fixed sysroot directory lookup, not actual runtime loader resolution or RUNPATH simulation.",
+    "DT_NEEDED only: dlopen-loaded video/audio drivers, OpenSSL providers, NSS and plugins are outside this closure.",
+    "Version-node presence is necessary but does not verify every symbol/type/binding or ABI behavior.",
+    "GLIBC_PRIVATE and GLIBC_ABI_DT_RELR are separate requirements; a numeric GLIBC maximum is not a complete compatibility test.",
+    "No PortMaster device, firmware, kernel, display, audio, input, game correctness or performance validation."
+  ],
+  "search_dirs": [
+    "usr/lib/aarch64-linux-gnu",
+    "usr/lib/aarch64-linux-gnu/pulseaudio",
+    "lib/aarch64-linux-gnu",
+    "usr/lib",
+    "lib"
+  ],
+  "closure_numeric_version_floor": {
+    "GLIBC": "GLIBC_2.29",
+    "GLIBCXX": "GLIBCXX_3.4.26",
+    "CXXABI": "CXXABI_1.3.9",
+    "GCC": "GCC_4.5.0",
+    "OPENSSL": null,
+    "ZLIB": "ZLIB_1.2.0"
+  },
+  "missing_provider_version_definitions": [],
+  "machine_mismatches": [],
+  "static_version_node_check_passed": true
+}

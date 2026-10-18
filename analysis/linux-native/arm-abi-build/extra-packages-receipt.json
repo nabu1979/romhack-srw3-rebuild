@@ -1,0 +1,51 @@
+{
+  "packages": [
+    {
+      "name": "libdrm-dev",
+      "version": "2.4.104-1",
+      "url": "https://deb.debian.org/debian/pool/main/libd/libdrm/libdrm-dev_2.4.104-1_arm64.deb",
+      "sha256": "dbbbc3d05b470d6d35b5f2daed4be893e41b74f9c7e58bf5be3d18849b14f78a",
+      "depends": "libdrm2 (= 2.4.104-1), libdrm-radeon1 (= 2.4.104-1), libdrm-nouveau2 (= 2.4.104-1), libdrm-amdgpu1 (= 2.4.104-1), libdrm-freedreno1 (= 2.4.104-1), libdrm-tegra0 (= 2.4.104-1), libdrm-etnaviv1 (= 2.4.104-1)",
+      "signed_index_sha256": "71a52585dc5ca78e5d682e13fc702a077c2b14355bce020ab0ff94e4ef84107a",
+      "size_bytes": 144460
+    },
+    {
+      "name": "libgbm-dev",
+      "version": "20.3.5-1+deb11u1",
+      "url": "https://archive.debian.org/debian-security/pool/updates/main/m/mesa/libgbm-dev_20.3.5-1+deb11u1_arm64.deb",
+      "sha256": "3afed493a5997537353262381178858cf1ed3a016c926492a07da39682c0dcd8",
+      "depends": "libgbm1 (= 20.3.5-1+deb11u1)",
+      "signed_index_sha256": "5624f634ddd2daa0ac2c32dfd3baf289a1d7a5e46cee1edf58735b0d7340bdae",
+      "size_bytes": 54948
+    },
+    {
+      "name": "libdrm-freedreno1",
+      "version": "2.4.104-1",
+      "url": "https://deb.debian.org/debian/pool/main/libd/libdrm/libdrm-freedreno1_2.4.104-1_arm64.deb",
+      "sha256": "753c888e556952a47bbbfb85823f80eaefa0b23cd8131c69667cbb7c0af13b87",
+      "depends": "libc6 (>= 2.17), libdrm2 (>= 2.4.38)",
+      "signed_index_sha256": "71a52585dc5ca78e5d682e13fc702a077c2b14355bce020ab0ff94e4ef84107a",
+      "size_bytes": 28516
+    },
+    {
+      "name": "libdrm-tegra0",
+      "version": "2.4.104-1",
+      "url": "https://deb.debian.org/debian/pool/main/libd/libdrm/libdrm-tegra0_2.4.104-1_arm64.deb",
+      "sha256": "58795c9786d0c925f89724885fc19f1d3bd55126abe7878f0f4766b6b58a7476",
+      "depends": "libc6 (>= 2.17), libdrm2 (>= 2.4.3)",
+      "signed_index_sha256": "71a52585dc5ca78e5d682e13fc702a077c2b14355bce020ab0ff94e4ef84107a",
+      "size_bytes": 16640
+    },
+    {
+      "name": "libdrm-etnaviv1",
+      "version": "2.4.104-1",
+      "url": "https://deb.debian.org/debian/pool/main/libd/libdrm/libdrm-etnaviv1_2.4.104-1_arm64.deb",
+      "sha256": "94871c2b1fa6ad6dadff5606a293bb3d86faa2215440da9340645d3e303b82c9",
+      "depends": "libc6 (>= 2.17), libdrm2 (>= 2.4.38)",
+      "signed_index_sha256": "71a52585dc5ca78e5d682e13fc702a077c2b14355bce020ab0ff94e4ef84107a",
+      "size_bytes": 21776
+    }
+  ],
+  "extracted_only": true,
+  "scripts_executed": false
+}

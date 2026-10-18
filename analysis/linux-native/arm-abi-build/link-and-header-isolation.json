@@ -1,0 +1,17 @@
+{
+  "header_dependency_count": 1217,
+  "absolute_dependencies_outside_private_workspace": [],
+  "compiler_driver_dry_run_exit": 0,
+  "startup_objects": [
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/bullseye-target-root/usr/lib/aarch64-linux-gnu/Scrt1.o",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/bullseye-target-root/usr/lib/aarch64-linux-gnu/crti.o",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/bullseye-target-root/usr/lib/aarch64-linux-gnu/crtn.o",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/bullseye-toolchain-root/usr/bin/../lib/gcc-cross/aarch64-linux-gnu/10/crtbeginS.o",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/bullseye-toolchain-root/usr/bin/../lib/gcc-cross/aarch64-linux-gnu/10/crtendS.o"
+  ],
+  "startup_objects_in_old_roots": true,
+  "forbidden_newer_root_matches": [],
+  "link_command_sha256": "5265a0be725ad7c317952b88fb5809f0f347bfa2096c268dc1254480f65027cd",
+  "no_runtime_execution": true,
+  "passed": true
+}
