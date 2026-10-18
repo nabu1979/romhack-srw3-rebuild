@@ -1,0 +1,37 @@
+{
+  "schema": "srw-owned-visual-deliverable-validation-v1",
+  "timestamp_utc": "2026-10-18T17:34:47.406326+00:00",
+  "authored_sha256": {
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "README.md": "85224c3f4796c0b41529fd8eed4b6cd210b6cb4a99ed48b223825e0d6e160216",
+    "build-validation.json": "066eeefd306a3fc30787449fa2378963f24efc2a0b5d44b12372e838de487703",
+    "build_o2.py": "f69ab6da78a8705c43bd0c1d076900b379188b53a8d34ea021c96e190356385f",
+    "dependency-pins.json": "c3db1b8d816815756306550e24295e2205a907b28892b5a3ee42183de84ba291",
+    "native-validation.json": "0ef96aeac7d70f4fcd014e51e0617a1818b3ccbd1aa7df0f92b3dea8a7852625",
+    "prepare_combined.py": "f153fd6bb7132d9f5179b3200f9aa03af537c02764a0216aec960bbcc76bfe13",
+    "run_trial.py": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80",
+    "snapshot-reproduction.json": "6de6e34ab632e415974e69bea5d019fc40475d3942536114f4f2a5aefc26bc4a",
+    "test_prepare.py": "ae6f2a4fd64997d617a7947668d343a606798a81d08ba720799ae4bcf3d31461",
+    "tests.log": "66628fd27d8b608d0348f928fc1254204948df0409338054f63b0dd1ff72639c"
+  },
+  "source_composition_tests": {
+    "passed_before_shared_source_change": 8,
+    "log_sha256": "66628fd27d8b608d0348f928fc1254204948df0409338054f63b0dd1ff72639c",
+    "subsequent_current_tree_test": "setup refused on intentional dependency hash change; no pin relaxation"
+  },
+  "isolated_O2_link": "passed; 13 compiles, 460 objects",
+  "ordinary_hit_normal_trial": "passed, exit 0",
+  "ordinary_hit_square_trial": "passed, exit 0; normal end and resumed presentation",
+  "old_snapshot_preparation": "all 49 dependency hashes match; both shards and manifest reproduce byte-for-byte",
+  "runtime_source_changed_by_this_integration": false,
+  "original_generated_source_modified": false,
+  "new_license_grant": false,
+  "public_contains_generated_game_C": false,
+  "GitHub_write": false,
+  "evidence_files": [
+    "build-validation.json",
+    "native-validation.json",
+    "snapshot-reproduction.json"
+  ],
+  "current_shared_dependency_caveat": "resolution-kernel .cpp/.hpp changed by parent after completed trials; old sources are preserved in private reproduction snapshot and current recipe safely refuses."
+}

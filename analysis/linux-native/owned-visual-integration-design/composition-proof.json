@@ -1,0 +1,50 @@
+{
+  "schema": "srw-owned-visual-static-composition-proof-v1",
+  "runtime_modified": false,
+  "generated_source_emitted": false,
+  "compiled_or_executed": false,
+  "base_owned_reconstructed_exactly": true,
+  "remove_visual_restores_owned137": true,
+  "remove_owned_restores_visual137": true,
+  "original_guest_store_lines_preserved": true,
+  "shared_insertions": [
+    {
+      "byte_offset_in_original": 93,
+      "order": [
+        "owned-declarations",
+        "declarations"
+      ]
+    },
+    {
+      "byte_offset_in_original": 344597,
+      "order": [
+        "owned-commit-enter",
+        "func_800957A8_800957A8_COMMIT_ENTER"
+      ]
+    },
+    {
+      "byte_offset_in_original": 478436,
+      "order": [
+        "owned-commit-finish",
+        "func_800957A8_80095DA4_COMMIT_TAIL"
+      ]
+    }
+  ],
+  "combined_shard137_sha256_in_memory": "7c8283ffc142067d5f9e58d0331babf6aec4d406bce3bb38c840942486dae982",
+  "owned_sites": [
+    "8009426C",
+    "8009461C",
+    "80094D38",
+    "80095194",
+    "800957A8",
+    "80095DA4"
+  ],
+  "visual_sites": 16,
+  "distinct_guest_sites": 20,
+  "base_binary_pins": {
+    "private/owned-native-v4/SRW3_UI_Native_Prototype": "8cf2f0c50490039adaa9160880f94f58ee5333390eafc02339032d14e3a26ff0",
+    "private/visual-wait-native-o2-v3/SRW3_UI_Native_Prototype": "40eac7d0d0f393a5812ba07ba6b5925697840f20fe76d28d40528da4879a9a76",
+    "private/project/build/SRW3_UI_Native_Prototype": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12"
+  },
+  "owned_build_sources_match": true
+}

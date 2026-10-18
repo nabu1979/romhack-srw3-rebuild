@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 16:51 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 17:38 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -26,11 +26,21 @@ The experimental ordinary secondary-result profile is exactly 0/2/6, with all ot
 
 The first VSync loop-compression candidate made zero applications. Fixed-category diagnostics identified rejection before its planner: the interpreter wrapper flag can remain set while a nested compiled function executes. A source-pinned native-origin seam now permits only two compiled callsites while retaining generic boundary checks. It made 136,356 applications in a fixed-battle run, completed normal restoration, and exited0. The complete 640x480 composed pre/post images match the diagnostic baseline. Observed active time fell from roughly 14.03 to 8.02 seconds, but one-second polling, concurrent tasks, and diagnostic overhead mean this is preliminary rather than a controlled benchmark. Audible output and full architectural equivalence remain unverified. Eight seconds still falls short of satisfactory omission. See `visual-skip-wait-v2/native-validation.json`.
 
+## New integrated and ARM64 checkpoints
+
+The frozen x86-64 combined runtime now runs SFC-owned ordinary hit calculations and scoped Square omission together. Normal and Square trials produced the same two result packets, completed the original commit, returned to the next counter prompt and exited0. Square began/ended once without cancellation, compressed 128,511 waits and resumed normal presentation. The final stats and menu pixels match; the full image differs in the map animation area. Audible output and global FX/state equivalence are not established. See `owned-visual-integration-v1/native-validation.json`. This is still one accepted nonlethal fixed encounter, not campaign support. ARM64 integration of that combination is in progress.
+
+The separately optimized ARM64 owned-trial binary now has 457 direct translation units at O2. Official QEMU execution confirmed one owned exchange, one cleanup, the next prompt and exit0. Earlier incomplete/no-audit runs are preserved and distinguished in `sfc-owned-lethal-trial/native-arm64-o2-validation.json`. This is not a controlled performance result or physical-device test.
+
+Normal gameplay produced a stationary Gundam rifle attack against the known enemy at range4 and a start-before-calculation checkpoint. Static producer/commit analysis confirms a one-sided call sequence, no secondary calculation, and one finite-ammo decrement. The authenticated source reader and declared-input arithmetic pass independent tests; the SFC core for that bounded declaration is damage725/hit124. The dedicated current-capture, publication and cleanup owner is still being implemented. See `gundam-player-first-contract/` and `sfc-gundam-rifle-arithmetic/`.
+
+Snapshot work now has a pure title codec and strict framing/preflight prototype. Accepted synthetic reset-device shapes are not proof of a usable game checkpoint or atomic restore. Runtime SFC save/rewind blocks remain in place; see `sfc-snapshot-preflight/`.
+
 ## Next useful work
 
 1. Expand beyond the accepted GM saber profile toward a source-qualified Gundam player-first encounter, including one-sided/death behavior rather than relaxing fixed enemy-first guards.
-2. Identify remaining host CPU costs in the eight-second omitted battle and reduce latency without discarding guest state.
-3. Complete ARM64 execution reporting and preserve the existing trial basis.
+2. Carry the verified SFC/Square combination to ARM64; retain state correctness while improving the still-visible omission delay.
+3. Establish a useful, fully staged SFC snapshot checkpoint without weakening existing save/rewind protections.
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.
 
 Original game data, generated game C, binaries, screenshots, and saved states remain private. The old stopped Redux monitoring test has not been resumed. The new runtime still has interpreter fallback; neither complete AOT coverage nor full game completion is claimed.

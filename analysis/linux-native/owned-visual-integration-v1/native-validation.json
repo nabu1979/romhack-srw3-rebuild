@@ -1,0 +1,298 @@
+{
+  "schema": "srw-owned-visual-native-validation-v1",
+  "timestamp_utc": "2026-10-18T17:34:21.345621+00:00",
+  "binary_sha256": "19328a4b0ab3d847d6d7d24ba64b1e14bde0052a67c9deca9db8a8dc721cb9a2",
+  "profile": "ordinary_hits",
+  "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "original_slot7_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "attempts": {
+    "normal": 1,
+    "square": 1
+  },
+  "renderer": "software SDL dummy",
+  "audio": "SDL dummy; listening not performed",
+  "synthetic_controller_input": true,
+  "new_guest_observer": false,
+  "new_guest_value_logging": false,
+  "new_profiler": false,
+  "runtime_changes": false,
+  "shared_hook_order": "SFC commit entry/finish first, visual notification second, original continuation third; original tail register/delay/flush effects precede both finish hooks",
+  "runs": {
+    "normal": {
+      "directory": "private/owned-visual-normal001",
+      "evidence_hashes": {
+        "result.json": "754ae1e6f740e110ffec8d9061179114e24739a4510a06368f3d7e7697ed550d",
+        "runtime.log": "256ae30a0511a6508a37b57e1ab193af87036a2571b9990912062dc4a4b0cf7e"
+      },
+      "summary": {
+        "square": false,
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "animation_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "after_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 4,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          0,
+          0,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true
+      }
+    },
+    "square": {
+      "directory": "private/owned-visual-square001",
+      "evidence_hashes": {
+        "result.json": "2a197804482bad9507a50082a0377d3abf8c90b6880839bd05f029d11e45c6bf",
+        "runtime.log": "44b56ac6e2a7b25a185dac1563f255992ee512fcc16f95ebbbc8bf7289538cca"
+      },
+      "summary": {
+        "square": true,
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_scope": [
+          1,
+          0,
+          0
+        ],
+        "pending_observed": true,
+        "resumed_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          1,
+          1,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [
+          128511
+        ],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true
+      }
+    }
+  },
+  "image_comparisons": {
+    "before-present.png": {
+      "normal_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "square_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "byte_identical": true,
+      "pixel_identical": true,
+      "differing_pixels": 0,
+      "difference_bbox_half_open": null
+    },
+    "after-present.png": {
+      "normal_sha256": "c06fb32685353a3e087ad300ee7e255009a37ad67859d19f3c2d070d8b81c655",
+      "square_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+      "byte_identical": false,
+      "pixel_identical": false,
+      "differing_pixels": 24681,
+      "difference_bbox_half_open": [
+        207,
+        89,
+        515,
+        337
+      ]
+    },
+    "completed-present.png": {
+      "normal_sha256": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+      "square_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+      "byte_identical": false,
+      "pixel_identical": false,
+      "differing_pixels": 2255,
+      "difference_bbox_half_open": [
+        447,
+        265,
+        515,
+        337
+      ]
+    }
+  },
+  "completed_image_regions": {
+    "upper_status": {
+      "box_half_open": [
+        0,
+        0,
+        640,
+        264
+      ],
+      "pixel_identical": true
+    },
+    "response_menu": {
+      "box_half_open": [
+        260,
+        275,
+        390,
+        425
+      ],
+      "pixel_identical": true
+    }
+  },
+  "visual_review": {
+    "both_show_next_counterattack_prompt": true,
+    "GM_HP": "575/900",
+    "GM_EN": "80/80",
+    "same_visible_stats_and_menu": true,
+    "full_image_identical": false,
+    "difference_location": "map-unit drawing area, consistent with unsynchronized animation phase; exact cause not independently instrumented",
+    "no_second_exchange_started": true
+  },
+  "sfc_authoritative_rng_evidence": {
+    "same_initial_wire_sha256": true,
+    "same_deterministic_pair_sources": true,
+    "existing_normal_tail_owner_and_after_state_checks_passed_both": true,
+    "fixture_expected_final_byte_pointer": 8,
+    "new_final_rng_read_or_hash": false,
+    "claim": "source-backed executed owner/after-state contract; not a raw final-memory comparison",
+    "PS1_visual_FX_rng_equality_claimed": false
+  },
+  "cleanup_evidence": {
+    "existing_SFC_commit_normal_tail_both": true,
+    "normal_tail_endpoint_guards_passed": true,
+    "square_SFC_finish_precedes_visual_end": true,
+    "visual_normal_end_and_output_resume": true,
+    "save_rewind_blockers_retained_by_unchanged_source": true,
+    "all_guest_memory_equal_claimed": false,
+    "exact_all_writer_counts_claimed": false,
+    "audio_output_flush_contract_unchanged": true,
+    "audible_output_verified": false
+  },
+  "post_trial_preservation": {
+    "source_hashes": {
+      "count": 460,
+      "all_unchanged": false,
+      "changes": [
+        {
+          "path": "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp",
+          "build_sha256": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+          "current_sha256": "38e26f24c1a52d5f93f9822736332df22f19e4e0f58fbe110947a2c1a30045ce"
+        }
+      ]
+    },
+    "old_source_hashes": {
+      "count": 449,
+      "all_unchanged": true,
+      "changes": []
+    },
+    "original_object_hashes": {
+      "count": 449,
+      "all_unchanged": true,
+      "changes": []
+    },
+    "protected_inputs": {
+      "count": 4,
+      "all_unchanged": true,
+      "changes": []
+    },
+    "existing_header_hashes": {
+      "count": 228,
+      "all_unchanged": true,
+      "changes": []
+    }
+  },
+  "subsequent_shared_source_change": {
+    "all_inputs_unchanged_at": "2026-10-18T17:31:15Z",
+    "later_changed_dependencies": [
+      "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp",
+      "public/sfc-resolution-kernel/sfc_resolution_kernel.hpp"
+    ],
+    "reason": "Parent confirmed concurrent profile-2 addition after these trials; built binary remains pinned to old profile-1 sources.",
+    "current_recipe_safely_refuses": true,
+    "old_snapshot_reproduction": "snapshot-reproduction.json",
+    "new_hash_accepted": false
+  },
+  "performance_claim": null,
+  "limits": [
+    "One fixed nonlethal ordinary-hit exchange; no new profile or result acceptance.",
+    "Both-critical and both-miss primary flags remain outside visual admission.",
+    "SFC trial remains terminal after one exchange; next-prompt display does not imply a second owned exchange is supported.",
+    "No final savestate was requested because SFC save/rewind blockers remain active.",
+    "No physical controller, ARM, GL or audible driver test in this pair.",
+    "Guest RAM, PS1 visual RNG and complete loaded-script termination are not globally proven equivalent."
+  ]
+}

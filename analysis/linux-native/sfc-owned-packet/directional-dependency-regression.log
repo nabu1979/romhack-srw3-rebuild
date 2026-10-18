@@ -1,0 +1,9 @@
+=== debug ===
+PASS 156829 checks; 11200 synthetic compositions; 7 rejects
+PASS finalizer failure after two RNG draws: caller RNG and complete output unchanged
+=== optimized ===
+PASS 156829 checks; 11200 synthetic compositions; 7 rejects
+PASS finalizer failure after two RNG draws: caller RNG and complete output unchanged
+=== sanitized ===
+PASS 156829 checks; 11200 synthetic compositions; 7 rejects
+PASS finalizer failure after two RNG draws: caller RNG and complete output unchanged
