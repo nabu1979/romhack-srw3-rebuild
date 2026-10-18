@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "scope": "Pure observed-neutral preparation from explicit values; no game identity or live mapping",
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/REPORT_ja.md",
+      "git_blob_sha": "6e5d11b5bf4b166843c2d00b9edf68c1f754c0bf",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/evidence.json",
+      "git_blob_sha": "6af638f292d61d00d9e0f659a27bf45cb0935805",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py",
+      "git_blob_sha": "7c3ad4601b390a3c20b69fadae2c8703121020d4",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "git_blob_sha": "8d76893c146fc4c900e4fab72e137e7c3723dc8c",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "git_blob_sha": "7b762961a8d456b08a180b8bdb6dfe3b33dc64d7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py"
+    }
+  ],
+  "sources_executed": 0,
+  "fixture_expected_core_results": [
+    {
+      "name": "amuro_l8_mirror",
+      "damage_core": 650,
+      "hit_core": 57
+    },
+    {
+      "name": "documented_enemy_to_gm_space",
+      "damage_core": 325,
+      "hit_core": 99
+    },
+    {
+      "name": "documented_gm_to_enemy_space",
+      "damage_core": 357,
+      "hit_core": 86
+    }
+  ],
+  "neutral_profile_exclusions": [
+    "Concentration-like +50/255 cap",
+    "Other spirits and special status",
+    "ID/level/growth/parts/machine upgrade interpretation",
+    "Terrain semantic selection or rank decoding",
+    "Weapon upgrade stages",
+    "RNG/final outcome/resource consumption"
+  ],
+  "terrain_resolution_contract": "An explicit caller assertion that numerical coefficients are already resolved in SFC scale; no automatic validation of an actual game/map association."
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scope": "New pure C++17 neutral prepared-input builder; no game integration",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "configs": {
+    "debug_O0": "PASS",
+    "optimized_O2_NDEBUG": "PASS",
+    "address_and_undefined_sanitizers": "PASS",
+    "leak_sanitizer": "NOT VERIFIED; disabled because this executor cannot run LeakSanitizer under ptrace"
+  },
+  "checks_per_configuration": 312763,
+  "documented_linked_fixtures": 3,
+  "exhaustive_stat_limit_pairs": 65536,
+  "synthetic_preparations": 10000,
+  "unknown_profiles_and_terrain_rejected": true,
+  "all_failed_outputs_unchanged": true,
+  "game_programs_executed": 0,
+  "game_hooks": 0,
+  "game_ram_accesses": 0,
+  "game_or_save_writes": 0,
+  "automatic_id_or_terrain_mappings": 0,
+  "weapon_stage_inputs": 0,
+  "arm_compilation_or_execution": "NOT RUN",
+  "pure_builder_object_undefined_symbols": [],
+  "files": {
+    "sfc_prepared_input.hpp": {
+      "bytes": 2214,
+      "sha256": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560"
+    },
+    "sfc_prepared_input.cpp": {
+      "bytes": 2544,
+      "sha256": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981"
+    },
+    "test_sfc_prepared_input.cpp": {
+      "bytes": 10326,
+      "sha256": "5b76ac815b0b0f6daaf8c14f3943ddfdc68101bf642f114f95bedec76f94caff"
+    },
+    "run_tests.sh": {
+      "bytes": 882,
+      "sha256": "38202334a5f363e29759fca453ba58e91aa9e5b3461d1bd35253458cd6310aad"
+    },
+    "README.md": {
+      "bytes": 5612,
+      "sha256": "6215287e17515eb91721c7d2c3ce1e063b11fd679d3374f898fae5a9923d1653"
+    },
+    "source_provenance.json": {
+      "bytes": 2500,
+      "sha256": "850dc985608eb46f696cc45bd3d14fdf587e1fcadfb6535a1e09b16e40348a60"
+    },
+    "tests.log": {
+      "bytes": 566,
+      "sha256": "d493ff5d313c57bc4ebc13435c511af48317c79126f48f4a50107c828ce710cf"
+    }
+  },
+  "linked_core_sources": {
+    "sfc_core.hpp": {
+      "bytes": 2705,
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    "sfc_core.cpp": {
+      "bytes": 3057,
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    }
+  },
+  "integration_design": {
+    "path": "../sfc-core/INTEGRATION_GATES.md",
+    "bytes": 14447,
+    "sha256": "e39c27136c48fc7a5e2771844f6dba1f46df22c7eaf748568a867c23dea82127"
+  }
+}
