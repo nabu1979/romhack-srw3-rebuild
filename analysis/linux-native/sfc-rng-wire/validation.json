@@ -1,0 +1,32 @@
+{
+  "scope": "Pure RNG-only endian-stable codec; no whole-save/runtime integration",
+  "date_utc": "2026-10-18T10:48:58.372958+00:00",
+  "native": [
+    "O0",
+    "O2",
+    "ASan+UBSan; LeakSanitizer disabled"
+  ],
+  "aarch64": "Debian GCC14.2.0-19cross1 O2/QEMU user10.0.13",
+  "passed": true,
+  "checks_per_configuration": 16785262,
+  "word_slot_roundtrips": 4194304,
+  "ring_restore_continuations": 512,
+  "independent_review": "No must-fix; literal magic and actual 1-byte buffer suggestions applied, unaligned buffer test added",
+  "files_sha256": {
+    ".gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "README.md": "717906e1482286cf34818392fe2e70c89f0e00b55e8a1fbe38e8790e2125232e",
+    "sfc_rng_wire.hpp": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af",
+    "sfc_rng_wire.cpp": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e",
+    "test_sfc_rng_wire.cpp": "7e413a4c8ca464dcca13442e602f56644ebaf5eb1379b26318e0a93aac2089ac",
+    "run_tests.sh": "6da531818d8e8278a97ac082e68770902cff215ba6b329c696da39cf754f1440",
+    "tests.log": "729254b1b28fc8c3e48377bd4387e5f9460d6cd496ec234975a65e484c27554b",
+    "aarch64-tests.log": "4e7d0b43731a7a3d40a456467cbeb8975da5cd1ce057c321d6eee12f37fee5d8"
+  },
+  "dependency_kernel_sha256": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+  "not_verified": [
+    "ordinary game saves",
+    "PST/rewind integration",
+    "campaign seed or exchange ownership",
+    "handheld hardware"
+  ]
+}

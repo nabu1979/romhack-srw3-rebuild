@@ -1,0 +1,17 @@
+test_adc_boundaries (test_contract.SeedContractTests.test_adc_boundaries) ... ok
+test_adc_internal_carries_cannot_be_dropped (test_contract.SeedContractTests.test_adc_internal_carries_cannot_be_dropped) ... ok
+test_all_even_pointer_starts (test_contract.SeedContractTests.test_all_even_pointer_starts) ... ok
+test_cp_x_resets_previous_row_carry (test_contract.SeedContractTests.test_cp_x_resets_previous_row_carry) ... ok
+test_input_seed_reloaded_for_each_row (test_contract.SeedContractTests.test_input_seed_reloaded_for_each_row) ... ok
+test_no_default_or_invalid_input (test_contract.SeedContractTests.test_no_default_or_invalid_input) ... ok
+test_pointer_high_byte_requires_reset_clear (test_contract.SeedContractTests.test_pointer_high_byte_requires_reset_clear) ... ok
+test_raw_scan_boundaries_and_nonproof (test_contract.SeedContractTests.test_raw_scan_boundaries_and_nonproof) ... ok
+test_reset_carry_one_only_on_first_row (test_contract.SeedContractTests.test_reset_carry_one_only_on_first_row) ... ok
+test_synthetic_overlapping_mvn_clear (test_contract.SeedContractTests.test_synthetic_overlapping_mvn_clear) ... ok
+test_unrecognized_source_rejected (test_contract.SeedContractTests.test_unrecognized_source_rejected) ... ok
+test_warmup_and_pointer_with_independent_oracle (test_contract.SeedContractTests.test_warmup_and_pointer_with_independent_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.168s
+
+OK

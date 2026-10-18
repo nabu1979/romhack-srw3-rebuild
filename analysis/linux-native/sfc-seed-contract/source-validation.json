@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "method": "read_only_hash_and_raw_pattern_checks",
+  "source_size": 1572864,
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "spans": [
+    {
+      "name": "reset_through_initializer_call",
+      "file_start": "0x0",
+      "file_end_exclusive": "0x32",
+      "sha256": "8cbd943ff91e60e3cd3752f1cb169f80be9f10d1f6d6b96fb5df8171768d4560"
+    },
+    {
+      "name": "initializer",
+      "file_start": "0x2d98",
+      "file_end_exclusive": "0x2dcf",
+      "sha256": "76ce20ed7584b67bb6eb7ec6238ee460e66dd406914e3f640edc3565b927e70b"
+    },
+    {
+      "name": "generator",
+      "file_start": "0x2dcf",
+      "file_end_exclusive": "0x2e03",
+      "sha256": "e381abfa4d41038872c59a98d9f9dace7a60079bbbde83504d108b9c369c7fa2"
+    },
+    {
+      "name": "table_a_64_words",
+      "file_start": "0x10000",
+      "file_end_exclusive": "0x10080",
+      "sha256": "47e1b05236f36243e6604aea11a68882b7d79d1a1fb0d3a93cd317a9a1fd829b"
+    },
+    {
+      "name": "table_b_64_words",
+      "file_start": "0x10100",
+      "file_end_exclusive": "0x10180",
+      "sha256": "1c07425284085a2918d6a118cc9de18fd2d29d39de391071ed13b1ba62ef0322"
+    },
+    {
+      "name": "table_c_64_words",
+      "file_start": "0x10200",
+      "file_end_exclusive": "0x10280",
+      "sha256": "bb3171ffc84b3cc1f0bb757e7262847e06f4d9b9e169088b39ea039c8ee81343"
+    }
+  ],
+  "header_map_mode": "0x20",
+  "reset_vector_bank0": "0x8000",
+  "raw_candidates_to_low16_ad98": {
+    "JSR_absolute": [
+      "0x2f"
+    ],
+    "JMP_absolute": [],
+    "JSL_any_bank": [],
+    "JML_any_bank": []
+  },
+  "scan_limitations": [
+    "Byte patterns may be data rather than instructions.",
+    "No absence-of-other-calls or reachability proof.",
+    "Indirect, computed, relative, copied, and alternate-entry paths excluded."
+  ],
+  "rom_code_executed": false,
+  "rom_bytes_exported": false,
+  "rom_tables_exported": false,
+  "sram_read": false,
+  "seed_selected": false,
+  "campaign_contract_established": false
+}

@@ -1,0 +1,6 @@
+=== debug ===
+PASS 16785262 checks; 4194304 word/slot round trips; 512 restored ring continuations. No runtime or file I/O.
+=== optimized ===
+PASS 16785262 checks; 4194304 word/slot round trips; 512 restored ring continuations. No runtime or file I/O.
+=== sanitized ===
+PASS 16785262 checks; 4194304 word/slot round trips; 512 restored ring continuations. No runtime or file I/O.

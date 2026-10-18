@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "scope": "bounded static reset-path proof and synthetic scalar tests",
+  "test_cases": 12,
+  "synthetic_seed_table_cases": 256,
+  "all_even_pointer_starts": 64,
+  "original_game_execution": false,
+  "old_runtime_or_emulator_execution": false,
+  "sram_access": false,
+  "campaign_integration": false,
+  "default_seed_selected": false,
+  "python": "3.12.14",
+  "review_date_utc": "2026-10-18",
+  "sources": [
+    {
+      "title": "W65C816S Datasheet (March 13, 2024)",
+      "url": "https://www.westerndesigncenter.com/wdc/documentation/w65c816s.pdf#page=15",
+      "section": "2.25 Reset",
+      "findings": "Reset E=1, DBR=PBR=0; reset vector bank zero."
+    },
+    {
+      "title": "Programming the 65816, WDC publication (2007), publisher-origin manual hosted by Super Famicom wiki",
+      "url": "https://wiki.superfamicom.org/uploads/assembly-programming-manual-for-w65c816.pdf#page=367",
+      "sections": [
+        "MVN, printed page367",
+        "XCE, printed page423"
+      ],
+      "findings": "ISA semantics supporting the static reset/carry derivation."
+    }
+  ],
+  "files": {
+    "seed_model.py": "c0d040dc9bbe43a6c44d802ee148cf6dd9004321631a88356729a331995eeb7f",
+    "verify_source.py": "505a5eaeb0a53f4c71209ff00f4bc59c954cf4d6a9326c92cb9db097d2485b8f",
+    "test_contract.py": "9e62d40bcdfc19e987e3182eb24cfa88aa856cb8c8b4c4f1429e6d8052a997a4",
+    "README.md": "246a26aa68965ad9778a77d89004ee9190be7e704057f05b73051ec4a37aafbc",
+    "tests.log": "a74e9502a8fdc737fcf2396f8a5a106d8758f87b2e8646f5ae9e94b4ebb47b0c",
+    "source-validation.json": "f876d22886b57a4a8b5bab3a1ef62fcf3950e713fe3d91dc572773d0d0271df2"
+  }
+}

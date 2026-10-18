@@ -1,0 +1,174 @@
+{
+  "date": "2026-10-18",
+  "kind": "read-only source-grounded design",
+  "psxrecomp_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "runtime_source_modified_by_this_task": false,
+  "game_execution_or_observation_performed": false,
+  "personal_saves_accessed": false,
+  "ordinary_save_hooks_established": false,
+  "initialization_or_legacy_migration_policy_established": false,
+  "sources": [
+    {
+      "path": "runtime/src/boot_state.c",
+      "sha256": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "9-12",
+        "98-107",
+        "406-447",
+        "590-623",
+        "628-880",
+        "921-995",
+        "998-1134"
+      ]
+    },
+    {
+      "path": "runtime/include/boot_state.h",
+      "sha256": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "42-128"
+      ]
+    },
+    {
+      "path": "runtime/src/psx_rewind.c",
+      "sha256": "b2925a199724e61f49d1de21f488623f01daf9a3bb6ac4cec768ad42384af95f",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "499-574"
+      ]
+    },
+    {
+      "path": "runtime/src/savestate.c",
+      "sha256": "f2966b0a0dc3a41e9e9daf1727b6a2b87576c887ded814118f0d419c9efe21e8",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "656-675",
+        "886-1080"
+      ]
+    },
+    {
+      "path": "runtime/src/interrupts.c",
+      "sha256": "c590e6dab481915a6649aa13e57c7666581bb248f865bd9050c017ae258fa373",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "651-697"
+      ]
+    },
+    {
+      "path": "runtime/src/memory.c",
+      "sha256": "32063349188a99b6651e84ebfa3ce8061137a2abac9b85d1c5045b468684b915",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "55-145",
+        "1887-1938"
+      ]
+    },
+    {
+      "path": "runtime/include/mod_memory.h",
+      "sha256": "1102b2b2a6fd61f59dec25f5d61301e14a61c9d8c7277fd21de7aba563d37aa2",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "17-24",
+        "79-87"
+      ]
+    },
+    {
+      "path": "runtime/include/mod_plugins.h",
+      "sha256": "94d31137e3c3c5d8f8a694343f734259788419782b30e8d78e981ac3ccdf158a",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "92-94"
+      ]
+    },
+    {
+      "path": "runtime/src/sio.c",
+      "sha256": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "1715-1940",
+        "2970-2979",
+        "3204-3242"
+      ]
+    },
+    {
+      "path": "runtime/src/memcard.c",
+      "sha256": "06250e049ba5eeb4d003ae53955fed66143b622b2564971c0a5faa10495bff48",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "24-33",
+        "120-165",
+        "224-263",
+        "294-387"
+      ]
+    },
+    {
+      "path": "runtime/include/memcard.h",
+      "sha256": "df1a80cfc93a55315cc468db447ac2c3e5d201eaeb8d9a198904613ba940a3cd",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "10-28",
+        "50-91"
+      ]
+    },
+    {
+      "path": "runtime/tests/test_boot_state_handoff.c",
+      "sha256": "dac3c113bc6a56a0c860308b8b4af419c6530db58da7cd7056c0978af4f7f952",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "1-110"
+      ]
+    },
+    {
+      "path": "runtime/tests/test_mod_memory_snapshot.c",
+      "sha256": "364b66114840f0c99b0f6c48874a0ed9a1c3bb80c5fa41c7161fe3babc086020",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "1-65"
+      ]
+    },
+    {
+      "path": "runtime/tests/test_host_snapshot_guard.c",
+      "sha256": "b163317541e225885be0a53ec5cfe5c6bbc3d917057187518234455b5ff40004",
+      "matches_pinned_git_blob": true,
+      "line_ranges": [
+        "1-56"
+      ]
+    }
+  ],
+  "additional_local_interfaces": [
+    {
+      "path": "../sfc-resolution-kernel/sfc_resolution_kernel.hpp",
+      "sha256": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4",
+      "scope": "pure RNG/resolution interface; no persistence integration"
+    },
+    {
+      "path": "../sfc-seed-contract/seed_model.py",
+      "sha256": "c0d040dc9bbe43a6c44d802ee148cf6dd9004321631a88356729a331995eeb7f",
+      "scope": "explicit-input bounded reset model; no PS1 ordinary-save migration"
+    },
+    {
+      "path": "../portmaster-package/package_tool.py",
+      "sha256": "f2959096f0dce2c6962787e6ea1a82ecb3ea3785f5b0e9576f3564e525c8c528",
+      "scope": "existing prototype update allowlist / stable save-root argument; not official updater or device verification"
+    },
+    {
+      "path": "../portmaster-package/payload/SRW3 Prototype.sh",
+      "sha256": "2b56140bead42f0d260638a03a69620eb70d1861eb7ee22f36f7bc3f7cfe262d",
+      "scope": "existing prototype update allowlist / stable save-root argument; not official updater or device verification"
+    }
+  ],
+  "pinned_git_sources": [
+    {
+      "path": "runtime/src/main.cpp",
+      "read_method": "git show HEAD:runtime/src/main.cpp",
+      "sha256": "3ec6796a475ae1296af163d21c079c7dc3869eeb8f3e127fc7fe3ba80129141f",
+      "line_ranges": [
+        "3647-3652",
+        "18356-18367",
+        "20383-20397"
+      ],
+      "note": "pinned blob inspected; working copy has unrelated existing modifications"
+    }
+  ]
+}
