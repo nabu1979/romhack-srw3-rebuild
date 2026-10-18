@@ -18,3 +18,11 @@ psxrecompのinstruction pluginは命令を完全照合し、レジスタ/dataの
 - psxrecomp53a057f/recompiler/src/code_generator.cpp（mod_function_entry_funcsはfunc.start_addrで照合）
 
 SFC側の既存原版根拠については、対象関数全域・caller・overlayのUI入力同一性確認が別途必要。ここで5か所だけ照合した結果を全SFC経路へ拡張しない。
+
+## 原版EXEとの追加比較
+
+Driveの原版分割ZIPを別ディレクトリへ取得・展開し、BOOT EXEを抽出した。SHA-256 c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7で既存SFC解析の原入力に一致する。原版を起動・改変していない。
+
+compare_stock_ui.pyで計算producer、commit、予測、武器改造reader/menu/renderer、保存、skip関連の23アドレスを比較した。UI生成dispatchが宣言する各範囲はすべて原版とbyte一致した（stock-ui-functions.json）。これは宣言された連続範囲に限る。例えば800A9A08のdeclared spanは4bytesしかなく、別継続先を含む機能全体の同一性を証明するものではない。callerやoverlay再配置、実行時書換え、全依存先は別の確認対象である。
+
+入力の識別はBOOT全体のSHAで行う。今回stockとUIはディスクTOC由来のfingerprintが同じだったため、TOCだけで両者を区別してはならない。ゲームデータ・抽出EXE・生成Cは引き続き非公開作業領域だけに保全する。
