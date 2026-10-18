@@ -1,0 +1,117 @@
+bash -n (both scripts): PASS
+test_changed_disc_rehashed_each_launch (test_first_run.FirstRunTests.test_changed_disc_rehashed_each_launch) ... ok
+test_existing_user_game_config_conflict (test_first_run.FirstRunTests.test_existing_user_game_config_conflict) ... ok
+test_explicit_reselection_of_same_supported_bytes (test_first_run.FirstRunTests.test_explicit_reselection_of_same_supported_bytes) ... ok
+test_lock_not_removed_when_not_owned (test_first_run.FirstRunTests.test_lock_not_removed_when_not_owned) ... ok
+test_missing_auto_candidate (test_first_run.FirstRunTests.test_missing_auto_candidate) ... ok
+test_modified_profile_rejected (test_first_run.FirstRunTests.test_modified_profile_rejected) ... ok
+test_multiple_candidates_are_not_chosen (test_first_run.FirstRunTests.test_multiple_candidates_are_not_chosen) ... ok
+test_newline_path_rejected (test_first_run.FirstRunTests.test_newline_path_rejected) ... ok
+test_nul_or_oversized_pointer_rejected (test_first_run.FirstRunTests.test_nul_or_oversized_pointer_rejected) ... ok
+test_nul_profile_rejected (test_first_run.FirstRunTests.test_nul_profile_rejected) ... ok
+test_public_template_and_known_disc_metadata (test_first_run.FirstRunTests.test_public_template_and_known_disc_metadata) ... ok
+test_same_size_wrong_hash_leaves_state_unchanged (test_first_run.FirstRunTests.test_same_size_wrong_hash_leaves_state_unchanged) ... ok
+test_saved_missing_path_does_not_silently_switch (test_first_run.FirstRunTests.test_saved_missing_path_does_not_silently_switch) ... ok
+test_saved_pointer_must_be_plain_one_line_absolute (test_first_run.FirstRunTests.test_saved_pointer_must_be_plain_one_line_absolute) ... ok
+test_seed_and_persist_then_reuse (test_first_run.FirstRunTests.test_seed_and_persist_then_reuse) ... ok
+test_single_auto_candidate (test_first_run.FirstRunTests.test_single_auto_candidate) ... ok
+test_source_api_preserves_caller_lock_and_never_launches (test_first_run.FirstRunTests.test_source_api_preserves_caller_lock_and_never_launches) ... ok
+test_source_api_requires_caller_lock (test_first_run.FirstRunTests.test_source_api_requires_caller_lock) ... ok
+test_state_directory_symlinks_rejected (test_first_run.FirstRunTests.test_state_directory_symlinks_rejected) ... ok
+test_state_file_symlinks_rejected (test_first_run.FirstRunTests.test_state_file_symlinks_rejected) ... ok
+test_state_symlink_components_rejected (test_first_run.FirstRunTests.test_state_symlink_components_rejected) ... ok
+test_template_update_conflict_preserves_all_state (test_first_run.FirstRunTests.test_template_update_conflict_preserves_all_state) ... ok
+test_user_preferences_saves_caches_unknown_files_survive (test_first_run.FirstRunTests.test_user_preferences_saves_caches_unknown_files_survive) ... ok
+test_wrong_arguments_and_extension (test_first_run.FirstRunTests.test_wrong_arguments_and_extension) ... ok
+test_wrong_size_no_seed (test_first_run.FirstRunTests.test_wrong_size_no_seed) ... ok
+test_auto_first_run_controls_flags_environment_log_and_cleanup (test_launch_private.LauncherTests.test_auto_first_run_controls_flags_environment_log_and_cleanup) ... ok
+test_bad_arguments_are_rejected_before_control (test_launch_private.LauncherTests.test_bad_arguments_are_rejected_before_control) ... ok
+test_cfw_parent_alias_resolves_to_physical_paths (test_launch_private.LauncherTests.test_cfw_parent_alias_resolves_to_physical_paths) ... ok
+test_controls_failure_calls_finish_once (test_launch_private.LauncherTests.test_controls_failure_calls_finish_once) ... ok
+test_exit_helper_arguments_no_eval_and_helper_cleanup (test_launch_private.LauncherTests.test_exit_helper_arguments_no_eval_and_helper_cleanup) ... ok
+test_explicit_external_chd_then_remembered_path (test_launch_private.LauncherTests.test_explicit_external_chd_then_remembered_path) ... ok
+test_game_root_alias_allowed_but_state_stays_physical (test_launch_private.LauncherTests.test_game_root_alias_allowed_but_state_stays_physical) ... ok
+test_hash_mismatch_does_not_run (test_launch_private.LauncherTests.test_hash_mismatch_does_not_run) ... ok
+test_library_directory_symlink_rejected (test_launch_private.LauncherTests.test_library_directory_symlink_rejected) ... ok
+test_live_lock_blocks_even_control_side_effects (test_launch_private.LauncherTests.test_live_lock_blocks_even_control_side_effects) ... ok
+test_missing_control_is_explained_without_runtime (test_launch_private.LauncherTests.test_missing_control_is_explained_without_runtime) ... ok
+test_missing_exit_helper_fails_before_runtime (test_launch_private.LauncherTests.test_missing_exit_helper_fails_before_runtime) ... ok
+test_missing_or_ambiguous_disc_does_not_run (test_launch_private.LauncherTests.test_missing_or_ambiguous_disc_does_not_run) ... ok
+test_missing_runtime_bios_and_licenses_fail_before_hash_seed (test_launch_private.LauncherTests.test_missing_runtime_bios_and_licenses_fail_before_hash_seed) ... ok
+test_missing_setup_helper_releases_lock_before_controls (test_launch_private.LauncherTests.test_missing_setup_helper_releases_lock_before_controls) ... ok
+test_nested_mod_settings_symlink_rejected (test_launch_private.LauncherTests.test_nested_mod_settings_symlink_rejected) ... ok
+test_no_private_libs_keeps_platform_environment (test_launch_private.LauncherTests.test_no_private_libs_keeps_platform_environment) ... ok
+test_platform_failure_does_not_start_game (test_launch_private.LauncherTests.test_platform_failure_does_not_start_game) ... ok
+test_player_settings_and_save_bytes_preserved (test_launch_private.LauncherTests.test_player_settings_and_save_bytes_preserved) ... ok
+test_required_assets_may_not_be_symlinks (test_launch_private.LauncherTests.test_required_assets_may_not_be_symlinks) ... ok
+test_required_portmaster_function_missing_releases_lock (test_launch_private.LauncherTests.test_required_portmaster_function_missing_releases_lock) ... ok
+test_runtime_failure_preserves_status_and_finish_once (test_launch_private.LauncherTests.test_runtime_failure_preserves_status_and_finish_once) ... ok
+test_runtime_must_be_executable (test_launch_private.LauncherTests.test_runtime_must_be_executable) ... ok
+test_save_and_log_symlinks_rejected (test_launch_private.LauncherTests.test_save_and_log_symlinks_rejected) ... ok
+test_settings_symlinks_rejected_even_under_canonical_root (test_launch_private.LauncherTests.test_settings_symlinks_rejected_even_under_canonical_root) ... ok
+test_term_stops_child_then_finishes_and_releases_lock (test_launch_private.LauncherTests.test_term_stops_child_then_finishes_and_releases_lock) ... ok
+test_unsafe_cfw_name_rejected (test_launch_private.LauncherTests.test_unsafe_cfw_name_rejected) ... ok
+test_xdg_control_discovery_uses_only_authored_mock (test_launch_private.LauncherTests.test_xdg_control_discovery_uses_only_authored_mock) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 2.073s
+
+OK
+test_changed_disc_rehashed_each_launch (test_first_run.FirstRunTests.test_changed_disc_rehashed_each_launch) ... ok
+test_existing_user_game_config_conflict (test_first_run.FirstRunTests.test_existing_user_game_config_conflict) ... ok
+test_explicit_reselection_of_same_supported_bytes (test_first_run.FirstRunTests.test_explicit_reselection_of_same_supported_bytes) ... ok
+test_lock_not_removed_when_not_owned (test_first_run.FirstRunTests.test_lock_not_removed_when_not_owned) ... ok
+test_missing_auto_candidate (test_first_run.FirstRunTests.test_missing_auto_candidate) ... ok
+test_modified_profile_rejected (test_first_run.FirstRunTests.test_modified_profile_rejected) ... ok
+test_multiple_candidates_are_not_chosen (test_first_run.FirstRunTests.test_multiple_candidates_are_not_chosen) ... ok
+test_newline_path_rejected (test_first_run.FirstRunTests.test_newline_path_rejected) ... ok
+test_nul_or_oversized_pointer_rejected (test_first_run.FirstRunTests.test_nul_or_oversized_pointer_rejected) ... ok
+test_nul_profile_rejected (test_first_run.FirstRunTests.test_nul_profile_rejected) ... ok
+test_public_template_and_known_disc_metadata (test_first_run.FirstRunTests.test_public_template_and_known_disc_metadata) ... ok
+test_same_size_wrong_hash_leaves_state_unchanged (test_first_run.FirstRunTests.test_same_size_wrong_hash_leaves_state_unchanged) ... ok
+test_saved_missing_path_does_not_silently_switch (test_first_run.FirstRunTests.test_saved_missing_path_does_not_silently_switch) ... ok
+test_saved_pointer_must_be_plain_one_line_absolute (test_first_run.FirstRunTests.test_saved_pointer_must_be_plain_one_line_absolute) ... ok
+test_seed_and_persist_then_reuse (test_first_run.FirstRunTests.test_seed_and_persist_then_reuse) ... ok
+test_single_auto_candidate (test_first_run.FirstRunTests.test_single_auto_candidate) ... ok
+test_source_api_preserves_caller_lock_and_never_launches (test_first_run.FirstRunTests.test_source_api_preserves_caller_lock_and_never_launches) ... ok
+test_source_api_requires_caller_lock (test_first_run.FirstRunTests.test_source_api_requires_caller_lock) ... ok
+test_state_directory_symlinks_rejected (test_first_run.FirstRunTests.test_state_directory_symlinks_rejected) ... ok
+test_state_file_symlinks_rejected (test_first_run.FirstRunTests.test_state_file_symlinks_rejected) ... ok
+test_state_symlink_components_rejected (test_first_run.FirstRunTests.test_state_symlink_components_rejected) ... ok
+test_template_update_conflict_preserves_all_state (test_first_run.FirstRunTests.test_template_update_conflict_preserves_all_state) ... ok
+test_user_preferences_saves_caches_unknown_files_survive (test_first_run.FirstRunTests.test_user_preferences_saves_caches_unknown_files_survive) ... ok
+test_wrong_arguments_and_extension (test_first_run.FirstRunTests.test_wrong_arguments_and_extension) ... ok
+test_wrong_size_no_seed (test_first_run.FirstRunTests.test_wrong_size_no_seed) ... ok
+test_auto_first_run_controls_flags_environment_log_and_cleanup (test_launch_private.LauncherTests.test_auto_first_run_controls_flags_environment_log_and_cleanup) ... ok
+test_bad_arguments_are_rejected_before_control (test_launch_private.LauncherTests.test_bad_arguments_are_rejected_before_control) ... ok
+test_cfw_parent_alias_resolves_to_physical_paths (test_launch_private.LauncherTests.test_cfw_parent_alias_resolves_to_physical_paths) ... ok
+test_controls_failure_calls_finish_once (test_launch_private.LauncherTests.test_controls_failure_calls_finish_once) ... ok
+test_exit_helper_arguments_no_eval_and_helper_cleanup (test_launch_private.LauncherTests.test_exit_helper_arguments_no_eval_and_helper_cleanup) ... ok
+test_explicit_external_chd_then_remembered_path (test_launch_private.LauncherTests.test_explicit_external_chd_then_remembered_path) ... ok
+test_game_root_alias_allowed_but_state_stays_physical (test_launch_private.LauncherTests.test_game_root_alias_allowed_but_state_stays_physical) ... ok
+test_hash_mismatch_does_not_run (test_launch_private.LauncherTests.test_hash_mismatch_does_not_run) ... ok
+test_library_directory_symlink_rejected (test_launch_private.LauncherTests.test_library_directory_symlink_rejected) ... ok
+test_live_lock_blocks_even_control_side_effects (test_launch_private.LauncherTests.test_live_lock_blocks_even_control_side_effects) ... ok
+test_missing_control_is_explained_without_runtime (test_launch_private.LauncherTests.test_missing_control_is_explained_without_runtime) ... ok
+test_missing_exit_helper_fails_before_runtime (test_launch_private.LauncherTests.test_missing_exit_helper_fails_before_runtime) ... ok
+test_missing_or_ambiguous_disc_does_not_run (test_launch_private.LauncherTests.test_missing_or_ambiguous_disc_does_not_run) ... ok
+test_missing_runtime_bios_and_licenses_fail_before_hash_seed (test_launch_private.LauncherTests.test_missing_runtime_bios_and_licenses_fail_before_hash_seed) ... ok
+test_missing_setup_helper_releases_lock_before_controls (test_launch_private.LauncherTests.test_missing_setup_helper_releases_lock_before_controls) ... ok
+test_nested_mod_settings_symlink_rejected (test_launch_private.LauncherTests.test_nested_mod_settings_symlink_rejected) ... ok
+test_no_private_libs_keeps_platform_environment (test_launch_private.LauncherTests.test_no_private_libs_keeps_platform_environment) ... ok
+test_platform_failure_does_not_start_game (test_launch_private.LauncherTests.test_platform_failure_does_not_start_game) ... ok
+test_player_settings_and_save_bytes_preserved (test_launch_private.LauncherTests.test_player_settings_and_save_bytes_preserved) ... ok
+test_required_assets_may_not_be_symlinks (test_launch_private.LauncherTests.test_required_assets_may_not_be_symlinks) ... ok
+test_required_portmaster_function_missing_releases_lock (test_launch_private.LauncherTests.test_required_portmaster_function_missing_releases_lock) ... ok
+test_runtime_failure_preserves_status_and_finish_once (test_launch_private.LauncherTests.test_runtime_failure_preserves_status_and_finish_once) ... ok
+test_runtime_must_be_executable (test_launch_private.LauncherTests.test_runtime_must_be_executable) ... ok
+test_save_and_log_symlinks_rejected (test_launch_private.LauncherTests.test_save_and_log_symlinks_rejected) ... ok
+test_settings_symlinks_rejected_even_under_canonical_root (test_launch_private.LauncherTests.test_settings_symlinks_rejected_even_under_canonical_root) ... ok
+test_term_stops_child_then_finishes_and_releases_lock (test_launch_private.LauncherTests.test_term_stops_child_then_finishes_and_releases_lock) ... ok
+test_unsafe_cfw_name_rejected (test_launch_private.LauncherTests.test_unsafe_cfw_name_rejected) ... ok
+test_xdg_control_discovery_uses_only_authored_mock (test_launch_private.LauncherTests.test_xdg_control_discovery_uses_only_authored_mock) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 1.842s
+
+OK

@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "scope": "Authored setup/launcher host mocks by this worker, plus separately attributed pre-existing native x86 parent smoke evidence. No game/runtime/BIOS execution by this worker; no GitHub action.",
+  "source_pin": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "date_utc": "2026-10-18",
+  "syntax_check": "bash -n first_run.sh and launch_private.sh PASS",
+  "host_mock_tests": {
+    "normal": 53,
+    "python_optimized": 53,
+    "suites": {
+      "first_run": 25,
+      "private_launcher": 28
+    },
+    "skipped": 0,
+    "result": "PASS",
+    "fixtures": "Authored non-CHD bytes, mock BIOS placeholder, mock runtime and mock PortMaster scripts only"
+  },
+  "arm64_device_tested": false,
+  "compiler_required_on_player_device": false,
+  "python_required_on_player_device": false,
+  "shellcheck": "Not available; not run",
+  "private_input_metadata": {
+    "version": "SRW3_UI_20261013",
+    "game_id": "SLPS-02530",
+    "bytes": 347569213,
+    "sha256": "f5da2a09288cbc89bf639a59b478913179dea7581787d0f807bd85f739b93b97",
+    "sha256_source": "Owner-provided known digest through parent; no actual game input read by the tests",
+    "size_source": "Read-only filesystem metadata"
+  },
+  "files_sha256": {
+    "PRIVATE_NOTICE.txt": "d75ece965fd62021fff5798e21a38c72669cdbd9da85953ea6b4970825ee8b59",
+    "launch_private.sh": "3d0e77c0ad0b562638e7abf009566c75cca97f6a0f4ea1cb409fa37860027761",
+    ".gitignore": "d86c845599d951642b3a0f165a2838d4f35dc8f470140140d61ce904726ba448",
+    "README.md": "4b9a3abf801705749150bfa5df747b6b7db7013e07fc5f0af6fda7b61d2a4afa",
+    "first_run.sh": "7094ab5aad941fa9acf013e45b1dced520bf7e905f0073bccea6afb032ab8b25",
+    "tests/test_first_run.py": "b0633f97e60cbf2ccb9f6d034be93a30a8021b7ed1af1f82317c47473240df14",
+    "tests/test_launch_private.py": "8cc2f20400d0521fd54eb41e885659154a2cf01b35e5d5c084d7c08ac1e66c2f",
+    "profile/disc.size": "43b330681da110f6c461e2c3172c1a13b6b2c1391502daa6f918ae3a64a0f9fa",
+    "profile/disc.sha256": "df15398021f82ba5781801db1c515fbeea1653702b8fe7f8cbe29cc519c3833a",
+    "profile/game.toml": "edf4391ebbda49761dc094c6c397c3d85b2f220d0e32d0c7b9a493e78fe6e8ed"
+  },
+  "read_only_source_sha256": {
+    "private/psxrecomp-bullseye/runtime/src/main.cpp": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "private/psxrecomp-bullseye/recompiler/src/config_loader.cpp": "c17d636776895f9a3cc52f6027da9af368b23679eca130ae71c8f0f876ff2983",
+    "private/psxrecomp-bullseye/runtime/src/iso_reader.cpp": "a00904f17541c5d943764ca1e92105359b7008aeb0dedd298c58980916ebea0d",
+    "private/project-bullseye/build/psx_bios_registry.c": "d82bf7f1b6c55bd0a95ebe5b32f921e5559646db119faf07b832ce5465877f29",
+    "public/arm-abi-build/validation.json": "ef4928205c739215eb09baf24f8d03aa647d8b155381c237ac3909030557da8f",
+    "public/portmaster-package/package_tool.py": "f2959096f0dce2c6962787e6ea1a82ecb3ea3785f5b0e9576f3564e525c8c528"
+  },
+  "publication_allowlist": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "first_run.sh",
+    "launch_private.sh",
+    "profile/disc.sha256",
+    "profile/disc.size",
+    "profile/game.toml",
+    "tests/test_first_run.py",
+    "tests/test_launch_private.py",
+    "TEST-RESULTS.txt",
+    "validation.json"
+  ],
+  "excluded": [
+    ".test-work/",
+    "__pycache__/",
+    "all private input, runtime, BIOS, generated source and game-derived caches"
+  ],
+  "limitations": [
+    "No complete private runtime package; launcher integration mock-tested only, not with a real ELF or on ARM64.",
+    "Package-profile integrity must be authenticated by the future private installer.",
+    "Same-user adversarial races and cross-file power-loss atomicity are outside this lock contract.",
+    "Different existing game.toml is preserved and blocks launch pending reviewed migration.",
+    "Real hardware libraries, drivers, controller mapping and performance require owner trial.",
+    "Canonical root aliases are accepted; mutable descendant settings/output symlinks are rejected.",
+    "Required-asset checks establish presence and regular-file shape, not authenticity or full licence compliance.",
+    "Cleanup tested with cooperative children; SIGKILL/power loss leaves lock cleanup to inspection, and a TERM-ignoring child may delay cleanup."
+  ],
+  "worker_runtime_binary_executed": false,
+  "real_wrapper_runtime_tested": true,
+  "parent_native_x86_smoke": {
+    "attribution": "Reported by parent on 2026-10-18; existing log/config files read statically by this worker. No new runtime execution here.",
+    "private_evidence_directory": "private/first-run-real001",
+    "helper_initial_and_saved_path_exit_codes": [
+      0,
+      0
+    ],
+    "template_sha256": "edf4391ebbda49761dc094c6c397c3d85b2f220d0e32d0c7b9a493e78fe6e8ed",
+    "staged_template_sha256": "edf4391ebbda49761dc094c6c397c3d85b2f220d0e32d0c7b9a493e78fe6e8ed",
+    "config_loading_confirmed_in_log": true,
+    "disc_region_serial_in_log": "NTSC-J / SLPS-02530",
+    "text_guard_source_in_log": "disc SLPS_025.30",
+    "text_guard_range": "0x80010000..0x8013C800",
+    "loose_boot_absent_as_reported": true,
+    "autocompile_off_as_reported": true,
+    "title_visible_as_reported": "third_90.png",
+    "captures_through_as_reported": "third_180.png",
+    "runtime_exit_code_as_reported": 0,
+    "parent_harness": "private/run_first_smoke_third.py",
+    "not_this_wrapper": true,
+    "arm64_chd_or_physical_device_test": false,
+    "runtime_third_log_sha256": "9f6c338fb2738f8a45fad602fa3e4a208c54a35297aff5a9407c54326607a631"
+  },
+  "parent_real_wrapper_smoke": {
+    "exit": 0,
+    "lock_removed": true,
+    "pm_finish": "finish\n",
+    "runtime_sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12",
+    "environment": "x86-64 software SDL dummy video/audio; authored mock PortMaster control functions; no physical CFW or controller",
+    "runtime_scope": "normal UI-integrated reference, not SFC-owned fixture",
+    "title_capture": "private/first-run-wrapper001/frame_90.png",
+    "title_capture_sha256": "764ed156dabf6387a6d5eac165ea1065237a0d96a7c7a934cfc6ee55ec27fb99",
+    "direct_chd_input": true,
+    "autocompile_off": true,
+    "game_data_in_repository": false,
+    "launcher_sha256": "460c06f1d00fc993f9040d99d785c967ece2c94ed1cd04f81817e7322dc2bce0",
+    "notice_revision_note": "Runtime test used prior local notice filename; new no-grant notice filename requires separate wrapper regression. Runtime behavior unchanged."
+  },
+  "personal_use_only": true,
+  "new_third_party_license_granted": false,
+  "repository_verified_private": true,
+  "no_grant_notice_revision_tests": {
+    "unittest": 53,
+    "result": "PASS",
+    "bash_syntax": "PASS"
+  }
+}

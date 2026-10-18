@@ -107,6 +107,15 @@ spaces inside that variable are not a supported command grammar.
   block, and overlay-cache initialization establish the state anchor.
 - `TEST-RESULTS.txt` and `test-results.json`: actual host mock test results.
 
-The authored scripts/test code use the MIT licence in
-`payload/srw3/licenses/LICENSE-launcher.txt`. No upstream game/runtime source is
-copied into this package.
+The earlier skeleton version contained an MIT notice at
+`payload/srw3/licenses/LICENSE-launcher.txt`; that historical notice remains
+part of the earlier version, and this update does not claim to revoke its terms.
+The newly authored owner-only first-run bundle is separate and grants no new
+third-party licence. Its PRIVATE_NOTICE.txt documents personal testing only.
+Existing upstream notices remain intact. No upstream game/runtime source is
+copied into this repository package.
+
+
+### 2026-10-18: 本人専用の私的利用
+
+本人は「私が遊ぶだけ」「公開するつもりも無い」と明示した。現在の目標は本人が使うPortMaster形式の私的試作で、公開リリース・PortMaster公式収録・新規の第三者利用許諾は対象にしない。新規の起動・初回設定コードには第三者へのライセンスを付与しない。既存の第三者ソフトのライセンス・権利表示は保全する。正本リポジトリはprivateであることを確認済みで、公開設定は変更していない。
