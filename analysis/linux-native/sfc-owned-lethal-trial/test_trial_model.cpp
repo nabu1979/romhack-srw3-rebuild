@@ -174,12 +174,17 @@ static void admission_tests(){
         l::Input output{};const auto unchanged=bytes(output);
         for(unsigned hp:{0u,65536u}){bad=v;bad.hp[i]=hp;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);CHECK(bytes(output)==unchanged);}
         for(unsigned morale:{99u,103u,65536u}){bad=v;bad.morale[i]=morale;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);}
-        for(unsigned flags:{4u,256u}){bad=v;bad.map_flags[i]=flags;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);}
+        for(unsigned flags:{2u,4u,256u}){bad=v;bad.map_flags[i]=flags;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);}
         bad=v;bad.linked_target[i]=511;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);
         bad=v;bad.maximum_hp[i]++;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);
         bad=v;bad.en[i]--;CHECK(m::prepare_owned(src,bad,2,output)==m::Error::live_domain);
     }
     l::Input out{};
+    bad=v;bad.en={96,80};CHECK(m::prepare_owned(src,bad,1,out)==m::Error::live_domain);
+    CHECK(m::prepare_owned(src,bad,2,out)==m::Error::none);
+    for(unsigned en:{0u,90u,92u,95u,97u,100u,101u}){
+        bad=v;bad.en[0]=en;CHECK(m::prepare_owned(src,bad,2,out)==m::Error::live_domain);
+    }
     for(unsigned ammo:{0u,9u,256u}){bad=v;bad.gm_ammo=ammo;CHECK(m::prepare_owned(src,bad,2,out)==m::Error::live_domain);}
     CHECK(m::prepare_owned(src,v,0,out)==m::Error::limit);CHECK(m::prepare_owned(src,v,3,out)==m::Error::limit);
     // A genuinely unrelated route is selected before any target-only eligibility.

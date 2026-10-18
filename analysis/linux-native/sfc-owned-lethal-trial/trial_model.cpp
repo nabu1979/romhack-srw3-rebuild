@@ -85,10 +85,11 @@ Error prepare_owned(const Source& source,const LiveCapture& live,std::uint32_t i
     if(!nonzero(source.verified_source))return Error::source;
     if(!live.fixed_fields_verified||!nonzero(live.raw_snapshot)||
        live.maximum_hp!=std::array<std::uint32_t,2>{800,900}||
-       live.en!=std::array<std::uint32_t,2>{91,80}||live.gm_ammo<1||live.gm_ammo>8)return Error::live_domain;
+       live.en[1]!=80||(live.en[0]!=91&&(index!=2||live.en[0]!=96))||
+       live.gm_ammo<1||live.gm_ammo>8)return Error::live_domain;
     for(unsigned i=0;i<2;++i){
         if(!live.hp[i]||live.hp[i]>live.maximum_hp[i]||live.morale[i]<100||live.morale[i]>102||
-           live.map_flags[i]>255u||(live.map_flags[i]&4u)||live.linked_target[i]!=255u)return Error::live_domain;
+           live.map_flags[i]>255u||(live.map_flags[i]&6u)||live.linked_target[i]!=255u)return Error::live_domain;
         if(!fixed_selection(source.values.actors[i].selected,fixed_exchange::selections[i])||
            source.capability[i]!=0||source.attributes[i]!=(i==0?0x40u:0x120u))return Error::source;
     }

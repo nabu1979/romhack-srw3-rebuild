@@ -157,6 +157,14 @@ the existing semantic sites. Old depth6-at-arm, one-pop completion, changed
 prefix, wrong seventh word and premature outer pop are rejected. The earlier
 shared-depth/one-pop claim is superseded by this two-return contract.
 
+Parent-run follow-up evidence: run004 completed the first owned exchange and
+reached the next ordinary counter prompt without rejection. Run005 completed
+an owned ordinary-hit/critical-counter exchange, admitted one subsequent PS1
+reference encounter, and returned to the map without rejection (parent reports
+exit0 for both). The reference admission proves the preceding owner epoch had
+returned to idle through the corrected outer boundary. This does not yet prove
+the second fixed-pair route or an actual enemy-death cleanup.
+
 The original commit returns at`95DA4` to`93528`; the subdispatcher restores its
 outer RA/SP and returns at`93530` to`69AF4`. V0=`6001` selects VM class6 through
 table entry`800104A8`→`80069C48`, advances operand+1 to opcode`80011EF0`, and

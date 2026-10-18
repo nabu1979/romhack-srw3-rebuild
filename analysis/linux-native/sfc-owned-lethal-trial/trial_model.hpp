@@ -4,11 +4,12 @@
 #include <array>
 #include <cstdint>
 
-// Executable connection specification only. There is no RAM reader, bridge,
-// source-splice writer, source-proof producer or save format in this directory.
+// Pure encounter model. The sibling runtime adapter and causal cleanup guard
+// supply live read-only evidence; this model does not access guest memory.
 namespace srw3::sfc_owned_lethal_trial {
 // Validation metadata only, not a compilation/runtime switch. The dedicated
-// bridge and causal producer are implemented; no live runtime test occurred.
+// bridge and causal producer are implemented; second-owned/actual-lethal
+// runtime completion remains unverified.
 inline constexpr bool runtime_connection_ready=false;
 using Digest = std::array<std::uint8_t,32>;
 namespace lethal = sfc_lethal_contract;
@@ -51,7 +52,8 @@ struct LiveCapture {
     std::array<std::uint32_t,2> map_flags{}, linked_target{};
     std::uint32_t gm_ammo=0;
     // Includes exact weapon/mount/level/terrain/upgrades, zero selected EN
-    // costs/effects and finite GM ammo-index proof. Never a default fallback.
+    // costs/effects and finite GM ammo-index proof. First EN91/80; second
+    // EN91|96/80 only, with carrier/mapflag2 excluded. Never a default fallback.
     bool fixed_fields_verified=false;
     Digest raw_snapshot{};
 };
@@ -72,8 +74,8 @@ struct CleanupWitness {
     // The producer must attest this exact encounter, never reuse a prior return.
     Token token{};
     Digest reviewed_trace{};
-    // A future audited adapter must establish these facts independently.
-    // No runtime producer exists; tests use synthetic attestations only.
+    // The causal cleanup adapter establishes these facts independently.
+    // Pure model tests may supply synthetic attestations instead.
     bool subdispatcher_restored=false;
     bool vm_class6_dispatched=false;
     bool title_extension_returned=false;
@@ -128,7 +130,8 @@ Error commit_enter(State&, const Token&, const lethal::ResultRecords&,
 Error commit_finish(State&, const Token&, const lethal::ResultRecords&,
                     const std::array<std::uint32_t,2>& raw_hp, const CommitTail&) noexcept;
 // Commit completion does not permit another admission. Only this later checked
-// boundary can move to idle/terminal, and no real cleanup witness is supplied.
+// boundary can move to idle/terminal after the causal runtime guard supplies
+// its token-bound witness.
 Error complete_cleanup(State&, const Token&, const CleanupWitness&) noexcept;
 bool equal(const Token&, const Token&) noexcept;
 } // namespace srw3::sfc_owned_lethal_trial

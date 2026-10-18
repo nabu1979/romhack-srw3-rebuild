@@ -110,7 +110,7 @@ void load(){
     m::resolution::RngState rng{};
     check(srw3::sfc_rng_wire::decode(wire.data(),wire.size(),rng),"explicit RNG fixture wire");
     const m::Binding binding{source.verified_source,text_digest(profile),
-        text_digest("fixed-ordered-slot62-row22-224-322-to-slot7-row9-211-170;fresh-live-current-morale-ammo"),
+        text_digest("fixed-ordered-slot62-row22-224-322-to-slot7-row9-211-170;fresh-live-current-morale-ammo;EN1=91/80;EN2=91|96/80;no-carrier2;second-header26-only"),
         text_digest("BOOT2c8fb04e:11E87>11EE9;95DA4>11EF0>8C2D8/8C3C8>11F50/69F18/69F48>11E8B>11E94/69F18/69F48>69D38:173B2;enemy-only")};
     check(r::initialize(state,binding,rng),"owner initialize");ready=true;
 }

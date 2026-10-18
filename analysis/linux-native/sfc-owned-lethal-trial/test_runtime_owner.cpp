@@ -31,7 +31,7 @@ struct Fixture {
         put(robot+7+ws[side]/2,side==0?3:0);put(pilot,key.pilot,2);put(pilot+2,side==0?4:2);put(pilot+8,255);put(pilot+9,morale);
         put(bases[3]+64*(19+side)+3,24);
     }
-    explicit Fixture(bool reference=false){
+    explicit Fixture(bool reference=false,const o::resolution::RngState& rng={}){
         script_entry();const unsigned roots[5]={0x8013bd28u,0x8013bd34u,0x8013bd38u,0x80150cf0u,0x8013bd3cu};
         for(unsigned k=0;k<5;++k)put(roots[k],bases[k],4);
         for(unsigned slot=0;slot<74;++slot)put(bases[0]+16*slot,255);
@@ -53,7 +53,7 @@ struct Fixture {
             a.grown.pilot={i==0?20u:12u,0,0,i==0?59u:54u,0};a.unit={5,i==0?115u:105u};
             a.weapon={20,i==0?153u:145u};a.joint_percent=a.weapon_percent=a.size_percent=100;
             source.values.exchanges[i].core={999999,999999};}
-        CHECK(o::initialize(state,{digest(1),digest(2),digest(3),digest(4)},{})==o::Error::none);
+        CHECK(o::initialize(state,{digest(1),digest(2),digest(3),digest(4)},rng)==o::Error::none);
     }
     void admit(){const auto before=ram;const auto registers=g;
         CHECK(o::admit(memory(),g.data(),source,state)==o::Error::none);CHECK(ram==before&&g==registers);}
@@ -62,7 +62,7 @@ struct Fixture {
         for(unsigned i=0;i<2;++i){put(frame+0x770+4*i,results[i],4);put(frame+0x788+i,255);}
         for(unsigned n=0;n<2;++n){const unsigned i=n?1-direction:direction,robot=frame+(n?0x380:0x1d0),pilot=frame+(n?0x710:0x6e0),w=robot+20*ws[i];
             for(unsigned off=0;off<0x1b0;++off)put(robot+off,0);
-            put(robot+0x16,state.model.live.hp[i],2);put(robot+0x1a,i==0?800:900,2);put(robot+0x18,i==0?91:80,2);put(pilot+9,state.model.live.morale[i]);
+            put(robot+0x16,state.model.live.hp[i],2);put(robot+0x1a,i==0?800:900,2);put(robot+0x18,state.model.live.en[i],2);put(robot+0x1c,i==0?100:80,2);put(pilot+9,state.model.live.morale[i]);
             put(w+0x2c,weapons[i],2);put(w+0x30,i==0?500:420,2);put(w+0x32,i<<8,2);put(w+0x39,i==0?1:0);}
     }
     void at_e(unsigned i){prepared(i);g[29]=frame;g[31]=0x80094624;g[4]=frame+0x380;g[5]=frame+0x710;g[19]=i;g[20]=1-i;}
@@ -149,4 +149,77 @@ static void admission_rejections(){Fixture f;auto bad=f;bad.put(0x8013bffc,5);ba
     bad=f;bad.put(bases[1]+30*22+22,799,2);rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
     bad=f;bad.put(bases[4]+0x10a+18*7+1,7);rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
 }
-int main(){owned_sequence();reference_sequence();admission_rejections();std::printf("PASS %u synthetic runtime-owner checks; no game execution\n",checks);}
+static void captured_energy_contract(){
+    for(unsigned second_en:{91u,96u}){
+        o::resolution::RngState rng{};rng.words[9]=rng.words[10]=99;rng.words[12]=rng.words[14]=100;
+        Fixture f(false,rng);f.admit();CHECK(f.state.model.contract.final_hp==f.state.model.live.hp);
+        f.issue();f.at_commit();CHECK(o::commit_enter(f.memory(),f.g.data(),f.state)==o::Error::none);
+        f.tail(f.state.model.contract.final_hp);CHECK(o::commit_finish(f.memory(),f.g.data(),ra,f.state)==o::Error::none);f.cleanup();
+        CHECK(f.state.model.owned_completed==1&&f.state.model.rng.byte_pointer==4);
+        f.script_entry();f.put(bases[1]+30*22+24,second_en,2);f.put(bases[1]+30*9+22,565,2);
+        f.put(bases[2]+12*9+9,101);f.put(bases[4]+0x10a+18*7+1,6);
+        if(second_en==96){f.put(bases[0]+16*62+3,0x2f);f.put(bases[0]+16*7+3,0x0b);}
+        for(unsigned side=0;side<2;++side)for(unsigned bit:{0u,1u,3u,4u,5u,6u,7u}){
+            auto changed=f;const unsigned address=bases[0]+16*m::fixed_actors[side].slot+3;
+            changed.put(address,unsigned(changed.ram[address-0x80000000])^(1u<<bit));
+            CHECK(o::admit(changed.memory(),changed.g.data(),changed.source,changed.state)==o::Error::raw_unit_header);
+        }
+        auto bad=f;bad.put(bases[0]+16*62+4,2);rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+        f.admit();CHECK(f.state.model.live.en[0]==second_en&&f.state.model.contract.outcome==m::lethal::Outcome::no_kill);
+        f.at_e(0);bad=f;
+        const unsigned header_address=bases[0]+16*62+3;
+        bad.put(header_address,unsigned(bad.ram[header_address-0x80000000])^4u);
+        rejected(bad,[&]{return o::evasion(bad.memory(),bad.g.data(),bad.state);});
+        bad=f;bad.put(frame+0x1d0+0x18,second_en==91?96:91,2);
+        CHECK(o::evasion(bad.memory(),bad.g.data(),bad.state)==o::Error::prepared);
+        bad=f;bad.put(frame+0x1d0+0x1c,101,2);CHECK(o::evasion(bad.memory(),bad.g.data(),bad.state)==o::Error::prepared);
+        bad=f;bad.put(bases[1]+30*22+24,second_en==91?96:91,2);
+        rejected(bad,[&]{return o::evasion(bad.memory(),bad.g.data(),bad.state);});
+        f.issue();CHECK(f.state.model.rng.byte_pointer==12);f.at_commit();
+        CHECK(o::commit_enter(f.memory(),f.g.data(),f.state)==o::Error::none);
+        f.tail(f.state.model.contract.final_hp);bad=f;bad.put(bad.state.commit.robots[0]+24,second_en==91?96:91,2);
+        CHECK(o::commit_finish(bad.memory(),bad.g.data(),ra,bad.state)==o::Error::commit_endpoint);
+        CHECK(o::commit_finish(f.memory(),f.g.data(),ra,f.state)==o::Error::none);f.cleanup();
+        CHECK(f.state.model.terminal==m::Terminal::two_owned_complete&&f.state.model.owned_completed==2);
+    }
+}
+static void admission_error_categories(){
+    struct Mutation {unsigned address,value,width; o::Error error; bool second=false,reference=false;};
+    const unsigned unit=bases[0]+16*62,robot=bases[1]+30*22,pilot=bases[2]+12*22;
+    const Mutation mutations[]={
+        {0x8013bf78,0x80011e51,4,o::Error::raw_script_pointer},
+        {0x80011e50,5,1,o::Error::raw_script_opcode},
+        {0x80122770,0,4,o::Error::raw_script_dispatch},
+        {0x8013bffc,74,1,o::Error::raw_actor_slot},
+        {unit,255,1,o::Error::raw_actor_occupied},
+        {unit+2,128,1,o::Error::raw_actor_row},
+        {robot,0,2,o::Error::raw_actor_record},
+        {robot,225,2,o::Error::raw_actor_pair},
+        {0x8013c0ac,3,1,o::Error::raw_selected_weapon},
+        {unit+10,1,1,o::Error::raw_unit_linkword},
+        {unit+3,0x2a,1,o::Error::raw_unit_header},
+        {unit+3,0x2f,1,o::Error::raw_unit_header},
+        {unit,4,1,o::Error::raw_initial_position},
+        {pilot+2,5,1,o::Error::raw_pilot_level},
+        {robot+18,1,1,o::Error::raw_unit_upgrade},
+        {robot+7,2,1,o::Error::raw_weapon_upgrade},
+        {bases[1]+30*5+22,0,2,o::Error::raw_reference_hp,false,true},
+        {unit,64,1,o::Error::raw_tile_coordinate,true},
+        {bases[3]+64*19+3,25,1,o::Error::raw_terrain},
+        {0x80150391,0x28,1,o::Error::raw_scenario_nibble},
+        {0x80021458,0,4,o::Error::raw_table_root},
+        {0x800217dc,0,4,o::Error::raw_table_entry},
+        {0x80025410,0,2,o::Error::raw_mount},
+        {0x80052818,0,4,o::Error::raw_descriptor},
+        {robot+24,95,2,o::Error::admit_live_domain,true},
+    };
+    for(const auto& mutation:mutations){Fixture f(mutation.reference);
+        if(mutation.second)f.state.model.owned_completed=1;
+        f.put(mutation.address,mutation.value,mutation.width);
+        const auto before=bytes(f.state);const auto ram=f.ram;const auto registers=f.g;
+        CHECK(o::admit(f.memory(),f.g.data(),f.source,f.state)==mutation.error);
+        CHECK(bytes(f.state)==before&&ram==f.ram&&registers==f.g);
+        CHECK(std::strcmp(o::error_name(mutation.error),"unknown")!=0);
+    }
+}
+int main(){owned_sequence();reference_sequence();admission_rejections();admission_error_categories();captured_energy_contract();std::printf("PASS %u synthetic runtime-owner checks; no game execution\n",checks);}

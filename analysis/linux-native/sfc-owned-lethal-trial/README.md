@@ -49,7 +49,9 @@ rejected. Other reference death scripts are not declared supported.
    weapon/mount, terrain, zero EN-cost, neutral status and no-link/mapflag4
    constraints. Preserve the full initial fixture eligibility on owned battle
    1. The proposed battle-2 envelope is positive HP up to fixed maximum,
-   morale100..102 and selected finite ammo1..8; leaving it is a rejection,
+   morale100..102, selected finite ammo1..8, EN91|96/80 and only the
+   source-proved readiness/palette header26 variation; carrier flag2 remains
+   excluded. See `admission-turn-audit.md`. Leaving this domain is a rejection,
    never permission to broaden the profile or change a save.
 2. Derive the fixed actors from the existing pinned source reader, replace
    only each actor's selected morale with the captured live value, and call
@@ -94,7 +96,11 @@ rejected. Other reference death scripts are not declared supported.
 - Runtime review must distinguish packet publication, original actor commit,
   VM return decoding, actual death cleanup and normal map/script resumption.
   Only the last proved boundary enables a second owned encounter.
-- The actual normal-UI route to the second fixed pair remains unverified.
+- Parent run006 reached the second fixed-pair prompt by normal controls, but
+  admission rejected before publication. See `admission-turn-audit.md` for the
+  classification-only revision, current-energy proposal, and one-time seeds.
+  Successful second-owned admission and actual enemy death remain unverified.
+  The previously hypothetical route below requires fresh current-state checks.
   The `(86,575)` enemy/ally HP endpoint from an ordinary first attack and a
   critical counter is an enemy-counterkill candidate: if both morales become
   101 and the next exchange has ordinary hits, fresh calculation gives

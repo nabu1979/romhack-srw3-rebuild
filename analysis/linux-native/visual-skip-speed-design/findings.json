@@ -1,0 +1,67 @@
+{
+  "scope": "source_and_existing_host_log_analysis_only",
+  "v6_frozen": true,
+  "guest_execution_by_this_task": false,
+  "square007": {
+    "first_begin_observation_monotonic": 36247.94096138,
+    "first_normal_end_observation_monotonic": 36286.116435733,
+    "observation_delta_seconds": 38.17547435299639,
+    "pending_first": 36247.948421722,
+    "pending_last": 36285.116046941,
+    "pending_proven_min_seconds": 37.16762521900091,
+    "resume_first": 36286.117920012,
+    "sampling_caveat": "host poll observations, not exact transition timestamps; no speedup ratio"
+  },
+  "build": {
+    "cmake_build_type": "Debug",
+    "observed_optimization_flags": [],
+    "objects_checked": [
+      "main.cpp",
+      "spu.c",
+      "dirty_ram_interp.c",
+      "SLPS_025.30_full_137.c"
+    ],
+    "normal_input_unchanged": true
+  },
+  "proven_path": {
+    "visual_active_returns_before_normal_and_manual_pacing": true,
+    "epilogue_skip_pace": true,
+    "audio_discard_bypasses_host_queue_backpressure": true,
+    "render_thread_zero_early_return": true,
+    "canonical_spu_cd_advances": true,
+    "spu_host_output_and_sdl_drc_flushed_at_release": true
+  },
+  "unproven": [
+    "individual CPU component cost shares",
+    "wait-v1 native applicability and profitability",
+    "actual audible tail residual on physical device"
+  ],
+  "existing_read_sources_sha256": {
+    "private/visual-game-square007/runtime.log": "85d6fc33cbfeeab0c2ce7d25333ca2a30368e089587d35b239ac7140bc728fb8",
+    "private/visual-game-square007-control.log": "0f683741bf62d2dd63db6ac87938cf39dcaca0a53ecd0506190949b19c8089fc",
+    "private/project/build/CMakeCache.txt": "ff874f80b84d16d79741472bba600638db57ecfc6e1242e614093518ca39a571",
+    "private/psxrecomp-visual-skip-v4/runtime/src/main.cpp": "64ed5c1f6d75a49ea6e168b980bb009de433bd5c7dfb796e29be469c3c172077",
+    "private/psxrecomp-bullseye/runtime/src/spu.c": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+    "private/psxrecomp-bullseye/runtime/src/psx_cycles.c": "1bffce1d408336471196fdf43f814423b48079e79e0870836628cfd07a0b6b29",
+    "private/visual-game-square009-control.log": "b46a3f938bdf21a1d09553f39c389615592203c716f66eb574e1608e1b1c0507",
+    "private/visual-game-square009/runtime.log": "efeb40988df402ab5e1aa919c4931ca84074fa8ad0c76c321ea1fa7defd811f1",
+    "private/visual-game-native-v6-o2/build-validation.json": "4972965b0cc43a6eb6a6eba47dbe796bfda9326cb8e80d3a6cacf60277dd34f1"
+  },
+  "square009": {
+    "binary_sha256": "6d621307bdbcaf34c37b1920f777fb828842c00b481ae76ccd6429f6aa8dbdbc",
+    "build": "all447_objects_O2",
+    "input_fixture": "one_frame_default_pad_square",
+    "begin": 1,
+    "normal_end": 1,
+    "cancel": 0,
+    "begin_observation_monotonic": 37587.639788529,
+    "end_observation_monotonic": 37598.660181736,
+    "wall_observation_delta_seconds": 11.02039320699987,
+    "cpu_observation_delta_seconds": 11.079999999999998,
+    "interpretation": "remaining interval is CPU bound within polling bounds; not exact event timestamps",
+    "present_pending_first": 37587.641454673,
+    "present_pending_last": 37597.659800471,
+    "present_resumed_first": 37598.665708002,
+    "exit": 0
+  }
+}

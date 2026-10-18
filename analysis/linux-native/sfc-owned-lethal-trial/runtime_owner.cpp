@@ -9,7 +9,7 @@ constexpr unsigned ram_bytes=0x200000u;
 constexpr std::array<unsigned,5> root_words{{0x8013bd28u,0x8013bd34u,0x8013bd38u,0x80150cf0u,0x8013bd3cu}};
 constexpr std::array<unsigned,4> descriptors{{0x8015a428u,0x801557c0u,0x8015d948u,0x80156278u}};
 constexpr std::array<unsigned,2> result_addresses{{0x8013c110u,0x8013c108u}};
-constexpr unsigned fixed_hp[2]={800,900},fixed_en[2]={91,80},fixed_ws[2]={1,2},weapons[2]={825,784};
+constexpr unsigned fixed_hp[2]={800,900},fixed_max_en[2]={100,80},fixed_ws[2]={1,2},weapons[2]={825,784};
 struct Rejected { Error error; };
 void need(bool yes,Error error) { if(!yes)throw Rejected{error}; }
 struct Read {
@@ -48,9 +48,10 @@ std::array<unsigned,5> roots(const Read& r){
     return out;
 }
 void ordinary_script(const Read& r,unsigned operand,unsigned value){
-    need(r.u(0x8013bf78u,4)==operand&&r.u(operand-1)==0x89&&r.u(operand)==value&&
-         r.u(0x8011de2cu,4)==0x800934f4u&&r.u(0x80122770u,4)==0x8009426cu&&
-         r.u(0x80122774u,4)==0x800957a8u,Error::raw_profile);
+    need(r.u(0x8013bf78u,4)==operand,Error::raw_script_pointer);
+    need(r.u(operand-1)==0x89&&r.u(operand)==value,Error::raw_script_opcode);
+    need(r.u(0x8011de2cu,4)==0x800934f4u&&r.u(0x80122770u,4)==0x8009426cu&&
+         r.u(0x80122774u,4)==0x800957a8u,Error::raw_script_dispatch);
 }
 model::Battle classify(const Read& r,const unsigned* g){
     need(g&&g[0]==0&&g[28]==0x8013bcf0u,Error::frame);
@@ -60,19 +61,19 @@ model::Battle classify(const Read& r,const unsigned* g){
     const auto base=roots(r);Snapshot identity{};model::Battle battle{};
     for(unsigned k=0;k<3;++k)add(identity,r,root_words[k],4);
     for(unsigned i=0;i<2;++i){
-        const auto slot=r.u(0x8013bffcu+i);need(slot<74,Error::raw_profile);
-        const auto unit=base[0]+16*slot;need(r.u(unit)!=255,Error::raw_profile);
-        const auto row=r.u(unit+2);need(row<128,Error::raw_profile);
+        const auto slot=r.u(0x8013bffcu+i);need(slot<74,Error::raw_actor_slot);
+        const auto unit=base[0]+16*slot;need(r.u(unit)!=255,Error::raw_actor_occupied);
+        const auto row=r.u(unit+2);need(row<128,Error::raw_actor_row);
         const auto robot=base[1]+30*row,pilot=base[2]+12*row;
         r.range(robot,30,2);r.range(pilot,12,2);
-        need(r.u(robot,2)!=0&&r.u(pilot,2)!=0&&r.u(robot+16)==row,Error::raw_profile);
+        need(r.u(robot,2)!=0&&r.u(pilot,2)!=0&&r.u(robot+16)==row,Error::raw_actor_record);
         battle.actors[i]={slot,row,r.u(robot,2),r.u(pilot,2)};
         add(identity,r,0x8013bffcu+i);add(identity,r,unit,4);add(identity,r,robot,2);
         add(identity,r,robot+16);add(identity,r,pilot,2);
     }
     battle.entry_sp=g[29];battle.caller_ra=g[31];battle.raw_identity=digest(identity);
     battle.occupied_rows_verified=battle.ordinary_dispatch_verified=true;
-    model::Route route{};need(model::classify(battle,route)==model::Error::none,Error::raw_profile);
+    model::Route route{};need(model::classify(battle,route)==model::Error::none,Error::raw_actor_pair);
     return battle;
 }
 Snapshot capture_raw(const Read& r,const model::Battle& battle,bool owned,unsigned owned_index,
@@ -89,35 +90,40 @@ Snapshot capture_raw(const Read& r,const model::Battle& battle,bool owned,unsign
         // Unsupported status/special paths are rejected before original calculation.
         need((r.u(robot+2,2)&0xfe00u)==0&&r.u(robot+4,2)==0&&(r.u(robot+6,2)&1u)==0,Error::unsupported);
         if(owned){
-            need(selected[i]==fixed_ws[i]&&r.u(unit+8,4)==65535u&&
-                 (r.u(unit,4)&0xffff0000u)==(initial_words[i]&0xffff0000u),Error::raw_profile);
-            if(owned_index==1)need(r.u(unit,4)==initial_words[i],Error::raw_profile);
-            need(r.u(pilot+2)==(i==0?4u:2u),Error::raw_profile);
-            for(unsigned k=0;k<4;++k)need(r.u(robot+18+k)==0,Error::raw_profile);
-            need(((r.u(robot+7+selected[i]/2)>>(selected[i]%2?0:4))&15u)==(i==0?3u:0u),Error::raw_profile);
+            need(selected[i]==fixed_ws[i],Error::raw_selected_weapon);
+            need(r.u(unit+8,4)==65535u,Error::raw_unit_linkword);
+            // Only original script88/0A's readiness/palette bit26 may differ on
+            // the second owned encounter. Row/faction/environment/other flags
+            // stay exact; capture the accepted value instead of changing it.
+            const unsigned header=r.u(unit,4)&0xffff0000u,initial_header=initial_words[i]&0xffff0000u;
+            need(header==initial_header||(owned_index==2&&header==(initial_header^0x04000000u)),Error::raw_unit_header);
+            if(owned_index==1)need(r.u(unit,4)==initial_words[i],Error::raw_initial_position);
+            need(r.u(pilot+2)==(i==0?4u:2u),Error::raw_pilot_level);
+            for(unsigned k=0;k<4;++k)need(r.u(robot+18+k)==0,Error::raw_unit_upgrade);
+            need(((r.u(robot+7+selected[i]/2)>>(selected[i]%2?0:4))&15u)==(i==0?3u:0u),Error::raw_weapon_upgrade);
             live.hp[i]=r.u(robot+22,2);live.maximum_hp[i]=fixed_hp[i];live.en[i]=r.u(robot+24,2);
             live.morale[i]=r.u(pilot+9);live.map_flags[i]=r.u(unit+4);live.linked_target[i]=r.u(unit+8);
-        }else need(r.u(robot+22,2)>0,Error::raw_profile);
-        const unsigned tile_index=64*r.u(unit+1)+r.u(unit);need(r.u(unit)<64&&tile_index<0x2000u,Error::raw_profile);
-        const unsigned tile=base[3]+tile_index;if(owned)need(r.u(tile)==24,Error::raw_profile);add(raw,r,tile);
+        }else need(r.u(robot+22,2)>0,Error::raw_reference_hp);
+        const unsigned tile_index=64*r.u(unit+1)+r.u(unit);need(r.u(unit)<64&&tile_index<0x2000u,Error::raw_tile_coordinate);
+        const unsigned tile=base[3]+tile_index;if(owned)need(r.u(tile)==24,Error::raw_terrain);add(raw,r,tile);
         for(unsigned k=0;k<16;++k)add(raw,r,unit+k);
         for(unsigned k=0;k<30;++k)add(raw,r,robot+k);
         for(unsigned k=0;k<12;++k)add(raw,r,pilot+k);
         add(raw,r,0x8013bffcu+i);add(raw,r,0x8013c0acu+i);
         for(unsigned k=0;k<18;++k)add(raw,r,base[4]+0x10a+18*key.slot+k);
     }
-    if(owned){need((r.u(0x80150391u)&15u)==9,Error::raw_profile);add(raw,r,0x80150391u);
+    if(owned){need((r.u(0x80150391u)&15u)==9,Error::raw_scenario_nibble);add(raw,r,0x80150391u);
         live.gm_ammo=r.u(base[4]+0x10a+18*7+1);
         const unsigned table_roots[3]={0x80021458u,0x80027e6cu,0x8002bd58u},tables[3]={0x8002145cu,0x80027e70u,0x8002bd5cu};
-        for(unsigned k=0;k<3;++k){need(r.u(table_roots[k],4)==tables[k],Error::raw_profile);add(raw,r,table_roots[k],4);}
+        for(unsigned k=0;k<3;++k){need(r.u(table_roots[k],4)==tables[k],Error::raw_table_root);add(raw,r,table_roots[k],4);}
         const unsigned entries[6]={0x800217dcu,0x80028378u,0x8002ca40u,0x800217a8u,0x80028118u,0x8002c99cu};
         const unsigned rels[6]={0x3c00,0x3041,0x3ea0,0x38ee,0x1ecf,0x3c8b};
-        for(unsigned k=0;k<6;++k){need(r.u(entries[k],4)==rels[k],Error::raw_profile);add(raw,r,entries[k],4);}
+        for(unsigned k=0;k<6;++k){need(r.u(entries[k],4)==rels[k],Error::raw_table_entry);add(raw,r,entries[k],4);}
         const unsigned mounts[2]={0x80025410u,0x800250ceu};
-        for(unsigned i=0;i<2;++i){need(r.u(mounts[i],2)==((fixed_ws[i]<<11)|weapons[i])&&(r.u(mounts[i]+2)&0xc0u)==0,Error::raw_profile);
+        for(unsigned i=0;i<2;++i){need(r.u(mounts[i],2)==((fixed_ws[i]<<11)|weapons[i])&&(r.u(mounts[i]+2)&0xc0u)==0,Error::raw_mount);
             add(raw,r,mounts[i],2);add(raw,r,mounts[i]+2);add(raw,r,mounts[i]+3);}
     }
-    for(unsigned k=0;k<4;++k){need(r.u(0x80052818u+4*k,4)==descriptors[k],Error::raw_profile);r.range(descriptors[k],0x20,4);add(raw,r,0x80052818u+4*k,4);}
+    for(unsigned k=0;k<4;++k){need(r.u(0x80052818u+4*k,4)==descriptors[k],Error::raw_descriptor);r.range(descriptors[k],0x20,4);add(raw,r,0x80052818u+4*k,4);}
     for(unsigned result:result_addresses)need((r.u(result,2)&0x8000u)==0,Error::flags);
     live.raw_snapshot=digest(raw);live.fixed_fields_verified=owned;return raw;
 }
@@ -138,7 +144,7 @@ unsigned caller(const Read& r,const unsigned* g,const State& s){
 void prepared(const Read& r,unsigned c,unsigned direction,const State& s){
     for(unsigned n=0;n<2;++n){const unsigned i=n?1-direction:direction,robot=c+(n?0x380:0x1d0),pilot=c+(n?0x710:0x6e0),weapon=robot+20*fixed_ws[i];
         need(r.u(robot+0x16,2)==s.model.live.hp[i]&&r.u(robot+0x1a,2)==fixed_hp[i]&&
-             r.u(robot+0x18,2)==fixed_en[i]&&r.u(pilot+9)==s.model.live.morale[i],Error::prepared);
+             r.u(robot+0x18,2)==s.model.live.en[i]&&r.u(robot+0x1c,2)==fixed_max_en[i]&&r.u(pilot+9)==s.model.live.morale[i],Error::prepared);
         need(r.u(weapon+0x2c,2)==weapons[i]&&r.u(weapon+0x30,2)==(i==0?500u:420u)&&
              ((r.u(weapon+0x32,2)>>8)&1u)==i&&r.u(weapon+0x36,2)==0&&r.u(weapon+0x39)==(i==0?1u:0u),Error::prepared);
         const unsigned other=c+(n?0x1d0:0x380);
@@ -165,7 +171,7 @@ std::array<unsigned,2> actors(const Read& r,const State& s,const CommitProof& p,
              r.u(p.robots[i]+16)==key.row&&r.u(p.pilots[i],2)==key.pilot&&r.u(p.pilots[i]+8)==255&&
              r.u(0x80052818u+8*i,4)==p.descriptors[i],Error::commit_identity);
         hp[i]=r.u(p.robots[i]+22,2);
-        if(p.token.route==model::Route::owned)need(r.u(p.robots[i]+24,2)==fixed_en[i]&&r.u(p.descriptors[i]+0x16,2)==0&&
+        if(p.token.route==model::Route::owned)need(r.u(p.robots[i]+24,2)==s.model.live.en[i]&&r.u(p.descriptors[i]+0x16,2)==0&&
              r.u(p.descriptors[i]+0x18,2)==0&&r.u(p.descriptors[i]+0x1a)==0,Error::commit_endpoint);
         else need(hp[i]>0,Error::unsupported);
         if(finished)need((r.u(p.units[i]+4,4)&0x20000000u)!=0,Error::commit_endpoint);
@@ -199,12 +205,13 @@ Error initialize(State& out,const model::Binding& binding,const resolution::RngS
 }
 Error admit(Memory memory,const unsigned* g,const Source& source,State& out)noexcept{
     return checked([&]{Read r(memory);need(g,Error::memory);need(out.model.phase==model::Phase::idle&&!out.commit.active,Error::sequence);
-        const auto battle=classify(r,g);model::Route selected{};need(model::classify(battle,selected)==model::Error::none,Error::raw_profile);
+        const auto battle=classify(r,g);model::Route selected{};need(model::classify(battle,selected)==model::Error::none,Error::raw_actor_pair);
         State next=out;next.cleanup={};next.commit={};model::LiveCapture live{};
         need(out.model.last_epoch!=std::numeric_limits<std::uint64_t>::max(),Error::state);live.capture_epoch=out.model.last_epoch+1;
         next.raw=capture_raw(r,battle,selected==model::Route::owned,out.model.owned_completed+1,live,next.selected_ws);next.raw_seal=digest(next.raw);
-        model::Token token{};need(model::begin(next.model,battle,selected==model::Route::owned?&source:nullptr,
-            selected==model::Route::owned?&live:nullptr,token)==model::Error::none,Error::model_rejected);
+        model::Token token{};const auto admitted=model::begin(next.model,battle,selected==model::Route::owned?&source:nullptr,
+            selected==model::Route::owned?&live:nullptr,token);
+        need(admitted==model::Error::none,admitted==model::Error::live_domain?Error::admit_live_domain:Error::model_rejected);
         if(selected==model::Route::owned)need(next.model.contract.outcome!=model::lethal::Outcome::first_kill,Error::unsupported);
         need(cleanup::capture(memory,g,next.model,next.cleanup)==cleanup::Error::none,Error::cleanup_rejected);out=next;});
 }
@@ -279,6 +286,31 @@ const char* error_name(Error e)noexcept{
     case Error::cleanup_arm_script:return "cleanup-arm-script";
     case Error::cleanup_arm_identity:return "cleanup-arm-identity";
     case Error::cleanup_arm_removal_set:return "cleanup-arm-removal-set";
-    case Error::cleanup_arm_endpoint:return "cleanup-arm-endpoint";}return "unknown";
+    case Error::cleanup_arm_endpoint:return "cleanup-arm-endpoint";
+    case Error::raw_script_pointer:return "raw-script-pointer";
+    case Error::raw_script_opcode:return "raw-script-opcode";
+    case Error::raw_script_dispatch:return "raw-script-dispatch";
+    case Error::raw_actor_slot:return "raw-actor-slot";
+    case Error::raw_actor_occupied:return "raw-actor-occupied";
+    case Error::raw_actor_row:return "raw-actor-row";
+    case Error::raw_actor_record:return "raw-actor-record";
+    case Error::raw_actor_pair:return "raw-actor-pair";
+    case Error::raw_selected_weapon:return "raw-selected-weapon";
+    case Error::raw_unit_linkword:return "raw-unit-linkword";
+    case Error::raw_unit_header:return "raw-unit-header";
+    case Error::raw_initial_position:return "raw-initial-position";
+    case Error::raw_pilot_level:return "raw-pilot-level";
+    case Error::raw_unit_upgrade:return "raw-unit-upgrade";
+    case Error::raw_weapon_upgrade:return "raw-weapon-upgrade";
+    case Error::raw_reference_hp:return "raw-reference-hp";
+    case Error::raw_tile_coordinate:return "raw-tile-coordinate";
+    case Error::raw_terrain:return "raw-terrain";
+    case Error::raw_scenario_nibble:return "raw-scenario-nibble";
+    case Error::raw_table_root:return "raw-table-root";
+    case Error::raw_table_entry:return "raw-table-entry";
+    case Error::raw_mount:return "raw-mount";
+    case Error::raw_descriptor:return "raw-descriptor";
+    case Error::admit_live_domain:return "admit-live-domain";
+    }return "unknown";
 }
 } // namespace srw_lethal_runtime
