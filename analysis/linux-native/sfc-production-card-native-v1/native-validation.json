@@ -1,0 +1,65 @@
+{
+  "schema": "production-card-native-validation-v1",
+  "binary_sha256": "809e540a1c7d1b34d6ac65fe9e6d832bd09f4a5a6cc02f97e4235cb66f0757d8",
+  "architecture": "Linux x86-64",
+  "renderer": "software",
+  "video_driver": "SDL dummy",
+  "audio_driver": "SDL dummy",
+  "ordinary_card_connected": true,
+  "cold_start_and_normal_SYS_continue_save_tested": true,
+  "same_private_root_across_boots": true,
+  "second_boot_uses_copy_of_first_boot_saved_card": true,
+  "reservation_codec_and_transition_exact_match": true,
+  "seed_values_emitted": false,
+  "battle_connected": false,
+  "ordinary_campaign_gameplay_verified": false,
+  "native_product_ready": false,
+  "runs": [
+    {
+      "cold_boot": 1,
+      "boot_generation": 1,
+      "entropy_requests": 1,
+      "guest_entries": 1,
+      "publications": 0,
+      "completed_battles": 0,
+      "load_completed": 1,
+      "save_completed": 1,
+      "cancelled": 0,
+      "ring_unchanged": true,
+      "map_and_save_and_returned_title_visually_confirmed": true,
+      "exit_code": 0,
+      "quit_response": {
+        "ok": false,
+        "err": "emu busy or frozen"
+      },
+      "source_inputs_unchanged": true,
+      "source_cards_unchanged": true,
+      "savestate_load_requests": 0,
+      "card_source": "previous generated SYS fixture",
+      "private_image": "private/production-card-run001/returned-title.png"
+    },
+    {
+      "cold_boot": 2,
+      "boot_generation": 2,
+      "entropy_requests": 0,
+      "guest_entries": 1,
+      "publications": 0,
+      "completed_battles": 0,
+      "load_completed": 1,
+      "save_completed": 1,
+      "cancelled": 0,
+      "ring_unchanged": true,
+      "map_and_save_and_returned_title_visually_confirmed": true,
+      "exit_code": 0,
+      "quit_response": {
+        "ok": false,
+        "err": "emu busy or frozen"
+      },
+      "source_inputs_unchanged": true,
+      "source_cards_unchanged": true,
+      "savestate_load_requests": 0,
+      "card_source": "run001 ordinary game save",
+      "private_image": "private/production-card-run002/returned-title.png"
+    }
+  ]
+}
