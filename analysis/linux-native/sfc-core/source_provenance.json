@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "observed_tree_sha": "8984a04c90f9fc5bc3e6dce1c8d4f333c70da935",
+  "notes": [
+    "Read static documentation and saved observations only; no old project code or game was executed.",
+    "Golden core tests include 18 stored SFC core CPU observations plus one named synthetic Amuro L8 input and two previously documented source-derived space inputs.",
+    "Final tests include 74 stored observations projected onto explicit already-resolved hit/double inputs. They do not validate RNG or draw count.",
+    "Three raw-u16 artificial final inputs outside the prepared-core domain are explicitly rejected, not silently accepted.",
+    "Historical arithmetic is a reference; disputed edge-case product policy remains unresolved."
+  ],
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/core-runtime/bsnes_results.json",
+      "git_blob_sha": "709a20dc53105a78b9b0fead8c90b73ba6462c6f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/core-runtime/bsnes_results.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-runtime-results.json",
+      "git_blob_sha": "51c0bca502014a655961f624499c06f00cd26387",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-runtime-results.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/pure_model.py",
+      "git_blob_sha": "26c25392a21971bb0936bbcfcaa5fae815817a07",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-pure-fixture/pure_model.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py",
+      "git_blob_sha": "7c3ad4601b390a3c20b69fadae2c8703121020d4",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "git_blob_sha": "8d76893c146fc4c900e4fab72e137e7c3723dc8c",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "git_blob_sha": "7b762961a8d456b08a180b8bdb6dfe3b33dc64d7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-port/connection-design/README.md",
+      "git_blob_sha": "3ebd4127fd57d9ceb9a626cee00acb1dcc6358cd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-port/connection-design/README.md"
+    }
+  ],
+  "excluded_final_observations": [
+    {
+      "name": "artificial_u16_carry_32767",
+      "core_damage": 32767,
+      "reason": "Outside supported 0..10200 prepared-core domain; tested as rejection."
+    },
+    {
+      "name": "artificial_u16_carry_32768",
+      "core_damage": 32768,
+      "reason": "Outside supported 0..10200 prepared-core domain; tested as rejection."
+    },
+    {
+      "name": "artificial_u16_carry_65535",
+      "core_damage": 65535,
+      "reason": "Outside supported 0..10200 prepared-core domain; tested as rejection."
+    }
+  ],
+  "game_inputs_read": 0,
+  "game_runs": 0,
+  "game_hooks": 0,
+  "game_or_save_writes": 0
+}
