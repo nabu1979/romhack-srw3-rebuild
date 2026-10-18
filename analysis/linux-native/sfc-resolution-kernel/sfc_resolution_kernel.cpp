@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: MIT
+// Historical notice for pre-existing portions: SPDX-License-Identifier: MIT.
+// That prior permission is retained, not revoked. The 2026-10-18 directional-v2
+// additions are a private prototype and carry no new third-party permission.
+// The historical notice does not grant MIT permission for those new additions.
 #include "sfc_resolution_kernel.hpp"
 
 #include <algorithm>
@@ -23,11 +26,14 @@ std::uint16_t draw_unchecked(RngState& state) noexcept {
 }
 
 Error validate(const Input& input, const RngState& state) noexcept {
-    if (input.profile != Profile::sfc_ordinary_explicit_state_v1)
+    if (input.profile != Profile::sfc_ordinary_explicit_state_v1 &&
+        input.profile != Profile::sfc_ordinary_directional_flags_v2)
         return Error::unknown_profile;
     if (input.neutral_evidence != NeutralEvidence::declared_neutral_fixture)
         return Error::undeclared_neutral_context;
-    if (input.status_encoding != StatusEncoding::sfc_raw_status_and_flag_words)
+    if (input.status_encoding != (input.profile == Profile::sfc_ordinary_explicit_state_v1
+            ? StatusEncoding::sfc_raw_status_and_flag_words
+            : StatusEncoding::sfc_status_and_critical_bit_projection_v2))
         return Error::unknown_status_encoding;
     if (input.adjusted_hit > 255u || input.attacker_reaction > 255u ||
         input.attacker_limit > 255u || input.defender_reaction > 255u ||
@@ -39,7 +45,9 @@ Error validate(const Input& input, const RngState& state) noexcept {
         input.defender_status_word != 0u)
         return Error::unsupported_status_bits;
     if ((input.attacker_raw_flags & ~0x0100u) != 0u ||
-        input.defender_raw_flags != 0u)
+        (input.profile == Profile::sfc_ordinary_explicit_state_v1
+            ? input.defender_raw_flags != 0u
+            : (input.defender_raw_flags & ~0x0100u) != 0u))
         return Error::unsupported_raw_flags;
     if (input.unsupported_effects != 0u)
         return Error::unsupported_effects;

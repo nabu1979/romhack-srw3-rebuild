@@ -1,0 +1,14 @@
+{
+  "modes": [
+    "O0",
+    "O2",
+    "ASan+UBSan"
+  ],
+  "checks_per_mode": 101376,
+  "test_pass": true,
+  "runtime_connected": false,
+  "live_policy_proven": false,
+  "full_battle_claim": false,
+  "independent_review": "All semantic fields and eight bank-qualified source spans reviewed; no outstanding must-fix",
+  "source_spans": 8
+}

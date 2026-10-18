@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "scope": "Independent source authentication and held declaration-subset qualification only",
+  "original_inputs": {
+    "sfc": {
+      "bytes": 1572864,
+      "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+    },
+    "ui_boot": {
+      "bytes": 1232896,
+      "sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+    }
+  },
+  "exact_profile": {
+    "ps1_scenario": 1,
+    "ps1_map": 1,
+    "player": {
+      "map_slot": 10,
+      "row": 0,
+      "robot": 1,
+      "pilot": 181,
+      "weapon": 2,
+      "mount": 1
+    },
+    "enemy": {
+      "map_slot": 62,
+      "row": 22,
+      "robot": 224,
+      "pilot": 322
+    },
+    "sfc": {
+      "scenario": 0,
+      "player_unit": 39,
+      "player_pilot": 3,
+      "weapon": 56,
+      "mount": 1,
+      "enemy_unit": 135,
+      "enemy_pilot_record_aliases": [
+        161,
+        169
+      ]
+    },
+    "qualification_levels": [
+      8,
+      4
+    ],
+    "qualification_morale": [
+      100,
+      100
+    ],
+    "stationary_attacker_distance": 4
+  },
+  "initial_role_candidates": [
+    {
+      "file_offset": "0x302C0",
+      "record_bytes": 8,
+      "record_sha256": "47bfce8f9b258ded3e9e5d24791853610d6c3d72f89e00454621a202c27ad9fa",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 4,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    },
+    {
+      "file_offset": "0x302C8",
+      "record_bytes": 8,
+      "record_sha256": "8137f2c21f3894915d4ca91dd3318e2e23650abd21e742f7dbb74fdde981ecd2",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 4,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    }
+  ],
+  "initial_role_policy_spans": [
+    {
+      "file_offset": "0x2768",
+      "bytes": 8,
+      "sha256": "ddc4c5d0d77586f056734bc9a75823ababe2eff840f4c09085a81c3479eb3e50"
+    },
+    {
+      "file_offset": "0x2811",
+      "bytes": 8,
+      "sha256": "7d8c83e06276ea26dab6946acee13160df556cd8d1f0fce0901ca26af2805c16"
+    },
+    {
+      "file_offset": "0x1bab",
+      "bytes": 9,
+      "sha256": "490ea0f58683cd00690229e2fa3053dc5ac442550a0a75b067dd7d93af778521"
+    }
+  ],
+  "initial_role_scope": "Source-owned candidate consensus only; does not establish current policy or effective response",
+  "tile_scope": {
+    "scenario": 0,
+    "tileset": 2,
+    "candidate_classes": [
+      24,
+      36,
+      37,
+      38
+    ],
+    "exact_class": null,
+    "general_ps1_tile_conversion": false
+  },
+  "unchanged_dependencies": [
+    {
+      "path": "../scene1-actor-mapping/scene1_actor_mapping.hpp",
+      "sha256": "59ae035253f8cbee90e60f6212ecff8a39b71ec8e1adbedf3b547a4e81b34e3a",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../scene1-actor-mapping/scene1_actor_mapping.cpp",
+      "sha256": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-growth-input/sfc_growth_input.hpp",
+      "sha256": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-growth-input/sfc_growth_input.cpp",
+      "sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-mech-input/sfc_mech_input.hpp",
+      "sha256": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-mech-input/sfc_mech_input.cpp",
+      "sha256": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.hpp",
+      "sha256": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-core/sfc_core.hpp",
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../sfc-fixed-exchange/sha256.hpp",
+      "sha256": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../scene1-source-adapter/scene1_source_adapter.cpp",
+      "sha256": "0b80d2c8b32bc430ad21c3da1855b6342c47492ad444f00707f1235bf9680dd6",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../scene1-source-adapter/scene1_source_adapter.hpp",
+      "sha256": "b20a3f5fb95144c692b56a3ac691e2dd455480d84e871eb32924c99c0e7e0485",
+      "matches_prior_published_pin": true
+    },
+    {
+      "path": "../scene1-source-adapter/scene1_source_adapter_test_seam.hpp",
+      "sha256": "469f27ed7e5c7c2e42401680dd4b952612e178e2900b1ceca9e8e8fda770af4a",
+      "matches_prior_published_pin": true
+    }
+  ],
+  "reference_documents": [
+    {
+      "path": "../campaign-mapping-review/gundam-player-first-candidate.md",
+      "sha256": "851d97652857c26561340fb77d47aa9681adfdcad1532865e0a498e3821147f7"
+    },
+    {
+      "path": "../campaign-mapping-review/gundam-player-first-evidence.json",
+      "sha256": "d98682f840dd174d7c00d18f7be5a3ace5e3253edef5d6306e69b2af2122ba48"
+    },
+    {
+      "path": "../campaign-mapping-review/gundam-normal-setup-slot10.md",
+      "sha256": "a53ec01f5e7005cdcfd19c5071d817b8172dacf2605828cd87c91030a605cf7c"
+    },
+    {
+      "path": "../weapon-range-comparison/evidence.json",
+      "sha256": "949e82b21538781da0b8c8f914ac416e73f8d9d020532ee85baf7970a13d9ee7"
+    },
+    {
+      "path": "../sfc-special-defense/critical_flag_supplement.json",
+      "sha256": "2c4d54339c0235f4b6381e710fd6c1331bab39b914a0da332350fc4cd5a555e4"
+    },
+    {
+      "path": "../sfc-special-defense/README.md",
+      "sha256": "f865b31dacfafadf7e1440dc6b510ed398a296aa05a36824fcd42365cb62c284"
+    },
+    {
+      "path": "../gm-saber-counter-candidate/README.md",
+      "sha256": "a506431573b5af138347d1df0c46678aeb75cc7636f2a9cc906a11b64eaf80ac"
+    }
+  ],
+  "reader": "New local bounded reader; unchanged public scene1 adapter for player source; unchanged SHA utility only from fixed-exchange",
+  "fixed_gm_selections_or_derive_actor_reused": false,
+  "source_results_accepted_as_authenticated_input": false,
+  "live_provenance_authenticated": false,
+  "effective_response_resolved": false,
+  "battle_ready": false,
+  "private_payloads_saved": false,
+  "savestates_read": 0,
+  "game_cpu_or_runtime_executions": 0,
+  "guest_readers_or_writers_added": 0,
+  "existing_source_writes": 0,
+  "github_writes": 0,
+  "new_license_grants": 0
+}

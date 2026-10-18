@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: MIT
+// Historical notice for pre-existing portions: SPDX-License-Identifier: MIT.
+// That prior permission is retained, not revoked. The 2026-10-18 directional-v2
+// additions are a private prototype and carry no new third-party permission.
+// The historical notice does not grant MIT permission for those new additions.
 #pragma once
 
 #include <array>
@@ -41,6 +44,9 @@ Error step_rng(RngState& state, RngDraw& output) noexcept;
 enum class Profile : std::uint32_t {
     unknown = 0,
     sfc_ordinary_explicit_state_v1 = 1,
+    // Same directional formula; validates and preserves defender0100 as a
+    // known role flag that is not consumed by this attack direction.
+    sfc_ordinary_directional_flags_v2 = 2,
 };
 
 enum class NeutralEvidence : std::uint32_t {
@@ -53,6 +59,10 @@ enum class NeutralEvidence : std::uint32_t {
 enum class StatusEncoding : std::uint32_t {
     unknown = 0,
     sfc_raw_status_and_flag_words = 1,
+    // v2 only: status words remain raw; flag fields are explicitly the
+    // source-backed direction-specific critical bit0100 projection.
+    // Caller separately proves all other effects; never a neutral-mask fallback.
+    sfc_status_and_critical_bit_projection_v2 = 2,
 };
 
 struct Input {
@@ -66,12 +76,14 @@ struct Input {
     std::uint32_t attacker_limit = 0;    // u8, this attacker's own limit
     std::uint32_t defender_reaction = 0; // u8
     std::uint32_t defender_limit = 0;    // u8, this defender's own limit
-    // Raw SFC words, not PS1 bit layouts or a masked-neutral fallback.
-    // Only attacker status 4000 (heat) and attacker flags 0100 are accepted.
+    // Raw SFC status words, not PS1 layouts. v1 flags are raw restricted words;
+    // v2 flags are the explicit critical-bit projection named by its encoding.
+    // Attacker status4000 (heat) and critical bit0100 are supported.
+    // The defender flag domain depends on the explicit profile below.
     std::uint32_t attacker_status_word = 0; // u16; allowed mask 0x4000
     std::uint32_t defender_status_word = 0; // u16; must be zero
     std::uint32_t attacker_raw_flags = 0;   // u16; allowed mask 0x0100
-    std::uint32_t defender_raw_flags = 0;   // u16; must be zero
+    std::uint32_t defender_raw_flags = 0;   // u16; v1 zero, v2 allowed mask0100
     std::uint32_t unsupported_effects = 0; // explicit declaration, must be zero
 };
 

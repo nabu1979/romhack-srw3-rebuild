@@ -1,0 +1,182 @@
+{
+  "date": "2026-10-18",
+  "method": "read-only authenticated BOOT/generated source and previously approved ordinary-save report",
+  "boot": {
+    "path": "private/project/disc/SLPS_025.30",
+    "bytes": 1232896,
+    "sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "spans": [
+    {
+      "semantic": "producer_entry",
+      "cpu_start": "0x8009426c",
+      "end_exclusive": "0x80094314",
+      "bytes": 168,
+      "sha256": "097658ae75dc0e13629d74e9b8e53c76aa7f8f10d31f2bfee9e156b8cc1beb76"
+    },
+    {
+      "semantic": "descriptor_initialization",
+      "cpu_start": "0x80094314",
+      "end_exclusive": "0x800944b8",
+      "bytes": 420,
+      "sha256": "56aa33f505f8c45d49c6ebeca4a85a02b26d51c82713ec14c30cfa1b23503f1b"
+    },
+    {
+      "semantic": "context_projection",
+      "cpu_start": "0x800944b8",
+      "end_exclusive": "0x80094578",
+      "bytes": 192,
+      "sha256": "d627fa6d121bd26906000c17b95f4b952eb65f303e543cd71fa73ca1febda5a7"
+    },
+    {
+      "semantic": "evasion_modes",
+      "cpu_start": "0x80094578",
+      "end_exclusive": "0x80094678",
+      "bytes": 256,
+      "sha256": "19930d70e597f1fa8ac426661702c2d7f3b44574ee102211cff7e385be827636"
+    },
+    {
+      "semantic": "result_zeroing",
+      "cpu_start": "0x80094674",
+      "end_exclusive": "0x80094770",
+      "bytes": 252,
+      "sha256": "298b7c7997726653d7e60e0f177cfefaf87ac26f23c14c5e600cdf8ce4d31734"
+    },
+    {
+      "semantic": "nonweapon_producer_skip",
+      "cpu_start": "0x800947dc",
+      "end_exclusive": "0x80094a68",
+      "bytes": 652,
+      "sha256": "3831d782db92b6167da0988b90b2b31ffa3943c9fa11827c41c989a243e27e43"
+    },
+    {
+      "semantic": "producer_tail",
+      "cpu_start": "0x80094a58",
+      "end_exclusive": "0x80094c70",
+      "bytes": 536,
+      "sha256": "9d8bbcb2717c2d5d97afffaa3d43da5e8c47971d30e102f56904554529c60c7e"
+    },
+    {
+      "semantic": "descriptor_nonweapon_barrier_skip",
+      "cpu_start": "0x80094c70",
+      "end_exclusive": "0x80094d48",
+      "bytes": 216,
+      "sha256": "4033c6aa0bac205df9cbc9aece6a8e19c2b808936ff8f27e671c887b4b8a69d2"
+    },
+    {
+      "semantic": "primary_before_hit",
+      "cpu_start": "0x8009510c",
+      "end_exclusive": "0x80095254",
+      "bytes": 328,
+      "sha256": "57faa8d67b76bda491bfe9d34c974f864cb67cfc02675c09800a1b91523991ec"
+    },
+    {
+      "semantic": "original_primary_stores_return",
+      "cpu_start": "0x80095758",
+      "end_exclusive": "0x800957a8",
+      "bytes": 80,
+      "sha256": "d3cbff00819d8e24ca518990f46c1473f9916ba07357ee5629c568dfbaabffa4"
+    },
+    {
+      "semantic": "subdispatcher",
+      "cpu_start": "0x800934f4",
+      "end_exclusive": "0x80093538",
+      "bytes": 68,
+      "sha256": "98baaa266e07bce5e50b2177363bf8dfeaefed1649bb363903b4aaa0ff187029"
+    },
+    {
+      "semantic": "commit",
+      "cpu_start": "0x800957a8",
+      "end_exclusive": "0x80095dac",
+      "bytes": 1540,
+      "sha256": "b248219f1c6c86a77487dbf863acdb151ebb26fd76826b6bfc47ebaed6002dd1"
+    },
+    {
+      "semantic": "resource_helper",
+      "cpu_start": "0x80079fc4",
+      "end_exclusive": "0x8007a0d0",
+      "bytes": 268,
+      "sha256": "7bec608b735213a191b2f10100ae2052ab0a2aa45ce2ec5da6c7073749f9df47"
+    },
+    {
+      "semantic": "resource_map_builder",
+      "cpu_start": "0x800b81a4",
+      "end_exclusive": "0x800b84b8",
+      "bytes": 788,
+      "sha256": "a12471264632ebdf5f158a1099e68beeef906ab1f61eaa80ab8c212382e599be"
+    },
+    {
+      "semantic": "hit_morale",
+      "cpu_start": "0x80095bc0",
+      "end_exclusive": "0x80095d80",
+      "bytes": 448,
+      "sha256": "398597edbb388f521917b2c8b98ac30b2254ef71fa975b7bc81637ff12cd4f6e"
+    },
+    {
+      "semantic": "dependent_pilot_enumerator",
+      "cpu_start": "0x8007cea4",
+      "end_exclusive": "0x8007d210",
+      "bytes": 876,
+      "sha256": "53f5ce008dcf74f334d5d73203504b7cdc96bb95ca94555e798dd45e4ff76bde"
+    },
+    {
+      "semantic": "pilot_link_enumerator",
+      "cpu_start": "0x8007d210",
+      "end_exclusive": "0x8007d3d0",
+      "bytes": 448,
+      "sha256": "5c603db02d22d28757d9ab35410cd6af944c1586d43de3ed6ea896f343a0acc4"
+    },
+    {
+      "semantic": "enemy_removal",
+      "cpu_start": "0x8008c2d8",
+      "end_exclusive": "0x8008c3d0",
+      "bytes": 248,
+      "sha256": "253ab1bf65e958dc544e8f5f2dd94de5cb7b1f90b396b162dcfc914e4d85dfc9"
+    },
+    {
+      "semantic": "player_outer_script",
+      "cpu_start": "0x80011360",
+      "end_exclusive": "0x80011390",
+      "bytes": 48,
+      "sha256": "be17854c3cd9df96d5d632fc8ff0b68724557bd155ba7eade2c9d6e5082b63e4"
+    },
+    {
+      "semantic": "animation_to_cleanup_script",
+      "cpu_start": "0x80011e54",
+      "end_exclusive": "0x80011f51",
+      "bytes": 253,
+      "sha256": "55f5495b3aece9c9f88a071562f6d1b0408e3e2c3f5916eca52d765dd9900f44"
+    },
+    {
+      "semantic": "shared_death_script",
+      "cpu_start": "0x800121f4",
+      "end_exclusive": "0x80012238",
+      "bytes": 68,
+      "sha256": "272d4977e1f5bd70cd0aaef9f595733c1b9d840c14b70c981c5c30be446ae789"
+    }
+  ],
+  "generated": {
+    "SLPS_025.30_full_136.c": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+    "SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "SLPS_025.30_full_148.c": "3d70fb835e6799a249493d3d22653ffbf78000db25c82ced04b8a86ac3df9db5",
+    "SLPS_025.30_dispatch.c": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8"
+  },
+  "approved_saved_time_evidence": {
+    "report": "../campaign-mapping-review/gundam-normal-setup-slot10.md",
+    "report_sha256": "a53ec01f5e7005cdcfd19c5071d817b8172dacf2605828cd87c91030a605cf7c",
+    "slot10_sha256": "af772b282824fe967b77f873ffcc1e23fbcc1b22ea1d28ba49c4042086e053cc",
+    "slot11_sha256": "c965d50d808cce9c5dbebd7cf6159a79e79dd1cae135c5320a84e026009b7848",
+    "new_save_reads_this_pass": 0
+  },
+  "limits": [
+    "current-capture/native/ordinary eligibility not implemented here",
+    "nonlethal owner candidate only",
+    "no runtime success claim",
+    "source spans are hashes, not payload exports"
+  ],
+  "inputs_unchanged": true,
+  "runtime_executions": 0,
+  "new_dynamic_captures": 0,
+  "guest_writes": 0,
+  "original_source_writes": 0
+}

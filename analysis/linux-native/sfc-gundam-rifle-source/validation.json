@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "status": "passed",
+  "scope": "Source reader and permanently held qualification subset; not runtime/battle admission",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "synthetic": {
+    "modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "checks_per_mode": 4501,
+    "coordinate_matrix_cases": 4096,
+    "ammo_cases": 257,
+    "malformed_pointer_mount_growth_and_role_cases": true,
+    "output_preserved_on_rejection": true,
+    "unchecked_public_constructor_compile_failures": 2,
+    "log": "tests.log"
+  },
+  "private_sources": {
+    "modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "checks_per_mode": 40,
+    "log": "private-verification.log",
+    "input_buffers_unchanged": true,
+    "files_reread_unchanged": true,
+    "qualification_is_hypothetical_test_data": true,
+    "full_hash_authentication": true,
+    "initial_role_row_and_code_span_pins": 5
+  },
+  "source_dependencies_matching_prior_published_pins": 12,
+  "production_symbol_boundary": {
+    "test_seams_present": false,
+    "fixed_gm_selections_or_derive_actor_present": false
+  },
+  "permanent_held_contracts": [
+    "ordinary_action_and_target_semantics",
+    "enemy_nonweapon_response_semantics",
+    "resource_single_commit",
+    "player_first_result_and_cleanup",
+    "rng_and_restore_lifecycle",
+    "current_capture_reader_binding"
+  ],
+  "battle_ready": false,
+  "ordinary_attack_eligible": false,
+  "effective_response_resolved": false,
+  "source_artifacts": [
+    {
+      "path": ".gitignore",
+      "sha256": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c4a283703196d26d52aa1d29aea95eebddb1f7ebe75146a95bd75de3f2943120"
+    },
+    {
+      "path": "gundam_rifle_source.cpp",
+      "sha256": "1e2336e831a53428e2bfe195c38f542233da879673a8bed6119726f9c0411a70"
+    },
+    {
+      "path": "gundam_rifle_source.hpp",
+      "sha256": "b52ad4bd9a41cf19d3a0eb7bf5c37c41e8011e9d2ed27b555534f8def924b69d"
+    },
+    {
+      "path": "gundam_rifle_test_seam.hpp",
+      "sha256": "d022f36ca14f8e95011100e4f409bf002de5cdd45b31257d8d933a51371147a3"
+    },
+    {
+      "path": "private-verification.log",
+      "sha256": "4dd1e9cc3dd8d34e10d66c6761be52e3c4d33a721070e1ce893adcda168ec6e5"
+    },
+    {
+      "path": "run_tests.sh",
+      "sha256": "f849c03abe30bbe32a7b58f33d93177ed6012b18bff7a8528600ed8cbf3fe1a6"
+    },
+    {
+      "path": "source_provenance.json",
+      "sha256": "aa67a49d8b386a45220bc28c70b73e90ec7fb504cf11f7543d04813f0f3a71ec"
+    },
+    {
+      "path": "test_gundam_rifle_source.cpp",
+      "sha256": "dd7e4ffbb8c44f511adac1152a35be441ee0eee04caee163e3f8f14c6310a67e"
+    },
+    {
+      "path": "test_support.hpp",
+      "sha256": "62f8bb78abceeb09979d130a6d36b42f0fcc48938287b51eb0c02f2f89816984"
+    },
+    {
+      "path": "tests.log",
+      "sha256": "c3fb5a7d27b82cb318a76e0c0bb47126d04bd6a5a170a71812b0ee1bda103bfa"
+    },
+    {
+      "path": "verify_private_sources.cpp",
+      "sha256": "0c9e4a380f27a9b416f06845ab3adec7d1f2ae150ba2a3dd4eda219dcc324bfa"
+    },
+    {
+      "path": "verify_private_sources.sh",
+      "sha256": "99a9cd65d477d03e26924728e7d48e65cc8661d51b98a7556532bb17ab7d30f9"
+    }
+  ],
+  "new_game_or_runtime_executions": 0,
+  "original_input_or_existing_source_writes": 0,
+  "github_writes": 0,
+  "new_license_grants": 0
+}

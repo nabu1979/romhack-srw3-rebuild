@@ -1,0 +1,64 @@
+{
+  "rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "spans": [
+    {
+      "purpose": "initial policy copy",
+      "cpu_start": "0x00A768",
+      "cpu_end_exclusive": "0x00A770",
+      "file_offset": "0x2768",
+      "sha256": "ddc4c5d0d77586f056734bc9a75823ababe2eff840f4c09085a81c3479eb3e50"
+    },
+    {
+      "purpose": "policy00 selection",
+      "cpu_start": "0x02D666",
+      "cpu_end_exclusive": "0x02D6A2",
+      "file_offset": "0x15666",
+      "sha256": "40b0ae5a1f3556893c7fd0fee48faceea0cfaf9b9ddf333955e5c650c3cc404e"
+    },
+    {
+      "purpose": "response0400 construction only; preceding candidate loop not covered by this span",
+      "cpu_start": "0x2d89e",
+      "cpu_end_exclusive": "0x2d8a6",
+      "file_offset": "0x1589e",
+      "sha256": "00ca3b5ff88ffffd90dd0b224beeac6615bb00c8a25c23fc5ae96dd4bed5536d"
+    },
+    {
+      "purpose": "secondary resolution gate",
+      "cpu_start": "0x02D15D",
+      "cpu_end_exclusive": "0x02D1B2",
+      "file_offset": "0x1515d",
+      "sha256": "41e2665ff8e809c040b22b6e0f5edda96fa3d0916c4cb4b3f30ff51eac6d9b6f"
+    },
+    {
+      "purpose": "secondary result clear",
+      "cpu_start": "0x02D53C",
+      "cpu_end_exclusive": "0x02D56D",
+      "file_offset": "0x1553c",
+      "sha256": "b5d83a4a081552cd8024d441a7ac05b874ab740b0a7c839617cc4435d6ca86b4"
+    },
+    {
+      "purpose": "distance versus max range",
+      "cpu_start": "0x2d93e",
+      "cpu_end_exclusive": "0x2d94b",
+      "file_offset": "0x1593e",
+      "sha256": "eb530567d27353ec72ebb58f6d6ba9549c2d271e4d10af3063024890850a90b4"
+    },
+    {
+      "purpose": "range excluded candidate",
+      "cpu_start": "0x2d975",
+      "cpu_end_exclusive": "0x2d982",
+      "file_offset": "0x15975",
+      "sha256": "c7a7ec2c413eb0ffe5cc06fc28d6699f4e8d1d78a1414e520f0f48d8d05370fc"
+    },
+    {
+      "purpose": "no valid candidates and no unavailable resource flag",
+      "cpu_start": "0x2d9f4",
+      "cpu_end_exclusive": "0x2da6c",
+      "file_offset": "0x159f4",
+      "sha256": "f373a7f60523fa0a5de94b72493951edc8015e94094c72d77ae9a6b0138d8099"
+    }
+  ],
+  "runtime_connected": false,
+  "source_policy_current_continuity_proven": false,
+  "no_game_bytes_included": true
+}

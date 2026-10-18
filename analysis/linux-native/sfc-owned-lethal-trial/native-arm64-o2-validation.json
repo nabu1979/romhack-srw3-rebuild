@@ -1,0 +1,66 @@
+{
+  "validated_at_utc": "2026-10-18T17:33:41.912146+00:00",
+  "architecture": "aarch64 under official Debian qemu-user",
+  "profile": "experimental-two-owned-enemy-v1",
+  "binary_sha256": "eb7cb86cda0226d628cb9012389f86970738b79a27c4f3b7560dbe2796a9204f",
+  "build_validation_sha256": "cd39c496d167386e5da1c6e47216fc8447dc77949088d37eae628881ff70f748",
+  "scope": "First source-qualified SFC owned exchange on existing private ARM64 trial basis",
+  "run": "lethal-arm64-o2-run003",
+  "exit_code": 0,
+  "exit_evidence": "normal-control runner exit0; busy quit acknowledgement is not acknowledgement success",
+  "owned_completed": 1,
+  "reference_completed": 0,
+  "cleanup_completed": 1,
+  "runtime_log_sha256": "7d767b8a6c988cd3dc3bf5a916a2552426b48484ff8f8ddbd7f5754e706cf13c",
+  "host_lifecycle_events": [
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1"
+  ],
+  "new_guest_value_logging": false,
+  "visible_result": {
+    "fixed_enemy_hp_after": 443,
+    "fixed_enemy_en_after": 91,
+    "gm_hp_after": 900,
+    "gm_en_after": 80,
+    "normal_next_counter_prompt_reached": true
+  },
+  "fixture_sha256": "7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125",
+  "fixture_kind": "one-time explicit test seed; not product seed policy",
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "original_state_unchanged": true,
+  "screenshot_sha256": {
+    "next_prompt.png": "474b413c4208d1ddda020b24b58f3064b0de19536b371d21f6574e3b9debc959",
+    "frame_240.png": "e90eb65ba3ad3a59d62139d12b0cf81b22e5cca0fd65b4be0d4089795356562f",
+    "frame_180.png": "33c910e53227722beaef5f2db76761b9e5c5e6e14bdda843d9d5f1ffdd8d5aa4",
+    "frame_120.png": "73954a1ff29e9fbc48900761efd84c5b2971a8b7b43c1e41e5f2ff2f894beb71",
+    "frame_060.png": "0f62e731866ca5629491d1cb617cb931207095ffec1ca87ebd9df06d7c7e2a20"
+  },
+  "limits": [
+    "QEMU runtime was slow; no physical handheld performance or compatibility claim",
+    "Only first owned exchange tested on ARM64; x86 later-turn result does not prove ARM continuation",
+    "No full SFC roster/campaign or Square integration in this binary",
+    "No newly delivered package from this experimental binary"
+  ],
+  "optimization": {
+    "direct_translation_units": 457,
+    "recompiled_O2": 440,
+    "already_O2_reused": 17,
+    "auxiliary_libraries": "unchanged existing settings",
+    "new_direct_dependencies": false,
+    "new_symbol_versions": false
+  },
+  "preceding_trials": [
+    {
+      "run": "lethal-arm64-o2-run001",
+      "exit_code": 0,
+      "visible_result": "enemy443/800, GM900/900 and next prompt",
+      "lifecycle_counters": "not enabled, not used as count evidence"
+    },
+    {
+      "run": "lethal-arm64-o2-run002",
+      "exit_code": 0,
+      "lifecycle": "admitted only; stdin EOF ended at fixed240-second capture before cleanup; not completion evidence"
+    }
+  ],
+  "performance_claim": "No controlled benchmark or physical-handheld performance claim. QEMU under concurrent builds."
+}

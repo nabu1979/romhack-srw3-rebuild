@@ -1,0 +1,21 @@
+{
+  "modes": [
+    "O0",
+    "O2",
+    "ASan+UBSan"
+  ],
+  "checks_per_mode": 112,
+  "authenticated_private_inputs": true,
+  "live_facts": "hypothetical declarations, not runtime capture",
+  "declared_core_damage": 725,
+  "declared_core_hit": 124,
+  "runtime_ready": false,
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "ui_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "kernel_profile": "directional v2; explicit critical-bit projection",
+  "independent_arithmetic_crosscheck": {
+    "core_damage": 725,
+    "core_hit": 124,
+    "critical_delta": 14
+  }
+}

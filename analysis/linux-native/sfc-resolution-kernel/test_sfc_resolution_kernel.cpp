@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: MIT
+// Historical notice for pre-existing portions: SPDX-License-Identifier: MIT.
+// That prior permission is retained, not revoked. The 2026-10-18 directional-v2
+// additions are a private prototype and carry no new third-party permission.
+// The historical notice does not grant MIT permission for those new additions.
 #include "sfc_resolution_kernel.hpp"
 #include "saved_vectors.hpp"
 
@@ -10,6 +13,7 @@
 #include <iostream>
 #include <limits>
 #include <type_traits>
+#include <tuple>
 
 namespace r = srw3::sfc_resolution;
 namespace {
@@ -267,7 +271,7 @@ void expect_rejection(const r::Input& in, r::Error expected_error, std::uint32_t
 void failure_tests() {
     auto in = neutral();
     for (auto unknown : {0u, 2u, 0xffffffffu}) {
-        in.profile = static_cast<r::Profile>(unknown);
+        in.profile = static_cast<r::Profile>(unknown==2u?3u:unknown);
         expect_rejection(in, r::Error::unknown_profile);
         in = neutral(); in.neutral_evidence = static_cast<r::NeutralEvidence>(unknown);
         expect_rejection(in, r::Error::undeclared_neutral_context);
@@ -430,6 +434,18 @@ void continuation_test() {
     }
 }
 
+auto result_fields(const r::Result& v){return std::tie(v.resolution_origin,v.critical_origin,v.hit,v.natural_critical,v.heat,v.heat_applied,v.doubled,v.draw_count,v.pointer_before,v.pointer_after,v.hit_raw_word,v.hit_remainder,v.delta_before_half,v.effective_delta,v.critical_threshold,v.critical_raw_word,v.critical_low_byte);}
+void directional_profile_tests(){
+ {auto v=neutral();v.profile=r::Profile::sfc_ordinary_directional_flags_v2;expect_rejection(v,r::Error::unknown_status_encoding);}
+ {auto v=neutral();v.profile=r::Profile::sfc_ordinary_directional_flags_v2;v.status_encoding=r::StatusEncoding::sfc_status_and_critical_bit_projection_v2;v.defender_raw_flags=0x140u;expect_rejection(v,r::Error::unsupported_raw_flags);}
+ for(unsigned hit=0;hit<256;++hit)for(unsigned flag:{0u,0x100u})for(unsigned pointer=0;pointer<128;pointer+=2){
+ auto legacy=neutral();legacy.adjusted_hit=hit;legacy.attacker_raw_flags=flag;auto a=synthetic_state(pointer),b=a;r::Result x{},y{};
+ CHECK(r::resolve_ordinary(legacy,a,x)==r::Error::none);
+ auto directional=legacy;directional.profile=r::Profile::sfc_ordinary_directional_flags_v2;directional.status_encoding=r::StatusEncoding::sfc_status_and_critical_bit_projection_v2;directional.defender_raw_flags=0x100;
+ CHECK(r::resolve_ordinary(directional,b,y)==r::Error::none);check_state(a,b);CHECK(result_fields(x)==result_fields(y));
+ }
+ for(unsigned bit=0;bit<16;++bit)if(bit!=8){auto v=neutral();v.profile=r::Profile::sfc_ordinary_directional_flags_v2;v.status_encoding=r::StatusEncoding::sfc_status_and_critical_bit_projection_v2;v.defender_raw_flags=1u<<bit;expect_rejection(v,r::Error::unsupported_raw_flags);}
+}
 } // namespace
 
 int main() {
@@ -440,6 +456,7 @@ int main() {
     failure_tests();
     replay_saved();
     continuation_test();
+    directional_profile_tests();
     std::cout << "PASS: " << synthetic_resolutions << " synthetic resolutions; "
               << rejected_calls << " failure-atomic rejections; 16449 ring steps; "
               << "240 saved hit/RNG projections + 10 saved critical cases; "
