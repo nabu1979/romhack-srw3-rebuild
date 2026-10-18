@@ -1,0 +1,13 @@
+=== synthetic debug ===
+synthetic_checks=514 runtime_ready=false fake_arithmetic=true
+=== original-input debug ===
+private_checks=170 inputs_unchanged=true runtime_ready=false declared_host_facts_only=true
+=== synthetic optimized ===
+synthetic_checks=514 runtime_ready=false fake_arithmetic=true
+=== original-input optimized ===
+private_checks=170 inputs_unchanged=true runtime_ready=false declared_host_facts_only=true
+=== synthetic sanitized ===
+synthetic_checks=514 runtime_ready=false fake_arithmetic=true
+=== original-input sanitized ===
+private_checks=170 inputs_unchanged=true runtime_ready=false declared_host_facts_only=true
+production_double_absent=true private_state_compile_rejections=2

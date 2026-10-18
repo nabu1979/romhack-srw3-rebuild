@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-18",
+  "scope": "pure authored one-shot nonlethal player-first owner; no guest reader/runtime connection",
+  "author_sha256": {
+    "gundam_rifle_owner.hpp": "1e0e5967836d3fd8764bed78f339d57b8c50a2b7b4e8e05b19819bf3855b7fed",
+    "gundam_rifle_owner.cpp": "e43e59e7c9175704a2944c21e09839609f8769dd0734f8a5d3ac53aa92e9d46c",
+    "test_support.hpp": "7ae4d2845a4ff648ea398c8a3f659b2efa904fdd9ec5f5fd01ec3fe85e12089c",
+    "test_arithmetic_double.cpp": "4bcd2c928551c3e84a6728c854da8f65429aee779e58ed1903d69056b5c13170",
+    "test_owner.cpp": "995510bbf3da223cfe0b7a32e303500d54dd6967661c512439a42e96ef2204d4",
+    "test_private.cpp": "fd6e4f6748552c085f8a43fa7d32bd97910220a5c017e35d80f29eac83ad23a3",
+    "run_tests.sh": "255ce4ffd19c402d6a6566d351e5fbe2a03eb34be576ca50abfab6cfb6baf1b2",
+    "tests.log": "5ad60c63da125684d7c668d2365497b9fb4ccd1d4fb17ac093609fd1239867db",
+    "README.md": "d0a9315125cba34078558a9082e8a9201190307a85efb76eb77ea8c99ebe751d"
+  },
+  "dependency_sha256": {
+    "sfc-gundam-rifle-arithmetic/gundam_rifle_arithmetic.hpp": "0110dcf96215999d9b0f710bfcd34952f683e18452c3c3740d2429f59009ef66",
+    "sfc-gundam-rifle-arithmetic/gundam_rifle_arithmetic.cpp": "5c797e2d258c11d7d42910385005b3862b85746ad33a5f9a808d0068e462b89c",
+    "sfc-gundam-rifle-source/gundam_rifle_source.hpp": "b52ad4bd9a41cf19d3a0eb7bf5c37c41e8011e9d2ed27b555534f8def924b69d",
+    "sfc-gundam-rifle-source/gundam_rifle_source.cpp": "1e2336e831a53428e2bfe195c38f542233da879673a8bed6119726f9c0411a70",
+    "sfc-gundam-rifle-source/test_support.hpp": "62f8bb78abceeb09979d130a6d36b42f0fcc48938287b51eb0c02f2f89816984",
+    "sfc-one-sided-packet/one_sided_packet.hpp": "4588a7a1175dae3f6b90650c2e7028fb5c61327558d8c92efaaf2b5c88fe0b8b",
+    "sfc-one-sided-packet/one_sided_packet.cpp": "0a37c63c7722358db9b445929762f2ca3fb0ba06ade22175330cad45c636fce8",
+    "sfc-owned-packet/sfc_owned_packet.hpp": "90b18543618402f13b10fc8275241f27bf8aae33e5d8c17f62d3b43d1ab3a252",
+    "sfc-owned-packet/sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+    "sfc-resolution-kernel/sfc_resolution_kernel.hpp": "9fc3d0f7913ffc0adc8a974b98bde2d65d2b3e6ceaeb7ce9110b5a6371019d69",
+    "sfc-resolution-kernel/sfc_resolution_kernel.cpp": "166e079188e8e77a48a9597e99a46a04c455cbdb2c5456a857aae5501bc45b79",
+    "sfc-resolution-kernel/directional-v2.md": "830fbbc843a29d86c7f68f538051febb84cee1adb3d999b75885e382e193c47d",
+    "sfc-core/sfc_core.hpp": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445",
+    "sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb",
+    "sfc-prepared-input/sfc_prepared_input.hpp": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560",
+    "sfc-prepared-input/sfc_prepared_input.cpp": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981",
+    "scene1-source-adapter/scene1_source_adapter.hpp": "b20a3f5fb95144c692b56a3ac691e2dd455480d84e871eb32924c99c0e7e0485",
+    "scene1-source-adapter/scene1_source_adapter.cpp": "0b80d2c8b32bc430ad21c3da1855b6342c47492ad444f00707f1235bf9680dd6",
+    "scene1-actor-mapping/scene1_actor_mapping.hpp": "59ae035253f8cbee90e60f6212ecff8a39b71ec8e1adbedf3b547a4e81b34e3a",
+    "scene1-actor-mapping/scene1_actor_mapping.cpp": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834",
+    "sfc-growth-input/sfc_growth_input.hpp": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+    "sfc-growth-input/sfc_growth_input.cpp": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "sfc-mech-input/sfc_mech_input.hpp": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f",
+    "sfc-mech-input/sfc_mech_input.cpp": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+    "sfc-fixed-exchange/sha256.hpp": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+    "gundam-player-first-contract/README.md": "f7a2f3c35b2b49be7a33b036dfb855a2f8a6d12e195233d66587bca001262507",
+    "gundam-player-first-contract/rifle-resource.md": "6fbfb99c70cbce4602e3b589d9f4ee1efa0524be1464e151a2d4bb466fda511e",
+    "gundam-player-first-contract/source-evidence.json": "1555a4d4292604d62baa037d8ea76dc588a4d480b3bee830f0ae21c906cd991e"
+  },
+  "tests": {
+    "modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "synthetic_checks_each": 514,
+    "private_original_input_checks_each": 170,
+    "private_state_compile_rejections": 2,
+    "production_test_double_absent": true
+  },
+  "input_sha256": {
+    "SFC": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "UI_BOOT": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "runtime_ready": false,
+  "facts_are_host_declarations": true,
+  "guest_executions": 0,
+  "new_dynamic_observations": 0,
+  "original_file_modifications": 0,
+  "new_license_grants": 0
+}
