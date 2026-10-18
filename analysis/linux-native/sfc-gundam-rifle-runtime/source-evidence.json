@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-18",
+  "kind": "authored read-only source-bound semantics; no game bytes",
+  "input_sha256": {
+    "SFC": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "UI_BOOT": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "sfc_spans": [
+    {
+      "label": "Amuro initial roster",
+      "file_start": "0x302e8",
+      "size": 4,
+      "sha256": "e9e37a6081f7c21817c1ba7d452b84c410414ae4e411b5d7656d1745bb15e282"
+    },
+    {
+      "label": "Amuro explicit placement",
+      "file_start": "0x30314",
+      "size": 4,
+      "sha256": "e7f5b394a7eab08d6f61927434a3c27f1b71c095f1055dbf407ade84ec24487e"
+    },
+    {
+      "label": "friendly placement and flag preparation",
+      "file_start": "0xacdf",
+      "size": 140,
+      "sha256": "33ef923ee5b11c6090e76287b74c23225f5673ff0c31e4f4d1e3436a72e3d04d"
+    },
+    {
+      "label": "friendly builder",
+      "file_start": "0x2511",
+      "size": 305,
+      "sha256": "3726e4f5eca3a4aff7bef3a92dd4bb634b979e736ce9693d91676e59bec904c2"
+    },
+    {
+      "label": "terrain flag return domain",
+      "file_start": "0x174ca",
+      "size": 198,
+      "sha256": "7d72b3dded3e664c48a0e989b4e6307109d86c1bd95f64307d45a4e284f4d0a8"
+    },
+    {
+      "label": "primary working-hit status and capability adjustments",
+      "file_start": "0x15a6c",
+      "size": 67,
+      "sha256": "9d3886a2e2bd4f79c28068b78f7ec54bfd23e4de51a6b6e224832b9aa8c969b7"
+    },
+    {
+      "label": "Gundam unit capability prefix",
+      "file_start": "0x215dc",
+      "size": 8,
+      "sha256": "6cc45e8c5448adf57c2f210de5531ab5700eaf991527b01f9c93a36857ea9896"
+    },
+    {
+      "label": "Dra-C unit capability prefix",
+      "file_start": "0x22197",
+      "size": 8,
+      "sha256": "08b0a139a3866f4849c20d17af7fa6d0f4d9b9c1d4d68beee8e9e7bae0d962fd"
+    }
+  ],
+  "ps1_spans": [
+    {
+      "label": "temporary move-coordinate producer",
+      "cpu_start": "0x80090090",
+      "cpu_end_exclusive": "0x80090180",
+      "sha256": "fed27da0e25ef8b8f966e355bfe6696c487e658e8c1b1388597d436d2ab4cd50"
+    },
+    {
+      "label": "temporary move-coordinate restore consumer",
+      "cpu_start": "0x80093380",
+      "cpu_end_exclusive": "0x80093444",
+      "sha256": "43dfff5284620611fd3821e88793c1333995243a1a4eae3f34a07f4b88858485"
+    },
+    {
+      "label": "other shared-coordinate writer",
+      "cpu_start": "0x800a4eb0",
+      "cpu_end_exclusive": "0x800a4f30",
+      "sha256": "e5fa20a19e06dbe2c9f32f202586d466f834df100268b79d61320e09a896674e"
+    },
+    {
+      "label": "two unit menu caller tables",
+      "cpu_start": "0x8001119c",
+      "cpu_end_exclusive": "0x8001122d",
+      "sha256": "f05006b2ceae7b1cac40f7cf93ae59bf85f915514ab9b4c74f7d9ad408c7c3ff"
+    },
+    {
+      "label": "two attack callers",
+      "cpu_start": "0x80011282",
+      "cpu_end_exclusive": "0x80011388",
+      "sha256": "25ce976535c95e6e09406a37011596ea01ee777b59804fa01bd1c099a8d563e1"
+    },
+    {
+      "label": "ordinary PS1 hit source",
+      "cpu_start": "0x8007b17c",
+      "cpu_end_exclusive": "0x8007b598",
+      "sha256": "f0047c25fc7dc0f3880665038a0c9aee19fcf84c841752f2cf12b459a9bfaa1e"
+    }
+  ],
+  "initial_role": {
+    "player_unit": 39,
+    "player_pilot": 3,
+    "player_level": 8,
+    "player_critical_bit": 0,
+    "enemy_unit": 135,
+    "enemy_pilot_candidates": [
+      161,
+      169
+    ],
+    "enemy_critical_bit": 256,
+    "enemy_policy": 0,
+    "scope": "initial source role only, current continuity not supplied by this metadata"
+  },
+  "neutral_working_hit": {
+    "defender_capability": 0,
+    "attacker_status": 0,
+    "defender_status": 0,
+    "working_hit_unchanged_when_these_conditions_hold": true,
+    "current_neutral_state_established": false
+  },
+  "stationary": {
+    "ps1_general_action_origin_established": false,
+    "temporary_coordinate_pair_usable": false,
+    "approved_slot10_sha256": "af772b282824fe967b77f873ffcc1e23fbcc1b22ea1d28ba49c4042086e053cc",
+    "slot10_source_identified_coordinate_pair": [
+      15,
+      10
+    ],
+    "slot10_selected_actor": 10,
+    "slot10_selected_position": [
+      6,
+      20
+    ],
+    "exact_historical_host_input_sequence_available": false,
+    "new_phase_bounded_fixture_pending": false,
+    "fresh_fixture": {
+      "bytes": 1440063,
+      "sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+      "provenance": "../gundam-fresh-phase-fixture",
+      "private_host_requests_sha256": "ed7df626cfd206a786f2916ee5a431ebbbf9494d29ecf1c6d55e4f854b614237",
+      "host_requests": 64,
+      "current_source_checkpoint_verified": true,
+      "old_input_trace_reconstructed": false,
+      "general_movement_producer_proved": false
+    }
+  },
+  "game_execution": false,
+  "new_dynamic_observation": false,
+  "original_modifications": false
+}

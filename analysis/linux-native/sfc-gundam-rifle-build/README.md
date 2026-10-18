@@ -1,0 +1,67 @@
+# Dedicated native rifle trial build
+
+Private experimental build, no new license grant. This builds one source-qualified
+player-first Gundam rifle encounter from the verified new phase fixture. It is
+not a product package, complete campaign implementation or combined Square build.
+
+Eight translation units replace main, five generated game shards and the two
+restore files in a frozen 449-object native O2 base. Seventeen authored components
+are added. Original inputs and prior combined binaries remain preserved.
+Generated game source and binaries are private outputs only.
+
+The replaced game shards are pristine-original plus rifle hooks. They do not
+compose every prior visual-skip hook; consequently Square is unsupported in this
+trial and the harness sends only a normal one-frame Circle. The prior verified
+SFC/visual combined build remains separate. Any later combined build requires a
+new explicit composition and regression test, not reuse of this result.
+
+Main reset notifications occur at actual session boot before clock reset and at
+rollback apply. Ordinary disk-restore reanchoring retains the separate successful
+blob receipt; ordinary host-pause presentation reanchoring and shutdown receive
+no added reset call. Original main bytes can be restored by removing precisely
+the declaration and two additions.
+
+The control harness uses the copied new-phase slot10, the previously authenticated
+ordinary_hits RNG fixture, composed screenshots, Circle and quit. It reads fixed
+admission/cleanup outcome categories, not new guest values or observer logs.
+A strict guard rejection or timeout is failure, never an unsupported fallback.
+Build success is separate from run success and neither implies actual handheld
+performance or full game support.
+
+Read-only builder review identified and resolved a moved-main local-include path
+problem: the exact prior main source directory is included, and its host inline
+companion plus GL inline file are pinned before and after compilation. The final
+review found no remaining source-level blocker for the normal Circle-only trial.
+Main seam round-trip and changed-input rejection passed an independent local test.
+The build result reports only tracked inputs unchanged, not a claim that every
+implicit toolchain/library input is content-addressed. Runtime execution remains
+a separate acceptance step.
+
+## First actual run
+
+All 25 new translation units compiled and 466 objects linked, with 441 reused,
+8 replaced and 17 added. Input pins remained unchanged. Binary identity is in
+build-validation.json. The actual first trial then refused at restore-commit
+with the backend overlay/capture/compiler category, before any battle admission.
+Exit86, admissions0 and cleanups0 mean the run failed. The exact source-level
+restore/backend boundary is being investigated without new guest-value logging.
+No successful rifle gameplay or final damage is claimed from this run.
+
+Source review identified run001's cause: overlay_cache=true initializes the
+loader (active=1), even when PSX_OVERLAY_AUTOCOMPILE_OFF prevents external
+compilation. The new strict static-only guard correctly refused that configuration.
+The existing overlay_cache=false path omits deferred loader/capture/compiler
+initialization; their fresh-process inactive defaults satisfy the same guard at
+restore and native callsites. No guard relaxation or runtime code change is used.
+
+The second run uses a new config beside the original project game.toml, changing
+only overlay_cache=true to false and preserving all relative-path resolution.
+Original SHA-256: 0ace8bb38b609453a88359c6e97e650c52e7116187d252b613cd2119aebc041b.
+Static config SHA-256: 5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86.
+This source diagnosis is separate from the second run's result.
+
+With static-only configuration, run002 passed successful restore and one battle
+admission. It then refused at the evasion boundary, before publication/cleanup.
+This remains a failed trial (exit86, admissions1, cleanups0). The composed pre-battle
+image shows the intended Gundam/Amuro rifle and enemy-counter-unavailable fixture;
+it does not establish an SFC result. See native-static-validation.json.

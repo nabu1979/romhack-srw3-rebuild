@@ -1,0 +1,22 @@
+{
+  "schema": "srw-rifle-native-trial-v1",
+  "binary_sha256": "cb6822604c93d26e4e1dd2ed3377c451c0c54b6be54f0a7d9e7ec35a33ffbedb",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "failure": "RuntimeError: process exited before cleanup",
+  "exit_code": 86,
+  "admissions": 1,
+  "cleanups": 0,
+  "rejected": true,
+  "inputs_unchanged": true,
+  "success": false,
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "guard_site": "evasion",
+  "guard_reason": "evasion boundary",
+  "source_diagnosis_pending": true,
+  "runtime_log_sha256": "92b145c650125f0d1209151dadad7e9392738116c62605f2649b0f20d2726d41",
+  "game_battle_completed": false,
+  "before_image_sha256": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+  "before_image_review": "Gundam/Amuro L8 rifle HP1500/1500 EN100/100 morale100 against Dopp II soldier L4 HP800/800 EN96/100 morale100 counter unavailable"
+}

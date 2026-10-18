@@ -1,0 +1,16 @@
+=== reader debug ===
+checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+=== bridge debug ===
+checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+=== reader optimized ===
+checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+=== bridge optimized ===
+checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+=== reader sanitized ===
+checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+=== bridge sanitized ===
+checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+ordinary_hits.rng: O0/O2/ASan+UBSan each379 checks; ordinary source outcome725, enemy endpoint75, rifle9, terminal cleanup in synthetic callsite sequence.
+Python source tests:6 checks each normal/-O.
+Prepared syntax-only compilation:5 generated C shards + boot_state.c + savestate.c.
+No game execution.
