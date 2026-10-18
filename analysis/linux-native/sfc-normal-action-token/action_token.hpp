@@ -1,0 +1,62 @@
+#pragma once
+// Private prototype additions; no new license grant.
+#include "../sfc-profile-session-production/profile_session.hpp"
+#include <array>
+#include <cstddef>
+#include <cstdint>
+#include <vector>
+
+namespace srw3::normal_action_token {
+namespace life = profile_session_production;
+constexpr bool native_ready = false;
+constexpr std::uint32_t before_pc = 0x80069ad4u, after_pc = 0x80069af4u;
+struct Memory { const std::uint8_t* bytes=nullptr; std::size_t size=0; };
+enum class Error { none, source, memory, frame, sequence, lineage, result, exhausted };
+enum class Stage { idle, selecting, attack_selection_pending };
+enum class Event { none, created, advanced, discarded, attack_selection_pending };
+enum class Reason { none, unsupported_path, cancelled, changed_actor, changed_lifetime,
+                    card_operation, progress_replaced, movement, reset_or_restore };
+struct Receipt { Event event=Event::none; Reason reason=Reason::none; std::uint64_t serial=0; };
+bool equal(const Receipt&,const Receipt&) noexcept;
+class Source {
+    bool verified_=false; std::vector<std::uint8_t> boot_;
+    friend Error authenticate(const std::vector<std::uint8_t>&,Source&) noexcept;
+    friend class Recognizer;
+public: bool verified() const noexcept { return verified_; }
+};
+Error authenticate(const std::vector<std::uint8_t>&,Source&) noexcept;
+struct Pending {
+    bool active=false;
+    std::uint32_t script=0,operand=0,sp=0,depth=0,logical=0;
+    std::array<std::uint32_t,32> stack{};
+};
+// Read-only diagnostic state, never a restore or admission capability.
+struct View {
+    Stage stage=Stage::idle; std::uint64_t serial=0,boot=0,progress=0,operation=0,epoch=0;
+    std::uint32_t next_script=0,depth=0,vm_sp=0,metadata=0,map=0,actor=0,x=0,y=0;
+    std::array<std::uint32_t,32> stack{};
+    std::array<std::uint8_t,16> record{};
+    bool primary_bound=false;
+    Pending pending{};
+};
+bool equal(const View&,const View&) noexcept;
+class Recognizer {
+    // Borrow the ONE running Lifetime; no seed, ring mutation or battle API.
+    const life::Lifetime& life_; const Source source_; View state_{};
+    bool source_matches(Memory) const noexcept;
+    bool same_lifetime() const noexcept;
+public:
+    Recognizer(const life::Lifetime& lifetime,const Source& source):life_(lifetime),source_(source){}
+    Recognizer(const Recognizer&)=delete; Recognizer& operator=(const Recognizer&)=delete;
+    Recognizer(Recognizer&&)=delete; Recognizer& operator=(Recognizer&&)=delete;
+    const View& view() const noexcept { return state_; }
+    // Errors preserve host state/out and require caller fail-stop. Successful
+    // discard deliberately revokes a candidate. Neither changes guest or RNG.
+    Error before(Memory,const std::uint32_t* g,std::uint32_t pc,Receipt&) noexcept;
+    Error after(Memory,const std::uint32_t* g,std::uint32_t pc,Receipt&) noexcept;
+    // Host must call BEFORE card/reset/movement effects. No token serialization.
+    void invalidate(Reason,Receipt&) noexcept;
+    // There is deliberately no consume/qualify/allow_battle API. 11BA5 is only
+    // the pending handoff point, and the next unimplemented command discards it.
+};
+}

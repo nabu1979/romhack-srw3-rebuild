@@ -1,0 +1,21 @@
+{
+  "schema": "normal-action-token-validation-v1",
+  "native_ready": false,
+  "guest_execution": false,
+  "pure_candidate_endpoint": "80011BA5 attack_selection_pending",
+  "checks_per_mode": 2038,
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan+UBSan"
+  ],
+  "source_checks": 57,
+  "frozen_source_checks": {
+    "firstmenu": 300,
+    "attack_selection": 333
+  },
+  "rng_mutation": false,
+  "battle_capability": false,
+  "original_inputs_preserved": true,
+  "new_license_grant": false
+}
