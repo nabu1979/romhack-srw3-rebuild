@@ -1,0 +1,19 @@
+{
+  "schema": "ordinary-source-evaluation-pins-v3",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-attack-token-v2/artifact-manifest.json": "62983bc82bdd21cb249ae3e2526fecdf7d0b1f5e5de87673d8d7bd6e91ceb883",
+    "public/sfc-normal-attack-selection-plan/verify_sources.py": "f63ba917a3020d3c476648984ae85c6d74e561208abd4f133b0b90c642562816",
+    "public/sfc-normal-attack-selection-plan/artifact-manifest.json": "10451865242a563ac3170384f9c72b9a736bb87e89522e90035b8db1e88e32d6"
+  },
+  "resource": {
+    "sha256": "77adaac8dac57fc89dd36d74dfbdb856a16b45acbc9f7dde3545402d281106b2",
+    "length": 53889,
+    "read_only_existing_disc": true
+  },
+  "scope_carrier": {
+    "offset": "0x12cbcc",
+    "size": 244,
+    "sha256": "442b82374b5956e778449c48f2d6b8e4c8ecfdaa34cc447c62ccd2508b847cad"
+  }
+}

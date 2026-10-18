@@ -1,0 +1,10 @@
+{"checks": 1377, "guest_execution": false, "native_ready": false, "response_selection_retained": true, "runtime_capture": false, "schema": "normal-target-response-source-v1"}
+{"checks": 2073, "guest_execution": false, "native_ready": false, "nodes": 199, "schema": "normal-attack-token-source-v3"}
+=== action-token debug ===
+PASS 30376 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+=== action-token optimized ===
+PASS 30376 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+=== action-token sanitized ===
+PASS 30376 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+{"checks": 1377, "guest_execution": false, "native_ready": false, "response_selection_retained": true, "runtime_capture": false, "schema": "normal-target-response-source-v1"}
+{"checks": 2073, "guest_execution": false, "native_ready": false, "nodes": 199, "schema": "normal-attack-token-source-v3"}

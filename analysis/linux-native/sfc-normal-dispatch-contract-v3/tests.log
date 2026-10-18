@@ -1,0 +1,44 @@
+test_branch_relation_survives_boolean_delay_write (__main__.Tests.test_branch_relation_survives_boolean_delay_write) ... ok
+test_branch_uses_pre_delay_condition (__main__.Tests.test_branch_uses_pre_delay_condition) ... ok
+test_break_rejects_success (__main__.Tests.test_break_rejects_success) ... ok
+test_delay_slot_return_overwrite (__main__.Tests.test_delay_slot_return_overwrite) ... ok
+test_destructive_slti_is_not_index_relation (__main__.Tests.test_destructive_slti_is_not_index_relation) ... ok
+test_empty_loop_is_unresolved (__main__.Tests.test_empty_loop_is_unresolved) ... ok
+test_jalr_captures_target_before_delay (__main__.Tests.test_jalr_captures_target_before_delay) ... ok
+test_load_delay_in_jump_slot_rejected (__main__.Tests.test_load_delay_in_jump_slot_rejected) ... ok
+test_load_delay_rejected (__main__.Tests.test_load_delay_rejected) ... ok
+test_load_with_independent_delay (__main__.Tests.test_load_with_independent_delay) ... ok
+test_memory_origin_store_alias (__main__.Tests.test_memory_origin_store_alias) ... ok
+test_no_backward_load_inference_across_jump (__main__.Tests.test_no_backward_load_inference_across_jump) ... ok
+test_non_destructive_slti_relation (__main__.Tests.test_non_destructive_slti_relation) ... ok
+test_original_identity_mandatory (__main__.Tests.test_original_identity_mandatory) ... ok
+test_signed_exact_memory (__main__.Tests.test_signed_exact_memory) ... ok
+test_signextended_mask_is_not_return (__main__.Tests.test_signextended_mask_is_not_return) ... ok
+test_unknown_call_recorded_not_claimed_proven (__main__.Tests.test_unknown_call_recorded_not_claimed_proven) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.002s
+
+OK
+test_branch_relation_survives_boolean_delay_write (__main__.Tests.test_branch_relation_survives_boolean_delay_write) ... ok
+test_branch_uses_pre_delay_condition (__main__.Tests.test_branch_uses_pre_delay_condition) ... ok
+test_break_rejects_success (__main__.Tests.test_break_rejects_success) ... ok
+test_delay_slot_return_overwrite (__main__.Tests.test_delay_slot_return_overwrite) ... ok
+test_destructive_slti_is_not_index_relation (__main__.Tests.test_destructive_slti_is_not_index_relation) ... ok
+test_empty_loop_is_unresolved (__main__.Tests.test_empty_loop_is_unresolved) ... ok
+test_jalr_captures_target_before_delay (__main__.Tests.test_jalr_captures_target_before_delay) ... ok
+test_load_delay_in_jump_slot_rejected (__main__.Tests.test_load_delay_in_jump_slot_rejected) ... ok
+test_load_delay_rejected (__main__.Tests.test_load_delay_rejected) ... ok
+test_load_with_independent_delay (__main__.Tests.test_load_with_independent_delay) ... ok
+test_memory_origin_store_alias (__main__.Tests.test_memory_origin_store_alias) ... ok
+test_no_backward_load_inference_across_jump (__main__.Tests.test_no_backward_load_inference_across_jump) ... ok
+test_non_destructive_slti_relation (__main__.Tests.test_non_destructive_slti_relation) ... ok
+test_original_identity_mandatory (__main__.Tests.test_original_identity_mandatory) ... ok
+test_signed_exact_memory (__main__.Tests.test_signed_exact_memory) ... ok
+test_signextended_mask_is_not_return (__main__.Tests.test_signextended_mask_is_not_return) ... ok
+test_unknown_call_recorded_not_claimed_proven (__main__.Tests.test_unknown_call_recorded_not_claimed_proven) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.002s
+
+OK

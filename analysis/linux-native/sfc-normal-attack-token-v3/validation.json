@@ -1,0 +1,20 @@
+{
+  "schema": "normal-attack-token-validation-v3",
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan UBSan"
+  ],
+  "checks_each": 30376,
+  "source_checks": 2073,
+  "frozen_response_source_checks": 1377,
+  "source_evaluated_nodes": 199,
+  "source_main_cases": 254,
+  "source_main_checks": 2107,
+  "nodes": 199,
+  "native_ready": false,
+  "battle_api": false,
+  "game_execution": false,
+  "resource_extracted": false,
+  "originals_unchanged": true
+}
