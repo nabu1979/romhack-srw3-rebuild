@@ -25,7 +25,7 @@ The ARM64 and x86 GL-free runs both displayed GM HP900→564 and enemy HP800→4
 
 ## Remaining interface before a game-connected shadow calculation
 
-1. Prove how caller s6, s1, s2 and the loaded record pointer select the two immutable battle participants, and the lifetime of that association across the CPS continuation chain.
+1. Prove how caller s6, s1, s2 and the loaded record pointer select the action/receiving participant association, including an alternate linked receiver, and the lifetime of that association across the CPS continuation chain.
 2. Establish the exact relationship of incoming a1 and stack arguments to selected weapon, flags and prepared values; distinguish preview inputs from resolved results.
 3. Resolve SFC-side growth, terrain, parts/mech-upgrade and special-condition values for this particular exchange. Byte-identical selected static storage does not provide dynamic levels, morale, terrain or state flags.
 4. Keep shadow calculation side-effect free: it must not call RNG or change flags, guest CPU/stack, HP, resources or result records. No shadow hook exists yet.
@@ -41,10 +41,10 @@ The initial generic dataflow above can now be narrowed:
 - a0 selects result-pointer array[i]. a2 is i; a3 is j=1−i.
 - a1 selects descriptor-pointer table[j][0]. It is not the selected weapon pointer.
 - Stack +0x10/+0x14 identify the caller's action-side effective robot/pilot outputs; +0x18/+0x1C are the opposing-side effective outputs.
-- Stack +0x20 is an FF-sentinel-bearing map-slot-derived value obtained through 800817EC from BFFC[j]. On its non-FF path the caller rebuilds the opposing effective data and marks the relevant BFFC[j] selector with bit80 before the shared damage helper. It is not a weapon ID.
+- Stack +0x20 is an FF-sentinel-bearing map-slot-derived value obtained through 800817EC from BFFC[j]. On its non-FF path the caller rebuilds the opposing effective data and ORs bit80 into the BFFC[j]-derived argument before the shared damage helper, without implying a write to the BFFC array. It is not a weapon ID.
 - The ordinary 8007B598 call uses BFFC[i], BFFC[j] (possibly marked), and C0AC[i]; it does not directly take the prepared SFC14 inputs.
 
-The absolute pointer table at CPU80052818, file0x43018, is 16 bytes: two rows of two u32 pointers, row stride8. The caller copies it to sp+0x778..0x784. Its original/UI bytes match and both match historical expected rows [8015A428,801557C0] / [8015D948,80156278]. `descriptor-table-comparison.json` records both new hashes and distinguishes them from an unavailable historical hash. This proves current static table values, not the pointed-to live descriptor contents.
+The absolute pointer table at CPU80052818, file0x43018, is 16 bytes: two rows of two u32 pointers, row stride8. The caller copies it to sp+0x778..0x787 (inclusive). Its original/UI bytes match and both match historical expected rows [8015A428,801557C0] / [8015D948,80156278]. `descriptor-table-comparison.json` records both new hashes and distinguishes them from an unavailable historical hash. This proves current static table values, not the pointed-to live descriptor contents.
 
 Sources: original `analysis/sfc-ps1-rules/ps1/result-boundary/boundary-evidence.json` pointer_gates, `analysis/sfc-ps1-rules/integration/ps1-en-chain/evidence.json`, and private generated caller/callee C. No old tool was run. The two selected static actor proposals and their UI byte equality still cannot uniquely bind the current visual exchange without resolving the relevant dynamic association/lifetime.
 
@@ -54,6 +54,20 @@ Let C be the caller 8009426C's guest SP after its prologue. The ordinary path us
 
 C0AC[i] values FB/FC/FD bypass this callsite. The callee has special writes to primary descriptor a1+0x1A/+0x1B, so a1 cannot be declared an immutable input. Result+0 holds flags, while +2/+4 have distinct later ownership.
 
-There is another direct CPS callsite in `func_80096FC4` at 800974D0. Its caller stack contract is not established here. The findings above must therefore not be installed as a function-wide replacement contract. Static inspection found this second caller in private shard137; its existence further prevents treating this producer as a single-purpose arithmetic API.
+There is another direct CPS callsite in `func_80096FC4` at 800974D0. Its argument semantics match the ordinary nine-argument ABI, with different stack-buffer offsets and different surrounding state handling. The ordinary caller's pre/postconditions must therefore not be installed as a function-wide replacement contract. Static inspection found this second caller in private shard137; its existence further prevents treating this producer as a single-purpose arithmetic API.
 
 Additional sources: `analysis/sfc-ps1-rules/ps1/counter-action/REPORT.md` §4; `analysis/sfc-ps1-rules/integration/ps1-en-chain/en_chain.py::inspect`; `analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/build_fixture.py::build`. These were documents/source references only, not executed tools.
+
+## Second direct caller: 80096FC4
+
+At callsite800974D0 (return800974D8), use C=caller post-prologue SP, frame0x5D8. The same nine argument roles apply: result[i] from C+590+4i, primary descriptor[j] from C+598+8j, a2=i/a3=j; stack+10=C+1D0 action robot, +14=C+530 action pilot, +18=C+380 receiver robot, +1C=C+560 receiver pilot, +20=FF constant. s6+3C0 reaches the result-pointer array, not a robot field.
+
+The surrounding contract differs materially:
+- BFFC[1] is set from byte8013C13C before construction; no restoration was found within this function.
+- No 800817EC alternate-link query; the explicit link argument is FF.
+- It saves C0AC[0] on entry and uses that saved slot during result bit0 preparation, unlike the ordinary side-specific slot lookup.
+- Result flag0400 is initialized from effective robot+1A4 bit5; the corresponding ordinary path clears it.
+- After the side loop, result[1] flag0008 is cleared and its damage+2/+4 zeroed; 8013C140 becomes FFFFFFFF.
+- The FB/FC/FD selected-slot bypass also exists here.
+
+The game-facing name of this path is unverified. Its common ABI does not make its surrounding state identical. Zeroing damage afterward does not prove the earlier call can be skipped: RNG, critical scheduling and descriptor effects may still matter. These facts narrow the integration contract without installing an observer or changing game execution.
