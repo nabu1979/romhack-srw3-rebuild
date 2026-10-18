@@ -1,0 +1,26 @@
+{
+  "schema": "srw-authored-package-freeze-v1",
+  "directory": "public/visual-skip-semantic-voice-v1",
+  "files": {
+    "build-validation.json": "3e3fdeb10c6e057fe5d54caf5b363d52e1453c6caa9413bf4639ea3d2ba937f1",
+    "run_voice_tests.sh": "11ae78944aa6072ccb2d0235accd64d5962a119e0b8f46cfa6125894576559f7",
+    "prepare_runtime.py": "bcdc82b6d62cf062ce7448078e9e2f2eaaabbd9285d2e2ff0ad28017fb352137",
+    "verify_sources.py": "ca26931075b382cf33509c874144072308c104e9a9ea7394d3a97c36169d5738",
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "source-validation.json": "b8b0934aaa269b67cc88f86473392e80381eb4517a6c3dd97e499083e337eed4",
+    "README.md": "defd4f3232d6106abe8c37ddfd0e74a54a3aa769eb3dcde25f392a5a35fb236a",
+    "test_voice_guard.cpp": "db3bac834a1d185d2a83757e95b026e60d6265342bd94cce48f728e8b98984b2",
+    "pure-validation.json": "bb9c04a9646ec72354d9062e56b591d8688813cdfcc32b1186e3d1c56d5fa5d5",
+    "build_o2.py": "3ebaf7521720ec8ce03bbc80a80b3462f61800ec779611b71b1a68873576ce5d",
+    "voice_guard.hpp": "ac54b63c92c63b87069f7a1246348a16dfd5918e78c9d9ce701a985069c9f3d4",
+    "audio-differential-validation.json": "6101096fcc9bac1da72581f9cd2fa38e5a6000fbe31ecce9563a7b4ab27263d1",
+    "test_audio_extension.py": "ce5b270d76d97a551b7c8c5c712f1d9cb54db43827016fac687ff8daaf9ed8dc",
+    "run_trial.py": "18a5dda1be0160d3a5e40721f94d160e9ce1f554d94f167d1f670e259e333f68",
+    "voice_guard.cpp": "bbb29302f0120ad03f3d8197197896dbf668de7448eebb102d21391412942a3d"
+  },
+  "game_asset_bytes": false,
+  "generated_game_c": false,
+  "raw_save_or_runtime_capture": false,
+  "new_license": false,
+  "native_images_private": true
+}

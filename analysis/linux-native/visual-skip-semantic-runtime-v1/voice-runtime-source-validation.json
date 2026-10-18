@@ -1,0 +1,23 @@
+{
+  "schema": "srw-semantic-voice-runtime-source-v1",
+  "guest_execution": false,
+  "new_audio_reset": false,
+  "bindings": [
+    {
+      "source": "private/visual-cd-wait-native-v1/runtime/src/cdrom.c",
+      "source_sha256": "5547be54553c3ce69b46377db20d98c7e418ca1ca4382b2ed33490c75ece1c01",
+      "object_sha256": "7417245e00c2bf6ba1c2d7deb08e1172a444d13637563d03a2afa0d4515a34c3"
+    },
+    {
+      "source": "psxrecomp/runtime/src/spu.c",
+      "source_sha256": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+      "object_sha256": "c066261f6a7de378f8185b6de52b88de6be687cdc151961c7d568d87341833a7"
+    }
+  ],
+  "original_pause_stop_clear_cd_ring": true,
+  "game_call_chain_proved_here": false,
+  "whole_bgm_silence_required": false,
+  "v10_object_map_sha256": "c21e5a39eb71d0b49eca16a338379a6c846260ce2a5009cca8908b0df7e8967f",
+  "ancestor_build_plan_sha256": "6fc574ef029c5d581767dd00a50a01160b7844eb390f3979821803e92c126043",
+  "ancestor_object_map_sha256": "b76d4aec4b7e062c05690371992584dccb10e57300e7fe94ad19e56990e4e84f"
+}

@@ -1,0 +1,5 @@
+debug: PASS 754 synthetic queries, 103230 checks; read-only field guard
+optimized: PASS 754 synthetic queries, 103230 checks; read-only field guard
+ndebug: PASS 754 synthetic queries, 103230 checks; read-only field guard
+ubsan: PASS 754 synthetic queries, 103230 checks; read-only field guard
+asan: PASS 754 synthetic queries, 103230 checks; read-only field guard

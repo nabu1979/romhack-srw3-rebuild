@@ -1,0 +1,518 @@
+{
+  "schema": "srw-semantic-preflight-trials-v1",
+  "semantic_installation_observed": false,
+  "timings_are_unshortened_output_scope_only": true,
+  "trials": [
+    {
+      "binary_sha256": "a5ca567cd3b2a9647e47a301626cab540cfcef3cb3d2e3e7edbb0380d7b6da1a",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "host_timing": null,
+      "run": "visual-semantic-normal001",
+      "files": {
+        "result.json": "64723576400cefd44918d8bcbdcf3af22de3c9b62bb76c1e847fc1fb9fe15073",
+        "runtime.log": "22cf50fb84c0a34734298cb9e39157d1214dfe7317dafc6ca930b01b8f821a96"
+      }
+    },
+    {
+      "binary_sha256": "1b4cf69ff398323cee1310e812d702c896db554b2a4413a95ae83ee686ae0aeb",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "host_timing": null,
+      "run": "visual-semantic-normal002",
+      "files": {
+        "result.json": "37f4725707616727ddcd4fa6d20b4073c3cff2b73cc55a3e32a4c53d542c4da1",
+        "runtime.log": "3d2af905b33d2e86fb8b443b263916318230afb0a63fb83b6819b543528b2cc0"
+      }
+    },
+    {
+      "binary_sha256": "1b4cf69ff398323cee1310e812d702c896db554b2a4413a95ae83ee686ae0aeb",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-native-source"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.18,
+        "wall_seconds_lower": 6.128136125,
+        "wall_seconds_upper": 6.12828526,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 68593,
+        "end_read_duration_ns": 80542,
+        "process_cpu_ticks_delta": 618,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square001",
+      "files": {
+        "result.json": "0a670999136d3caf76e96de5f0ac05542e2e81d5be121df2c6f237a985d53e07",
+        "runtime.log": "733430aee71678f5a36dfb77a0b8634eefe8b51e1040c8fe228f81c63ca4b6fc"
+      }
+    },
+    {
+      "binary_sha256": "430a8b777af20ffe81fb3cfc9754161b1dfc87cf174d79e609e97ed8ed4b8a31",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-native-sdk-code"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.39,
+        "wall_seconds_lower": 6.324895091,
+        "wall_seconds_upper": 6.325096811,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 104684,
+        "end_read_duration_ns": 97036,
+        "process_cpu_ticks_delta": 639,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square002",
+      "files": {
+        "result.json": "90904124a2a9ec788028e1af5a246db792bda43f9eb878fb43667d2df5e8a6fc",
+        "runtime.log": "fb93e370901c15726f2d0ba634aa7223f9bf72741bab82f39fd822c55ad8ca32"
+      }
+    },
+    {
+      "binary_sha256": "347da279f41be48b992179ae50d4661709d16cc34be438a0340c2ad89abd12c2",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "host_timing": null,
+      "run": "visual-semantic-normal003",
+      "files": {
+        "result.json": "8d41b87fad170fb16e4ff9eac68800379fa8f9927241ad68b0fc2c198823dcb9",
+        "runtime.log": "edd8348d2715458452343b875115d481091de956805e569e1d3853de0c904918"
+      }
+    },
+    {
+      "binary_sha256": "347da279f41be48b992179ae50d4661709d16cc34be438a0340c2ad89abd12c2",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-task-pool"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.0,
+        "wall_seconds_lower": 5.934028609,
+        "wall_seconds_upper": 5.934205186,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 66580,
+        "end_read_duration_ns": 109997,
+        "process_cpu_ticks_delta": 600,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square003",
+      "files": {
+        "result.json": "0d3d4310ab8ca2d59be1afc23e8ff76b887a46530623650644729f8342fd6cb2",
+        "runtime.log": "30f872dca29cd6e7c954db8f7f7c57e0b5750127ecb8d0797c24a2fa9fae9729"
+      }
+    },
+    {
+      "binary_sha256": "50f3115dd93ca2036aca911643891a638062d7c855187bdc5c2ee8caa068bf09",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-task-relation"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.28,
+        "wall_seconds_lower": 6.212205886,
+        "wall_seconds_upper": 6.212454942,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 66109,
+        "end_read_duration_ns": 182947,
+        "process_cpu_ticks_delta": 628,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square004",
+      "files": {
+        "result.json": "3125ebb75c6139a6eb274e5656d29139a16808ac0e883d15b3083ac5405c040f",
+        "runtime.log": "ccc12b03fbeaf2a2ec282cad58f13aa99267b56bcf644367db69bb3f0d5809bd"
+      }
+    },
+    {
+      "binary_sha256": "335a35a31c681e729d5ffac0614d06909422f7a02ae7677eaf6de95f19aefa62",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "run": "visual-semantic-normal004",
+      "files": {
+        "result.json": "91bd8b9dfa609cd488c8d7d0374978ec71b54287f43a1c57e7fb1a891230fb43",
+        "runtime.log": "9858dc72a6c2e6250bad8d17f528b3d84cca882496bafea477123e25cb93237f"
+      }
+    },
+    {
+      "binary_sha256": "335a35a31c681e729d5ffac0614d06909422f7a02ae7677eaf6de95f19aefa62",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-callbacks"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.3,
+        "wall_seconds_lower": 6.220178132,
+        "wall_seconds_upper": 6.220320248,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 73732,
+        "end_read_duration_ns": 68384,
+        "process_cpu_ticks_delta": 630,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square005",
+      "files": {
+        "result.json": "56567f5eeb41aefdab122329efd15a4726df69e9739b90d8a4dac1abca4599f4",
+        "runtime.log": "8fb76b83b25d15253d4bc735d807ae899af8b0a0a55eaaeee700f3533649cfdd"
+      }
+    },
+    {
+      "binary_sha256": "95bd23ceb0ff46e57f2c046ffcd2f5646b521eef304502c0688ce0da1cc489af",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-callback-frame-table"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 6.1,
+        "wall_seconds_lower": 6.022570096,
+        "wall_seconds_upper": 6.022768975,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 91227,
+        "end_read_duration_ns": 107652,
+        "process_cpu_ticks_delta": 610,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square006",
+      "files": {
+        "result.json": "385affeb992c48f11f575f4f50ea0de37439c53f696af8799916107e562ff60c",
+        "runtime.log": "a39485093e2ae3e0b6ea290a55b8b36262aa6fdf9003269143bd3daf4b974872"
+      }
+    },
+    {
+      "binary_sha256": "5643f667b0ba55d983a10d0ec453cdffad067b486f72f9e6ec0a118a9286e0d6",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "run": "visual-semantic-normal005",
+      "files": {
+        "result.json": "d5bc561e91b665c29454b5da81fd046a84709d4e4fc0ba8253614f02d2573e8c",
+        "runtime.log": "f78cafc8d779b9469ccfe4ff9e90e156ed400a3ed445d06f86702b2572038340"
+      }
+    },
+    {
+      "binary_sha256": "5643f667b0ba55d983a10d0ec453cdffad067b486f72f9e6ec0a118a9286e0d6",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "semantic_events": [
+        "refused-audio-future-voice"
+      ],
+      "semantic_lifecycle_pass": false,
+      "host_timing": {
+        "cpu_seconds": 5.99,
+        "wall_seconds_lower": 5.921317971,
+        "wall_seconds_upper": 5.921509269,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 67762,
+        "end_read_duration_ns": 123536,
+        "process_cpu_ticks_delta": 599,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "run": "visual-semantic-square007",
+      "files": {
+        "result.json": "d5a7be8549ef8e13690412a20924ec8cf0ce916c98f245b1eb069b979af7f833",
+        "runtime.log": "217947d30dad4dec6b16465ebefcfaf6c54604f63e90e1e4cffbd8034bdd27f3"
+      }
+    }
+  ]
+}

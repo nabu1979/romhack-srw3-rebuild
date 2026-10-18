@@ -1,0 +1,101 @@
+{
+  "schema": "srw-voice-v1-pure-validation-1",
+  "date_utc": "2026-10-18",
+  "scope": "Pure host-side read-only qualifier and synthetic tests only; no guest execution or runtime integration claim.",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "language": "C++17",
+  "warnings": [
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic"
+  ],
+  "runs": [
+    {
+      "mode": "debug",
+      "flags": [
+        "-O0",
+        "-g"
+      ],
+      "assertions": 840,
+      "passed": 840,
+      "failed": 0
+    },
+    {
+      "mode": "optimized",
+      "flags": [
+        "-O2"
+      ],
+      "assertions": 840,
+      "passed": 840,
+      "failed": 0
+    },
+    {
+      "mode": "ndebug",
+      "flags": [
+        "-O2",
+        "-DNDEBUG"
+      ],
+      "assertions": 840,
+      "passed": 840,
+      "failed": 0
+    },
+    {
+      "mode": "sanitizers",
+      "flags": [
+        "-O1",
+        "-g",
+        "-fno-omit-frame-pointer",
+        "-fsanitize=address,undefined"
+      ],
+      "assertions": 840,
+      "passed": 840,
+      "failed": 0
+    }
+  ],
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=0",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "sanitizer_note": "An initial detect_leaks=1 run encountered the host LeakSanitizer ptrace restriction. The final combined AddressSanitizer/UndefinedBehaviorSanitizer run disables leak detection only.",
+  "coverage": [
+    "Empty/invalid readers and missing/failed source reference fail closed for voice.",
+    "Four bounded 128-byte streams, commands 15/16/17, full-record reads, terminator at the last halfword, truncation and unknown command rejection.",
+    "Both original config/speaker branch conditions; timer-only records accept unrelated IDs and require no Reference or added metadata/SDK reads.",
+    "Exact count and both boundary halfwords; full five-byte selected row group including uninspected tail; ID 387 and last source row.",
+    "First match rather than selector offset, first-match precedence, low-seven-bit selector, unmatched selector, maximal 9828-row scan.",
+    "Source count, empty/reversed/out-of-range boundaries, changed source metadata, zero metadata, duration 1..512 and relative endpoint at 155977.",
+    "All 48 immutable SDK words independently mutated; every requested read independently fails with a zero-filled output buffer.",
+    "Mutable SDK status/callback-adjacent bytes and CD cached location/size are not frozen by this qualifier.",
+    "Full synthetic live/reference byte preservation on all standard test paths; no input mutation."
+  ],
+  "source_reviews": [
+    "public/visual-skip-semantic-runtime-v1/voice-resource-source-review.md sections 1, 3 and 7.1",
+    "public/visual-skip-semantic-runtime-v1/voice-text-source-review.md section 1",
+    "public/visual-skip-semantic-audio-v1/audio_guard.hpp",
+    "public/visual-skip-semantic-audio-v1/audio_guard.cpp"
+  ],
+  "library_contract": {
+    "namespace": "srw_voice_v1",
+    "entrypoint": "qualify(const Reader&, const Reference&) noexcept",
+    "sdk_words": 48,
+    "source_voice_count": 387,
+    "source_row_count": 9828,
+    "source_maximum_relative_endpoint": 155977,
+    "dynamic_allocation": false,
+    "guest_writes": false,
+    "guest_execution": false,
+    "library_logging": false
+  },
+  "caller_obligations": [
+    "Reader and Reference operate on the same current consistent live view; Reference actually compares bytes to the source-pinned original.",
+    "Preserve config, text, metadata, immutable SDK words and original callback/code identity through later original producer, consumer and service lookups.",
+    "Retain independent entry/ownership/producer/ring-capacity/termination/stack/device-progress proofs and original completion waits."
+  ],
+  "files_sha256": {
+    "voice_guard.hpp": "ac54b63c92c63b87069f7a1246348a16dfd5918e78c9d9ce701a985069c9f3d4",
+    "voice_guard.cpp": "bbb29302f0120ad03f3d8197197896dbf668de7448eebb102d21391412942a3d",
+    "test_voice_guard.cpp": "db3bac834a1d185d2a83757e95b026e60d6265342bd94cce48f728e8b98984b2",
+    "run_voice_tests.sh": "11ae78944aa6072ccb2d0235accd64d5962a119e0b8f46cfa6125894576559f7"
+  }
+}

@@ -1,0 +1,62 @@
+Captured source SHA-256: 5572af0e032acfa3cb4d4804ef3ce17ec44e7d8c33a9c853548a0562e17d447f
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/original/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/original/adapter_under_test.cpp:111:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  111 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+debug/original: PASS 17 isolated synthetic adapter cases (unchanged certificate); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/injected/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/injected/adapter_under_test.cpp:113:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  113 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+debug/injected: PASS 47 isolated synthetic adapter cases (test-only admission and audio-seam injection); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/original/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/original/adapter_under_test.cpp:111:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  111 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+optimized/original: PASS 17 isolated synthetic adapter cases (unchanged certificate); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/injected/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/injected/adapter_under_test.cpp:113:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  113 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+optimized/injected: PASS 47 isolated synthetic adapter cases (test-only admission and audio-seam injection); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/original/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/original/adapter_under_test.cpp:111:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  111 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+ndebug/original: PASS 17 isolated synthetic adapter cases (unchanged certificate); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/injected/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/injected/adapter_under_test.cpp:113:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  113 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+ndebug/injected: PASS 47 isolated synthetic adapter cases (test-only admission and audio-seam injection); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/original/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/original/adapter_under_test.cpp:111:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  111 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+ubsan/original: PASS 17 isolated synthetic adapter cases (unchanged certificate); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/injected/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/injected/adapter_under_test.cpp:113:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  113 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+ubsan/injected: PASS 47 isolated synthetic adapter cases (test-only admission and audio-seam injection); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/original/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/original/adapter_under_test.cpp:111:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  111 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+asan/original: PASS 17 isolated synthetic adapter cases (unchanged certificate); real Owner and _Exit(78)
+In file included from test_runtime_adapter.cpp:106:
+.adapter-build/injected/adapter_under_test.cpp: In function ‘bool {anonymous}::held_assets()’:
+.adapter-build/injected/adapter_under_test.cpp:113:62: warning: conversion from ‘long unsigned int’ to ‘uint32_t’ {aka ‘unsigned int’} may change value [-Wconversion]
+  113 |   if(!equals(r.address,r.bytes,0x2e)||!equals(r.address+0x2eu+n,r.bytes+0x2eu+n,r.size-0x2eu-n))return false;
+      |                                               ~~~~~~~~~~~~~~~^~
+asan/injected: PASS 47 isolated synthetic adapter cases (test-only admission and audio-seam injection); real Owner and _Exit(78)
+PASS production adapter source unchanged by tests

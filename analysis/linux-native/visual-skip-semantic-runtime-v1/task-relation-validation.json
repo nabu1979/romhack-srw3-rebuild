@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "static_only": true,
+  "guest_execution": false,
+  "saved_state_used": false,
+  "instruction_decodes": 261,
+  "generated_opcode_matches": 227,
+  "pre_entry_starts": [
+    {
+      "id": 5,
+      "parent": 1,
+      "pending_flags": [
+        "A053",
+        "A153"
+      ]
+    },
+    {
+      "id": 6,
+      "parent": 1,
+      "pending_flags": [
+        "AE51",
+        "AF51"
+      ]
+    },
+    {
+      "id": 7,
+      "parent": 4,
+      "pending_flags": [
+        "AE51",
+        "AF51"
+      ]
+    }
+  ],
+  "relation_chains_maximum_hops_under_gate": 1,
+  "fe_preserves_relation": true,
+  "ff_clears_relation": true
+}

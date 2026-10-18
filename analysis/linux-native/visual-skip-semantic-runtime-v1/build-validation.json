@@ -1,0 +1,15 @@
+{
+  "schema": "srw-semantic-build-validation-v1",
+  "binary_sha256": "1b4cf69ff398323cee1310e812d702c896db554b2a4413a95ae83ee686ae0aeb",
+  "compiled": 9,
+  "replaced": 3,
+  "added": 6,
+  "reused": 459,
+  "linked": 468,
+  "O2": true,
+  "explicit_protected_inputs_unchanged": true,
+  "hermetic_build": false,
+  "new_guest_logging": false,
+  "build_plan_sha256": "6d965b55148db01126afa56d1224757d78c68d67e9f32bbad1f91b46334ce54e",
+  "object_map_sha256": "584f0604c2f70099ae0f14925f462871b878df8730c80d55e171799d0542c4ea"
+}

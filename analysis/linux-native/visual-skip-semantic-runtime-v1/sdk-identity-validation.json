@@ -1,0 +1,15 @@
+{
+  "schema": "srw-semantic-sdk-identity-tests-v1",
+  "original_reference_intervals": 4,
+  "exact_source_derived_slices": 3,
+  "every_sdk_byte_covered_exactly_once": true,
+  "saved_fixture_is_static_comparison_only": true,
+  "runtime_guest_execution": false,
+  "modes": [
+    "O2",
+    "ubsan",
+    "asan"
+  ],
+  "source_sha256": "a93d58b6d269241c72cff12b9feab2e21f2c03f9b2f197ec6057c945f459e8bd",
+  "expected_header_sha256": "1684962b1a7657c14d55e4f017fabae0b6f8a2753c9eb398de6da95d921157db"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "srw-original-xa-audio-differential-v1",
+  "modes": {
+    "debug": {
+      "default_equal": true,
+      "default_summary": "default 37068 12745185190731188352",
+      "extension_summary": "explicit 39243"
+    },
+    "O2": {
+      "default_equal": true,
+      "default_summary": "default 37068 12745185190731188352",
+      "extension_summary": "explicit 39243"
+    },
+    "NDEBUG": {
+      "default_equal": true,
+      "default_summary": "default 37068 12745185190731188352",
+      "extension_summary": "explicit 39243"
+    },
+    "UBSan": {
+      "default_equal": true,
+      "default_summary": "default 37068 12745185190731188352",
+      "extension_summary": "explicit 39243"
+    },
+    "ASan": {
+      "default_equal": true,
+      "default_summary": "default 37068 12745185190731188352",
+      "extension_summary": "explicit 39243"
+    }
+  },
+  "original_inputs_unchanged": true,
+  "guest_execution": false,
+  "only_audio_body_delta": "extra explicit proof in original future_voice predicate",
+  "protected_inputs": {
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/visual-skip-semantic-prepared-v9/runtime/audio_guard.hpp": "6996f0e07e381eb2127d427201ce197cf1e300f06e29f95f40dfe07a8780bd7b",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/visual-skip-semantic-prepared-v9/runtime/audio_guard.cpp": "0a614120a95d095b87e5af7bb962d01e2d130743ac0051e92b0158cb1b389123",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/visual-skip-semantic-prepared-v9/runtime/resource_guard.cpp": "298c17d3675ec6c466b867e981bdaa400aefb2e8b915e3582df37d5db552dd2f",
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/public/visual-skip-semantic-audio-v1/test_audio_guard.cpp": "6e5e89a7f9e5fa7eceff748b5b5959663884d5f75ac8d916783a34e915426a08"
+  },
+  "authored_sources": {
+    "test_audio_extension.py": "ce5b270d76d97a551b7c8c5c712f1d9cb54db43827016fac687ff8daaf9ed8dc",
+    "prepare_runtime.py": "86362db94883467e405c8a0f801284ef4dbecd5e27561fc0d704cd8aa59fbc48"
+  },
+  "final_preparer_sha256": "bcdc82b6d62cf062ce7448078e9e2f2eaaabbd9285d2e2ff0ad28017fb352137",
+  "tested_audio_outputs_equal_final_transform": true,
+  "tested_audio_output_sha256": {
+    "audio_guard.hpp": "2a9effa664117d12f48d5f7980f962fb597732c8c82097fdcf217ecd5d68e669",
+    "audio_guard.cpp": "a1387e9977b981f4bc257e545330d9f4f044779bffb8ce52a47d277599e21fbd",
+    "resource_guard.cpp": "298c17d3675ec6c466b867e981bdaa400aefb2e8b915e3582df37d5db552dd2f"
+  },
+  "note": "After the test, the preparer gained only adapter/service-table composition; exact final audio transforms were compared byte-for-byte with both tested files."
+}

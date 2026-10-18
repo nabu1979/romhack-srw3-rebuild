@@ -1,0 +1,19 @@
+{
+  "schema": "srw-semantic-adapter-v10-synthetic",
+  "source_sha256": "5572af0e032acfa3cb4d4804ef3ce17ec44e7d8c33a9c853548a0562e17d447f",
+  "test_sha256": "ce10fe887084ffe3a22eb441a7f93f4a83fc4310d9d3d5ef4fdde445b3ffce0b",
+  "script_sha256": "558703d9206adca53279ecf8a2482a16da0180704f04feac25f78231a36a9827",
+  "log_sha256": "760726f9dcb4da217f4ed8618f7d2d900bc3123cce67ad479a61cf661459ec27",
+  "modes": [
+    "debug",
+    "optimized",
+    "ndebug",
+    "ubsan",
+    "asan"
+  ],
+  "noninjected_cases_per_mode": 17,
+  "injected_cases_per_mode": 47,
+  "test_injection": "certificate, second_audio and terminal_audio only",
+  "full_runtime_admission_proved": false,
+  "warnings": "existing held_assets size_t to uint32_t conversion; no -Werror claim"
+}
