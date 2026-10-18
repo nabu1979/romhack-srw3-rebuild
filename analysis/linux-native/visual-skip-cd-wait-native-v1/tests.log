@@ -1,0 +1,36 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.025s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.028s
+
+OK
+PASS source-linked recurrence extraction identities
+PASS native adapter fake-host: exact sequence, 4 loops, source/owner/epoch/capability refusal, fresh-guard atomicity, counts/affine state
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS compiled original recurrence: 72 instructions, warm cache, 151-cycle fixed point, exact MMIO/IRQ/store recurrence and complete CPU state
+PASS o0
+PASS native adapter fake-host: exact sequence, 4 loops, source/owner/epoch/capability refusal, fresh-guard atomicity, counts/affine state
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS compiled original recurrence: 72 instructions, warm cache, 151-cycle fixed point, exact MMIO/IRQ/store recurrence and complete CPU state
+PASS o2
+PASS native adapter fake-host: exact sequence, 4 loops, source/owner/epoch/capability refusal, fresh-guard atomicity, counts/affine state
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS compiled original recurrence: 72 instructions, warm cache, 151-cycle fixed point, exact MMIO/IRQ/store recurrence and complete CPU state
+PASS ndebug
+PASS native adapter fake-host: exact sequence, 4 loops, source/owner/epoch/capability refusal, fresh-guard atomicity, counts/affine state
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS compiled original recurrence: 72 instructions, warm cache, 151-cycle fixed point, exact MMIO/IRQ/store recurrence and complete CPU state
+PASS ubsan
+PASS native adapter fake-host: exact sequence, 4 loops, source/owner/epoch/capability refusal, fresh-guard atomicity, counts/affine state
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS debug observer guard: capture, armed observers, RAM/MMIO ranges, aliases, no mutation
+PASS compiled original recurrence: 72 instructions, warm cache, 151-cycle fixed point, exact MMIO/IRQ/store recurrence and complete CPU state
+PASS asan

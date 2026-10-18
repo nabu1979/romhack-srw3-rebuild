@@ -1,0 +1,5 @@
+pressed True
+held 1
+commit complete [1, 1, 0]
+result {"success": true, "exit_code": 0, "scope": [1, 1, 0], "publications": [[0, 3, 325], [1, 2, 357]], "commit_completions": 1, "wait_applications": [132980]}
+CD wait: [{'backedges': 456059, 'admissible': 0, 'planned': 0, 'applications': 0, 'refused': 456059}]

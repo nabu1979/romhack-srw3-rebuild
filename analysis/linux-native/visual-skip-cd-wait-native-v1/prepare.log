@@ -1,0 +1,76 @@
+{
+  "schema": "srw-cd-wait-native-v1",
+  "source_pins": {
+    "runtime/src/cdrom.c": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+    "runtime/src/sio.c": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+    "runtime/src/gpu.c": "4c89ffd4b467d2ea643d09c3b0c537a0d2fa8647daaf4df3053bab200863ce71",
+    "runtime/src/timers.c": "7c1f826b7fb064667791dbc2437277841a210594a5bb09d1ad19b74eeeb2dc9c",
+    "runtime/src/psx_cycles.c": "0c0a739d60fb607f49fd1f5a18f0d07344811e6ff6605ffcb91a6f70821d0247",
+    "runtime/src/interrupts.c": "be2b86c0b34206160338df2cf4ddfba28a2490c7b7d0c6d12151d8ffdbad5405",
+    "runtime/src/debug_server.c": "d33dbc7e7669bf8463744d46c8fce706f1b16fd836eb617739fe239fb7922379",
+    "runtime/include/debug_server.h": "6e308b6eaf5cfd0c9a2832515cfcda202f0a2b75ab0a3f74d138ed65d76f32c4",
+    "runtime/src/parity_trace.c": "dfa7d869076f8be70285d15aa42b16831235211edf4b829dc888587c4a7470ae",
+    "runtime/include/parity_trace.h": "a66766bc683f4ad3dbccfa1b8b7a67aa3020bc8a3effafce135b8e3febb517d5",
+    "runtime/include/psx_instr_cost.h": "9b28f96c8354085f42606d16a68142f14fe3cfd8ca3f9ce3c8079d596fc43c5d",
+    "runtime/include/pgxp_hooks.h": "cf087f594a1fbb1572f09a59ece7fbb29ed766b52d7462d8fabf489cdd3494e9",
+    "generated/SLPS_025.30_full_172.c": "e6cc382ffa5f0c2d52725c6b644a26aa4b9ef6c1b9cb1dcb8282c92a18fa3486",
+    "runtime/src/wait_runtime.cpp": "793f44fbbe111b415513e78fd0bccdf8c1baacdb9b5b3695e2a67d4601e3f19f",
+    "runtime/src/load_accel.c": "93c9d46f2e4698293c915e86057b7fc33638201b8acbdac223f1d35f6f42536a",
+    "runtime/src/memory.c": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177",
+    "runtime/include/cpu_state.h": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
+    "runtime/include/psx_cyc.h": "ce8622933e7321b7dadc945cc4a0c03a2232c8df18421aaee8be31a6c61f36b2",
+    "runtime/include/psx_icache.h": "fc9454ae4fe06bfe337e0a218ea37c890baab99f4cd7d6659b84a8cee9c42005",
+    "runtime/src/psx_icache.c": "d22ffe2bc12c49d87fa6094742bfb6d1cbdd849e902b6595d8ab35b16c40aa17",
+    "runtime/include/psx_memory.h": "12216569ce2096dca26146de1ebb5c92f41340f6e252e3034df21869e02cbac3",
+    "runtime/include/psx_cycles.h": "d52d4390d5735810fb9cf126f2f6bd4c27358a9f330d6dd1a29df7357f6f9bdc",
+    "runtime/include/psx_cycle_freeze.h": "12686240885002e384956561561bd00e2d430ad5b17fa120fe2a19e9f61c4bac"
+  },
+  "authored_pins": {
+    "cd_wait_runtime.cpp": "6520ff50016d3c0ae42fddbc4af13335238fbdc62293f39b6405511cf1a134b2",
+    "cd_wait_runtime.h": "28b2fc0b476031f72e903ac3f4ccc5741d5de665a460bd20934a5b049c8b3e8e",
+    "debug_observer_guard.inc": "dc71abb16f4bf2d3afb5a3c0929009e30cef944e8f8acb4b496acd0a86e4866f"
+  },
+  "dependency_pins": {
+    "prepare_api.py": "a64dd8cf21270955fa4c8b645e8d37130c8fe432850e6175450fc18f4b662d49",
+    "cd_wait_plan.cpp": "d17d0d7ac47304b0e846d2ed109cd6f1c24b220309a6e90e3af59978e7eb30ed",
+    "cd_wait_plan.hpp": "507ac572c0f1787fc24b02da9dd97fa4d23a62c626d16288dbe89fd65854c11b"
+  },
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "shard173_sha256": "643ee2de054b19bec84e2b7bdba81bc30176fedf09faabab333d026146258a80",
+  "generated_pins": {
+    "SLPS_025.30_full_172.c": "283e5031e65bdaefd3fe18b5185fb5db7c2af40762b0443d12849b4f99d4eecd",
+    "SLPS_025.30_dispatch.c": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8"
+  },
+  "outputs": {
+    "runtime/src/cdrom.c": "5547be54553c3ce69b46377db20d98c7e418ca1ca4382b2ed33490c75ece1c01",
+    "runtime/src/sio.c": "02edbd314a4a63063bdb491c300ab227324f2b8912394e7b61d6580d99dd92bd",
+    "runtime/src/gpu.c": "aa626c15f019f4f8d72663fbb95ecfa3c3ece4ec9ab3a414b1b50e6f999d4fca",
+    "runtime/src/timers.c": "48ea4134f728f4e98abd19367fca154040e1f2634d4d01d606cb484f106fce87",
+    "runtime/src/psx_cycles.c": "3e7c61d9484ac0ac7b52f1194793d18b89875f83edf20b7e59aba00a20f82ac7",
+    "runtime/src/interrupts.c": "1ee2f517622c133065967f3deac4ccccb68395e8404e7671abb1a95a0ae40b23",
+    "runtime/include/srw_cd_wait_api.h": "eeedcdf0be511d067c610a781e1ff9311b408aef8bea0c3b8c4f95be2f5741f6",
+    "runtime/src/cd_wait_runtime.cpp": "6520ff50016d3c0ae42fddbc4af13335238fbdc62293f39b6405511cf1a134b2",
+    "runtime/include/cd_wait_runtime.h": "28b2fc0b476031f72e903ac3f4ccc5741d5de665a460bd20934a5b049c8b3e8e",
+    "runtime/include/cd_wait_plan.hpp": "507ac572c0f1787fc24b02da9dd97fa4d23a62c626d16288dbe89fd65854c11b",
+    "runtime/src/cd_wait_plan.cpp": "d17d0d7ac47304b0e846d2ed109cd6f1c24b220309a6e90e3af59978e7eb30ed",
+    "runtime/src/wait_runtime.cpp": "99bd35fe026f74dc12b785f8246135aafb3851c6e36aeb8d43fe8c0e36fa7815",
+    "runtime/src/load_accel.c": "e441c0f98b948bb250a10720f18e14262344f29857f4e2f1c7d90e77dd92c4e5",
+    "runtime/src/debug_server.c": "53dc939d7ec089c01837c2dec57ed2c8426e2c975e3152f02a29a8e3ec098aae",
+    "generated/SLPS_025.30_full_173.c": "b5b88c398470d9de7bf6318ca729052e8ea89e8b88a80f70ebd15d2c8af078f1",
+    "runtime/include/srw_cd_wait_expected.h": "3ef9724cc525039e5fc58921469d60d303ee44c659f311d5670a205ac83da8c4"
+  },
+  "changed_translation_units": [
+    "runtime/src/cdrom.c",
+    "runtime/src/sio.c",
+    "runtime/src/gpu.c",
+    "runtime/src/timers.c",
+    "runtime/src/psx_cycles.c",
+    "runtime/src/interrupts.c",
+    "runtime/src/cd_wait_runtime.cpp",
+    "runtime/src/cd_wait_plan.cpp",
+    "runtime/src/wait_runtime.cpp",
+    "runtime/src/load_accel.c",
+    "runtime/src/debug_server.c",
+    "generated/SLPS_025.30_full_173.c"
+  ]
+}

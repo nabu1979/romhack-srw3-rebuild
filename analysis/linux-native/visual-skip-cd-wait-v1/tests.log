@@ -1,0 +1,40 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK
+PASS planner: four stable native loops, affine state, strict event/poll/tick/maintenance bounds, stale/reset rejection
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS pinned CD guard: CDDA, queued/end/lid/data/accelerated-hold rejection; pending/read/IRQ exclusive ceilings
+PASS pinned SIO guard: overdue active shift/ACK/IRQ rejected without servicing
+PASS o0
+PASS planner: four stable native loops, affine state, strict event/poll/tick/maintenance bounds, stale/reset rejection
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS pinned CD guard: CDDA, queued/end/lid/data/accelerated-hold rejection; pending/read/IRQ exclusive ceilings
+PASS pinned SIO guard: overdue active shift/ACK/IRQ rejected without servicing
+PASS o2
+PASS planner: four stable native loops, affine state, strict event/poll/tick/maintenance bounds, stale/reset rejection
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS pinned CD guard: CDDA, queued/end/lid/data/accelerated-hold rejection; pending/read/IRQ exclusive ceilings
+PASS pinned SIO guard: overdue active shift/ACK/IRQ rejected without servicing
+PASS ndebug
+PASS planner: four stable native loops, affine state, strict event/poll/tick/maintenance bounds, stale/reset rejection
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS pinned CD guard: CDDA, queued/end/lid/data/accelerated-hold rejection; pending/read/IRQ exclusive ceilings
+PASS pinned SIO guard: overdue active shift/ACK/IRQ rejected without servicing
+PASS ubsan
+PASS planner: four stable native loops, affine state, strict event/poll/tick/maintenance bounds, stale/reset rejection
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS source-backed API differential: original timer/GPU/sync, event order, strict poll/tick/maintenance, no mutation on refusal
+PASS pinned CD guard: CDDA, queued/end/lid/data/accelerated-hold rejection; pending/read/IRQ exclusive ceilings
+PASS pinned SIO guard: overdue active shift/ACK/IRQ rejected without servicing
+PASS asan

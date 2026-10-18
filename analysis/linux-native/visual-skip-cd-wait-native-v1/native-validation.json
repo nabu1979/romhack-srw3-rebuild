@@ -1,0 +1,462 @@
+{
+  "schema": "srw-cd-wait-native-validation-v1",
+  "timestamp_utc": "2026-10-18T18:48:28.083525+00:00",
+  "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843",
+  "core_scope_lifecycle_passed": true,
+  "new_cd_prefix_applied": false,
+  "acceleration_goal_met": false,
+  "normal_and_square_fixed_sfc_results_equal": true,
+  "normal_and_square_original_commit_once": true,
+  "next_prompt_stats_equal": true,
+  "whole_completion_images_equal": false,
+  "extra_trial_note": "square001 CLI omitted --square and ran normal input. Preserved as additional normal regression, excluded from Square evidence.",
+  "audio": "SDL dummy; output listening unverified; prior canonical SPU/drop/finalization implementation unchanged.",
+  "new_guest_logging": false,
+  "new_command_names": [],
+  "runs": {
+    "normal": {
+      "directory": "private/visual-cd-wait-normal001",
+      "result": {
+        "schema": "srw-owned-visual-trial-v1",
+        "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": false,
+        "command_names": [
+          "savestate",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "press",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "quit"
+        ],
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "press_monotonic": 50615.650791467,
+        "animation_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "after_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 4,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          0,
+          0,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true,
+        "cd_wait_rows": [],
+        "cd_prefix_applied": false,
+        "cd_scope_result_valid": true
+      },
+      "evidence_hashes": {
+        "result.json": "1ecbe1bed80a9542c1c65d0bd2a8601dedaa1166e05969d1d36864152f125a0f",
+        "runtime.log": "61050f1d4165a20b90b72ac087952d669876218e74c9f25a41f81f9f7268cd35",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "misnamed_extra_normal": {
+      "directory": "private/visual-cd-wait-square001",
+      "result": {
+        "schema": "srw-owned-visual-trial-v1",
+        "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": false,
+        "command_names": [
+          "savestate",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "press",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "quit"
+        ],
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "press_monotonic": 50675.680946885,
+        "animation_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "after_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 4,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          0,
+          0,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true,
+        "cd_wait_rows": [],
+        "cd_prefix_applied": false,
+        "cd_scope_result_valid": true
+      },
+      "evidence_hashes": {
+        "result.json": "9c8b92822f08232f5727dd04ee196d2cd19e5244abbde9a4496c9839c8fe7a68",
+        "runtime.log": "e3f5fce188d53b7e41f11c07dfb598dd44bdc8ed2d314a49963181ae5e11ef23",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "square": {
+      "directory": "private/visual-cd-wait-square002",
+      "result": {
+        "schema": "srw-owned-visual-trial-v1",
+        "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": true,
+        "command_names": [
+          "savestate",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "press",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "quit"
+        ],
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "press_monotonic": 50736.569045592,
+        "begin_observed_monotonic": 50741.705361274,
+        "held_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_scope": [
+          1,
+          0,
+          0
+        ],
+        "pending_observed": true,
+        "resumed_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "resume_observed_monotonic": 50748.546783044,
+        "commit_complete_observed": true,
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          1,
+          1,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [
+          132980
+        ],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": false,
+        "cd_wait_rows": [
+          {
+            "backedges": 456059,
+            "admissible": 0,
+            "planned": 0,
+            "applications": 0,
+            "refused": 456059
+          }
+        ],
+        "cd_prefix_applied": false,
+        "cd_scope_result_valid": false
+      },
+      "evidence_hashes": {
+        "result.json": "feca9c0dd7a01fbd0e68d4f7af32d0a432e6badbd620d6dd90951500e37ec7a2",
+        "runtime.log": "ec3759195d020b9442a3d818dcfd3ad162659c9578aa56240cf48abcd5138ed2",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "9c40822ee8b7af5d562888307efeb96054033fdfcf0a73790fd82b175144aad3"
+      }
+    }
+  },
+  "image_comparisons": [
+    {
+      "a": "owned-visual-normal001/before-present.png",
+      "b": "visual-cd-wait-normal001/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 0,
+      "difference_bbox": null
+    },
+    {
+      "a": "owned-visual-normal001/completed-present.png",
+      "b": "visual-cd-wait-normal001/completed-present.png",
+      "full_image_equal": false,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 2255,
+      "difference_bbox": [
+        447,
+        265,
+        515,
+        337
+      ]
+    },
+    {
+      "a": "owned-visual-square001/before-present.png",
+      "b": "visual-cd-wait-square002/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 0,
+      "difference_bbox": null
+    },
+    {
+      "a": "owned-visual-square001/completed-present.png",
+      "b": "visual-cd-wait-square002/completed-present.png",
+      "full_image_equal": false,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 2835,
+      "difference_bbox": [
+        447,
+        265,
+        517,
+        345
+      ]
+    },
+    {
+      "a": "visual-cd-wait-normal001/before-present.png",
+      "b": "visual-cd-wait-square002/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 0,
+      "difference_bbox": null
+    },
+    {
+      "a": "visual-cd-wait-normal001/completed-present.png",
+      "b": "visual-cd-wait-square002/completed-present.png",
+      "full_image_equal": false,
+      "stats_region_0_0_320_128_equal": true,
+      "different_pixels": 2835,
+      "difference_bbox": [
+        447,
+        265,
+        517,
+        345
+      ]
+    }
+  ],
+  "coarse_timing": {
+    "old_scope_observation_seconds": 6.537253407004755,
+    "new_scope_observation_seconds": 6.841421770004672,
+    "conditions": "Single sequential synthetic Square run, same slot7/RNG fixture and software SDL dummy, lifecycle audit enabled; coarse host polling bounds, no child-CPU timing, different host moments. New CD applications=0 so no acceleration achieved or inferred."
+  },
+  "build_validation": {
+    "schema": "srw-visual-cd-wait-native-o2-build-validation-v1",
+    "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843",
+    "compile_count": 12,
+    "reused_objects": 450,
+    "replaced_objects": 10,
+    "added_objects": 2,
+    "linked_objects": 462,
+    "all_original_sources_objects_headers_binary_state_preserved": true,
+    "historical_sfc_snapshot_preserved": true,
+    "guest_execution": false,
+    "build_plan_sha256": "d9ad048a7b4aed80231f069e1b21c986c9cf177c04c57e8d5120cf01f20409bd",
+    "object_map_sha256": "33699efcf3a082661c9f8de72ac219b0f8c661c887efe0db43aa8510f5ac01ae"
+  },
+  "source_guard_no_relaxation": true,
+  "next_step": "Separate fixed five-category refusal companion to locate the existing guard rejecting every backedge; no added guest reads or values."
+}

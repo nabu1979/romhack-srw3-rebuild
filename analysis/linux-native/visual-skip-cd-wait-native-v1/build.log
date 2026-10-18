@@ -1,0 +1,13 @@
+compiled wait_runtime.cpp
+compiled timers.c
+compiled interrupts.c
+compiled sio.c
+compiled gpu.c
+compiled cdrom.c
+compiled psx_cycles.c
+compiled load_accel.c
+compiled debug_server.c
+compiled cd_wait_runtime.cpp
+compiled cd_wait_plan.cpp
+compiled SLPS_025.30_full_173.c
+LINK OK {"schema": "srw-visual-cd-wait-native-o2-build-validation-v1", "binary_sha256": "bedab46e792bc7bcb96bcdd0b739daa25bb8fcf8c40b67cec416883800d1e843", "compile_count": 12, "reused_objects": 450, "replaced_objects": 10, "added_objects": 2, "linked_objects": 462, "all_original_sources_objects_headers_binary_state_preserved": true, "historical_sfc_snapshot_preserved": true, "guest_execution": false, "build_plan_sha256": "d9ad048a7b4aed80231f069e1b21c986c9cf177c04c57e8d5120cf01f20409bd", "object_map_sha256": "33699efcf3a082661c9f8de72ac219b0f8c661c887efe0db43aa8510f5ac01ae"}

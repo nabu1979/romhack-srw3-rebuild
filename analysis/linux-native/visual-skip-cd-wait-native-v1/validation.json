@@ -1,0 +1,47 @@
+{
+  "schema": "srw-cd-wait-native-source-validation-v1",
+  "timestamp_utc": "2026-10-18T18:48:28.202001+00:00",
+  "pure_test_modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "pure_tests_pass": true,
+  "original_generated_shift_ubsan_excluded": true,
+  "original_seven_functions_and_timing_helpers_compiled": true,
+  "independent_architecture_review": "No remaining blocker; owner and dispatcher-PC fixture corrections applied and all modes rerun.",
+  "roundtrip_original_statements_preserved": true,
+  "build_delta": {
+    "replace": 10,
+    "add": 2,
+    "reuse": 450,
+    "linked": 462
+  },
+  "native_cd_application_goal_met": false,
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "5e8921ad7aaa3959e92e443ec744f3b247332196a3169ecbc0b648ef8ab12dae",
+    "build.log": "b14c0f018041251f41b12fb746856f1e1017b072b9de805abccee6aaa4648e5e",
+    "build_o2.py": "11640e23a17fc8b4adac5779589580310498b5d45289ff314b0d3d51836ba6ee",
+    "cd_wait_runtime.cpp": "6520ff50016d3c0ae42fddbc4af13335238fbdc62293f39b6405511cf1a134b2",
+    "cd_wait_runtime.h": "28b2fc0b476031f72e903ac3f4ccc5741d5de665a460bd20934a5b049c8b3e8e",
+    "debug_observer_guard.inc": "dc71abb16f4bf2d3afb5a3c0929009e30cef944e8f8acb4b496acd0a86e4866f",
+    "extract_recurrence.py": "7c5c7324639e12edf5715ce9183cb9df6f6cad453ecd9a4b044e17c14c6018a8",
+    "native-validation.json": "2ab8193e0df85593596d86d036321dd7dba4828d26f61973823c30f0574f35c9",
+    "normal-trial.log": "c77347b9c8609b0efb13de8c601642fab65829bf5621e69252fb8dd7a9a4f2c5",
+    "prepare.log": "1fba4f1f415ae317c237b1da7f127fcdc6f080edec251c2449fda84f3c3178af",
+    "prepare_native.py": "abc9f6b0f5810656d609da428c783108c089c9fc6d21aa419ad1a44209473f0a",
+    "run_tests.sh": "858a2393dc3e478d65eaa53437dee513ae93d4309fb2664899bfc788f129ade4",
+    "run_trial.py": "4ab1965efbb4b4614f5d36de6af942954917ee8e47ac3aa1d57de84cd2c46b83",
+    "source-proof.json": "d6dee2de5f089a4dace6e865d74e145a58e7808c4727016a3fb6c8f542cb143d",
+    "square-trial-002.log": "c8a567b04c6028cbd55b48d7954a326c7913985bedc7ffece4a50644611dcffe",
+    "square-trial.log": "c77347b9c8609b0efb13de8c601642fab65829bf5621e69252fb8dd7a9a4f2c5",
+    "test_debug_observer_guard.c": "bb92752b03357fa61c91692336d83b63b71016f33c3b47b8ec7ea69f85d9b316",
+    "test_prepare.py": "c4a036d4246c957643c4aa317fd5ea898f19ca093405150006f2ae1d59cbaaf9",
+    "test_recurrence.c": "481ce4aaa22ef1056f72751ce841f171ebbe0e5572cd1520f0045e9d2c6c3424",
+    "test_runtime.cpp": "9590197b4d05c3386764f7bc0b6ef63364254fd99298a99f287b67645569f6a6",
+    "tests.log": "a1563f4599d424115f287d1e81f0f07db25a97889de85f75fb1e23d0144f450b"
+  }
+}

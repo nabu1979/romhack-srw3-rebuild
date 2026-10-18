@@ -1,0 +1,41 @@
+{
+  "schema": "srw-cd-wait-api-pure-validation-v1",
+  "timestamp_utc": "2026-10-18T18:45:37.864711+00:00",
+  "connected_by_package": false,
+  "native_execution_by_package": false,
+  "modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "tests_passed": true,
+  "leak_sanitizer_disabled_reason": "ptrace environment; address/undefined checks enabled",
+  "source_roundtrip_six_tus": true,
+  "pure_canonical_device_differential": true,
+  "full_original_cd_sio_guard_tests": true,
+  "counter_tick_poll_maintenance_boundaries_preserved": true,
+  "remaining_limit": "Device differential uses deterministic device stubs; complete native game evidence belongs to companion package. Diagnostic call histories are not equivalent.",
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "74f7d5985a57478aa100f0e94667865e394f8c4e76f06f9ec35c9d7af4015a71",
+    "cd_api.inc": "4cbbb1141517922a7484a71706a2bb8b4c59029dd79becc675294f697c6cc6e2",
+    "cd_wait_plan.cpp": "d17d0d7ac47304b0e846d2ed109cd6f1c24b220309a6e90e3af59978e7eb30ed",
+    "cd_wait_plan.hpp": "507ac572c0f1787fc24b02da9dd97fa4d23a62c626d16288dbe89fd65854c11b",
+    "clock_api.inc": "3efcd9134635419eac278feb2d820278a7499df9e07f45f37209583aac14262d",
+    "gpu_api.inc": "7c467e2703651295126c5ad78b1445d56277a3a6336dd40154de55705bb68c0a",
+    "irq_api.inc": "c58abf1dc88aedc4b21f83484a622d57b27f7272ce585ad082068fb003ebb92b",
+    "prepare_api.py": "a64dd8cf21270955fa4c8b645e8d37130c8fe432850e6175450fc18f4b662d49",
+    "run_tests.sh": "7b9963e2bf8661ff1989bb0da4c751800a6be19e0b1a4194ff3d198e3155aeda",
+    "sio_api.inc": "00942329007662e3b411a9123ae231ac9bf9d19a4a82dd483921aa95caf20ef9",
+    "srw_cd_wait_api.h": "eeedcdf0be511d067c610a781e1ff9311b408aef8bea0c3b8c4f95be2f5741f6",
+    "test_api.c": "e85a69f91587b1a33c9e52334bf14115192b8040129cce19c163409eae730985",
+    "test_cd_guard.c": "c730810055778108562be715b785fe77cf09b29bbacdde199505af09cf1daab3",
+    "test_plan.cpp": "65c81181409c4dc3a6ac127d4a1223e360eaa1322a6121b75bdbb672397f118b",
+    "test_prepare.py": "8025f5eb97a35522413fe5ee51c85b96c6b66c931f7589971d5f08c4c414501c",
+    "test_sio_guard.c": "c9b819c267ee9fe4c32fca0b17c8390b271448d2e1b73ffa22d647f635668366",
+    "tests.log": "aa1fcf5f3c04686f7f06f8bb431105c75343e539ac1e8a5fb23c534dd84d9ae0",
+    "timer_api.inc": "a5b70d6b087fd5cd4da70d77386a4f1234a5f01058245c8d7051eab8a66242c8"
+  }
+}

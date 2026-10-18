@@ -1,0 +1,58 @@
+{
+  "schema": "srw-cd-retry-source-proof-v1",
+  "scope": "quiet query retry only; exact native backedge and full intermediate sequence",
+  "original_instructions_per_loop": 72,
+  "cache_fetches": 32,
+  "nonconflicting_cache_lines": 23,
+  "word_stores": 5,
+  "mmio_reads": 3,
+  "irq_checks": 19,
+  "irq_sources": {
+    "emitted": 14,
+    "dispatcher_entry": 5
+  },
+  "changing_endpoint_state": [
+    "retry RAM word +1",
+    "V1 = new retry count -1",
+    "clock and canonical device elapsed time",
+    "logical guest store/MMIO/IRQ/GPU poll counters"
+  ],
+  "stable_endpoint_state": [
+    "all other GPR and COP0",
+    "HI/LO",
+    "load timing fields and absorb[33]",
+    "GTE/muldiv deadlines",
+    "four stack words",
+    "query pointers, getter, status, VSync/deadline witness"
+  ],
+  "compiled_default_fixture": {
+    "cycles": 151,
+    "mmio_offsets": [
+      25,
+      29,
+      42
+    ],
+    "sync_lag": 109,
+    "closed_recurrence_loops": 37
+  },
+  "unpublished_cd_transition_closure": [
+    "CDDA playing or data-end rejected",
+    "XA data-end rejected",
+    "lid pending/open/close-due/shell latch rejected",
+    "queued command and deferred data presentation rejected",
+    "warm route rejected",
+    "accelerated consumer-blocked hold rejected",
+    "pending command/IRQ publication absolute deadlines bounded",
+    "positive reading countdown minus sync lag bounded"
+  ],
+  "unpublished_sio_transition_closure": [
+    "overdue active IRQ rejected",
+    "overdue active shift or ACK rejected"
+  ],
+  "output_policy": "No guest value/PC/input logging. Only opt-in five fixed terminal host outcome counts.",
+  "equivalence_limits": [
+    "Always-on diagnostic write/fingerprint/query history may differ.",
+    "No claim of untested loaded animation branch completeness.",
+    "Audio output listening remains untested with SDL dummy."
+  ]
+}
