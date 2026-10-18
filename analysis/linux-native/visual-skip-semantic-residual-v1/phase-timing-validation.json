@@ -1,0 +1,135 @@
+{
+  "schema": "srw-semantic-existing-phase-result-v1",
+  "binary_unchanged": true,
+  "binary_sha256": "098341973ed5a702039f0f35f56fe017516cb7fbdc4a388c8cbe837984258aa2",
+  "source_harness_sha256": "18a5dda1be0160d3a5e40721f94d160e9ce1f554d94f167d1f670e259e333f68",
+  "observer_sha256": "f857872b79a8f642c3799c0333cfacc830bbeb69c3564998c0888014c290314b",
+  "existing_host_markers_only": true,
+  "new_guest_logging": false,
+  "complete": true,
+  "errors": [],
+  "cpu_reads": 4,
+  "all_process_threads": true,
+  "poll_seconds": 0.005,
+  "clock_and_file_poll_overhead_not_subtracted": true,
+  "intervals": [
+    {
+      "from": "scope_begin",
+      "to": "installed",
+      "wall_seconds_lower": 0.0,
+      "wall_seconds_upper": 0.005149386,
+      "observed_cpu_seconds": 0.0,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": true
+    },
+    {
+      "from": "installed",
+      "to": "second_resource_ready",
+      "wall_seconds_lower": 1.92980126,
+      "wall_seconds_upper": 1.94013256,
+      "observed_cpu_seconds": 1.97,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": false
+    },
+    {
+      "from": "second_resource_ready",
+      "to": "restored",
+      "wall_seconds_lower": 1.419309267,
+      "wall_seconds_upper": 1.429746112,
+      "observed_cpu_seconds": 1.44,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": false
+    },
+    {
+      "from": "restored",
+      "to": "audio_cleanup",
+      "wall_seconds_lower": 1.509978587,
+      "wall_seconds_upper": 1.520467722,
+      "observed_cpu_seconds": 1.53,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": false
+    },
+    {
+      "from": "audio_cleanup",
+      "to": "scope_end",
+      "wall_seconds_lower": 0.0,
+      "wall_seconds_upper": 0.005234204,
+      "observed_cpu_seconds": 0.0,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": true
+    },
+    {
+      "from": "scope_end",
+      "to": "normal_terminal",
+      "wall_seconds_lower": 0.0,
+      "wall_seconds_upper": 0.005234204,
+      "observed_cpu_seconds": 0.0,
+      "cpu_tick_seconds": 0.01,
+      "same_observation_batch": true
+    }
+  ],
+  "trial_success": true,
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "semantic_events": [
+    "installed",
+    "second-resource-ready",
+    "restored",
+    "audio-cleanup",
+    "normal-terminal"
+  ],
+  "publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "commit_completions": 1,
+  "exit_code": 0,
+  "wait_applications": [
+    96730
+  ],
+  "host_timing": {
+    "cpu_seconds": 4.94,
+    "wall_seconds_lower": 4.900426631,
+    "wall_seconds_upper": 4.900597939,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 66400,
+    "end_read_duration_ns": 104908,
+    "process_cpu_ticks_delta": 494,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "stats_rect": [
+    0,
+    0,
+    640,
+    260
+  ],
+  "stats_pixels_equal_prior_semantic": true,
+  "full_completion_pixels_equal_prior_semantic": true,
+  "completion_diff_bbox": null,
+  "source_state_unchanged": true,
+  "source_binary_unchanged": true,
+  "source_fixture_unchanged": true,
+  "private_evidence_sha256": {
+    "result.json": "e47a3577a92de07da764f5988364356a1516191f86862462c8c848c721c0afdd",
+    "host-phase-timing.json": "3963fa432d87b10c9cbc000095e2f88a32645ec570245c52cbd878de977b47d8",
+    "runtime.log": "fce21eff39d31a31192d7950805bbac52edc7ca379d26ccb3d25236996b6ddb1",
+    "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+    "completed-present.png": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+  },
+  "interpretation": "Phase intervals include all host/runtime work. They are not exclusive function-category CPU totals; one diagnostic trial only."
+}

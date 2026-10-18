@@ -1,0 +1,17 @@
+{
+  "schema": "srw-palette-pure-validation-v1",
+  "checks": 3126,
+  "passed": true,
+  "source_bound_original_and_replacement": true,
+  "original_semantic_call_sequences_equal": true,
+  "original_passes": [
+    19,
+    11
+  ],
+  "short_passes": [
+    4,
+    4
+  ],
+  "new_guest_logging": false,
+  "scope": "model of exact finite task bodies; not full CPU/device equivalence"
+}

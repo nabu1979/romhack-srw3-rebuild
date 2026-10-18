@@ -1,0 +1,260 @@
+{
+  "schema": "srw-semantic-palette-native-validation-v1",
+  "date_utc": "2026-10-18",
+  "status": "fixed_fixture_lifecycle_pass_no_measured_improvement",
+  "trials": {
+    "normal": {
+      "binary_sha256": "2b8673c8bdd7f164c2564fa00339f419d898019272a01a6f80ad6211618bf9a3",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "owned_rejection": false,
+      "wait_applications": [],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "success": true,
+      "semantic_enabled": true,
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "overlay_cache_enabled": false,
+      "copied_vm_hook_interpreted": true,
+      "new_guest_logging": false,
+      "exit_code": 0,
+      "quit_ack": {
+        "ok": false,
+        "err": "emu busy or frozen"
+      },
+      "private_evidence_sha256": {
+        "result.json": "14294e08a7c7ad2f84613b371884059b021a1677fd93fe1abcdb362281e7f644",
+        "runtime.log": "f6a069999f582c0ee62ebab1e9360d040f1a46f0de9a1dc3ebbb83ebc03dd4e5",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5"
+      }
+    },
+    "square": {
+      "binary_sha256": "2b8673c8bdd7f164c2564fa00339f419d898019272a01a6f80ad6211618bf9a3",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "owned_rejection": false,
+      "wait_applications": [
+        92252
+      ],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "success": true,
+      "semantic_enabled": true,
+      "semantic_events": [
+        "installed",
+        "second-resource-ready",
+        "restored",
+        "audio-cleanup",
+        "normal-terminal"
+      ],
+      "semantic_lifecycle_pass": true,
+      "overlay_cache_enabled": false,
+      "copied_vm_hook_interpreted": true,
+      "new_guest_logging": false,
+      "exit_code": 0,
+      "quit_ack": {
+        "ok": false,
+        "err": "emu busy or frozen"
+      },
+      "host_timing": {
+        "cpu_seconds": 4.88,
+        "wall_seconds_lower": 4.801739235,
+        "wall_seconds_upper": 4.801940098,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 69344,
+        "end_read_duration_ns": 131519,
+        "process_cpu_ticks_delta": 488,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "private_evidence_sha256": {
+        "result.json": "c4abb556a2c1b95bb6fd2bbeac0c4c15ac8f02e8f3b88179de940cc20ec5105d",
+        "runtime.log": "39754e381e6371f544aeb6379dcd98d1d50dc8c186f2a8dbca326b1a80ca31a3",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+      }
+    },
+    "prior_square": {
+      "binary_sha256": "098341973ed5a702039f0f35f56fe017516cb7fbdc4a388c8cbe837984258aa2",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "owned_rejection": false,
+      "wait_applications": [
+        96730
+      ],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "success": true,
+      "semantic_enabled": true,
+      "semantic_events": [
+        "installed",
+        "second-resource-ready",
+        "restored",
+        "audio-cleanup",
+        "normal-terminal"
+      ],
+      "semantic_lifecycle_pass": true,
+      "overlay_cache_enabled": false,
+      "copied_vm_hook_interpreted": true,
+      "new_guest_logging": false,
+      "exit_code": 0,
+      "quit_ack": {
+        "ok": false,
+        "err": "emu busy or frozen"
+      },
+      "host_timing": {
+        "cpu_seconds": 4.87,
+        "wall_seconds_lower": 4.792151924,
+        "wall_seconds_upper": 4.79235482,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 68994,
+        "end_read_duration_ns": 133902,
+        "process_cpu_ticks_delta": 487,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "private_evidence_sha256": {
+        "result.json": "0eb9172ba3ebe42054e455dda19b9666d255514e699cf62fad7e2ba6647ed228",
+        "runtime.log": "1012d951da1dda0321153537cc1b3f8e90a243c453598eafcfe8d74663899d5c",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+      }
+    }
+  },
+  "image_comparisons": [
+    {
+      "against": "normal",
+      "before": {
+        "whole_equal": true,
+        "difference_bbox": null,
+        "stats_equal": true,
+        "menu_equal": true
+      },
+      "completion": {
+        "whole_equal": false,
+        "difference_bbox": [
+          447,
+          265,
+          513,
+          341
+        ],
+        "stats_equal": true,
+        "menu_equal": true
+      }
+    },
+    {
+      "against": "prior_square",
+      "before": {
+        "whole_equal": true,
+        "difference_bbox": null,
+        "stats_equal": true,
+        "menu_equal": true
+      },
+      "completion": {
+        "whole_equal": true,
+        "difference_bbox": null,
+        "stats_equal": true,
+        "menu_equal": true
+      }
+    }
+  ],
+  "protected_inputs_rechecked": 1224,
+  "all_protected_inputs_unchanged": true,
+  "frozen_packages": {
+    "visual-skip-semantic-runtime-v1": {
+      "manifest_sha256": "04b900b7d8a55834f756d3129745bb509d7b63d6e0e1028f79b9dd218c45bc91",
+      "all_manifest_files_unchanged": true
+    },
+    "visual-skip-semantic-tasks-v2": {
+      "manifest_sha256": "5aaa4ee06213450d0775114ba574310dc7d5c1911b1a47c5ff25dcc90c87208b",
+      "all_manifest_files_unchanged": true
+    },
+    "visual-skip-semantic-voice-v1": {
+      "manifest_sha256": "4a02029056aac015b5d6f6597026784337f9df832d7f8fcbb1b471623d3c8a12",
+      "all_manifest_files_unchanged": true
+    }
+  },
+  "new_guest_logging": false,
+  "temporary_run_output": "tmpfs used after workspace ENOSPC before Square launch; no game started in failed path",
+  "temporary_runner_sha256": "df7bfad0f144b99755ea4657e688aacd8b2afce880b34727d8b2bc77fe44e126",
+  "performance_claim": "No improvement established by single sequential comparison: current4.802wall/4.88CPU vs prior4.792/4.87. Reduced wait applications are not CPU attribution.",
+  "limitations": [
+    "Different binaries differ only in four private palette-copy bytes and one rebuilt consumer TU.",
+    "Dummy audio; no listening or all-device-state equivalence.",
+    "Existing CPS/interpreter path and copied-profile overlay cache=false retained.",
+    "No physical-controller provenance; one synthetic Square edge.",
+    "One previous 50/100ms polling-boundary comparison, not statistical estimate.",
+    "Normal completion image differs only in animated ship region; prior semantic Square completion image is entirely equal."
+  ]
+}

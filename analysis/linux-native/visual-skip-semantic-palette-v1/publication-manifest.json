@@ -1,0 +1,21 @@
+{
+  "schema": "srw-authored-package-freeze-v1",
+  "directory": "public/visual-skip-semantic-palette-v1",
+  "files": {
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "README.md": "1d43bd497f90ea64523b06bc58bc6d45ce063b2a759a94fb4d5b413dcb556a08",
+    "palette.py": "dae81a09634e76cc95ea1c4c03ac1c94de38109b27c22952ed7ce0dab32dad0b",
+    "prepare_runtime.py": "bb2e4a7c4eec4ae6d9c04be137cf3f00ba021e59ce0a79f866c0f631bf7a49a7",
+    "test_palette.py": "6cbdcb3f18f5538bb2377d70d54943a0e15a29d2b207cd9a0573134bb50bb7bc",
+    "pure-validation.json": "9d9e557c30a58e365a8f4f74656b2596d5e8c0bb0ca215ab5e293438ad25eafa",
+    "build_o2.py": "dc0562133479bc61d3a73d15e044533d97a7d97a3ee3b66da07be01046c9cffe",
+    "build-validation.json": "47964c74288c327dd5a33ded8409335b2f3c26f5007b375bb1b8a7f48ae6e7af",
+    "run_trial.py": "5944d284e7fed7e503be9bb95afc8c3f81a341fda4b3b5956e19529313f2f5e7",
+    "native-validation.json": "4b769538f16c4b793dbc816f7a8d3d470f907ebf4540963337e6aae0a32a2c8b"
+  },
+  "game_asset_bytes": false,
+  "generated_game_c": false,
+  "raw_save_or_runtime_capture": false,
+  "new_license": false,
+  "native_images_private": true
+}
