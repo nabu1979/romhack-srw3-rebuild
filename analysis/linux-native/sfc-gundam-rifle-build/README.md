@@ -86,3 +86,27 @@ under investigation. No guest-value logger or fallback was added.
 The runner's optional post-cleanup interactive mode accepts only bounded normal
 button presses, bounded waits and composed screenshots; it cannot issue arbitrary
 debug commands. Run003 failed before entering that mode.
+
+## Revision 3 native gameplay
+
+The original selected-actor cleanup path changes action flags and the map header.
+Revision3 accepts only the exact statically derived before/after states with a
+three-step causal VM receipt; arbitrary masks, reordered calls and other actors
+remain rejected. Native run004 completed one SFC-owned rifle exchange, original
+commit, cleanup and map return with exit0. The fixed original-commit endpoint
+checks enemy HP75, player HP1500, rifle ammo9 and unchanged EN. The displayed
+map was also inspected. Run005 repeated this successfully.
+
+Run005's ordinary Save menu reported completion after creating system data on a
+fresh test card. A separate card-only cold run001 then displayed that no map
+save existed, so that first completion prompt is not evidence of saved progress.
+The failed CONTINUE result is retained. Native battle success and card-progress
+restore success are separate acceptance checks. Product boot RNG integration
+and same-process card-load RNG continuity remain unconnected.
+
+Run006 repeated the battle and executed Save twice; both completion screens were
+seen and the second card image differed. Cold card-only run002 still reported
+no map save, so a single system-creation-only explanation is insufficient.
+The writer/loader boundary is being isolated against a previously successful
+reference card. No host RNG persistence success or playable continuation is
+claimed from these failed UI tests.

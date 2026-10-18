@@ -1,6 +1,6 @@
 # Private fixed-fixture Gundam rifle runtime
 
-2026-10-18. Revision2, newly authored private prototype. No new third-party license grant.
+2026-10-18. Revision3, newly authored private prototype. No new third-party license grant.
 Existing dependency notices are retained. No original game payload, generated
 C, RAM dump, state or asset is included here.
 
@@ -147,6 +147,18 @@ original transfer instructions separately from the authored C++ reader and
 constructs no guest execution. The complete field table is in
 `source-contract.md`. Only fixed Error enum names augment failed-boundary
 messages; success output is unchanged.
+
+Revision3 additionally brackets the original post-action header update using
+three existing VM notifications. It requires the exact player-selected route
+and branch inputs, then accepts only the source-derived player header change
+0F001406 to0B001406 and map flags OR08000000 after the original commit. Enemy
+identity is unchanged. Admission and pre-action checks retain the old exact
+header; scan requires all three ordered receipts. Unknown bits, actors,
+missing/reordered/repeated receipts reject without changing owner or RNG.
+Original scripts/helpers remain responsible for every guest write. No new
+notification or log is added. `test_cleanup_fields.py` checks the independent
+source instruction/record path, and the host fixture derives the writer masks
+from authenticated BOOT instruction fields.
 
 Native reachability, real original endpoint/cleanup and final display remain
 parent-owned validation. They are not inferred from host test success.

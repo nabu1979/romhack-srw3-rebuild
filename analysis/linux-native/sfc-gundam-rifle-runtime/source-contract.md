@@ -1,8 +1,8 @@
 # Narrow rifle runtime: source and current-state obligations
 
 2026-10-18. New authored design for the independently frozen
-`sfc-gundam-rifle-owner`. Revision1 has been connected in parent-owned trials but has not completed
-a battle; revision2 awaits its separate native validation. It contains no original code, tables, RAM, save payload or new
+`sfc-gundam-rifle-owner`. Revisions1/2 have been connected in parent-owned trials but have not completed
+a battle; revision3 awaits its separate native validation. It contains no original code, tables, RAM, save payload or new
 license grant. Original files and the GM integration are unchanged.
 
 ## Source-owned role and neutral resolution
@@ -209,3 +209,66 @@ restore-commit guarantee point. Run002 passed restore and admission under this
 configuration, then revealed the independent prepared-field errors above.
 The original configuration, both old runs, binary and prepared002 remain
 historical artifacts; revision2 is a separate build candidate.
+
+
+## Revision3: exact original action-header transition
+
+The preserved revision2 run003 passed source admission and original commit,
+then failed at scan-enter with the fixed classification identity. Static
+inspection found that the old full-header invariant spans an original writer
+that intentionally changes the player's action-ready bit. The log contains
+no field values, so this is a source-proved contract contradiction, not a claim
+that a particular failed field was dynamically captured.
+
+The exact source route selects the player:82/03/01 at80011F07 reaches
+80088524 and stores BFFC into C13C at80088574. The selected actor is10 in this
+profile. Later88/0A/11 at80011F3A dispatches through80093498 to8007C064 with
+mode1 and C13C. With scenario root+A0 bit3 clear, its original stores at
+8007C0F0/F4 set map+4 bit27 and clear header bit26. All other bits are preserved.
+The player header changes exactly0F001406→0B001406. The committed map flags
+become admission flags OR28000000. These are different words and different bits;
+no general complement relation is assumed.
+
+The next88/09/11 at80011F3D reaches80093444→8007BED8. Player map+8 exactlyFFFF
+and map+4 bit26 clear take its two no-write branches to the register-restore
+epilogue. Neither helper changes enemy identity, positions, rows, faction,
+environment, roots, selections, actor actions, pilot IDs or terrain tiles.
+The new runtime freshly checks the relevant branch inputs rather than relying
+on save-time values. The approved checkpoint's clear bits were checked only as
+setup compatibility; they are not substituted for those live checks.
+
+Three already-existing VM notifications become ordered semantic receipts:
+
+1. Operand11F3B, opcode88/sub0A/11, depth2 with stack11375,11E8A: require the
+   original pre-action player header, exact committed flags, C13C=10 and current
+   neutral branch inputs before the first writer.
+2. Operand11F3E, opcode88/sub09/11 under the same caller/prefix: require exactly
+   the derived post-action player header/flags and unchanged enemy header/flags,
+   C13C=10, and freshly recheck the second helper's no-write branch conditions.
+3. Operand11F41, opcode90/sub04/01: require the same exact post-action endpoint
+   after that no-write helper, then allow the later original removal scan.
+
+Each receipt requires the original interpreter caller SP/RA and decoded
+operand/opcode registers. Missing, reordered or repeated receipts fail. Only
+this completed source-owned transition allows the post header during scan and
+later cleanup; admission, E0/B0/P0/E1, commit and the first postcommit85 landmark
+retain the exact pre header. No mask is applied to an arbitrary current header.
+The existing owner digest continues to identify the admitted actor; a separate
+receipt records this proved mutable action-state transition. Current pair
+identity, graph closure, aliveness and retirement exclusions remain checked.
+
+The original post-scan path preserves header/map+4 through terminal11376:
+89/0B and89/0D return6001;82/01/01 changes only801503D8 bit2;51/00 resets menu
+state; the nested85/21 and85/1E helpers return5001 into their original08 tails;
+11/01 changes only GP+40D. Their relevant native bodies and dispatch entries
+are now explicitly included in the bridge's native/static bindings. C13C=10
+is needed at the three action receipts, not imposed as a general property of
+unrelated future menus.
+
+Host tests independently derive the original writer's masks and bit shift
+from authenticated BOOT, then construct only synthetic RAM. They cover every
+single-bit change in both headers and map flag words, wrong selected actor,
+unsupported scenario/restore branch bits, omitted/order/repeat errors and owner,
+receipt-capture and RNG preservation on rejection. Separate static tests check
+instruction operands and the taken no-write branch targets. They execute no
+guest instructions. The final original scan/pop/terminal contract is unchanged.

@@ -1,0 +1,367 @@
+{
+  "schema": "srw-cd-wait-native-validation-v2",
+  "timestamp_utc": "2026-10-18T19:04:14.437204+00:00",
+  "binary_sha256": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+  "normal_scope_and_cd_inactive": true,
+  "core_scope_lifecycle_passed": true,
+  "new_cd_prefix_applied": true,
+  "cd_applications": 34107,
+  "new_cd_backedges": 247304,
+  "new_cd_admissible": 222810,
+  "new_cd_planned": 34107,
+  "new_cd_refused": 24494,
+  "performance_improvement_demonstrated": false,
+  "normal_and_square_fixed_sfc_results_equal": true,
+  "normal_and_square_original_commit_once": true,
+  "next_prompt_stats_equal": true,
+  "each_mode_full_before_and_completion_images_equal_to_corresponding_prior_combined_mode": true,
+  "normal_vs_square_whole_completion_images_equal": false,
+  "completion_note": "Both next prompts show GM HP575/900 EN80/80; normal/Square completion difference is confined to animated map region bbox447,265,515,337. Each mode is byte-identical to its corresponding prior combined run.",
+  "audio": "SDL dummy; listening unverified; canonical SPU/CD/output-drop/finalization retained.",
+  "new_guest_logging": false,
+  "new_command_names": [],
+  "sampling": "No sampling enabled/disabled, no ring queried. Existing deadline preserved and original subsequent callback timing/order verified in pure differential fixture.",
+  "runs": {
+    "normal": {
+      "directory": "private/visual-cd-wait-v2-normal001",
+      "result": {
+        "schema": "srw-owned-visual-trial-v1",
+        "binary_sha256": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": false,
+        "command_names": [
+          "savestate",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "press",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "quit"
+        ],
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "press_monotonic": 51553.701855418,
+        "animation_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "after_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 4,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          0,
+          0,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true,
+        "cd_wait_rows": [],
+        "cd_prefix_applied": false,
+        "cd_scope_result_valid": true
+      },
+      "evidence_hashes": {
+        "after-present.png": "d3b384aae6f4d3fd1034c9850b53262853b0c87e25691644f5d7120145219685",
+        "animation-present.png": "157009c46b36cec8135849d1baf55cebf3b748bfedf5f95a9e3a4827c0796c2a",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+        "result.json": "bd80cf3f5ed161991934cc0bba360c2aadc63ab4c3457cd6b7c7573626b45a5d",
+        "runtime.log": "a3f096de25be46e5e60c065f472af93d3857352849a6c505e195a540bbb57e52"
+      }
+    },
+    "square": {
+      "directory": "private/visual-cd-wait-v2-square001",
+      "result": {
+        "schema": "srw-owned-visual-trial-v1",
+        "binary_sha256": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": true,
+        "command_names": [
+          "savestate",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "press",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot_seq",
+          "present_shot",
+          "present_shot_seq",
+          "quit"
+        ],
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "press_monotonic": 51500.197280684,
+        "begin_observed_monotonic": 51505.383153103,
+        "held_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_scope": [
+          1,
+          0,
+          0
+        ],
+        "pending_observed": true,
+        "resumed_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "resume_observed_monotonic": 51511.91469731,
+        "commit_complete_observed": true,
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          1,
+          1,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [
+          128511
+        ],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true,
+        "cd_wait_rows": [
+          {
+            "backedges": 247304,
+            "admissible": 222810,
+            "planned": 34107,
+            "applications": 34107,
+            "refused": 24494
+          }
+        ],
+        "cd_prefix_applied": true,
+        "cd_scope_result_valid": true
+      },
+      "evidence_hashes": {
+        "after-present.png": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+        "result.json": "4c9c19cbeb034c441f4f9dcdebbfade4589100122ed5ce53aae736f53c1012e8",
+        "runtime.log": "245fc54e385314a3d731cd89469c63c5a96a1a23e4a4dea4bb0dc98c6b6d1013"
+      }
+    }
+  },
+  "image_comparisons": [
+    {
+      "a": "owned-visual-normal001/before-present.png",
+      "b": "visual-cd-wait-v2-normal001/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "a": "owned-visual-normal001/completed-present.png",
+      "b": "visual-cd-wait-v2-normal001/completed-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "a": "owned-visual-square001/before-present.png",
+      "b": "visual-cd-wait-v2-square001/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "a": "owned-visual-square001/completed-present.png",
+      "b": "visual-cd-wait-v2-square001/completed-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "a": "visual-cd-wait-v2-normal001/before-present.png",
+      "b": "visual-cd-wait-v2-square001/before-present.png",
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "a": "visual-cd-wait-v2-normal001/completed-present.png",
+      "b": "visual-cd-wait-v2-square001/completed-present.png",
+      "full_image_equal": false,
+      "stats_region_0_0_320_128_equal": true,
+      "difference_bbox": [
+        447,
+        265,
+        515,
+        337
+      ]
+    }
+  ],
+  "coarse_timing": {
+    "old_scope_observation_seconds": 6.537253407004755,
+    "new_scope_observation_seconds": 6.53154420699866,
+    "conditions": "One run per revision, same slot7/RNG fixture and software SDL dummy, lifecycle audit enabled; host polling bounds, no child CPU measurement, different host moments. Actual prefixes apply but no wall-time improvement is established."
+  },
+  "build_validation": {
+    "schema": "srw-cd-sample-bound-build-validation-v1",
+    "binary_sha256": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+    "compiled": 1,
+    "reused": 461,
+    "linked": 462,
+    "all_inputs_unchanged": true,
+    "new_guest_logging": false,
+    "build_plan_sha256": "a106dadb679bd9fe0b3304e31d134e11401226884739e443321af6a9afb326d6",
+    "object_map_sha256": "d744a9e2797ca45c9abc88cbc49c5894ae066ff76c2793d7f73548a04a51a638"
+  },
+  "source_guards": "Original v1 guards retained except blanket active-sampler rejection replaced by initialized future deadline and overflow bounds; no device deadline ignored.",
+  "limitations": [
+    "Fixed GM/Dra-C ordinary_hits only; no general loaded-script completeness claim.",
+    "Exit code0 observed. Existing quit command acknowledged emu busy or frozen while process then exited; do not claim a positive quit acknowledgement.",
+    "Counts are not CPU percentages; remaining wall-vs-CPU split not yet measured."
+  ],
+  "public_dependencies": {
+    "public/visual-skip-cd-wait-v1/validation.json": "4e75ac8ebfa589d5f06c5cde4ca877cb9c53aad8ba3544935583c4b097e03357",
+    "public/visual-skip-cd-wait-native-v1/validation.json": "ea4ec9971fe12cc18a86d4ecb99c2e3beeafc384cf72ec4a610cf4b1bc907645"
+  }
+}

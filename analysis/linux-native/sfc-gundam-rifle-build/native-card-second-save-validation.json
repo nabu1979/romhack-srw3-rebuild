@@ -1,0 +1,53 @@
+{
+  "schema": "srw-rifle-native-trial-v1",
+  "binary_sha256": "62475f40a903374d00b1b09d9ac06c1caeced4cbc07b69d0cb29880d00c0f76e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "pressed": true,
+  "elapsed_to_cleanup_seconds": 23.28632246000052,
+  "after": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 1,
+  "cleanups": 1,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "images": {
+    "second-saved-map.png": "4a1f8f4307ad69c32eb9637c6afc7a8c24cbc930f717b45f8dff1f73fa853235",
+    "after.png": "38a041a77db91a74a2e92c797501f061d59fd3dd48340440da6cc2070e88454f",
+    "save-confirm.png": "a8f9ede95bf5be700ea5e089f84f936122b6faea2d6ed11a49d363c03ef29aeb",
+    "before.png": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+    "save-state-now.png": "e33c7ce1c7a3e12978cc22971ac88e4e72618c1e13ec00ce2be140f166639820",
+    "completed.png": "0f386ad1eaca5bc465110a817fbb9971e2e02bea2e414533772cfec2ddd8b675",
+    "second-menu.png": "2663da9edf8fc14307c42909177382ecf4362d49719928f784b947563195e341",
+    "second-confirm.png": "0c7c02ed228f43d55c781bb426d6c3acf2f7ab84a6d91294ae5143c7641b66bd",
+    "second-save-result.png": "8d6e2bc5af1ac84f57c68fc2b09778d0b9e8304983666bd048c89d23affd7ef8",
+    "save-created.png": "8d6e2bc5af1ac84f57c68fc2b09778d0b9e8304983666bd048c89d23affd7ef8",
+    "save-system.png": "5e05775c6eca3278da10eb88174b511cd61ce6166f5a8683e22c23f29f1539fa",
+    "mapmenu.png": "9ef4f107576aa72b7501c48498f45375103492ab6254185c8517816d59feb2dc"
+  },
+  "success": true,
+  "runtime_log_sha256": "ff576b964f98c6ed603066d1f7ad4c54e6bfaf1a6a0b200ae0654afa573f0101"
+}

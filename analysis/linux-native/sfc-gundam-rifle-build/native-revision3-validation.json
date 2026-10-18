@@ -1,0 +1,44 @@
+{
+  "schema": "srw-rifle-native-trial-v1",
+  "binary_sha256": "62475f40a903374d00b1b09d9ac06c1caeced4cbc07b69d0cb29880d00c0f76e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "pressed": true,
+  "elapsed_to_cleanup_seconds": 23.680621546998736,
+  "after": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 1,
+  "cleanups": 1,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "images": {
+    "after.png": "c2b5e9f197a8f546f8f53ade1293b9ac0dc637fdb8f36a7c9dd43e1d978a305c",
+    "before.png": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+    "completed.png": "cdcb6f2a3ca65c405a966b784cd6e5ef71c772322a2c7615243b60e3d4c1b272"
+  },
+  "success": true,
+  "runtime_log_sha256": "f6d1b166ac12e6e6281c77d4c71d03f807afb6c3f9010761f30dd47cf9034830"
+}

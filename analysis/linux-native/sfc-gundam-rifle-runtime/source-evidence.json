@@ -103,6 +103,42 @@
       "cpu_start": "0x800b8730",
       "cpu_end_exclusive": "0x800b8768",
       "sha256": "5b2f872f443351cac89734db6816a3fe0e8ced90d4d2fb773dec1a035eb05b72"
+    },
+    {
+      "label": "selected actor opcode82 dispatcher",
+      "cpu_start": "0x80088168",
+      "cpu_end_exclusive": "0x800881ac",
+      "sha256": "783f1f5c96106efec6b2984e4e32a78e78836f04a99b2bde690626f00e8096a4"
+    },
+    {
+      "label": "selected actor command82 sub3",
+      "cpu_start": "0x80088524",
+      "cpu_end_exclusive": "0x80088784",
+      "sha256": "aadf083e1f61821cb85237da2e7cb4ff06fbc8b6ba73d3333b9e471e063884aa"
+    },
+    {
+      "label": "action command88 dispatcher",
+      "cpu_start": "0x8008ff00",
+      "cpu_end_exclusive": "0x8008ff44",
+      "sha256": "2d4a0dbed08b64957baef65e2c69e8ae51f5ddadd35134833995e9b647f81d94"
+    },
+    {
+      "label": "selected action command88 sub9 and subA",
+      "cpu_start": "0x80093444",
+      "cpu_end_exclusive": "0x800934ec",
+      "sha256": "d99d90bb15640fa9670865b7d79b29d3dad38437074f5e4ad8334b319d2ef5c0"
+    },
+    {
+      "label": "selected action mode1 exact header and flags transfer",
+      "cpu_start": "0x8007c064",
+      "cpu_end_exclusive": "0x8007c100",
+      "sha256": "73741b220b53bf45ac93bb6be95a1f9a2750341e94c3f10062bb5afe75c38749"
+    },
+    {
+      "label": "selected action followup neutral no-write route",
+      "cpu_start": "0x8007bed8",
+      "cpu_end_exclusive": "0x8007bfd0",
+      "sha256": "4b6926bcb20f9d646f9dc41f3d3b65285cced239b9e26fa84eac53666ef6a2c4"
     }
   ],
   "initial_role": {
@@ -155,7 +191,7 @@
   "game_execution": false,
   "new_dynamic_observation": false,
   "original_modifications": false,
-  "revision": 2,
+  "revision": 3,
   "prepared_rifle_revision2": {
     "record_file_offset": "0x1da39",
     "context_low2": 0,
@@ -209,5 +245,31 @@
       "size": 34,
       "sha256": "9b52c491a0ae094a70dec33ce411b5b9eb3c123850ea277fe7294d1c8aac0fbb"
     }
-  ]
+  ],
+  "cleanup_action_revision3": {
+    "original_selector": "82/03/01 at 80011F07 selects current BFFC actor",
+    "current_selected_actor_required": 10,
+    "vm_receipts": [
+      "80011F3B before88/0A/11",
+      "80011F3E before88/09/11",
+      "80011F41 before90/04/01"
+    ],
+    "vm_depth": 2,
+    "vm_stack": [
+      "80011375",
+      "80011E8A"
+    ],
+    "branch_inputs": [
+      "scenario+A0 bit3 clear",
+      "player map+8 exactly0000FFFF",
+      "player map+4 bit26 clear"
+    ],
+    "player_header_before": "0F001406",
+    "player_header_after": "0B001406",
+    "player_flags_after": "admission flags OR28000000",
+    "enemy_header_unchanged": true,
+    "admission_header_not_relaxed": true,
+    "missing_or_reordered_receipt_rejected": true,
+    "actual_run003_failed_field_observed": false
+  }
 }

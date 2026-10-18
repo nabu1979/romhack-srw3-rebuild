@@ -24,6 +24,7 @@ struct State {
     std::uint32_t outer_sp=0,cleanup_step=0;
     bool scan_entered=false,pop_entered=false;
     std::uint32_t pop_operand=0;
+    std::uint32_t action_cleanup_step=0;
 };
 source::Request request() noexcept;
 bool confirmation_checkpoint(Memory) noexcept;

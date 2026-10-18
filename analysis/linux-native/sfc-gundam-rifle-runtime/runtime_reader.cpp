@@ -61,12 +61,15 @@ void dispatch(const Reader& r){
         r.u(0x80122774,4)==0x800957a8,Error::script);
     for(unsigned i=0;i<4;++i)need(r.u(0x80052818+4*i,4)==descriptors[i],Error::identity);
 }
-void actor_keys(const Reader& r,const std::array<unsigned,5>& b){
+void actor_keys(const Reader& r,const std::array<unsigned,5>& b,bool action_completed=false){
     need(r.u(b[4]+0x12)==1&&r.u(b[4]+0x10)==1&&(r.u(0x80150391)&15u)==9,Error::identity);
+    need((r.u(b[4]+0xa0)&8u)==0,Error::neutral);
     for(unsigned i=0;i<2;++i){const auto u=b[0]+16*slots[i],m=b[1]+30*rows[i],p=b[2]+12*rows[i];
-        need(r.u(u,4)==headers[i]&&r.u(m,2)==robots[i]&&r.u(m+16)==rows[i]&&r.u(p,2)==pilots[i],Error::identity);
+        const auto header=headers[i]&((action_completed&&i==0)?0xfbffffffu:0xffffffffu);
+        need(r.u(u,4)==header&&r.u(m,2)==robots[i]&&r.u(m+16)==rows[i]&&r.u(p,2)==pilots[i],Error::identity);
         need(r.u(0x8013bffc+i)==slots[i]&&r.u(0x8013c0ac+i)==(i?0xfb:1),Error::identity);
         need(r.u(u+8,4)==0xffff&&r.u(p+8)==255&&(r.u(u+4,4)&0x10000005u)==0,Error::neutral);
+        if(i==0)need((r.u(u+4,4)&0x04000000u)==0,Error::neutral);
         need((r.u(m+2,2)&0xfe00u)==0&&r.u(m+4,2)==0&&(r.u(m+6,2)&1u)==0,Error::neutral);
         need(r.u(b[3]+64*r.u(u+1)+r.u(u))==24,Error::identity);
     }
@@ -92,7 +95,7 @@ model::Mutable raw(const Reader& r,const std::array<unsigned,5>& b){
 }
 Snapshot snapshot(const Reader& r,const std::array<unsigned,5>& b){
     Snapshot s{};for(auto a:root_words)add(s,r,a,4);
-    add(s,r,b[4]+0x10);add(s,r,b[4]+0x12);add(s,r,0x80150391);
+    add(s,r,b[4]+0x10);add(s,r,b[4]+0x12);add(s,r,b[4]+0xa0);add(s,r,0x80150391);
     for(unsigned i=0;i<2;++i){const auto u=b[0]+16*slots[i],m=b[1]+30*rows[i],p=b[2]+12*rows[i];
         add(s,r,u,4);add(s,r,u+8,4);
         for(unsigned k=0;k<30;++k)if(k<22||k>25)add(s,r,m+k);
@@ -113,7 +116,7 @@ model::Costs costs(const Reader& r){model::Costs c{};for(unsigned i=0;i<4;++i){
 model::Boundary boundary(const Reader& r,const Authority& a,State& s,bool pre){
     need(a.native_verified&&a.generation==s.generation&&a.generation&&a.tick,Error::fixture);
     need(s.capture<std::numeric_limits<std::uint64_t>::max(),Error::sequence);
-    need(get_roots(r,s.admission.frame.sp)==s.roots,Error::identity);dispatch(r);actor_keys(r,s.roots);graph(r,s.roots);
+    need(get_roots(r,s.admission.frame.sp)==s.roots,Error::identity);dispatch(r);actor_keys(r,s.roots,s.action_cleanup_step>=2);graph(r,s.roots);
     need(digest(s.immutable)==s.seal,Error::identity);
     if(pre)for(std::size_t i=0;i<s.immutable.count;++i){const auto& f=s.immutable.fields[i];need(r.u(f.address,f.width)==f.value,Error::identity);}
     model::Boundary b{};b.moment={1,a.generation,++s.capture,a.tick};b.immutable_identity=s.seal;
@@ -227,6 +230,10 @@ namespace {
 void cleanup_context(const Reader& r,const std::uint32_t* g,const Authority& a,State& s){
     (void)frame(g);const auto b=boundary(r,a,s,false);
     need(b.raw.hp[0]>0&&b.raw.hp[1]>0,Error::cleanup);removal_set(r,s.roots);
+    if(s.action_cleanup_step){
+        for(unsigned i=0;i<2;++i)need(b.raw.map_flags[i]==(s.admission.at.raw.map_flags[i]|
+            ((i==0&&s.action_cleanup_step>=2)?0x28000000u:0x20000000u)),Error::identity);
+    }
 }
 void scan_frame(const Reader& r,const std::uint32_t* g,const State& s){
     exact_vm(r,0x80011f47,2);need(r.u(0x80011f46)==0x90&&r.u(0x80011f47)==7,Error::script);
@@ -240,7 +247,7 @@ void cleanup_emit(const Reader& r,const Authority& a,State& s,model::CleanupSite
 }
 }
 Error scan_enter(Memory m,const std::uint32_t* g,const Authority& a,State& out)noexcept{return checked([&]{Reader r(m);State s=out;
-    cleanup_context(r,g,a,s);need(s.owner.phase()==model::Phase::committed&&s.cleanup_step==1&&!s.scan_entered,Error::sequence);
+    cleanup_context(r,g,a,s);need(s.owner.phase()==model::Phase::committed&&s.cleanup_step==1&&s.action_cleanup_step==3&&!s.scan_entered,Error::sequence);
     scan_frame(r,g,s);s.scan_entered=true;out=s;});}
 Error scan_finish(Memory m,const std::uint32_t* g,unsigned ret,const Authority& a,State& out)noexcept{return checked([&]{Reader r(m);State s=out;
     cleanup_context(r,g,a,s);need(s.owner.phase()==model::Phase::committed&&s.cleanup_step==1&&s.scan_entered,Error::sequence);
@@ -259,6 +266,23 @@ Error pop_finish(Memory m,const std::uint32_t* g,unsigned ret,const Authority& a
     exact_vm(r,inner?0x80011e8au:0x80011375u,inner?1u:0u);
     s.pop_entered=false;s.cleanup_step=inner?4u:6u;out=s;});}
 Error vm_decoded(Memory m,const std::uint32_t* g,const Authority& a,State& out)noexcept{return checked([&]{Reader r(m);State s=out;
+    const auto operand=r.u(0x8013bf78,4);
+    const bool action_landmark=operand==0x80011f3bu||operand==0x80011f3eu||operand==0x80011f41u;
+    if(action_landmark||s.action_cleanup_step==1||s.action_cleanup_step==2){
+        need(s.owner.phase()==model::Phase::committed&&s.cleanup_step==1&&s.action_cleanup_step<3,Error::sequence);
+        constexpr unsigned operands[]={0x80011f3b,0x80011f3e,0x80011f41};
+        constexpr unsigned opcodes[]={0x88,0x88,0x90},subcodes[]={10,9,4};
+        const auto index=s.action_cleanup_step;exact_vm(r,operands[index],2);
+        need(r.u(0x8013c13c)==slots[0],Error::identity);
+        need(g[29]==s.outer_sp&&g[31]==0x80069af4,Error::frame);
+        need(g[2]==operands[index]&&g[3]==opcodes[index]&&r.u(0x8013bf7c,4)==g[3]&&
+             r.u(operands[index]-1)==g[3]&&r.u(operands[index])==subcodes[index]&&
+             r.u(operands[index]+1)==(index==2?1u:0x11u),Error::script);
+        // Existing VM notifications bracket the two original helpers. Advancing
+        // this local copy before checking makes the expected header phase exact;
+        // any failure leaves the authoritative receipt and owner unchanged.
+        ++s.action_cleanup_step;cleanup_context(r,g,a,s);out=s;return;
+    }
     const bool landmark=s.cleanup_step==0||s.cleanup_step==2||s.cleanup_step==4||s.cleanup_step==6;
     if(!landmark)return;
     cleanup_context(r,g,a,s);need(g[29]==s.outer_sp&&g[31]==0x80069af4,Error::frame);

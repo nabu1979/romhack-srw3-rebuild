@@ -1,25 +1,31 @@
 === reader debug ===
-checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1855 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge debug ===
-checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+checks=254 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
 === reader optimized ===
-checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1855 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge optimized ===
-checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+checks=254 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
 === reader sanitized ===
-checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1855 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge sanitized ===
-checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+checks=254 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
 === static writer normal ===
 ....
 ----------------------------------------------------------------------
 Ran 4 tests in 0.002s
 
 OK
+=== static cleanup normal ===
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
 === original splice normal ===
 ......
 ----------------------------------------------------------------------
-Ran 6 tests in 2.931s
+Ran 6 tests in 3.125s
 
 OK
 === static writer optimized ===
@@ -28,15 +34,21 @@ OK
 Ran 4 tests in 0.002s
 
 OK
+=== static cleanup optimized ===
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
 === original splice optimized ===
 ......
 ----------------------------------------------------------------------
-Ran 6 tests in 2.827s
+Ran 6 tests in 2.895s
 
 OK
 === ordinary ring debug ===
-checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1856 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === ordinary ring optimized ===
-checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1856 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === ordinary ring sanitized ===
-checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=1856 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false

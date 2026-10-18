@@ -1,0 +1,46 @@
+{
+  "schema": "srw-rifle-cold-card-trial-v1",
+  "binary_sha256": "62475f40a903374d00b1b09d9ac06c1caeced4cbc07b69d0cb29880d00c0f76e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "source_cards": {
+    "card1.mcd": "fe6240009a10414bbc08e2f6b3135cf8e6a28d4b16fa85982a1b582fbe7b8bcf",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "savestate_loaded": false,
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 0,
+  "cleanups": 0,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "images": {
+    "continue-selected.png": "e207ecc646f6ebd6f9e2547fbca857956e30a82bdf36a714b547d8d0a8f07977",
+    "continue-result.png": "b878a8032c7ce159a3ff65457bae4e5faa3f9b0989fb12ae1a1775c598a930c3",
+    "title-menu.png": "035cc883f209a39b7dc62129fe57bc38d9ce1089f82e9c561abb987c686edc0f",
+    "title1.png": "ebc15a9ebc4396d65380c05a20c2210890953368a01a1cbb0c9d603dd7ded4f8",
+    "cold-boot.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374"
+  },
+  "source_cards_unchanged": true,
+  "final_cards": {
+    "card1.mcd": "fe6240009a10414bbc08e2f6b3135cf8e6a28d4b16fa85982a1b582fbe7b8bcf",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "no_pst_files": true,
+  "runtime_execution_success": true,
+  "continue_loaded": false,
+  "success": false,
+  "visual_review": "Game reports no previous map save; CONTINUE did not load progress. Earlier normal save-completion screen is not proof of progress save.",
+  "runtime_log_sha256": "c4a24e35d796fef9c0b4c0215f76a69d35e97151f0d450a524870e2dd77f37a6"
+}

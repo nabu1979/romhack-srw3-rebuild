@@ -53,8 +53,8 @@ int main(int argc,char**argv){if(argc!=4)return 2;try{
  restore();srw_sfc_rifle_reset();ck(fixture.phase()==r::FixturePhase::invalid);
  backend(&cpu);for(int* flag:{&mock_loader,&mock_registered,&mock_depth,&mock_capture,&mock_compiler,&mock_busy,&g_psx_precise_slice,&g_ls_mode,&g_ls_replay_active,&g_dma_exec_depth,&g_psx_render_pass_active,&mock_exception,&mock_rewind}){*flag=1;rejects([&]{backend(&cpu);});*flag=0;backend(&cpu);}
  g_ds_recording=1;rejects([&]{backend(&cpu);});g_ds_recording=0;mock_native=0;rejects([&]{backend(&cpu);});mock_native=1;mock_registered_text=0;rejects([&]{backend(&cpu);});mock_registered_text=1;mock_progress=1;rejects([&]{backend(&cpu);});mock_progress=0;
- for(unsigned a:{0x10000u,0x11dcbu,0x52818u,0x11de2cu,0x15dd00u,0x21af2u,0x21b37u,0x253dcu,0x25415u,0x2a1b8u,0x2a1f4u,0x2b3b9u,0x2b3d7u,0x2d228u,0x2d239u,0x2d27cu,0x308e0u,0x30901u}){mock_ram[a]^=1;rejects([&]{backend(&cpu);});mock_ram[a]^=1;}
- mock_lo=0x6b7cc;mock_hi=mock_lo+4;rejects([&]{backend(&cpu);});mock_lo=mock_hi=0;
+ for(unsigned a:{0x10000u,0x11dcbu,0x52818u,0x11de2cu,0x15dd00u,0x21af2u,0x21b37u,0x253dcu,0x25415u,0x2a1b8u,0x2a1f4u,0x2b3b9u,0x2b3d7u,0x2d228u,0x2d239u,0x2d27cu,0x308e0u,0x30901u,0x11de10u,0x11de28u,0x1225a0u,0x12273cu,0x122743u,0x525fcu,0x11de1cu,0x11dd4cu,0x11dc4cu,0x122598u,0x12278cu,0x122794u,0x122640u,0x12264cu}){mock_ram[a]^=1;rejects([&]{backend(&cpu);});mock_ram[a]^=1;}
+ for(unsigned address:{0x6b7ccu,0x88168u,0x88574u,0x93444u,0x93498u,0x7bed8u,0x7c0f4u,0x883f8u,0x6a610u,0x97a74u,0x97b5cu,0x8a308u,0x8a3d8u,0x6a21cu}){mock_lo=address;mock_hi=mock_lo+4;rejects([&]{backend(&cpu);});}mock_lo=mock_hi=0;
  ck(writes==0&&mock_ram==pristine);ck(fixed_exchange::sha256(file(argv[3]))==fixed_exchange::sha256(save));
  std::cout<<"checks="<<checks<<" actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false\n";
 }catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}

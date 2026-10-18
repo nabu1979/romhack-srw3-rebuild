@@ -1,0 +1,20 @@
+{
+  "schema": "srw-cd-wait-source-validation-v2",
+  "tests": "O0/O2/NDEBUG/UBSan/ASan pass; leak detection disabled under ptrace",
+  "native_tests": "ordinary and Square fixed battle both exit0; 34107 CD prefix applications only during Square; same fixed result and per-mode full images; wall-time improvement unproven",
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "b845a695ab2821690b7bb994955502ae042c6e3ca144c5b6ce712c93899f5460",
+    "build.log": "bec260b9654f128c45eeb542b4f14eaa3c7e3d8cc1624a86a0484f85e8312550",
+    "build_o2.py": "d118d006f460e00554d9f03243c4acc29e940170c5dfa85a9de90378284795d3",
+    "clock_api.inc": "eac11f281c172b061900f094487a89afb854c540e4f53f8142eebdecfc81fade",
+    "native-validation.json": "e10e4bffe9581ca708235ca276791cc769a5c1802869728ebbfaab3e58a270bd",
+    "normal-trial.log": "c77347b9c8609b0efb13de8c601642fab65829bf5621e69252fb8dd7a9a4f2c5",
+    "prepare.py": "28415072872853001de6448a1e754a72b43a98a33d30107b010c39d5c6290052",
+    "run_tests.sh": "4b4952339184f9c47795cf36c0f84eafa64251e43d1118091371b75c7bd2bb96",
+    "run_trial.py": "cc188b6c66efa5ba84e3e7b81166da2278565e41ab71d6e46170fd36afa85f22",
+    "square-trial.log": "d1fd179594e0145a087c97f4d89b23d89bed5357e290420e5b295463e1a4a12f",
+    "test_prepare.py": "692b96f26b3cf38b5239dd832b7c8a6a974729d09adb4f54218e81644213d458",
+    "tests.log": "2a9941502ce062f9e69d28408eec283485e5512c7b1f77ca38c2c76f288de54e"
+  }
+}

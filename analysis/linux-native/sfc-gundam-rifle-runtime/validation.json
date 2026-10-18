@@ -1,34 +1,35 @@
 {
   "date": "2026-10-18",
-  "scope": "authored revision2 source-writer field correction and selected-record bindings; native endpoint/cleanup not yet validated",
+  "scope": "authored revision3 exact original action-header transition receipts; native full cleanup not yet validated",
   "author_sha256": {
-    "README.md": "7562830c8e0f4a21bf473f3ba5d6b536e35fb8cf8dd39a2717f0a3bbc77ca5a5",
-    "contract_pins.hpp": "a718ad79ea8a62dde11383caed9c5e4ef2e7f043d167bba591d3faff60ef5cbf",
-    "dependency_pins.json": "576985b2ddb3b9d6acbc26e93bcc330f708bab0d8ce989e49c15fb417d937959",
+    "README.md": "2640c430469c9989fa55955300050fc03ceb1590af8394b46aa6574d717e15d4",
+    "contract_pins.hpp": "fa7bdade1ef214206c8fce4b2385a0d54cb947a13647c412486d4cd8fff0b1d3",
+    "dependency_pins.json": "c94879c3264b9079b9cf2971168e815e2d6f1dbd023178e5639be71fa468eb7c",
     "fixture_gate.cpp": "ea425f82e0f10e42d1a446af55e4dc8d87f54e0190af4de1d42d9b545bca84dc",
     "fixture_gate.hpp": "4a99d13a4e5d81dda68d78fe5c138daa5768a16d02a1500400e4b25d4f4ea110",
-    "prepare_runtime.py": "bf80a85794c3def8f85eb2db79cac069451e8dbaff9b0e7083a82cfc529d9d2a",
-    "run_tests.sh": "0b835c14773b965f65fc7d9aff58d3f4dd15528a5183e89e25eb3da17fe0a31f",
-    "runtime_bridge.cpp": "4c898bd811b81298610fad8c3fcaf7560b63c039b18c4e77a98e5575daa82b42",
-    "runtime_reader.cpp": "6618aa5d0639a3c5a1d3ba0e9290b570ea28314e68ac4338054cec9802fc5286",
-    "runtime_reader.hpp": "a6cb320aa11940686cf6b1ab1c9c0f8b2f0952aecebf06dbd9d30b58e5d8e5a0",
-    "source-contract.md": "42001247eaa496753efeb28b26858a815132db818f21d5c2aa7bf5f69b469ca2",
-    "source-evidence.json": "931097de55071caab957817a7a64f2b61ba47b3b0b140fd0096fae93c5c8c9b8",
-    "source-verification.json": "c7edd5185ea6a41df7efef51585ccd33e54b0359878f078aadd9afb9b5aa43da",
+    "prepare_runtime.py": "25dae53a7ad8a7957fde1988e88f8481caf9b1a0167d9011bcb22a869b2f868a",
+    "run_tests.sh": "aa1bf4d28a0773d1928b600d05c682df91fca6f3f1697f286336c0eb903633ab",
+    "runtime_bridge.cpp": "c16be1fe6fa86bd217cd4c824eacc4065015b7c3a49167ea5c0139229ebda876",
+    "runtime_reader.cpp": "1334bf051d083e2db5f4ecafe114052a2115ee6b3b4e06ddd5235f9a54499f94",
+    "runtime_reader.hpp": "c1b03b6950cbcd2950788e478ae27b9cb2d6e6fdb2c5d1c9e0065db065476f04",
+    "source-contract.md": "9b92fe31e155e8b81400777d1f990866dbe1d208f2422873968e8bd1a87a4dd1",
+    "source-evidence.json": "c1388d4dcbeb2b700a0be3cbbfe806047540eff091006c2c3fa85145bfba6452",
+    "source-verification.json": "c7e78a1167cdb8ac9c92fb43bca14a3961afc5197979f958e583ba44b570f144",
     "source_proof.cpp": "c6cb1a406556e14b4201fb9b1314458689f3066f462be71b34dc68da393f055c",
     "source_proof.hpp": "4c710588bfe3b05dbce938511b64ab86a0e841f005403224e586528c335878b0",
-    "test_bridge.cpp": "bb87850c4ae56ee56d784dcfd8132cf3796a73b8194b0f08cbf1b0046b19b811",
+    "test_bridge.cpp": "1f4b4dd84a7cdd266d6098be88e2cb2ae1307734ceaeb9c3260db879c3e86066",
+    "test_cleanup_fields.py": "a9bc9cfce1aebaf26da6acee84c58c9bd03c719dd4c0fa5fb349fad29ac41637",
     "test_prepare.py": "e0898b96415f3175ccf68d369a4b1e4417a055b8af6cf8a6473ed9b673a07272",
-    "test_reader.cpp": "f586072545015df9c048d768014b5671b6d6e76c857acbc0d3fcdb8b645754ba",
+    "test_reader.cpp": "2c7d5ff0460e9ed6d4d96872451c892f95626b94e554f689d08cdb33384d3f82",
     "test_writer_fields.py": "2202d8b4a92b0082c53a51abb549b2be4cbc1beb6a7ed9b041f5aee067724772",
-    "tests.log": "e9c937fba06cbe0c8c71cbf3a04dcc21f15f2b0c49f34798ed738ae30e4f6775"
+    "tests.log": "46827a9d8623ba48b26caa607c7cdf70a59b13247863151a2d5acae54e484700"
   },
   "dependency_count": 48,
-  "dependency_manifest_sha256": "576985b2ddb3b9d6acbc26e93bcc330f708bab0d8ce989e49c15fb417d937959",
+  "dependency_manifest_sha256": "c94879c3264b9079b9cf2971168e815e2d6f1dbd023178e5639be71fa468eb7c",
   "binding_sha256": {
-    "cleanup": "0ca4a51fd02792cbb66869ab99bc9b7d8927f880ec70704122e6a58557e2618f",
-    "native": "72e8ef6bf75a21f46f07af54769e6f72458e670f840cda33720cd7c76a3724c4",
-    "rules": "936b068ef8f90e4ab9756ec77d2c38bc02054dede894969f8dca2bb580235ccc"
+    "cleanup": "9f111414f55bf4550d81a76e0a75a980cfdf9f8b2e2855361ba595b39d422027",
+    "native": "3e231a0391f6fc3d4631e3177b3e919af4e257ae9c7de3c0f6530d6e7cb60e9e",
+    "rules": "c3ba60232b00677a9769a9c40fdcf3696a74ae651354f721b89bad01a300d6b9"
   },
   "tests": {
     "modes": [
@@ -36,14 +37,16 @@
       "O2",
       "ASan+UBSan"
     ],
-    "reader_per_mode": 715,
-    "actual_bridge_host_stubs_per_mode": 227,
-    "ordinary_ring_reader_per_mode": 716,
+    "reader_per_mode": 1855,
+    "actual_bridge_host_stubs_per_mode": 254,
+    "ordinary_ring_reader_per_mode": 1856,
     "python_source_tests": 6,
     "python_optimized_tests": 6,
     "prepared_syntax_only_translation_units": 7,
     "python_independent_writer_tests": 4,
-    "python_independent_writer_optimized_tests": 4
+    "python_independent_writer_optimized_tests": 4,
+    "python_independent_cleanup_tests": 3,
+    "python_independent_cleanup_optimized_tests": 3
   },
   "input_sha256": {
     "SFC": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
@@ -51,15 +54,15 @@
     "accepted_fixture": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
     "ordinary_rng": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7"
   },
-  "prepared_private_directory": "private/sfc-gundam-rifle-prepared003",
-  "prepared_manifest_sha256": "0a5a9d4476ad17790767130739d5603261b2bbb8797cc38b95dc5450bc2b4e04",
+  "prepared_private_directory": "private/sfc-gundam-rifle-prepared004",
+  "prepared_manifest_sha256": "f6e11a202499fc22b1187ac9db75cc98aace492c828d3291bac2d443e910f4d5",
   "native_runtime_validated": false,
   "game_executions": 0,
   "new_dynamic_observations": 0,
   "original_file_modifications": 0,
   "new_license_grants": false,
   "tests_use_synthetic_callsite_memory": true,
-  "revision": 2,
+  "revision": 3,
   "prepared_game_restore_sources_unchanged_from_revision1": true,
   "historical_revision1_trials": {
     "run001": "restore-commit overlay/capture/compiler rejection under overlay_cache=true",
@@ -71,5 +74,19 @@
     "exact selected record live binding",
     "existing returned Error enum fixed failure label only",
     "independent original writer instruction and source record tests"
+  ],
+  "prepared_game_restore_sources_unchanged_from_revision2": true,
+  "historical_revision2_trial": {
+    "run003": "restore/admission/producer/original commit endpoint passed; scan-enter rejected identity",
+    "source_proven_contract_mismatch": "original selected action mode1 clears player header bit26 and sets map flags bit27 before scan",
+    "actual_failed_field_dynamically_observed": false,
+    "artifacts_preserved": true
+  },
+  "revision3_changes": [
+    "exact ordered existing VM receipts bracketing original action mode1 and neutral followup",
+    "current selected actor and branch input verification",
+    "exact player post-action header/mapflag projection; enemy identity unchanged",
+    "native and dispatch bindings for action and post-scan helper path",
+    "independent BOOT transfer/branch tests and failure atomicity tests"
   ]
 }

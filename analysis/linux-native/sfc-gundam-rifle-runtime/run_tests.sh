@@ -23,6 +23,8 @@ for optimization in normal optimized; do
  if [ "$optimization" = optimized ]; then pyflags='-B -O'; else pyflags='-B'; fi
  echo "=== static writer $optimization ==="
  python3 $pyflags test_writer_fields.py
+ echo "=== static cleanup $optimization ==="
+ python3 $pyflags test_cleanup_fields.py
  echo "=== original splice $optimization ==="
  python3 $pyflags test_prepare.py
 done
