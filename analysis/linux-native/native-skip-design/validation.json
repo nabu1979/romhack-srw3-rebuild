@@ -1,0 +1,94 @@
+{
+  "schema": "srw3-native-skip-design-validation-v1",
+  "date_utc": "2026-10-18",
+  "status": "static design and unconnected pure input converter only",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "c_runs": [
+    {
+      "build": "O0",
+      "checks": 720919,
+      "status": "PASS"
+    },
+    {
+      "build": "O2",
+      "checks": 720919,
+      "status": "PASS"
+    },
+    {
+      "build": "UBSan",
+      "checks": 720919,
+      "status": "PASS"
+    },
+    {
+      "build": "ASan+UBSan",
+      "checks": 720919,
+      "status": "PASS"
+    },
+    {
+      "build": "aarch64 GCC14.2 O2 / QEMU user10.0.13",
+      "checks": 720919,
+      "status": "PASS"
+    }
+  ],
+  "leak_sanitizer": "not run; detect_leaks=0 due environment ptrace limitation",
+  "python_runs": [
+    {
+      "mode": "normal",
+      "test_methods": 6,
+      "status": "PASS"
+    },
+    {
+      "mode": "optimized",
+      "test_methods": 6,
+      "status": "PASS"
+    }
+  ],
+  "static_runs": {
+    "normal": "PASS",
+    "optimized": "PASS",
+    "outputs_byte_identical": true,
+    "selected_declared_function_spans": 20,
+    "all_stock_ui_identical": true
+  },
+  "runtime_connected": false,
+  "runtime_modified": false,
+  "game_execution": false,
+  "old_observer_or_runner_executed": false,
+  "existing_skip_policy_modified": false,
+  "test_correction": "Initial scalar test expected a conservative 41-step k=2 maximum; exhaustive calculation established the exact maximum 40, and the expectation was corrected before final passing runs.",
+  "files_sha256": {
+    "README.md": "4bede7f08bf544c7687a6e9bf614f6e478106c8325f0c4f1b7189af5517199c0",
+    "input_word.h": "5da802b258ecd61551959630804139491f24ad5429cc06094f009f838417ff71",
+    "input_word.c": "6f94547fc6ba75169c9bd35aab83e7818d478a804d88a9fc2a3913d6fd23f94c",
+    "test_input_word.c": "4b9df45b99fee7ecbc74ef61f78c7662fabc33e8726a5d844e64ae1d4bcf17a7",
+    "test_design_contract.py": "82bac78f0b8a29f8f29198b20520888770c8829fcc54094f289e84003c79717f",
+    "audit_static.py": "0a29a001b8c0a3854e0e9d1c8531f179f9205cd2a9ca7047c2dfbc99600f12c2",
+    "run_tests.sh": "1c1796a79c2381a93297f40d0a5a71492159fad6e500f0ce29cbf86016590da5",
+    "static-evidence.json": "c154836569990d3ecce559f8e6fbc995825d8fed91fa46eb5a578ed0b22be149",
+    "tests.log": "d77d5a9b3a01fdf3e6a71317417c34dd029a388ac631e3cd912a1538d9ef14f6",
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "sources.json": "d9a8173ca28ebada9bdd8e9d9f430ae241932499dab892aa6a568015611b6f07",
+    "aarch64-tests.log": "954d3e33df0573f6a3646360d12510728cb757e4ee138a0efe29330351627e2a"
+  },
+  "publication_allowlist": [
+    "README.md",
+    "input_word.h",
+    "input_word.c",
+    "test_input_word.c",
+    "test_design_contract.py",
+    "audit_static.py",
+    "run_tests.sh",
+    "static-evidence.json",
+    "tests.log",
+    ".gitignore",
+    "validation.json",
+    "sources.json",
+    "aarch64-tests.log"
+  ],
+  "excluded": [
+    ".build/",
+    "__pycache__/",
+    "private generated C",
+    "game/BIOS/media/save/snapshot/RAM/trace"
+  ]
+}

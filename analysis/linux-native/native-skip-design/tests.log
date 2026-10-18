@@ -1,0 +1,26 @@
+PASS 720919 checks; pure scalar converter only
+PASS 720919 checks; pure scalar converter only
+PASS 720919 checks; pure scalar converter only
+PASS 720919 checks; pure scalar converter only
+test_all_u16_queue_drain_bounds (test_design_contract.DesignTests.test_all_u16_queue_drain_bounds) ... ok
+test_bank_and_policy_are_different_namespaces (test_design_contract.DesignTests.test_bank_and_policy_are_different_namespaces) ... ok
+test_bank_fresh_requires_more_than_held_word (test_design_contract.DesignTests.test_bank_fresh_requires_more_than_held_word) ... ok
+test_each_u16_queue_strictly_decreases_without_external_writer (test_design_contract.DesignTests.test_each_u16_queue_strictly_decreases_without_external_writer) ... ok
+test_post_consumption_fault_is_never_original_fallback (test_design_contract.DesignTests.test_post_consumption_fault_is_never_original_fallback) ... ok
+test_valid_digital_packet_full_word_conversion (test_design_contract.DesignTests.test_valid_digital_packet_full_word_conversion) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.147s
+
+OK
+test_all_u16_queue_drain_bounds (test_design_contract.DesignTests.test_all_u16_queue_drain_bounds) ... ok
+test_bank_and_policy_are_different_namespaces (test_design_contract.DesignTests.test_bank_and_policy_are_different_namespaces) ... ok
+test_bank_fresh_requires_more_than_held_word (test_design_contract.DesignTests.test_bank_fresh_requires_more_than_held_word) ... ok
+test_each_u16_queue_strictly_decreases_without_external_writer (test_design_contract.DesignTests.test_each_u16_queue_strictly_decreases_without_external_writer) ... ok
+test_post_consumption_fault_is_never_original_fallback (test_design_contract.DesignTests.test_post_consumption_fault_is_never_original_fallback) ... ok
+test_valid_digital_packet_full_word_conversion (test_design_contract.DesignTests.test_valid_digital_packet_full_word_conversion) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.130s
+
+OK
