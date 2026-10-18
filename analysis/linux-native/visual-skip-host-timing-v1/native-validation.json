@@ -1,0 +1,208 @@
+{
+  "schema": "srw-visual-host-timing-native-validation-v1",
+  "timestamp_utc": "2026-10-18T19:10:43.217426+00:00",
+  "result": {
+    "schema": "srw-owned-visual-trial-v1",
+    "binary_sha256": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+    "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "square": true,
+    "command_names": [
+      "savestate",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "press",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "quit"
+    ],
+    "before_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "press_monotonic": 52008.92278126,
+    "begin_observed_monotonic": 52014.10679399,
+    "held_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "held_scope": [
+      1,
+      0,
+      0
+    ],
+    "pending_observed": true,
+    "resumed_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 2,
+      "wrote": 1
+    },
+    "resume_observed_monotonic": 52020.030366524,
+    "commit_complete_observed": true,
+    "completion_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 3,
+      "wrote": 1
+    },
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "exit_code": 0,
+    "scope": [
+      1,
+      1,
+      0
+    ],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "owned_rejection": false,
+    "wait_applications": [
+      130305
+    ],
+    "source_state_unchanged": true,
+    "source_binary_unchanged": true,
+    "source_fixture_unchanged": true,
+    "sfc_finish_before_visual_end": true,
+    "success": true,
+    "host_timing": {
+      "cpu_seconds": 5.98,
+      "wall_seconds_lower": 5.923514005,
+      "wall_seconds_upper": 5.923799966,
+      "cpu_tick_seconds": 0.01,
+      "begin_read_duration_ns": 63506,
+      "end_read_duration_ns": 222455,
+      "process_cpu_ticks_delta": 598,
+      "scope": "observed begin to normal end plus resumed presentation",
+      "all_process_threads": true,
+      "read_count": 2,
+      "begin_poll_seconds": 0.05,
+      "end_poll_seconds": 0.1
+    },
+    "cd_wait_rows": [
+      {
+        "backedges": 246971,
+        "admissible": 222488,
+        "planned": 34082,
+        "applications": 34082,
+        "refused": 24483
+      }
+    ]
+  },
+  "image_comparison": {
+    "before-present.png": {
+      "full_image_equal": true,
+      "stats_region_0_0_320_128_equal": true,
+      "menu_region_230_270_380_440_equal": true,
+      "difference_bbox": null,
+      "current_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "baseline_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "completed-present.png": {
+      "full_image_equal": false,
+      "stats_region_0_0_320_128_equal": true,
+      "menu_region_230_270_380_440_equal": true,
+      "difference_bbox": [
+        447,
+        265,
+        515,
+        337
+      ],
+      "current_sha256": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+      "baseline_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+    }
+  },
+  "interpretation": "Approximately one aggregate process CPU second per wall second supports CPU work dominance in this host trial, not component attribution or an emulation-thread-only CPU ratio. I/O dominance is not demonstrated.",
+  "measurement_count": 1,
+  "new_binary_or_runtime_changes": false,
+  "new_guest_read_or_logging": false,
+  "new_game_commands": false,
+  "audio": "SDL dummy, audible output not evaluated",
+  "evidence_hashes": {
+    "private/visual-cd-wait-host-timing001/after-present.png": "d3b384aae6f4d3fd1034c9850b53262853b0c87e25691644f5d7120145219685",
+    "private/visual-cd-wait-host-timing001/before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+    "private/visual-cd-wait-host-timing001/completed-present.png": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+    "private/visual-cd-wait-host-timing001/result.json": "ed00cc7fe183e5ebf12faa2ec1aa9155c32e1c53411155420d429685b434f06b",
+    "private/visual-cd-wait-host-timing001/runtime.log": "426730b152db87e23c9232ed1fcfd55a20b1160aaa81d8b4a47a9c57d4fdbeef"
+  }
+}

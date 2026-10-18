@@ -1,0 +1,244 @@
+{
+  "schema": "srw-cd-wait-native-validation-v3",
+  "timestamp_utc": "2026-10-18T19:14:49.882756+00:00",
+  "result": {
+    "schema": "srw-owned-visual-trial-v1",
+    "binary_sha256": "a3cda537b7ccd06b977bc9c5b2e991426185c80befdefd271d464f470658330f",
+    "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "square": true,
+    "command_names": [
+      "savestate",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "press",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "quit"
+    ],
+    "before_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "press_monotonic": 52328.215613504,
+    "begin_observed_monotonic": 52333.449598393,
+    "held_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "held_scope": [
+      1,
+      0,
+      0
+    ],
+    "pending_observed": true,
+    "resumed_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 2,
+      "wrote": 1
+    },
+    "resume_observed_monotonic": 52339.449925059,
+    "commit_complete_observed": true,
+    "completion_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 3,
+      "wrote": 1
+    },
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "exit_code": 0,
+    "scope": [
+      1,
+      1,
+      0
+    ],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "owned_rejection": false,
+    "wait_applications": [
+      130305
+    ],
+    "source_state_unchanged": true,
+    "source_binary_unchanged": true,
+    "source_fixture_unchanged": true,
+    "sfc_finish_before_visual_end": true,
+    "success": true,
+    "host_timing": {
+      "cpu_seconds": 6.05,
+      "wall_seconds_lower": 6.000253695,
+      "wall_seconds_upper": 6.000385965,
+      "cpu_tick_seconds": 0.01,
+      "begin_read_duration_ns": 72740,
+      "end_read_duration_ns": 59530,
+      "process_cpu_ticks_delta": 605,
+      "scope": "observed begin to normal end plus resumed presentation",
+      "all_process_threads": true,
+      "read_count": 2,
+      "begin_poll_seconds": 0.05,
+      "end_poll_seconds": 0.1
+    },
+    "cd_wait_rows": [
+      {
+        "backedges": 246971,
+        "admissible": 222488,
+        "planned": 34082,
+        "applications": 34082,
+        "refused": 24483
+      }
+    ]
+  },
+  "build_validation": {
+    "schema": "srw-cd-reset-fold-build-validation-v1",
+    "binary_sha256": "a3cda537b7ccd06b977bc9c5b2e991426185c80befdefd271d464f470658330f",
+    "compiled": 1,
+    "reused": 461,
+    "linked": 462,
+    "all_inputs_unchanged": true,
+    "new_guest_logging": false,
+    "original_irq_and_all_shared_headers_unchanged": true,
+    "build_plan_sha256": "6fc574ef029c5d581767dd00a50a01160b7844eb390f3979821803e92c126043",
+    "object_map_sha256": "b76d4aec4b7e062c05690371992584dccb10e57300e7fe94ad19e56990e4e84f"
+  },
+  "baseline_result_sha256": "ed00cc7fe183e5ebf12faa2ec1aa9155c32e1c53411155420d429685b434f06b",
+  "same_cd_outcome_counts": true,
+  "same_vsync_application_count": true,
+  "same_fixed_sfc_publications": true,
+  "same_commit_count": true,
+  "image_comparison": {
+    "before-present.png": {
+      "full_pixel_equal": true,
+      "difference_bbox": null,
+      "current_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "baseline_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "completed-present.png": {
+      "full_pixel_equal": true,
+      "difference_bbox": null,
+      "current_sha256": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+      "baseline_sha256": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5"
+    }
+  },
+  "old_host_timing": {
+    "cpu_seconds": 5.98,
+    "wall_seconds_lower": 5.923514005,
+    "wall_seconds_upper": 5.923799966,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 63506,
+    "end_read_duration_ns": 222455,
+    "process_cpu_ticks_delta": 598,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "new_host_timing": {
+    "cpu_seconds": 6.05,
+    "wall_seconds_lower": 6.000253695,
+    "wall_seconds_upper": 6.000385965,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 72740,
+    "end_read_duration_ns": 59530,
+    "process_cpu_ticks_delta": 605,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "performance_improvement_demonstrated": false,
+  "timing_interpretation": "One trial each; approximately77ms longer wall/70ms more process CPU does not establish meaningful regression or improvement within existing50/100ms endpoint uncertainty and host variability. Process CPU is all threads.",
+  "new_guest_read_or_logging": false,
+  "new_control_commands": false,
+  "audio_listening_performed": false,
+  "evidence_hashes": {
+    "private/visual-cd-wait-v3-square001/after-present.png": "d3b384aae6f4d3fd1034c9850b53262853b0c87e25691644f5d7120145219685",
+    "private/visual-cd-wait-v3-square001/before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+    "private/visual-cd-wait-v3-square001/completed-present.png": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+    "private/visual-cd-wait-v3-square001/result.json": "77f33ba3c8f8fd3efb7cb5a7d7a7f47f57c46339f6a6713b18258120bf032d06",
+    "private/visual-cd-wait-v3-square001/runtime.log": "04147af96660d27e8830b8c54e33f869da0ca0d952ef229a3c41fc7556ab176c"
+  }
+}

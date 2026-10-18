@@ -1,0 +1,23 @@
+{
+  "schema": "srw-visual-remaining-cost-plan-v1",
+  "source_only": true,
+  "runtime_changes": false,
+  "new_trial_executed": false,
+  "measurement_proposed_not_executed": true,
+  "sources": {
+    "private/visual-cd-wait-native-o2-v2/object-map.json": "d744a9e2797ca45c9abc88cbc49c5894ae066ff76c2793d7f73548a04a51a638",
+    "private/visual-cd-wait-native-o2-v2/SRW3_UI_Native_Prototype": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+    "private/psxrecomp-visual-wait-v2/runtime/src/main.cpp": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+    "private/psxrecomp-visual-wait-v2/runtime/src/srw_visual_skip_runtime_host.inc": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+    "private/psxrecomp-visual-wait-v2/runtime/src/psx_sdl_audio.cpp": "cbe09011c2db52cf0a421616b21422793b3456eab1a2497e9176a665a42e0814",
+    "private/visual-cd-wait-native-v1/runtime/src/cdrom.c": "5547be54553c3ce69b46377db20d98c7e418ca1ca4382b2ed33490c75ece1c01",
+    "private/visual-cd-wait-native-v1/runtime/src/debug_server.c": "53dc939d7ec089c01837c2dec57ed2c8426e2c975e3152f02a29a8e3ec098aae",
+    "psxrecomp/runtime/src/iso_reader.cpp": "a00904f17541c5d943764ca1e92105359b7008aeb0dedd298c58980916ebea0d",
+    "psxrecomp/runtime/src/iso_reader_c.cpp": "7dd17a5dc9fd1639652a8e059a8dd4bc780a6be49086932c6abd912203e75589",
+    "public/visual-skip-cd-wait-native-v2/native-validation.json": "e10e4bffe9581ca708235ca276791cc769a5c1802869728ebbfaab3e58a270bd",
+    "public/owned-visual-integration-v1/run_trial.py": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80"
+  },
+  "authored_hashes": {
+    "README.md": "8ab4e97e6663c0b86542a6387a7f66dcfa508598108c3e4d0a417e40d6f82c04"
+  }
+}

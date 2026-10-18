@@ -1,0 +1,6 @@
+pressed True
+held 1
+commit complete [1, 1, 0]
+result {"success": true, "exit_code": 0, "scope": [1, 1, 0], "publications": [[0, 3, 325], [1, 2, 357]], "commit_completions": 1, "wait_applications": [130305]}
+host timing {"cpu_seconds": 6.05, "wall_seconds_lower": 6.000253695, "wall_seconds_upper": 6.000385965, "cpu_tick_seconds": 0.01, "begin_read_duration_ns": 72740, "end_read_duration_ns": 59530, "process_cpu_ticks_delta": 605, "scope": "observed begin to normal end plus resumed presentation", "all_process_threads": true, "read_count": 2, "begin_poll_seconds": 0.05, "end_poll_seconds": 0.1}
+CD outcomes [{'backedges': 246971, 'admissible': 222488, 'planned': 34082, 'applications': 34082, 'refused': 24483}]

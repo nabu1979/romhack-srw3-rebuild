@@ -1,0 +1,329 @@
+{
+  "schema": "srw-continue-source-evidence-v1",
+  "date": "2026-10-18",
+  "boot_path": "private/project/disc/SLPS_025.30",
+  "boot_cpu_load_address": "80010000",
+  "boot_file_payload_offset": "800",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/probe.json": "f446dd8410a79ade93c8047d8caf01339b953742339d929be9bb81ca6b9f3695",
+    "private/project/generated/SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "private/project/generated/SLPS_025.30_full_123.c": "15e36e2cf24eb88a4fe1092b91a3bf4df4205241373b42b82afb2c8452d3bb28",
+    "private/project/generated/SLPS_025.30_full_149.c": "1d6b77afcde9e9cefb1732e9bea408a87f84fd07b0e9b657560bee958680840c",
+    "public/sfc-reusable-owner/artifact-manifest.json": "5e89a12faa447aed57501c960e03ac4390e8ba3477a57bca4661850cefc3dbf8",
+    "public/sfc-reusable-owner/reusable_owner.cpp": "0a763cd7f825ba1b1d69cbecd789ca5dc6c7a812aebfbf3a9e38fed406526960",
+    "public/sfc-reusable-owner/reusable_owner.hpp": "848e952314598955c2e264c6e9de8b00c1856a49a0ba03e92e02c44996bbed7d",
+    "public/sfc-reusable-owner/README.md": "b139c7661d17cbe46db3eed342681761e0e9ac50dfe379274548b1ced80e0cb0",
+    "public/sfc-card-rng-lifecycle-menu-review/README.md": "043fe25c446cf402e16b6c529539be2873db2c997ba92896ff6af505894fecf6",
+    "public/sfc-card-rng-lifecycle-menu-review/source-identities.json": "6639042046b9719b9fb9f3c84246ca3d4520527e55515f6183afdc5847f12bfc",
+    "public/native-skip-design/README.md": "4bede7f08bf544c7687a6e9bf614f6e478106c8325f0c4f1b7189af5517199c0",
+    "public/campaign-mapping-review/gundam-normal-setup-slot10.md": "a53ec01f5e7005cdcfd19c5071d817b8172dacf2605828cd87c91030a605cf7c",
+    "private/run009/requests.jsonl": "26138c7f234bcd469de846d1ff1f7f468c30fdb88102766143c0ffa7752f18a1",
+    "public/software-only-port/validation.json": "84035fb3316905b4f95f5b4874c851b965a8d77746a255de400c27654f3f70ac",
+    "psxrecomp/bios/openbios.bin": "fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57",
+    "psxrecomp/bios/OpenBIOS.toml": "acce94afe32e34b95be1469d92b536570af23cc9f59dfb73951c7fadbeb2b1e6",
+    "psxrecomp/recompiler/seeds/openbios_elf_seeds.json": "5fa5216e2660e7928e365de24c3f85718f8b0be1bc5321d4a3c421d1d024ad31",
+    "psxrecomp/generated/OpenBIOS_full.c": "13c2538e06cdc78303089736e247c12095651a289cedb7386e5217cc6c6069e6",
+    "psxrecomp/runtime/src/memcard.c": "06250e049ba5eeb4d003ae53955fed66143b622b2564971c0a5faa10495bff48",
+    "psxrecomp/runtime/include/boot_state.h": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19",
+    "psxrecomp/runtime/src/boot_state.c": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+    "private/sfc-gundam-rifle-native-run006/first-save-card-copy/card1.mcd": "fe6240009a10414bbc08e2f6b3135cf8e6a28d4b16fa85982a1b582fbe7b8bcf",
+    "private/sfc-gundam-rifle-native-run006/saves/card1.mcd": "be825bac2e06465cb0a938b1c00fa2f9b4cf7eef34fca49b3a7eb57c44bdaa43",
+    "private/run009/saves/card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "private/sfc-gundam-rifle-native-run006/saves/openbios/state_8013C000_slot10.pst": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+    "private/sfc-gundam-rifle-native-run007/saves/card1.mcd": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+    "private/sfc-gundam-rifle-cold004/saves/card1.mcd": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+    "private/sfc-gundam-rifle-native-run007/result.json": "e78760f425a0922f6570fc394c7516cc086a4cc591ca56e2d25717af437c2f34",
+    "private/sfc-gundam-rifle-cold004/result.json": "f6c684494b1035e9bb7f71dd7a54ef403f4e7d04a9e1ca861b42e73b881786d0",
+    "public/sfc-gundam-rifle-runtime/runtime_reader.cpp": "1334bf051d083e2db5f4ecafe114052a2115ee6b3b4e06ddd5235f9a54499f94"
+  },
+  "boot_spans": [
+    {
+      "name": "vm-primary-table",
+      "start": "8011DC08",
+      "end_exclusive": "8011E008",
+      "sha256": "19c26ab16811220a17d63cc6969d55d0a38f1899cc56d64a992946be493637bd"
+    },
+    {
+      "name": "vm-return-class-table",
+      "start": "80010490",
+      "end_exclusive": "800104D0",
+      "sha256": "0facd9a21750c643a3679ce744e73af5d2f2399afe56d7ebe0bead11686bc9be"
+    },
+    {
+      "name": "vm-dispatch",
+      "start": "80069AAC",
+      "end_exclusive": "80069D60",
+      "sha256": "6ec76289b1d96ef434964b57bb78ae53ca0d6702c740ecad30568daa7cf4ecb2"
+    },
+    {
+      "name": "vm-relative-call-return",
+      "start": "80069D60",
+      "end_exclusive": "80069F50",
+      "sha256": "6d7319889246762bcc5b082f25a5ee45e421b32cba4fc068b4348898ae406531"
+    },
+    {
+      "name": "logical-result",
+      "start": "8006A21C",
+      "end_exclusive": "8006A250",
+      "sha256": "43b4e4c1bc608c32580a8a4d4132c199dc2213cceafadb8d5a70283fc9765712"
+    },
+    {
+      "name": "card-dispatch",
+      "start": "8006BC78",
+      "end_exclusive": "8006BCBC",
+      "sha256": "1d515db77fce8efd998b7f0b4a03f5ffcd8465957d7bb70283e31f3973bf51a8"
+    },
+    {
+      "name": "card-table",
+      "start": "8011E06C",
+      "end_exclusive": "8011E104",
+      "sha256": "7dd6e57822f376eea2e962d114705439b934530a376894bc988d2b3ce4d5c0c5"
+    },
+    {
+      "name": "file-reader",
+      "start": "80057850",
+      "end_exclusive": "8005791C",
+      "sha256": "279e04b2805f26fd83956cc9723417976421028081b9bf7bc96e524bcf5a5361"
+    },
+    {
+      "name": "checksum",
+      "start": "80057F20",
+      "end_exclusive": "80057F98",
+      "sha256": "07eac057f9d2112b300fb9a1af453953d75925ce1f6ecfdaf358167dc2050b35"
+    },
+    {
+      "name": "card-read-handler",
+      "start": "8006C1BC",
+      "end_exclusive": "8006C314",
+      "sha256": "84106feff9652b32e3f3173c774e1301d8f39d6d5cc40c29474fe605846106d1"
+    },
+    {
+      "name": "sys-apply-handler",
+      "start": "8006C5A4",
+      "end_exclusive": "8006C9C0",
+      "sha256": "60cc028d3ab03a461c25ac01c2ea236e110f0b879d6308e72b8676819fc878ae"
+    },
+    {
+      "name": "sys-serialize-handler",
+      "start": "8006C9C0",
+      "end_exclusive": "8006CE6C",
+      "sha256": "4e6fa73c1187978edc0ac04b759162df2b8fcba6725e87d42f1c0a9afe09ddc8"
+    },
+    {
+      "name": "menu-input",
+      "start": "8006A72C",
+      "end_exclusive": "8006AE90",
+      "sha256": "0e4e2a13d182f4d25e879b7ee99ad510d60a8f35b9931a4bfc7d099e5e3dea4a"
+    },
+    {
+      "name": "semantic-choice",
+      "start": "8006AE90",
+      "end_exclusive": "8006AEC8",
+      "sha256": "1e7b19c3647beb55816056db7cc986b79a4faf0568a53dc8bec34abcacc51cd2"
+    },
+    {
+      "name": "scenario-handler",
+      "start": "800BA2B0",
+      "end_exclusive": "800BA2DC",
+      "sha256": "9dda8ae876f67ab27fa754ebe9db2695aeaa79dd602fb56b8db0c6589160b9b3"
+    },
+    {
+      "name": "scenario-loader",
+      "start": "800B2198",
+      "end_exclusive": "800B21E4",
+      "sha256": "25c408eb81eed0902f83e31bebeb9516ae251a10320934dbce380609b9d7d92e"
+    },
+    {
+      "name": "sys-mode1-script",
+      "start": "8001693D",
+      "end_exclusive": "8001699D",
+      "sha256": "25177fa6e263a615398d7b909d6ad8f3b4d5e7696ba487b1b87f423e3291baa7"
+    },
+    {
+      "name": "sys-mode0-script",
+      "start": "8001699D",
+      "end_exclusive": "80016A51",
+      "sha256": "360dafd890bee4c191c484e2a043b7c12eb5fa5700ebbfb64b2174e145a9379b"
+    },
+    {
+      "name": "card-poll-script",
+      "start": "80016880",
+      "end_exclusive": "800168BE",
+      "sha256": "383d570a967eaf6fa59b85a6b40d9ca923887c8f9ece14df7992ff71c09f71fc"
+    },
+    {
+      "name": "error-dialog-entry",
+      "start": "80016B30",
+      "end_exclusive": "80016B37",
+      "sha256": "2cb16ce0fd518d818bba5e74a199c11f90820918ce385fe134864d4e193407bd"
+    },
+    {
+      "name": "common-confirm-script",
+      "start": "80016BBF",
+      "end_exclusive": "80016C01",
+      "sha256": "20817196a3eae54b478b498f46bf1c397055b9a3b335953df56ba8343ab3f742"
+    },
+    {
+      "name": "title-callers",
+      "start": "80016D28",
+      "end_exclusive": "80016DCD",
+      "sha256": "3b2b592f76aba0e7baa344de9759447dc3b469b5ded35c4c109b6fa2eb9c8608"
+    },
+    {
+      "name": "title-no-load-continuation",
+      "start": "80016E02",
+      "end_exclusive": "80016E09",
+      "sha256": "ce4202c9d134939774becc20f03c786dfb3aeb26d0a58b35eb96a110aaa0136c"
+    },
+    {
+      "name": "first-rebuild-script",
+      "start": "800137DE",
+      "end_exclusive": "80013851",
+      "sha256": "57327a389f84ab25e4d6309c1f1dc15c63db19560a5c749138fb6db94c6be7b4"
+    },
+    {
+      "name": "postload-helper-script",
+      "start": "800164D0",
+      "end_exclusive": "80016503",
+      "sha256": "be54717732c23eb55921d99a5800cf818003011e0862608873877f565b68b035"
+    },
+    {
+      "name": "resumed-map-script",
+      "start": "80010B8D",
+      "end_exclusive": "80010D0A",
+      "sha256": "6fa19332f62821e17a1e3cec17cd59cf759132aa0c71439e01aae0b06b0c9dba"
+    },
+    {
+      "name": "map-input-helper-script",
+      "start": "80012DBA",
+      "end_exclusive": "80012DE3",
+      "sha256": "7f7e01f452e67f37c0d1446bb3b9aa2736de5d16097100a829880eabf263fec8"
+    },
+    {
+      "name": "card-file-list-lookup",
+      "start": "80057704",
+      "end_exclusive": "80057850",
+      "sha256": "803c0e4462ba01dc983f585ec70eb97e710b22a8e34e7f76364bcc65fc655fff"
+    },
+    {
+      "name": "card-file-write-create-choice",
+      "start": "8005791c",
+      "end_exclusive": "80057a24",
+      "sha256": "8fa338c6014a7fc4ab965126bf4d0d8d62ebc5b95b16801e19f9f2125d532e74"
+    },
+    {
+      "name": "script-card-write-choice",
+      "start": "8006c314",
+      "end_exclusive": "8006c490",
+      "sha256": "3d8bb06ac5944a651f3567b44a0e18588aa289d4f7cd5a4a3c537c4032ad1b66"
+    },
+    {
+      "name": "map-save-script",
+      "start": "80016e39",
+      "end_exclusive": "80016f23",
+      "sha256": "384702c9b796fe3cc4e16bcdb9776c5184505df5926eed9fdc394c89a2dd0696"
+    },
+    {
+      "name": "system-create-script",
+      "start": "80016abb",
+      "end_exclusive": "80016b21",
+      "sha256": "753acf9767b34440c725f90b7e3af88423da8c854f1bf700a2d287fddc6dcce2"
+    },
+    {
+      "name": "map-save-caller",
+      "start": "80010fdb",
+      "end_exclusive": "80011018",
+      "sha256": "9b123546debc0633eacbaf280a0c9ef73c2513940c3ea1f8004b5c1599cf864a"
+    },
+    {
+      "name": "asset-pending-wait",
+      "start": "800ddb90",
+      "end_exclusive": "800ddbc4",
+      "sha256": "3b1eeb6a34721ce774fcf3d8d1c14dbaed92d514e2593b1bd86390d53f72ae40"
+    },
+    {
+      "name": "map-texture-handler",
+      "start": "800a59e0",
+      "end_exclusive": "800a5a84",
+      "sha256": "e866711403b64a2b54d6d85294093c85078b03e07881c39661e729c2a1614678"
+    },
+    {
+      "name": "map-input-handler",
+      "start": "8006b64c",
+      "end_exclusive": "8006b7d8",
+      "sha256": "694f1edd34c49eff2397d03a9a2fbc29067d26d2605f03ce73877b76f6cdb498"
+    },
+    {
+      "name": "immediate-return-helper",
+      "start": "80016e09",
+      "end_exclusive": "80016e0a",
+      "sha256": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a"
+    },
+    {
+      "name": "restored-map-entry-full",
+      "start": "80010b8d",
+      "end_exclusive": "80010bbe",
+      "sha256": "cb03b34dffe6ef12f434bfb2705a2e6a3a1d6c670569c9d52d05081a7befe46d"
+    },
+    {
+      "name": "conditional-map-helper-full",
+      "start": "80012dba",
+      "end_exclusive": "80012de5",
+      "sha256": "d28f4eb307c723f4249b5e498c171a240b76af1896d1ce28679d1a24c93cf7e7"
+    },
+    {
+      "name": "ui-copied-carrier",
+      "start": "8013c080",
+      "end_exclusive": "8013c800",
+      "sha256": "9a964ed5d91c2c0caabd509897135b154c899f1b7b9846a96f004549ce3b9039"
+    },
+    {
+      "name": "fade-copied-carrier",
+      "start": "8013be70",
+      "end_exclusive": "8013c000",
+      "sha256": "cf38af90d964dc5c21568adc2906ccc52321620a02a6704a15f417e7eef27c4b"
+    }
+  ],
+  "source_only": true,
+  "runtime_ready": false,
+  "bios_path": "psxrecomp/bios/openbios.bin",
+  "bios_spans": [
+    {
+      "name": "cached-toc-lookup",
+      "start": "bfc01a84",
+      "end_exclusive": "bfc01bc4",
+      "sha256": "c067c56a5b05ea6b784cebace75075475beee97d4b0e3ed4c604b5ee180dcdba"
+    },
+    {
+      "name": "file-open-create-or-existing",
+      "start": "bfc01bc4",
+      "end_exclusive": "bfc01eec",
+      "sha256": "f5f7060253b973e2b7d9b1c209a83eb57c06bc6a1c3234cd262fefc941eca84e"
+    },
+    {
+      "name": "device-init-header-not-toc",
+      "start": "bfc01830",
+      "end_exclusive": "bfc019b4",
+      "sha256": "0330ec4f789a7b9456bfebb9fddf9e72ee95b9b1444ebf5700dc719c1bf7db79"
+    },
+    {
+      "name": "toc-read",
+      "start": "bfc016c0",
+      "end_exclusive": "bfc0175c",
+      "sha256": "ffbcf8fafa7663c06c052597dafd1064887178ba9f76accbe4b34da77f3bfe13"
+    },
+    {
+      "name": "toc-write",
+      "start": "bfc0175c",
+      "end_exclusive": "bfc017c0",
+      "sha256": "5ee36b47b8822a893521512bd5b3dc5cef873f565c2851d159d1acd836dab7ec"
+    },
+    {
+      "name": "file-data-write",
+      "start": "bfc029a4",
+      "end_exclusive": "bfc02dd8",
+      "sha256": "2b7dd88b48148f63611a55971619c71fb07e0d217663d234137f4cfbb8690509"
+    }
+  ]
+}

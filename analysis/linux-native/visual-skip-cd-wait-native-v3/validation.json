@@ -1,0 +1,30 @@
+{
+  "schema": "srw-cd-wait-source-validation-v3",
+  "tests": "O0/O2/NDEBUG/UBSan/ASan old/new semantic-state differential and original fake-host regression pass",
+  "changed_tus": [
+    "cd_wait_runtime.cpp"
+  ],
+  "shared_header_or_original_irq_changes": false,
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "6f5464a579991e0980c63a841fd623f5632f6d95958855f0347559cffbd08f21",
+    "build.log": "8f790cf7d722181728dc721db0f0ca182d6c61aa36d0a30a85530baba4769081",
+    "build_o2.py": "16d26e24e753af8b10e1a5c58a3bb20dcff22d581a1e73ee5902d5aa7248ccee",
+    "differential_tail.cpp": "f496766de14ce0cc49730dbd52e0d3e811deb9ff255549e4efa6e28a4c792a38",
+    "native-validation.json": "bcadf41c1551d2898a26d1b07a8b705abbfdccc9d8d59345d55880feab031335",
+    "prepare.py": "4feb44b009cf9532909ce891be5e0f5662040a81a463bd5cb1a246822502219c",
+    "run_tests.sh": "628b39169c2b04e690400b681de78ed2453696dc887de6a42d7810af009961d6",
+    "run_trial.py": "cb43c55b6029dcf06208e812d6469436572d7302cca77bc5adfb8144d97fb7d1",
+    "test_prepare.py": "266e56f47a32d6325a2885c36c7c9d97b766ff55a10152149d01203cace0d23a",
+    "tests.log": "0ebc0f9b19f9ac86dbd565dc461ab20803fe97f9a10cb26b4a651d6267fb31c2",
+    "trial.log": "3d070ae7c3c7c13c64a6454ba779f7996930a038221d6595e11b973db2d05ecc"
+  },
+  "dependency_hashes": {
+    "public/visual-skip-cd-wait-native-v1/validation.json": "ea4ec9971fe12cc18a86d4ecb99c2e3beeafc384cf72ec4a610cf4b1bc907645",
+    "public/visual-skip-cd-wait-native-v2/validation.json": "652b261819b07ef1f13210a1effb637d9c28be364d42719e34ce7a920a7e36f2",
+    "public/visual-skip-host-timing-v1/validation.json": "9d3e18899093cc951b072918de1cf588efed28375c1886509aff5f722aae12ca",
+    "private/visual-cd-wait-native-v3/manifest.json": "218a846c3a649e2dfb6be3dee469238545659ff7789dba76f24e723cb734642f",
+    "private/visual-cd-wait-native-o2-v3/build-plan.json": "6fc574ef029c5d581767dd00a50a01160b7844eb390f3979821803e92c126043",
+    "private/visual-cd-wait-native-o2-v3/object-map.json": "b76d4aec4b7e062c05690371992584dccb10e57300e7fe94ad19e56990e4e84f"
+  }
+}

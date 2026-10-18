@@ -1,0 +1,21 @@
+{
+  "schema": "srw-continue-load-review-validation-v1",
+  "date": "2026-10-18",
+  "static_checks": 186,
+  "synthetic_host_reader_tests": 17,
+  "source_files_pinned": 31,
+  "boot_spans": 41,
+  "bios_spans": 6,
+  "guest_executed": false,
+  "original_files_written": false,
+  "runtime_connected": false,
+  "no_battle_transitive_proof_complete": false,
+  "card_findings": {
+    "run006_fixture_toc_mismatch": true,
+    "run007_allocated_sys_verified": true,
+    "cold004_card_identical_to_run007": true,
+    "selected_enemy_saved_hp": 75,
+    "player_saved_rifle_ammo": 9
+  },
+  "scope": "Static saved-file and source analysis; parent runs are separate controls, no live lease connection."
+}

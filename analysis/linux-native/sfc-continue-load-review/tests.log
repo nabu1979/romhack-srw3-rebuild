@@ -1,0 +1,856 @@
+test_blank_is_not_file (__main__.Reader.test_blank_is_not_file) ... ok
+test_changes (__main__.Reader.test_changes) ... ok
+test_checksum_uses_initial_constants (__main__.Reader.test_checksum_uses_initial_constants) ... ok
+test_directory_checksum_bad (__main__.Reader.test_directory_checksum_bad) ... ok
+test_invalid_card_input (__main__.Reader.test_invalid_card_input) ... ok
+test_named_entry_required (__main__.Reader.test_named_entry_required) ... ok
+test_orphan_payload_not_promoted (__main__.Reader.test_orphan_payload_not_promoted) ... ok
+test_pst_bad_flags (__main__.Reader.test_pst_bad_flags) ... ok
+test_pst_compressed_and_plain (__main__.Reader.test_pst_compressed_and_plain) ... ok
+test_pst_duplicate (__main__.Reader.test_pst_duplicate) ... ok
+test_pst_inflate_limit (__main__.Reader.test_pst_inflate_limit) ... ok
+test_pst_missing_ram (__main__.Reader.test_pst_missing_ram) ... ok
+test_pst_raw_length (__main__.Reader.test_pst_raw_length) ... ok
+test_pst_truncated_or_trailing (__main__.Reader.test_pst_truncated_or_trailing) ... ok
+test_pst_wrong_ram_size (__main__.Reader.test_pst_wrong_ram_size) ... ok
+test_saved_rifle_layout (__main__.Reader.test_saved_rifle_layout) ... ok
+test_saved_rifle_requires_named_file (__main__.Reader.test_saved_rifle_requires_named_file) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.072s
+
+OK
+{
+  "schema": "srw-continue-static-checks-v1",
+  "passed": 186,
+  "checks": [
+    "PS-X EXE load address",
+    "span vm-primary-table",
+    "span vm-return-class-table",
+    "span vm-dispatch",
+    "span vm-relative-call-return",
+    "span logical-result",
+    "span card-dispatch",
+    "span card-table",
+    "span file-reader",
+    "span checksum",
+    "span card-read-handler",
+    "span sys-apply-handler",
+    "span sys-serialize-handler",
+    "span menu-input",
+    "span semantic-choice",
+    "span scenario-handler",
+    "span scenario-loader",
+    "span sys-mode1-script",
+    "span sys-mode0-script",
+    "span card-poll-script",
+    "span error-dialog-entry",
+    "span common-confirm-script",
+    "span title-callers",
+    "span title-no-load-continuation",
+    "span first-rebuild-script",
+    "span postload-helper-script",
+    "span resumed-map-script",
+    "span map-input-helper-script",
+    "span card-file-list-lookup",
+    "span card-file-write-create-choice",
+    "span script-card-write-choice",
+    "span map-save-script",
+    "span system-create-script",
+    "span map-save-caller",
+    "span asset-pending-wait",
+    "span map-texture-handler",
+    "span map-input-handler",
+    "span immediate-return-helper",
+    "span restored-map-entry-full",
+    "span conditional-map-helper-full",
+    "span ui-copied-carrier",
+    "span fade-copied-carrier",
+    "primary dispatch 0x3",
+    "primary dispatch 0x4",
+    "primary dispatch 0x5",
+    "primary dispatch 0x6",
+    "primary dispatch 0x8",
+    "primary dispatch 0xd",
+    "primary dispatch 0x11",
+    "primary dispatch 0x12",
+    "primary dispatch 0x51",
+    "primary dispatch 0x52",
+    "primary dispatch 0xbf",
+    "card dispatch 0x7",
+    "card dispatch 0x11",
+    "card dispatch 0x12",
+    "card dispatch 0x13",
+    "card dispatch 0x14",
+    "card dispatch 0x19",
+    "VM result-class 5 branch",
+    "VM result-class 6 advance",
+    "result flag writer",
+    "result flag reader",
+    "script call pushes return after relative16",
+    "SYS route caller",
+    "SYS caller return opcode",
+    "SYS caller no-load outcome",
+    "SYS caller applied outcome",
+    "adjacent numbered-data caller",
+    "menu branch index 3 selects SYS route",
+    "SYS read opcode and selector",
+    "validated file is not apply completion",
+    "read I/O-error branch",
+    "read checksum-error branch",
+    "mode0 apply caller",
+    "mode0 apply accepted edge",
+    "mode0 apply rejected edge",
+    "success writes logical 1 then returns",
+    "different mode1 apply caller",
+    "apply class guard before copies",
+    "mode0 FE rejected before copies",
+    "mode1 FE reports non-success after copies",
+    "full file reader target",
+    "file length comparison",
+    "read checksum helper",
+    "read validated code",
+    "retry exhaustion error dialog call",
+    "error dialog shared entry",
+    "cancel prompt opcode51 mode0",
+    "Circle first branch code",
+    "Cross branch code",
+    "Cross leads to shared no-load reply",
+    "confirm leads to semantic choice",
+    "semantic choice1 is shared no reply",
+    "shared no reply writes zero",
+    "shared prompt returns",
+    "error dialog caller joins outcome branch",
+    "no reply leaves SYS callee",
+    "SYS no-load writes zero and returns",
+    "success first calls scenario loader",
+    "scenario selector read from progress plus18 decimal",
+    "scenario loader call",
+    "scenario loader status overwritten by handler success",
+    "scenario archive group14",
+    "scenario archive call",
+    "first rebuild script",
+    "second postload helper script",
+    "resumed-map entry jump",
+    "resumed-map entry sets logical1",
+    "conditional candidate bypasses new-map initializer",
+    "conditional map-input helper",
+    "candidate map-input opcode only",
+    "serializer actor table file offset",
+    "serializer robot table file offset",
+    "serializer ammo compressed file offset",
+    "serializer ammo row stride",
+    "serializer ammo row count",
+    "load ammo clear size",
+    "load ammo destination progress offset",
+    "load ammo FF separator",
+    "load ammo row stride",
+    "new SYS helper caller from map save",
+    "new SYS uses mode0 serializer",
+    "new SYS success skips mode1 map serializer",
+    "ordinary map save uses mode1 serializer",
+    "mode0 serializer conditionally marks no-map FE",
+    "writer enumerates filenames",
+    "writer tests matching filename",
+    "absent filename takes create branch",
+    "existing filename passes create0",
+    "absent filename passes create1",
+    "create flag skips creation open when not1",
+    "creation open includes 0200",
+    "ordinary data open is mode2",
+    "map wait is pending counter read",
+    "map wait requires count0",
+    "map wait requires state2",
+    "map wait returns advance",
+    "postapply script helper is immediate return",
+    "map input sub0 table target",
+    "map input exact selector mode and mask",
+    "battle primary89 dispatch identity",
+    "owned battle admission table",
+    "BIOS span cached-toc-lookup",
+    "BIOS span file-open-create-or-existing",
+    "BIOS span device-init-header-not-toc",
+    "BIOS span toc-read",
+    "BIOS span toc-write",
+    "BIOS span file-data-write",
+    "BIOS enumeration cached TOC base",
+    "BIOS enumeration requires occupied first block",
+    "BIOS existing open searches cached TOC",
+    "BIOS create writes TOC",
+    "BIOS device init checks header M",
+    "BIOS device init checks header C",
+    "unchanged private/project/disc/SLPS_025.30",
+    "unchanged private/project/probe.json",
+    "unchanged private/project/generated/SLPS_025.30_full_122.c",
+    "unchanged private/project/generated/SLPS_025.30_full_123.c",
+    "unchanged private/project/generated/SLPS_025.30_full_149.c",
+    "unchanged public/sfc-reusable-owner/artifact-manifest.json",
+    "unchanged public/sfc-reusable-owner/reusable_owner.cpp",
+    "unchanged public/sfc-reusable-owner/reusable_owner.hpp",
+    "unchanged public/sfc-reusable-owner/README.md",
+    "unchanged public/sfc-card-rng-lifecycle-menu-review/README.md",
+    "unchanged public/sfc-card-rng-lifecycle-menu-review/source-identities.json",
+    "unchanged public/native-skip-design/README.md",
+    "unchanged public/campaign-mapping-review/gundam-normal-setup-slot10.md",
+    "unchanged private/run009/requests.jsonl",
+    "unchanged public/software-only-port/validation.json",
+    "unchanged psxrecomp/bios/openbios.bin",
+    "unchanged psxrecomp/bios/OpenBIOS.toml",
+    "unchanged psxrecomp/recompiler/seeds/openbios_elf_seeds.json",
+    "unchanged psxrecomp/generated/OpenBIOS_full.c",
+    "unchanged psxrecomp/runtime/src/memcard.c",
+    "unchanged psxrecomp/runtime/include/boot_state.h",
+    "unchanged psxrecomp/runtime/src/boot_state.c",
+    "unchanged private/sfc-gundam-rifle-native-run006/first-save-card-copy/card1.mcd",
+    "unchanged private/sfc-gundam-rifle-native-run006/saves/card1.mcd",
+    "unchanged private/run009/saves/card1.mcd",
+    "unchanged private/sfc-gundam-rifle-native-run006/saves/openbios/state_8013C000_slot10.pst",
+    "unchanged private/sfc-gundam-rifle-native-run007/saves/card1.mcd",
+    "unchanged private/sfc-gundam-rifle-cold004/saves/card1.mcd",
+    "unchanged private/sfc-gundam-rifle-native-run007/result.json",
+    "unchanged private/sfc-gundam-rifle-cold004/result.json",
+    "unchanged public/sfc-gundam-rifle-runtime/runtime_reader.cpp"
+  ],
+  "guest_executed": false,
+  "live_hook_ready": false,
+  "full_rebuild_proven": false,
+  "scope": "source identity, bounded dispatch/branch facts; not whole-program proof"
+}
+{
+  "schema": "srw-card-static-comparison-v1",
+  "guest_executed": false,
+  "cards_written": false,
+  "cards": {
+    "private/sfc-gundam-rifle-native-run006/first-save-card-copy/card1.mcd": {
+      "sha256": "fe6240009a10414bbc08e2f6b3135cf8e6a28d4b16fa85982a1b582fbe7b8bcf",
+      "directory": [
+        {
+          "block": 1,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 2,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 3,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 4,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 5,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 6,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 7,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 8,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 9,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 10,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 11,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 12,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 13,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 14,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 15,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        }
+      ],
+      "sys_first_blocks": [],
+      "all_directory_free": true,
+      "block1": {
+        "sc_signature": true,
+        "is_named_sys_file": false,
+        "continue_marker_218": 1,
+        "stored_checksum": [
+          35860,
+          29675,
+          80,
+          65455
+        ],
+        "computed_checksum": [
+          35860,
+          29675,
+          80,
+          65455
+        ],
+        "checksum_valid": true,
+        "prior_checksum_u32_208": [
+          37936,
+          27599,
+          222,
+          65313
+        ],
+        "payload_sha256": "fcc7a63df81347058bc76ebb703bee34f54b90183f75762cbb6ae7238e332191"
+      }
+    },
+    "private/sfc-gundam-rifle-native-run006/saves/card1.mcd": {
+      "sha256": "be825bac2e06465cb0a938b1c00fa2f9b4cf7eef34fca49b3a7eb57c44bdaa43",
+      "directory": [
+        {
+          "block": 1,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 2,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 3,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 4,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 5,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 6,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 7,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 8,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 9,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 10,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 11,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 12,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 13,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 14,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 15,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        }
+      ],
+      "sys_first_blocks": [],
+      "all_directory_free": true,
+      "block1": {
+        "sc_signature": true,
+        "is_named_sys_file": false,
+        "continue_marker_218": 1,
+        "stored_checksum": [
+          35860,
+          29675,
+          80,
+          65455
+        ],
+        "computed_checksum": [
+          35860,
+          29675,
+          80,
+          65455
+        ],
+        "checksum_valid": true,
+        "prior_checksum_u32_208": [
+          35860,
+          29675,
+          80,
+          65455
+        ],
+        "payload_sha256": "72b089f26088e55939685d49b9cfa56e7771a3d3f0f0fd37a7e5c4da11cbe38d"
+      }
+    },
+    "private/run009/saves/card1.mcd": {
+      "sha256": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+      "directory": [
+        {
+          "block": 1,
+          "status": 81,
+          "length": 8192,
+          "next": 65535,
+          "name": "BISLPS-02530SRW3SYS"
+        },
+        {
+          "block": 2,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 3,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 4,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 5,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 6,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 7,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 8,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 9,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 10,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 11,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 12,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 13,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 14,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        },
+        {
+          "block": 15,
+          "status": 160,
+          "length": 0,
+          "next": 65535,
+          "name": ""
+        }
+      ],
+      "sys_first_blocks": [
+        1
+      ],
+      "all_directory_free": false,
+      "block1": {
+        "sc_signature": true,
+        "is_named_sys_file": true,
+        "continue_marker_218": 1,
+        "stored_checksum": [
+          37936,
+          27599,
+          222,
+          65313
+        ],
+        "computed_checksum": [
+          37936,
+          27599,
+          222,
+          65313
+        ],
+        "checksum_valid": true,
+        "prior_checksum_u32_208": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "payload_sha256": "e6c73fd8c6388bfa7997a0f0c93d251bde617d5e7ba38c8503e29c1220226aa6"
+      }
+    }
+  },
+  "first_to_second": [
+    {
+      "start": "0x2208",
+      "end_exclusive": "0x220a",
+      "before": "3094",
+      "after": "148c"
+    },
+    {
+      "start": "0x220c",
+      "end_exclusive": "0x220e",
+      "before": "cf6b",
+      "after": "eb73"
+    },
+    {
+      "start": "0x2210",
+      "end_exclusive": "0x2211",
+      "before": "de",
+      "after": "50"
+    },
+    {
+      "start": "0x2214",
+      "end_exclusive": "0x2215",
+      "before": "21",
+      "after": "af"
+    }
+  ],
+  "ordinary_save_controls": {
+    "private/run009/saves/card1.mcd": {
+      "card_sha256": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+      "actors": [
+        {
+          "actor_slot": 10,
+          "robot_row": 0,
+          "robot_id": 1,
+          "hp": 1500,
+          "en": 100,
+          "ammo_row": [
+            10,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "actor_slot": 62,
+          "robot_row": 22,
+          "robot_id": 224,
+          "hp": 800,
+          "en": 100,
+          "ammo_row": [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "compressed_ammo_end": "0x394"
+    },
+    "private/sfc-gundam-rifle-native-run007/saves/card1.mcd": {
+      "card_sha256": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+      "actors": [
+        {
+          "actor_slot": 10,
+          "robot_row": 0,
+          "robot_id": 1,
+          "hp": 1500,
+          "en": 100,
+          "ammo_row": [
+            9,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "actor_slot": 62,
+          "robot_row": 22,
+          "robot_id": 224,
+          "hp": 75,
+          "en": 96,
+          "ammo_row": [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "compressed_ammo_end": "0x38e"
+    },
+    "private/sfc-gundam-rifle-cold004/saves/card1.mcd": {
+      "card_sha256": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+      "actors": [
+        {
+          "actor_slot": 10,
+          "robot_row": 0,
+          "robot_id": 1,
+          "hp": 1500,
+          "en": 100,
+          "ammo_row": [
+            9,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "actor_slot": 62,
+          "robot_row": 22,
+          "robot_id": 224,
+          "hp": 75,
+          "en": 96,
+          "ammo_row": [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "compressed_ammo_end": "0x38e"
+    }
+  },
+  "pst": {
+    "path": "private/sfc-gundam-rifle-native-run006/saves/openbios/state_8013C000_slot10.pst",
+    "sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+    "cached_toc_first_entry_cpu": "80004e28",
+    "cached_entry_sha256": "c65b6d56be18fc59b2de70d9ded69bc5790f39a15190c3ab6b58d27df1994901",
+    "cached_entry_matches_baseline_directory_first32": true,
+    "cached_entry_matches_new_card_directory_first32": false,
+    "no_card_image_section_in_pinned_19_section_schema": true
+  },
+  "conclusion": "Both new cards contain a checksum-valid block1 payload but no allocated SYS directory entry; the saved RAM TOC describes baseline SYS. This is static evidence, not a captured runtime branch."
+}

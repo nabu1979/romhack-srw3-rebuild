@@ -1,0 +1,23 @@
+{
+  "schema": "srw-visual-host-timing-source-validation-v1",
+  "tests": "three pure parser/interval/reversal tests pass; independent successful path check confirms two endpoint calls",
+  "authored_hashes": {
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "README.md": "29971913256256f6d97c9c12e0f8707f1c2090820ae68060ac1a6420d9b90e51",
+    "native-validation.json": "070079773a0f0fadaf43079e842a33ffbf03cfe0dc89db7db198e38f7aa1acc0",
+    "next-step.md": "dbf70cd0d2a05bb3edec7cd3206a12a6dc2cb02022966b9b5c1fbb4b2ee07de4",
+    "run_trial.py": "7af11ab69b83d0c1ad18ef9f35727fb417bf4e2bb72c2e6cc14f829686120d53",
+    "test_harness.py": "bafcb690e46a1827b8fca3bc7fbdd2b15b19e19aee89f3d80e3bd0c2c932b5f5",
+    "tests.log": "33060fd73862c5e1af97335504d5b45211fce6d229657f556d8deceeadc52ce4",
+    "trial.log": "a780ebd4ee8f4e71d65fb0fcbd3201722c2cf71aaf3635050fdcfe0428688cb5"
+  },
+  "inputs": {
+    "private/visual-cd-wait-native-o2-v2/SRW3_UI_Native_Prototype": "e32e52f8879f1b3db5dac38a4bbc96c5b58b940725b2c03e7e0db2bac6c15096",
+    "public/owned-visual-integration-v1/run_trial.py": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80",
+    "public/visual-skip-cd-wait-native-v2/validation.json": "652b261819b07ef1f13210a1effb637d9c28be364d42719e34ce7a920a7e36f2",
+    "public/visual-skip-cd-wait-native-v1/cd_wait_runtime.cpp": "6520ff50016d3c0ae42fddbc4af13335238fbdc62293f39b6405511cf1a134b2",
+    "public/visual-skip-cd-wait-v1/cd_wait_plan.cpp": "d17d0d7ac47304b0e846d2ed109cd6f1c24b220309a6e90e3af59978e7eb30ed",
+    "private/visual-cd-wait-native-o2-v1a/objects/cd_wait_runtime.cpp.o": "ba5712dae5842e4a7848c7d5d84bc27a26f556bcff373eaceca78a38293adbcd",
+    "private/visual-cd-wait-native-o2-v1a/objects/cd_wait_plan.cpp.o": "c54cf4fd5d0bddfb39021afdb7a1b870d57ed0d2ac7055802f7c117b9bbd3ee8"
+  }
+}
