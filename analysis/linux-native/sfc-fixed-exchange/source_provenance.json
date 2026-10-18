@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "date_utc": "2026-10-18",
+  "old_programs_executed_or_imported": 0,
+  "github_writes": 0,
+  "source_rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_rom_bytes": 1572864,
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob_sha": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "usage": "Selected identity, levels, conditional historical results and scope",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "git_blob_sha": "7b762961a8d456b08a180b8bdb6dfe3b33dc64d7",
+      "usage": "Read as literature only: table, descriptor, bounded mounted-list and alias locators",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "git_blob_sha": "6bcb60a4d0c93b01a6b2c453a2a51bfd61960991",
+      "usage": "Read as literature only: weapon unsigned accuracy, target size and record field locators",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522",
+      "usage": "Read as literature only: growth/terrain coefficient table locators",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/sfc_rules.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/README.md",
+      "git_blob_sha": "15a3c31fd4476527742107e8b09b97185cee71a5",
+      "usage": "Documented semantic slot and candidate membership/producer bounds; not reexecuted",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/README.md"
+    }
+  ],
+  "local_context": [
+    {
+      "path": "../linux-input-diagnostic/validation.json",
+      "role": "One approved Linux invocation selected PS1 tuples, levels and morale"
+    },
+    {
+      "path": "../linux-input-diagnostic/existing-state.json",
+      "role": "Saved pre-confirmation machine/parts/variant/terrain values, not callsite proof"
+    }
+  ],
+  "rechecked_from_private_rom": [
+    "Exact size and SHA-256",
+    "Selected record pointers and pilot alias equality",
+    "Unique selected mounted weapon and bounded terminator",
+    "Raw pilot and unit scalars, five growth descriptors and selected spans",
+    "Weapon base and unsigned accuracy",
+    "Selected joint/weapon coefficient cells and target size cell",
+    "All four documented tile candidate coefficient pairs"
+  ],
+  "not_reproved": [
+    "Name/font identity derivation",
+    "Terrain label and raw-class producer domain proof",
+    "Callsite machine stages, parts, variant, tile or status",
+    "Final flags, hit/miss, shield mapping, RNG draws, result ownership",
+    "Game integration and campaign-wide applicability"
+  ]
+}

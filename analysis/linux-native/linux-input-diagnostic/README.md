@@ -24,3 +24,13 @@ This closes current actor/selected-weapon association for one observed call. It 
 ## Observable battle outcome
 
 At frame40 screenshot enemy474/800 and GM564/900 matched the prior uninjected native and ARM runs. At frame70 the next enemy prompt retained GM564/900. The process exited0 after quit. This checks visible HP and forward progress, not complete hidden state identity.
+
+## Existing Linux state7, read offline
+
+The pre-existing copied state e72ae7e3... was parsed using the approved runtime's boot_state.c wire layout: nine little-endian header words, 16-byte section headers, RAM tag2, optional zlib flag1. The new reader checks version9, sizes, RAM length, trailing data and source hash before/after. It neither loads a game nor obtains new runtime state. The full state/RAM are not published.
+
+At this earlier pre-confirmation moment, both actors had zero mech stages, parts and variant; status upper16 was zero. Both were movement1/tile24 with global byte41 decimal (0x29, low mode9). The enemy selected weapon had upgrade3 and GM weapon0. This confirms that excluding enemy weapon upgrades matters in this fixture. ID/level/morale/coordinates agree with the later once-recorded call; unrecorded later fields are not presumed unchanged. Active shield skill and final-result gates remain separate.
+
+The new reader produces identical output under Python normal and -O modes; five malformed cases (empty, truncated section list, bad magic, unsupported version, trailing bytes) were rejected under -O. Its diagnostics are bounded to this state format, not a general savestate migration utility.
+
+After the one approved run, the instrumentation call was removed from private generated source and the normal x86 ELF rebuilt to its original SHA256 627bce82ac0dc6928d1bf4eb2105a7d999d064638eb94b6d1e5cd07757aa4155. The diagnostic binary is retained privately as evidence, not used for ongoing logging.

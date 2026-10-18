@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-10-18",
+  "scope": "conditional_offline_selected_core_comparison",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "architecture": "x86_64",
+  "source_rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "rom_unchanged": true,
+  "native_modes": {
+    "debug": {
+      "synthetic_checks": 7451,
+      "synthetic_pass": true,
+      "private_rom_pass": true,
+      "result_equals_reference_json": true,
+      "binary_sha256": "bfc2d430adcf6af1d9731834791164e6a97d0987a961d14886ea8faf374b6d5a"
+    },
+    "optimized": {
+      "synthetic_checks": 7451,
+      "synthetic_pass": true,
+      "private_rom_pass": true,
+      "result_equals_reference_json": true,
+      "binary_sha256": "342a5486c68295e7ed4b9ad1efa20d495694c366ed09c0f3d94405eefd1d2008"
+    },
+    "sanitized": {
+      "synthetic_checks": 7451,
+      "synthetic_pass": true,
+      "private_rom_pass": true,
+      "result_equals_reference_json": true,
+      "binary_sha256": "4a2c3d8961be324a32a74a89ec0020a2ecf73b64b5d23a68481a22e52fb399ab"
+    }
+  },
+  "sanitizers": {
+    "address": true,
+    "undefined_behavior": true,
+    "leak": false,
+    "leak_exclusion_reason": "Executor ptrace restriction"
+  },
+  "cli_rejection_checks": 15,
+  "cli_rejection_pass": true,
+  "historical_results_as_output_comparison_only": [
+    {
+      "direction": "enemy_to_gm",
+      "damage_core": 325,
+      "hit_core": 99
+    },
+    {
+      "direction": "gm_to_enemy",
+      "damage_core": 357,
+      "hit_core": 86
+    }
+  ],
+  "source_sha256": {
+    "fixed_exchange.hpp": "b879b5270c781fce4026dad06c06d86943edeed82da7db0b697bc09830ef3b74",
+    "fixed_exchange.cpp": "c9a593e343a0aec1427ad63ae2df3dc6e17738f7df0f51df080d1ed640e20be3",
+    "sha256.hpp": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+    "verify_private_rom.cpp": "37fcff9ccdcc6e5ad021d061c80093ccf0306c35582bb7fd79fdb07e2aae2b0c",
+    "test_fixed_exchange.cpp": "dfe55001325c4294a44b515485ad90dc05a6bb3aee56fe13715fe04199b5bb5a",
+    "test_cli.py": "206a090d58cbc5548e1beaad2e2ccc42688ec6b2d4ca874b713ca6c1b47a33cf",
+    "run_tests.sh": "40970df9e77622b3db71e94996a4dd7761b63c99f22273505294e07831e6647a"
+  },
+  "dependency_sha256": {
+    "../sfc-growth-input/sfc_growth_input.cpp": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "../sfc-growth-input/sfc_growth_input.hpp": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+    "../sfc-mech-input/sfc_mech_input.cpp": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+    "../sfc-mech-input/sfc_mech_input.hpp": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f",
+    "../sfc-prepared-input/sfc_prepared_input.cpp": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981",
+    "../sfc-prepared-input/sfc_prepared_input.hpp": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560",
+    "../sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb",
+    "../sfc-core/sfc_core.hpp": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+  },
+  "evidence_sha256": {
+    "tests.log": "1096daaa897d3e2a4de5ed0c7d689d4ec3ce78b69e824dd30eb0940d920a6c6d",
+    "private-rom-tests.log": "f477d7bf89faff4d9b6634e14a71191653305aaa269649571e98d36739495d7b",
+    "private-rom-result.json": "1cb8eca1d9847dde4d8a43a5cc3e3ce5a7e034563be8746ed9ed654c43778977",
+    "cli-rejection-tests.json": "79beac2355a5deeac69035482390b304b0a64b0c8065a6f53d9531e1cd802b70",
+    "source_provenance.json": "62586f1daf07c7b94f1337cc4703262ec33770c9d1ef38bb435ca5e302e7c263"
+  },
+  "not_live_hook": true,
+  "old_program_runs": 0,
+  "new_game_runs": 0,
+  "new_observers": 0,
+  "game_or_save_writes": 0,
+  "github_writes": 0,
+  "unresolved": [
+    "final damage/flags",
+    "hit/miss and critical",
+    "shield mapping",
+    "RNG draw count",
+    "live callsite machine/parts/terrain/status gates",
+    "all callers and all maps",
+    "handheld hardware"
+  ],
+  "parent_final_aarch64": {
+    "synthetic_checks": 7451,
+    "exit": 0,
+    "private_rom_json_equal": true,
+    "runtime": "Debian QEMU user-mode",
+    "physical_device": false
+  }
+}

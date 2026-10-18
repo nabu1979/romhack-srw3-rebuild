@@ -1,0 +1,74 @@
+{
+  "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "ram_sha256": "432e2b40b91c4e9fc27e9f3a395d037a02ebbbab5b4f103e20531c3d71cf0984",
+  "moment": "Saved pre-confirmation state7, not the later callsite",
+  "global_mode_byte": 41,
+  "actors": [
+    {
+      "side": 0,
+      "map_slot": 62,
+      "robot_id": 224,
+      "pilot_id": 322,
+      "level": 4,
+      "morale": 100,
+      "position": [
+        3,
+        19
+      ],
+      "movement": 1,
+      "tile": 24,
+      "status_word": 65535,
+      "hp": 800,
+      "en": 91,
+      "variant": 0,
+      "parts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mech_stages": {
+        "hp": 0,
+        "en": 0,
+        "armor": 0,
+        "limit": 0,
+        "dex": 0
+      },
+      "weapon_slot": 1,
+      "weapon_stage": 3
+    },
+    {
+      "side": 1,
+      "map_slot": 7,
+      "robot_id": 211,
+      "pilot_id": 170,
+      "level": 2,
+      "morale": 100,
+      "position": [
+        3,
+        20
+      ],
+      "movement": 1,
+      "tile": 24,
+      "status_word": 65535,
+      "hp": 900,
+      "en": 80,
+      "variant": 0,
+      "parts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mech_stages": {
+        "hp": 0,
+        "en": 0,
+        "armor": 0,
+        "limit": 0,
+        "dex": 0
+      },
+      "weapon_slot": 2,
+      "weapon_stage": 0
+    }
+  ]
+}

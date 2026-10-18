@@ -1,0 +1,112 @@
+{
+  "checks": 15,
+  "all_passed": true,
+  "synthetic_input_unchanged": true,
+  "results": [
+    {
+      "mode": "debug",
+      "case": "missing_argument",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "debug",
+      "case": "too_many_arguments",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "debug",
+      "case": "missing_file",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Cannot open private input for reading"
+    },
+    {
+      "mode": "debug",
+      "case": "wrong_size",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM size"
+    },
+    {
+      "mode": "debug",
+      "case": "wrong_hash",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM SHA-256"
+    },
+    {
+      "mode": "optimized",
+      "case": "missing_argument",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "optimized",
+      "case": "too_many_arguments",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "optimized",
+      "case": "missing_file",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Cannot open private input for reading"
+    },
+    {
+      "mode": "optimized",
+      "case": "wrong_size",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM size"
+    },
+    {
+      "mode": "optimized",
+      "case": "wrong_hash",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM SHA-256"
+    },
+    {
+      "mode": "sanitized",
+      "case": "missing_argument",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "sanitized",
+      "case": "too_many_arguments",
+      "exit_code": 2,
+      "stdout_empty": true,
+      "diagnostic": "Usage: verify-private-rom OWNED_SFC_ROM"
+    },
+    {
+      "mode": "sanitized",
+      "case": "missing_file",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Cannot open private input for reading"
+    },
+    {
+      "mode": "sanitized",
+      "case": "wrong_size",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM size"
+    },
+    {
+      "mode": "sanitized",
+      "case": "wrong_hash",
+      "exit_code": 1,
+      "stdout_empty": true,
+      "diagnostic": "Verification rejected: Unsupported ROM SHA-256"
+    }
+  ]
+}
