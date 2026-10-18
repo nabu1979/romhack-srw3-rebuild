@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "compile/link only; no ARM execution",
+  "compiler": "Debian GCC 14.2.0-19cross1",
+  "sysroot": "isolated Debian arm64 cross packages, explicit --sysroot, no host include search",
+  "modules": [
+    {
+      "name": "gpu_gl_renderer_stub.o",
+      "machine": "AArch64",
+      "elf_type": "REL",
+      "sha256": "e595631cc29f33ba0c2a4d243977205a762da2316481217d7ad83ca1fddd0cf1",
+      "bytes": 21264
+    },
+    {
+      "name": "sfc_core.o",
+      "machine": "AArch64",
+      "elf_type": "REL",
+      "sha256": "0c13abeb64fc4cd88a14e61a9863b7518c496da3ee4f083cb402b0e5df8f6672",
+      "bytes": 2224
+    },
+    {
+      "name": "sfc_prepared_input.o",
+      "machine": "AArch64",
+      "elf_type": "REL",
+      "sha256": "1477ce12d9a7d9c55edc8e4619e6fce9358345126352b010d8d3b37c9b35d87d",
+      "bytes": 2008
+    },
+    {
+      "name": "skip_request.o",
+      "machine": "AArch64",
+      "elf_type": "REL",
+      "sha256": "b48a2cf6d7ee4ac3099502389f9decddb22ebc4c046c93a7c620edc1c1c92e5d",
+      "bytes": 1944
+    }
+  ],
+  "test_executable": {
+    "name": "test-sfc-core",
+    "machine": "AArch64",
+    "elf_type": "DYN PIE",
+    "executed": false,
+    "version_needs": [
+      "GLIBC_2.34",
+      "GLIBC_2.17",
+      "GLIBCXX_3.4.32",
+      "GLIBCXX_3.4.9",
+      "GLIBCXX_3.4"
+    ]
+  },
+  "limits": [
+    "No full runtime cross-link",
+    "No aarch64 device test",
+    "Not a PortMaster release ABI",
+    "Pure modules not attached to game result/commit hooks"
+  ]
+}

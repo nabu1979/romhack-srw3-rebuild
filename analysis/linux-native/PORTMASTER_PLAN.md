@@ -1,6 +1,6 @@
 # PortMaster移植の設計・検証計画
 
-2026-10-18。最終目標は複数のPortMaster対応Linux携帯機。x86-64検証は中間基盤として継続する。以下は静的調査と実装計画で、ARMビルド・実機起動成功を示さない。
+2026-10-18。最終目標は複数のPortMaster対応Linux携帯機。x86-64検証は中間基盤として継続する。x86-64の第1話・戦闘・保存/再開とGL-free表示経路を実行済み。aarch64は生成Cのobject化までで、携帯機実行は未確認。
 
 ## 入力・実行・配布の分離
 
@@ -58,3 +58,13 @@ PortMaster形式の起動scriptと `srw3/` フォルダを用意し、CPU別bina
 
 公開カタログ収録は本人用PortMaster形式ZIPの成立とは別gateとする。公式packagingのtesting-n-devと、AmberELEC/dArkOS/muOS/ROCKNIX/Knulli、640×480/高解像度等のテスト条件を収録申請時に再確認する。ROM/BIOSを分離しても、生成C・native overlay cacheの出自/配布可否の検討は残る。
 
+
+## 2026-10-18 実装・クロスコンパイルの実測更新
+
+- OpenGL backendの分離を実装した。`software-only-port/` にpatch・189 ABI symbol監査・契約テスト・実行記録を保存。x86-64 ELFの直接GL依存を除去し、SDL dummy driverで通常frontend経由のタイトル、STARTメニュー、memory cardからのcold continue、第1話unit menuを確認した。実機KMSDRM/GLES表示・音声・pad・GL-free戦闘回帰は未確認。
+- 公式Debian cross packagesを隔離展開し、GCC14.2.0-19cross1、明示sysrootでUI統合版の生成C全284ファイルをAArch64 RELへコンパイルした。生成コード/objectはprivate保管し、repoにはスクリプトとhash/サイズ記録だけを保存した。
+- SFC core、prepared input、skip request、GL stubの4実装もAArch64 RELを確認。SFC core testのAArch64 PIEリンクは成功したが実行していない。ゲームのSFC仕様統合・skip本体が完成した意味ではない。
+- test PIEにはGLIBC_2.34/GLIBCXX_3.4.32要求があり、古いCFWへこのまま配布しない。Debian13 cross環境はコンパイル互換性の検査用。PortMaster対象ABIのsysrootを別途選定し、最終ELFのversion needsと依存closureを監査する。
+- 次の技術gateはruntime全体のaarch64リンク、target sysroot/SDL2依存、overlay compiler/cache ABI、実機表示・入力・保存保持。クロスobject成功を端末動作成功と混同しない。
+
+実測: `aarch64-game-objects-validation.json`、`aarch64-module-validation.json`。初回prepared-input compileでinclude path不足が出たため、sfc-core header pathを明示して再実行し成功した。ゲームデータの変更はない。
