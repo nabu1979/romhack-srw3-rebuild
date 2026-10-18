@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "Explicit-input hardware-reset arithmetic only",
+  "passed": true,
+  "checks_each": 1372,
+  "synthetic_python_vectors": 20,
+  "rejected_input_calls": 582,
+  "configurations": [
+    "nativeO0",
+    "nativeO2",
+    "nativeASanUBSan",
+    "aarch64GCC14.2-QEMU10.0.13"
+  ],
+  "files_sha256": {
+    "reset_seed.hpp": "bf1214fa6d2fba5a2face54e047b40d3c873d18200b8469ec4f536b218253221",
+    "reset_seed.cpp": "c950ac356186dd1874c8bb5c2a5b58f04260c5d0053a8dd9be582c05e8c5026b",
+    "test_reset_seed.cpp": "77d896b45f8a1b4d54065a30104df09eb07c3c4dbd888e38f9aa2689180830c8",
+    "synthetic_reset_vectors.hpp": "4dee9b38a1dae3f38df7b8f7b4ed8219b6533e33f5c2af03276220bb354a8e9a",
+    "generate_synthetic_vectors.py": "8acad4232bafb6c2668c0d7531bd8a32eddd2b36bf0dc485600a010a1a8fb70e",
+    "run_cpp_tests.sh": "78c6a548baab74160cca8fb5bd3cbd5a711d05e4954aea9f247f7a36493ea207",
+    "CPP_IMPLEMENTATION.md": "dba10c446c0b2ffdd68b4b679af8c8d9b1f4b57ce863560e1ff6118b6953944f",
+    "cpp-tests.log": "92cdbd5916ca82ca9842587cf546b2aee376951064a228228391af36f815f5eb",
+    "aarch64-cpp-tests.log": "703afa2e70f31e5dc0e60637e3cece9e05a4033f42b9d865ccebc7349072d480"
+  },
+  "kernel_source_sha256": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+  "python_model_sha256": "c0d040dc9bbe43a6c44d802ee148cf6dd9004321631a88356729a331995eeb7f",
+  "game_execution": false,
+  "source_table_or_seed_read": false
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "static_original_source_only",
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_bytes": 1572864,
+  "source_unchanged": true,
+  "labels": [
+    {
+      "choice": 0,
+      "actual_label": "必ず反撃せよ!",
+      "policy_bits": "0x0",
+      "label_verification": "private_bounded_original_font_visual_read"
+    },
+    {
+      "choice": 1,
+      "actual_label": "積極的にいけ!",
+      "policy_bits": "0x40",
+      "label_verification": "private_bounded_original_font_visual_read"
+    },
+    {
+      "choice": 2,
+      "actual_label": "無理はするな!",
+      "policy_bits": "0x80",
+      "label_verification": "private_bounded_original_font_visual_read"
+    },
+    {
+      "choice": 3,
+      "actual_label": "必ず回避か防御せよ!",
+      "policy_bits": "0xc0",
+      "label_verification": "private_bounded_original_font_visual_read"
+    }
+  ],
+  "initializer_word": "0xb831",
+  "initializer_choice": 1,
+  "startup_path_newly_proven": true,
+  "startup_script_prefix": [
+    {
+      "file": "0x6033",
+      "opcode": "0x3",
+      "operand_count": 0,
+      "handler_cpu": "0x1803a"
+    },
+    {
+      "file": "0x6034",
+      "opcode": "0x31",
+      "operand_count": 1,
+      "handler_cpu": "0x1c06e"
+    },
+    {
+      "file": "0x6036",
+      "opcode": "0x10",
+      "operand_count": 2,
+      "handler_cpu": "0x1824c"
+    },
+    {
+      "file": "0x6039",
+      "opcode": "0x30",
+      "operand_count": 1,
+      "handler_cpu": "0x1bfcd"
+    },
+    {
+      "file": "0x603b",
+      "opcode": "0x22",
+      "operand_count": 0,
+      "handler_cpu": "0x1b814"
+    }
+  ],
+  "allied_occupied_slot_offsets": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38
+  ],
+  "spans": {
+    "reset_to_initializer_call": {
+      "file_start": "0x38",
+      "file_end_exclusive": "0x3b",
+      "sha256": "0d5a03d4ba224bc406afbdf49ce186af1ec174145623e5028fc146c0bdd5ad1d"
+    },
+    "startup_script_pointer": {
+      "file_start": "0x5c6",
+      "file_end_exclusive": "0x5cd",
+      "sha256": "2a7a412cc52499ea76f1977748cadfc8f5cb1c94571b5865a4aeb85cd6b65f23"
+    },
+    "startup_script_prefix": {
+      "file_start": "0x6033",
+      "file_end_exclusive": "0x603c",
+      "sha256": "5d16446860ffe25eba7021fed07bf43785ab5a418e0ed3ebfa220c14a9a4beb2"
+    },
+    "menu_script": {
+      "file_start": "0x65ac",
+      "file_end_exclusive": "0x65de",
+      "sha256": "34a8463814e5ed1bfaf79e59d0bfc065f6a0171ef60215c0fa12872ce7a2572c"
+    },
+    "policy_subcommand_pointer": {
+      "file_start": "0xda09",
+      "file_end_exclusive": "0xda0b",
+      "sha256": "a28c886c0f38ed0d41daf80da31a6b6a46fe2579bbd41be9dc12f8d1a012c376"
+    },
+    "policy_menu_text_pointer": {
+      "file_start": "0x1bb87",
+      "file_end_exclusive": "0x1bb89",
+      "sha256": "c941134223423ee0e9095fd62a30fc02cb698be292af6e426d315919fd6c0875"
+    },
+    "policy_menu_text": {
+      "file_start": "0x1c3dd",
+      "file_end_exclusive": "0x1c46b",
+      "sha256": "d95005c673173a61caa6296862b90f80a050a0cddab2ddbd2e4957f706f47859"
+    },
+    "policy_marker_and_explanation_texts": {
+      "file_start": "0x1c492",
+      "file_end_exclusive": "0x1c590",
+      "sha256": "d65add30b9b869ee60239ee3736b4893aa786255992b84e0d03dd2ff622c5cf5"
+    },
+    "policy_marker_producer": {
+      "file_start": "0xc55c",
+      "file_end_exclusive": "0xc589",
+      "sha256": "809d413a7b316988b01317c8536d4001bc946d0a082e66041c30a07c2854c693"
+    },
+    "explanation_producer": {
+      "file_start": "0xc589",
+      "file_end_exclusive": "0xc5b0",
+      "sha256": "170a8acb33264a002a8522cf128fd113c9068ffb31514d8038d3563d047408e8"
+    },
+    "policy_commit": {
+      "file_start": "0xdd15",
+      "file_end_exclusive": "0xdd48",
+      "sha256": "c8bd3366a4b2381884de4199228a2090462c5d30518d92b7e905a91bb6dcc8dd"
+    },
+    "actor_policy_initialize": {
+      "file_start": "0x256c",
+      "file_end_exclusive": "0x2577",
+      "sha256": "4270f8c468e96d107a160d05c7da56de7a489959f0b8a3649ff66ca969507a67"
+    },
+    "state_initializer": {
+      "file_start": "0xb814",
+      "file_end_exclusive": "0xb84f",
+      "sha256": "4c922eb92ff60fda5df44597e5ca5add02b29e4083a1724c8b6021344477eb3b"
+    },
+    "defense_dispatch": {
+      "file_start": "0x15666",
+      "file_end_exclusive": "0x156d6",
+      "sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37"
+    },
+    "category0_text_pointer": {
+      "file_start": "0x5277",
+      "file_end_exclusive": "0x527a",
+      "sha256": "9d280e1a32024845eba4b58b3aa8f48cd19d511762b37181ecb633a2fbf097ec"
+    },
+    "main_opcode22_initializer_entry": {
+      "file_start": "0x5ebb",
+      "file_end_exclusive": "0x5ebf",
+      "sha256": "22e7bfd39c5d224b4516e56ee9597a5819990176ac4def06dccbfe6803a819d7"
+    },
+    "main_opcode33_entry": {
+      "file_start": "0x5eff",
+      "file_end_exclusive": "0x5f03",
+      "sha256": "40e550ba0e35be271e275ec2f8a1937ac07e1428e63a5fc2f6c25f973d6d46fa"
+    }
+  },
+  "game_runs": 0,
+  "cpu_executions": 0,
+  "emulator_executions": 0,
+  "old_tools_executed": 0,
+  "rom_or_save_writes": 0,
+  "github_writes": 0,
+  "live_ps1_policy_binding_proven": false
+}

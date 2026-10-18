@@ -6,7 +6,6 @@
   "game_execution_or_observation_performed": false,
   "personal_saves_accessed": false,
   "ordinary_save_hooks_established": false,
-  "initialization_or_legacy_migration_policy_established": false,
   "sources": [
     {
       "path": "runtime/src/boot_state.c",
@@ -156,6 +155,41 @@
       "path": "../portmaster-package/payload/SRW3 Prototype.sh",
       "sha256": "2b56140bead42f0d260638a03a69620eb70d1861eb7ee22f36f7bc3f7cfe262d",
       "scope": "existing prototype update allowlist / stable save-root argument; not official updater or device verification"
+    },
+    {
+      "path": "../sfc-seed-contract/save-lifecycle.md",
+      "sha256": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2",
+      "scope": "finalized bounded static SFC regular/suspend save-load behavior and foreground next-boot seed cadence"
+    },
+    {
+      "path": "../sfc-seed-contract/save-lifecycle-evidence.json",
+      "sha256": "564d9b6feac1ab4d3ea88332057eb83c23b20e746e76661b77454c06c2405f58",
+      "scope": "hashed source spans and interval exclusions supporting lifecycle correction"
+    },
+    {
+      "path": "../sfc-seed-contract/reset_seed.hpp",
+      "sha256": "bf1214fa6d2fba5a2face54e047b40d3c873d18200b8469ec4f536b218253221",
+      "scope": "existing pure explicit-input C++ reset interface; no entropy, persistence or runtime attachment"
+    },
+    {
+      "path": "../sfc-seed-contract/reset_seed.cpp",
+      "sha256": "c950ac356186dd1874c8bb5c2a5b58f04260c5d0053a8dd9be582c05e8c5026b",
+      "scope": "existing bounded reset implementation; no lifecycle integration"
+    },
+    {
+      "path": "../sfc-rng-wire/README.md",
+      "sha256": "717906e1482286cf34818392fe2e70c89f0e00b55e8a1fbe38e8790e2125232e",
+      "scope": "existing 160-byte LE algorithm-state codec scope; no per-slot persistence semantics"
+    },
+    {
+      "path": "../sfc-rng-wire/sfc_rng_wire.hpp",
+      "sha256": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af",
+      "scope": "existing standalone RNG algorithm-state codec interface"
+    },
+    {
+      "path": "../sfc-rng-wire/sfc_rng_wire.cpp",
+      "sha256": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e",
+      "scope": "existing encode/decode validation; no seed, file I/O or runtime attachment"
     }
   ],
   "pinned_git_sources": [
@@ -170,5 +204,14 @@
       ],
       "note": "pinned blob inspected; working copy has unrelated existing modifications"
     }
-  ]
+  ],
+  "revision": "ordinary-load current-stream correction following finalized static lifecycle supplement",
+  "reviewed_sfc_ordinary_load_semantics": "retain current boot RNG ring/pointer at reviewed normal and suspend loader boundaries; later scripts not fully proved",
+  "per_slot_rng_restore_required_for_sfc_faithfulness": false,
+  "runtime_boot_seed_lifecycle_implemented": false,
+  "first_use_platform_seed_product_policy_allowed": true,
+  "foreground_seed_cadence": "free-running foreground-loop next-boot seed increment, not once per VBlank and not a live-ring draw",
+  "linux_timing_approximation_selected_by_this_document": false,
+  "correction_changes_runtime_or_gameplay_code": false,
+  "readme_sha256": "208458ad0d7a254e4d68e17c71866ad97766777d3f6a0b63ffbbfdd74a5357d0"
 }

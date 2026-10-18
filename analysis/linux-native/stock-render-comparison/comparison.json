@@ -1,0 +1,156 @@
+{
+  "comparison": "Stock PS1 and UI-integrated PS1 native cold starts",
+  "runtime_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "execution_profile": "ENHANCED",
+  "execution_identity": "a45799857ef4be4851e3bd2957092a1955434f1c8942f65093da26ad875ad1e9",
+  "matched_copyright_images": {
+    "stock": "private/run-stock003/stock_050s.png",
+    "ui": "private/run-stock-ui001/ui_050s.png",
+    "rgb_different_pixels": 0,
+    "rgb_total_pixels": 73600,
+    "frame_exact_verification": false
+  },
+  "artifacts": [
+    {
+      "path": "private/stock-input/stock.chd",
+      "bytes": 347355189,
+      "sha256": "c874fbbfb73fe34e5b7a9a2d1a24d4bc0d52b8e84265f24cf0932ef0849bc019"
+    },
+    {
+      "path": "private/project-stock/disc/SLPS_025.30",
+      "bytes": 1230848,
+      "sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    {
+      "path": "private/project/disc/SLPS_025.30",
+      "bytes": 1232896,
+      "sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+    },
+    {
+      "path": "private/project-stock/build/SRW3_Stock_Native_Prototype",
+      "bytes": 161704672,
+      "sha256": "3f56f9b899779f385bf82fc2a3a593bb8fa1aa9034d95670a95a51fee79fd1d0"
+    },
+    {
+      "path": "private/project/build/SRW3_UI_Native_Prototype",
+      "bytes": 163937520,
+      "sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12"
+    },
+    {
+      "path": "private/project-stock/ui-reference-build/SRW3_UI_Native_Prototype",
+      "bytes": 163937520,
+      "sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12"
+    },
+    {
+      "path": "psxrecomp/bios/openbios.bin",
+      "bytes": 524288,
+      "sha256": "fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57"
+    },
+    {
+      "path": "private/run017/restored_normal.png",
+      "bytes": 221113,
+      "sha256": "da36f920799075de55dffc0fdd02221bfb3dc6bc2240296896c1e9b623a86402",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "dc4c29a9766f2f4513a216bf5e410a8c914c2b06ce0e0e7f94a9da8adcfba78f"
+    },
+    {
+      "path": "private/run-stock003/stock_045s.png",
+      "bytes": 221113,
+      "sha256": "50be976a489eed87c15446a40fbf50590a15a4305455582ef63ebd3ee24dbb88",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "ff9538ef05a4ae645dbfb6ce40cd0b448c43d4378fadebf00e53154fbde2563f"
+    },
+    {
+      "path": "private/run-stock003/stock_050s.png",
+      "bytes": 221113,
+      "sha256": "7faead2a1a3ab48a1b7a110b6df0216ecfe9fb74b84573d0cbf53d85647f7260",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "511f1bd2514138594eaada13be0b039e1b50db9dbbb38fd48d4d9a69c573c907"
+    },
+    {
+      "path": "private/run-stock002/stock_180s.png",
+      "bytes": 221113,
+      "sha256": "091142eb9f9bd164a67e9d398d8c201e1a4e12a40fa4b5880abb56264e7677ab",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "faf0929efc929d96469a14c557968b8163286142c9219a3e8b15685f95bb5359"
+    },
+    {
+      "path": "private/run-stock-ui001/ui_050s.png",
+      "bytes": 221113,
+      "sha256": "7faead2a1a3ab48a1b7a110b6df0216ecfe9fb74b84573d0cbf53d85647f7260",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "511f1bd2514138594eaada13be0b039e1b50db9dbbb38fd48d4d9a69c573c907"
+    },
+    {
+      "path": "private/run-stock-ui001/ui_180s.png",
+      "bytes": 221113,
+      "sha256": "e5b8dd989293f641fb4f0f5fa38db673b3f1b9d7f0afba2a398af4a81c42cd26",
+      "size": [
+        320,
+        230
+      ],
+      "rgb_sha256": "0b8f4f668dae414869ea7fde7861df6f889556c1e98e39d4bf19d6d91f5d9fe3"
+    }
+  ],
+  "matched_title_images": {
+    "stock": "private/run-stock002/stock_180s.png",
+    "ui": "private/run-stock-ui001/ui_180s.png",
+    "rgb_different_pixels": 29129,
+    "rgb_total_pixels": 73600,
+    "frame_exact_verification": false
+  },
+  "exit_reports": [
+    {
+      "path": "private/run-stock001/psx_last_run_report.json",
+      "reason": "atexit",
+      "exit_origin": "tcp_quit",
+      "frame_at_exit": 2616,
+      "interpreter_overlay_dispatches": 75096,
+      "native_overlay_dispatches": 0,
+      "unsupported_midblock_count": 0
+    },
+    {
+      "path": "private/run-stock002/psx_last_run_report.json",
+      "reason": "atexit",
+      "exit_origin": "tcp_quit",
+      "frame_at_exit": 7240,
+      "interpreter_overlay_dispatches": 93735,
+      "native_overlay_dispatches": 0,
+      "unsupported_midblock_count": 0
+    },
+    {
+      "path": "private/run-stock003/psx_last_run_report.json",
+      "reason": "atexit",
+      "exit_origin": "tcp_quit",
+      "frame_at_exit": 3117,
+      "interpreter_overlay_dispatches": 77113,
+      "native_overlay_dispatches": 0,
+      "unsupported_midblock_count": 0
+    },
+    {
+      "path": "private/run-stock-ui001/psx_last_run_report.json",
+      "reason": "atexit",
+      "exit_origin": "tcp_quit",
+      "frame_at_exit": 7043,
+      "interpreter_overlay_dispatches": 104684,
+      "native_overlay_dispatches": 0,
+      "unsupported_midblock_count": 0
+    }
+  ],
+  "original_ui_binary_preserved": true
+}

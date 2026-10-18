@@ -1,0 +1,167 @@
+{
+  "status": "pass",
+  "review_date_utc": "2026-10-18",
+  "method": "static source inspection and synthetic interval checks",
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "spans": [
+    {
+      "name": "reset_calls_and_foreground_loop",
+      "file_start": "0x0",
+      "file_end_exclusive": "0x6b",
+      "sha256": "a99171da8611107c5440c0e9e10572e1e7d063ed34ed504aede08b381cf8c44f"
+    },
+    {
+      "name": "nmi_entry",
+      "file_start": "0x28f",
+      "file_end_exclusive": "0x2e4",
+      "sha256": "1fa055f869b24bc0f365343a9d12a65c5903ac50ab7f222f63e9bc50e179b6c4"
+    },
+    {
+      "name": "sram_validation",
+      "file_start": "0x302a",
+      "file_end_exclusive": "0x307f",
+      "sha256": "df5830acc38066a3963a9604aadfbb09f7fec7c807e2b9fda1452aa697e018bd"
+    },
+    {
+      "name": "larger_save",
+      "file_start": "0x307f",
+      "file_end_exclusive": "0x30a9",
+      "sha256": "9621d6cabf1b25872c255bdf51b125cb8d0ba16d0e35bfada4fc6356c50142cd"
+    },
+    {
+      "name": "larger_load",
+      "file_start": "0x30a9",
+      "file_end_exclusive": "0x30c0",
+      "sha256": "c550fca3df7a0579717528c3a26a69e0edddfeebdc7a86eb6bba68181b9e7a6b"
+    },
+    {
+      "name": "larger_checksum",
+      "file_start": "0x30c0",
+      "file_end_exclusive": "0x30f8",
+      "sha256": "e4efbbc85decf23b1ab98ad0fcd08e8b9d8f533d250903072640f95a8c8a2102"
+    },
+    {
+      "name": "three_slot_save",
+      "file_start": "0x30f8",
+      "file_end_exclusive": "0x3138",
+      "sha256": "d9c92f5621d8c541a3d28aab4f08104380bd04e6ccd7689fd1ad83e92d34e72f"
+    },
+    {
+      "name": "three_slot_addresses",
+      "file_start": "0x3138",
+      "file_end_exclusive": "0x3141",
+      "sha256": "488d1688a5c7dd772c2781fd4afa2779854b1fb758281951ac6e7705fd869fd5"
+    },
+    {
+      "name": "three_slot_load",
+      "file_start": "0x3141",
+      "file_end_exclusive": "0x3170",
+      "sha256": "2ace590d6f76568011b037d4d65c5fdff77a80aae72d6960b710644230c39328"
+    },
+    {
+      "name": "three_slot_checksum",
+      "file_start": "0x3170",
+      "file_end_exclusive": "0x31b7",
+      "sha256": "d1f01cfa37d78c35a927140fc67f28c7d537295120b9854ca3b7c68dc9a94a74"
+    },
+    {
+      "name": "sound_empty_path",
+      "file_start": "0x5b84",
+      "file_end_exclusive": "0x5b97",
+      "sha256": "0a514a07beb9c8f75b8e1e94c310239239e9cfdb384de2125fb4c1e7a3536145"
+    },
+    {
+      "name": "sound_queue_dispatch_prefix",
+      "file_start": "0x5bb2",
+      "file_end_exclusive": "0x5bcb",
+      "sha256": "7dbd8b651bf90f74a5d27374852419724ed3a0ec07cd751c2df2d37c239c98eb"
+    },
+    {
+      "name": "script_group_dispatch",
+      "file_start": "0xd9ea",
+      "file_end_exclusive": "0xdaf3",
+      "sha256": "a9b4175c86190613be4378dcddaa0ca11b8b00182962989834e83a34f8e2cbe1"
+    },
+    {
+      "name": "larger_load_wrapper",
+      "file_start": "0xe781",
+      "file_end_exclusive": "0xe7c4",
+      "sha256": "dfba7983cbd7086bcf1f4d291c322350333f5cc016e708dbcfdf78cbb0b129ee"
+    },
+    {
+      "name": "larger_save_wrapper",
+      "file_start": "0xe7de",
+      "file_end_exclusive": "0xe7f4",
+      "sha256": "08e548be07a5a8cd4ef6723041a772c8fed10c5e6321139403f50adda35be41a"
+    },
+    {
+      "name": "slot_save_wrapper",
+      "file_start": "0xf1d2",
+      "file_end_exclusive": "0xf1de",
+      "sha256": "31a8de43155a07c7609308a6de5477554eed7b7e43c88b8779ba15f0092443ca"
+    },
+    {
+      "name": "slot_load_wrapper",
+      "file_start": "0xf1f0",
+      "file_end_exclusive": "0xf214",
+      "sha256": "a82841b04660ce2ad6bee1df4ec932aef78f43cd65df68a8117894f69ecea684"
+    },
+    {
+      "name": "generic_1f00_offset_writer",
+      "file_start": "0x81b0",
+      "file_end_exclusive": "0x81d9",
+      "sha256": "cd9443c163eef3fc4ef02c98144453ef823c16796eacdaa9d459adfe9e7ff254"
+    }
+  ],
+  "raw_candidates": {
+    "LDA_long_bank_70_0030": [
+      "0x4d",
+      "0x2da2"
+    ],
+    "LDA_long_bank_f0_0030": [],
+    "STA_long_bank_70_0030": [
+      "0x55",
+      "0x2dca"
+    ],
+    "STA_long_bank_f0_0030": [],
+    "LDA_long_x_bank_70_0030": [],
+    "LDA_long_x_bank_f0_0030": [],
+    "STA_long_x_bank_70_0030": [],
+    "STA_long_x_bank_f0_0030": []
+  },
+  "slot_payload_starts": [
+    "0x700329",
+    "0x700620",
+    "0x700917"
+  ],
+  "copy_intervals": [
+    {
+      "family": "three_slot",
+      "wram_start": "0x1000",
+      "wram_end_exclusive": "0x12f5",
+      "length_bytes": 757,
+      "excludes_rng_ring": true,
+      "excludes_rng_pointer": true
+    },
+    {
+      "family": "larger_suspend",
+      "wram_start": "0x1000",
+      "wram_end_exclusive": "0x1d06",
+      "length_bytes": 3334,
+      "excludes_rng_ring": true,
+      "excludes_rng_pointer": true
+    }
+  ],
+  "seed_word_in_save_payload": false,
+  "ring_in_save_payload": false,
+  "pointer_in_save_payload": false,
+  "identified_load_wrappers_reseed": false,
+  "foreground_seed_cadence": "free-running foreground-loop increment; not fixed per VBlank",
+  "sram_validation_after_rng_setup": true,
+  "invalid_signature_clears_seed_after_ring_preparation": true,
+  "sram_opened_or_modified": false,
+  "original_code_executed": false,
+  "scan_complete_access_or_call_proof": false,
+  "later_script_rng_behavior_proven": false,
+  "documentation_sha256": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2"
+}

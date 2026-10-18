@@ -1,0 +1,6 @@
+=== debug ===
+PASS 1372 checks; 20 Python-model synthetic reset vectors; 582 rejected inputs. No ROM/SRAM/runtime access.
+=== optimized ===
+PASS 1372 checks; 20 Python-model synthetic reset vectors; 582 rejected inputs. No ROM/SRAM/runtime access.
+=== sanitized ===
+PASS 1372 checks; 20 Python-model synthetic reset vectors; 582 rejected inputs. No ROM/SRAM/runtime access.

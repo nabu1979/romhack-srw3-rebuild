@@ -4,20 +4,25 @@ Status: design only. 2026-10-18. Reviewed psxrecomp commit `53a057f548cd1f93f1b4
 
 ## Decision and coverage
 
-The least-invasive **complete** design is two independent persistence integrations sharing one versioned, semantically validated title-state codec:
+Use different lifecycle rules for whole-machine snapshots, ordinary campaign saves, and the next-boot seed. They are not three containers for the same state.
 
-1. A small title-owned section in the existing `boot_state` stream for savestates and rewind. Prefer this for host-owned SFC state. Reuse the existing MODMEM section only if the runtime adapter genuinely needs guest-addressable state and adds pre-apply semantic validation.
-2. An explicit ordinary-game-save integration, at verified SRW3 logical save/load boundaries, with versioned companion metadata paired to the relevant saved game. Preserve the original raw `.mcd` representation. The runtime's sector-level card functions alone cannot establish the correct logical boundary or produce a coordinated durable save.
+1. **Savestate/rewind:** add a small title-owned section to the existing `boot_state` stream for the current RNG ring, pointer and complete exchange transaction. Prefer this for host-owned SFC state. MODMEM is an alternative only with fixed allocation and pre-apply semantic validation.
+2. **Ordinary slot/suspend save/load:** preserve the existing raw `.mcd` game-progress route. The reviewed original SFC save payloads omit the ring and pointer; their load wrappers retain the current boot stream. Per-slot RNG restoration would add behavior absent from that source and is not a requirement for SFC faithfulness.
+3. **Boot-seed persistence:** independently maintain a product-defined next-boot seed lifecycle. A first-use platform seed feeding the reviewed SFC initialization formula is an approved implementation decision for this project. No concrete seed, entropy API, persistence schedule or timing approximation is selected by this document.
 
-These are proposed changes, not implemented coverage. There is no SRW3 title-save serializer/loader hook established by the reviewed runtime sources. There is also no established legacy-PS1-save-to-SFC-RNG initialization rule. Those are release blockers for claiming that the SFC mode preserves ordinary save/continue behavior.
+The correction is grounded in [the supplemental static RNG/save lifecycle review](../sfc-seed-contract/save-lifecycle.md) and its [span/hash evidence](../sfc-seed-contract/save-lifecycle-evidence.json). That review establishes the bounded normal/suspend loader behavior, not that all later scripts are RNG-neutral. It supersedes this document's earlier proposal to require a saved ring paired to each ordinary slot.
 
-| Surface | Existing source route | Current SFC coverage | Work still required |
+These remain proposed runtime integrations. The explicit-input C++ reset component and standalone RNG wire codec now exist; neither is live-connected. A source-exact hardware foreground-loop cadence is not a release requirement when the Linux product policy deliberately differs, but any approximation must be named and tested as such.
+
+| Surface | Existing source route | Intended RNG semantics | Work still required |
 | --- | --- | --- | --- |
-| Savestate | `savestate_poll` → `boot_state_save/load` | None: the new kernel is not attached | State owner, section/arena integration, validation and compatible resume boundary |
-| Rewind | `do_capture/do_load` → raw `boot_state` buffers | None, but the same serializer can carry the state | Same owner/validation, exchange safe points and restore checks |
-| Ordinary game save | guest SIO bytes → `memcard_write_sector` → `memcard_flush` → raw `.mcd` | No automatic MODMEM or native-state persistence | Title logical save/load boundary, paired metadata and durable commit handling |
-| Existing PS1 save import | game reads existing raw card sectors | Guest progress remains readable by the existing path | Source-backed SFC initialization/migration; never manufacture a ring |
-| Program update | `.mcd` remains a raw card; `.pst` headers bind to build keys | Ordinary guest progress and whole-machine states have different compatibility contracts | Stable title-state schema/migrators, packaged companion files, explicit incompatible-state handling |
+| Savestate | `savestate_poll` → `boot_state_save/load` | Restore exact captured ring and transaction | State owner, section/arena validation and compatible resume boundary |
+| Rewind | `do_capture/do_load` → raw `boot_state` buffers | Restore exact captured ring and transaction | Same owner/validation and exchange safe points |
+| Ordinary game save | guest SIO bytes → sector write/flush → `.mcd` | Save game progress; do not add an implicit per-slot ring snapshot | Verify progress compatibility and keep active exchange lifecycle safe |
+| Ordinary game load | game reads and validates card data | Retain the initialized current boot stream at the reviewed equivalent load boundary | Do not reseed/rewind on slot selection; verify title-specific cleanup and later scripts separately |
+| Cold start/reset | New Linux owner initializes once for the chosen boot lifecycle | Use approved first-use platform seed or persisted next-boot seed through SFC formula | Implement entropy acquisition, seed storage, failure policy and documented advancement cadence |
+| Existing PS1 save import | Existing raw card sectors supply guest progress | No ring can or needs to be recovered from the slot; use the current initialized boot stream | Validate progress/gameplay mapping independently; preserve original card bytes |
+| Program update | Raw `.mcd` and durable product state kept outside update overwrite set | Preserve progress and boot-seed metadata; `.pst` remains build-gated | Stable schemas, explicit migration and safe update packaging |
 
 ## 1. What the pinned source actually does
 
@@ -58,10 +63,10 @@ An SFC adapter must participate in these existing scopes. A native C++ stack fra
 - `runtime/src/memcard.c:224–240`: sector read/write copies exactly 128 bytes; a write marks that card dirty.
 - `runtime/src/sio.c:1901–1937`: after a valid write checksum, SIO calls `memcard_write_sector` and `memcard_flush`, and reports `0x47` (Good). It does not inspect a write return value or durable flush result.
 - `runtime/src/memcard.c:243–257`: flush opens the bound file with `"wb"`, writes the whole 128 KiB image, checks write/fflush/fclose, and clears dirty only on success. It returns `void`, performs no temporary-file replace or `fsync`, and offers no whole-game-save transaction notification.
-- `runtime/src/memcard.c:120–165`, `294–387`: initialization, raw import, rebind and reload operate on the card images. A companion integration must cover these paths explicitly, not silently retain a prior card's title state.
+- `runtime/src/memcard.c:120–165`, `294–387`: initialization, raw import, rebind and reload operate on the card images. Optional progress-associated metadata must handle those identity changes explicitly; the current boot RNG is not card-associated and must not be reset just because a card was rebound.
 - `runtime/src/sio.c:2970–2979`: the SIO snapshot includes protocol state and 128-byte transfer buffers. It does **not** include the full `cards[]` images from memcard.c. No card-image section is emitted by the reviewed `boot_state_save_to`.
 
-Consequences: restoring a savestate/rewind does not currently restore already flushed card files or the full in-memory card images. Restoring RNG/exchange state must not pretend to undo those external writes. Rewind and ordinary-save metadata need coherent generation handling at the next explicit game save/load.
+Consequences: restoring a savestate/rewind does not currently restore already flushed card files or the full in-memory card images. Restoring RNG/exchange state must not pretend to undo those external writes. This is separate from ordinary SFC load semantics: the reviewed ordinary loaders retain the running ring, so the absence of a per-slot ring in `.mcd` is not itself a faithfulness gap.
 
 ## 2. One explicit title-state ownership contract
 
@@ -70,14 +75,15 @@ Keep the pure arithmetic kernel unchanged. Add a separate runtime-owned state ob
 Its logical content must cover:
 
 - Exact gameplay/rules profile, title identity, ID-mapping/data-schema revision and RNG algorithm revision.
-- An explicit initialization state/provenance. `uninitialized` is a non-playable state for SFC combat, not a seed value. The source-backed boot/reset/continue contract must decide when it transitions to initialized.
+- An explicit initialization state/provenance. `uninitialized` is a non-playable state for SFC combat, not a seed value. Initialize through the approved boot/reset product lifecycle; an ordinary slot load does not itself reset or replace an already initialized stream.
 - The initialized RNG ring: exactly 64 unsigned 16-bit words and an even byte pointer in `[0,126]`. Keep the external pointer wide until validated.
 - The exchange transaction state described below, including enough identity to distinguish repeated evaluations from a genuinely new exchange.
-- Where ordinary-save pairing is enabled, a stable logical-save association and generation token, represented as data rather than a host path/pointer. This is not permission to infer an unknown save identity.
+- The logical next-boot seed state, if owned by this component, distinct from the active ring. Its advancement/checkpoint policy must be explicit; ordinary slot selection does not select a different ring or next-boot seed.
+- Optional progress-extension or boot-metadata identity only where the implementation actually needs it, represented as data rather than a host path/pointer. Do not require a slot association for the current RNG ring.
 
 Do not persist native struct bytes. `std::optional`, `bool`, enum storage layout, padding, host pointers and container capacities are implementation details. Use explicit little-endian scalars, fixed-size arrays, bounded lengths and defined presence/phase tags. Unused/reserved bytes are zero on encode and rejected when nonzero on decode. Decode to a temporary and publish only after full validation.
 
-The standalone RNG codec can be implemented and tested now. It does not establish initialization, transaction ownership, game-save hooks or correct runtime resume behavior. In particular, an all-zero ring is not structurally invalid unless a source-backed rule says so; silently replacing it would introduce an unauthorized policy.
+The standalone [RNG wire codec](../sfc-rng-wire/README.md) and explicit-input [C++ reset interface](../sfc-seed-contract/reset_seed.hpp) now exist. The former encodes algorithm state; the latter computes the reviewed reset formula from a caller-supplied seed and tables. Neither establishes live initialization, transaction ownership, durable seed storage or correct runtime resume behavior. An all-zero ring is not structurally invalid unless a source-backed rule says so; silently replacing it would introduce an unauthorized policy.
 
 ### Exchange transaction states and validation
 
@@ -131,82 +137,99 @@ A smaller code diff can use one deterministic fixed allocation for a canonical i
 - Respect the render-pass journal path. Ordinary title-state restoration must not newly fail in pass 2 due to journal allocation; either prove that path is outside an active render pass or stage resources before any machine mutation. Do not disable the existing render-pass rollback behavior globally.
 - Add an implementation/profile gate so old binaries cannot accept same-sized but differently interpreted state.
 
-This still adds **zero** ordinary-card coverage. MODMEM is not copied to `.mcd` by any of these functions.
+This does not change the raw ordinary-card payload. MODMEM is not copied to `.mcd` by any of these functions, and the reviewed SFC ordinary-save semantics do not require a per-slot ring copy. Boot-seed storage, if implemented outside `.pst`, is a separate path.
 
-## 4. Ordinary in-game saves: required separate design
+## 4. Ordinary saves and boot-seed persistence are separate
+
+### Source-backed ordinary-load behavior
+
+The [lifecycle supplement](../sfc-seed-contract/save-lifecycle.md) reviews these original SFC operations:
+
+- Three normal slots: writer `$00:B0F8`, reader `$00:B141`; 757-byte payload from WRAM `$1000..12F4`.
+- Larger suspend/resume family: writer `$00:B07F`, reader `$00:B0A9`; 3,334-byte payload from WRAM `$1000..1D05`.
+- Validating load wrappers at `$01:F1F0` and `$01:E781` call the respective loaders without calling the reset initializer.
+
+Neither WRAM interval includes the ring at `$1F00..1F7F` or pointer at `$0083..0084`; the SRAM payloads also exclude seed `$70:0030..0031`. Thus, at those reviewed boundaries, same-process ordinary load keeps the current boot stream. Loading after a reset uses that boot's newly prepared stream, not a ring recovered from the selected slot. Later script draws/writes are outside the supplement's bounded proof.
+
+The Linux equivalent should therefore not restore a ring, roll back draw count, or reseed simply because an ordinary save slot was loaded. Repeated ordinary loads may have different subsequent random outcomes if the running stream has advanced between them. This is distinct from repeating a whole-savestate/rewind restore, which must reproduce the captured RNG state.
+
+A pending exchange token is also not an ordinary campaign-save field. The adapter must establish that an ordinary load cannot resume a stale host transaction; any required cleanup belongs at a verified title load boundary. Do not invent a per-slot transaction restore to solve that lifecycle issue. The precise PS1 guest hook and any later load-script effects still require title-specific integration evidence; generic card I/O alone does not identify them.
 
 ### Preserve the raw card
 
-Do not append bytes to a card image, overwrite supposed padding/free sectors, repurpose a game field, or insert a second card file without a verified format contract. The loader reads exactly `MEMCARD_SIZE`, and the title owns allocation/checksum semantics. A file tail could be ignored and then dropped on the next full-image flush.
+Keep the existing `.mcd` representation for original game progress. Do not append bytes, overwrite supposed padding/free sectors, repurpose a game field, or insert a second card file without a verified format contract. The loader reads exactly `MEMCARD_SIZE`, and a file tail could be ignored then dropped on a full-image flush.
 
-A companion format alongside the card is the least invasive candidate for preserving normal PS1 save bytes and interoperability. It is not implemented or silently selected by this document. It must be treated as part of an SFC-aware save set; copying a bare `.mcd` cannot carry information that it never contained.
+Existing PS1 saves do not contain the new SFC ring, but **that absence does not make them unusable or require per-slot RNG migration**. Once the current boot stream is initialized under the product policy, ordinary progress loading uses that stream. Other PS1-to-SFC progress, units, flags or gameplay mapping requirements remain separate and are not resolved by this document.
 
-### Need two levels of hooks
+### Next-boot seed: approved product choice, explicit timing
 
-Runtime hooks establish sector/file state; title hooks establish gameplay meaning.
+The project permits a reasonable platform-derived first seed followed by persistent seed evolution and the reviewed SFC initialization formula. The pure reset component still receives an explicit chosen seed and authenticated table inputs; it does not acquire entropy or perform I/O.
 
-Runtime seams that can support the integration:
+Keep three concepts distinct:
 
-- `memcard_write_sector`: records which card bytes changed, without guessing that a sector is a complete save.
-- `memcard_flush`: add a status-returning atomic flush API while retaining a compatibility wrapper for existing callers if necessary. Use same-directory temporary output, checked writes, file flush/fsync, atomic rename and directory durability appropriate to Linux. Preserve an existing usable generation on failure.
-- `memcard_init_slots`, `memcard_reload_bound`, `memcard_import_raw` and rebind functions: validate or invalidate companion association deliberately; do not load metadata merely because the new path is nonempty.
-- `sio.c:1910–1913`: propagate or observe actual write/flush status for the new coordinated path. A Good protocol byte is not proof of a durable logical save.
+1. The seed input used to initialize this boot.
+2. The live 64-word ring and pointer advanced by RNG draws during this boot.
+3. The evolving seed intended for a future reset/boot.
 
-Title seams still to identify by approved static source analysis:
+The original foreground loop at `$00:804B` repeatedly increments the 16-bit SRAM seed, wrapping modulo 65,536. The supplement shows an immediate-loop path without a frame wait. It is **not** one increment per VBlank, and this loop does not itself step the live ring. The reset warmup also returns a seed-word result; the original invalid-SRAM validator runs after initialization and can then clear that seed without rebuilding the ring.
 
-1. The moment SRW3 selects a concrete save slot/record and freezes the gameplay values serialized into it.
-2. The point all sectors/checksums of that logical save have been accepted and the game determines success/failure.
-3. The point the selected ordinary save has passed the game's validation and is committed to live guest state, before the next SFC RNG consumer.
-4. New-game/reset/continue entry distinctions and any auto-save, suspend-save, retry or alternate-slot paths.
+The Linux implementation may choose a simpler cadence or checkpoint policy instead of reproducing that exact hardware sequence. Document the chosen cadence, units, reset/exit/crash behavior and its departure from the original free-running foreground loop. Do not label a once-per-frame timer as the original algorithm, silently step the live ring on those ticks, or infer a zero first seed from invalid SRAM handling. This document chooses no concrete seed value and makes no new gameplay/balance decision.
 
-There is no honest fixed guest-PC hook to name from generic runtime code alone. Per-sector writes, the first read, a menu transition or process exit are not substitutes. Freeze companion state at the same logical snapshot boundary as guest progress; taking the live ring at the end of a long save can pair a newer RNG state with earlier guest data.
+A minimal durable boot record can hold format/schema identity, rules/table provenance, the next-boot seed and any metadata necessary to apply the chosen cadence consistently. It is session/product state, not per-slot RNG state. First-use entropy failure, corrupt/unknown boot metadata and persistence failure need explicit handling; never silently repair a malformed record with zero or allocator contents. On a valid subsequent boot, feed the persisted value through the explicit reset formula exactly as the product lifecycle specifies.
 
-### Companion contents and commit requirements
+Whether restart-after-crash resumes the running ring rather than starting a new boot is a separate replay/recovery product feature. Do not introduce it implicitly by saving a ring beside ordinary slots.
 
-A companion generation needs the title wire, stable logical-save/slot identity, profile/schema identity, card/record content binding, and the save generation that produced it. Retain prior generations while a new one is pending. Do not key solely on slot number, path, modification time or a process pointer.
+### Optional companion metadata and durability
 
-A digest detects a mismatch but does not prove logical uniqueness: two saves can have identical guest card bytes and different hidden SFC ring states. Therefore a raw card digest alone cannot always select a generation. Use explicit paired generation metadata in the managed save set and preserve it through copy/export/import. A bare legacy/external `.mcd` with ambiguous or absent companion metadata needs the migration handling below.
+A separate companion file is a candidate only if durable boot-seed state or genuine progress extensions need storage beyond the raw card. It is not a default per-slot ring store, and normal slot load must not consult it to rewind the live ring. A session-global boot record need not be paired atomically with every card-sector write merely because both live under the saves directory.
 
-Two file renames do not form an atomic pair. Before claiming durable ordinary saves, implement a recoverable paired-generation protocol, for example a write-ahead journal containing the old/new card binding and title state, or a managed generation bundle with an atomically selected manifest. Define startup recovery for every interrupted write stage. Never auto-attach a candidate ring to card bytes that do not match its committed binding.
+If future progress-extension metadata must correspond to a particular game save, identify the title's logical snapshot/success/load boundaries and bind that metadata to the exact progress generation. In that optional case, two file renames are not an atomic pair: use a recoverable journal or generation/manifest scheme, preserve the previous usable generation, and reject mismatched pairs. Do not impose that machinery on the current ring merely for SFC faithfulness.
 
-This protocol must coordinate the existing per-sector flushes with a verified title logical-save scope. A journal written only after the game announces success leaves an interruption window with new guest data and old/no SFC metadata. Conversely, publishing new metadata before the card commit creates the opposite mismatch. No existing function at this pin closes that gap.
+Exact existing runtime seams relevant to durability or optional metadata remain:
 
-On an ordinary game load, validate the companion and its selected-record association before releasing the newly loaded game into SFC combat. Repeated loads restore the same committed ring; they do not consume a draw. On failure, leave files untouched and report that SFC continuation is unavailable, rather than drawing from the previous session's ring.
+- `memcard_write_sector` records 128-byte card changes; one sector is not a complete logical game save.
+- `memcard_flush` currently has no success return, atomic replacement or fsync. A future durability improvement can introduce a status-returning API, checked temporary writes, file/directory durability and atomic replacement without altering card contents. This is separate from RNG semantics.
+- `sio.c:1910–1913` reports Good without checking durable success; it is not a whole-save commit notification.
+- `memcard_init_slots`, `memcard_reload_bound`, `memcard_import_raw` and rebind functions need explicit handling only for metadata whose identity actually depends on the card. Card selection/rebind alone must not select a per-slot RNG or cause an unplanned boot reset.
+
+These functions identify the low-level integration points, but not a precise PS1 logical-save/load guest PC. No such PC is invented here.
 
 ### Rewind interaction
 
-Rewind restores game/RNG/exchange state but leaves already flushed card generations external. Do not roll those back or overwrite them simply because a `.pst` was loaded. Preserve the active snapshot's association/generation as historical state; the next explicit ordinary save creates a new paired generation from the rewound gameplay state. A later ordinary load must select the persisted generation of that chosen game save, not whichever ring was live after the rewind.
+Whole-savestate/rewind restores the live ring, pointer and complete transaction together. If the next-boot seed/cadence state is part of the modeled title state, capture its logical value as well; define separately when it is checkpointed to durable product storage. Restoring a `.pst` must not silently overwrite a card or boot record as a file-I/O side effect.
 
-If full external-card rollback is desired later, that is a separate feature with its own semantics, failure handling and authorization. It is not a consequence of adding the SFC section.
+Already flushed card images remain external at this pin. After rewind, an ordinary save writes rewound game progress through the normal card route; it does not need to create a per-slot ring snapshot. A later ordinary load retains the then-current boot stream, including whatever legitimate draws occurred after rewind. Full external-card rollback remains a separate feature.
 
 ## 5. Compatibility and migration matrix
 
-- **Same compatible SFC `.pst` + complete valid state:** restore the exact ring and transaction once; do not initialize again.
-- **Legacy or different-build `.pst`:** retain existing build/ABI/profile checks. Missing SFC state cannot be reconstructed from a resume PC. Reject safely without altering the original file or live machine; use an ordinary save only through its distinct migration path.
-- **Old raw PS1 `.mcd` without SFC metadata:** keep the card byte-for-byte. Loadable PS1 progress is not evidence of an SFC seed. Mark SFC initialization pending. Determine the source-backed new-game/reset/continue/import rule before allowing SFC gameplay. Do not silently fall back to PS1 combat if the selected mode promises SFC gameplay.
-- **SFC companion with an old known schema:** migrate through an explicit pure old-schema → new-schema function only when semantic equivalence is established. Validate fully, keep the old files/generation, and commit the migrated representation only as a new managed generation.
-- **Unknown/newer schema, unknown profile or mismatched card binding:** refuse the SFC restore without changing card or metadata; do not mask flags, truncate fields or substitute defaults.
-- **New program build with unchanged title-save semantics:** ordinary-card + companion migration should depend on stable title schema/rules identity, not arbitrary executable build hash. Whole-machine `.pst` remains subject to its stricter PC/codegen/ABI checks.
-- **Game reset, title switch, card import/rebind or new game:** explicitly choose the correct initialized/pending state via its established lifecycle. Never reuse stale globals or interpret an allocator's zeros as an approved new campaign.
+- **Same compatible SFC `.pst` + complete valid state:** restore the exact ring and transaction once; do not initialize again. Restore any modeled logical boot-seed state without silently rewriting external files.
+- **Legacy or different-build `.pst`:** retain build/ABI/profile checks. Missing required SFC state cannot be reconstructed from a resume PC. Reject safely without changing the original file or live machine. Ordinary card loading remains a separate route.
+- **Old raw PS1 `.mcd` without SFC metadata:** preserve the card byte-for-byte. Initialize the current boot through the approved product lifecycle if needed, then load progress without trying to recover or rewind a slot ring. Absence of a ring companion is not itself an error.
+- **Same-process ordinary normal/suspend load:** retain the current initialized stream at the reviewed equivalent boundary. Validate progress and clean up transaction lifetime as the actual title flow requires; do not reseed solely because a load succeeded.
+- **Cold start/reset followed by ordinary load:** prepare the new boot stream from the selected first-use or persisted next-boot seed, then load progress. Do not use a previously saved slot ring.
+- **Known old boot-metadata or optional progress-extension schema:** migrate only through explicit, validated semantics, retaining previous usable files. Boot-global and progress-associated records have different identities.
+- **Unknown/corrupt boot metadata:** do not silently generate a replacement seed or reinterpret unknown fields. Apply the documented initialization/recovery policy; this is independent of whether the card's progress bytes are valid.
+- **New program build with unchanged gameplay/save semantics:** preserve raw card and any durable boot metadata under stable schemas; avoid binding ordinary progress to arbitrary executable hashes. Whole-machine `.pst` remains subject to stricter PC/codegen/ABI checks.
+- **Card import/rebind or new campaign within the same boot:** do not infer an RNG reset from the action name. Follow the established title/product lifecycle. A true boot reset initializes; a normal load uses the current stream. No new campaign seed or gameplay rule is invented here.
 
-No seed is selected here. The existing `sfc-seed-contract/seed_model.py` explicitly models a bounded hardware-reset path given an external seed and three tables; it does not establish a PS1-card migration or a generic continue rule.
+The [C++ reset component](../sfc-seed-contract/reset_seed.hpp) and [RNG wire codec](../sfc-rng-wire/README.md) are reusable arithmetic/serialization pieces, not evidence that this lifecycle or its persistence is implemented.
 
 ### Update and installation state ownership
 
-Keep card files, companion generations, recovery journal/manifest, settings and user assets beneath the existing writable state root. Never include a blank card or fresh companion in the overwrite set of an update. Do not place required title state only in a disposable cache, generated-code directory or version-numbered executable directory.
+Keep card files, any durable boot-seed record, optional progress companions, recovery metadata, settings and user assets beneath the existing writable state root. Never include a blank card or freshly seeded boot record in the overwrite set of an update. Do not place required title state only in a disposable cache, generated-code directory or version-numbered executable directory.
 
-The pinned `main.cpp` (read directly from the pinned git blob) resolves the default card directory beside the executable (`3647–3652`) and applies `--memcard-dir` while clearing explicit slot paths (`18356–18367`). The current self-authored PortMaster prototype already passes a stable `srw3/saves` path in `payload/SRW3 Prototype.sh:112`. Its `package_tool.py:9–13` allowlist excludes that entire directory, so placing future companion/journal files there fits the existing preservation boundary. Review `memcard_init_slots` separately: a truly missing card path is formatted and created; that cannot be used as a fallback for an unrecognized legacy location.
+The pinned `main.cpp` (read directly from the pinned git blob) resolves the default card directory beside the executable (`3647–3652`) and applies `--memcard-dir` while clearing explicit slot paths (`18356–18367`). The current self-authored PortMaster prototype already passes a stable `srw3/saves` path in `payload/SRW3 Prototype.sh:112`. Its `package_tool.py:9–13` allowlist excludes that entire directory, so placing future boot records or optional companion/journal files there fits the existing preservation boundary. Review `memcard_init_slots` separately: a truly missing card path is formatted and created; that cannot be used as a fallback for an unrecognized legacy location.
 
-This is a source-level compatibility plan for the local prototype, not evidence of official PortMaster update/uninstall behavior or device durability. The updater commits per-file replacements; preserving the saves directory does not make a partially updated executable set atomic. Updates must not run concurrently with the game, and recovery/migration must keep previous usable save generations until the replacement is validated. Tests must include unknown companion files under saves so future allowlist changes cannot accidentally erase them.
+This is a source-level compatibility plan for the local prototype, not evidence of official PortMaster update/uninstall behavior or device durability. The updater commits per-file replacements; preserving the saves directory does not make a partially updated executable set atomic. Updates must not run concurrently with the game, and recovery/migration must keep previous usable save generations until the replacement is validated. Tests must include boot records and unknown companion files under saves so future allowlist changes cannot accidentally erase them.
 
 ## 6. Verification required before claiming completion
 
-These are planned tests, not executions performed by this document.
+These are the integration acceptance tests. This correction ran no codec or game tests. The standalone RNG codec and reset component have their own logs; those do not establish runtime persistence.
 
 ### Pure codec and transaction tests
 
 - Exact golden LE bytes; encode/decode round-trip; every even pointer including wrap; wide invalid pointer rejection; exact length and reserved-byte checks; version/profile rejection; unchanged output on any decode error.
-- No implicit initializer, no OS RNG, no seed default; valid zero data is not replaced; 1-draw/2-draw/skipped-critical state survives round-trip.
+- Pure codec/reset modules have no implicit initializer or entropy/I/O side effects. First-use platform entropy belongs to the separate approved lifecycle adapter; valid zero data is not replaced, and 1-draw/2-draw/skipped-critical state survives round-trip.
 - Malformed phases/presence bits/identities and candidate-versus-committed inconsistency rejected. Replayed committed token cannot redraw or double-commit.
 - Same exchange input from two host architectures yields identical bytes; this verifies the codec, not runtime same-PC equivalence.
 
@@ -221,14 +244,17 @@ These are planned tests, not executions performed by this document.
 
 Useful existing fixtures: `runtime/tests/test_boot_state_handoff.c`, `test_psx_ram_runtime_map.c`, `test_mod_memory_snapshot.c`, `test_host_snapshot_guard.c`, and `test_savestate_title_policy.c`. The comment mentioning `test_boot_state_load_atomic` is not a test file present at this pin; do not report that named suite as run.
 
-### Ordinary-save integration tests with disposable synthetic cards
+### Ordinary-save and boot-lifecycle tests with disposable synthetic cards
 
-- Existing card bytes and unrelated slots preserved; failed/cancelled writes keep the previous playable generation.
-- Save → process shutdown → restart → ordinary load restores the matching initialized ring and permitted transaction state, without needing a `.pst`.
-- Multiple saves, alternate slots/cards, imported cards, renamed paths, repeated load, overwrite, identical guest bytes with different SFC state, and missing/corrupt/unknown companion handling.
-- Fault injection before/after every durable step, full disk and short write; recovery never chooses mismatched card/title generations.
-- Rewind after a later ordinary save leaves that card generation intact; explicit save after rewind creates a fresh paired generation; later ordinary load chooses the persisted generation.
-- Update tests use copies and prove stable-schema continuity or explicit migration without modifying the user's originals.
+- Existing card bytes and unrelated slots preserved; failed/cancelled writes keep the previous usable progress generation.
+- Same-process normal/suspend load leaves the ring and pointer unchanged at the reviewed loader boundary; it does not reinitialize or restore a per-slot ring. Test later script draws separately rather than assuming global RNG neutrality.
+- Advance the stream between two ordinary loads and verify the second load does not rewind it; contrast with a whole `.pst` restore that must restore the captured stream.
+- Save → shutdown → restart → ordinary load uses the newly initialized boot stream under the documented seed policy, without requiring a `.pst` or ring companion.
+- First-use entropy injection, persisted-seed reuse, reset formula, selected next-boot advancement cadence, rollover, shutdown/crash checkpoints and corrupt/unknown boot-record handling. Verify any timing approximation is labeled and does not inadvertently step the live ring.
+- Multiple slots/cards, bare legacy imports, renamed paths and repeated loads do not silently select another ring or trigger an unplanned boot reset.
+- Rewind leaves already flushed card data intact; explicit ordinary save after rewind writes progress; subsequent ordinary load keeps the current stream.
+- If optional progress companions are introduced, fault-inject every paired durable step and test mismatched metadata separately from boot-global state.
+- Update tests use copies and prove progress/boot-record preservation or explicit schema migration without modifying the user's originals.
 
 End-to-end game execution would be a separate verification step under the currently approved task scope. No title runtime, ordinary-save persistence, crash recovery, migration, or same-PC canonicality has been proven by this read-only design.
 
@@ -237,4 +263,4 @@ End-to-end game execution would be a separate verification step under the curren
 - This plan: `README.md`.
 - Source manifest: `sources.json`, with the reviewed pin, relevant source SHA-256 values and exact line ranges.
 
-The next independently safe implementation is a pure RNG wire codec. Runtime enablement must wait for the state-owner/transaction contract, verified title save/load boundaries and initialization/migration policy above.
+The pure RNG codec and explicit-input reset implementation are available. Next runtime work is the state-owner/transaction integration and documented boot-seed lifecycle, while preserving ordinary-load current-stream behavior. Per-slot RNG restoration is neither a prerequisite nor a default. End-to-end gameplay, save/update compatibility and same-PC canonicality still require their own verification.
