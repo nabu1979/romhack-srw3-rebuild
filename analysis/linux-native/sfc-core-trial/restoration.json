@@ -12,5 +12,26 @@
     "CMakeLists-arm-pre-core-trial.txt": "152afdc4d41eacbe31c187a7eee5040723a3f9599bbcc57e8d27610c9c46ec30"
   },
   "aarch64_normal_restored_sha256": "e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a",
-  "aarch64_binary_byte_equal_to_preserved_baseline": true
+  "aarch64_binary_byte_equal_to_preserved_baseline": true,
+  "native_normal_smoke": {
+    "new_process": true,
+    "observed": "WINKY SOFT startup logo at 20 seconds",
+    "image_sha256": "714ebe9de530ee4969300a3d2b3446914426bffe24309e03502ae1f61afad792",
+    "exit": 0,
+    "quit_request_response": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "scope": "startup smoke only; not title/map/battle regression"
+  },
+  "native_normal_60_second_smoke": {
+    "observed": "intro scene rendered at 60 seconds; not title or gameplay acceptance",
+    "image_sha256": "da36f920799075de55dffc0fdd02221bfb3dc6bc2240296896c1e9b623a86402",
+    "exit": 0,
+    "quit_request_response": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "rendering_fidelity_verified": false
+  }
 }

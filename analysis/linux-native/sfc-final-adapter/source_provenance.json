@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scope": "Self-authored pure C++17 PS1-resolved outcomes to SFC ordinary-final value adapter; synthetic fixtures only",
+  "profile": "ps1_resolved_sfc_ordinary_v1",
+  "reviewed_contract": {
+    "path": "../final-integration-plan.md",
+    "section": "2. Implemented pure adapter contract",
+    "bytes": 20268,
+    "sha256": "2baaca8e14be14ec04e6ace0623ac57d66de232633746b22e5e4240cc5afd0ca"
+  },
+  "arithmetic_dependency": {
+    "function": "srw3::sfc_reference::evaluate_resolved_ordinary",
+    "production_calls_per_accepted_input": 1,
+    "sfc_core.hpp": {
+      "bytes": 2705,
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    "sfc_core.cpp": {
+      "bytes": 3057,
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    },
+    "upstream_observation_provenance": "../sfc-core/source_provenance.json",
+    "production_calls_per_input_validation_rejection": 0,
+    "calls_if_dependency_itself_rejects": 1
+  },
+  "reviewed_plan_source_pointers": [
+    {
+      "role": "PS1 result producer/consumer and result-bit meanings",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/result-boundary/REPORT.md"
+    },
+    {
+      "role": "Defender action FC/FD and action-mode interpretation",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/counter-action/REPORT.md"
+    },
+    {
+      "role": "Stored SFC final arithmetic observations",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md"
+    },
+    {
+      "role": "PS1/SFC final boundary comparison",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/README.md"
+    }
+  ],
+  "notes": [
+    "Public source URLs are pointers supplied by the reviewed local integration plan, not independently refetched or executed by this adapter task.",
+    "The existing arithmetic dependency was read and linked; its arithmetic was not duplicated in production.",
+    "All new fixture values are synthetic. The direct finalizer comparison tests scalar translation, not independent rediscovery of game arithmetic.",
+    "A separate recording test double verifies call count, failure atomicity, and non-copying of poisoned SFC flags; it is not game evidence.",
+    "Neutral evidence and unsupported_effects=0 are caller declarations, not live special-status eligibility proofs.",
+    "The ARM64 cross-compile/QEMU main-suite check and saved log were verified.",
+    "No runtime hook, generated game program, ROM/disc asset, stopped Redux experiment, observer, or save was run or changed."
+  ],
+  "game_asset_reads": 0,
+  "game_runs": 0,
+  "game_hooks": 0,
+  "game_ram_accesses": 0,
+  "game_or_save_writes": 0,
+  "rng_draws": 0,
+  "github_writes": 0
+}

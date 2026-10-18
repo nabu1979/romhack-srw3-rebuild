@@ -1,0 +1,9 @@
+=== debug ===
+PASS: 14892088 checks; 21 synthetic named differences; 48 missing-core combinations; 65536 flag words; 1024 action/mode pairs; 256 linked bytes; 1468944 synthetic core/state/HP cases; no game execution.
+PASS dependency contract: 43 checks; one-call delegation, pre-call rejection, poisoned SFC flags, dependency failure atomicity; test double only.
+=== optimized ===
+PASS: 14892088 checks; 21 synthetic named differences; 48 missing-core combinations; 65536 flag words; 1024 action/mode pairs; 256 linked bytes; 1468944 synthetic core/state/HP cases; no game execution.
+PASS dependency contract: 43 checks; one-call delegation, pre-call rejection, poisoned SFC flags, dependency failure atomicity; test double only.
+=== sanitized ===
+PASS: 14892088 checks; 21 synthetic named differences; 48 missing-core combinations; 65536 flag words; 1024 action/mode pairs; 256 linked bytes; 1468944 synthetic core/state/HP cases; no game execution.
+PASS dependency contract: 43 checks; one-call delegation, pre-call rejection, poisoned SFC flags, dependency failure atomicity; test double only.

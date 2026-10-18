@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-18T10:30:10.301400+00:00",
+  "scope": "Pure hybrid PS1-resolved/SFC-ordinary adapter; no runtime integration",
+  "native_compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "language": "C++17",
+  "native_configurations": {
+    "O0_debug": {
+      "real_finalizer": "PASS",
+      "dependency_recording_double": "PASS"
+    },
+    "O2_NDEBUG": {
+      "real_finalizer": "PASS",
+      "dependency_recording_double": "PASS"
+    },
+    "ASan_UBSan": {
+      "real_finalizer": "PASS",
+      "dependency_recording_double": "PASS"
+    },
+    "LeakSanitizer": "NOT VERIFIED: disabled because this executor does not support it under ptrace"
+  },
+  "real_finalizer_checks_per_configuration": 14892088,
+  "dependency_contract_checks_per_configuration": 43,
+  "synthetic_named_difference_cases": 21,
+  "missing_core_miss_cases": 48,
+  "missing_core_hit_rejections": 48,
+  "explicit_zero_hit_counterparts": 48,
+  "exhaustive_u16_result_flags": 65536,
+  "accepted_flags_with_matched_actions": 36,
+  "exhaustive_action_mode_pairs": 1024,
+  "accepted_action_mode_pairs": 20,
+  "exhaustive_linked_target_bytes": 256,
+  "synthetic_core_state_hp_cases": 1468944,
+  "core_domain": [
+    0,
+    10200
+  ],
+  "hp_boundaries": [
+    0,
+    1,
+    649,
+    650,
+    651,
+    9999,
+    10200,
+    65535
+  ],
+  "all_rejected_output_fields_unchanged": true,
+  "all_tested_input_fields_unchanged": true,
+  "no_sfc_reference_flags_copied": true,
+  "miss_without_core_tagged": true,
+  "heat_and_natural_critical_provenance_separate": true,
+  "stale_ps1_kill_cleared_and_recomputed": true,
+  "adapter_object_undefined_symbols": [
+    "srw3::sfc_reference::evaluate_resolved_ordinary(srw3::sfc_reference::ResolvedOrdinaryInput const&, srw3::sfc_reference::OrdinaryResult&)"
+  ],
+  "aarch64": {
+    "status": "PASS: main real-finalizer suite only",
+    "checks": 14892088,
+    "compiler": "aarch64-linux-gnu-g++-14 (Debian 14.2.0-19cross1)",
+    "flags": [
+      "-std=c++17",
+      "-O2",
+      "-DNDEBUG"
+    ],
+    "execution": "Debian QEMU 10.0.13 user-mode, existing ARM64 sysroot",
+    "log": "aarch64-tests.log",
+    "dependency_recording_double": "NOT RUN on ARM64; all three native configurations passed",
+    "physical_device": "NOT RUN",
+    "game_integration": "NOT RUN",
+    "meaning": "Target-ABI compilation and synthetic emulated execution only; no device performance or game-path claim",
+    "recorded_working_directory": "/workspace/scratch/879b949cdddc",
+    "recorded_command": "b=\"$PWD/srw-linux-20261018\"; tc=\"$b/private/aarch64-toolchain-root\"; rt=\"$b/private/aarch64-runtime-root\"; export LD_LIBRARY_PATH=\"$tc/usr/lib/x86_64-linux-gnu:$b/sysroot/usr/lib/x86_64-linux-gnu\"; \"$tc/usr/bin/aarch64-linux-gnu-g++-14\" --sysroot=\"$rt\" -L\"$rt/usr/lib/aarch64-linux-gnu\" -I\"$b/public/sfc-core\" -std=c++17 -O2 -DNDEBUG \"$b/public/sfc-final-adapter/test_sfc_final_adapter.cpp\" \"$b/public/sfc-final-adapter/sfc_final_adapter.cpp\" \"$b/public/sfc-core/sfc_core.cpp\" -o \"$b/private/sfc-final-adapter-arm\"; LD_LIBRARY_PATH=\"$rt/usr/lib/aarch64-linux-gnu\" \"$b/private/qemu-user-root/usr/bin/qemu-aarch64\" -L \"$rt\" \"$b/private/sfc-final-adapter-arm\" > \"$b/public/sfc-final-adapter/aarch64-tests.log\""
+  },
+  "game_asset_reads": 0,
+  "game_runs": 0,
+  "game_hooks": 0,
+  "game_ram_accesses": 0,
+  "game_or_save_writes": 0,
+  "rng_draws": 0,
+  "github_writes": 0,
+  "production_files_changed_outside_this_directory": 0,
+  "files": {
+    ".gitignore": {
+      "bytes": 21,
+      "sha256": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb"
+    },
+    "README.md": {
+      "bytes": 10579,
+      "sha256": "1ffbf50e10f3f8ce336130fc112a97ef68f83cb48bedbd232979c9cedace1461"
+    },
+    "aarch64-tests.log": {
+      "bytes": 203,
+      "sha256": "5ad302c69b6d744db05ac9135ee8b7bc18e21f5f13719949cba21a93c11b1b4e"
+    },
+    "run_tests.sh": {
+      "bytes": 1304,
+      "sha256": "ea1f230b1c13edb5040fbf3dd0046fd7b48a37983c8ac2250025269eaab58738"
+    },
+    "sfc_final_adapter.cpp": {
+      "bytes": 3972,
+      "sha256": "b898f6479f296e2c3d018126fd48c240fd16c06ede7cd60f51495c98701fa2ed"
+    },
+    "sfc_final_adapter.hpp": {
+      "bytes": 3509,
+      "sha256": "87da0bc52c64b82b673ee2bd1768f1be22849fc3831ecb302e353dd95023bcb6"
+    },
+    "source_provenance.json": {
+      "bytes": 2962,
+      "sha256": "1e6ab61e70bc74696b87d180929403215a0cdf4fe15eab7f0f1209a2a2303903"
+    },
+    "test_dependency_contract.cpp": {
+      "bytes": 6283,
+      "sha256": "2afb9ebe8b03a0d1548ae6ce55ff0812011b8d4c621b55e08bdd6839341c1055"
+    },
+    "test_sfc_final_adapter.cpp": {
+      "bytes": 14364,
+      "sha256": "6380f7da2b5c3b81f6dc196cbdd8ce657f03cfc24c8acb270522c03847f84e32"
+    },
+    "tests.log": {
+      "bytes": 1097,
+      "sha256": "d642a0f01d067d4fa2edaf95a3e20738d12355cbf669b3a0172bd5f75bc1e5f0"
+    }
+  }
+}

@@ -66,3 +66,7 @@ The same opt-in fixed exchange passed under Debian QEMU aarch64 user-mode: two d
 The normal generated source and both CMake files were restored byte-for-byte. Native normal runtime was rebuilt; its new hash differs because the runtime embeds build date/time, so byte identity is not claimed. Trial/association symbols were absent. ARM normal binary was restored from its verified baseline copy. Private trial binaries remain separate. See restoration.json.
 
 The ARM quit request returned an emu-busy/frozen error response, followed by process exit0 observed by the harness. The exit is recorded separately from command acknowledgment; no quit retry was made.
+
+## Reproducing the private source splice
+
+prepare_trial_source.py checks the owned UI BOOT and this pinned generated shard, then creates a new private shard copy and a CMake component fragment. It never edits the original project. The fragment belongs after psx-runtime target creation; the generated shard copy is for a separate trial project. It is not a PortMaster installer and does not compile or execute anything. The output contains game-derived source and must remain private. The guarded source-copy preparation and wrong-input/existing-directory failures were checked; the freshly prepared copy has not independently been rebuilt. The earlier runtime results above belong to the actual trial builds, not this preparation check.
