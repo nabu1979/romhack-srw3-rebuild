@@ -54,4 +54,7 @@ PortMaster形式の起動scriptと `srw3/` フォルダを用意し、CPU別bina
 - https://github.com/RetroPortingToolKit/psxrecomp/blob/53a057f548cd1f93f1b4d8300caaeded72f4160d/docs/EXECUTION_MODEL.md
 - 同pin runtime/runtime.cmake、runtime/src/gpu_gl_renderer.c、main.cpp、config_loader.cpp、overlay_toolchain/compile_overlays.py。
 
-第三者工具の実行承認待ちは継続する。これは資料・計画・自作入力検証の停止理由ではない。過去の安全停止した解析は再開しない。
+2026-10-18、本人の明示承認を受け、固定版psxrecompの私的build/runを開始した。UI統合BIN復元・本体C生成までの実測は `X86_RECOMPILE_20261018.md` を参照。過去の安全停止した解析は再開しない。
+
+公開カタログ収録は本人用PortMaster形式ZIPの成立とは別gateとする。公式packagingのtesting-n-devと、AmberELEC/dArkOS/muOS/ROCKNIX/Knulli、640×480/高解像度等のテスト条件を収録申請時に再確認する。ROM/BIOSを分離しても、生成C・native overlay cacheの出自/配布可否の検討は残る。
+
