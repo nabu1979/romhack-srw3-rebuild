@@ -1,0 +1,228 @@
+{
+  "date": "2026-10-18",
+  "kind": "read-only limited checkpoint integration design and generic-loader risk separation",
+  "runtime_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "runtime_sources_changed": false,
+  "codec_sources_changed_for_this_design": false,
+  "game_or_runtime_executed": false,
+  "integration_tests_executed": false,
+  "original_saves_accessed": false,
+  "state_save_load_blocks_removed": false,
+  "candidate_checkpoint_pc": "0x80069AD4",
+  "checkpoint_runtime_resume_verified": false,
+  "scope_decision": "Keep codec detached. Separate connection essentials, strict-profile accepted-path preflight requirements, and general/excluded-mode defects. No runtime-wide repair authorized or implemented.",
+  "independent_source_only_audit": true,
+  "sources": [
+    {
+      "path": "../../psxrecomp/runtime/include/boot_state.h",
+      "sha256": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "42-128",
+        "156-168"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/boot_state.c",
+      "sha256": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "406-447",
+        "575-623",
+        "628-884",
+        "921-1145"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/spu.c",
+      "sha256": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "144-145",
+        "505-530",
+        "1913-1957",
+        "1994-2049"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/dma.c",
+      "sha256": "5462a62a0f4c08461534b3fe437ffee632317b3b02b0bccd695445e7227c4ac3",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "1550-1562",
+        "1591-1615"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/mdec.c",
+      "sha256": "83f219fde6ffa5d1286051632c691563d093d4de211c15905fe5907d624b6b63",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "162-182",
+        "750-765",
+        "917-929",
+        "1064-1066",
+        "1149-1233"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/memory.c",
+      "sha256": "32063349188a99b6651e84ebfa3ce8061137a2abac9b85d1c5045b468684b915",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "55-106",
+        "1887-1908"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/gpu.c",
+      "sha256": "4c89ffd4b467d2ea643d09c3b0c537a0d2fa8647daaf4df3053bab200863ce71",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "7548-7565",
+        "7870-7915",
+        "7962-7989"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/cdrom.c",
+      "sha256": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "2914-2930",
+        "2962-2974",
+        "3415-3427",
+        "3491-3556"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/sio.c",
+      "sha256": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "1845-1858",
+        "1880-1900",
+        "2925-2943",
+        "3103-3117",
+        "3221-3244"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/savestate.c",
+      "sha256": "f2966b0a0dc3a41e9e9daf1727b6a2b87576c887ded814118f0d419c9efe21e8",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "148-151",
+        "198-220",
+        "656-674",
+        "707-743",
+        "886-1096"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/psx_rewind.c",
+      "sha256": "b2925a199724e61f49d1de21f488623f01daf9a3bb6ac4cec768ad42384af95f",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "325-328",
+        "499-575",
+        "612-629"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/interrupts.c",
+      "sha256": "c590e6dab481915a6649aa13e57c7666581bb248f865bd9050c017ae258fa373",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "651-697"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/traps.c",
+      "sha256": "704cb7e0f1a719c5da0154876ec6c3024462171af8e54ed364d7c91d9744ca85",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "89-98",
+        "725-732"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/cpu_state.h",
+      "sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "62-65"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/psx_cyc.h",
+      "sha256": "ce8622933e7321b7dadc945cc4a0c03a2232c8df18421aaee8be31a6c61f36b2",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "205-206",
+        "241-244"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/spu_gauss.h",
+      "sha256": "3c109236f9cd593742d257b9658ce10c5b9b218712cfc705548579c77f04852a",
+      "matches_pinned_git_blob": true,
+      "review_spans": [
+        "89-91"
+      ]
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/main.cpp",
+      "sha256": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+      "matches_pinned_git_blob": false,
+      "review_spans": [
+        "21128-21169"
+      ]
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/runtime_bridge.cpp",
+      "sha256": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e",
+      "review_spans": [
+        "128-193",
+        "233-242"
+      ]
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/runtime_owner.cpp",
+      "sha256": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de",
+      "review_spans": [
+        "200-221",
+        "292-301"
+      ]
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/cleanup_guard.cpp",
+      "sha256": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a",
+      "review_spans": [
+        "72-100",
+        "180-199",
+        "235-263"
+      ]
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/prepare_lethal_source.py",
+      "sha256": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59",
+      "review_spans": [
+        "109-179",
+        "290-320"
+      ]
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/trial_model.cpp",
+      "sha256": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353",
+      "review_spans": [
+        "116-151",
+        "247-299"
+      ]
+    }
+  ],
+  "design": {
+    "path": "runtime-integration-plan.md",
+    "sha256": "c38a482513e858b9b28db5fbf3a0e25e5cfb14fbe9aad6e7b0926dfc33dbc7ab"
+  }
+}

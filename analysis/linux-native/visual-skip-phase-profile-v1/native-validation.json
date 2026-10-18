@@ -1,0 +1,148 @@
+{
+  "binary_sha256": "40eac7d0d0f393a5812ba07ba6b5925697840f20fe76d28d40528da4879a9a76",
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "scope_audit": true,
+  "cpu_profile": false,
+  "phase_requests": 1,
+  "phase_usable": true,
+  "begin_observed_monotonic": 44254.744933332,
+  "before_phase": {
+    "present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "scope": [
+      1,
+      0,
+      0
+    ],
+    "monotonic": 44256.850508195
+  },
+  "phase_send_monotonic": 44256.850513272,
+  "phase_receive_monotonic": 44256.852575216,
+  "after_phase": {
+    "present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "scope": [
+      1,
+      0,
+      0
+    ],
+    "monotonic": 44256.853685513
+  },
+  "phase": {
+    "id": 1,
+    "ok": true,
+    "window_s": 1,
+    "samples": 919,
+    "interp_samples": 23,
+    "interp_share": 0.025,
+    "native_samples": 0,
+    "native_share": 0.0,
+    "static_samples": 681,
+    "static_share": 0.741,
+    "gpu_samples": 173,
+    "gpu_share": 0.1882,
+    "other_samples": 42,
+    "other_share": 0.0457,
+    "exc_samples": 125,
+    "exc_share": 0.136,
+    "samples_total": 8562,
+    "interp_total": 264
+  },
+  "window_starts_after_observed_begin": true,
+  "normal_end_scope": [
+    1,
+    1,
+    0
+  ],
+  "resumed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "resume_observed_monotonic": 44262.053877497,
+  "completion_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "final_scope": [
+    1,
+    1,
+    0
+  ],
+  "original_state_preserved": true,
+  "original_binary_preserved": true,
+  "success": true,
+  "schema": "srw-visual-phase-profile-native-validation-v1",
+  "date": "2026-10-18",
+  "run": "private/visual-phase-fixed001",
+  "wait_applications": 132971,
+  "phase_selected_host_monotonic_second": [
+    44255,
+    44256
+  ],
+  "images": {
+    "before-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "rgba_sha256": "3c77ca2b26ddbb9de86818e4afd61dcb2a7521c4346fb1fcc1d61f4d9aea333a",
+      "equal_pixels_visual-wait-v3-square001": true,
+      "equal_pixels_visual-clean-v3-001": true
+    },
+    "after-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+      "rgba_sha256": "1bdfb40be89ddb584d974e1c43cbc9115d6445c8a6494386e6220cf4c6c7c71c",
+      "equal_pixels_visual-wait-v3-square001": true,
+      "equal_pixels_visual-clean-v3-001": true
+    },
+    "completed-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "eee132cf799e08d2073fa240e5b901f8fc6ab0a22735cf0df4f53d53974452cd",
+      "rgba_sha256": "1dc736003762b3fcbb8a16e98a3e91ea068e8b8ebf76ba70e5712c43ae71c627"
+    }
+  },
+  "private_artifacts": {
+    "phase-result.json": "3e70eb93a1e3128efdcf7fd428328fe3c9456ca82024a31f94c0cb700f1aa140",
+    "runtime.log": "a7a6a66907fde4d45e4ed9b5df34384ba1098e743fe277d9c608852c7de0f2cb"
+  },
+  "harness": {
+    "path": "private/test_visual_phase_fixed_v1.py",
+    "sha256": "ec66cb429a2b43c615df923300f8e5e23183d86c0739b98934a1264cdfa1ae37",
+    "validation": "Python compile; positive schema fixture and five negative schema/consistency fixtures"
+  },
+  "limits": [
+    "one whole-second wall-time backend sample, not CPU share or whole-scope profile",
+    "static category includes runtime called under the static tag, including CD/SPU/IRQ work",
+    "exception samples overlap backend categories",
+    "existing non-atomic sampler; output passed sanity checks but not a formal atomic snapshot",
+    "132971 wait applications differs from prior136356; not an identical internal-execution/performance comparison",
+    "completed screenshot is normal map after scope; next-prompt attainment not claimed",
+    "dummy audio driver; audible cleanup untested",
+    "quit response says busy; process exit0 observed without forced termination"
+  ]
+}

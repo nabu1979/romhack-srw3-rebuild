@@ -1,0 +1,20 @@
+{
+  "schema": "srw-visual-irq-cost-o2-build-validation-v1",
+  "compile_count": 2,
+  "linked_objects": 450,
+  "reused_objects": 448,
+  "replaced_objects": 1,
+  "new_objects": 1,
+  "binary_sha256": "6e878334a003d0bdc8eb6aa8ca2eb28aafe19e550e4467048e5cfa342634bb20",
+  "original_sources_objects_binary_state_preserved": true,
+  "existing_headers_identical": true,
+  "guest_execution": false,
+  "build_plan_sha256": "f65067f993bc003a05e3a0eb48183920c86df0dff6a0bd06307fec19a974f50f",
+  "object_map_sha256": "355dc0349c0ade14164c60a9162510238d0fd3f0ff56b45f12797275c4a15311",
+  "build_helper": {
+    "path": "private/build_visual_irq_cost_o2_v1.py",
+    "sha256": "eaaab7a6716477c33fd27d051979529719900b6f93455565465003ac647791f0"
+  },
+  "private_output": "private/visual-irq-cost-native-o2-v1",
+  "prepared_runtime": "private/psxrecomp-visual-irq-cost-v1"
+}

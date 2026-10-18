@@ -1,0 +1,151 @@
+{
+  "date": "2026-10-18",
+  "kind": "standalone whole-machine SFC title-section codec; detached staging only",
+  "wire_schema": 1,
+  "wire_bytes": 624,
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "host": "x86_64",
+  "tests": {
+    "O0": {
+      "passed": true,
+      "checks": 51600
+    },
+    "O2": {
+      "passed": true,
+      "checks": 51600
+    },
+    "ASan_UBSan": {
+      "passed": true,
+      "checks": 51600,
+      "LeakSanitizer_enabled": false
+    },
+    "strict_conversion_compile": true,
+    "synthetic_wire_fingerprint": "622c2266d6ad41fe",
+    "virtual_big_endian_full_wire": true,
+    "actual_big_endian_hardware": false,
+    "every_single_bit_mutation": 4992,
+    "deterministic_multi_byte_mutations": 10000,
+    "all_short_lengths_with_short_allocations": 624
+  },
+  "independent_read_only_review": {
+    "completed": true,
+    "fixed_finding": "owned_death requires exactly two completed owned encounters because first owned admission proves a nonlethal upper bound",
+    "remaining_concrete_defects_reported": false
+  },
+  "scope": {
+    "game_executed": false,
+    "personal_saves_read_or_written": false,
+    "runtime_sources_changed": false,
+    "ordinary_memcard_changed": false,
+    "new_software_downloaded": false,
+    "native_active_phase_encode_or_resume_supported": false,
+    "live_restore_or_PST_connection_implemented": false,
+    "boot_seed_lifecycle_implemented": false,
+    "retirement_receipt_fixtures": "synthetic detached values; no causal RAM proof"
+  },
+  "files": [
+    {
+      "path": "sfc_save_codec.hpp",
+      "sha256": "015d24807be7d3c97fe4bddf5b418be15a4dc78101bf124c2743613fe2c81ba1"
+    },
+    {
+      "path": "sfc_save_codec.cpp",
+      "sha256": "8a1735fd7c1be7c72d4f03265b0e4d2c8edbd43cfd019e760eb764f5fb1218f0"
+    },
+    {
+      "path": "test_sfc_save_codec.cpp",
+      "sha256": "af1d55e0fbf7c90ec15c07d874743d3cba8b2d7440da8b3f5c1d7c28c80fb786"
+    },
+    {
+      "path": "run_tests.sh",
+      "sha256": "ec604c337afbc2b1a6b61baa407da61df1c6b0612be15f73b676eed04cd7ef8a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "271da0e06a252b3c97ec08d2b9e5bc7996ddf056c28df52e757344a79d2c71cb"
+    },
+    {
+      "path": "tests.log",
+      "sha256": "890e1c19d12b0f54e7f45646fbaadc93bfc0ea8343ef5e099a7efd5165099908"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7"
+    }
+  ],
+  "reviewed_inputs": [
+    {
+      "path": "../sfc-state-persistence/README.md",
+      "sha256": "208458ad0d7a254e4d68e17c71866ad97766777d3f6a0b63ffbbfdd74a5357d0"
+    },
+    {
+      "path": "../sfc-rng-wire/sfc_rng_wire.hpp",
+      "sha256": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af"
+    },
+    {
+      "path": "../sfc-rng-wire/sfc_rng_wire.cpp",
+      "sha256": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e"
+    },
+    {
+      "path": "../sfc-seed-contract/save-lifecycle.md",
+      "sha256": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2"
+    },
+    {
+      "path": "../sfc-exchange-state/sfc_exchange_state.hpp",
+      "sha256": "e45c84f7882ab254cb0efca51947276b5bfcdefb505c1a35bf67d4578b17595a"
+    },
+    {
+      "path": "../sfc-exchange-state/sfc_exchange_state.cpp",
+      "sha256": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/trial_model.hpp",
+      "sha256": "7f6f3eeaab6f4a850f628325353b815d31e90a9b07ca275b8b296afe42d1d7b6"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/trial_model.cpp",
+      "sha256": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/runtime_owner.hpp",
+      "sha256": "52245cd1fc6d92f20e6691eb632d7b84f21b8392a77753a6d2400891f65ba476"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/runtime_owner.cpp",
+      "sha256": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/cleanup_guard.hpp",
+      "sha256": "21aecb24160159d59b84595d889c4136f35bd8c9af6bd65b542ce3b8d23df102"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/cleanup_guard.cpp",
+      "sha256": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/runtime_bridge.cpp",
+      "sha256": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e"
+    },
+    {
+      "path": "../sfc-lethal-contract/sfc_lethal_contract.hpp",
+      "sha256": "ae3388a231721217330a94cd9e0599b80a1537623aa2a969342c069f90cad249"
+    },
+    {
+      "path": "../sfc-lethal-contract/sfc_lethal_contract.cpp",
+      "sha256": "7f434d0a8adc71853623f9db33ae962cb83833a9f486949a216c27adedd0c886"
+    }
+  ],
+  "design_addendum": {
+    "kind": "read-only; no source-code change or rerun required for documentation-only addition",
+    "files": [
+      {
+        "path": "runtime-integration-plan.md",
+        "sha256": "c38a482513e858b9b28db5fbf3a0e25e5cfb14fbe9aad6e7b0926dfc33dbc7ab"
+      },
+      {
+        "path": "integration-source-review.json",
+        "sha256": "b2bf363fc03bb6e6f9e6b03969ae81655702e6e6cc9f8e61fae0181438dea308"
+      }
+    ]
+  }
+}

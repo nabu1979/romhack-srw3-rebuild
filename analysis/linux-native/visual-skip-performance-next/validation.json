@@ -1,0 +1,14 @@
+{
+  "schema": "srw-visual-performance-next-source-review",
+  "date": "2026-10-18",
+  "runtime_executed": false,
+  "runtime_modified": false,
+  "new_guest_observation": false,
+  "static_source_checks": "phase handler and common dispatch equal approved original and current wait-v3 build input",
+  "files": {
+    "README.md": "2a76736c8f28f991d2abc2e5bb270de57c21cdf48ced49d04bd0c8278263d5db",
+    "phase-profile-review.md": "22b23e9190e73e492a08063c14f4f4e0db2216ad9ae04157a632f405a9b91c18",
+    "phase-profile-source-check.json": "dd78145e01326819843ac40ba1094bf1189519ef4678f3efdd359cf2fe0fd939",
+    "vsync-remaining-loops.md": "b66f9cf5966088b8048c2a3db3f8884baa988c992e5db785b92167116ddd57c3"
+  }
+}

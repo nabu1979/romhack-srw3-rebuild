@@ -1,0 +1,20 @@
+{
+  "schema": "srw-visual-irq-cost-v1-validation",
+  "date": "2026-10-18",
+  "tests": "O0 O2 UBSan; patch/source restoration; exact output vocabulary",
+  "guest_run": "one normal-control run, no new queries",
+  "files": {
+    "README.md": "cff7ce4ee0d22045a896b25c78039f9ab4dd63b25bb233416155f417fb150fb8",
+    "irq_cost_core.h": "db8ee5a8970bbc3060181205fce9277ff8cc10184e97691b80197c2b66d28927",
+    "visual_irq_cost.h": "3604f633ffd5d6f738860584f7844e67310af96d9c1737289263bbe5fe114279",
+    "visual_irq_cost.cpp": "4f76a81438cd6ca0aba6a13f020fc6b62e815669cfc031b3dedba6ce9879d7fb",
+    "prepare_cost.py": "a7bf58c4da45d3eed3ceb1c39b6897c9347e3b123104afeb091db8310c63965f",
+    "test_core.cpp": "6e8d704a93ddd2e60744a258ddfabe51d6cebfbaa3f70347cc1670030a68a1ff",
+    "test_runtime.cpp": "59cd159cf70019654221904009f119050a6ff9af2fe8d3915ccaa92e3dfd2405",
+    "test_prepare.py": "112285d4b029fe8a7edcd8939ee46ef18ceb631504b5d9e7db45efc007c8478e",
+    "run_tests.sh": "0d1b362fbd523df9fc24fe8b0d9651b654996835b834253b6b88d1c7c2b0c956",
+    "tests.log": "3ae1f4c85c84695c8013576ab050a0632d99312b1c1d9c17bbca0ad054b79bb8",
+    "build-validation.json": "44a98928b775805eb2551591c7a10334dbbea1e3c24a4d81d6c155384ea8447f",
+    "native-validation.json": "d86013fe06d3bd06f1052f0eabbfe2d881f50907400c5cfb40a02b2cac5d4268"
+  }
+}

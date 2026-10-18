@@ -1,0 +1,126 @@
+{
+  "binary_sha256": "6e878334a003d0bdc8eb6aa8ca2eb28aafe19e550e4467048e5cfa342634bb20",
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "pending_observed": true,
+  "initial_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "begin_observed_monotonic": 44744.812174887,
+  "held_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "held_scope": [
+    1,
+    0,
+    0
+  ],
+  "normal_end_scope": [
+    1,
+    1,
+    0
+  ],
+  "resumed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completion_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "final_scope": [
+    1,
+    1,
+    0
+  ],
+  "original_state_preserved": true,
+  "original_binary_preserved": true,
+  "summary_lines": 1,
+  "irq_cost": {
+    "valid": 1,
+    "normal_end": 1,
+    "cpu_ns": 6811428894,
+    "entry": 31864090,
+    "fast_sr": 0,
+    "fast_none": 27277819,
+    "bookkeeping": 8457,
+    "eval": 8457,
+    "delivered": 4223,
+    "clocks": 2,
+    "errors": 0
+  },
+  "summary_valid": true,
+  "success": true,
+  "schema": "srw-visual-irq-cost-native-validation-v1",
+  "date": "2026-10-18",
+  "run": "private/visual-irq-cost-square001",
+  "wait_applications": 128499,
+  "completion_screen": {
+    "visually_checked": true,
+    "description": "next counterattack prompt, GM HP564/900 EN80/80"
+  },
+  "images": {
+    "before-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "rgba_sha256": "3c77ca2b26ddbb9de86818e4afd61dcb2a7521c4346fb1fcc1d61f4d9aea333a",
+      "pixel_equal_visual-wait-v3-square001": true,
+      "pixel_equal_visual-clean-v3-001": true,
+      "pixel_equal_visual-phase-fixed001": true
+    },
+    "after-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+      "rgba_sha256": "1bdfb40be89ddb584d974e1c43cbc9115d6445c8a6494386e6220cf4c6c7c71c",
+      "pixel_equal_visual-wait-v3-square001": true,
+      "pixel_equal_visual-clean-v3-001": true,
+      "pixel_equal_visual-phase-fixed001": true
+    },
+    "completed-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "file_sha256": "07cdae298c8438bd8737aca708e323046f3c186144b47bf978eb2c3a16913b79",
+      "rgba_sha256": "b3673b277fb8c4ab2a325ace7d5552fd3221223a2cb174f7a57e6a4f428a568c",
+      "pixel_equal_visual-phase-fixed001": false
+    }
+  },
+  "private_artifacts": {
+    "runtime.log": "e1516f0f8c39e0abe6662836f40e4b1923af7a415557fa79f1dfdcd638660a7b",
+    "irq-cost-result.json": "3af68023b2454a6ea4f9f2e46b7bf841c8b6a2e09b4374e4fbb6c9c0a8b8ce0c"
+  },
+  "harness": {
+    "path": "private/test_visual_irq_cost_v1.py",
+    "sha256": "9b88d041879117fa459c7177ebac47289ec0b4d59f594e429c23f9e710fdecb5"
+  },
+  "limits": [
+    "whole quiet interval emulation-thread CPU; not a controlled speed comparison",
+    "host IRQ counters measure frequency, not CPU time or duplicate eligibility",
+    "bookkeeping/eval/delivery overlap; six fields are not a partition",
+    "original getter counts may exclude early frozen/netplay returns",
+    "128499 wait applications differs from earlier runs",
+    "SDL audio dummy; audible cleanup untested",
+    "quit acknowledgment says busy; exit0 observed without forced termination"
+  ]
+}

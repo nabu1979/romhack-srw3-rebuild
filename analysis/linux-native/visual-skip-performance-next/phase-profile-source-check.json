@@ -1,0 +1,38 @@
+{
+  "review": "read-only source and current build-plan verification; no command executed",
+  "original_sha256": "82ce243cc480aabca8a268e2973b98a4fbea06a3e487e400e9ba6ea49aa1809f",
+  "actual_build_source_sha256": "d33dbc7e7669bf8463744d46c8fce706f1b16fd836eb617739fe239fb7922379",
+  "sections": [
+    {
+      "start": "static void handle_phase_profile(",
+      "original_equals_actual": true,
+      "sha256": "9c2cafb0fcf1f8ad29023ce8e3083ee21daaa9e3beb12f86b864cc62a6ad971f"
+    },
+    {
+      "start": "static void process_command(",
+      "original_equals_actual": true,
+      "sha256": "6d6ef8e1a65f33593f0463a8c8867a3b59c3585cf3fdf450a0fdf253894dc808"
+    }
+  ],
+  "matches_v3_build_plan": true,
+  "returned_keys": [
+    "id",
+    "ok",
+    "window_s",
+    "samples",
+    "interp_samples",
+    "interp_share",
+    "native_samples",
+    "native_share",
+    "static_samples",
+    "static_share",
+    "gpu_samples",
+    "gpu_share",
+    "other_samples",
+    "other_share",
+    "exc_samples",
+    "exc_share",
+    "samples_total",
+    "interp_total"
+  ]
+}
