@@ -1,0 +1,56 @@
+# PortMaster移植の設計・検証計画
+
+2026-10-18。最終目標は複数のPortMaster対応Linux携帯機。x86-64検証は中間基盤として継続する。以下は静的調査と実装計画で、ARMビルド・実機起動成功を示さない。
+
+## 入力・実行・配布の分離
+
+- 主入力は受入れ済みUI統合CHD。原版は比較用。両者のEXE・seed・overlay・cacheを混在させない。
+- 開発機でゲーム本体と既知overlayをaarch64へ事前buildする案を第一候補とする。ゲームデータ・変換済みゲームコードの配布可否は別途判断し、repoに含めない。
+- 利用者のcompiler環境構築は不要。上流の「compiler installed不要」は同梱TinyCCによる自動compileも含む。同梱自動処理は除外せず、ARM対応、初回遅延、容量、書込み権限、同梱依存/licenseを評価して採否を決める。
+- 未変換interpreterの実行量・PC/overlay範囲・速度を計測し、AOTと区別する。fallbackの存在を隠して完全nativeとは呼ばない。
+
+## 固定版で見えた技術障壁
+
+対象psxrecomp: `53a057f548cd1f93f1b4d8300caaeded72f4160d`。
+
+1. **描画:** gpu_gl_renderer.cはdesktop GLSL 330を使い、main.cppはcore 3.3 contextを要求。PortMasterのGLES2環境でそのまま成立するとは言えない。runtime.cmakeはGL rendererを無条件にsourceへ含め、GLライブラリを探索・linkするため、設定をsoftwareにするだけではELFのGL依存を除去できない。
+2. **最小構成案:** SDL2、Vulkan OFF、追加launcher UI OFFでsoftware GPUのSDL表示を先に試す。必要ならOpenGL backendをbuild時に外すoptionと同じ公開APIを持つstubを実装し、GL header/link依存を完全に切り離す。SDL_RendererのGLES2/KMSDRM経路とsoftware GPUの実機性能は未検証。
+3. **ARM ABI:** overlay_toolchain/compile_overlays.pyはx64/arm64/x86を区別するが32bit ARMはunknownとなる。ARM32は独立した対応作業・検証が必要。クロスbuildでhostのplatform.machine()がcache ABIに混ざらないこと、runtime側ABIとの一致を確認する。
+4. **設定・保存:** settings.tomlはexe隣接を基準とし、memcard_dirはgame root相対で扱われる経路がある。XDG変数だけで保存先変更が完了すると仮定しない。読み書きする全パスを実測し、更新で本人saveを失わせない。
+5. **ライセンス:** PolyForm Noncommercialと上流provenance議論は継続確認。PortMaster形式での本人利用と、公開カタログ登録・第三者配布の可否は別。
+
+## 配布レイアウト候補
+
+PortMaster形式の起動scriptと `srw3/` フォルダを用意し、CPU別binaryと `libs.aarch64/` を区別する。
+
+- `gamedata/`: 本人が用意するデータ。既存原本はコピー元として保持。
+- `conf/`: ユーザー設定。既定値は初回のみコピーし、更新で上書きしない。
+- `saves/`: memory card等。通常更新の置換対象から除外する。
+- `cache/`: 入力hash/CPU ABI/runtime-codegen版で分離。失効と削除はsaveに影響させない。
+- `logs/`: 起動失敗と未対応経路を記録。共有時はゲーム生データや個人情報を含めない。
+- `licenses/`: 必要なライセンス。上流のroot認識条件も確認する。
+
+起動scriptはPortMaster control.txt、CFW別module、get_controls、SDL_GAMECONTROLLERCONFIGを使い、必要な終了処理を行う。現行port.json v4形式を確認し、最初のarchは検証後のaarch64だけとする。ARM32や全CFW対応を未検証のまま宣言しない。実際のlauncherはruntime成立後に作り、架空の実行pathを配布しない。
+
+## 実装順と受入れ
+
+| 順序 | 作業 | 合格の根拠 |
+|---|---|---|
+| 1 | x86-64上でUI入力boot・第1話操作/戦闘/save/load | 実行ログ、画像、状態、入力hash、fallback量 |
+| 2 | 描画backendを携帯機最小構成へ分離 | GL非搭載環境でlink/起動、描画回帰、音声、依存一覧 |
+| 3 | aarch64 cross build | ELF machine、ABI、動的依存、overlay ABIの一致 |
+| 4 | PortMaster launcher/初回data指定 | 開発環境なし、メニュー起動、欠落/不正hash時の案内 |
+| 5 | 携帯機受入れ | 十字/ボタン/アナログ有無、保持/連打、□skip、音声、frame time、peak RSS |
+| 6 | save/settings更新保持 | 新規保存→再起動→更新→load、設定移行失敗時の旧版復帰 |
+| 7 | 複数端末/CFW・ARM32評価 | 端末/SoC/OS/CFW/画面/API/RAM/到達範囲を個別記録 |
+
+画面は4:3を基本に非等比拡大を避け、低解像度で日本語・メニュー・選択位置を確認する。起動・保存・終了までpadだけで操作できることを受入れ条件に含める。クロスbuild成功だけで携帯機動作の合格としない。
+
+## 根拠
+
+- https://portmaster.games/porting.html
+- https://portmaster.games/packaging.html
+- https://github.com/RetroPortingToolKit/psxrecomp/blob/53a057f548cd1f93f1b4d8300caaeded72f4160d/docs/EXECUTION_MODEL.md
+- 同pin runtime/runtime.cmake、runtime/src/gpu_gl_renderer.c、main.cpp、config_loader.cpp、overlay_toolchain/compile_overlays.py。
+
+第三者工具の実行承認待ちは継続する。これは資料・計画・自作入力検証の停止理由ではない。過去の安全停止した解析は再開しない。
