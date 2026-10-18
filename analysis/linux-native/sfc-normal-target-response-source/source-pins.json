@@ -1,0 +1,70 @@
+{
+  "schema": "normal-target-response-source-pins-v1",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/generated/SLPS_025.30_full_125.c": "62c2c6af08890af33d2b626f64e34d9e3186f2ba0f673bf691073468387b4d39",
+    "private/project/generated/SLPS_025.30_full_126.c": "c517fabaf1a4abb469c32eed8d63cbc8fa06a5813816d50a95295749eef6e4ae",
+    "private/project/generated/SLPS_025.30_full_132.c": "ae3af4e357b6c67f9f8e1960b97075831d3f4c22db03696bd180804079880fdb",
+    "private/project/generated/SLPS_025.30_full_136.c": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+    "private/project/generated/SLPS_025.30_full_139.c": "b531cf12ba8fa5a44940b0b9aac9474baefb03317b590ec455fbb6cb2d4caade",
+    "public/sfc-normal-action-token/artifact-manifest.json": "5ac28c01066165c32dc544d9286b64fbd2c523cc1c27820dae173598a805f6dc",
+    "public/sfc-normal-attack-selection-plan/artifact-manifest.json": "10451865242a563ac3170384f9c72b9a736bb87e89522e90035b8db1e88e32d6",
+    "public/sfc-map-effect-child-contract/artifact-manifest.json": "0bf01a19a246c4ebe94a4ba163edbe56dd52f6a3f6c9b1a5ba17a0a9e8f89c4e"
+  },
+  "boot_spans": [
+    {
+      "name": "cursor handlers",
+      "begin": "0x800887d8",
+      "end_exclusive": "0x80088e94",
+      "sha256": "abdabfa4bd4645f19281e45f44df5578a099ea835a998da01c5b4410354b3bcc"
+    },
+    {
+      "name": "cursor scroll helper",
+      "begin": "0x80076940",
+      "end_exclusive": "0x80076b94",
+      "sha256": "1bdab4a0650b22f0e9aba003531e3a8a00c170a1ca3cc78813f4366c241bbb9f"
+    },
+    {
+      "name": "target cursor script",
+      "begin": "0x800119c0",
+      "end_exclusive": "0x80011a8c",
+      "sha256": "3c1fc36fca077395f563dcc25dadeccd17667ef4bbe108863c49b14d51101dd3"
+    },
+    {
+      "name": "direction speed helper",
+      "begin": "0x80013a15",
+      "end_exclusive": "0x80013a24",
+      "sha256": "4ce4eef4e9a51f2c9fc79b36d05e229f876831316b7e59313d4129029a9afa9c"
+    },
+    {
+      "name": "weapon menu script",
+      "begin": "0x80011b31",
+      "end_exclusive": "0x80011ba5",
+      "sha256": "4036ed0dbbf3590159cf9df8a19d49d43dec45d9edb8638b5a5de6a1e0e6efa0"
+    },
+    {
+      "name": "weapon writer and response",
+      "begin": "0x80093bc4",
+      "end_exclusive": "0x8009426c",
+      "sha256": "175c2578378ecd36a04863b86b06f90c3e4c9756b96374e8d1cd44eb7fcf3cb8"
+    },
+    {
+      "name": "role handler",
+      "begin": "0x80089260",
+      "end_exclusive": "0x8008933c",
+      "sha256": "ced3916858f04c282736b658430f14664fe5b0e90e206eed0b6a0cbb0ada4af9"
+    },
+    {
+      "name": "response selection script",
+      "begin": "0x80011d0b",
+      "end_exclusive": "0x80011e0d",
+      "sha256": "48186ef418455cc454fc9230114dca9550eea056ae62ef1087ccee5974bf1150"
+    },
+    {
+      "name": "response display constructor",
+      "begin": "0x8009b248",
+      "end_exclusive": "0x8009b76c",
+      "sha256": "fee4eb9c8e28292ed4fa75976021d8a492ff19e677c978f0f747a3598d4cb089"
+    }
+  ]
+}
