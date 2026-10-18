@@ -279,3 +279,7 @@ The wrapper itself launched the approved normal x86-64 native executable from a 
 ## Personal-use decision
 
 The owner confirmed personal use only and no intention to publish on 2026-10-18. This new setup code grants no third-party licence. The repository was verified private. Public releases and official PortMaster catalogue submission are outside the current target; PortMaster-format personal installation remains the target. Existing third-party notices are retained.
+
+## 携帯機向け初期設定（2026-10-18）
+
+新規settingsだけ `[video] fullscreen = 1` で作成する。新規inputだけ十字キーと左stickを同じ方向入力に割り当てる。既存settings/inputは完全保持し、symlinkは拒否する。入力名はSDL標準（右faceがcircle、下がcross）で、実機の印字との対応は端末側のmappingに従う。controller実機動作は未確認。初回生成・再実行・既存編集保持を含む54テストを通常/最適化Pythonで通過。

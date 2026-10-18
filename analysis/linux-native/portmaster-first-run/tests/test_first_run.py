@@ -57,6 +57,17 @@ class FirstRunTests(unittest.TestCase):
         self.assertEqual(self.snapshot(), before)
         self.assertFalse((self.root/'.srw3-lock').exists())
 
+    def test_handheld_defaults_preserve_user_changes(self):
+        self.selected()
+        self.assertEqual(tomllib.loads((self.root/'settings.toml').read_text())['video']['fullscreen'], 1)
+        self.assertIn('up = dpup,lefty-', (self.root/'input.ini').read_text())
+        self.assertIn('right = dpright,leftx+', (self.root/'input.ini').read_text())
+        (self.root/'input.ini').write_text('owner custom input\n')
+        (self.root/'settings.toml').write_text('owner custom settings\n')
+        self.call(ok=True)
+        self.assertEqual((self.root/'input.ini').read_text(), 'owner custom input\n')
+        self.assertEqual((self.root/'settings.toml').read_text(), 'owner custom settings\n')
+
     def test_single_auto_candidate(self):
         (self.root/'gamedata').mkdir()
         auto = self.root/'gamedata/Owned Game.CHD'
@@ -160,7 +171,7 @@ class FirstRunTests(unittest.TestCase):
 
     def test_state_file_symlinks_rejected(self):
         target=self.base/'untouched'; target.write_bytes(b'untouched')
-        for name in ['settings.toml','selected-disc.path','game.toml']:
+        for name in ['settings.toml','selected-disc.path','game.toml','input.ini']:
             with self.subTest(name=name):
                 path=self.root/name; path.symlink_to(target)
                 self.call('--chd',self.disc,ok=False); path.unlink()

@@ -1,0 +1,49 @@
+{
+  "path": "SRW3_UI_native_aarch64_private_trial_20261018.zip",
+  "bytes": 26906822,
+  "sha256": "155fffab95e253537b84441c26c911d6dc6831fa578f1edb6b479f8a1d18afe6",
+  "archive_readback": "all files SHA256 matched; CRC passed",
+  "files": 34,
+  "delivery": "not uploaded or sent",
+  "repository_contains_archive": false,
+  "runtime_smoke": {
+    "alive_for_300_seconds": true,
+    "diagnostic_port_open": false,
+    "termination_requested": true,
+    "exit_after_termination": 0,
+    "binary_sha256": "50a364eeac09c55e5d1d7bd9967f06356b89a7ab880bb5b4bb65dda0e9a7bba5",
+    "title_observed": false,
+    "physical_device_tested": false
+  },
+  "source_change": {
+    "original_source_unchanged": true,
+    "original_source_sha256": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "patched_source_sha256": "cc3e14c32e400406796638fd28c86fcce35f71ef597ed64b7a5b353ba0dd430d",
+    "binary_sha256": "22e097c4b6b2063df783b0e544bdb275e4d387d19421e4d801d5fc79c8a6ef5c",
+    "change": "omit diagnostic TCP init and host sampler startup only",
+    "game_tested": false
+  },
+  "notice_audit": "included runtime third-party notices and actual SDL source LICENSE; existing licenses unchanged",
+  "distribution": "owner private use only; no public release or PortMaster submission",
+  "launcher_final_smoke": {
+    "exit": 0,
+    "lock_removed": true,
+    "pm_finish": "finish\n",
+    "runtime_sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12"
+  },
+  "launcher_title_observed_seconds": 90,
+  "launcher_platform": "x86-64; same shell/helper; authored CFW mocks",
+  "arm_chd_title_observation": {
+    "run": "private/arm-chd-first004",
+    "seconds_after_control_endpoint": 660,
+    "title_observed": true,
+    "runtime_sha256": "f71379cf424d2951fc3558c46090d8b8fc24226e87a3f03aae095f760e1f47a9",
+    "screenshot_sha256": "20c7e74ee8201d666ff32008a0c19dfa3f32f83198bfad353f66a1cb30e6446d",
+    "runtime_variant": "diagnostic verification binary, not no-listener package binary",
+    "host": "QEMU usermode; not hardware performance",
+    "process_exit": 0,
+    "title_menu_observed_seconds": 900,
+    "total_observation_seconds": 1200,
+    "quit_reply": "emu busy or frozen; process subsequently exited 0"
+  }
+}

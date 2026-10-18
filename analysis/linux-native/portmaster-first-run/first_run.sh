@@ -46,7 +46,7 @@ srw3_first_run_locked() {
     srw3_fr_line "$bundle/profile/disc.size" && [[ "$SRW3_FR_LINE" =~ ^[1-9][0-9]{0,14}$ ]] || { srw3_fr_error 65 'Trusted size profile is invalid.'; return $?; }
     size=$SRW3_FR_LINE
     [[ -f "$bundle/profile/game.toml" && ! -L "$bundle/profile/game.toml" ]] || { srw3_fr_error 65 'Trusted game template is missing.'; return $?; }
-    for path in game.toml selected-disc.path settings.toml; do
+    for path in game.toml selected-disc.path settings.toml input.ini; do
         srw3_fr_file_or_absent "$root/$path" || { srw3_fr_error 73 "Unsafe state file: $path"; return $?; }
     done
     for path in saves cache logs; do
@@ -93,8 +93,14 @@ srw3_first_run_locked() {
     fi
     if [[ ! -e "$root/settings.toml" ]]; then
         temp=$(mktemp "$root/.srw3-settings.XXXXXX") || return 73
-        if ! printf '# Player settings. Preserved by setup and updates.\n' > "$temp" || ! mv -- "$temp" "$root/settings.toml"; then
+        if ! printf '# Player settings. Preserved by setup and updates.\n[video]\nfullscreen = 1\n' > "$temp" || ! mv -- "$temp" "$root/settings.toml"; then
             rm -f -- "$temp"; srw3_fr_error 73 'Could not seed settings.toml.'; return $?
+        fi
+    fi
+    if [[ ! -e "$root/input.ini" ]]; then
+        temp=$(mktemp "$root/.srw3-input.XXXXXX") || return 73
+        if ! printf '%s\n' '[controller]' 'enabled = true' 'device = 0' 'deadzone = 8000' '' '[mapping]' 'up = dpup,lefty-' 'down = dpdown,lefty+' 'left = dpleft,leftx-' 'right = dpright,leftx+' 'cross = a' 'circle = b' 'square = x' 'triangle = y' 'l1 = leftshoulder' 'r1 = rightshoulder' 'l2 = lefttrigger' 'r2 = righttrigger' 'start = start' 'select = back' > "$temp" || ! mv -- "$temp" "$root/input.ini"; then
+            rm -f -- "$temp"; srw3_fr_error 73 'Could not seed input.ini.'; return $?
         fi
     fi
     for path in saves cache logs; do [[ -d "$root/$path" ]] || mkdir -- "$root/$path" || return 73; done
