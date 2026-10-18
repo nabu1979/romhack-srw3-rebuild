@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "method": "Read existing source text and saved scalar evidence only; no legacy code executed",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob_sha": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "claim": "section 4, exact associations; sections 5..7 terrain and scope"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "git_blob_sha": "8d76893c146fc4c900e4fab72e137e7c3723dc8c",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "claim": "/ps1_live_actors, /sfc_partial_actors, /source_spans"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "git_blob_sha": "6bcb60a4d0c93b01a6b2c453a2a51bfd61960991",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "claim": "Exe.__init__/read/rel, ps1_name/name_codes, ps1_selected_weapon, sfc_actor_partial"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "git_blob_sha": "7b762961a8d456b08a180b8bdb6dfe3b33dc64d7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "claim": "ACTOR_SPECS, LEVELS, resolve_alias_record, apply_packed_growth, _stat, row_for"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/README.md",
+      "git_blob_sha": "15a3c31fd4476527742107e8b09b97185cee71a5",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/README.md",
+      "claim": "source-defined scope, UI labels, coefficient-only consensus"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json",
+      "git_blob_sha": "1bcad7af586e6852b5bd2b354ffd8e549fbf1853",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json",
+      "claim": "/slot_mapping, /coefficient_consensus_contract, /ps1_spans"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "git_blob_sha": "dc77c83873e69d4c7b540f1a51549c47cace7d50",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "claim": "/tables; self-relative pointer table roots, bases, counts and hashes"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "git_blob_sha": "5aeda3f01880631b87955d3b1e8a5409ed92e0ec",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "claim": "/tables, /names; saber terminated encoded length8 by matching hash"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "git_blob_sha": "6e4da61236f4b9abb6d459f2ba08792cc509f07f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "claim": "same-name pilot variants, real UI consumers, ID/slot limits"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md",
+      "git_blob_sha": "71e73c041c0aa777c1a7dd301a98f9fdf6308983",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md",
+      "claim": "SFC names and Gundam mounts; same-name weapons are not interchangeable"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-input/input-contract.json",
+      "git_blob_sha": "a3b533c74bc77faba120c1f16f200e295aab6201",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-input/input-contract.json",
+      "claim": "Amuro 151/181/10 and unresolved live/campaign identity"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/README.md",
+      "git_blob_sha": "4400930825824132534c54262241bb5148322a70",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-space-table/README.md",
+      "claim": "named space factors; no live/campaign pilot selection"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md",
+      "git_blob_sha": "df8655402f3b801b58b3b18f259afd762d57a3d7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-weapon-fields/README.md",
+      "claim": "separate PS1 weapon attack selector and environment source class"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-base-en/README-mapping.md",
+      "git_blob_sha": "c16b95f357503417f4cd3c377a334bd5679e25b1",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/mazinger-base-en/README-mapping.md",
+      "claim": "unit36/37 and slot4/3 remain unresolved"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-base-en/mapping-evidence.json",
+      "git_blob_sha": "08f1543eb0903cc97e23a6d773fb5b5ed9355174",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/mazinger-base-en/mapping-evidence.json",
+      "claim": "/comparison, /sfc_mounted_candidates, /not_established"
+    }
+  ],
+  "implemented_correspondences": [
+    {
+      "ps1_stat_tuple": [
+        211,
+        170,
+        784
+      ],
+      "sfc_unit_id": 115,
+      "sfc_pilot_ability_alias_ids": [
+        20
+      ],
+      "sfc_weapon_id": 178
+    },
+    {
+      "ps1_stat_tuple": [
+        224,
+        322,
+        825
+      ],
+      "sfc_unit_id": 135,
+      "sfc_pilot_ability_alias_ids": [
+        161,
+        169
+      ],
+      "sfc_weapon_id": 51
+    }
+  ],
+  "no_automatic_campaign_pilot_selection": true,
+  "current_ui_revision_supported": false,
+  "terrain_or_growth_executable_mapping_added": false,
+  "source_revision_tags_are_document_metadata_not_file_verification": true,
+  "legacy_sources_executed": 0,
+  "game_programs_executed": 0,
+  "game_ram_accesses": 0,
+  "proprietary_game_files_read_by_proposal_author": 0,
+  "separate_parent_comparison": "../ui-mapping-span-comparison.json; 50 selected spans identical, not complete record/list/live proof"
+}

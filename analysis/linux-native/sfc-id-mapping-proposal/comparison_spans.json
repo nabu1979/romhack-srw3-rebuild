@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only comparison planning from existing published metadata; no source binaries read or compared by this artifact",
+  "original_ps1_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "original_sfc_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "current_ui_ps1_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "ui_equivalence_established": false,
+  "file_coordinate_system": {
+    "kind": "Extracted PS-X EXE, not raw BIN sectors",
+    "load_address": "0x80010000",
+    "header_bytes": 2048,
+    "payload_bytes": 1228800,
+    "formula": "file_offset = CPU_address - 0x80010000 + 0x800",
+    "raw_disc_bin_offsets": null,
+    "source": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py::Exe.__init__/read"
+  },
+  "hashed_stat_pointer_tables": [
+    {
+      "kind": "robot",
+      "root_pointer_cpu": "0x80021458",
+      "root_pointer_file_offset": "0x11c58",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x8002145c",
+      "table_cpu": "0x8002145c",
+      "file_offset": "0x11c5c",
+      "length_bytes": 1632,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "965466b01ec6f65c1fbba548e297a3ce42f1ad56e882898960010867018c1b0e",
+      "source_path": "analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "source_json_pointer": "/tables/robot",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    },
+    {
+      "kind": "pilot",
+      "root_pointer_cpu": "0x80027e6c",
+      "root_pointer_file_offset": "0x1866c",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x80027e70",
+      "table_cpu": "0x80027e70",
+      "file_offset": "0x18670",
+      "length_bytes": 1600,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "05c3e85ccdf4d3ba323b6ae29d2e43c50ba9abd00b64eb3333617c05e7e35715",
+      "source_path": "analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "source_json_pointer": "/tables/pilot",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    },
+    {
+      "kind": "weapon",
+      "root_pointer_cpu": "0x8002bd58",
+      "root_pointer_file_offset": "0x1c558",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x8002bd5c",
+      "table_cpu": "0x8002bd5c",
+      "file_offset": "0x1c55c",
+      "length_bytes": 5324,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "aad9f005b16d1d4490fbbf0340451fd92c78b787f1d63a06b7e1f3ed9ca4c5cd",
+      "source_path": "analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "source_json_pointer": "/tables/weapon",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    }
+  ],
+  "hashed_name_pointer_tables": [
+    {
+      "kind": "robot",
+      "root_pointer_cpu": "0x80120760",
+      "root_pointer_file_offset": "0x110f60",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x80120764",
+      "table_cpu": "0x80120764",
+      "file_offset": "0x110f64",
+      "length_bytes": 1792,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "632396f86b968b0538dfc13d5b0b342b08000e7e43eb74a1f9bfca54893ab15d",
+      "source_path": "analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "source_json_pointer": "/tables/robot",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    },
+    {
+      "kind": "pilot_full",
+      "root_pointer_cpu": "0x8011f084",
+      "root_pointer_file_offset": "0x10f884",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x8011f088",
+      "table_cpu": "0x8011f088",
+      "file_offset": "0x10f888",
+      "length_bytes": 1600,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "7baa3a728561f4f03f2f7875d9396bc87a725bc3d8d86b917d3b3bd6ce9894a8",
+      "source_path": "analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "source_json_pointer": "/tables/pilot_full",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    },
+    {
+      "kind": "weapon",
+      "root_pointer_cpu": "0x8001c224",
+      "root_pointer_file_offset": "0xca24",
+      "root_pointer_bytes": 4,
+      "root_pointer_expected_u32": "0x8001c228",
+      "table_cpu": "0x8001c228",
+      "file_offset": "0xca28",
+      "length_bytes": 5632,
+      "length_basis": "4 bytes per documented self-relative table entry; inferred slot_count",
+      "sha256": "73a0302053f8131a4c989a8a0d2e7095230f0834d50e2c4a8856bb57937fe32d",
+      "source_path": "analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "source_json_pointer": "/tables/weapon",
+      "limitation": "Hashes only the pointer table; does not hash pointed-to record bodies."
+    }
+  ],
+  "ps1_selected_associations": [
+    {
+      "ps1_actor": {
+        "unit_id": 224,
+        "pilot_id": 322,
+        "weapon_id": 825
+      },
+      "records": [
+        {
+          "kind": "robot",
+          "id": 224,
+          "record_cpu": "0x800253dc",
+          "record_file_offset": "0x15bdc",
+          "pointer_entry_cpu": "0x800217dc",
+          "pointer_entry_file_offset": "0x11fdc",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x3c00",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 48,
+          "prefix_length_basis": "Boundary before robot+0x30 mount list; includes +0x2e header",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        },
+        {
+          "kind": "pilot",
+          "id": 322,
+          "record_cpu": "0x8002b3b9",
+          "record_file_offset": "0x1bbb9",
+          "pointer_entry_cpu": "0x80028378",
+          "pointer_entry_file_offset": "0x18b78",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x3041",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 23,
+          "prefix_length_basis": "Fields through +0x16; skill list starts +0x17 and is variable",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        },
+        {
+          "kind": "weapon",
+          "id": 825,
+          "record_cpu": "0x800308e0",
+          "record_file_offset": "0x210e0",
+          "pointer_entry_cpu": "0x8002ca40",
+          "pointer_entry_file_offset": "0x1d240",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x3ea0",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 17,
+          "prefix_length_basis": "Fields read through +0x10 by documented selected-weapon extractor",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        }
+      ],
+      "mount": {
+        "list_start_cpu": "0x8002540c",
+        "list_start_file_offset": "0x15c0c",
+        "selected_entry_cpu": "0x80025410",
+        "selected_entry_file_offset": "0x15c10",
+        "selected_entry_length_bytes": 4,
+        "selected_ps1_slot": 1,
+        "expected_entry_u16": "0xb39",
+        "word_basis": "Derived from documented (slot << 11) | weapon_id, not a new byte extraction",
+        "byte2_mask": 192,
+        "byte2_expected_masked_value": 0,
+        "byte3_expected": null,
+        "entry_sha256": null,
+        "list_length_bytes": null,
+        "list_sha256": null,
+        "limit": "Only selected entry position is recorded; full list and terminating entry must be compared independently."
+      },
+      "names": [
+        {
+          "kind": "robot",
+          "text": "ドラッツェ",
+          "cpu": "0x801215c5",
+          "file_offset": "0x111dc5",
+          "length_bytes": null,
+          "length_basis": "Actual encoded byte length is not recorded in this evidence; glyph count alone is insufficient",
+          "sha256": "c51fb16a4bc48386f660be856ad8d28cdfda960bab7fea6f4de801b1f5451f4a",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        },
+        {
+          "kind": "pilot",
+          "text": "DC兵士",
+          "cpu": "0x80120421",
+          "file_offset": "0x110c21",
+          "length_bytes": null,
+          "length_basis": "Actual encoded byte length is not recorded in this evidence; glyph count alone is insufficient",
+          "sha256": "687e75c4f4e261dc55c83637ca64cc9f3f91ef3d193d91e4f2bd72fd250d8e86",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        },
+        {
+          "kind": "weapon",
+          "text": "ビームサーベル",
+          "cpu": "0x8001f492",
+          "file_offset": "0xfc92",
+          "length_bytes": 8,
+          "length_basis": "Same terminated name hash has 8-byte encoded_hex in ps1/name-mapping/name-evidence.json",
+          "sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        }
+      ]
+    },
+    {
+      "ps1_actor": {
+        "unit_id": 211,
+        "pilot_id": 170,
+        "weapon_id": 784
+      },
+      "records": [
+        {
+          "kind": "robot",
+          "id": 211,
+          "record_cpu": "0x80025096",
+          "record_file_offset": "0x15896",
+          "pointer_entry_cpu": "0x800217a8",
+          "pointer_entry_file_offset": "0x11fa8",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x38ee",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 48,
+          "prefix_length_basis": "Boundary before robot+0x30 mount list; includes +0x2e header",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        },
+        {
+          "kind": "pilot",
+          "id": 170,
+          "record_cpu": "0x80029fe7",
+          "record_file_offset": "0x1a7e7",
+          "pointer_entry_cpu": "0x80028118",
+          "pointer_entry_file_offset": "0x18918",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x1ecf",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 23,
+          "prefix_length_basis": "Fields through +0x16; skill list starts +0x17 and is variable",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        },
+        {
+          "kind": "weapon",
+          "id": 784,
+          "record_cpu": "0x80030627",
+          "record_file_offset": "0x20e27",
+          "pointer_entry_cpu": "0x8002c99c",
+          "pointer_entry_file_offset": "0x1d19c",
+          "pointer_entry_bytes": 4,
+          "pointer_entry_expected_u32": "0x3c8b",
+          "pointer_value_basis": "Derived from published self-relative pointer rule and published target record address",
+          "minimum_static_prefix_length_bytes": 17,
+          "prefix_length_basis": "Fields read through +0x10 by documented selected-weapon extractor",
+          "complete_record_length_bytes": null,
+          "record_sha256": null,
+          "expected_record_bytes": null
+        }
+      ],
+      "mount": {
+        "list_start_cpu": "0x800250c6",
+        "list_start_file_offset": "0x158c6",
+        "selected_entry_cpu": "0x800250ce",
+        "selected_entry_file_offset": "0x158ce",
+        "selected_entry_length_bytes": 4,
+        "selected_ps1_slot": 2,
+        "expected_entry_u16": "0x1310",
+        "word_basis": "Derived from documented (slot << 11) | weapon_id, not a new byte extraction",
+        "byte2_mask": 192,
+        "byte2_expected_masked_value": 0,
+        "byte3_expected": null,
+        "entry_sha256": null,
+        "list_length_bytes": null,
+        "list_sha256": null,
+        "limit": "Only selected entry position is recorded; full list and terminating entry must be compared independently."
+      },
+      "names": [
+        {
+          "kind": "robot",
+          "text": "GM",
+          "cpu": "0x8012157b",
+          "file_offset": "0x111d7b",
+          "length_bytes": null,
+          "length_basis": "Actual encoded byte length is not recorded in this evidence; glyph count alone is insufficient",
+          "sha256": "dd61fb7f35d0c979a2d5ebf6bc89feecb7b6a9469d444fd9d2280c4bbd89186e",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        },
+        {
+          "kind": "pilot",
+          "text": "ハヤト＝コバヤシ",
+          "cpu": "0x8011fce5",
+          "file_offset": "0x1104e5",
+          "length_bytes": null,
+          "length_basis": "Actual encoded byte length is not recorded in this evidence; glyph count alone is insufficient",
+          "sha256": "0c36f9e3602188d6385e9d86864a52c27033a5e1811480ddec20c277958180be",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        },
+        {
+          "kind": "weapon",
+          "text": "ビームスプレーガン",
+          "cpu": "0x8001f32e",
+          "file_offset": "0xfb2e",
+          "length_bytes": null,
+          "length_basis": "Actual encoded byte length is not recorded in this evidence; glyph count alone is insufficient",
+          "sha256": "ef57545bdd055758f5ef7005f50e59ec3d28cf7d05b656662e230a5472990472",
+          "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+          "maximum_read_bytes": 32,
+          "terminator_u8": 255,
+          "hash_includes_first_terminator": true
+        }
+      ]
+    }
+  ],
+  "hashed_code_spans": [
+    {
+      "name": "damage_builder_core",
+      "cpu": "0x8007b598",
+      "end_exclusive_cpu": "0x8007bc0c",
+      "file_offset": "0x6bd98",
+      "length_bytes": 1652,
+      "sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/damage_builder_core"
+    },
+    {
+      "name": "joint_terrain",
+      "cpu": "0x8007bc0c",
+      "end_exclusive_cpu": "0x8007be38",
+      "file_offset": "0x6c40c",
+      "length_bytes": 556,
+      "sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/joint_terrain"
+    },
+    {
+      "name": "robot_builder",
+      "cpu": "0x800b627c",
+      "end_exclusive_cpu": "0x800b6ee8",
+      "file_offset": "0xa6a7c",
+      "length_bytes": 3180,
+      "sha256": "5e2df876327873f7be47ba0aad188d33522c16c1b87c5390a82eefef48f4f35b",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/robot_builder"
+    },
+    {
+      "name": "pilot_builder",
+      "cpu": "0x800b3e90",
+      "end_exclusive_cpu": "0x800b46c0",
+      "file_offset": "0xa4690",
+      "length_bytes": 2096,
+      "sha256": "09fc8524eedd6e829fc0b6f78d81a606130a7856e8b0209886de4c1c2139284d",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/pilot_builder"
+    },
+    {
+      "name": "weapon_list_and_builder",
+      "cpu": "0x800b81a4",
+      "end_exclusive_cpu": "0x800b8888",
+      "file_offset": "0xa89a4",
+      "length_bytes": 1764,
+      "sha256": "437c9f9f49fde9ba9b363340972fb86663f2fb279c8ad2730f624ecf7a4ee963",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/weapon_list_and_builder"
+    },
+    {
+      "name": "normal_result_call",
+      "cpu": "0x8009510c",
+      "end_exclusive_cpu": "0x80095288",
+      "file_offset": "0x8590c",
+      "length_bytes": 380,
+      "sha256": "67b583da2f719ad19d5253975c6d2443edb3a15e6389f75e4d95ca515e94e4cd",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/normal_result_call"
+    },
+    {
+      "name": "selected_name_consumer",
+      "cpu": "0x800992b8",
+      "end_exclusive_cpu": "0x8009937c",
+      "file_offset": "0x89ab8",
+      "length_bytes": 196,
+      "sha256": "36c46cd1bce3cc79578063afbc4111d2fd7c0fcef4978bc91bd0430bbd111608",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/selected_name_consumer"
+    },
+    {
+      "name": "selected_font_prefix",
+      "cpu": "0x800717a8",
+      "end_exclusive_cpu": "0x800717e8",
+      "file_offset": "0x61fa8",
+      "length_bytes": 64,
+      "sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/selected_font_prefix"
+    },
+    {
+      "name": "skill_name_consumer",
+      "cpu": "0x8009a3f8",
+      "end_exclusive_cpu": "0x8009a44c",
+      "file_offset": "0x8abf8",
+      "length_bytes": 84,
+      "sha256": "07aa1b076be94660aeb5ac8a79ebd179d01b0a0ea1dc0b98c5c145519f083f69",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/skill_name_consumer"
+    },
+    {
+      "name": "shield_half_helper",
+      "cpu": "0x80098140",
+      "end_exclusive_cpu": "0x80098224",
+      "file_offset": "0x88940",
+      "length_bytes": 228,
+      "sha256": "c499b5fa7775fb0ad1c3537effc1e29a7c970346ef7d5b37642ad26753e6a5ee",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json",
+      "source_json_pointer": "/source_spans/shield_half_helper"
+    }
+  ],
+  "sfc_selected_associations": [
+    {
+      "unit_id": 135,
+      "pilot_alias_ids": [
+        161,
+        169
+      ],
+      "weapon_id": 51,
+      "record_file_offsets": {
+        "pilot": "0x20e58",
+        "robot": "0x22197",
+        "weapon": "0x23479"
+      },
+      "record_hashes": {
+        "robot": null,
+        "pilot": null,
+        "weapon": null
+      },
+      "unit_pointer_entry_file_offset": "0x210d0",
+      "pilot_pointer_entry_file_offsets": [
+        "0x20142",
+        "0x20152"
+      ],
+      "weapon_pointer_entry_file_offset": "0x22f87",
+      "pointer_entry_length_bytes": 2,
+      "mount_list_file_offset": "0x221ad",
+      "mount_list_length_including_terminator_bytes": 6,
+      "mount_list_length_basis": "Derived from documented complete mounted ID sequence and u16 terminating zero; full word values not saved here",
+      "mounted_weapon_id_sequence": [
+        51,
+        61
+      ],
+      "mount_list_sha256": null,
+      "same_ability_record_for_pilot_aliases": true,
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json"
+    },
+    {
+      "unit_id": 115,
+      "pilot_alias_ids": [
+        20
+      ],
+      "weapon_id": 178,
+      "record_file_offsets": {
+        "pilot": "0x2031a",
+        "robot": "0x21f11",
+        "weapon": "0x23a6d"
+      },
+      "record_hashes": {
+        "robot": null,
+        "pilot": null,
+        "weapon": null
+      },
+      "unit_pointer_entry_file_offset": "0x210a8",
+      "pilot_pointer_entry_file_offsets": [
+        "0x20028"
+      ],
+      "weapon_pointer_entry_file_offset": "0x23085",
+      "pointer_entry_length_bytes": 2,
+      "mount_list_file_offset": "0x21f27",
+      "mount_list_length_including_terminator_bytes": 8,
+      "mount_list_length_basis": "Derived from documented complete mounted ID sequence and u16 terminating zero; full word values not saved here",
+      "mounted_weapon_id_sequence": [
+        362,
+        51,
+        178
+      ],
+      "mount_list_sha256": null,
+      "same_ability_record_for_pilot_aliases": true,
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/evidence.json"
+    }
+  ],
+  "terrain_hashed_ps1_spans": [
+    {
+      "name": "joint_selector",
+      "cpu": "0x8007bc0c",
+      "file_offset": "0x6c40c",
+      "length_bytes": 556,
+      "sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "weapon_selector",
+      "cpu": "0x8007b794",
+      "file_offset": "0x6bf94",
+      "length_bytes": 420,
+      "sha256": "c49347a4a549258c9850fb356848d8e5f08c6c343b318739f6176537ce5707db",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile_damage_selector",
+      "cpu": "0x8007b730",
+      "file_offset": "0x6bf30",
+      "length_bytes": 100,
+      "sha256": "18a795f65a67f77474a09e57a973e4eccbd0ab52fd90a6250fea839bd89c7628",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile_hit_selector",
+      "cpu": "0x8007b1d4",
+      "file_offset": "0x6b9d4",
+      "length_bytes": 120,
+      "sha256": "15902377560358c90ad1e05bc5b63b82f4a326a0811e06199bd8af6748feed8d",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "status_rank_print_order",
+      "cpu": "0x80099404",
+      "file_offset": "0x89c04",
+      "length_bytes": 48,
+      "sha256": "f1383e05e566e2437cdca1389ef8521ebc62b6668506cc3a02b5211d7d6238fa",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "status_space_rank_consumer",
+      "cpu": "0x800727d0",
+      "file_offset": "0x62fd0",
+      "length_bytes": 76,
+      "sha256": "b15b9b91fc07a3df38bc07e457e4566da5e58ae97f3c180e2036b448188dcc92",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "status_template_resolver",
+      "cpu": "0x80071720",
+      "file_offset": "0x61f20",
+      "length_bytes": 108,
+      "sha256": "fa12670147598db54c49a4fdac980619f75f1d7830e26e7bfc4ad74f9ef35f4b",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "glyph_prefix_consumer",
+      "cpu": "0x800717a8",
+      "file_offset": "0x61fa8",
+      "length_bytes": 64,
+      "sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "font_consumer",
+      "cpu": "0x8006f7b0",
+      "file_offset": "0x5ffb0",
+      "length_bytes": 28,
+      "sha256": "fe8edf92700044329313eb04993f13c54ff50e56f0da7b17a2cbc991405f75e5",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "status_template",
+      "cpu": "0x80035241",
+      "file_offset": "0x25a41",
+      "length_bytes": 281,
+      "sha256": "cf41896a2a70bcc60bd3ec0de79a11db786f32f5c36b151345bd04d8af3232d9",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile_cursor_consumer",
+      "cpu": "0x8009aac0",
+      "file_offset": "0x8b2c0",
+      "length_bytes": 52,
+      "sha256": "98dce1b18ffb0eb880ffea23f9a8742636f2f3b893715479a53a9875460b9b92",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile_name_queue",
+      "cpu": "0x8009ad10",
+      "file_offset": "0x8b510",
+      "length_bytes": 56,
+      "sha256": "cdc0fd7bfc160026216b0ab2ecfeb9f026cab7589178ff7fb9429c792a1ab227",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile_dictionary_dispatch",
+      "cpu": "0x80070f44",
+      "file_offset": "0x61744",
+      "length_bytes": 32,
+      "sha256": "6583ae145b89b9921845674c3a4b976c05571c7ec92eaed39655feaca0fc4d31",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    },
+    {
+      "name": "tile24_name",
+      "cpu": "0x8001b643",
+      "file_offset": "0xbe43",
+      "length_bytes": 9,
+      "sha256": "8d2e4c854a647e1363337d1b42441961949960bbf8c699c1a79c052fe27de5c7",
+      "source_path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/terrain-semantics/evidence.json"
+    }
+  ],
+  "limitations": [
+    "Null expected bytes/hashes/lengths mean absent from inspected saved documents, not an empty or unrestricted match.",
+    "No new original/UI file comparison was performed. The parent may separately compare the privately retained original and current UI sources after validating their whole-file identities.",
+    "Pointer/name/code equality alone does not establish current runtime actors, campaign variants, full data dependencies, or live integration readiness.",
+    "Original skill/growth tails, all mount entries and terminator, indirect roots and pointed-to bodies require separate complete comparison.",
+    "No raw game bytes, font, images, ROM, BIN, RAM, or save payload included."
+  ]
+}

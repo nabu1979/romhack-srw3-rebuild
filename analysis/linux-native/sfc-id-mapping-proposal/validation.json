@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "scope": "New C++17 documentation-only ID correspondence lookup; current UI and game integration unsupported",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "configurations": {
+    "debug_O0": "PASS",
+    "optimized_O2_NDEBUG": "PASS",
+    "address_and_undefined_sanitizers": "PASS",
+    "leak_sanitizer": "NOT VERIFIED; disabled under executor ptrace"
+  },
+  "checks_per_configuration": 1209903,
+  "documented_associations": 2,
+  "uint16_single_coordinate_substitution_cases": 393216,
+  "synthetic_tuple_cases": 10000,
+  "uint64_signed_floating_bool_construction_compile_time_rejected": true,
+  "current_ui_revision_rejected": true,
+  "unknown_tuple_and_revision_rejected": true,
+  "failures_leave_output_unchanged": true,
+  "alias_ids_161_and_169_preserved": true,
+  "lookup_object_undefined_symbols": [],
+  "manifest_internal_consistency_assertions": 94,
+  "manifest_assertions_are_not_binary_comparison": true,
+  "arm_or_qemu_execution_of_this_new_lookup": "NOT RUN",
+  "legacy_repository_programs_executed": 0,
+  "game_programs_executed": 0,
+  "game_ram_accesses": 0,
+  "game_hooks": 0,
+  "proprietary_game_files_read_by_proposal_author": 0,
+  "github_writes": 0,
+  "files": {
+    "sfc_id_mapping.hpp": {
+      "bytes": 3315,
+      "sha256": "8193df96a499896fa447fa39292bece2b39faf57f983e4902604dff1c4b1d4f3"
+    },
+    "sfc_id_mapping.cpp": {
+      "bytes": 1688,
+      "sha256": "5b55c9c0b730324ad42fb5c63d07be6450ede3aa904a602b0c3c859592d6a407"
+    },
+    "test_sfc_id_mapping.cpp": {
+      "bytes": 7809,
+      "sha256": "47a04bf6b39f8afa5896e24dd39d0438937f429a7f4ee8e3cfffddbbb8d1e19b"
+    },
+    "run_tests.sh": {
+      "bytes": 837,
+      "sha256": "53b698903c9f2fd35b26cd38baef9c55fd38190ed8188266374d6fbfbb5255b9"
+    },
+    "README.md": {
+      "bytes": 11548,
+      "sha256": "b2e0e25a26501b4a6ffabd803990d8d56cb3090303e90cca3836f8d9d9315327"
+    },
+    "comparison_spans.json": {
+      "bytes": 26967,
+      "sha256": "6b769fd8d3f90956bf1a8826e902d3ec8b5e48c33d81218f3d4b6b5da3a22870"
+    },
+    "source_provenance.json": {
+      "bytes": 6979,
+      "sha256": "5493b9c09319142157a6e9778272f62b2ef40fec7a50116197aab7c92370ad50"
+    },
+    "tests.log": {
+      "bytes": 647,
+      "sha256": "d8afd09cde5fe4ee9b76747f0d4e18cf293e943a07719dcd139253aa5bbb1ef6"
+    }
+  },
+  "separate_parent_validation": {
+    "path": "../ui-mapping-span-comparison.json",
+    "bytes": 18960,
+    "sha256": "6a40bd8e24f825fa2111af48f37c1cce4689021a09b04edc66a6d09643bf9b3c",
+    "span_count": 50,
+    "identical_count": 50,
+    "saved_checks_match": true,
+    "effect_on_lookup": "UI rejection retained; full variable records, whole mount lists, skill/growth dependencies and live association remain separate gates"
+  },
+  "parent_revalidation": {
+    "native_modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "checks_each": 1209903,
+    "aarch64_qemu": {
+      "compiler": "Debian GCC14.2.0-19cross1",
+      "optimization": "O2",
+      "runner": "Debian QEMU10.0.13 user-mode on x86-64",
+      "checks": 1209903,
+      "exit_code": 0,
+      "executable_sha256": "5f41de8ba1ff95be4f5acad2c37716c5963b2b75ef82d889e471947c460d75dd"
+    },
+    "game_integration": false
+  }
+}

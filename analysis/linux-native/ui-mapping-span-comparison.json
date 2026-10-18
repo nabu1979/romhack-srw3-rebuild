@@ -1,0 +1,460 @@
+{
+  "scope": "Read-only selected static spans; not full record, skill list, mount list, or runtime association proof",
+  "original_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "ui_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "span_count": 50,
+  "identical_count": 50,
+  "all_saved_checks_match": true,
+  "rows": [
+    {
+      "label": "hashed_stat_pointer_tables/robot",
+      "file_offset": "0x11c5c",
+      "bytes": 1632,
+      "original_sha256": "965466b01ec6f65c1fbba548e297a3ce42f1ad56e882898960010867018c1b0e",
+      "ui_sha256": "965466b01ec6f65c1fbba548e297a3ce42f1ad56e882898960010867018c1b0e",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_stat_pointer_tables/pilot",
+      "file_offset": "0x18670",
+      "bytes": 1600,
+      "original_sha256": "05c3e85ccdf4d3ba323b6ae29d2e43c50ba9abd00b64eb3333617c05e7e35715",
+      "ui_sha256": "05c3e85ccdf4d3ba323b6ae29d2e43c50ba9abd00b64eb3333617c05e7e35715",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_stat_pointer_tables/weapon",
+      "file_offset": "0x1c55c",
+      "bytes": 5324,
+      "original_sha256": "aad9f005b16d1d4490fbbf0340451fd92c78b787f1d63a06b7e1f3ed9ca4c5cd",
+      "ui_sha256": "aad9f005b16d1d4490fbbf0340451fd92c78b787f1d63a06b7e1f3ed9ca4c5cd",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_name_pointer_tables/robot",
+      "file_offset": "0x110f64",
+      "bytes": 1792,
+      "original_sha256": "632396f86b968b0538dfc13d5b0b342b08000e7e43eb74a1f9bfca54893ab15d",
+      "ui_sha256": "632396f86b968b0538dfc13d5b0b342b08000e7e43eb74a1f9bfca54893ab15d",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_name_pointer_tables/pilot_full",
+      "file_offset": "0x10f888",
+      "bytes": 1600,
+      "original_sha256": "7baa3a728561f4f03f2f7875d9396bc87a725bc3d8d86b917d3b3bd6ce9894a8",
+      "ui_sha256": "7baa3a728561f4f03f2f7875d9396bc87a725bc3d8d86b917d3b3bd6ce9894a8",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_name_pointer_tables/weapon",
+      "file_offset": "0xca28",
+      "bytes": 5632,
+      "original_sha256": "73a0302053f8131a4c989a8a0d2e7095230f0834d50e2c4a8856bb57937fe32d",
+      "ui_sha256": "73a0302053f8131a4c989a8a0d2e7095230f0834d50e2c4a8856bb57937fe32d",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/damage_builder_core",
+      "file_offset": "0x6bd98",
+      "bytes": 1652,
+      "original_sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c",
+      "ui_sha256": "92fd1e15d141cf3112f8c596836e2748ea399b8a80306763ec9230dcbe1b1a0c",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/joint_terrain",
+      "file_offset": "0x6c40c",
+      "bytes": 556,
+      "original_sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "ui_sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/robot_builder",
+      "file_offset": "0xa6a7c",
+      "bytes": 3180,
+      "original_sha256": "5e2df876327873f7be47ba0aad188d33522c16c1b87c5390a82eefef48f4f35b",
+      "ui_sha256": "5e2df876327873f7be47ba0aad188d33522c16c1b87c5390a82eefef48f4f35b",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/pilot_builder",
+      "file_offset": "0xa4690",
+      "bytes": 2096,
+      "original_sha256": "09fc8524eedd6e829fc0b6f78d81a606130a7856e8b0209886de4c1c2139284d",
+      "ui_sha256": "09fc8524eedd6e829fc0b6f78d81a606130a7856e8b0209886de4c1c2139284d",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/weapon_list_and_builder",
+      "file_offset": "0xa89a4",
+      "bytes": 1764,
+      "original_sha256": "437c9f9f49fde9ba9b363340972fb86663f2fb279c8ad2730f624ecf7a4ee963",
+      "ui_sha256": "437c9f9f49fde9ba9b363340972fb86663f2fb279c8ad2730f624ecf7a4ee963",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/normal_result_call",
+      "file_offset": "0x8590c",
+      "bytes": 380,
+      "original_sha256": "67b583da2f719ad19d5253975c6d2443edb3a15e6389f75e4d95ca515e94e4cd",
+      "ui_sha256": "67b583da2f719ad19d5253975c6d2443edb3a15e6389f75e4d95ca515e94e4cd",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/selected_name_consumer",
+      "file_offset": "0x89ab8",
+      "bytes": 196,
+      "original_sha256": "36c46cd1bce3cc79578063afbc4111d2fd7c0fcef4978bc91bd0430bbd111608",
+      "ui_sha256": "36c46cd1bce3cc79578063afbc4111d2fd7c0fcef4978bc91bd0430bbd111608",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/selected_font_prefix",
+      "file_offset": "0x61fa8",
+      "bytes": 64,
+      "original_sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "ui_sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/skill_name_consumer",
+      "file_offset": "0x8abf8",
+      "bytes": 84,
+      "original_sha256": "07aa1b076be94660aeb5ac8a79ebd179d01b0a0ea1dc0b98c5c145519f083f69",
+      "ui_sha256": "07aa1b076be94660aeb5ac8a79ebd179d01b0a0ea1dc0b98c5c145519f083f69",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "hashed_code_spans/shield_half_helper",
+      "file_offset": "0x88940",
+      "bytes": 228,
+      "original_sha256": "c499b5fa7775fb0ad1c3537effc1e29a7c970346ef7d5b37642ad26753e6a5ee",
+      "ui_sha256": "c499b5fa7775fb0ad1c3537effc1e29a7c970346ef7d5b37642ad26753e6a5ee",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/joint_selector",
+      "file_offset": "0x6c40c",
+      "bytes": 556,
+      "original_sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "ui_sha256": "b727ec21112f778227d525b219710ef0d3ff3c3f4534b9a67f5b0488435799dc",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/weapon_selector",
+      "file_offset": "0x6bf94",
+      "bytes": 420,
+      "original_sha256": "c49347a4a549258c9850fb356848d8e5f08c6c343b318739f6176537ce5707db",
+      "ui_sha256": "c49347a4a549258c9850fb356848d8e5f08c6c343b318739f6176537ce5707db",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile_damage_selector",
+      "file_offset": "0x6bf30",
+      "bytes": 100,
+      "original_sha256": "18a795f65a67f77474a09e57a973e4eccbd0ab52fd90a6250fea839bd89c7628",
+      "ui_sha256": "18a795f65a67f77474a09e57a973e4eccbd0ab52fd90a6250fea839bd89c7628",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile_hit_selector",
+      "file_offset": "0x6b9d4",
+      "bytes": 120,
+      "original_sha256": "15902377560358c90ad1e05bc5b63b82f4a326a0811e06199bd8af6748feed8d",
+      "ui_sha256": "15902377560358c90ad1e05bc5b63b82f4a326a0811e06199bd8af6748feed8d",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/status_rank_print_order",
+      "file_offset": "0x89c04",
+      "bytes": 48,
+      "original_sha256": "f1383e05e566e2437cdca1389ef8521ebc62b6668506cc3a02b5211d7d6238fa",
+      "ui_sha256": "f1383e05e566e2437cdca1389ef8521ebc62b6668506cc3a02b5211d7d6238fa",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/status_space_rank_consumer",
+      "file_offset": "0x62fd0",
+      "bytes": 76,
+      "original_sha256": "b15b9b91fc07a3df38bc07e457e4566da5e58ae97f3c180e2036b448188dcc92",
+      "ui_sha256": "b15b9b91fc07a3df38bc07e457e4566da5e58ae97f3c180e2036b448188dcc92",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/status_template_resolver",
+      "file_offset": "0x61f20",
+      "bytes": 108,
+      "original_sha256": "fa12670147598db54c49a4fdac980619f75f1d7830e26e7bfc4ad74f9ef35f4b",
+      "ui_sha256": "fa12670147598db54c49a4fdac980619f75f1d7830e26e7bfc4ad74f9ef35f4b",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/glyph_prefix_consumer",
+      "file_offset": "0x61fa8",
+      "bytes": 64,
+      "original_sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "ui_sha256": "78875a5d2ebcbb9212edfb5cdebadfe222595a4a90e504533f84fb4d35500faf",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/font_consumer",
+      "file_offset": "0x5ffb0",
+      "bytes": 28,
+      "original_sha256": "fe8edf92700044329313eb04993f13c54ff50e56f0da7b17a2cbc991405f75e5",
+      "ui_sha256": "fe8edf92700044329313eb04993f13c54ff50e56f0da7b17a2cbc991405f75e5",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/status_template",
+      "file_offset": "0x25a41",
+      "bytes": 281,
+      "original_sha256": "cf41896a2a70bcc60bd3ec0de79a11db786f32f5c36b151345bd04d8af3232d9",
+      "ui_sha256": "cf41896a2a70bcc60bd3ec0de79a11db786f32f5c36b151345bd04d8af3232d9",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile_cursor_consumer",
+      "file_offset": "0x8b2c0",
+      "bytes": 52,
+      "original_sha256": "98dce1b18ffb0eb880ffea23f9a8742636f2f3b893715479a53a9875460b9b92",
+      "ui_sha256": "98dce1b18ffb0eb880ffea23f9a8742636f2f3b893715479a53a9875460b9b92",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile_name_queue",
+      "file_offset": "0x8b510",
+      "bytes": 56,
+      "original_sha256": "cdc0fd7bfc160026216b0ab2ecfeb9f026cab7589178ff7fb9429c792a1ab227",
+      "ui_sha256": "cdc0fd7bfc160026216b0ab2ecfeb9f026cab7589178ff7fb9429c792a1ab227",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile_dictionary_dispatch",
+      "file_offset": "0x61744",
+      "bytes": 32,
+      "original_sha256": "6583ae145b89b9921845674c3a4b976c05571c7ec92eaed39655feaca0fc4d31",
+      "ui_sha256": "6583ae145b89b9921845674c3a4b976c05571c7ec92eaed39655feaca0fc4d31",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "terrain_hashed_ps1_spans/tile24_name",
+      "file_offset": "0xbe43",
+      "bytes": 9,
+      "original_sha256": "8d2e4c854a647e1363337d1b42441961949960bbf8c699c1a79c052fe27de5c7",
+      "ui_sha256": "8d2e4c854a647e1363337d1b42441961949960bbf8c699c1a79c052fe27de5c7",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "224/322/825/robot/pointer",
+      "file_offset": "0x11fdc",
+      "bytes": 4,
+      "original_sha256": "487d509ea66df48be4c1c0ed403634de9a44f4bf554f5a226c1803aa51bbe61b",
+      "ui_sha256": "487d509ea66df48be4c1c0ed403634de9a44f4bf554f5a226c1803aa51bbe61b",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "224/322/825/robot/documented-prefix",
+      "file_offset": "0x15bdc",
+      "bytes": 48,
+      "original_sha256": "b97722589a3fdf2255dff4fdb0c526e4fe9b8b0b80d3fe0dda85e4ce819994ad",
+      "ui_sha256": "b97722589a3fdf2255dff4fdb0c526e4fe9b8b0b80d3fe0dda85e4ce819994ad",
+      "byte_identical": true
+    },
+    {
+      "label": "224/322/825/pilot/pointer",
+      "file_offset": "0x18b78",
+      "bytes": 4,
+      "original_sha256": "2d360491619a1482386d22ffc7083b87d444890050775ea64aa3cba0fe5c2487",
+      "ui_sha256": "2d360491619a1482386d22ffc7083b87d444890050775ea64aa3cba0fe5c2487",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "224/322/825/pilot/documented-prefix",
+      "file_offset": "0x1bbb9",
+      "bytes": 23,
+      "original_sha256": "31c4d81d0c0953613f23b7eaafed6a6ce5e925302057508876bf634c4e981031",
+      "ui_sha256": "31c4d81d0c0953613f23b7eaafed6a6ce5e925302057508876bf634c4e981031",
+      "byte_identical": true
+    },
+    {
+      "label": "224/322/825/weapon/pointer",
+      "file_offset": "0x1d240",
+      "bytes": 4,
+      "original_sha256": "2be7316968ac0d2e3c0bada1834b7f222c0fb271f0c45c7be649db5079ee48af",
+      "ui_sha256": "2be7316968ac0d2e3c0bada1834b7f222c0fb271f0c45c7be649db5079ee48af",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "224/322/825/weapon/documented-prefix",
+      "file_offset": "0x210e0",
+      "bytes": 17,
+      "original_sha256": "6fc716f72c527760f146c916d0dcca2e6283930c197e35fd8146823156f09acb",
+      "ui_sha256": "6fc716f72c527760f146c916d0dcca2e6283930c197e35fd8146823156f09acb",
+      "byte_identical": true
+    },
+    {
+      "label": "224/322/825/selected-mount",
+      "file_offset": "0x15c10",
+      "bytes": 4,
+      "original_sha256": "85d5f3ee765c460868465e69380588fdbb602020ee3991b95fe4d970a515daa5",
+      "ui_sha256": "85d5f3ee765c460868465e69380588fdbb602020ee3991b95fe4d970a515daa5",
+      "byte_identical": true,
+      "expected_entry_matches_original": true
+    },
+    {
+      "label": "224/322/825/robot/terminated-name",
+      "file_offset": "0x111dc5",
+      "bytes": 6,
+      "original_sha256": "c51fb16a4bc48386f660be856ad8d28cdfda960bab7fea6f4de801b1f5451f4a",
+      "ui_sha256": "c51fb16a4bc48386f660be856ad8d28cdfda960bab7fea6f4de801b1f5451f4a",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "224/322/825/pilot/terminated-name",
+      "file_offset": "0x110c21",
+      "bytes": 7,
+      "original_sha256": "687e75c4f4e261dc55c83637ca64cc9f3f91ef3d193d91e4f2bd72fd250d8e86",
+      "ui_sha256": "687e75c4f4e261dc55c83637ca64cc9f3f91ef3d193d91e4f2bd72fd250d8e86",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "224/322/825/weapon/terminated-name",
+      "file_offset": "0xfc92",
+      "bytes": 8,
+      "original_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+      "ui_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "211/170/784/robot/pointer",
+      "file_offset": "0x11fa8",
+      "bytes": 4,
+      "original_sha256": "0802d3e9850e67d7753833d6a9ce20ea3150614b29ccba9350e109bea9921681",
+      "ui_sha256": "0802d3e9850e67d7753833d6a9ce20ea3150614b29ccba9350e109bea9921681",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "211/170/784/robot/documented-prefix",
+      "file_offset": "0x15896",
+      "bytes": 48,
+      "original_sha256": "798510df43d8935f06a7501d5318838c93a8cc787c0be393b0df5f844cdc93bb",
+      "ui_sha256": "798510df43d8935f06a7501d5318838c93a8cc787c0be393b0df5f844cdc93bb",
+      "byte_identical": true
+    },
+    {
+      "label": "211/170/784/pilot/pointer",
+      "file_offset": "0x18918",
+      "bytes": 4,
+      "original_sha256": "c7f6385a410dac4f8acb4c0df430047c2074ff358e5ef72f7928899738e5a883",
+      "ui_sha256": "c7f6385a410dac4f8acb4c0df430047c2074ff358e5ef72f7928899738e5a883",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "211/170/784/pilot/documented-prefix",
+      "file_offset": "0x1a7e7",
+      "bytes": 23,
+      "original_sha256": "dc23c1a0fb5d28673ef2ada22feeb63de6307ad4d1471df129868b82544ec170",
+      "ui_sha256": "dc23c1a0fb5d28673ef2ada22feeb63de6307ad4d1471df129868b82544ec170",
+      "byte_identical": true
+    },
+    {
+      "label": "211/170/784/weapon/pointer",
+      "file_offset": "0x1d19c",
+      "bytes": 4,
+      "original_sha256": "6591a78f7ab49556e4425a9dc9b4ed229c85118f9e75d1eb5c009f6e6f13e5c6",
+      "ui_sha256": "6591a78f7ab49556e4425a9dc9b4ed229c85118f9e75d1eb5c009f6e6f13e5c6",
+      "byte_identical": true,
+      "expected_pointer_matches_original": true
+    },
+    {
+      "label": "211/170/784/weapon/documented-prefix",
+      "file_offset": "0x20e27",
+      "bytes": 17,
+      "original_sha256": "b7f8e6aa79d197b455b893c9c5b466bfce810402c0438325aa693b492b8d27b3",
+      "ui_sha256": "b7f8e6aa79d197b455b893c9c5b466bfce810402c0438325aa693b492b8d27b3",
+      "byte_identical": true
+    },
+    {
+      "label": "211/170/784/selected-mount",
+      "file_offset": "0x158ce",
+      "bytes": 4,
+      "original_sha256": "e18c3f21fca01d43303df13e9633a170e8c0cb0e3a37ff298488b44fd9494bf6",
+      "ui_sha256": "e18c3f21fca01d43303df13e9633a170e8c0cb0e3a37ff298488b44fd9494bf6",
+      "byte_identical": true,
+      "expected_entry_matches_original": true
+    },
+    {
+      "label": "211/170/784/robot/terminated-name",
+      "file_offset": "0x111d7b",
+      "bytes": 3,
+      "original_sha256": "dd61fb7f35d0c979a2d5ebf6bc89feecb7b6a9469d444fd9d2280c4bbd89186e",
+      "ui_sha256": "dd61fb7f35d0c979a2d5ebf6bc89feecb7b6a9469d444fd9d2280c4bbd89186e",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "211/170/784/pilot/terminated-name",
+      "file_offset": "0x1104e5",
+      "bytes": 9,
+      "original_sha256": "0c36f9e3602188d6385e9d86864a52c27033a5e1811480ddec20c277958180be",
+      "ui_sha256": "0c36f9e3602188d6385e9d86864a52c27033a5e1811480ddec20c277958180be",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    },
+    {
+      "label": "211/170/784/weapon/terminated-name",
+      "file_offset": "0xfb2e",
+      "bytes": 10,
+      "original_sha256": "ef57545bdd055758f5ef7005f50e59ec3d28cf7d05b656662e230a5472990472",
+      "ui_sha256": "ef57545bdd055758f5ef7005f50e59ec3d28cf7d05b656662e230a5472990472",
+      "byte_identical": true,
+      "saved_hash_matches_original": true
+    }
+  ],
+  "limits": [
+    "No UI lookup enablement by this script",
+    "Full variable-length records and entire mount lists remain unchecked",
+    "No game hook or live memory modification",
+    "No legacy safety-stopped analysis executed"
+  ]
+}
