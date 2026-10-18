@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks_each": 156829,
+  "synthetic_compositions": 11200,
+  "rejected_cases": 7,
+  "configurations": [
+    "nativeO0",
+    "nativeO2",
+    "nativeASanUBSan",
+    "aarch64GCC14.2-QEMU10.0.13"
+  ],
+  "game_execution": false,
+  "files_sha256": {
+    "sfc_owned_packet.hpp": "90b18543618402f13b10fc8275241f27bf8aae33e5d8c17f62d3b43d1ab3a252",
+    "sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+    "test_packet.cpp": "c7bf58cdc3946c28f8316fecfe4b4c7426e4a465f0e2e0365d0da3bf295706f0",
+    "test_dependency.cpp": "9b6f02a4302ddc0d0326318e7063452b8609989e1f5210982176e46530b6f1c9",
+    "run_tests.sh": "bf617847c4528ff10065cd4d2b8f73429d76eeeaa50d170bb85e012bd58effed",
+    "README.md": "1e5f5f6c7e61f35b120fa673dab43b195caa5154737fe7a30a284c78f6c966ac",
+    "tests.log": "37f55f527fb0cc3edf7c944213743557017d918f33f1862be116f86ba28499bc",
+    "aarch64-tests.log": "e79261c61915403f618364827ae8782639b81b9346dabb833d598e5e6cf88e59"
+  },
+  "dependency_failure_after_draws": true
+}

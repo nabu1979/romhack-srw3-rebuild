@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "additive critical provenance and policy40 static supplements only",
+  "prior_manifest_sha256": "5cbc711c5ba0259e45fce3bb88029282a7c4bed2507af0304fffbe114c64ea72",
+  "prior_manifest_entries_unchanged": 8,
+  "files": {
+    "critical_flag_supplement.json": {
+      "bytes": 12331,
+      "sha256": "2c4d54339c0235f4b6381e710fd6c1331bab39b914a0da332350fc4cd5a555e4"
+    },
+    "default_policy_weapon_selection.json": {
+      "bytes": 14320,
+      "sha256": "e1bee8136cfde6e192eeecd258c37046326c75eeafade2545043e5439f5c0e2e"
+    },
+    "default_policy_contract.py": {
+      "bytes": 3370,
+      "sha256": "0f0573c93a1e203c7847fea920e9e63468cb03ba75796ab333d2c5f459a75320"
+    },
+    "test_default_policy_contract.py": {
+      "bytes": 3545,
+      "sha256": "ed8a5fef945e06768bbbeedbdc6162fbd62b6d3218fa5e0c67c1ebaae8db34f2"
+    },
+    "default_policy_tests.log": {
+      "bytes": 1436,
+      "sha256": "da0509167b0f00c536706587c7fb3a1cb7a8794bacb92e6433bc06476fa11e53"
+    }
+  }
+}

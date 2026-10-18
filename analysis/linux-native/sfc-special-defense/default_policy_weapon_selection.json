@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "subject": "Conditional SFC default-policy40 weapon choice for fixed GM counter",
+  "scope": "Read-only static original-source analysis; independent scalar model, no SFC CPU/game execution. No current PS1 ammo/coordinate assertion.",
+  "source": {
+    "size": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "result": {
+    "source_default_policy": "0x40",
+    "default_policy_reference": "../counter-policy-decision/evidence.json",
+    "incoming_core": 325,
+    "gm_current_hp": 900,
+    "policy_guard_test": "325 >= 900 is false; enters weapon selection at 02D7A3.",
+    "strict_winner_if_eligible": 178,
+    "winner_ai_score": 307,
+    "required_live_or_explicitly_owned_inputs": [
+      "same fixed neutral preparation and source-space applicability",
+      "Manhattan distance 1..3",
+      "spray SFC current ammo at least 2, or uninitialized 0xFF resolved to source maximum 8"
+    ],
+    "independent_of": [
+      "vulcan current ammo",
+      "availability of either competing weapon",
+      "GM current EN 0..255, because all mounted costs are zero"
+    ],
+    "actual_current_ps1_selection_proven_equivalent": false
+  },
+  "numeric_source_rows": [
+    {
+      "weapon_id": 362,
+      "name_reference": "vulcan",
+      "mount_entry": "0x016A",
+      "resource_selector_byte_offset": 0,
+      "resource_actor_byte_offset": 0,
+      "record_file_offset": "0x242E9",
+      "record_sha256": "3d986542869e1a8b96d8e1fd9ac6456d3b1aec2545aa36d85c210b7ab0f19670",
+      "attribute_word": "0x0100",
+      "maximum_manhattan_range": 1,
+      "base_power": 300,
+      "accuracy_unsigned": 145,
+      "maximum_ammo": 5,
+      "en_cost": 0,
+      "morale_requirement": 0,
+      "space_rank": 7,
+      "space_weapon_percent": 100,
+      "damage_core": 249,
+      "hit_core": 111,
+      "ai_damage_score": 249
+    },
+    {
+      "weapon_id": 51,
+      "name_reference": "beam saber",
+      "mount_entry": "0x2033",
+      "resource_selector_byte_offset": 16,
+      "resource_actor_byte_offset": null,
+      "record_file_offset": "0x23479",
+      "record_sha256": "ce3c615cc3b0c2339892fe217807065a2d5ea4161a61b18f77b07b6df0355198",
+      "attribute_word": "0x0040",
+      "maximum_manhattan_range": 1,
+      "base_power": 350,
+      "accuracy_unsigned": 130,
+      "maximum_ammo": 0,
+      "en_cost": 0,
+      "morale_requirement": 0,
+      "space_rank": 7,
+      "space_weapon_percent": 100,
+      "damage_core": 294,
+      "hit_core": 96,
+      "ai_damage_score": 282
+    },
+    {
+      "weapon_id": 178,
+      "name_reference": "beam spray gun",
+      "mount_entry": "0x04B2",
+      "resource_selector_byte_offset": 2,
+      "resource_actor_byte_offset": 1,
+      "record_file_offset": "0x23A6D",
+      "record_sha256": "5a71562e37f43758bb5112ce51c886a2791db968925621d17cf9de0fdef16bf3",
+      "attribute_word": "0x0120",
+      "maximum_manhattan_range": 3,
+      "base_power": 420,
+      "accuracy_unsigned": 120,
+      "maximum_ammo": 8,
+      "en_cost": 0,
+      "morale_requirement": 0,
+      "space_rank": 7,
+      "space_weapon_percent": 100,
+      "damage_core": 357,
+      "hit_core": 86,
+      "ai_damage_score": 307
+    }
+  ],
+  "source_records": {
+    "gm_unit_record_file": "0x21F11",
+    "mounted_list_file": "0x21F27",
+    "mounted_list_bytes": 8,
+    "mounted_list_sha256": "4cdc61ab2be564e588a6d718b264a76df55f5dcc96bd38e853058b71b2c6c8ca",
+    "has_conditional_mount_entries": false,
+    "ammo_slot_offsets_table_file": "0x18B7",
+    "ammo_slot_offsets_table_bytes": 16,
+    "ammo_slot_offsets_table_sha256": "e5f3c2e8d149d34da66df3c313a4401a3685167a6ee634a2955bdfb5ec2fd559",
+    "space_mask_cell_file": "0x1A46",
+    "space_mask": "0x0038",
+    "space_mask_cell_sha256": "0c59629d81806b2b169bcd633f8a9cb7da43a8d692dbc95bc201d0f5cf5e08d5"
+  },
+  "preparation_reference": {
+    "file": "../sfc-fixed-exchange/private-rom-result.json",
+    "sha256": "1cb8eca1d9847dde4d8a43a5cc3e3ce5a7e034563be8746ed9ed654c43778977",
+    "fixed_counter_prepared_fields": {
+      "pilot_attack_scaled": 160,
+      "weapon_base_power": 420,
+      "weapon_terrain_percent": 100,
+      "attack_terrain_percent": 90,
+      "attack_morale": 100,
+      "defense_value": 173,
+      "defense_terrain_percent": 95,
+      "defense_morale": 100,
+      "tile_damage_percent": 100,
+      "weapon_accuracy": 120,
+      "attacker_accuracy": 219,
+      "defender_evasion": 253,
+      "size_percent": 100,
+      "tile_hit_percent": 100
+    },
+    "changes_for_other_weapons": "Only source base power and unsigned weapon accuracy differ; all three space ranks are 7 and corresponding source weapon percent is 100."
+  },
+  "selection_contract": [
+    "02D693 compares incoming core 0EE7 with defender current HP1806; 325<900 skips guard/evade and enters 02D7A3. Before candidate generation, 0ED9 sign is checked: this overlaps the incoming weapon attribute byte 0EDA, so attribute bit0x80 blocks counter. The incoming saber51 attribute0x0040 has that bit clear.",
+    "009746 lists source-mounted weapons in order, masking mount entries to 14 bits. GM115 has exactly three unconditional entries: 362,51,178.",
+    "02D8A6 loads attributes, range, accuracy/max-ammo, EN/morale, and terrain data. Candidate rejection bit0x8000 is set for weapon attribute0x80, unmet morale, distance above range, or zero applicability bits for the target environment. Candidate bit0x4000 is set for zero ammo or EN cost exceeding current EN.",
+    "Distance is absolute X difference plus absolute Y difference, computed by 0090BE. This is a range condition over the retained coordinates; it is not a claim about any original-SFC coordinate correspondence.",
+    "For source-space raw terrain code0x0600, target mask0038 selects packed weapon slot1. All three source weapon ranks there are7, so applicability is nonzero. The fixed core fixture independently uses that slot and100-percent weapon coefficient.",
+    "A mount resource selector below16 indexes table0098B7. Vulcan uses actor resource byte1B06, spray uses1B07; saber selector16 bypasses ammunition. At D99A..D9B8 an ammo byte0xFF is lazily replaced with source weapon+7 maximum before scoring. Spray maximum8, vulcan5. This source behavior is described only; the analysis never changes game state.",
+    "For each eligible candidate D9E6..DA38 computes core and hit via009B18/009BA7/009C66/009CD1, stores raw internal hit at7F7CE0, and score=floor(core*min(hit,100)/100) at7F7CC0. Candidate scoring does not consume RNG and does not include natural critical or selected-defense halving.",
+    "Policy40 additionally requires EN cost < max(1,floor(currentEN/2)) and, for finite-ammo mounts, at least2 rounds after lazy initialization. This is stricter than merely being legal to fire. All three mounted EN costs and morale requirements are0.",
+    "D81F tracks:08=first strict maximum damage-score candidate;0A=first strict maximum raw-hit candidate;0C=first strict maximum raw-hit candidate among damage-score>=target-current-HP;0E=last maximum weapon-base-accuracy candidate. Initial maxima are0 and candidate slotsFFFF. Policy40 selects0C, then08, then0E; if none remains after its extra filters, it halves incoming hit and sets0200 (evade). Policy40 does not select0A as a standalone fallback.",
+    "For target HP800, all fixed candidate scores249/282/307 are below800, so0C remains absent. Spray178 strictly maximizes08; no tie rule affects this conclusion. Even removal of either or both other candidates cannot change that winner.",
+    "If D8A6 itself finds no candidates, it returns earlier with0400 or0800 (as source availability flags dictate), rather than reaching policy40 extra-filter evade fallback. Do not collapse all no-counter cases into one result."
+  ],
+  "boundaries": [
+    "This closes the counter-weapon decision conditionally; it does not establish current SFC-owned spray ammo or PS1-to-SFC ammo conversion.",
+    "No current position is inferred from the observed weapon choice. A proven SFC-valid enemy saber51 attack would imply distance<=1, hence spray range admission, but a PS1 weapon choice alone does not prove that source-valid condition.",
+    "Under source initial friendly builder semantics, every ammo slot starts0xFF and would lazily resolve spray to8. Applying that initialization to this existing PS1-derived state requires an explicit owned-state/profile contract, not an assumption that this is a fresh SFC campaign.",
+    "If spray has exactly1 round, policy40 excludes it although normal firing remains possible. At distance1 and fixed neutral inputs the ammo-free saber51 then wins; at distance2..3 a legal one-round spray can be the only D8A6 candidate yet policy40 filters it out and selects evade. At ammo0, the earlier all-unavailable path can instead return0800.",
+    "No claim that the PS1 manually chosen counter is the SFC global policy0 or40. The default40 choice comes independently from source initialization and can only be used if that policy is the port-owned selection."
+  ],
+  "spans": [
+    {
+      "label": "policy40 incoming-core versus current-HP decision",
+      "cpu_start": "0x02D666",
+      "cpu_end_exclusive": "0x02D6D6",
+      "file_start": "0x15666",
+      "bytes": 112,
+      "sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37"
+    },
+    {
+      "label": "policy40 candidate filters and priorities",
+      "cpu_start": "0x02D7A3",
+      "cpu_end_exclusive": "0x02D81F",
+      "file_start": "0x157A3",
+      "bytes": 124,
+      "sha256": "a98474f012ed8e093403f2c281450456b72e4f7bf48981fe861f46ad8667bf46"
+    },
+    {
+      "label": "score trackers and extra ammo filter",
+      "cpu_start": "0x02D81F",
+      "cpu_end_exclusive": "0x02D89E",
+      "file_start": "0x1581F",
+      "bytes": 127,
+      "sha256": "fedbb78250ff26d3b74201f5eeeaba00e59ea7598198e96b6394764ed44aecfe"
+    },
+    {
+      "label": "candidate loading, eligibility, lazy ammo and score preparation",
+      "cpu_start": "0x02D89E",
+      "cpu_end_exclusive": "0x02DA6C",
+      "file_start": "0x1589E",
+      "bytes": 462,
+      "sha256": "a72057f09899613706c379851e8ff3ddb04e18e2326b5a18d0b141c58cb9b9b0"
+    },
+    {
+      "label": "mounted weapon decoder",
+      "cpu_start": "0x009746",
+      "cpu_end_exclusive": "0x009798",
+      "file_start": "0x1746",
+      "bytes": 82,
+      "sha256": "5a90971a3e73f9c5639cb1e81128d42994153092cddb5fe525067fbd79f979af"
+    },
+    {
+      "label": "Manhattan distance",
+      "cpu_start": "0x0090BE",
+      "cpu_end_exclusive": "0x0090DF",
+      "file_start": "0x10BE",
+      "bytes": 33,
+      "sha256": "b9eb1d00d78bcff6c815da485c2ba4f49548b7bad84569ee6e901124c06e3bae"
+    },
+    {
+      "label": "base weapon preparation",
+      "cpu_start": "0x009C66",
+      "cpu_end_exclusive": "0x009CC9",
+      "file_start": "0x1C66",
+      "bytes": 99,
+      "sha256": "b0c25049fc1e3282a0c70794c0f20d5f97f27e4b8156f1eca1f3491f6d1bc024"
+    },
+    {
+      "label": "core damage and internal hit preparation",
+      "cpu_start": "0x009CD1",
+      "cpu_end_exclusive": "0x009E1B",
+      "file_start": "0x1CD1",
+      "bytes": 330,
+      "sha256": "1c1ff53481ff093dc65b16a00aa77524ebb55595e50b2b85c5a88d506c2c3da6"
+    },
+    {
+      "label": "unsigned16 by8 multiplication",
+      "cpu_start": "0x00B1D1",
+      "cpu_end_exclusive": "0x00B1FF",
+      "file_start": "0x31D1",
+      "bytes": 46,
+      "sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde"
+    },
+    {
+      "label": "unsigned divide by100",
+      "cpu_start": "0x00B444",
+      "cpu_end_exclusive": "0x00B476",
+      "file_start": "0x3444",
+      "bytes": 50,
+      "sha256": "7d3c329a9de44be925ab40ffc17e23ba421366398478662ed93f0e7a48caffc6"
+    },
+    {
+      "label": "friendly initial resource marker initialization",
+      "cpu_start": "0x00A630",
+      "cpu_end_exclusive": "0x00A642",
+      "file_start": "0x2630",
+      "bytes": 18,
+      "sha256": "9ceb4174ee320ed44fbdc086fb48c75f66f95d7e2fbf0f0bfde8dda099e8b327"
+    }
+  ],
+  "validation": {
+    "scalar_checks": 4644,
+    "checked_spray_ammo_values": "2..254 plus FF=uninitialized sentinel",
+    "checked_other_ammo_values": [
+      0,
+      1,
+      2,
+      5,
+      255
+    ],
+    "checked_en_values": "0..255",
+    "game_cpu_executions": 0,
+    "rng_advances": 0,
+    "game_state_writes": 0,
+    "source_unchanged": true,
+    "existing_finalized_artifacts_modified": false,
+    "critical_supplement_unchanged": true,
+    "public_rom_bytes": false,
+    "public_synthetic_tests": {
+      "file": "test_default_policy_contract.py",
+      "normal": "6/6 PASS",
+      "optimized": "6/6 PASS",
+      "successful_gate_inputs_per_run": 762,
+      "rejection_cases": [
+        "None for every field",
+        "noninteger scalar fields",
+        "out-of-domain values",
+        "wrong source identity/preparation",
+        "other policies",
+        "changed HP/core",
+        "unproven distance0 or4",
+        "ammo0 or1"
+      ],
+      "log": "default_policy_tests.log"
+    },
+    "public_scalar_artifacts": {
+      "default_policy_contract.py": {
+        "bytes": 3370,
+        "sha256": "0f0573c93a1e203c7847fea920e9e63468cb03ba75796ab333d2c5f459a75320"
+      },
+      "test_default_policy_contract.py": {
+        "bytes": 3545,
+        "sha256": "ed8a5fef945e06768bbbeedbdc6162fbd62b6d3218fa5e0c67c1ebaae8db34f2"
+      },
+      "default_policy_tests.log": {
+        "bytes": 1436,
+        "sha256": "da0509167b0f00c536706587c7fb3a1cb7a8794bacb92e6433bc06476fa11e53"
+      }
+    }
+  },
+  "public_scalar_contract": {
+    "file": "default_policy_contract.py",
+    "entry_point": "prove_fixed_spray_counter",
+    "unknown_policy": "Missing distance, source ammo, HP/core, identity or preparation is rejected. No PS1-choice inference. Unsupported conditions return no proof by exception; no guessed fallback.",
+    "other_resources": "Other candidate ammo and current EN are deliberately not required because the established strict dominance proof is independent of those values.",
+    "ammo_byte_domain": "The proof follows the source byte comparison including non-sentinel raw values2..254; it does not assert that values above source maximum8 are legitimate campaign resource states. A production owned-state validator may impose its stronger current<=maximum invariant."
+  }
+}
