@@ -1,0 +1,32 @@
+{
+  "review": "existing-source-and-screenshots-only",
+  "game_execution": false,
+  "card_contents_read": false,
+  "original_files_modified": false,
+  "sha256": {
+    "private/run006/requests.jsonl": "3b8fca8fb4754c0254911a210584b305df116246d4976b1b3d2cacea321c628e",
+    "private/run009/requests.jsonl": "26138c7f234bcd469de846d1ff1f7f468c30fdb88102766143c0ffa7752f18a1",
+    "private/run006/menu.png": "017a3d3d0edfe20aa5c3371452e112d1907f9b78e086ab836bf03414f8ee6ef0",
+    "private/run006/menu_save.png": "d0005fa669be066727643a6c1d49791f4eb25edafd133f805e808519596cca1f",
+    "private/run006/save_select.png": "ac1c45b4acf9be7e198889e511c8903378a56a900ee925d4d41f9c8ba9768367",
+    "private/run006/saved.png": "be86091c225ad87ceb9935b4ff568ed472428c72d89d9d6ef7181fcca97f0972",
+    "private/run006/save_system.png": "cead99d895dea9f780e0e0109a344963840ebfec1f32197bf25e145987792271",
+    "private/run007/load_result2.png": "b8f216d5d092b1eec7ccf254dedc317c8077eb2d88bef6aad97e5cefb0139634",
+    "private/run007/continue_loaded2.png": "b2339c4bc19808566267856d6cd6ee6854e12674bf147b68cceef1866b4bd036",
+    "private/owned-visual-normal001/completed-present.png": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5",
+    "private/owned-visual-square001/completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+    "public/software-only-port/validation.json": "84035fb3316905b4f95f5b4874c851b965a8d77746a255de400c27654f3f70ac",
+    "public/aarch64-cold-continue-validation.json": "9cac7ef33e2dad93216e6421c1d108fe457d2d649351b8b804c55075ec0566df",
+    "public/owned-visual-integration-v1/run_trial.py": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80",
+    "public/sfc-owned-trial/runtime_bridge.cpp": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e",
+    "public/sfc-owned-trial/owned_trial.cpp": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3",
+    "public/sfc-owned-trial/prepare_owned_source.py": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059",
+    "public/sfc-seed-contract/save-lifecycle.md": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2",
+    "public/sfc-state-persistence/README.md": "208458ad0d7a254e4d68e17c71866ad97766777d3f6a0b63ffbbfdd74a5357d0",
+    "psxrecomp/runtime/src/memcard.c": "06250e049ba5eeb4d003ae53955fed66143b622b2564971c0a5faa10495bff48",
+    "psxrecomp/runtime/src/sio.c": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+    "psxrecomp/runtime/src/savestate.c": "f2966b0a0dc3a41e9e9daf1727b6a2b87576c887ded814118f0d419c9efe21e8",
+    "psxrecomp/runtime/src/main.cpp": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "psxrecomp/runtime/include/savestate.h": "8e0f82add3cd0f10b50ea2acc6d08613b5aea410f5e1cd2e8069af1330930c84"
+  }
+}

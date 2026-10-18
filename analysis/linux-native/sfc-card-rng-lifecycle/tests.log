@@ -1,0 +1,7 @@
+12 pinned card/RNG source dependencies unchanged
+=== card RNG lifecycle debug ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected
+=== card RNG lifecycle optimized ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected
+=== card RNG lifecycle sanitized ===
+PASS 470088 checks; authenticated source read only; ordinary-card and boot policy candidate; runtime disconnected

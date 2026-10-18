@@ -1,0 +1,34 @@
+{
+  "schema": "srw-card-rng-lifecycle-source-evidence-v1",
+  "date": "2026-10-18",
+  "source_image_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_image_bytes": 1572864,
+  "reset_table_file_intervals_exclusive": [
+    [
+      65536,
+      65664
+    ],
+    [
+      65792,
+      65920
+    ],
+    [
+      66048,
+      66176
+    ]
+  ],
+  "files": {
+    "public/sfc-seed-contract/reset_seed.hpp": "bf1214fa6d2fba5a2face54e047b40d3c873d18200b8469ec4f536b218253221",
+    "public/sfc-seed-contract/reset_seed.cpp": "c950ac356186dd1874c8bb5c2a5b58f04260c5d0053a8dd9be582c05e8c5026b",
+    "public/sfc-seed-contract/save-lifecycle.md": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2",
+    "public/sfc-seed-contract/save-lifecycle-evidence.json": "564d9b6feac1ab4d3ea88332057eb83c23b20e746e76661b77454c06c2405f58",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.hpp": "9fc3d0f7913ffc0adc8a974b98bde2d65d2b3e6ceaeb7ce9110b5a6371019d69",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp": "166e079188e8e77a48a9597e99a46a04c455cbdb2c5456a857aae5501bc45b79",
+    "public/sfc-fixed-exchange/sha256.hpp": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+    "public/sfc-owned-trial/runtime_bridge.cpp": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e",
+    "public/sfc-owned-lethal-trial/runtime_bridge.cpp": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e",
+    "psxrecomp/runtime/src/memcard.c": "06250e049ba5eeb4d003ae53955fed66143b622b2564971c0a5faa10495bff48",
+    "psxrecomp/runtime/src/sio.c": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+    "public/portmaster-package/package_tool.py": "f2959096f0dce2c6962787e6ea1a82ecb3ea3785f5b0e9576f3564e525c8c528"
+  }
+}

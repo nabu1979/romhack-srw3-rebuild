@@ -1,0 +1,33 @@
+{
+  "schema": "srw-card-rng-lifecycle-validation-v1",
+  "date": "2026-10-18",
+  "policy_status": "candidate_not_adopted",
+  "runtime_connected": false,
+  "game_executed": false,
+  "original_saves_modified": false,
+  "source_image_read_static_only": true,
+  "getrandom_executed_in_tests": false,
+  "injected_entropy_only": true,
+  "independent_read_only_review": true,
+  "review_fixed": "Session copy/move/assignment deleted; semantic snapshots are separate test type.",
+  "review_unresolved_must_fix": false,
+  "failure_injection": "Before each storage phase, not kernel short-write/EINTR/power-cut injection.",
+  "post_rename_retry_test": true,
+  "checks_each": 470088,
+  "modes": [
+    "O0",
+    "O2/NDEBUG",
+    "O1 ASan+UBSan"
+  ],
+  "total_checks": 1410264,
+  "host": "x86_64",
+  "actual_big_endian_execution": false,
+  "le_wire_virtual_big_endian_scalar_test": true,
+  "lsan_enabled": false,
+  "tests_log_sha256": "09a4a1322efbb7b1b462ee8f1cf6c0b989680e64e960ff353ed1581a72cf40e7",
+  "binaries": {
+    "public/sfc-card-rng-lifecycle/.build/test-debug": "426d10582d19e9a517cbb4a68aaee7a5d08fa6da270b09111e315c693a63dfbd",
+    "public/sfc-card-rng-lifecycle/.build/test-optimized": "5222f6b8e8c5b36183e95ab3138bc1e5236dcb378e08de63c4ed5a0d04e6380f",
+    "public/sfc-card-rng-lifecycle/.build/test-sanitized": "79548e067184ae8a975b7d3390728f52081bda1e6e0c437f4bf8d24b29e6e8c8"
+  }
+}
