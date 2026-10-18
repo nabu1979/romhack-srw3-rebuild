@@ -58,7 +58,7 @@ nonaliasing with actor, campaign, script, host-state and VM-stack storage.
 Map/actor reads must also be in bounds before they occur: some original helpers
 read before their own coordinate checks. Existing geometry checks remain needed.
 
-## Conditions still required by the functional owner
+## Conditions for a full child-completion guarantee
 
 - Authenticate the current script buffer, exact main call stack, and the entire
   finite root/child code, not only the on-disc filename or prior file hash.
@@ -75,9 +75,20 @@ read before their own coordinate checks. Existing geometry checks remain needed.
   closes the child-script mutation/completion structure, not all attack-menu
   ownership or runtime eligibility.
 
-Under those conditions the child loops are finite and the reviewed code does
-not write actor/campaign state or call the main VM. The conditions themselves
-are not yet enforced by a native guard. Production battle rejection remains.
+Under those conditions the child loops are finite. This is a conditional visual
+completion argument, not a new requirement to re-prove the whole renderer
+scheduler before ordinary action ownership can advance.
+
+An action token that leaves the original task untouched can preserve actor
+ownership using authenticated current scripts, storage nonaliasing, exact
+original main call/return and actor/slot agreement. It does not promise that
+the renderer will complete: if the original wait does not return, the token
+remains pending and grants no admission. Renderer allocation success and
+absence of all other signal writers are only required for the stronger complete
+visual-termination claim; they are not automatically new product requirements.
+The reviewed child handlers do not write actor/campaign state or invoke the
+main VM within their qualified storage domain. Production battle rejection
+remains until the full action-token path is implemented.
 
 ## Verification
 
