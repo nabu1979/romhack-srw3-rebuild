@@ -68,3 +68,11 @@ PortMaster形式の起動scriptと `srw3/` フォルダを用意し、CPU別bina
 - 次の技術gateはruntime全体のaarch64リンク、target sysroot/SDL2依存、overlay compiler/cache ABI、実機表示・入力・保存保持。クロスobject成功を端末動作成功と混同しない。
 
 実測: `aarch64-game-objects-validation.json`、`aarch64-module-validation.json`。初回prepared-input compileでinclude path不足が出たため、sfc-core header pathを明示して再実行し成功した。ゲームデータの変更はない。
+
+## 2026-10-18 ARM64 runtimeリンク到達
+
+Debian公式依存をSHA256検証・隔離展開し、UI生成CとOpenBIOS・runtime全体のARM64リンクに成功。ELF64 AArch64 PIE、154,179,136 bytes、SHA256 `e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a`。直接GL dependency/undefined GL symbolなし。readelfだけで47共有依存closureを解決した。ARM実行はこの時点では未確認。
+
+`aarch64-runtime-validation.json` と `arm64-runtime-packages.lock.json` に構成を保存した。現在のELFはGLIBC_2.38を要求し、古いCFW向け配布基盤ではない。SDL2 multiarch header不足と、隔離sysrootのlibc/libm linker script絶対参照を修正した。runtime-rootをsysrootとし、内部lib→usr/lib、target library優先探索を使用。ホストOSの設定は変えていない。
+
+x86 GL-free版の追加回帰では、コピーした開発savestateから敵attack/counterを実行し、GM HP900→564、敵800→474、次敵promptとGM HP保持を確認。`software-only-port/battle-regression.json`。これは限定的な開発state回帰で、実機音声/表示や全戦闘状態一致は未検証。

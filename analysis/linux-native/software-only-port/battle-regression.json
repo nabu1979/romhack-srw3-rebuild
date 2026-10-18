@@ -1,0 +1,387 @@
+{
+  "date_utc": "2026-10-18",
+  "runtime_sha256": "627bce82ac0dc6928d1bf4eb2105a7d999d064638eb94b6d1e5cd07757aa4155",
+  "scenario": "x86 GL-free regression from copied baseline development savestate slot7, same UI input",
+  "input_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "renderer": "software",
+  "SDL_VIDEO": "dummy",
+  "SDL_AUDIO": "dummy",
+  "battle_observations": {
+    "GM_HP_before": 900,
+    "GM_HP_after": 564,
+    "enemy_HP_before": 800,
+    "enemy_HP_after": 474,
+    "next_enemy_prompt": true,
+    "GM_HP_retained": 564
+  },
+  "screenshots": {
+    "before_battle.png": {
+      "sha256": "1f65b9b66e2ac62ab62d68f361c3397de616dafc79b543d02ea03adef5bdf2b1",
+      "width": 320,
+      "height": 230
+    },
+    "battle_mid.png": {
+      "sha256": "48faa6429c5595b8d4f445a22c30c2fa6929d477775d7f889f700d80b5a4e231",
+      "width": 320,
+      "height": 230
+    },
+    "battle_damage.png": {
+      "sha256": "74c3880706cc8e1a22b0a99ed5ee1e94ecb6c36aeb83672fc565023d3ddd0611",
+      "width": 320,
+      "height": 230
+    },
+    "after_battle.png": {
+      "sha256": "b1e03714c15bc2b7ebc78d0f00e74c06d3883e353c2fcae05a98a97df56c5fff",
+      "width": 320,
+      "height": 230
+    }
+  },
+  "fallback": {
+    "dirty_ram_stats": {
+      "id": 1,
+      "ok": true,
+      "blocks_run": 67541,
+      "insns_run": 366686,
+      "aborts": 0,
+      "guard_yields": 0,
+      "native_handoffs": 10072,
+      "dirty_bitmap": "0x00006FFF",
+      "per_pc": [
+        {
+          "pc": "0x0010BE28",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BE28"
+        },
+        {
+          "pc": "0x0010BEC8",
+          "hits": 3,
+          "insns": 6,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000DFC0",
+          "hits": 28200,
+          "insns": 112800,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000357C",
+          "hits": 9400,
+          "insns": 28200,
+          "entries": 9400,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x0000282C"
+        },
+        {
+          "pc": "0x0015E174",
+          "hits": 1,
+          "insns": 11,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800D4708"
+        },
+        {
+          "pc": "0x0010BE18",
+          "hits": 2,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010A64C",
+          "hits": 1,
+          "insns": 2,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000281C",
+          "hits": 19472,
+          "insns": 30216,
+          "entries": 19472,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x000027EC"
+        },
+        {
+          "pc": "0x0010BE08",
+          "hits": 2,
+          "insns": 6,
+          "entries": 2,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BB68"
+        },
+        {
+          "pc": "0x0010BEA0",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BEA0"
+        },
+        {
+          "pc": "0x0015D9B4",
+          "hits": 1,
+          "insns": 157,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80054308"
+        },
+        {
+          "pc": "0x0015DA54",
+          "hits": 25,
+          "insns": 638,
+          "entries": 25,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800A52C8"
+        },
+        {
+          "pc": "0x0010BE90",
+          "hits": 2,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000DFD4",
+          "hits": 9400,
+          "insns": 37600,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010A61C",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010A61C"
+        },
+        {
+          "pc": "0x0010BED4",
+          "hits": 3,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010BE80",
+          "hits": 2,
+          "insns": 6,
+          "entries": 2,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BB58"
+        },
+        {
+          "pc": "0x0010A658",
+          "hits": 1,
+          "insns": 4,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010A658"
+        },
+        {
+          "pc": "0x0015DDF4",
+          "hits": 3,
+          "insns": 96,
+          "entries": 3,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800589BC"
+        },
+        {
+          "pc": "0x0015DD00",
+          "hits": 1014,
+          "insns": 21294,
+          "entries": 1014,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80069AF4"
+        },
+        {
+          "pc": "0x0000DFAC",
+          "hits": 9400,
+          "insns": 37600,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010BE60",
+          "hits": 3,
+          "insns": 15,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0015DAAC",
+          "hits": 3,
+          "insns": 72,
+          "entries": 3,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80086614"
+        }
+      ],
+      "per_pc_matching": 23,
+      "per_pc_skipped": 0,
+      "per_pc_emitted": 23,
+      "dirty_bitmap_words": [
+        "0x00006FFF",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0xC0000020",
+        "0x00000000",
+        "0x00000000",
+        "0x001E3C78",
+        "0x07F00000",
+        "0xFFFFFFFF",
+        "0x0000FFFF"
+      ],
+      "text_native_blocked": 38,
+      "text_diverged_pages": 0,
+      "text_exact_mismatches": 37,
+      "text_exact_last_range": "0x0010BE08",
+      "text_exact_last_len": 112,
+      "text_exact_last_mismatch": "0x0010BE28",
+      "text_exact_last_live": 0,
+      "text_exact_last_ref": 108,
+      "text_modified_bitmap_words": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000C00",
+        "0x1800063C",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ],
+      "text_diverged_bitmap_words": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ]
+    },
+    "overlay_loader_status": {
+      "id": 1,
+      "ok": true,
+      "active": 1,
+      "registered": 0,
+      "regions_checked": 4,
+      "last_crc": "0x00000000",
+      "file_found": 0,
+      "game_id": "SLPS-02530",
+      "last_msg": "",
+      "checked": [
+        "0x0015D000",
+        "0x00000000",
+        "0x0000D000",
+        "0x0015E000"
+      ],
+      "regions": 0,
+      "loads": 0,
+      "invalidations": 0,
+      "revalidations": 0,
+      "unregistered_funcs": 0,
+      "dispatch_native": 0,
+      "dispatch_interp_fallback": 76941,
+      "stale_blocked": 0,
+      "last_write_pc": "0x00000000",
+      "last_write_addr": "0x00000000",
+      "last_write_size": 0,
+      "r0_valid": 0,
+      "r0_writes_since_invalid": 0,
+      "r0_fn_lo": "0x00000000",
+      "r0_fn_hi": "0x00000000",
+      "r0_crc_live": "0x00000000",
+      "reval_attempts": 0,
+      "reval_crc_miss": 0,
+      "last_reval_crc": "0x00000000",
+      "gen_fastpath": 0,
+      "range_links": 0,
+      "range_index_overflow": 0,
+      "lazy_manifests": 0,
+      "lazy_manifest_overflow": 0,
+      "candidate_overflow": 0,
+      "pair_aliases": 0,
+      "segment_alias_interp": 75872,
+      "segment_native": 0,
+      "irq_need_defer": 0,
+      "irq_need_delivery": 0,
+      "irq_skip_none": 0,
+      "irq_skip_sr": 0,
+      "irq_skip_cooldown": 0,
+      "irq_skip_nested": 0,
+      "image_warm_loaded": 0,
+      "image_warm_pending": 0
+    }
+  },
+  "quit_response": "emu busy or frozen",
+  "process_exit": 0,
+  "limits": [
+    "Development savestate regression, not a new game save/load test",
+    "One attack and counter only",
+    "No full state comparison",
+    "No actual sound, hardware display, or controller test",
+    "Not ARM execution"
+  ]
+}

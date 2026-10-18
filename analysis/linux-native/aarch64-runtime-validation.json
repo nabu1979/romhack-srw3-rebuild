@@ -1,0 +1,923 @@
+{
+  "date_utc": "2026-10-18",
+  "executed": false,
+  "configuration": "Debian cross-link experiment; SDL2, software GPU, OpenGL/Vulkan/UI/netplay/rewind OFF",
+  "executable": {
+    "machine": "AArch64",
+    "needed": [
+      "libcrypto.so.3",
+      "libSDL2-2.0.so.0",
+      "libz.so.1",
+      "libwebpdecoder.so.3",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "version_requirements": [
+      "CXXABI_1.3",
+      "CXXABI_1.3.13",
+      "CXXABI_1.3.3",
+      "CXXABI_1.3.5",
+      "CXXABI_1.3.8",
+      "CXXABI_1.3.9",
+      "GCC_3.0",
+      "GCC_4.5.0",
+      "GLIBCXX_3.4",
+      "GLIBCXX_3.4.11",
+      "GLIBCXX_3.4.14",
+      "GLIBCXX_3.4.18",
+      "GLIBCXX_3.4.19",
+      "GLIBCXX_3.4.20",
+      "GLIBCXX_3.4.21",
+      "GLIBCXX_3.4.22",
+      "GLIBCXX_3.4.26",
+      "GLIBCXX_3.4.29",
+      "GLIBCXX_3.4.30",
+      "GLIBC_2.17",
+      "GLIBC_2.29",
+      "GLIBC_2.32",
+      "GLIBC_2.33",
+      "GLIBC_2.34",
+      "GLIBC_2.35",
+      "GLIBC_2.38",
+      "OPENSSL_3.0.0",
+      "ZLIB_1.2.0"
+    ],
+    "sha256": "e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a",
+    "bytes": 154179136
+  },
+  "interpreter": "/lib/ld-linux-aarch64.so.1",
+  "runpath": [
+    "/usr/lib/aarch64-linux-gnu"
+  ],
+  "dependency_closure": {
+    "libcrypto.so.3": {
+      "machine": "AArch64",
+      "needed": [
+        "libz.so.1",
+        "libzstd.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.25",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38",
+        "OPENSSL_3.0.0",
+        "OPENSSL_3.0.3",
+        "OPENSSL_3.0.8",
+        "OPENSSL_3.0.9",
+        "OPENSSL_3.1.0",
+        "OPENSSL_3.2.0",
+        "OPENSSL_3.3.0",
+        "OPENSSL_3.4.0",
+        "OPENSSL_3.5.0"
+      ],
+      "sha256": "ad2d83bfb64c15110615fbee4161ee2cbe890abe0c924c459f63f89d4085940d",
+      "bytes": 6302952
+    },
+    "libSDL2-2.0.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libasound.so.2",
+        "libm.so.6",
+        "libpulse.so.0",
+        "libsamplerate.so.0",
+        "libX11.so.6",
+        "libXext.so.6",
+        "libXcursor.so.1",
+        "libXi.so.6",
+        "libXfixes.so.3",
+        "libXrandr.so.2",
+        "libXss.so.1",
+        "libdrm.so.2",
+        "libgbm.so.1",
+        "libwayland-egl.so.1",
+        "libwayland-client.so.0",
+        "libwayland-cursor.so.0",
+        "libxkbcommon.so.0",
+        "libdecor-0.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.29",
+        "GLIBC_2.32",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "6e4be9d6b75dc75e7ed44b61d681649e4fc0389182f50350f980ee8105bf62fa",
+      "bytes": 1995520
+    },
+    "libz.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "ZLIB_1.2.0",
+        "ZLIB_1.2.0.2",
+        "ZLIB_1.2.0.8",
+        "ZLIB_1.2.12",
+        "ZLIB_1.2.2",
+        "ZLIB_1.2.2.3",
+        "ZLIB_1.2.2.4",
+        "ZLIB_1.2.3.3",
+        "ZLIB_1.2.3.4",
+        "ZLIB_1.2.3.5",
+        "ZLIB_1.2.5.1",
+        "ZLIB_1.2.5.2",
+        "ZLIB_1.2.7.1",
+        "ZLIB_1.2.9"
+      ],
+      "sha256": "6fe00acadf8119ff245855e5dcc7f26c6c0ffaf4bfa2baa88feab58f23727d65",
+      "bytes": 133600
+    },
+    "libwebpdecoder.so.3": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.34"
+      ],
+      "sha256": "9051c0658f450b6817821d388125738c635ae94421695ec0c8749bc5ac614fc9",
+      "bytes": 199088
+    },
+    "libstdc++.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ],
+      "version_requirements": [
+        "CXXABI_1.3",
+        "CXXABI_1.3.1",
+        "CXXABI_1.3.10",
+        "CXXABI_1.3.11",
+        "CXXABI_1.3.12",
+        "CXXABI_1.3.13",
+        "CXXABI_1.3.14",
+        "CXXABI_1.3.15",
+        "CXXABI_1.3.2",
+        "CXXABI_1.3.3",
+        "CXXABI_1.3.4",
+        "CXXABI_1.3.5",
+        "CXXABI_1.3.6",
+        "CXXABI_1.3.7",
+        "CXXABI_1.3.8",
+        "CXXABI_1.3.9",
+        "CXXABI_TM_1",
+        "GCC_3.0",
+        "GCC_3.3",
+        "GCC_4.2.0",
+        "GCC_4.5.0",
+        "GLIBCXX_3.4",
+        "GLIBCXX_3.4.1",
+        "GLIBCXX_3.4.10",
+        "GLIBCXX_3.4.11",
+        "GLIBCXX_3.4.12",
+        "GLIBCXX_3.4.13",
+        "GLIBCXX_3.4.14",
+        "GLIBCXX_3.4.15",
+        "GLIBCXX_3.4.16",
+        "GLIBCXX_3.4.17",
+        "GLIBCXX_3.4.18",
+        "GLIBCXX_3.4.19",
+        "GLIBCXX_3.4.2",
+        "GLIBCXX_3.4.20",
+        "GLIBCXX_3.4.21",
+        "GLIBCXX_3.4.22",
+        "GLIBCXX_3.4.23",
+        "GLIBCXX_3.4.24",
+        "GLIBCXX_3.4.25",
+        "GLIBCXX_3.4.26",
+        "GLIBCXX_3.4.27",
+        "GLIBCXX_3.4.28",
+        "GLIBCXX_3.4.29",
+        "GLIBCXX_3.4.3",
+        "GLIBCXX_3.4.30",
+        "GLIBCXX_3.4.31",
+        "GLIBCXX_3.4.32",
+        "GLIBCXX_3.4.33",
+        "GLIBCXX_3.4.4",
+        "GLIBCXX_3.4.5",
+        "GLIBCXX_3.4.6",
+        "GLIBCXX_3.4.7",
+        "GLIBCXX_3.4.8",
+        "GLIBCXX_3.4.9",
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.25",
+        "GLIBC_2.32",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.36",
+        "GLIBC_2.38"
+      ],
+      "sha256": "fff1f0050a33ddf29c44634c7639ac16e2573a61e3daab4fcc4c007b432ccf19",
+      "bytes": 2502136
+    },
+    "libm.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.31",
+        "GLIBC_2.32",
+        "GLIBC_2.35",
+        "GLIBC_2.38",
+        "GLIBC_2.39",
+        "GLIBC_2.40",
+        "GLIBC_2.41",
+        "GLIBC_ABI_DT_RELR",
+        "GLIBC_PRIVATE"
+      ],
+      "sha256": "a8afb2d1f4a0c5e14c0fc82f794ec839eafe29738907aa92895410f57630bbe2",
+      "bytes": 591960
+    },
+    "libgcc_s.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6"
+      ],
+      "version_requirements": [
+        "GCC_11.0",
+        "GCC_13.0.0",
+        "GCC_14.0",
+        "GCC_14.0.0",
+        "GCC_3.0",
+        "GCC_3.3",
+        "GCC_3.3.1",
+        "GCC_3.4",
+        "GCC_3.4.2",
+        "GCC_3.4.4",
+        "GCC_4.0.0",
+        "GCC_4.2.0",
+        "GCC_4.3.0",
+        "GCC_4.5.0",
+        "GCC_4.7.0",
+        "GCC_7.0.0",
+        "GLIBC_2.0",
+        "GLIBC_2.17",
+        "GLIBC_2.34",
+        "GLIBC_2.35"
+      ],
+      "sha256": "9a146967dc38c3820c5dc21c3209812655f66b6551264072b187bd0e787947e0",
+      "bytes": 133768
+    },
+    "libc.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.18",
+        "GLIBC_2.22",
+        "GLIBC_2.23",
+        "GLIBC_2.24",
+        "GLIBC_2.25",
+        "GLIBC_2.26",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.30",
+        "GLIBC_2.31",
+        "GLIBC_2.32",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.35",
+        "GLIBC_2.36",
+        "GLIBC_2.38",
+        "GLIBC_2.39",
+        "GLIBC_2.41",
+        "GLIBC_ABI_DT_RELR",
+        "GLIBC_PRIVATE"
+      ],
+      "sha256": "70fa4c4cf57eabeb96097cce47582d02379c4cd1de3db3e98ade4dd7089a1b13",
+      "bytes": 1716616
+    },
+    "libzstd.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.34"
+      ],
+      "sha256": "1279c4edfbfb08878b5b7fb40d392c1bdc9b30100d9b7a019d4aefaf10d2046c",
+      "bytes": 723048
+    },
+    "ld-linux-aarch64.so.1": {
+      "machine": "AArch64",
+      "needed": [],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.34",
+        "GLIBC_2.35",
+        "GLIBC_PRIVATE"
+      ],
+      "sha256": "1b882eddacd494b060413a8aa4f0a4754ee3f84775e68cecbf8a86092b59cca6",
+      "bytes": 201344
+    },
+    "libasound.so.2": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "9f8d4335961d3cacb1329bf2b94ba04248dfd729e1c99cc12c49e14f078f5bde",
+      "bytes": 1182272
+    },
+    "libpulse.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libpulsecommon-17.0.so",
+        "libm.so.6",
+        "libdbus-1.so.3",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.32",
+        "GLIBC_2.34"
+      ],
+      "sha256": "57bd9845c86e0a2ebae67c7a3fdafb4c86de538ed8425c362dcd7d6f9414b8e8",
+      "bytes": 396352
+    },
+    "libsamplerate.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "46179ed56dd2986661925cbcb7ab48f5863655c1e4c717330c49286dd20782c6",
+      "bytes": 1509792
+    },
+    "libX11.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libxcb.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.26",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "94938979e2e2030f3471823a186eec66f994b128125ea2f4b4c18b502444b0a0",
+      "bytes": 1395344
+    },
+    "libXext.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "1c169c283fde27467ad2dc72e7efafe99881c973bb32f8779e02718b6027b651",
+      "bytes": 134768
+    },
+    "libXcursor.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libXrender.so.1",
+        "libXfixes.so.3",
+        "libX11.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.38"
+      ],
+      "sha256": "69a0a80908bbd066a8f28a771047e827645738c25d89a7ba1d1eef7e0aaddf43",
+      "bytes": 68288
+    },
+    "libXi.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libX11.so.6",
+        "libXext.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "9acd854a82b89ad8e5287655d1f6e853eb211dbcc5225b9cee0288f7710bf761",
+      "bytes": 67968
+    },
+    "libXfixes.so.3": {
+      "machine": "AArch64",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "6d8be637030dca8c9438bbe08874f0e93ba0f561732f3b1882767d9ed8557ac5",
+      "bytes": 67728
+    },
+    "libXrandr.so.2": {
+      "machine": "AArch64",
+      "needed": [
+        "libXext.so.6",
+        "libXrender.so.1",
+        "libX11.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "6c7d7daf03a9152be52a0666ac379922605414d77a5b85b32803e907fd2dd2b2",
+      "bytes": 67864
+    },
+    "libXss.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libX11.so.6",
+        "libXext.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "c683ed386e09bd5ab0045b39d1f261d8ef9801fc8e6089d9be2aea3ebde15e6f",
+      "bytes": 67752
+    },
+    "libdrm.so.2": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.33",
+        "GLIBC_2.38"
+      ],
+      "sha256": "537fa6aaa3f5f9337739aa8719a9aa30b3bd0424524e54c862d732ffe3e24803",
+      "bytes": 133976
+    },
+    "libgbm.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libdrm.so.2",
+        "libexpat.so.1",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.33",
+        "GLIBC_2.34"
+      ],
+      "sha256": "be5b6bfb7bc1ff831ca329c771ad19c761c7c4538bf8b010cd418c2f06218808",
+      "bytes": 67936
+    },
+    "libwayland-egl.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "f9d701f18fe0cebf561da071e84fcdbd2387c21793f03233a64d72fceecb409c",
+      "bytes": 67472
+    },
+    "libwayland-client.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libffi.so.8",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.28",
+        "GLIBC_2.38"
+      ],
+      "sha256": "0c9584043ee044fbd6e23b00c3e04ec05c195a60fcec689a275065f15cb96670",
+      "bytes": 69016
+    },
+    "libwayland-cursor.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libwayland-client.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.28"
+      ],
+      "sha256": "5320a163cc70dadbd77b1cc52171030e3f4946aea97eab865d5738be41fb2d43",
+      "bytes": 80704
+    },
+    "libxkbcommon.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.33",
+        "GLIBC_2.38"
+      ],
+      "sha256": "5c0339c4f349659393c1650cedbddddce7112ca5b9b884bef1f94d3ccc201380",
+      "bytes": 330464
+    },
+    "libdecor-0.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libwayland-client.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "ffe467568ba9f19dc7073860dee9945144b117246e38f93cdd07f64a9196c5d9",
+      "bytes": 67912
+    },
+    "libpulsecommon-17.0.so": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libsndfile.so.1",
+        "libdbus-1.so.3",
+        "libX11-xcb.so.1",
+        "libX11.so.6",
+        "libxcb.so.1",
+        "libsystemd.so.0",
+        "libasyncns.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.29",
+        "GLIBC_2.32",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "6e4df05ca310331d23cf9cf585bd0df3a71171b0f486544c901f03c75fc95967",
+      "bytes": 592072
+    },
+    "libdbus-1.so.3": {
+      "machine": "AArch64",
+      "needed": [
+        "libsystemd.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.25",
+        "GLIBC_2.28",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.38"
+      ],
+      "sha256": "33dc83ad1eb603068542245eab12d67bca6c6f8323c08fe4600ef3b0868966af",
+      "bytes": 395416
+    },
+    "libxcb.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libXau.so.6",
+        "libXdmcp.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.33",
+        "GLIBC_2.38"
+      ],
+      "sha256": "e8ede627b1ff9101854931904ee57a7c19ed2a359fa7bc2fb9522cf923950210",
+      "bytes": 199640
+    },
+    "libXrender.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "33fe5e2aefc2e3b63699cc856a6703a871b6f54f8d187ce0424fae64042af102",
+      "bytes": 68080
+    },
+    "libexpat.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.25",
+        "GLIBC_2.36"
+      ],
+      "sha256": "fce86854472200d93318ae3fa39333025381e769cd1980810f804e49529fed48",
+      "bytes": 198848
+    },
+    "libffi.so.8": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.27"
+      ],
+      "sha256": "f0527ef7efeaf85fc2f5855d68fddb63bf7b3b90f1228c6b49fb6020b0dca490",
+      "bytes": 68088
+    },
+    "libsndfile.so.1": {
+      "machine": "AArch64",
+      "needed": [
+        "libFLAC.so.14",
+        "libvorbis.so.0",
+        "libvorbisenc.so.2",
+        "libopus.so.0",
+        "libogg.so.0",
+        "libmpg123.so.0",
+        "libmp3lame.so.0",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.33",
+        "GLIBC_2.38"
+      ],
+      "sha256": "2e53722ccc874d2d7b7885bf7df4d0cbfbb66d7d25b4dc6d87286fbf6bf76d45",
+      "bytes": 595104
+    },
+    "libX11-xcb.so.1": {
+      "machine": "AArch64",
+      "needed": [],
+      "version_requirements": [],
+      "sha256": "3827c0df48c2fbcaecc42531a90cda1ce20744e9bad813170b1e3bcf2413e094",
+      "bytes": 67296
+    },
+    "libsystemd.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libcap.so.2",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.25",
+        "GLIBC_2.26",
+        "GLIBC_2.27",
+        "GLIBC_2.28",
+        "GLIBC_2.30",
+        "GLIBC_2.32",
+        "GLIBC_2.33",
+        "GLIBC_2.34",
+        "GLIBC_2.35",
+        "GLIBC_2.36",
+        "GLIBC_2.38",
+        "GLIBC_2.39"
+      ],
+      "sha256": "e3ecd5cf99aa5a9aa88422ab21bde152e998be07b38ebed7ac20cc7d2dd6fe8f",
+      "bytes": 1186360
+    },
+    "libasyncns.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.32",
+        "GLIBC_2.34"
+      ],
+      "sha256": "492999b3b31e980cda7336510a4c2410e6dde4eb2406328efde283a4eb5bd10e",
+      "bytes": 67440
+    },
+    "libXau.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.25",
+        "GLIBC_2.33"
+      ],
+      "sha256": "66ba1611449064d4beb81d33d9200eed4cfad41771dbbf38895774690c29bb26",
+      "bytes": 67752
+    },
+    "libXdmcp.so.6": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.36"
+      ],
+      "sha256": "d2374e9168c2d221a527088b18781cd11da9735b8053b8231359f4fe11428298",
+      "bytes": 67728
+    },
+    "libFLAC.so.14": {
+      "machine": "AArch64",
+      "needed": [
+        "libogg.so.0",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.33",
+        "GLIBC_2.34"
+      ],
+      "sha256": "e766917a53fe2f4cb588147ebe2cea59cfd316869541781068568bfbbd15cddd",
+      "bytes": 395216
+    },
+    "libvorbis.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libogg.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29"
+      ],
+      "sha256": "e81cebb7af0fe3e7cef50f280d701a83dcca34d4e90b293a74ab68a1656d218d",
+      "bytes": 198584
+    },
+    "libvorbisenc.so.2": {
+      "machine": "AArch64",
+      "needed": [
+        "libvorbis.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "11b9bcb2cb6fedc81e29da115aeb8ceac44acc3c8c121d9deb95d30d2413d462",
+      "bytes": 722936
+    },
+    "libopus.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29"
+      ],
+      "sha256": "7dcca79810c46e4a8e0ce2b337565007c9e856fc0c9741e74fe0156be118cce9",
+      "bytes": 3475960
+    },
+    "libogg.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17"
+      ],
+      "sha256": "faac9822d3667bbf735633005142ab314a62a00c1bc6c33acb97bc0cc5c17c23",
+      "bytes": 67440
+    },
+    "libmpg123.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.29",
+        "GLIBC_2.33"
+      ],
+      "sha256": "165e8bb3b5f5fade01c7a1be6194083c9cf4e0e956c79715dd6fb80387d4d403",
+      "bytes": 332104
+    },
+    "libmp3lame.so.0": {
+      "machine": "AArch64",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.29",
+        "GLIBC_2.38"
+      ],
+      "sha256": "8a0787f844e8c8ad3e2d3861625e406fae6b3670a6c95bf9ce940b9dded42588",
+      "bytes": 329696
+    },
+    "libcap.so.2": {
+      "machine": "AArch64",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "version_requirements": [
+        "GLIBC_2.17",
+        "GLIBC_2.33",
+        "GLIBC_2.38"
+      ],
+      "sha256": "2d74e5a4d536311c2e84d1603edb4c8dd7cdfaa92f1305ec4e317edcd062ddec",
+      "bytes": 67792
+    }
+  },
+  "unresolved": [],
+  "direct_opengl_dependency": false,
+  "undefined_gl_symbols": [],
+  "limitations": [
+    "No ARM execution",
+    "Not a PortMaster release ABI",
+    "No handheld performance/input/display verification",
+    "Interpreter fallback remains; no full-AOT claim",
+    "SFC/skip independent modules are not linked into game behavior"
+  ]
+}
