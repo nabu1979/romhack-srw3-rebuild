@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-18",
+  "architecture": "x86_64",
+  "optimization": "O2",
+  "executable_objects_recompiled": 447,
+  "binary_sha256": "6d621307bdbcaf34c37b1920f777fb828842c00b481ae76ccd6429f6aa8dbdbc",
+  "original_sources_and_debug_binary_unchanged": true,
+  "five_frame_synthetic_press": {
+    "admitted": false,
+    "normal_battle_continued": true,
+    "audit_events": 0,
+    "explanation": "Existing host guard refuses pending synthetic override at begin; not a physical-controller test"
+  },
+  "one_frame_synthetic_press": {
+    "begin": 1,
+    "normal_end": 1,
+    "cancel": 0,
+    "observed_active_wall_seconds": 11.020393207,
+    "observed_active_child_cpu_seconds": 11.08,
+    "timestamp_sampling_seconds": 1,
+    "present_request_held": true,
+    "present_seq_before": 1,
+    "present_seq_after": 2,
+    "exit_code": 0
+  },
+  "previous_debug_observed_active_seconds": 38.175,
+  "cross_run_timing_is_approximate": true,
+  "production_skip_complete": false,
+  "remaining": "Reduce CPU-bound original wait-loop cost without skipping stateful work; ARM and physical inputs unverified"
+}
