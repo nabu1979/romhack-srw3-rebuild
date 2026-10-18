@@ -1,0 +1,45 @@
+{
+  "schema": "srw-card-bridge-validation-v1",
+  "date_utc": "2026-10-18",
+  "scope": "independent authored ordinary-card bridge and native composition recipe; source-only inputs and synthetic host tests",
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan UBSan"
+  ],
+  "pure_checks_each_mode": 12694,
+  "native_stub_checks_each_mode": 438,
+  "cpp_checks_total": 39396,
+  "source_identity_and_control_checks": 45,
+  "source_files_pinned": 11,
+  "critical_boot_spans": 10,
+  "recipe_tests": 3,
+  "exact_reverse": true,
+  "native_occurrences_before": 2,
+  "native_occurrences_after": 2,
+  "game_run": false,
+  "game_build": false,
+  "runtime_connected": false,
+  "guest_observer_added": false,
+  "card_io_performed": false,
+  "save_data_reproduced": false,
+  "originals_preserved": true,
+  "native_test_bootstrap_only": true,
+  "product_boot_policy_connected": false,
+  "native_map_ui_verification_pending": true,
+  "transitive_helper_proof_complete": false,
+  "independent_review_fixes": [
+    "current Lifetime card serial before every active seam",
+    "reject unleased bookkeeping merge",
+    "bind SYS staging read to immediate mode0 apply",
+    "pre-effect call overflow and return prefix escape checks",
+    "source-qualified indexed-call after-state verification",
+    "pin save selection direct handler",
+    "reject premature Save cache acknowledgment"
+  ],
+  "remaining": [
+    "Native staged shard/backend composition and ordinary UI Save/No/title/SYS-load execution",
+    "Unknown encounters retain existing profile/source guards and fail closed",
+    "Platform entropy/next-boot policy remains a separately reviewed candidate"
+  ]
+}

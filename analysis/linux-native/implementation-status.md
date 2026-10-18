@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 19:21 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 20:01 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -50,3 +50,11 @@ The normal-card path now has a tested boot-lifetime RNG candidate and a pure reu
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.
 
 Original game data, generated game C, binaries, screenshots, and saved states remain private. The old stopped Redux monitoring test has not been resumed. The new runtime still has interpreter fallback; neither complete AOT coverage nor full game completion is claimed.
+
+## Shared running Session and ordinary card continuity (20:01 UTC)
+
+A new shared Lifetime now owns the one running SFC ring, battle publication and card-operation leases. The fixed initial rifle exchange completed with boot=1, publication=1 and cleanup=1. The second native composition replaced only VM shard122 and added two card bridge translation units (470 linked objects, 467 reused); source and original object hashes stayed unchanged.
+
+In one x86-64 process, normal Save completed twice, then choosing No returned to the title and CONTINUE loaded the campaign into the normal map. The unit menu accepted normal input and the process exited0. Host counts remained boot=1, publication=1, completed battle=1, save=2, load=1. Each card callback internally checked the full ring, boot generation and publication count stayed unchanged. There was no post-admission snapshot restore or seed reinjection. See `sfc-profile-card-build/native-validation.json`. The first Save was followed by Yes while correcting the test controller direction; the second Save preceded the verified No/title/CONTINUE route.
+
+This still uses an explicit one-time test ring and source-qualified initial rifle profile. Platform-entropy production boot, arbitrary encounter/outcome coverage and other weapon adapters are not claimed by this result. `sfc-profile-production-boot-plan/README.md` describes the separate candidate and its durability/error boundaries. No custom RNG bytes are added to original cards.

@@ -1,0 +1,69 @@
+{
+  "schema": "srw-card-bridge-source-v1",
+  "source_only": true,
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/generated/SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "private/sfc-gundam-rifle-prepared003/SLPS_025.30_full_122.c": "519d50efb59552995e611c504b92cc91ea9c00e1ea6acb7211c96a3839e92d07",
+    "private/sfc-gundam-rifle-native-o2-v3/main.cpp": "27e1f06c0291188a66a1f08c183f4d495b75dd6a72684900cfe94c9d1d9e1176",
+    "public/sfc-profile-session/profile_session.hpp": "00f91dbc3e4e08d8de1d6df9df4e9e630654dd7b1e0292e8fabc4f0ff0983d6d",
+    "public/sfc-profile-session/profile_session.cpp": "4d28f236ba511cb935f3dcf9ae3b8997d8184b223e98af173f3806f00b880fb8",
+    "public/sfc-profile-rifle-adapter/runtime_bridge.hpp": "3789fad84967d3e079205b8da1a6e2c86e477c7626ff90c7228f7b2bcc734d15",
+    "public/sfc-profile-rifle-adapter/runtime_bridge.cpp": "cf0f54891fae8c33b2dbd3a2fa3fffcf92e75397c9500dd71df0e1418265728c",
+    "public/sfc-profile-rifle-adapter/dependency_pins.json": "ce762a013a45b0aebd37b2b69a52872310ab4ff283a4c1e2e46b50ee10a8bc5c",
+    "public/sfc-fixed-exchange/sha256.hpp": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+    "psxrecomp/runtime/include/cpu_state.h": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe"
+  },
+  "boot_spans": [
+    {
+      "start": "80010000",
+      "end_exclusive": "80018000",
+      "sha256": "bddfb61e778df18a1abfe87a6c5f963648499a2e7292d7f16c7b6540d4cedc22"
+    },
+    {
+      "start": "80069AAC",
+      "end_exclusive": "80069F50",
+      "sha256": "0e957e727cd2cacc1d29dcf4b6d41a86e7613f533185827aaebf6ce46ee2257a"
+    },
+    {
+      "start": "8006A21C",
+      "end_exclusive": "8006A250",
+      "sha256": "43b4e4c1bc608c32580a8a4d4132c199dc2213cceafadb8d5a70283fc9765712"
+    },
+    {
+      "start": "8006A5CC",
+      "end_exclusive": "8006AECC",
+      "sha256": "b001d963ff4609ba7936a16147c8ea62b686f5aabe81f70265a79502d1e0311e"
+    },
+    {
+      "start": "8006B608",
+      "end_exclusive": "8006BC78",
+      "sha256": "55dfb91b08dcaa973037a8cb0eaef067ed1f95f819796f20923997497c26933c"
+    },
+    {
+      "start": "8006BC78",
+      "end_exclusive": "8006DCE0",
+      "sha256": "b2b3e64ad4ecb637f3a49b8617bf872dfd43f404f6db5882fd1d7e22317815cf"
+    },
+    {
+      "start": "8006E3CC",
+      "end_exclusive": "8006E414",
+      "sha256": "2abf229672c20f03e621508fdca844d28d79062d4bb4e99e3752a1004e2b2350"
+    },
+    {
+      "start": "80057850",
+      "end_exclusive": "80057A28",
+      "sha256": "81497e18a32289a4df80e7e565893cfb2d61b2614be732fa3326ba54ef22e229"
+    },
+    {
+      "start": "80057F20",
+      "end_exclusive": "80057FA0",
+      "sha256": "270e274a25a4b23bc16eb817816545bad72a55d7cf02646d550fc231389f8485"
+    },
+    {
+      "start": "8011DC08",
+      "end_exclusive": "8011E104",
+      "sha256": "3e4a3f6475da410ca66e7bae6ca066c3d89611f9471cf08d253f7ce1a3e16c60"
+    }
+  ]
+}

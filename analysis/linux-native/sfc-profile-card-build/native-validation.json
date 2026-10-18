@@ -1,0 +1,84 @@
+{
+  "schema": "srw-profile-card-native-trial-v1",
+  "binary_sha256": "c7c54b37da56f0566e5a74038c18f8722dbd5846295a5e95c38069285d1e1f04",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "seed_cards": {
+    "card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "pressed": true,
+  "elapsed_to_cleanup_seconds": 23.680479768001533,
+  "after": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 1,
+  "cleanups": 1,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "seed_cards_unchanged": true,
+  "images": {
+    "title-choices.png": "5c2b9da7d9b4ae6dbfa62554948ed1e3f3f56a84ce0df1da896515ec972798de",
+    "no-selected.png": "8d6e2bc5af1ac84f57c68fc2b09778d0b9e8304983666bd048c89d23affd7ef8",
+    "continue-selected.png": "9ce42b972571bb69629cefde5f2ae0dbc3b19f742dbd1bf5fa5c003a3dea8db6",
+    "after.png": "c2b5e9f197a8f546f8f53ade1293b9ac0dc637fdb8f36a7c9dd43e1d978a305c",
+    "title-after-no.png": "04d1660ca92f52438409731133d8e6f22056d07acc5f79d6d228a679e9943605",
+    "save-confirm.png": "9178f4ebf6f5ed1f96f647502ab23c3f4fda956918d0cf0932b0941305f8d297",
+    "loaded-input-menu.png": "8fb489e055b8f24b19d4d74c42dfeb5c5e69be45741229fe4f963dd922aebc6a",
+    "returned-title.png": "aece5003c71bd72ec54952694bfcf603935960c3aa68fd885695ae5b38fcd410",
+    "before.png": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+    "save-selected.png": "1438afeb4a4028ee3134d7e88453c562b6952434e7910c393e039a97c1b2c639",
+    "title-menu.png": "e69c84a2027640263fdfdb1c8d70979fa363bb5683b34ad95dbcec0a213ae8a0",
+    "save-result.png": "511a290c5f84af98d05856ff06ed2295db9fd27ac1f4970165bbe13b20549fd6",
+    "completed.png": "cdcb6f2a3ca65c405a966b784cd6e5ef71c772322a2c7615243b60e3d4c1b272",
+    "continue-no.png": "ed509ae50a87b57724f168027518d48924709f0607e3986221518f9a0faa4f9a",
+    "loaded-map-later.png": "19ee9bb15eeeac312a0420e3df00dae6fcd72f4a637e97b64ad464da1e3ae56e",
+    "map-menu.png": "8490d4aca51d1f616ff531caf38d977ec087edaee347152b56b64bb657c3603c",
+    "no-selected-down.png": "64e8c55fe2c88a758e4554a773f7ffdbaa38ec7d2aa1f512084033839c1add81",
+    "loaded-map.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374",
+    "second-save-done.png": "d56bde038236d9ce65471bba8e2b6ebaf386193d4b9075752535158ad55181a1",
+    "second-save-confirm.png": "0c7c02ed228f43d55c781bb426d6c3acf2f7ab84a6d91294ae5143c7641b66bd"
+  },
+  "success": true,
+  "shared_session_and_card_events": [
+    "SRW_SFC_SESSION outcome=boot boot=1 publication=0 completed=0",
+    "SRW_SFC_SESSION outcome=publication boot=1 publication=1 completed=0",
+    "SRW_SFC_SESSION outcome=completed boot=1 publication=1 completed=1",
+    "SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1",
+    "SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=2 load=0 cancel=0 ring_unchanged=1",
+    "SRW_SFC_CARD outcome=load_completed boot=1 publication=1 completed=1 save=2 load=1 cancel=0 ring_unchanged=1"
+  ],
+  "normal_map_input_visually_verified": true,
+  "same_process_title_continue": true,
+  "bootstrap_count": 1,
+  "publication_count": 1,
+  "save_completions": 2,
+  "load_completions": 1,
+  "test_bootstrap_only": true,
+  "product_boot_policy_connected": false,
+  "card_native_connected": true,
+  "post_admission_snapshot_restore": false,
+  "runtime_log_sha256": "979108aede2c36f1ea4a38a81555b5d4698b5743fdab5910f1534da40c8afba4"
+}

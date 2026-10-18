@@ -1,0 +1,24 @@
+{
+  "schema": "srw-card-bridge-artifacts-v1",
+  "files": {
+    "README.md": "cab5fd0630ae29f83ade06297c5dd7ae755efee6fe7e85d4cc009f150da36d0d",
+    "card_native_bridge.cpp": "7c18c67c49f9d09a72834e0fc5e54553180a6246f8dc4569d96765273d05bec5",
+    "card_owner_bridge.cpp": "16ccaa8d783366a939595cae75adbc7e09e25ad0c7c853ab839d22f51979699b",
+    "card_owner_bridge.hpp": "e3fcb0879c11386415ad5e0fcca58619b724ffb60d254c84b5c47b4bf86d54c1",
+    "prepare_card_seams.py": "c3f7bc8c5a4cc551b7d7be96274b37353cc4cb28c7ea22f7ed7d3d47546fc9d7",
+    "run_tests.sh": "19f680095817b679f45aa3a4ab6630003f0d2feb798d3247f4c2bf3efd0b1eaf",
+    "seam-verification.json": "c9615fbd49db865531b6bcef3fe2e51df07ac01b691cde8a197b7ecfaa86de75",
+    "source-evidence.json": "73d7a6cfaed9c1f62065b37f3b8cfc3f51af300eaf86ab7846d1fc2cbf7f7bdd",
+    "static-tests.log": "b852d241e4ad7513b31c1802e200e0d2276e937c35d727f3d68a9fecd7404a91",
+    "test_card_bridge.cpp": "4b9163d17fd1fbc607487dba68a53ecfb738393c4d980c2083ada5b4ba06b685",
+    "test_native_bridge.cpp": "fe69846c322c3aac5bc07de5a8edadcb3ffdc403295d622e2b3591a66bef09c5",
+    "test_prepare.py": "cc54d06b6a3045a3d93d2116f5c7d88821a2f333858dfa8ee6642dcd4bea6334",
+    "tests.log": "f4d49b8a61055513916029644c219f260f744116608d786f2ff7e1693250db94",
+    "validation.json": "6e1438308208708910f7175e02404be3a275441855f69cabfb698f356948173c",
+    "verify_sources.py": "b7dc5cdc156992b2cd2da5087483d980a6f1211a27089bf91d6b8247d84af488"
+  },
+  "excluded": [
+    ".build/"
+  ],
+  "private_game_derived_inputs_copied": false
+}

@@ -1,0 +1,217 @@
+{
+  "schema": "sfc_profile_production_boot_plan_sources_v1",
+  "date_utc": "2026-10-18",
+  "status": "plan_only_no_implementation",
+  "new_seed_generated": false,
+  "native_execution": false,
+  "private_save_or_card_payload_included": false,
+  "artifacts": [
+    {
+      "path": "public/sfc-profile-production-boot-plan/README.md",
+      "bytes": 7941,
+      "sha256": "f283220be088358f6e22c636ded47f4e35a75c013e9a25c988bcfd05eb433f4c"
+    }
+  ],
+  "sources": [
+    {
+      "path": "public/sfc-card-rng-lifecycle/card_rng_lifecycle.hpp",
+      "bytes": 4513,
+      "sha256": "5ca883a3ea29f2bc0f679d79417c9f5ca7bceb3d6ec4f9521e5538337bc1743a",
+      "reviewed_line_ranges_inclusive": [
+        [
+          11,
+          30
+        ],
+        [
+          46,
+          90
+        ]
+      ],
+      "role": "Existing policy, Session ownership, storage API and errors"
+    },
+    {
+      "path": "public/sfc-card-rng-lifecycle/card_rng_lifecycle.cpp",
+      "bytes": 4761,
+      "sha256": "bb057a6d409fc3b6b1b0befcef6938a083bac69763b9037afa32af3eed4c4362",
+      "reviewed_line_ranges_inclusive": [
+        [
+          31,
+          75
+        ],
+        [
+          77,
+          86
+        ]
+      ],
+      "role": "Source authentication, wire validation, reset preparation and neutral card check"
+    },
+    {
+      "path": "public/sfc-card-rng-lifecycle/posix_boot_store.cpp",
+      "bytes": 4441,
+      "sha256": "cf8d2497b8798dee6a980462c97d1f8d7f51dfbeffc50d5e203221a80bf66878",
+      "reviewed_line_ranges_inclusive": [
+        [
+          18,
+          40
+        ],
+        [
+          43,
+          80
+        ]
+      ],
+      "role": "Entropy, strict record reads, durability order and fixed-size publication"
+    },
+    {
+      "path": "public/sfc-card-rng-lifecycle/test_card_rng_lifecycle.cpp",
+      "bytes": 14271,
+      "sha256": "86d08a515de0dca19c03fb30069ee593c10e84ff1a92b0e2e3f2873a04cdf9fe",
+      "reviewed_line_ranges_inclusive": [
+        [
+          63,
+          132
+        ]
+      ],
+      "role": "Existing synthetic test scope; not deployment or power-cut proof"
+    },
+    {
+      "path": "public/sfc-profile-session/profile_session.hpp",
+      "bytes": 3689,
+      "sha256": "00f91dbc3e4e08d8de1d6df9df4e9e630654dd7b1e0292e8fabc4f0ff0983d6d",
+      "reviewed_line_ranges_inclusive": [
+        [
+          6,
+          67
+        ]
+      ],
+      "role": "Sole shared Lifetime and test-only initialization API"
+    },
+    {
+      "path": "public/sfc-profile-session/profile_session.cpp",
+      "bytes": 4063,
+      "sha256": "4d28f236ba511cb935f3dcf9ae3b8997d8184b223e98af173f3806f00b880fb8",
+      "reviewed_line_ranges_inclusive": [
+        [
+          22,
+          67
+        ]
+      ],
+      "role": "Test init, battle publication, card leases and progress generation"
+    },
+    {
+      "path": "public/sfc-profile-rifle-adapter/runtime_bridge.cpp",
+      "bytes": 18591,
+      "sha256": "cf0f54891fae8c33b2dbd3a2fa3fffcf92e75397c9500dd71df0e1418265728c",
+      "reviewed_line_ranges_inclusive": [
+        [
+          119,
+          148
+        ],
+        [
+          173,
+          196
+        ],
+        [
+          212,
+          213
+        ]
+      ],
+      "role": "Explicit fixture boot, shared Lifetime access and current trial guards"
+    },
+    {
+      "path": "public/sfc-card-owner-bridge/card_owner_bridge.cpp",
+      "bytes": 17687,
+      "sha256": "16ccaa8d783366a939595cae75adbc7e09e25ad0c7c853ab839d22f51979699b",
+      "reviewed_line_ranges_inclusive": [
+        [
+          56,
+          56
+        ],
+        [
+          81,
+          83
+        ],
+        [
+          118,
+          123
+        ],
+        [
+          154,
+          159
+        ],
+        [
+          184,
+          191
+        ]
+      ],
+      "role": "Borrowed Lifetime, logical completion and unchanged ring checks"
+    },
+    {
+      "path": "public/sfc-card-owner-bridge/card_native_bridge.cpp",
+      "bytes": 6089,
+      "sha256": "7c18c67c49f9d09a72834e0fc5e54553180a6246f8dc4569d96765273d05bec5",
+      "reviewed_line_ranges_inclusive": [
+        [
+          66,
+          84
+        ]
+      ],
+      "role": "Whole ring, boot generation and publication invariant"
+    },
+    {
+      "path": "public/sfc-profile-session-build/build_o2.py",
+      "bytes": 6488,
+      "sha256": "3a2a593e4b29337afefdd70559870ecb995a05aec86ad6c4c080d7f0e906ae2e",
+      "reviewed_line_ranges_inclusive": [
+        [
+          9,
+          20
+        ]
+      ],
+      "role": "Current exact source-pinned main bootstrap recipe"
+    },
+    {
+      "path": "private/sfc-profile-session-native-o2-v1/main.cpp",
+      "bytes": 1072587,
+      "sha256": "2a0bd9dafe81717352d5a383d2b8d17b24af214bee806e6d339b8962e7bb4cd5",
+      "reviewed_line_ranges_inclusive": [
+        [
+          19916,
+          19933
+        ]
+      ],
+      "role": "Generated authored native source: resolved root and host bootstrap seam; no game-state payload"
+    },
+    {
+      "path": "public/sfc-gundam-rifle-owner/gundam_rifle_owner.cpp",
+      "bytes": 11507,
+      "sha256": "e43e59e7c9175704a2944c21e09839609f8769dd0734f8a5d3ac53aa92e9d46c",
+      "reviewed_line_ranges_inclusive": [
+        [
+          74,
+          87
+        ]
+      ],
+      "role": "Current fixed-declaration and nonlethal limitations"
+    },
+    {
+      "path": "public/sfc-seed-contract/save-lifecycle.md",
+      "bytes": 8048,
+      "sha256": "e91a1b1f385398dbdcf838718d8b8bb79bd737e88fe0fc72097a6b8fb6365ec2",
+      "reviewed_line_ranges_inclusive": [
+        [
+          11,
+          48
+        ],
+        [
+          77,
+          106
+        ],
+        [
+          136,
+          143
+        ]
+      ],
+      "role": "Reviewed original-SFC loader and foreground-seed behavior"
+    }
+  ]
+}
