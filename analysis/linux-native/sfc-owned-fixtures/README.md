@@ -68,4 +68,7 @@ the next manual-response prompt, and exited0. See lifecycle-native-validation.js
 The single-use terminal state continues to block save/rewind and a second
 exchange; this is not a campaign-ready feature. The ARM64 build of the same
 revision is recorded in arm-lifecycle-build-validation.json; its separate
-normal-hit runtime test is in progress and is not yet counted as passed.
+normal-hit runtime test completed the original commit tail exactly once, showed
+enemy443/800 and GM575/900, returned to the next manual-response prompt, and
+exited0. See arm-lifecycle-run-validation.json. Physical handheld validation
+remains unperformed.

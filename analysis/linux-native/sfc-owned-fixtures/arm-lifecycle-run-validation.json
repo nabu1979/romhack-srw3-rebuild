@@ -1,0 +1,31 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "6-site single ordinary fixed exchange under official Debian QEMU user mode",
+  "binary_sha256": "8f8d120706b73d9feaa465b8502a42398b86ab40053f3bf719b7731701822996",
+  "feature_lines": [
+    "SRW_SFC_OWNED fixture-v1 rng_sha256=79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7 profile=sfc_owned_ps1_selected_actions_fixed_v1",
+    "SRW_SFC_OWNED published direction=0 flags=3 damage=325; original stores/commit follow",
+    "SRW_SFC_OWNED published direction=1 flags=2 damage=357; original stores/commit follow",
+    "SRW_SFC_OWNED original commit tail complete; single-use terminal; save/rewind blocked"
+  ],
+  "visible": {
+    "frame300": "GM575/900",
+    "frame440": "enemy443/800 and GM575/900",
+    "frame620": "next enemy manual response prompt GM575/900 EN80/80"
+  },
+  "screen_sha256": {
+    "frame_300.png": "f2ba2a143b0149522cb41fbf51dbd815e663181c7a10aa7f59f2f2b8c11b970e",
+    "frame_440.png": "370275ee58b89235befb653097d3907d1a133706f6266d18187d8acccb7df825",
+    "frame_620.png": "a56042314203f6630cfd8bba47cc2dd23919f5361200e80aa8f820475564f7ff",
+    "frame_700.png": "76f8d8f0aa961912d9cddeb377871b9f9fff75f86eb203bcc6b5101f1f7cc4de"
+  },
+  "exit0": true,
+  "quit_ack": "busy or frozen, not a successful acknowledgement",
+  "physical_handheld_verified": false,
+  "remaining": [
+    "campaign integration",
+    "production RNG/save lifecycle",
+    "range/cost full integration",
+    "animation skip"
+  ]
+}
