@@ -1,0 +1,41 @@
+{
+  "date_utc": "2026-10-18T16:41:18.837121+00:00",
+  "run": "visual-cpu-profile-square001",
+  "binary_sha256": "1b24a4e636775638225dcfd47e9f00ef2c9b5f653781a1adf9134611eec55c60",
+  "cpu_profile": {
+    "valid": 1,
+    "total_ns": 12403453473,
+    "unclassified_ns": 8757202916,
+    "gpu_ns": 1846142315,
+    "gpu_calls": 5022275,
+    "spu_ns": 404454938,
+    "spu_calls": 11010,
+    "cd_ns": 1392909599,
+    "cd_calls": 6915639,
+    "audio_ns": 2743705,
+    "audio_calls": 3184,
+    "gpustat_reads": 726680,
+    "timer_reads": 1455860,
+    "clocks": 23904218,
+    "incomplete": 0,
+    "errors": 0
+  },
+  "composed_pixels_equal_to_wait_v2": {
+    "before-present.png": true,
+    "after-present.png": true
+  },
+  "scope_begin": 1,
+  "scope_normal_end": 1,
+  "scope_cancel": 0,
+  "wait_applications": 136356,
+  "exit_code": 0,
+  "new_guest_value_logging": false,
+  "runtime_log_sha256": "f95f46a10e2f6a2e3d4b1a9439e1da6b384f02060fca615f4bfa4e1c2260b15a",
+  "limits": [
+    "23.9 million clock calls materially perturb timing",
+    "exclusive component times are diagnostic, not clean production performance proportions",
+    "unclassified is not proven VM time",
+    "no audible listening test",
+    "original game state/device processing preserved"
+  ]
+}

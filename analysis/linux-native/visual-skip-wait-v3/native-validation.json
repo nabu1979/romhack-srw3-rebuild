@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-18",
+  "binary_sha256": "40eac7d0d0f393a5812ba07ba6b5925697840f20fe76d28d40528da4879a9a76",
+  "run": "visual-wait-v3-square001",
+  "scope_begin": 1,
+  "scope_normal_end": 1,
+  "scope_cancel": 0,
+  "wait_applications": 136356,
+  "decisions_identical_to_v2": true,
+  "composed_pixels_equal_to_v2": {
+    "before-present.png": true,
+    "after-present.png": true
+  },
+  "exit_code": 0,
+  "runtime_log_sha256": "159a80610c90b143237eab1abcb965b33d78896c4252528ccdf8d8e32bdfed14",
+  "limits": [
+    "Only host detector redundant reset optimized; no game/device processing skipped",
+    "No full architectural equivalence or audible output claim",
+    "Clean single-run remaining-time result does not establish additional speedup over v2."
+  ],
+  "clean_late_stage_comparison": {
+    "pending_observed": true,
+    "released": true,
+    "stage_to_release_wall_seconds": 6.05227001899766,
+    "stage_to_release_cpu_seconds": 6.119999999999999,
+    "scope_audit": false,
+    "cpu_profile": false,
+    "initial_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "binary_sha256": "40eac7d0d0f393a5812ba07ba6b5925697840f20fe76d28d40528da4879a9a76",
+    "timing_limits": [
+      "normal one-frame Square pressed seven seconds before staging; only remaining interval measured",
+      "100ms polling; no exact scope-start timestamp",
+      "host scheduling and no physical handheld inference"
+    ],
+    "exit_code": 0,
+    "improvement_over_v2_established": false,
+    "reason": "6.052s versus v2 5.924s in single runs with concurrent compilation; no speedup claim"
+  },
+  "clean_composed_pixels_equal_to_v2": {
+    "before-present.png": true,
+    "after-present.png": true
+  }
+}

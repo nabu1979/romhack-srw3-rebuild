@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-18",
+  "cases": [
+    {
+      "run": "visual-clean-baseline001",
+      "binary_sha256": "e3acb17af6e6f8139a0c34aace062c09dc0b04eb8dda70acf518027abb6f58f5",
+      "pending_observed": false,
+      "released": true,
+      "exit_code": 0,
+      "timing_accepted": false,
+      "reason": "Presentation request was staged only one second after Square, before the approximately six-second admission time in successful runs; harness quit early. No omission duration was measured. Audit-OFF causality is not established.",
+      "log_sha256": "2349b401a8c99bf25be2da49411b9bf4672efe49c362096a93aaa2f74ede1be2",
+      "timing_file_sha256": "71f4b878c09992372ab27759d9e7269640e3b7ee5ae676b51e5a2db7eb3eac55"
+    },
+    {
+      "run": "visual-clean-v2-001",
+      "binary_sha256": "3a3e4b8eae005b93fbc72a1c2cdcb45c6ed91ed65f1693dbee881ae3d09648db",
+      "pending_observed": false,
+      "released": true,
+      "exit_code": 0,
+      "timing_accepted": false,
+      "reason": "Presentation request was staged only one second after Square, before the approximately six-second admission time in successful runs; harness quit early. No omission duration was measured. Audit-OFF causality is not established.",
+      "log_sha256": "565c35faae17266a4748dd56bdaa8c5dd8d2494ce60d506f20988222f14adc57",
+      "timing_file_sha256": "967992e59884b014d415a1363ff34f8b9e10c24e6e0e37b5df70c6a1cdc79eaf"
+    }
+  ],
+  "conclusion": "No clean baseline/v2 speed comparison established by these two runs"
+}

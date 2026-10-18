@@ -135,3 +135,13 @@ controlled performance result. Eight seconds is still an incomplete omission
 experience. Audible output was not captured with the dummy audio driver; full
 architectural equivalence and broad battle coverage are not established.
 See native-validation.json for identities and counters.
+
+A subsequent sequential comparison disabled both scope audit and CPU profiling.
+The same normal one-frame Square was followed by a composed screenshot request
+seven seconds later, after the known admission delay. Both requests were
+observed pending until restoration. The remaining interval was 12.637 seconds
+for the diagnostic-baseline binary with diagnostics off and 5.924 seconds for
+v2 (CPU 12.79 and 6.00 seconds); complete pre/post images were equal. This is
+one remaining-interval comparison, not full animation duration or handheld
+performance. Earlier requests at one second were premature and are explicitly
+excluded. See clean-timing-validation.json and clean-timing-exclusions.json.

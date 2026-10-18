@@ -1,0 +1,189 @@
+{
+  "validated_at_utc": "2026-10-18T16:33:44.757187+00:00",
+  "profile": "fixed_pair_gm_saber_counter_v1",
+  "status": "pure/static verified; native manual-selection integration pending",
+  "scope": "initial exact fixed ordered Dra-C to GM encounter, manual GM PS1saber783/slot1/stage0 to SFC51/mount1; exactly one nonlethal owned battle; no reference or continuation",
+  "cpp_validation": {
+    "command": "ASAN_OPTIONS=detect_leaks=0 SANITIZE=1 sh public/sfc-gm-saber-trial/run_tests.sh",
+    "common_flags": [
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "configurations": [
+      "O0",
+      "O2",
+      "O1 ASan+UBSan"
+    ],
+    "checks_per_configuration": {
+      "saber_source": 92,
+      "trial_model": 8820,
+      "cleanup_guard": 471,
+      "runtime_owner": 11033,
+      "real_bridge_host_stubs": 67,
+      "total": 20483
+    },
+    "all_passed": true,
+    "run_log_sha256": "c42843fe28ff346c8186a4106b75c2abc95a75015a54f0efd50c210f0e8f4693",
+    "leak_sanitizer_claimed": false
+  },
+  "pinned_source_pure_validation": {
+    "exact_rom_and_boot_hashes_checked_before_decode": true,
+    "fresh_source_recalculation": true,
+    "source_seal_binds_both_revisions_and_profile": true,
+    "ordinary_core": [
+      325,
+      294
+    ],
+    "ordinary_hit": [
+      99,
+      96
+    ],
+    "critical_upper_bound": [
+      650,
+      588
+    ],
+    "target_initial_hp": [
+      900,
+      800
+    ],
+    "checks_per_configuration": 110,
+    "configurations": [
+      "O0",
+      "O2",
+      "O1 ASan+UBSan"
+    ],
+    "all_passed": true,
+    "log_sha256": {
+      "O0": "dd7b18e662a2dd7221a5a93b947b973b4378b2bda25250f68ecbae6b46974a46",
+      "O2": "dd7b18e662a2dd7221a5a93b947b973b4378b2bda25250f68ecbae6b46974a46",
+      "sanitize": "dd7b18e662a2dd7221a5a93b947b973b4378b2bda25250f68ecbae6b46974a46"
+    }
+  },
+  "python_preparation_validation": {
+    "regressions": 21,
+    "all_passed": true,
+    "report": "source-verification.json",
+    "report_sha256": "8c29d387aec00c3f5efabddf191c9710488d8f8ce8c4dde48a0321a8c5bee31c",
+    "eleven_hooks": true,
+    "prefix": "srw_sfc_saber_",
+    "original_bytes_and_stores_preserved": true,
+    "verify_only_actual_pinned_inputs": true,
+    "game_derived_output_written": false,
+    "host_components": 14,
+    "includes": 10,
+    "native_shards": 4
+  },
+  "runtime_handoff": {
+    "environment": "SRW_SFC_GM_SABER_TRIAL=fixed_pair_gm_saber_counter_v1",
+    "optional_outcome_environment": "SRW_SFC_SABER_OUTCOME_AUDIT=1",
+    "conflicting_environments_must_be_unset": [
+      "SRW_SFC_OWNED_TRIAL",
+      "SRW_SFC_OWNED_LETHAL_TRIAL"
+    ],
+    "local_translation_units": [
+      "runtime_bridge.cpp",
+      "runtime_owner.cpp",
+      "trial_model.cpp",
+      "cleanup_guard.cpp",
+      "saber_source.cpp"
+    ],
+    "existing_shared_components": 9,
+    "dedicated_changed_shards": [
+      122,
+      133,
+      136,
+      137
+    ],
+    "total_new_or_reselected_translation_units": 18,
+    "original_rng_fixture_read_once": true,
+    "expected_completion_counts": {
+      "owned_completed": 1,
+      "reference_completed": 0,
+      "cleanup_completed": 1
+    },
+    "next_combat_admission": "rejected"
+  },
+  "resource_contract": {
+    "both_ps1_selected_groups": 0,
+    "both_sfc_selected_groups": 8,
+    "finite_spray_ammo_is_eligibility": false,
+    "both_resource_rows_preserved_through_original_commit_entry": true,
+    "gm_unselected_spray_cell_preserved_at_commit_finish": true,
+    "whole_resource_row_invariance_after_commit_claimed": false,
+    "four_descriptor_en_effect_fields_zero_at_publication_and_commit": true,
+    "raw_en_preserved": [
+      91,
+      80
+    ],
+    "new_resource_writer": false
+  },
+  "review": {
+    "independent_readonly_review": "no concrete live-safety or contract blocker found; stale reference comment corrected",
+    "intentional_fail_closed_limits": [
+      "initial exact coordinates and full HP",
+      "no death or removal candidates",
+      "one owned only, no unrelated references",
+      "fixed source/mount/role/space/distance"
+    ],
+    "native_unknowns": [
+      "natural manual783/slot1/stage0 admission",
+      "real prepared values",
+      "original resource/HP commit endpoint",
+      "normal cleanup/UI return"
+    ]
+  },
+  "preserved_v4_code_sha256": {
+    "cleanup_guard.cpp": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a",
+    "cleanup_guard.hpp": "21aecb24160159d59b84595d889c4136f35bd8c9af6bd65b542ce3b8d23df102",
+    "lifecycle_outcome.hpp": "5574c02cf07204d809b3d0cb43faed9a68bee5c496439a0a1357f0579e187498",
+    "prepare_lethal_source.py": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59",
+    "run_tests.sh": "3c68726931f04280b518b977ddafe15334d7a4dcf5229a85998524212f675ec4",
+    "runtime_bridge.cpp": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e",
+    "runtime_owner.cpp": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de",
+    "runtime_owner.hpp": "52245cd1fc6d92f20e6691eb632d7b84f21b8392a77753a6d2400891f65ba476",
+    "test_cleanup_guard.cpp": "53b0377124f0a38c74a12b25c073595f949b082ef445e4c776f08a73143b2a7d",
+    "test_prepare_lethal_source.py": "07c3a75804ac54a76abbd44ffdf780e1098ca60d115a1dffeac6d3e9b07a1841",
+    "test_runtime_bridge.cpp": "c634ac695dafd255c854bf92e24446b7107f4062b29bc9938a38896ede039dcc",
+    "test_runtime_owner.cpp": "882ad57a85f5a1952e1a097465f7af3fd9a3d1f074037340f890b3e911ca6b69",
+    "test_trial_model.cpp": "6889f4ae47e1d201b467272e898dab680e71827f0ca8b004cbacbfcda3378a00",
+    "trial_model.cpp": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353",
+    "trial_model.hpp": "7f6f3eeaab6f4a850f628325353b815d31e90a9b07ca275b8b296afe42d1d7b6",
+    "verify_saved_cleanup.py": "6ca8120a9be22315cc2153a8b3f582b662fd01372af2d5ba696b7dbc53c4840e"
+  },
+  "preserved_original_input_sha256": {
+    "private/sfc-source/srw3-original.sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/run014/saves/openbios/state_8013C000_slot07.pst": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421"
+  },
+  "no_game_or_guest_execution": true,
+  "no_new_runtime_capture": true,
+  "no_original_data_or_generated_source_changes": true,
+  "no_new_license_grant": true,
+  "no_github_actions": true,
+  "file_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "3eefca639ba2b47f114ae4641d61113c1c47db6738b1e4a579d4f52da257429c",
+    "cleanup_guard.cpp": "d9b06fe7a7e0d5396d9fdbfbcb5ab21896647c0d63405fb6264623aa5380f1f5",
+    "cleanup_guard.hpp": "cdaa83e861eb9d800cf3d3331aac6cf80481058304cf37cd6619910aa858aaac",
+    "lifecycle_outcome.hpp": "0beafa306aff309be5d4ef9be687a2c8a36ac2a72c3c588659260ddc335cc7e9",
+    "prepare_saber_source.py": "a0fda6183e77a72bf030c8a617a2ecf2269db30881dc96c94aeaa1de6e275210",
+    "run_tests.sh": "8d5b6bd3969dad308961e580c7bd26f46e49130a786bf10c9552c7bae44ab333",
+    "runtime_bridge.cpp": "fb3681b19cc4dfbd90bb9f5e488d3a9320719baeba176f611885430cf9e4482a",
+    "runtime_owner.cpp": "5bbd408eeef7c3e573ea95e2965cb829c5f08d0b9f40d394fa44f15235058920",
+    "runtime_owner.hpp": "6ff67eea5b5ebfd94ca01f334674c8b98577617ee12d835aad57bed4283bc392",
+    "saber_source.cpp": "12893650970ca90706d7cf18d7a5306d05599a2472185b4eeefe9874dc891fe8",
+    "saber_source.hpp": "e89c66ae3f7d53509d26afefac0bf93fa7e1e822dd07eda32836200e0efb5b23",
+    "source-verification.json": "8c29d387aec00c3f5efabddf191c9710488d8f8ce8c4dde48a0321a8c5bee31c",
+    "test_cleanup_guard.cpp": "919524e559afd56edc04440f2fdb7994ba1933c394b0c5cefb3cdbf1d00a5079",
+    "test_prepare_saber_source.py": "7a1bf55787ef85c577bddc279d7641d25bb75171bd5110a8fb6248ae2a30d06f",
+    "test_runtime_bridge.cpp": "2b2f582e02c87a23e5408f6457cbca683e7ea0678d6e31aaf25854fb17424cce",
+    "test_runtime_owner.cpp": "c10ae5a49c69750011ed7a3f1e8dd1e8499e77ce9b0e3e515b9fe5c7e5aed69b",
+    "test_saber_source.cpp": "fb3b4d7444a357e630835871f96362b90c2f8567868f5f39483a393651c629ba",
+    "test_trial_model.cpp": "c792d60b73aa2e9b8a8b8a2a18706b83eabdd38b07041fd4243964f008ad8ef0",
+    "trial_model.cpp": "e3e00618103a468c42a51cf62ab4ef98ce969a195aa89d1fe478ae7b18e9c5aa",
+    "trial_model.hpp": "678f5cec38ee766353cd9419368d3937b5998b25a380dd4917e5fe03144bf16f"
+  }
+}

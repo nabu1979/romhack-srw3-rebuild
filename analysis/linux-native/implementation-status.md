@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 16:31 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 16:51 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -16,6 +16,8 @@ A bounded fourth cleanup now completed on x86-64: after the enemy counterkill, o
 
 See `sfc-owned-lethal-trial/native-two-encounter-validation.json`, `sfc-owned-lethal-trial/native-counterkill-validation.json`, and `sfc-owned-lethal-trial/native-terminal-reference-validation.json`. Test seeds are explicit one-time fixtures, not a product campaign seed policy. Reference encounters remain PS1 behavior and are reported as such. Full roster/campaign coverage, all SFC movement/range/resource/status rules, save-state ownership, and status-screen consistency remain incomplete. The PS1 manual per-battle counter choice is the owner's explicit exception to SFC gameplay fidelity.
 
+A separate initial GM saber profile also completed normal weapon selection, source-derived SFC hit/damage, strict original commit/cleanup and next-prompt return on x86-64. Its weapon-specific result context was corrected from static source evidence, preserving the earlier spray profile. See `sfc-gm-saber-trial/native-validation.json`. This remains one bounded encounter, and the menu still displays PS1 stats.
+
 ## Square animation omission
 
 A separate experimental runtime accepts a one-frame Square request at the guarded confirmation boundary, holds actual host presentation and audio, executes the original game path, and restores output on normal cleanup. The original prototype took roughly 38 seconds; O2 compilation reduced one earlier run to about 11 seconds. This is not yet a satisfactory omitted-animation experience.
@@ -26,7 +28,7 @@ The first VSync loop-compression candidate made zero applications. Fixed-categor
 
 ## Next useful work
 
-1. Expand source-qualified game coverage to the GM saber as a separate bounded profile; preserve current source guards.
+1. Expand beyond the accepted GM saber profile toward a source-qualified Gundam player-first encounter, including one-sided/death behavior rather than relaxing fixed enemy-first guards.
 2. Identify remaining host CPU costs in the eight-second omitted battle and reduce latency without discarding guest state.
 3. Complete ARM64 execution reporting and preserve the existing trial basis.
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.

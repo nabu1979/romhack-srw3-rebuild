@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-18",
+  "comparison": "audit and CPU profiler disabled, sequential host runs",
+  "runs": [
+    {
+      "name": "visual-clean-baseline002",
+      "pending_observed": true,
+      "released": true,
+      "stage_to_release_wall_seconds": 12.637003634001303,
+      "stage_to_release_cpu_seconds": 12.790000000000003,
+      "scope_audit": false,
+      "cpu_profile": false,
+      "initial_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "binary_sha256": "e3acb17af6e6f8139a0c34aace062c09dc0b04eb8dda70acf518027abb6f58f5",
+      "timing_limits": [
+        "normal one-frame Square pressed seven seconds before staging; only remaining interval measured",
+        "100ms polling; no exact scope-start timestamp",
+        "host scheduling and no physical handheld inference"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "visual-clean-v2-002",
+      "pending_observed": true,
+      "released": true,
+      "stage_to_release_wall_seconds": 5.924033004994271,
+      "stage_to_release_cpu_seconds": 6.0,
+      "scope_audit": false,
+      "cpu_profile": false,
+      "initial_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "binary_sha256": "3a3e4b8eae005b93fbc72a1c2cdcb45c6ed91ed65f1693dbee881ae3d09648db",
+      "timing_limits": [
+        "normal one-frame Square pressed seven seconds before staging; only remaining interval measured",
+        "100ms polling; no exact scope-start timestamp",
+        "host scheduling and no physical handheld inference"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "composed_pixels_equal": {
+    "before-present.png": true,
+    "after-present.png": true
+  },
+  "difference_remaining_wall_seconds": 6.712970629007032,
+  "limits": [
+    "Starts seven seconds after normal Square; excludes initial animation admission delay and does not measure full active interval",
+    "Only one run each and 100ms polling",
+    "No physical handheld timing or audible-output claim",
+    "Whole architectural state equivalence unproven"
+  ]
+}

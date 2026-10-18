@@ -1,0 +1,138 @@
+{
+  "profile": "fixed_pair_gm_saber_counter_v1",
+  "runtime_profiles": [
+    "fixed_pair_gm_saber_counter_v1"
+  ],
+  "verification_passed": true,
+  "runtime_connection_ready": false,
+  "cleanup_gate_implemented": true,
+  "runtime_blocker": "Corrected saber publication, original commit and causal cleanup remain native-unverified",
+  "source_sha256": {
+    "BOOT": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "shard136": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+    "shard137": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "dispatch": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8",
+    "shard122": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "shard133": "c29cce9d013a6b7600a553ea2be6c8fc68959c97768ad19d9305b1e70ccdbf5c"
+  },
+  "semantic_sites": [
+    "8009426C",
+    "8009461C",
+    "80094D38",
+    "80095194",
+    "800957A8",
+    "80095DA4",
+    "8008C2D8",
+    "8008C3C8",
+    "80069F18",
+    "80069F48",
+    "80069D40"
+  ],
+  "hook_prefix": "srw_sfc_saber_",
+  "kill_helper": {
+    "body_sha256": "7ece2e8333891ef1c95504614c8a06c5fc0430196f7bb7b5e33962d59ebaf67c",
+    "direct_calls": [
+      "800B627C",
+      "8007CEA4",
+      "800697BC"
+    ],
+    "normal_returns": 1,
+    "indirect_calls": 0,
+    "helper_dispatch_sites_verified": 36,
+    "direct_callee_dispatch_sites_verified": 3,
+    "proposed_commit_and_helper_physical_range": [
+      "0x957a8",
+      "0x9f8"
+    ],
+    "scope": "pinned helper body, its continuations and immediate callee dispatch; no cleanup proof"
+  },
+  "cleanup": {
+    "body_sha256": {
+      "8008C2D8": "0cfc326431dd386291b0f972ef92fecfc370523c8e92e00cd6d287d2767aa7b4",
+      "80069F18": "bf8480b0423ae49d8e552b705a22776991021962b8c876199fb9f9d1d60cb43e",
+      "80069D38": "7db2788ddb533b0f0b01b871d0583f01436f00def839a12c54b092a59baeeaec"
+    },
+    "function_dispatch_sites_verified": {
+      "8008C2D8": 9,
+      "80069F18": 1,
+      "80069D38": 1
+    },
+    "vm_resume_dispatch_owner_verified": true,
+    "source_splice_sites": 5,
+    "guard_bound_to_runtime": true,
+    "relative_call_and_two_returns": {
+      "call_opcode": "80011E87",
+      "target": "80011EE9",
+      "nested_return": "80011E8A",
+      "admission_depth": 6,
+      "commit_cleanup_depth": 7,
+      "inner_pop_depth": 6,
+      "outer_pop_opcode": "80011E94",
+      "outer_pop_depth": 5,
+      "completion_operand": "800173B2",
+      "body_sha256": {
+        "80069DE0": "1ea409921a2d8fd1714782183b73c8db15614561be7e6663ec04b9ff50f2123f",
+        "80069DF0": "7e56b3e222d3e084a361a37b3b119fed520837df29becee8a105badd2368388f"
+      }
+    }
+  },
+  "proposed_shard_sha256": {
+    "shard122": "1e530640a36a75062d94f17a088c7cf4f889446ab08e1baec4d1af0d72f9e083",
+    "shard133": "69ec7d2cfd509105d89d61f402ccb025468937c605c10353ecccd95836b31def",
+    "shard136": "bcb5245c0db01d0ebb8a839c3dd69690c79f60cee29309a71a6f4b91de93a180",
+    "shard137": "3f21dd06246ec4f867a2d4a031801bb984283e54bffa0757ab4d40e77d0cd47d"
+  },
+  "original_instruction_store_counts": {
+    "shard122": 414,
+    "shard133": 239,
+    "shard136": 217,
+    "shard137": 273
+  },
+  "all_original_bytes_retained": true,
+  "dispatch_unchanged": true,
+  "input_unchanged": true,
+  "overlay_dispatch_rejected": true,
+  "proposal_has_unconditional_compile_stop": false,
+  "generated_source_written": false,
+  "game_execution": false,
+  "scope": "eleven-site initial fixed-pair GM manual-saber source verification; no live build or game execution",
+  "runtime_option": {
+    "name": "SRW_SFC_GM_SABER_TRIAL",
+    "value": "fixed_pair_gm_saber_counter_v1"
+  },
+  "optional_host_outcome_audit": {
+    "name": "SRW_SFC_SABER_OUTCOME_AUDIT",
+    "value": "1"
+  },
+  "reviewed_preparer_sha256": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59",
+  "reviewed_v1_preparer_sha256": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059",
+  "host_translation_units": 14,
+  "component_sources": [
+    "sfc-gm-saber-trial/runtime_bridge.cpp",
+    "sfc-gm-saber-trial/runtime_owner.cpp",
+    "sfc-gm-saber-trial/trial_model.cpp",
+    "sfc-gm-saber-trial/cleanup_guard.cpp",
+    "sfc-gm-saber-trial/saber_source.cpp",
+    "sfc-gm-saber-trial/saber_packet_contract.cpp",
+    "sfc-owned-packet/sfc_owned_packet.cpp",
+    "sfc-rng-wire/sfc_rng_wire.cpp",
+    "sfc-resolution-kernel/sfc_resolution_kernel.cpp",
+    "sfc-fixed-exchange/fixed_exchange.cpp",
+    "sfc-growth-input/sfc_growth_input.cpp",
+    "sfc-mech-input/sfc_mech_input.cpp",
+    "sfc-prepared-input/sfc_prepared_input.cpp",
+    "sfc-core/sfc_core.cpp"
+  ],
+  "component_include_directories": [
+    "sfc-core",
+    "sfc-growth-input",
+    "sfc-mech-input",
+    "sfc-prepared-input",
+    "sfc-gm-saber-trial",
+    "sfc-lethal-contract",
+    "sfc-owned-packet",
+    "sfc-rng-wire",
+    "sfc-resolution-kernel",
+    "sfc-fixed-exchange"
+  ]
+}

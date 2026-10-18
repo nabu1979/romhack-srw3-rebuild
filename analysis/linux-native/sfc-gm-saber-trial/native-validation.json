@@ -1,0 +1,54 @@
+{
+  "validated_at_utc": "2026-10-18T16:51:21.994313+00:00",
+  "run": "saber-native-run003",
+  "profile": "fixed_pair_gm_saber_counter_v1",
+  "architecture": "x86_64",
+  "binary_sha256": "cef5917bfbc089478bf50cdf5887a683727147ae70ae4fa71c83cf617a67cdf5",
+  "build_validation_sha256": "c87c16898f59472bec56af60c3492f69dda12f9b2ba001385b0cb5c4c02aa75d",
+  "source_validation_sha256": "3278f3c7231d96ee90eb08748bff3939341aa3d3ccf78ea4ee32c05b93bafc47",
+  "fixture_sha256": "6a086f38afeedf2bf78067114eb3f8081400042e05c88b0e74aef2954a5d5266",
+  "fixture_kind": "explicit one-time test seed, not production seed policy",
+  "normal_input": "Open weapon menu, select beam saber, return to normal counter prompt, confirm battle",
+  "host_lifecycle_events": [
+    "SRW_SFC_SABER outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+    "SRW_SFC_SABER outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1"
+  ],
+  "owned_completed": 1,
+  "reference_completed": 0,
+  "cleanup_completed": 1,
+  "exit_code": 0,
+  "quit_acknowledgement": "busy response; exit0 independently confirmed by runner",
+  "next_normal_counter_prompt": true,
+  "gm_hp_en_visible": [
+    900,
+    80
+  ],
+  "source_model_checked_enemy_after_hp": 506,
+  "enemy_hp_evidence": "source-derived294 ordinary hit and strict native packet/commit guard; not inferred from next enemy screenshot",
+  "new_guest_value_logging": false,
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "original_state_unchanged": true,
+  "runtime_log_sha256": "a06d1f99f240e4decc56bca2e4f65ecc1ebdcb6375e9a4b267747a7614d5e7b0",
+  "screenshots": {
+    "saber_highlight.png": "fb058c16a9bbe340f13ece6a683be36204ee6177a2c67ff032b714cd7919697c",
+    "selected.png": "556b2822c8dac68d1e62f3d565ed964f1e18e13cf8ca4171a6201c45c76785cc",
+    "after_battle.png": "474b413c4208d1ddda020b24b58f3064b0de19536b371d21f6574e3b9debc959"
+  },
+  "excluded_runs": [
+    {
+      "run": "saber-native-run001",
+      "exit_code": 86,
+      "reason": "normal input commands sent without release wait; original weapon remained, rejected raw-selected-weapon"
+    },
+    {
+      "run": "saber-native-run002",
+      "exit_code": 86,
+      "reason": "publication flags guard incorrectly reused spray context; fixed from original static source with dedicated saber packet contract"
+    }
+  ],
+  "limits": [
+    "One initial nonlethal fixed pair only; later admissions intentionally reject",
+    "Weapon status screen still original PS1 values",
+    "Not yet integrated into delivered ARM package or full campaign"
+  ]
+}
