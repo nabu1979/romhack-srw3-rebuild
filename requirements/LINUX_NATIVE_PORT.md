@@ -76,6 +76,14 @@ PS1のシナリオ・マップ・配置を維持するため、PS1固有の登�
 - [SFC入力の実データ連鎖](../analysis/linux-native/sfc-fixed-exchange/README.md)で、所有するSFC入力のSHA-256を照合して能力成長・機体値・base-only武器・準備算術を連結した。別途承認された新Linuxの一度限りの入力確認は完了し、その診断は除去した。
 - [固定1戦のcore限定接続](../analysis/linux-native/sfc-core-trial/README.md)はopt-in試作としてx86-64とaarch64（QEMU user-mode）で同じ固定状態から攻撃・反撃・マップ復帰・次promptまで検証した。PS1側の命中・critical・最終補正・commitを保持した段階であり、全SFC戦闘仕様の完成ではない。既定buildへは有効化しない。
 
+### 2026-10-18 11:00 UTC の追加検証
+
+- [無改造版との起動描画比較](../analysis/linux-native/stock-render-comparison/REPORT.md): 別入力・別buildで原版とUI統合版が判読可能なタイトルへ到達。落ち着いたcopyright画面は320×230の73,600 RGB pixelsが一致した。途中の文字欠けは表示遷移と整合し、恒久的描画不具合とは確定しない。厳密なemulated-frame同期や全場面一致は未検証。
+- [明示状態SFC当否・critical kernel](../analysis/linux-native/sfc-resolution-kernel/README.md)、[portable RNG codec](../analysis/linux-native/sfc-rng-wire/README.md)、[reset算術](../analysis/linux-native/sfc-seed-contract/CPP_IMPLEMENTATION.md)を独立C++で実装し、nativeおよびaarch64/QEMUで検証した。ゲーム本体へは未接続。既存PS1乱数を混在させてSFC準拠成功とは扱わない。
+- [保存ライフサイクル](../analysis/linux-native/sfc-seed-contract/save-lifecycle.md): 調べた原SFCの通常slot／中断save payloadは乱数ring・pointerを含まず、そのload wrapperは現在bootの乱数列を保持する。普通のロードでslotごとのringへ巻き戻す設計を採らない。全機械savestate／rewindの正確復元とnext-boot seed永続化は別契約として[状態保存設計](../analysis/linux-native/sfc-state-persistence/README.md)に記録した。
+- [SFC反撃設定](../analysis/linux-native/counter-policy-decision/README.md)は全体4方針で、静的起動経路の初期値は1「積極的にいけ!」。PS1の毎戦闘手動選択とのUI整合は本人へ確認中。手動選択の削除や製品既定の変更を先行しない。
+- [特殊効果とscenario入力](../analysis/linux-native/sfc-special-defense/README.md)、[SFC所有結果のnative接続設計](../analysis/linux-native/sfc-owned-result-plan.md)で、先行PS1特殊処理より前の両方向一括admission、結果公開、失敗時混在禁止を具体化した。設計成立と実ゲーム接続成功は別であり、現時点の実行成果は上記core限定試作まで。
+
 ## 既存研究の引継ぎと停止条件
 
 - [現行の戦闘範囲と研究履歴](../analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)、[SFC/PS1ルール差分](../analysis/sfc-ps1-rules/REPORT.md)、[PS1 UI・演出索引](../analysis/ps1-ui/INDEX.md)、[既存PS1工具検証](../validation/ps1-tools/REPORT.md)を再利用する。
