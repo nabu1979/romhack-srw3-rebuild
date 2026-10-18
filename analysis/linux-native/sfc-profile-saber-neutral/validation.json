@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "validated_at_utc": "2026-10-18T20:17:55Z",
+  "component": "source-authenticated neutral-host GM saber endpoint",
+  "status": "host-only validated; native host integration and accepted-restore receipt separate",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "architecture": "x86_64",
+  "build_modes": [
+    "-O0 -g",
+    "-O2 -DNDEBUG",
+    "-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer"
+  ],
+  "warnings": "-Wall -Wextra -Wpedantic -Werror",
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "results_per_mode": {
+    "endpoint_synthetic_stub_checks": 3959,
+    "unchanged_frozen_runtime_owner_checks": 13156,
+    "actual_source_verifier_rejection_checks": 31,
+    "total_checks": 17146
+  },
+  "dependency_verification": {
+    "pinned_files": 54,
+    "complete_local_include_closure": true,
+    "v2_only": true,
+    "legacy_binding_strings_unchanged": true,
+    "legacy_static_and_extra_native_ranges_unchanged": true,
+    "before_and_after_tests": true
+  },
+  "authority_boundary": {
+    "single_lifetime": "borrowed v2 Lifetime only",
+    "source_authenticator": "unchanged saber_source::verify exact whole input hashes",
+    "test_stub": "separate test executable link replacement only; no production injection API",
+    "initial_capability": "endpoint and source-bound pristine boot1/progress1/epoch0/serial0 only; NOT restore receipt",
+    "accepted_restore_receipt": "must be independently authenticated/proven by enclosing neutral host",
+    "publication": "frozen adapter P0 pair ring once, P1 unchanged; original barrier/exclusion/store protocol belongs to native host",
+    "completion": "frozen internally produced causal cleanup witness only",
+    "card_invalidation": "permanently consumes initial-only capability without RNG change"
+  },
+  "not_performed": [
+    "No private ROM/BOOT/save/card/seed input files read",
+    "No real source authentication success claimed",
+    "No game target built or executed",
+    "No native store-barrier execution or restore lifecycle tested",
+    "No native map return or campaign/repeated encounter claim",
+    "No new seed generation or guest logger",
+    "No original dependency modified or old private-RNG bridge linked"
+  ],
+  "authored_file_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "d6920a54adfe49ff9728ad572878548b24267381032be063c30e4beffcbcda34",
+    "dependency_pins.json": "9e11c1df182f41e80d9b7e6564dcf9e38a67c7accd3a948cdcb9f7e8627b5e5d",
+    "run_tests.sh": "51896a9093ac7193b366d8e591cd30faefa1ba4673dec0bfab96d2482c71fc00",
+    "saber_endpoint.cpp": "ff1b7f716e9f8b1ab0693b88c7eeb49e9fe33e16b8e5537b0c5aed0fba295ecd",
+    "saber_endpoint.hpp": "14444a3fd8ea075c3520a38f6c610f2ba6330f5b83dda5cc7539a1cac9073194",
+    "test_endpoint_stub.cpp": "3cd8d028fe0375a1c595406526efc9c84eee49ec583fb687c5cfa44e1c2cc2a5",
+    "test_source_rejection.cpp": "70c1a5a1e1bb505705ef5ad08e0fadacd6bc5f2823c0f203a298f5ea183bb0c4",
+    "tests.log": "e847cfb03a6cf9e1dfdcac23a492fd413a70d6a3a151519512b3d7838b176647",
+    "verify_components.py": "94a6f60eccc8e793f0665990219899d4ef8db664a2e808b21f9bb053e093fe5c"
+  }
+}

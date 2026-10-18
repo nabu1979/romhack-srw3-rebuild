@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "files": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "832abee24fc4acd07e20dcfd225691c2542e9fb4a3a4cac8e0d470c9e1f48e61",
+    "card_native_bridge.cpp": "23fb5fb3cc2b19d0e2667dfb1663098d47029a6be70ccb88455bb2056f6db636",
+    "card_owner_bridge.cpp": "16ccaa8d783366a939595cae75adbc7e09e25ad0c7c853ab839d22f51979699b",
+    "card_owner_bridge.hpp": "97116aab0a555ad8fbd47d73de71a76d366372a95ab9d0fe33bdf2a8cea78c1f",
+    "run_tests.sh": "23f64dd615007c6583011730a0993b4b197b7b5441a2c883a412c7c4dc5adc3c",
+    "test_card_bridge.cpp": "4b9163d17fd1fbc607487dba68a53ecfb738393c4d980c2083ada5b4ba06b685",
+    "test_native_bridge.cpp": "67fceb808736367834d4ec167fec2253a16b4b192f7a2063b0197cd44fcef59f",
+    "tests.log": "7f53b930278815076e0230cf94a6854cd5f97c47398d8b4cc7a0b58cf15c595e",
+    "verify_migration.py": "1c3eb425bc8e3d68fc2ba8d85db8e1afe0c455c085198465316c082fc257f4ec"
+  },
+  "scope": "authored independent source/docs/tests; no game/save/card contents",
+  "no_new_license_grant": true
+}

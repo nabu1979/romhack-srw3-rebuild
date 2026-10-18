@@ -1,0 +1,159 @@
+=== neutral host debug ===
+PASS 264 synthetic host/receipt/exclusion checks; no game or input files
+=== actual native wrapper / rifle link stub debug ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=stub publication guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 81 rifle actual native wrapper/link-stub routing and fail-stop checks
+=== actual native wrapper / saber link stub debug ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=saber evasion/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=saber barrier/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=saber publication/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=exact successful saber initial restore required; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=saber admission/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 85 saber actual native wrapper/link-stub routing and fail-stop checks
+=== neutral host optimized ===
+PASS 264 synthetic host/receipt/exclusion checks; no game or input files
+=== actual native wrapper / rifle link stub optimized ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=stub publication guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 81 rifle actual native wrapper/link-stub routing and fail-stop checks
+=== actual native wrapper / saber link stub optimized ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=saber evasion/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=saber barrier/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=saber publication/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=exact successful saber initial restore required; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=saber admission/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 85 saber actual native wrapper/link-stub routing and fail-stop checks
+=== neutral host sanitized ===
+PASS 264 synthetic host/receipt/exclusion checks; no game or input files
+=== actual native wrapper / rifle link stub sanitized ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=stub publication guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=synthetic endpoint guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 81 rifle actual native wrapper/link-stub routing and fail-stop checks
+=== actual native wrapper / saber link stub sanitized ===
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=overlay/capture/compiler; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=shared-backend reason=backend mode; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=concurrent/nested profile callback; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=fixed profile changed after boot; no fallback
+SRW_SFC_PROFILE rejected site=evasion reason=saber evasion/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=barrier reason=saber barrier/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=publish reason=saber publication/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=exact successful saber initial restore required; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=saber admission/stub-guard; no fallback
+SRW_SFC_PROFILE rejected site=restore-request reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=reset reason=restore/reset outside pristine pre-admission boot; no fallback
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+SRW_SFC_PROFILE rejected site=admit reason=selected fixed profile already consumed; no fallback
+PASS 85 saber actual native wrapper/link-stub routing and fail-stop checks

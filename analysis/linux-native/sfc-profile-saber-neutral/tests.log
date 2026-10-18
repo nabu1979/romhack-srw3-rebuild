@@ -1,0 +1,17 @@
+PASS 54 pinned endpoint/dependency files; complete local include closure; v2 only
+=== saber neutral synthetic stub debug ===
+PASS 3959 saber neutral endpoint checks; synthetic verifier stub; no game execution
+PASS 13156 saber runtime-owner checks; synthetic memory only
+=== saber neutral frozen verifier rejection debug ===
+PASS 31 production-source rejection checks; actual frozen verifier; authored invalid buffers only
+=== saber neutral synthetic stub optimized ===
+PASS 3959 saber neutral endpoint checks; synthetic verifier stub; no game execution
+PASS 13156 saber runtime-owner checks; synthetic memory only
+=== saber neutral frozen verifier rejection optimized ===
+PASS 31 production-source rejection checks; actual frozen verifier; authored invalid buffers only
+=== saber neutral synthetic stub sanitized ===
+PASS 3959 saber neutral endpoint checks; synthetic verifier stub; no game execution
+PASS 13156 saber runtime-owner checks; synthetic memory only
+=== saber neutral frozen verifier rejection sanitized ===
+PASS 31 production-source rejection checks; actual frozen verifier; authored invalid buffers only
+PASS 54 pinned endpoint/dependency files; complete local include closure; v2 only

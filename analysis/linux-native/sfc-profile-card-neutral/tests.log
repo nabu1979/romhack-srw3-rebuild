@@ -1,0 +1,30 @@
+=== neutral card pure debug ===
+PASS 12694 synthetic card bridge checks; no guest execution or card I/O
+=== neutral card native stub debug ===
+SRW_SFC_CARD rejected reason=shared boot Lifetime required; no fallback
+SRW_SFC_CARD rejected reason=shared native backend; no fallback
+SRW_SFC_CARD rejected reason=card native ranges; no fallback
+SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1
+SRW_SFC_CARD outcome=load_completed boot=1 publication=1 completed=1 save=1 load=1 cancel=0 ring_unchanged=1
+SRW_SFC_CARD rejected reason=functional dispatch sequence/source guard; no fallback
+PASS 438 native-glue stub checks; no guest execution or card I/O
+=== neutral card pure optimized ===
+PASS 12694 synthetic card bridge checks; no guest execution or card I/O
+=== neutral card native stub optimized ===
+SRW_SFC_CARD rejected reason=shared boot Lifetime required; no fallback
+SRW_SFC_CARD rejected reason=shared native backend; no fallback
+SRW_SFC_CARD rejected reason=card native ranges; no fallback
+SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1
+SRW_SFC_CARD outcome=load_completed boot=1 publication=1 completed=1 save=1 load=1 cancel=0 ring_unchanged=1
+SRW_SFC_CARD rejected reason=functional dispatch sequence/source guard; no fallback
+PASS 438 native-glue stub checks; no guest execution or card I/O
+=== neutral card pure sanitized ===
+PASS 12694 synthetic card bridge checks; no guest execution or card I/O
+=== neutral card native stub sanitized ===
+SRW_SFC_CARD rejected reason=shared boot Lifetime required; no fallback
+SRW_SFC_CARD rejected reason=shared native backend; no fallback
+SRW_SFC_CARD rejected reason=card native ranges; no fallback
+SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1
+SRW_SFC_CARD outcome=load_completed boot=1 publication=1 completed=1 save=1 load=1 cancel=0 ring_unchanged=1
+SRW_SFC_CARD rejected reason=functional dispatch sequence/source guard; no fallback
+PASS 438 native-glue stub checks; no guest execution or card I/O

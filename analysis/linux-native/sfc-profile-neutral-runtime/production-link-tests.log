@@ -1,0 +1,15 @@
+=== all 31 production host TUs rebuilt debug ===
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: rifle_fixture_v3; no game execution or save/card read
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: gm_saber_initial_nonlethal_v1; no game execution or save/card read
+=== all 31 production host TUs rebuilt optimized ===
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: rifle_fixture_v3; no game execution or save/card read
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: gm_saber_initial_nonlethal_v1; no game execution or save/card read
+=== all 31 production host TUs rebuilt sanitized ===
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: rifle_fixture_v3; no game execution or save/card read
+SRW_SFC_PROFILE rejected site=test-bootstrap reason=test bootstrap already started; no fallback
+PASS actual production host link/source-auth/fixed-bootstrap/duplicate-reject: gm_saber_initial_nonlethal_v1; no game execution or save/card read

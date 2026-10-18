@@ -1,0 +1,17 @@
+PASS rifle adapter/cpp/binding exact migration; sole include change to v2
+PASS five exact neutral card copies; v2 include/shared callback exclusion/audit name only
+PASS 106 production/dependency pins; 31 fresh TUs; complete local include closure; v2 only
+{
+  "schema": "neutral-build-read-only-preflight-v1",
+  "compiled_when_run": 39,
+  "fresh_host_tus": 31,
+  "old_host_tus_removed": 21,
+  "linked_when_run": 480,
+  "reused": 441,
+  "headers_verified": 265,
+  "whole_shared_shards_normalized_equal": 4,
+  "source_copies_exact": 8,
+  "inputs_unchanged": true,
+  "output_written": false,
+  "game_execution": false
+}

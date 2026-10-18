@@ -1,0 +1,25 @@
+{
+  "schema": "neutral-profile-builder-validation-v1",
+  "validated_at_utc": "2026-10-18T20:32:35.313605+00:00",
+  "builder_tests": 3,
+  "tests_passed": true,
+  "read_only_real_base_preflight": {
+    "schema": "neutral-build-read-only-preflight-v1",
+    "compiled_when_run": 39,
+    "fresh_host_tus": 31,
+    "old_host_tus_removed": 21,
+    "linked_when_run": 480,
+    "reused": 441,
+    "headers_verified": 265,
+    "whole_shared_shards_normalized_equal": 4,
+    "source_copies_exact": 8,
+    "inputs_unchanged": true,
+    "output_written": false,
+    "game_execution": false
+  },
+  "actual_native_build_performed": false,
+  "game_execution": false,
+  "new_license_grant": false,
+  "frozen_base_inputs_preserved": true,
+  "note": "Parent-controlled build/run is the next step; preflight does not claim a built game binary."
+}

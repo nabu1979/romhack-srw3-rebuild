@@ -1,0 +1,42 @@
+{
+  "schema": "neutral-profile-host-validation-v1",
+  "validated_at_utc": "2026-10-18T20:28:29.621871+00:00",
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan+UBSan"
+  ],
+  "synthetic_checks_per_mode": {
+    "host_receipt_exclusion": 264,
+    "actual_wrapper_rifle_link_stub": 81,
+    "actual_wrapper_saber_link_stub": 85
+  },
+  "ordinary_card_checks_per_mode": {
+    "pure": 12694,
+    "actual_glue_link_stub": 438
+  },
+  "production_host_tus_compiled_fresh_per_mode": 31,
+  "production_host_fixed_boot_profiles_per_mode": 2,
+  "production_source_authentication": true,
+  "approved_existing_fixed_wire_only": true,
+  "new_seed_generated": false,
+  "public_output_has_game_or_save_bytes": false,
+  "game_native_build": false,
+  "guest_execution": false,
+  "private_save_or_card_read_for_tests": false,
+  "real_rifle_exchange_replay_in_new_endpoint": false,
+  "separate_saber_endpoint_result": "17146 synthetic/real-verifier-rejection checks per mode; see its own frozen validation",
+  "shared_battle_seams": 11,
+  "whole_shared_shards_normalized_equal": 4,
+  "main_bootstrap_calls": 1,
+  "fixed_profile_no_fallback": true,
+  "complete_production_header_closure_v2_only": true,
+  "new_license_grant": false,
+  "limitations": [
+    "Link-stub routing is not actual battle source eligibility or guest store verification.",
+    "Actual production link exercises complete source authentication and fixed host boot, not game instructions.",
+    "Saber receipt proves accepted fixture plus current first-encounter guards, not entire later menu history.",
+    "Parent native build/run and normal-card tests remain required.",
+    "Original snapshot atomic restore/product entropy/campaign dispatch remain outside this change."
+  ]
+}

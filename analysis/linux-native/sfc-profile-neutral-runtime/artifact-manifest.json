@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "files": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "d60230928599fd65414cf34da79dc82d7ea5291e6fa7847018b333484929ed7c",
+    "dependency_pins.json": "1e8e5e62317b315fbdfc8830942c49a343a400ea63c075e01be8d3054d067257",
+    "host_contract.cpp": "b611e8303e6896d146a1f2e68ed232748062e3dbaf14df3da84dc5a20e96e1df",
+    "host_contract.hpp": "c1d7c0ca2a3a8b38523e1113e82a39aca707fa6ee97e2aa1f8abee266aa4c97d",
+    "production-link-tests.log": "e8a440edde9268feae994e3a32f9c1fcfc844f48cf32d8da9e4060178bd8ed29",
+    "recipe-pins.json": "6bb82b0d4122b99aa0898c9a9ec52242c3ed55c445ccd77b006581a40bb4fbd7",
+    "run_production_link_tests.sh": "3cf945b96e566e36f4edb7cfc31d64a938c2c5f98958d6cf3250f8e26685b86d",
+    "run_tests.sh": "1992855d983f6a770ecc1177854ade7961f5393b148fcb76147581db9022d01f",
+    "runtime_bridge.cpp": "d622527253abe821073a079026078019f28063950745548beb6fc8f5cbaa1849",
+    "runtime_bridge.hpp": "13ade8df5124a3aa5f4360df939c398dd55868eae060c936a5893bf1bb67cadd",
+    "seam-verification.json": "85f5eac20de8b1c84b6352ae3fe2c8f8122b6428ef19dac6e6eee8f301cec7d1",
+    "sources.list": "f006a3ba71805d6070200d269a1d84553825fb614476a6aff66802c10d67213f",
+    "static-tests.log": "785f12d3702c1813427b2f02b6585e57fd29d10c3752478a7342fdb9fc6b762e",
+    "test_host.cpp": "bf3bedae68c606e66309f4a249c28534150c4534c1731298e26173d3fe3b9b6e",
+    "test_native_routing.cpp": "d001f5451c6e47602ecd0509f4cbda2329bd7244ba28917cf29db6312dd37d01",
+    "test_production_link.cpp": "04d2cf4fd59ef5f1a4c3ae4a130d2358e08c4c36bc044e377e328292ace93985",
+    "tests.log": "aa8583839827d4afdee6eadcae408e35603a0be8262c2cb86c314212260dfd81",
+    "validation.json": "e9e4218753a11555823242334632dd233a7b7f24691d2d44badf2fc12249481a",
+    "verify_components.py": "46c3033bf4485f20c29223e60c1c92265b2f044cf10e80e8c65aee3220fc3917",
+    "verify_source_recipes.py": "eef3f1b6165257589a60503b7fd01c726e2d3b53ba8cda51d4f2cd02dcecf548"
+  },
+  "scope": "authored independent source/docs/tests; no game/save/card contents",
+  "no_new_license_grant": true
+}
