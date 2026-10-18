@@ -1,0 +1,6 @@
+=== debug ===
+checks=3645 pure_shared_lifetime=true guest_execution=false
+=== optimized ===
+checks=3645 pure_shared_lifetime=true guest_execution=false
+=== sanitized ===
+checks=3645 pure_shared_lifetime=true guest_execution=false

@@ -1,0 +1,35 @@
+{
+  "author_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "0bacba396506859dee7afe33b6ebca65242306ba1ddb4174f4af80a2890d1c53",
+    "contract_pins.hpp": "e1282e0f5d671bf69fb0fa604ea839e9a3a3625219ca1aa054b6234f41ea8f57",
+    "dependency_pins.json": "ce762a013a45b0aebd37b2b69a52872310ab4ff283a4c1e2e46b50ee10a8bc5c",
+    "rifle_session_adapter.cpp": "2efa9efd41f5556c6fd1af0417ff470c08a82e5aedc677b67e89289fae9900b5",
+    "rifle_session_adapter.hpp": "6c57f98adb79ec940d7e4515cdb164f6800ddc80f69f150a3a33f5f4b3dcead9",
+    "run_tests.sh": "f06caf18bebc5fe0120c3dbedea3a24a4ea6f6284edc2705992bd0b77de6d090",
+    "runtime_bridge.cpp": "cf0f54891fae8c33b2dbd3a2fa3fffcf92e75397c9500dd71df0e1418265728c",
+    "runtime_bridge.hpp": "3789fad84967d3e079205b8da1a6e2c86e477c7626ff90c7228f7b2bcc734d15",
+    "test_bridge.cpp": "539c31e205b917be64d483c2fe21ee0b86ba146607bca8ea8af4890539cd13af",
+    "test_verify.py": "c743ea31e47fea65c9620f9aa1dc90026395594d1c4ddd08c186b0e77579d53a",
+    "tests.log": "b2ce1d16c42991b7ec51d16b4c0421c1fb39ef96ac859aaea330bad2898d0f48",
+    "verify_components.py": "3c97f621a2f39f1cef2ef34164f2b288ac4c7221da5e0d7b4710c9c1c680713d"
+  },
+  "card_native_connected": false,
+  "date_utc": "2026-10-18T19:43:24.795369+00:00",
+  "dependency_manifest_sha256": "ce762a013a45b0aebd37b2b69a52872310ab4ff283a4c1e2e46b50ee10a8bc5c",
+  "frozen_reader_checks_per_mode": 1994,
+  "game_data_in_public_output": false,
+  "guest_execution": false,
+  "modes": [
+    "O0",
+    "O2",
+    "ASan+UBSan"
+  ],
+  "native_game_ready_for_parent_build": true,
+  "new_license_grant": false,
+  "new_native_game_run": false,
+  "python_tests_each_normal_and_O": 8,
+  "result": "pass",
+  "schema": "sfc-profile-rifle-adapter-validation-v1",
+  "shared_bridge_checks_per_mode": 520
+}

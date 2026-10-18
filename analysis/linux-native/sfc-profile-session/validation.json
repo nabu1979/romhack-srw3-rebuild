@@ -1,0 +1,24 @@
+{
+  "author_sha256": {
+    ".gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "README.md": "5c6d87d93c302d2a1f4bb7410093df6f708d8273e820f88c060af38c933ce5b7",
+    "profile_session.cpp": "4d28f236ba511cb935f3dcf9ae3b8997d8184b223e98af173f3806f00b880fb8",
+    "profile_session.hpp": "00f91dbc3e4e08d8de1d6df9df4e9e630654dd7b1e0292e8fabc4f0ff0983d6d",
+    "run_tests.sh": "8332d3fa8d41d9295a2ade8e8a2859220b7ceef3058d58d5a1bec90051e01d0f",
+    "test_session.cpp": "4d0f571584793f20ce9878dca3c83e8a9697cc566c736609c08dc65887ef1a8b",
+    "tests.log": "181a63f19fafc31f6631bd335ca793587ed5958d3f077cefa4144202a88e6288"
+  },
+  "checks_per_mode": 3645,
+  "date_utc": "2026-10-18T19:43:24.794962+00:00",
+  "game_data_in_public_output": false,
+  "guest_execution": false,
+  "modes": [
+    "O0",
+    "O2",
+    "ASan+UBSan"
+  ],
+  "new_license_grant": false,
+  "result": "pass",
+  "schema": "sfc-profile-session-validation-v1",
+  "synthetic_battles": 128
+}
