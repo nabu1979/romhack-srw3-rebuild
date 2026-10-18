@@ -1,0 +1,64 @@
+{
+  "schema": "srw3-ui-static-binding-audit-v1",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "expected_boot_matches": true,
+  "load_address": "0x80010000",
+  "payload_bytes": 1230848,
+  "original_sites": [
+    {
+      "address": "0x8006A7A4",
+      "matches_expected_original": true
+    },
+    {
+      "address": "0x80069AD4",
+      "matches_expected_original": true
+    },
+    {
+      "address": "0x80069AF4",
+      "matches_expected_original": true
+    },
+    {
+      "address": "0x800D5660",
+      "matches_expected_original": true
+    },
+    {
+      "address": "0x80069850",
+      "matches_expected_original": true
+    }
+  ],
+  "aot_boundaries": [
+    {
+      "address": "0x8006A72C",
+      "dispatch_present": true,
+      "function": "func_8006A72C",
+      "independent_function_entry": true
+    },
+    {
+      "address": "0x8006A7AC",
+      "dispatch_present": false,
+      "function": null,
+      "independent_function_entry": false
+    },
+    {
+      "address": "0x800D5660",
+      "dispatch_present": true,
+      "function": "func_800D5638",
+      "independent_function_entry": false
+    },
+    {
+      "address": "0x8009510C",
+      "dispatch_present": true,
+      "function": "func_8009510C",
+      "independent_function_entry": true
+    },
+    {
+      "address": "0x800957A8",
+      "dispatch_present": true,
+      "function": "func_800957A8",
+      "independent_function_entry": true
+    }
+  ],
+  "game_execution": false,
+  "hooks_applied": false,
+  "interpretation": "Identity and static shape only; no lifecycle, result-equivalence or hook safety proof."
+}
