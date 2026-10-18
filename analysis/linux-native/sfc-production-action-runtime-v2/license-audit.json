@@ -1,0 +1,25 @@
+{
+  "schema": "private-prototype-license-audit-v2",
+  "new_license_grant": false,
+  "new_mit_or_spdx": false,
+  "files_checked": [
+    "README.md",
+    "build-preflight.json",
+    "build_o2.py",
+    "card_backend.cpp",
+    "card_backend.hpp",
+    "input-pins.json",
+    "recipe-tests.log",
+    "run_tests.sh",
+    "runtime_bridge.cpp",
+    "runtime_bridge.hpp",
+    "source-validation.json",
+    "synthetic_action_fixture.hpp",
+    "test_native.cpp",
+    "test_recipe.py",
+    "tests.log",
+    "validation.json",
+    "verify_sources.py"
+  ],
+  "existing_dependency_notices": "remain within original dependency scope"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "production-action-runtime-validation-v2",
+  "host_checks_each": 342,
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan UBSan"
+  ],
+  "recipe_tests_each": 3,
+  "recipe_modes": [
+    "normal",
+    "Python -O"
+  ],
+  "native_ready": false,
+  "game_execution": false,
+  "inputs_unchanged": true,
+  "new_generated_callbacks": 0,
+  "production_test_export_absent": true
+}
