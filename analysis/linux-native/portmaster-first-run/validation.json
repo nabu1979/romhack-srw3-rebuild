@@ -49,7 +49,7 @@
   },
   "publication_allowlist": [
     ".gitignore",
-    "LICENSE",
+    "PRIVATE_NOTICE.txt",
     "README.md",
     "first_run.sh",
     "launch_private.sh",
@@ -123,5 +123,17 @@
     "unittest": 53,
     "result": "PASS",
     "bash_syntax": "PASS"
+  },
+  "parent_real_wrapper_smoke_no_grant_notice": {
+    "test": "private/first-run-wrapper002",
+    "result": {
+      "exit": 0,
+      "lock_removed": true,
+      "pm_finish": "finish\n",
+      "runtime_sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12"
+    },
+    "observed": "title screen at 90 seconds; exit 0",
+    "runtime": "x86-64; actual launch_private.sh; authored PortMaster controls mock",
+    "device_tested": false
   }
 }
