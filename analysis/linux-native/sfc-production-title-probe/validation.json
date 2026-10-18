@@ -1,0 +1,27 @@
+{
+  "schema": "production-title-probe-host-validation-v1",
+  "native_ready": false,
+  "title_only": true,
+  "ordinary_card_native_connected": false,
+  "tests": {
+    "debug": 261,
+    "optimized": 261,
+    "asan_ubsan": 261,
+    "recipe": 4
+  },
+  "production_branch_compiled": true,
+  "production_branch_excludes_test_injection_api": true,
+  "private_roots_only": true,
+  "real_entropy": false,
+  "game_execution": false,
+  "original_seed_card_save_accessed": false,
+  "old_host_tus_removed": 31,
+  "fresh_host_tus": 8,
+  "fresh_native_copies": 2,
+  "compile_count": 10,
+  "link_count": 457,
+  "header_closure": 203,
+  "full_combat_coverage_claimed": false,
+  "source_pins": 10,
+  "snapshot_block_loss_rejected": true
+}

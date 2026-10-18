@@ -1,0 +1,21 @@
+{
+  "schema": "production-host-validation-v1",
+  "native_ready": false,
+  "native_glue_implemented": false,
+  "tests": {
+    "debug": 1314,
+    "optimized": 1314,
+    "asan_ubsan": 1314,
+    "recipe": 2
+  },
+  "source_pins": 11,
+  "original_card_core_bodies_unchanged": true,
+  "prototype_headers_excluded": true,
+  "old_host_tus_removed_in_proposal": 31,
+  "new_host_tus_in_proposal": 7,
+  "base_objects_verified": 480,
+  "real_entropy": false,
+  "game_execution": false,
+  "existing_seed_card_save_accessed": false,
+  "title_only_probe_can_be_integrated_separately": true
+}

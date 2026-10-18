@@ -1,0 +1,17 @@
+{
+  "schema": "private-source-license-audit-v1",
+  "new_license_grant": false,
+  "original_dependency_notices_unchanged": true,
+  "authored_files": {
+    "card_owner_bridge.cpp": "376e69dee1c04fbafb2fd302bd06c26b66bf3f04e832ec3acac37167b5079602",
+    "card_owner_bridge.hpp": "e8c4505ed9af1b64c3beda2060ea564ff5da3c5226158e253d2fbc2540bb9b78",
+    "production_host.cpp": "a3753c6fa1508d0ebd63e0722bc3f845b4a747b6758a0b53d876ab4df3bac59e",
+    "production_host.hpp": "da2768340195f008d61e0d782e45d1247931a4e108a79301922c207bd931294b",
+    "propose_build.py": "f80fc68804ca5888d8fdbdb4ad2e48e64e1f19c95395638c75607060a9ed5b2b",
+    "run_tests.sh": "a7abcd71b6933ebda065b0bec5429d310a75e044d4b8f5fba5413ab22037bf13",
+    "synthetic_vm_fixture.hpp": "6c0c423f8edb6ab05f7578979bafca0bcf1dcb530a6d854979cf3c280a711de5",
+    "test_host.cpp": "ac4d81d9bd4803393cf7fb5f4c97aa21c555d849ea3f5dd98f118925c9681de0",
+    "test_recipe.py": "e3656676f548a538b0b0e7a27da0d794ac0d1e7f2e3661394a65ede6c37171cc",
+    "verify_migration.py": "a6f3aa982b8de78c019f07160f406a92a96aa4c459cfa004c509b379b9823be4"
+  }
+}
