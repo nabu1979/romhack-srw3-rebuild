@@ -1,0 +1,36 @@
+{
+  "schema": "production-card-native-host-validation-v1",
+  "native_ready": false,
+  "ordinary_sys_probe_only": true,
+  "tests": {
+    "debug_parent_assertions": 293,
+    "optimized_parent_assertions": 293,
+    "asan_ubsan_parent_assertions": 293,
+    "recipe": 3
+  },
+  "successful_child_paths": [
+    "save-title-load-cancel-load",
+    "cold-continue-map-save-title"
+  ],
+  "native_card_C_ABI_compiled_with_host_stubs": true,
+  "production_branch_compiled_not_run": true,
+  "new_temp_roots_only": true,
+  "real_entropy": false,
+  "game_execution": false,
+  "existing_seed_card_save_accessed": false,
+  "ordinary_card_native_game_validation_pending": true,
+  "single_Host_owns_single_Runtime": true,
+  "core_state_machine_unchanged": true,
+  "empty_cache_ack_after_apply_or_final_write": true,
+  "full_ring_invariant_each_callback": true,
+  "post_apply_error_not_cancelled": true,
+  "old_host_tus_removed": 31,
+  "fresh_host_tus": 9,
+  "compile_count": 10,
+  "link_count": 458,
+  "native_header_closure": 202,
+  "source_pins": 15,
+  "unchanged_reject_exports": 14,
+  "source_card_ranges": 8,
+  "full_battle_coverage_claimed": false
+}

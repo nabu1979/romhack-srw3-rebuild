@@ -1,0 +1,20 @@
+{
+  "schema": "production-card-runtime-source-pins-v1",
+  "files": {
+    "public/sfc-production-title-probe/artifact-manifest.json": "d4c126399ce25d9430a15e52940c311f1359f292d7f3223e25f2730651870bca",
+    "public/sfc-production-host/artifact-manifest.json": "183da9d51bff236d438dfb8b5e5c892bcfbd4792ebb48f7f8ef811133fd7a732",
+    "public/sfc-profile-session-production/artifact-manifest.json": "1c0e3c6725131ec78b8c2460f36d6ca1f58354254cbd9b16d00e522238080222",
+    "public/sfc-profile-boot-posix/artifact-manifest.json": "80b8fb36d8542293ac3d59e7b8c33f133fe57148c798edfa50e88831feb0bd1e",
+    "public/sfc-profile-card-neutral/card_native_bridge.cpp": "23fb5fb3cc2b19d0e2667dfb1663098d47029a6be70ccb88455bb2056f6db636",
+    "public/sfc-profile-neutral-runtime/runtime_bridge.cpp": "d622527253abe821073a079026078019f28063950745548beb6fc8f5cbaa1849",
+    "public/sfc-production-host/card_owner_bridge.cpp": "376e69dee1c04fbafb2fd302bd06c26b66bf3f04e832ec3acac37167b5079602",
+    "public/sfc-production-host/synthetic_vm_fixture.hpp": "6c0c423f8edb6ab05f7578979bafca0bcf1dcb530a6d854979cf3c280a711de5",
+    "public/sfc-card-owner-bridge/prepare_card_seams.py": "c3f7bc8c5a4cc551b7d7be96274b37353cc4cb28c7ea22f7ed7d3d47546fc9d7",
+    "private/sfc-profile-neutral-native-o2-v1/SLPS_025.30_full_122.c": "87ae9da12c1d1e8a59e5fa8b7b601252900d6a902f8ec05879d6559d686721c4",
+    "private/sfc-profile-neutral-native-o2-v1/main.cpp": "2a0bd9dafe81717352d5a383d2b8d17b24af214bee806e6d339b8962e7bb4cd5",
+    "psxrecomp/runtime/include/cpu_state.h": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
+    "psxrecomp/runtime/include/overlay_loader.h": "3fc38ba1ccde82b6cf940732bf27037d612a79db32c43c6b2fd4e6964ff8aeb5",
+    "psxrecomp/runtime/include/overlay_capture.h": "c6df3e151ed22a7517a2af2339703cd0eaf1cd9d83a0440870d5dca55570cc6d",
+    "psxrecomp/runtime/include/autocompile.h": "af37c658f4f3e8e9598287a3424b3e52b3c13372d19728d7022b80e83f1a9db5"
+  }
+}
