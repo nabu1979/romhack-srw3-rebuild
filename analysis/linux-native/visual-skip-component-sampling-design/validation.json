@@ -1,0 +1,47 @@
+{
+  "schema": "srw-visual-component-sampling-design-v1",
+  "source_only": true,
+  "implementation_or_execution_performed": false,
+  "base_binary_sha256": "a3cda537b7ccd06b977bc9c5b2e991426185c80befdefd271d464f470658330f",
+  "base_object_count": 462,
+  "proposed_existing_tu_count": 5,
+  "proposed_added_tu_count": 1,
+  "sources": [
+    {
+      "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/psxrecomp-visual-wait-v2/runtime/src/main.cpp",
+      "source_sha256": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+      "linked_object_sha256": "e1eb4db6dc230f0908571016aa8448659e9171a1f80e2470f9e968da517c2f12"
+    },
+    {
+      "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/psxrecomp-visual-wait-v2/runtime/src/memory.c",
+      "source_sha256": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177",
+      "linked_object_sha256": "06988e2e52600ee25e8512fd12ca0170db6b30ee8707194e678a3a874f9b522c"
+    },
+    {
+      "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/psxrecomp/runtime/src/gpu_sw_renderer.c",
+      "source_sha256": "4369568f724850fdac08496f0b53c88db01d083955c02bf15bfd1cb7871c1ec8",
+      "linked_object_sha256": "d423eda6cd099de5447b9b2097423038a50307a5b18514c17bc91f3b4a8a6968"
+    },
+    {
+      "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/psxrecomp/runtime/src/dirty_ram_interp.c",
+      "source_sha256": "d3a10aa5e24106f2c3d6e28dc48e1c3d213492f5e653d68b9deff220f5fdcf5a",
+      "linked_object_sha256": "b2519cf02cefad0d14d08706e9f99c5fddc05da01c14be074016cfd40036a4a5"
+    },
+    {
+      "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/visual-cd-wait-native-v2/runtime/src/psx_cycles.c",
+      "source_sha256": "cb4e4fcaed34d8868e3013708d038b7c6b3808e44c684f922b8f43450f0ee33c",
+      "linked_object_sha256": "2e0ccab00ca41b2283c951b096c40817b3beff1083ba091b29ed41e3f73394e9"
+    }
+  ],
+  "independent_source_review": "Real fallback engine and nested compiled route, software draw, MMIO service and static guard boundaries reviewed; no new runtime created.",
+  "authored_hashes": {
+    "README.md": "550e4cc2ae2ba7d6412569292056758d10d75244f956fbde00a5a2d096db86c7"
+  },
+  "host_lifecycle_include": {
+    "source": "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/psxrecomp-visual-wait-v2/runtime/src/srw_visual_skip_runtime_host.inc",
+    "source_sha256": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+    "included_by": "main.cpp",
+    "insertion_function": "srw_visual_skip_record",
+    "line": 11
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "schema": "srw-component-sampling-native-validation-v1",
+  "success": true,
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "exit_code": 0,
+  "source_binary_state_fixture_unchanged": true,
+  "all_protected_inputs_unchanged_after_run": true,
+  "protected_input_count": 1723,
+  "sfc_publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "commit_completions": 1,
+  "sfc_finish_before_visual_end": true,
+  "wait_applications": [
+    128511
+  ],
+  "cd_wait_rows": [
+    {
+      "backedges": 247304,
+      "admissible": 222810,
+      "planned": 34107,
+      "applications": 34107,
+      "refused": 24494
+    }
+  ],
+  "held_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "resumed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "host_timing": {
+    "cpu_seconds": 6.52,
+    "wall_seconds_lower": 6.435054454,
+    "wall_seconds_upper": 6.435211591,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 64207,
+    "end_read_duration_ns": 92930,
+    "process_cpu_ticks_delta": 652,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "component_sampling": {
+    "normal_end": 1,
+    "valid": 1,
+    "scope_cpu_ns": 6411173325,
+    "clock_calls": 25980,
+    "sw_draw": {
+      "calls": 409010,
+      "selected": 4096,
+      "completed": 4096,
+      "incomplete": 0,
+      "sample_cpu_ns": 8070262,
+      "sample_max_ns": 191145,
+      "truncated": 1,
+      "errors": 0,
+      "valid": 1
+    },
+    "fallback_route": {
+      "calls": 7262199,
+      "selected": 4096,
+      "completed": 4096,
+      "incomplete": 0,
+      "sample_cpu_ns": 7815802,
+      "sample_max_ns": 1615786,
+      "truncated": 1,
+      "errors": 0,
+      "valid": 1
+    },
+    "mmio_sync": {
+      "calls": 2866639,
+      "selected": 701,
+      "completed": 701,
+      "incomplete": 0,
+      "sample_cpu_ns": 698481,
+      "sample_max_ns": 49524,
+      "truncated": 0,
+      "errors": 0,
+      "valid": 1
+    },
+    "static_validation": {
+      "calls": 19789320,
+      "selected": 4096,
+      "completed": 4096,
+      "incomplete": 0,
+      "sample_cpu_ns": 2284792,
+      "sample_max_ns": 213477,
+      "truncated": 1,
+      "errors": 0,
+      "valid": 1
+    }
+  },
+  "sampling_attribution_clean": false,
+  "cap_arrival_times_or_call_positions_recorded": false,
+  "performance_improvement_claim": false,
+  "bottleneck_identified": false,
+  "image_comparison": {
+    "private/visual-cd-wait-v3-square001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "private/visual-cd-wait-host-timing001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "private/visual-cd-wait-v2-square001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    }
+  },
+  "build": {
+    "schema": "srw-component-sampling-build-validation-v1",
+    "binary_sha256": "f37b80513b7a2a629f0b6b6db351c09464ed5a159ef876695cda98d68d4528d5",
+    "compiled": 6,
+    "replaced": 5,
+    "added": 1,
+    "reused": 457,
+    "linked": 463,
+    "all_inputs_unchanged": true,
+    "new_guest_logging": false,
+    "existing_shared_headers_unchanged": true,
+    "build_plan_sha256": "ed9b668f7e21418cca9cb79bf793d2c5deafe89c926686d013f6776155074c0e",
+    "object_map_sha256": "f03d0f850df93489cdad81069b97fd881c366434059cf572dd9fe3150cb5ac35"
+  },
+  "private_run": "private/visual-component-sampling-square001",
+  "private_result_sha256": "2c54d4084d2bdbac4ec3c2396a9e97f397b26a1f045c81254c1247f8bb65d05c",
+  "private_runtime_log_sha256": "f023f132937a1984797a3057c5dc241e9df41abb19a5b3e009abecaa4029ec1a",
+  "controls": [
+    "present_shot",
+    "present_shot_seq",
+    "press",
+    "quit",
+    "savestate"
+  ],
+  "new_guest_logging": false,
+  "listening_validated": false,
+  "physical_input_validated": false,
+  "quit_positive_ack": false
+}

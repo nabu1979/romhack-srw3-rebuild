@@ -1,0 +1,7 @@
+compiled memory.c
+compiled gpu_sw_renderer.c
+compiled psx_cycles.c
+compiled component_sampling.cpp
+compiled dirty_ram_interp.c
+compiled main.cpp
+{"schema": "srw-component-sampling-build-validation-v1", "binary_sha256": "f37b80513b7a2a629f0b6b6db351c09464ed5a159ef876695cda98d68d4528d5", "compiled": 6, "replaced": 5, "added": 1, "reused": 457, "linked": 463, "all_inputs_unchanged": true, "new_guest_logging": false, "existing_shared_headers_unchanged": true, "build_plan_sha256": "ed9b668f7e21418cca9cb79bf793d2c5deafe89c926686d013f6776155074c0e", "object_map_sha256": "f03d0f850df93489cdad81069b97fd881c366434059cf572dd9fe3150cb5ac35"}

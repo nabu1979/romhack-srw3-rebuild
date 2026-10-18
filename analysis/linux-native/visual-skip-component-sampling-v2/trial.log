@@ -1,0 +1,7 @@
+pressed True
+held 1
+commit complete [1, 1, 0]
+result {"success": true, "exit_code": 0, "scope": [1, 1, 0], "publications": [[0, 3, 325], [1, 2, 357]], "commit_completions": 1, "wait_applications": [128511]}
+host timing {"cpu_seconds": 6.61, "wall_seconds_lower": 6.547870395, "wall_seconds_upper": 6.548090798, "cpu_tick_seconds": 0.01, "begin_read_duration_ns": 70036, "end_read_duration_ns": 150367, "process_cpu_ticks_delta": 661, "scope": "observed begin to normal end plus resumed presentation", "all_process_threads": true, "read_count": 2, "begin_poll_seconds": 0.05, "end_poll_seconds": 0.1}
+CD outcomes [{'backedges': 247304, 'admissible': 222810, 'planned': 34107, 'applications': 34107, 'refused': 24494}]
+host sampling {"normal_end": 1, "valid": 1, "scope_cpu_ns": 6434516535, "clock_calls": 10550, "sw_draw": {"calls": 409010, "selected": 1573, "completed": 1573, "incomplete": 0, "sample_cpu_ns": 3773599, "sample_max_ns": 112447, "truncated": 0, "errors": 0, "valid": 1}, "fallback_route": {"calls": 7262199, "selected": 1778, "completed": 1778, "incomplete": 0, "sample_cpu_ns": 4239888, "sample_max_ns": 1062041, "truncated": 0, "errors": 0, "valid": 1}, "mmio_sync": {"calls": 2866639, "selected": 701, "completed": 701, "incomplete": 0, "sample_cpu_ns": 637548, "sample_max_ns": 28152, "truncated": 0, "errors": 0, "valid": 1}, "static_validation": {"calls": 19789320, "selected": 1222, "completed": 1222, "incomplete": 0, "sample_cpu_ns": 1029457, "sample_max_ns": 79519, "truncated": 0, "errors": 0, "valid": 1}}

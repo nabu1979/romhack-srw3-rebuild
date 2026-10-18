@@ -1,0 +1,35 @@
+{
+  "schema": "srw-component-sampling-validation-v2",
+  "base_v1_validation_sha256": "95a2752e4e10299457d103b7fbf23c5b7fafa32d5ea3cd3717c0b66c5b3df0e5",
+  "pure_suites": 13,
+  "optimization_variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "pure_passed": true,
+  "leak_sanitizer_enabled": false,
+  "gap_only_exact_reversal": true,
+  "existing_hook_objects_and_C_ABI_unchanged": true,
+  "max_total_clock_reads": 32770,
+  "observed_total_clock_reads": 10550,
+  "new_guest_logging": false,
+  "build_passed": true,
+  "fixed_square_trial_passed": true,
+  "sampling_attribution_clean": true,
+  "bottleneck_identified": false,
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "ba650aa0dd0a0e16d892504dbf51a6524a0a9ea1e75ea4e40a2d26810e50b88b",
+    "build.log": "ed64b4d2a2d0f5ba7764d18b4d03508d8bb84feb7bfc53e8d74202d9737b0352",
+    "build_o2.py": "65774f4fbd13ff81845320b816ecb8d035e7fe9edab2a99e6af1a1676b02097b",
+    "native-validation.json": "5a009904a23ed6f33dd3c4ed5b36a2fa203fd28806addb273b5d7d2f2f2ebf60",
+    "prepare.py": "b45b5aebb34d0fbafc555b9ea6cd6a06aafd23c7e230d72f699fdf9b38be9f89",
+    "run_tests.sh": "5faa94648a26e2e765dbb7afffc9ae609cce0621bfbb61eef7c23b443cf0828e",
+    "run_trial.py": "2373ab6ea93e0d8fe54a36982f2b2e1352e8d799caff927bce9fb7ee55405cfc",
+    "tests.log": "1e32dcdcdcd5bbd0d490407eb0eb15f846b66fd306bde200612b62d935afbb92",
+    "trial.log": "a452756681b6561e5b60089205d02a8f294b3e0be7a7bbafde53fa5f46b13d09"
+  }
+}

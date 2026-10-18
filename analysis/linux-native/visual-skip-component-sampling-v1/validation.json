@@ -1,0 +1,57 @@
+{
+  "schema": "srw-component-sampling-validation-v1",
+  "pure_suites": 13,
+  "optimization_variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "pure_passed": true,
+  "leak_sanitizer_enabled": false,
+  "source_patch_tests": 4,
+  "adapter_tests": [
+    "C ABI",
+    "TLS other thread inactive",
+    "errno preserved",
+    "opt-out zero clocks",
+    "fixed schema",
+    "repeated terminal silent"
+  ],
+  "independent_review": "Pinned function boundary and actual adapter/core/patcher read-only reviews found no blocker. No reviewer game execution.",
+  "max_total_clock_reads": 32770,
+  "observed_total_clock_reads": 25980,
+  "new_guest_logging": false,
+  "build_passed": true,
+  "fixed_square_trial_passed": true,
+  "sampling_attribution_clean": false,
+  "older_frozen_packages": {
+    "visual-skip-remaining-cost-v1": "5ce25e42ce320e8884ef18d8e790853b9497452891304b996d303e59f230ac87",
+    "visual-skip-host-timing-v1": "9d3e18899093cc951b072918de1cf588efed28375c1886509aff5f722aae12ca",
+    "visual-skip-cd-wait-native-v3": "94d274247c1f9770d457abf8d527a01158773951ab2cf34a8809bbda5a7f2132"
+  },
+  "authored_hashes": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "d0a10d687d964082c6ea6096178449a1cfada9d3515f33b77729e8850756f868",
+    "bench_clock.cpp": "5d93934683e443814eca453a8e745ded9d6c3c079fb0bd09190ce6f0f985ef97",
+    "build.log": "d56752973c9fb52fb84c6b96af2bf7f5737fe3632dd9eb2c2cc2295586968908",
+    "build_o2.py": "f2b06550ee96f6f07a366058664db9389c1c0f0d2235bf5dd5ab8f196c99ff2d",
+    "compile_templates.json": "2534f06b7aea120fdfc487a599b03e6310b7bf179b770fafd3ecc4ff440ea356",
+    "component_sampling.cpp": "746ad6539bbc591e50b4f52792e1b543866f450f5dd8adcf9a54e17c5490ff62",
+    "native-validation.json": "f352561d2e7afb09debc090fb1f333641d7747443063444eaac571a27c309330",
+    "prepare.py": "cb091550765fbbcd6f0abb0664cb77289c79fb76c85d223011f0b7927f98cc61",
+    "run_tests.sh": "8bc4fca827f308b762b5977e2cc68f34c3cef6f5a65fb462f10c4d9554cfcb28",
+    "run_trial.py": "5666a8958d45e0f4fd8d25edbcff74b684e4928132b4d316455cd38b707a8782",
+    "sampling_core.cpp": "a2d5562e9e6eb592ab041c267cd37314356dc2a3b17c2361db40a002a99a9381",
+    "sampling_core.hpp": "52b460b70246c9870aa5f960c95edf081f59486c0d8be28569d722824771338c",
+    "srw_component_sampling.h": "3519a634a3acb22356db7e2fb73fc7436514e7a628d749ae09adb3a022306b04",
+    "test_adapter.cpp": "ff4caeab8a417da706af519af9f3756c9319d6cd82f5f8d8bc8f1a74731ef97a",
+    "test_adapter.py": "7814bca95704550b4e015f07aeaa7d233d23b8fa932e1596860ab20292b27afe",
+    "test_header.c": "bb6d8299959b33737ad7010e589402b8a4009e5fa903890f1981c0e150e11eea",
+    "test_prepare.py": "f866606f893cf3ffdb27b0af8f92ae49a58983cf1863e71fac29e09f80ba92c9",
+    "test_sampling_core.cpp": "46bb60a7a8238b7f0a24269532cf6ec3be8fbbc9e8f83525df100e5dfe5aa11e",
+    "tests.log": "4820ed1a15ed0e5c1ac50e342de45a098dd929fbada6f80ca7a98b87dfdb31bf",
+    "trial.log": "c48d239141065dd6ae509bd139e70a5d893561165db0ab111be7e4c5739415fd"
+  }
+}

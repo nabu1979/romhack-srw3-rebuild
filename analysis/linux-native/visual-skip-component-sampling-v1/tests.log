@@ -1,0 +1,20 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.056s
+
+OK
+PASS: sampling core (13 suites); 32768 invocation + 2 scope clock bound verified
+core O0 PASS
+PASS: sampling core (13 suites); 32768 invocation + 2 scope clock bound verified
+core O2 PASS
+PASS: sampling core (13 suites); 32768 invocation + 2 scope clock bound verified
+core ndebug PASS
+PASS: sampling core (13 suites); 32768 invocation + 2 scope clock bound verified
+core ubsan PASS
+PASS: sampling core (13 suites); 32768 invocation + 2 scope clock bound verified
+core asan PASS
+adapter on clocks=342 errno_preserved=1 other_thread_inactive=1
+adapter off clocks=0 errno_preserved=1 other_thread_inactive=1
+adapter off clocks=0 errno_preserved=1 other_thread_inactive=1
+fixed schema and exactly one terminal summary pass
+empty_bracket count=4096 sum_ns=566703 max_ns=44536 failures=0

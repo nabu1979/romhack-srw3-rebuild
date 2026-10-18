@@ -1,0 +1,266 @@
+{
+  "schema": "srw-component-sampling-native-validation-v2",
+  "success": true,
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "exit_code": 0,
+  "source_binary_state_fixture_unchanged": true,
+  "all_protected_inputs_unchanged_after_run": true,
+  "protected_input_count": 1737,
+  "sfc_publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "commit_completions": 1,
+  "sfc_finish_before_visual_end": true,
+  "wait_applications": [
+    128511
+  ],
+  "cd_wait_rows": [
+    {
+      "backedges": 247304,
+      "admissible": 222810,
+      "planned": 34107,
+      "applications": 34107,
+      "refused": 24494
+    }
+  ],
+  "held_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "resumed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed_present": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "host_timing": {
+    "cpu_seconds": 6.61,
+    "wall_seconds_lower": 6.547870395,
+    "wall_seconds_upper": 6.548090798,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 70036,
+    "end_read_duration_ns": 150367,
+    "process_cpu_ticks_delta": 661,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "component_sampling": {
+    "normal_end": 1,
+    "valid": 1,
+    "scope_cpu_ns": 6434516535,
+    "clock_calls": 10550,
+    "sw_draw": {
+      "calls": 409010,
+      "selected": 1573,
+      "completed": 1573,
+      "incomplete": 0,
+      "sample_cpu_ns": 3773599,
+      "sample_max_ns": 112447,
+      "truncated": 0,
+      "errors": 0,
+      "valid": 1
+    },
+    "fallback_route": {
+      "calls": 7262199,
+      "selected": 1778,
+      "completed": 1778,
+      "incomplete": 0,
+      "sample_cpu_ns": 4239888,
+      "sample_max_ns": 1062041,
+      "truncated": 0,
+      "errors": 0,
+      "valid": 1
+    },
+    "mmio_sync": {
+      "calls": 2866639,
+      "selected": 701,
+      "completed": 701,
+      "incomplete": 0,
+      "sample_cpu_ns": 637548,
+      "sample_max_ns": 28152,
+      "truncated": 0,
+      "errors": 0,
+      "valid": 1
+    },
+    "static_validation": {
+      "calls": 19789320,
+      "selected": 1222,
+      "completed": 1222,
+      "incomplete": 0,
+      "sample_cpu_ns": 1029457,
+      "sample_max_ns": 79519,
+      "truncated": 0,
+      "errors": 0,
+      "valid": 1
+    }
+  },
+  "sampling_attribution_clean": true,
+  "calls_equal_to_v1": true,
+  "performance_improvement_claim": false,
+  "bottleneck_identified": false,
+  "image_comparison": {
+    "private/visual-component-sampling-square001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "private/visual-cd-wait-v3-square001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": false,
+        "difference_box": [
+          447,
+          265,
+          515,
+          337
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    },
+    "private/visual-cd-wait-v2-square001": {
+      "before-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+      },
+      "after-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+      },
+      "completed-present.png": {
+        "equal": true,
+        "difference_box": null,
+        "size": [
+          640,
+          480
+        ],
+        "stats_equal": true,
+        "sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      }
+    }
+  },
+  "build": {
+    "schema": "srw-component-sampling-build-validation-v2",
+    "binary_sha256": "127c13471e46612728e8343e1b387949a56947843b4dece3afc85fd5be1179c0",
+    "compiled": 1,
+    "reused": 462,
+    "linked": 463,
+    "all_inputs_unchanged": true,
+    "new_guest_logging": false,
+    "existing_instrumented_objects_and_C_ABI_unchanged": true,
+    "build_plan_sha256": "eaf903fcb2c9b7507e20d6e98a4207300a5d9e001cec05c60df05d266ea93675",
+    "object_map_sha256": "d45de19f5c4227727d742adf23c349a4555e51e929195a8c1b24417b5a30cf69"
+  },
+  "private_run": "private/visual-component-sampling-v2-square001",
+  "private_result_sha256": "11b781d1188f88ff458e2a66e1ce8446a10db083418f94b6da9f8312555da52b",
+  "private_runtime_log_sha256": "de2cbd40623ae86be4b442f74673036ef5b52845448b6115d680dab5b9bc65e6",
+  "controls": [
+    "present_shot",
+    "present_shot_seq",
+    "press",
+    "quit",
+    "savestate"
+  ],
+  "new_guest_logging": false,
+  "listening_validated": false,
+  "physical_input_validated": false,
+  "quit_positive_ack": false,
+  "clock_calibration": {
+    "empty_brackets": 4096,
+    "sum_ns": 530760,
+    "max_ns": 20641,
+    "failures": 0,
+    "subtracted_from_samples": false
+  }
+}
