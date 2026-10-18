@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope": "New standalone pure C++17 numeric reference; no game integration",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "host_binary": ".build/test-optimized: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=f55fa10a2a93fb8fe6fca23e7c402211527a5562, for GNU/Linux 3.2.0, not stripped",
+  "configs": {
+    "debug_O0": "PASS",
+    "optimized_O2_NDEBUG": "PASS",
+    "address_and_undefined_sanitizers": "PASS",
+    "leak_sanitizer": "NOT VERIFIED; unsupported under executor ptrace, disabled only for sanitized execution"
+  },
+  "checks_per_configuration": 2692072,
+  "stored_core_cpu_vectors": 18,
+  "additional_documented_core_vectors": 3,
+  "stored_final_vectors_projected_to_resolved_inputs": 74,
+  "stored_raw_u16_vectors_rejected_out_of_domain": 3,
+  "synthetic_core_cases": 20000,
+  "synthetic_resolved_final_cases": 652864,
+  "original_game_programs_executed": 0,
+  "game_hooks": 0,
+  "game_or_save_writes": 0,
+  "arm_compilation_or_execution": "NOT RUN",
+  "pure_library_object_undefined_symbols": [],
+  "files": {
+    "sfc_core.hpp": {
+      "bytes": 2705,
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    "sfc_core.cpp": {
+      "bytes": 3057,
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    },
+    "test_sfc_core.cpp": {
+      "bytes": 9915,
+      "sha256": "dbbda3112fa5e13d8bee960e94a2728bbdd741cedc601ffee37fb6585d2e8ded"
+    },
+    "golden_vectors.inc": {
+      "bytes": 10489,
+      "sha256": "5860aab354345a02369142f69d31abf87ad5df57c3e0f5d87b6d6079755d7370"
+    },
+    "source_provenance.json": {
+      "bytes": 3674,
+      "sha256": "26071ed350c9b746986424d3e252d10fdd161f0e7f1d581d6ee9ff7ee62cfdc1"
+    },
+    "run_tests.sh": {
+      "bytes": 958,
+      "sha256": "b5036ec564644897afdd7318fe18bd2ba0b57cf6bfb87a633c425fae164a8b53"
+    },
+    "README.md": {
+      "bytes": 10890,
+      "sha256": "808aeca7d4709e5327c2c8b6df69fa9788766174f09f4e999b4f17f2e1fdc951"
+    },
+    "tests.log": {
+      "bytes": 629,
+      "sha256": "7891f41cec3c7b0e2ea5eded91948e860d8e7f7fc5ff2fc399d04998f374a903"
+    },
+    "tests-initial-lsan-blocked.log": {
+      "bytes": 658,
+      "sha256": "c3b650bf935151a21984b68d3682debe924417d25667ec2c9135728de5cabdba"
+    }
+  }
+}
