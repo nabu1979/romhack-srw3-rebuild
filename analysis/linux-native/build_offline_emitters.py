@@ -17,7 +17,7 @@ bios=re.search(r'add_executable\(psxrecomp-bios\s+(.*?)\)',t,re.S).group(1).spli
 toml=['src/ps1_exe_parser.cpp','src/main_toml.cpp']
 htext=(root/'runtime/codegen_hash_sources.cmake').read_text()
 files=re.findall(r'\$\{PSXRECOMP_CODEGEN_HASH_ROOT\}/([^\s)]+)',htext)
-h=hashlib.sha256(b''.join((root/f).read_bytes() for f in files if (root/f).exists())).hexdigest()[:8]
+h=hashlib.sha256(b''.join((root/f).read_bytes().replace(b'\r\n', b'\n') for f in files if (root/f).exists())).hexdigest()[:8]
 (b/'psxrecomp_baked_codegen_hash.h').write_text('#pragma once\n#define PSX_OVERLAY_CODEGEN_HASH 0x'+h+'u\n')
 incs=['include','src','lib/rabbitizer/include','lib/rabbitizer/cplusplus/include','lib/rabbitizer/tables','lib/fmt/include','lib/toml11','lib/ELFIO']
 flags=['-O1','-DFMT_CONSTEVAL=']+['-I'+str(r/x) for x in incs]+['-I'+str(b)]
