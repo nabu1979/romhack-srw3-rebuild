@@ -1,0 +1,42 @@
+{
+  "schema": "ordinary-move-source-pins-v1",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-dispatch-contract-v3/artifact-manifest.json": "9b2ed09290f8d8b51e8659fd28546bc9898c1b93cb0da9d03199b0ef00018567",
+    "public/sfc-normal-dispatch-contract-v3/source_model.py": "1bca6f811cb91260a4dac07b0f55bd2c87ee0820ae9a375b02b4085fa213b924",
+    "public/sfc-normal-action-origin-plan/verify_sources.py": "778bf9e3be639f1660c0d11aeb1b52f1464532135da86ecd165d7a52b22c30c7",
+    "public/sfc-normal-attack-token-v3/artifact-manifest.json": "4246ec4f9d670825b3c6a3365e2f701bb7a972ed39c84342c62a2836dc237019"
+  },
+  "source_spans": [
+    {
+      "name": "movement_dispatch_and_handlers",
+      "begin": "0x8008ff00",
+      "end_exclusive": "0x800934f4",
+      "sha256": "d6055cc4e119dc47776fb1e248d40a9c345f3e13e775f2cc17f14e2eb45e8c56"
+    },
+    {
+      "name": "path_planner",
+      "begin": "0x800813b8",
+      "end_exclusive": "0x80081758",
+      "sha256": "fa51de24a5e5f698baeee0995a39af091b4027622c777d3470a46300ad038db9"
+    },
+    {
+      "name": "cancel_renderer_helper",
+      "begin": "0x800799e0",
+      "end_exclusive": "0x80079b3c",
+      "sha256": "47f998f5b54761dd9a2ff3e219eab354d232fa69e732ea2acb95d44886ba2d59"
+    },
+    {
+      "name": "ordinary_script",
+      "begin": "0x800111eb",
+      "end_exclusive": "0x80011b31",
+      "sha256": "f1458b9b824c305f481aa356e06372ccad2b7d5095190c9a93947eeaad563109"
+    },
+    {
+      "name": "movement_table",
+      "begin": "0x80122718",
+      "end_exclusive": "0x80122744",
+      "sha256": "54d30ac629c0baca012164748dd0a21f8ef6da14a3e8381f8c5eee92d9d2845e"
+    }
+  ]
+}

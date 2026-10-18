@@ -1,0 +1,12 @@
+{
+  "schema": "sfc-normal-move-lease-v1",
+  "native_ready": false,
+  "guest_execution": false,
+  "game_save_access": false,
+  "synthetic_checks_per_mode": 322728,
+  "modes": [
+    "O0",
+    "O2_NDEBUG",
+    "ASan_UBSan"
+  ]
+}

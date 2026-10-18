@@ -1,0 +1,14 @@
+{
+  "schema": "sfc-normal-move-action-source-v1",
+  "native_ready": false,
+  "guest_execution": false,
+  "game_save_access": false,
+  "source_checks": 797,
+  "nodes": 95,
+  "main_cases": 145,
+  "python_tests_per_mode": 5,
+  "modes": [
+    "normal",
+    "optimized"
+  ]
+}
