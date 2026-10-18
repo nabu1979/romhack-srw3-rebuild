@@ -1,0 +1,14 @@
+[
+  {
+    "test": "hidden-gl-rejection",
+    "matched_expected": true,
+    "exit_code": 1,
+    "terminated_after_startup_check": false
+  },
+  {
+    "test": "vulkan-software-fallback",
+    "matched_expected": true,
+    "exit_code": 0,
+    "terminated_after_startup_check": true
+  }
+]

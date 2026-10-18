@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-18",
+  "base_revision": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "architecture": "Linux x86-64",
+  "build": "Debug GCC14.2 SDL2 software rasterizer OpenBIOS",
+  "opengl_build": false,
+  "vulkan_build": false,
+  "ui_build": false,
+  "openxr_build": false,
+  "direct_gl_needed": false,
+  "gl_family_in_ldd_closure": false,
+  "direct_gl_imports": false,
+  "stub_export_contract_pass": 170,
+  "sanitizers": "ASan+UBSan pass; LeakSanitizer disabled due executor ptrace",
+  "title": {
+    "run": "008",
+    "headless": false,
+    "sdl_video": "dummy",
+    "sdl_audio": "dummy",
+    "title_and_start_menu_seen": true
+  },
+  "cold_continue": {
+    "run": "009",
+    "cli_renderer": "opengl",
+    "fallback_log_confirmed": true,
+    "headless": false,
+    "only_memory_cards_copied": true,
+    "savestate_files_or_loads": 0,
+    "episode1_map_and_unit_menu_seen": true,
+    "card1_sha256": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card1_unchanged": true,
+    "process_exit": 0,
+    "quit_reply": "emu busy or frozen; process then exited 0"
+  },
+  "pixel_comparison_to_baseline": {
+    "map_equal_pixels": 73236,
+    "menu_equal_pixels": 73300,
+    "total_pixels": 73600,
+    "limitation": "not synchronized; remaining differences not classified, no full-frame equivalence claimed"
+  },
+  "fallback_observation": {
+    "dirty_blocks": 169131,
+    "dirty_instructions": 1085304,
+    "native_handoffs": 25643,
+    "overlay_interp_fallback": 191104,
+    "overlay_native": 0,
+    "overlay_registered": 0,
+    "segment_alias_interp": 179454
+  },
+  "unverified": [
+    "physical display",
+    "physical audio",
+    "controller hardware",
+    "aarch64 runtime",
+    "PortMaster CFW",
+    "full frame identity",
+    "software-only battle regression"
+  ],
+  "cli_tests": [
+    {
+      "test": "hidden-gl-rejection",
+      "matched_expected": true,
+      "exit_code": 1,
+      "terminated_after_startup_check": false
+    },
+    {
+      "test": "vulkan-software-fallback",
+      "matched_expected": true,
+      "exit_code": 0,
+      "terminated_after_startup_check": true
+    }
+  ],
+  "sha256": {
+    "binary": "627bce82ac0dc6928d1bf4eb2105a7d999d064638eb94b6d1e5cd07757aa4155",
+    "patch": "0b82582713e5092b0e63b0c35d5838971c65c47b3f15c81ebe1998bcf10f4381",
+    "title": "cfee341fbf30a26df22917c153a91a913a4eb01c4e205fa182531e403f1e168f",
+    "map": "d09eb61157529a4a61592c39e5f45918c36e9bdc8f5c1e71fca7e6e363b1eb77",
+    "menu": "0bdd41700e25d0040b9b5c6e518f6998465c9af779ca39005877c2b4343c2b9d"
+  }
+}

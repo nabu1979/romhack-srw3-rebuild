@@ -52,10 +52,10 @@ existing psx_host_mono_ms API with a nonzero 1000-Hz frequency.
 From the checkout, after preserving the existing baseline:
 
     git apply --check ../public/software-only-port/software-only.patch
-    cc -std=c11 -O1 -g -Wall -Wextra -Werror \
+    cc -std=gnu11 -O1 -g -Wall -Wextra -Werror \
        -Iruntime/include \
        ../public/software-only-port/gpu_gl_renderer_stub.c \
-       ../public/software-only-port/test_gl_stub_contract.c \
+       ../public/software-only-port/test_gl_stub_contract.c runtime/src/postfx_chain.c \
        -o ../public/software-only-port/test_gl_stub_contract
     ../public/software-only-port/test_gl_stub_contract
 
@@ -109,3 +109,9 @@ Native game execution through SDL_VIDEODRIVER=dummy and SDL_AUDIODRIVER=dummy
 was started without --headless; results are recorded separately. It is not
 hardware audio/display or PortMaster validation. The baseline executable was
 preserved (SHA-256 993d4e4c7186c8be24e40566cbe5d888689618ebfff1a3a0f55a9235c4fab68e).
+
+Title and START menu were visually confirmed in run008. In run009, an explicit
+OpenGL request fell back to software; a copied unchanged memory card restored
+episode1 via CONTINUE in a new process with no savestate, and the unit menu
+accepted input. validation.json records conditions, hashes and limitations.
+A Vulkan request also fell back to software; --headless-opengl correctly exited1.
