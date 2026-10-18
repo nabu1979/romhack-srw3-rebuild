@@ -1,0 +1,86 @@
+{
+  "schema": "srw-owned-checkpoint-stage-source-evidence-v1",
+  "date": "2026-10-18",
+  "runtime_base_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "qualification": "Current reviewed dependency pins. No automatic re-pin or claim that all current files equal the base commit. MDEC and boot_state equal their previously reviewed pins.",
+  "files": {
+    "psxrecomp/runtime/include/mdec.h": "09d597ed960941fb257c25c51a45d288219b73d01c6fbcc18ed1fd53f482bfcf",
+    "psxrecomp/runtime/include/pst_wire.h": "264991facb38195a8ff72b1a4ac96a1e395617237c4f2329c56f2fa6499dbd48",
+    "psxrecomp/runtime/include/psx_align.h": "175c909cf6bc059fa9c72b60cf8e0aeb400ecc207e56bdef2f050656aae04792",
+    "psxrecomp/runtime/include/psx_cycles.h": "d52d4390d5735810fb9cf126f2f6bd4c27358a9f330d6dd1a29df7357f6f9bdc",
+    "psxrecomp/runtime/src/boot_state.c": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+    "psxrecomp/runtime/src/cdrom.c": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+    "psxrecomp/runtime/src/interrupts.c": "c590e6dab481915a6649aa13e57c7666581bb248f865bd9050c017ae258fa373",
+    "psxrecomp/runtime/src/main.cpp": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "psxrecomp/runtime/src/mdec.c": "83f219fde6ffa5d1286051632c691563d093d4de211c15905fe5907d624b6b63",
+    "psxrecomp/runtime/src/psx_rewind.c": "b2925a199724e61f49d1de21f488623f01daf9a3bb6ac4cec768ad42384af95f",
+    "psxrecomp/runtime/src/savestate.c": "f2966b0a0dc3a41e9e9daf1727b6a2b87576c887ded814118f0d419c9efe21e8",
+    "public/owned-visual-integration-v1/prepare_combined.py": "f153fd6bb7132d9f5179b3200f9aa03af537c02764a0216aec960bbcc76bfe13",
+    "public/sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb",
+    "public/sfc-core/sfc_core.hpp": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445",
+    "public/sfc-exchange-state/sfc_exchange_state.cpp": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff",
+    "public/sfc-exchange-state/sfc_exchange_state.hpp": "e45c84f7882ab254cb0efca51947276b5bfcdefb505c1a35bf67d4578b17595a",
+    "public/sfc-fixed-exchange/fixed_exchange.cpp": "c9a593e343a0aec1427ad63ae2df3dc6e17738f7df0f51df080d1ed640e20be3",
+    "public/sfc-fixed-exchange/fixed_exchange.hpp": "b879b5270c781fce4026dad06c06d86943edeed82da7db0b697bc09830ef3b74",
+    "public/sfc-fixed-exchange/sha256.hpp": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d",
+    "public/sfc-fixed-exchange/verify_private_rom.cpp": "37fcff9ccdcc6e5ad021d061c80093ccf0306c35582bb7fd79fdb07e2aae2b0c",
+    "public/sfc-growth-input/sfc_growth_input.cpp": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "public/sfc-growth-input/sfc_growth_input.hpp": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+    "public/sfc-growth-input/verify_private_rom.cpp": "51c601dad29f4da134eb70746478b2a9907c0da0c83f9e564dd2e8b840b13989",
+    "public/sfc-lethal-contract/sfc_lethal_contract.cpp": "7f434d0a8adc71853623f9db33ae962cb83833a9f486949a216c27adedd0c886",
+    "public/sfc-lethal-contract/sfc_lethal_contract.hpp": "ae3388a231721217330a94cd9e0599b80a1537623aa2a969342c069f90cad249",
+    "public/sfc-mech-input/sfc_mech_input.cpp": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+    "public/sfc-mech-input/sfc_mech_input.hpp": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f",
+    "public/sfc-owned-lethal-trial/cleanup_guard.cpp": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a",
+    "public/sfc-owned-lethal-trial/cleanup_guard.hpp": "21aecb24160159d59b84595d889c4136f35bd8c9af6bd65b542ce3b8d23df102",
+    "public/sfc-owned-lethal-trial/lifecycle_outcome.hpp": "5574c02cf07204d809b3d0cb43faed9a68bee5c496439a0a1357f0579e187498",
+    "public/sfc-owned-lethal-trial/prepare_lethal_source.py": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59",
+    "public/sfc-owned-lethal-trial/runtime_bridge.cpp": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e",
+    "public/sfc-owned-lethal-trial/runtime_owner.cpp": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de",
+    "public/sfc-owned-lethal-trial/runtime_owner.hpp": "52245cd1fc6d92f20e6691eb632d7b84f21b8392a77753a6d2400891f65ba476",
+    "public/sfc-owned-lethal-trial/trial_model.cpp": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353",
+    "public/sfc-owned-lethal-trial/trial_model.hpp": "7f6f3eeaab6f4a850f628325353b815d31e90a9b07ca275b8b296afe42d1d7b6",
+    "public/sfc-owned-packet/sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+    "public/sfc-owned-packet/sfc_owned_packet.hpp": "90b18543618402f13b10fc8275241f27bf8aae33e5d8c17f62d3b43d1ab3a252",
+    "public/sfc-owned-trial/owned_trial.cpp": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3",
+    "public/sfc-owned-trial/prepare_owned_source.py": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059",
+    "public/sfc-owned-trial/runtime_bridge.cpp": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e",
+    "public/sfc-prepared-input/sfc_prepared_input.cpp": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981",
+    "public/sfc-prepared-input/sfc_prepared_input.hpp": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp": "166e079188e8e77a48a9597e99a46a04c455cbdb2c5456a857aae5501bc45b79",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.hpp": "9fc3d0f7913ffc0adc8a974b98bde2d65d2b3e6ceaeb7ce9110b5a6371019d69",
+    "public/sfc-rng-wire/sfc_rng_wire.cpp": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e",
+    "public/sfc-rng-wire/sfc_rng_wire.hpp": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af",
+    "public/sfc-save-codec/sfc_save_codec.cpp": "8a1735fd7c1be7c72d4f03265b0e4d2c8edbd43cfd019e760eb764f5fb1218f0",
+    "public/sfc-save-codec/sfc_save_codec.hpp": "015d24807be7d3c97fe4bddf5b418be15a4dc78101bf124c2743613fe2c81ba1",
+    "public/sfc-snapshot-preflight/sfc_snapshot_preflight.cpp": "dc85262d37bc3e7c459776288ff8e12b0522d158e7e4cff2678c29c02b70c400",
+    "public/sfc-snapshot-preflight/sfc_snapshot_preflight.hpp": "88d9972b0ebaee0fe36fcd99cbb9de455d4626575b8bf5d3782b20d06e17676a"
+  },
+  "review_spans": {
+    "psxrecomp/runtime/src/mdec.c": [
+      "94-122 MDECState",
+      "162-181 realloc helpers",
+      "201-232 finish/soft reset",
+      "416-463 RLE bounds",
+      "504-510 luma output",
+      "602-640 colour output",
+      "650-769 decode/commands",
+      "939-967 output draining",
+      "1061-1235 v2 writer/reader"
+    ],
+    "psxrecomp/runtime/src/boot_state.c": [
+      "406-571 writer",
+      "628-835 existing apply allocations/order",
+      "998-1146 existing load transaction"
+    ],
+    "public/sfc-owned-lethal-trial/runtime_owner.cpp": [
+      "292-301 cleanup completion"
+    ],
+    "public/sfc-owned-lethal-trial/trial_model.cpp": [
+      "285-288 safe-phase cleanup"
+    ],
+    "public/sfc-owned-lethal-trial/cleanup_guard.cpp": [
+      "250-263 final witness"
+    ]
+  }
+}

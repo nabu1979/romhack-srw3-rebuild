@@ -1,0 +1,27 @@
+{
+  "schema": "srw-visual-wait-survey-validation-v1",
+  "authored_files_sha256": {
+    "visual_wait_survey.cpp": "020ec87bcc5209d3be9dde1176bd6b80957630387463b327b2c7799009a499f3",
+    "visual_wait_survey.h": "ef5695375f4587b9547f614e5a27a4dfa4d14953b92661fea34088dd87a68c71",
+    "build-validation.json": "17f10c39e45c998aab781237dbd2b1065e9bc02ec8507ef136a6440e81cf2c19",
+    "prepare_survey.py": "9a2151a37eb8bef58c41aebc951ee47b332e3f9d8152c7336fbc0e51300fce82",
+    "native-validation.json": "05d590df9356caa058d1307fbf5069fec9952633cd9f17333b68a69827a539e9",
+    "tests.log": "0f3b2c2ccebbb40c6fda9ab1f9ed9c5d8c429d23fef97b5d1527df915413fe19",
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "84391231943f07a632bb249a22620a4da7c435e045144b18ace612dddfa76b54",
+    "test_core.cpp": "424a5ad1c93a44796eaf0b302edec1bc5e30bed37ddbe1581126a15db1502dae",
+    "source-proof.json": "52ed5cb4666885e6be73a1efeeb7a974cedf442bea8bb80f955581be49994909",
+    "test_runtime.cpp": "faf36805736e95f3db6d7d6878e1bf27c6d3cdd6e5d841ec011ff2a7e77778c4",
+    "build_o2.py": "5283bbaf057517b9a87ebfe096d369c0c92c0a8e98e99440c5b05e7b472a3e7e",
+    "run_tests.sh": "4dd27a485cffd8fee8e4e3d85a76854fc51f69ee93142fc3047ed8fca05216c9",
+    "survey_core.h": "49b8e08fd8343a2c964563751442bb3fb257574a26b76a6fca61bea7261a41b2",
+    "test_prepare.py": "fb0030e2717321049f3ad75e85f5463c790093821bdb94973df3533214da4159",
+    "run_trial.py": "07dadc72bfda2fca43415b29e9f2c717ccd687a17718a54376f4039aa9775c8f"
+  },
+  "source_reconstruction": true,
+  "independent_static_review": "passed; no blocking defect",
+  "unit_tests": "5 source tests plus pure/adapter tests in O0/O2/O2-NDEBUG/UBSan",
+  "build": "4 translation units; 457 exact objects reused; 461 linked",
+  "native_trial": "one approved ordinary Square; normal tail/present/exit passed",
+  "frozen": true
+}

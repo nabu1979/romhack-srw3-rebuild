@@ -1,0 +1,13 @@
+2 pinned runtime sources match; originals unchanged
+=== MDEC debug ===
+MDEC staged quiescent restore: 34814 checks passed; real runtime source, no game execution
+=== MDEC optimized ===
+MDEC staged quiescent restore: 34814 checks passed; real runtime source, no game execution
+=== MDEC sanitized ===
+MDEC staged quiescent restore: 34814 checks passed; real runtime source, no game execution
+=== native owner debug ===
+Native detached owner stage: 540465 checks passed; RNG continuation exact; runtime unconnected
+=== native owner optimized ===
+Native detached owner stage: 540465 checks passed; RNG continuation exact; runtime unconnected
+=== native owner sanitized ===
+Native detached owner stage: 540465 checks passed; RNG continuation exact; runtime unconnected

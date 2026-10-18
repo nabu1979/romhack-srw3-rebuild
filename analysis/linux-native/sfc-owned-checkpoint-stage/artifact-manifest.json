@@ -1,0 +1,21 @@
+{
+  "schema": "srw-owned-checkpoint-stage-frozen-artifacts-v1",
+  "date": "2026-10-18",
+  "files": {
+    "public/sfc-owned-checkpoint-stage/.gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "public/sfc-owned-checkpoint-stage/README.md": "0cc5526b943138500acfa3140a32a8ace14bd42dc4a3be21f8df1bfe6c3aef76",
+    "public/sfc-owned-checkpoint-stage/connection-plan.md": "205190a1d7a160072e2df4b5fbfeb341bae86741e4151d85afed2353ee67053a",
+    "public/sfc-owned-checkpoint-stage/mdec_checkpoint_stage.h": "6ac783b3291a48535c17b90e491383debeb74569c72eb145968551cd09cf6ee5",
+    "public/sfc-owned-checkpoint-stage/mdec_checkpoint_stage.inc": "1234a19f88c9f499a52e642b4bc7d6701c52a6b4f1aa30f8dcc24734e45081b5",
+    "public/sfc-owned-checkpoint-stage/native_owner_stage.cpp": "71cc0636fe2149fa56d980f79d7c2d2781bf5096ff19b9c75bafe0fb1bd29e77",
+    "public/sfc-owned-checkpoint-stage/native_owner_stage.hpp": "aabde906f8a787ff3a5c147d37ed298f7071d401d8f43eb1c227def159ca312a",
+    "public/sfc-owned-checkpoint-stage/run_tests.sh": "fc8e3e98fae512a115407f74962e0a0fb41981ad327285e1b5f4834ef1bceca5",
+    "public/sfc-owned-checkpoint-stage/source-evidence.json": "c714abe5d166bbfaa4716555c782db7b88940331870781ce79cbe27fbdcdc4f4",
+    "public/sfc-owned-checkpoint-stage/test_mdec_checkpoint_stage.c": "94502b6953388af1c4e197cc58caafcb5eaf399045042c4aee860e0ab0bce570",
+    "public/sfc-owned-checkpoint-stage/test_native_owner_stage.cpp": "5193e491f8954841c697c22e0b4de35278bd966a4e0a1f7fbc56f01510fb8c59",
+    "public/sfc-owned-checkpoint-stage/tests.log": "4f7b83737b5455b0133555e85bc0ae3e2d9ff3dae4078dd34470caf577a44143",
+    "public/sfc-owned-checkpoint-stage/validation.json": "63f67b4f210c62a1aa58ddd8d66849d8f14011b6ec9a62bb6d02cd6333d5f8bd",
+    "public/sfc-owned-checkpoint-stage/verify_sources.py": "f2bff6f35635631b958f5928292df0eeafbbb284e50365b59ebae56d7c840099"
+  },
+  "amendment": "2026-10-18: clarified additive-build authorization wording; no implementation changes"
+}

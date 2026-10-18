@@ -1,0 +1,42 @@
+{
+  "schema": "srw-owned-checkpoint-stage-validation-v1",
+  "date": "2026-10-18",
+  "machine": "x86_64",
+  "compiler": "Debian GCC/G++ 14.2.0-19",
+  "modes": [
+    "O0 debug",
+    "O2 NDEBUG",
+    "O1 AddressSanitizer + UndefinedBehaviorSanitizer"
+  ],
+  "mdec_checks_each": 34814,
+  "native_owner_checks_each": 540465,
+  "total_checks_three_modes": 1725837,
+  "runtime_connection_ready": false,
+  "whole_machine_atomic_restore_implemented": false,
+  "existing_runtime_sources_modified": false,
+  "game_executed": false,
+  "real_mdec_source_executed_in_isolated_unit_test": true,
+  "new_guest_observation": false,
+  "original_saves_modified": false,
+  "rng_test": "Every even byte pointer; 1024 future draws per accepted title fixture match uninterrupted copies.",
+  "independent_reviews": {
+    "mdec": "Read-only review; identified FIFO-domain/allocator-contract/claim wording issues fixed and reread; no remaining must-fix.",
+    "native_owner": "Read-only review; no must-fix; mixed-profile death exclusion explicitly documented."
+  },
+  "limitations": [
+    "MDEC active-input command restore excluded.",
+    "No live CPU/RAM checkpoint or product lifecycle validated.",
+    "Existing synthetic preflight not widened.",
+    "No source profile repinning into the frozen combined binary.",
+    "LeakSanitizer disabled; not hardware big-endian validation."
+  ],
+  "test_binaries": {
+    "public/sfc-owned-checkpoint-stage/.build/mdec-debug": "cfc67cc9cd26da9b1af969d324ecaae817efa5e8f1a0ddfe8532972712d406b4",
+    "public/sfc-owned-checkpoint-stage/.build/mdec-optimized": "e40415191c0985ba261d535d8dc22afe7c2d79d9273aa8531015ce03df4c93ea",
+    "public/sfc-owned-checkpoint-stage/.build/mdec-sanitized": "b84315f385e6de6170b0c169752cfb6383ae441cd242ca721b5fc0158ee8290c",
+    "public/sfc-owned-checkpoint-stage/.build/owner-debug": "c3a758f74811cca006f0a87193f4549e1ab484da2e1b4c22a42bf56b3567ce44",
+    "public/sfc-owned-checkpoint-stage/.build/owner-optimized": "fb48c5a43e0c8be95920cdc5ad7261815c76de38fe45f019b0f17be531a2a857",
+    "public/sfc-owned-checkpoint-stage/.build/owner-sanitized": "46e460d558d34d12658f696182a1f65c14c0607e8751a7f1d1f577f5e1dba166"
+  },
+  "tests_log_sha256": "4f7b83737b5455b0133555e85bc0ae3e2d9ff3dae4078dd34470caf577a44143"
+}

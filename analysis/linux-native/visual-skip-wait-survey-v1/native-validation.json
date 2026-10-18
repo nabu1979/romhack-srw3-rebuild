@@ -1,0 +1,208 @@
+{
+  "schema": "srw-visual-wait-survey-native-validation-v1",
+  "trial_count": 1,
+  "control": "ordinary one-frame Square; same frozen ordinary_hits SFC fixture",
+  "result": {
+    "schema": "srw-owned-visual-trial-v1",
+    "binary_sha256": "2d2d8cff0d21da3a99ef5b2b7f725b7b8ba54a90e29454fbe1ff245b9a070baa",
+    "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "square": true,
+    "command_names": [
+      "savestate",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "press",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "quit"
+    ],
+    "before_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "press_monotonic": 47977.642769997,
+    "begin_observed_monotonic": 47982.825762992,
+    "held_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "held_scope": [
+      1,
+      0,
+      0
+    ],
+    "pending_observed": true,
+    "resumed_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 2,
+      "wrote": 1
+    },
+    "resume_observed_monotonic": 47988.947431409,
+    "commit_complete_observed": true,
+    "completion_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 3,
+      "wrote": 1
+    },
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "exit_code": 0,
+    "scope": [
+      1,
+      1,
+      0
+    ],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "owned_rejection": false,
+    "wait_applications": [
+      128511
+    ],
+    "source_state_unchanged": true,
+    "source_binary_unchanged": true,
+    "source_fixture_unchanged": true,
+    "sfc_finish_before_visual_end": true,
+    "success": true,
+    "survey_rows": [
+      {
+        "valid": 1,
+        "normal_end": 1,
+        "entry": 717094,
+        "negative": 712696,
+        "flag_call": 0,
+        "lcf_retry": 0,
+        "timer_retry": 5500
+      }
+    ]
+  },
+  "image_comparison": {
+    "before-present.png": {
+      "current_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "baseline_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "size": [
+        640,
+        480
+      ],
+      "full_pixel_equal": true,
+      "difference_bbox": null
+    },
+    "completed-present.png": {
+      "current_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+      "baseline_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+      "size": [
+        640,
+        480
+      ],
+      "full_pixel_equal": true,
+      "difference_bbox": null,
+      "stats_pixel_equal": true,
+      "menu_pixel_equal": true
+    }
+  },
+  "completed_screen_review": "GM HP575/900 EN80/80; next counterattack prompt; full image byte-identical to frozen combined Square trial",
+  "interpretation": {
+    "negative_query_occurrence": "712696 of 717094 counted native VSync entries; overlapping event counts, not CPU share",
+    "selected_three_flag_loops": "0 entries; not a useful shortening target for this trial",
+    "lcf_retry": "0; not a useful shortening target for this trial",
+    "timer_retry": "5500 unequal-sample taken branches; not evidence of CPU dominance"
+  },
+  "limits": [
+    "no guest value or PC logging added",
+    "no CPU or wall performance comparison made",
+    "only selected native paths counted",
+    "no audible audio cleanup validation",
+    "no unknown loaded-animation branch completeness claim"
+  ],
+  "evidence_sha256": {
+    "private/visual-wait-survey-square001/result.json": "0ba80d511cbe5d1543bc1ebeebf7a985131dd0a6b976b9b7a64b0196f522879e",
+    "private/visual-wait-survey-square001/runtime.log": "45532257c96798da40b33dfd33803212762b5e02807d21ca3ae0370e1a5544ae",
+    "private/visual-wait-survey-square001/image-comparison.json": "abc14d5ca81cb1bd304c87f566fd0884d1f3a9f05e3ce1a3b6963b9becac5808",
+    "private/visual-wait-survey-square001/before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+    "private/visual-wait-survey-square001/completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+  }
+}

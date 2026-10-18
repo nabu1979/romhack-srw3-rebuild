@@ -1,0 +1,99 @@
+{
+  "schema": "srw-visual-wait-survey-source-proof-v1",
+  "source_review_only": true,
+  "files": {
+    "private/project/generated/SLPS_025.30_full_122.c": {
+      "sha256": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+      "reviewed_lines": [
+        [
+          19692,
+          20260
+        ]
+      ]
+    },
+    "private/project/generated/SLPS_025.30_full_172.c": {
+      "sha256": "283e5031e65bdaefd3fe18b5185fb5db7c2af40762b0443d12849b4f99d4eecd",
+      "reviewed_lines": [
+        [
+          27141,
+          27508
+        ],
+        [
+          28047,
+          28328
+        ]
+      ]
+    },
+    "private/project/generated/SLPS_025.30_full_174.c": {
+      "sha256": "bf145f63e418051b692e76ed04aad0dcb25a14a0f972def0ce0260bf1e922972",
+      "reviewed_lines": [
+        [
+          581,
+          741
+        ],
+        [
+          1213,
+          1374
+        ],
+        [
+          1674,
+          1823
+        ]
+      ]
+    },
+    "private/psxrecomp-bullseye/runtime/src/gpu.c": {
+      "sha256": "4c89ffd4b467d2ea643d09c3b0c537a0d2fa8647daaf4df3053bab200863ce71",
+      "reviewed_lines": [
+        [
+          3910,
+          4000
+        ],
+        [
+          8112,
+          8157
+        ]
+      ]
+    },
+    "private/psxrecomp-bullseye/runtime/src/timers.c": {
+      "sha256": "7c1f826b7fb064667791dbc2437277841a210594a5bb09d1ad19b74eeeb2dc9c",
+      "reviewed_lines": [
+        [
+          190,
+          315
+        ]
+      ]
+    },
+    "private/psxrecomp-bullseye/runtime/src/memory.c": {
+      "sha256": "32063349188a99b6651e84ebfa3ce8061137a2abac9b85d1c5045b468684b915",
+      "reviewed_lines": [
+        [
+          1333,
+          1338
+        ],
+        [
+          2392,
+          2453
+        ],
+        [
+          2490,
+          2493
+        ]
+      ]
+    },
+    "private/psxrecomp-bullseye/runtime/src/psx_cycles.c": {
+      "sha256": "1bffce1d408336471196fdf43f814423b48079e79e0870836628cfd07a0b6b29",
+      "reviewed_lines": [
+        [
+          350,
+          430
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "counts do not measure CPU share",
+    "no safe MMIO compression helper implemented",
+    "current deadline does not bound every Timer1 count change",
+    "selected native counters do not count interpreted execution"
+  ]
+}
