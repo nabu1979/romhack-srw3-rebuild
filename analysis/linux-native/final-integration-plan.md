@@ -189,3 +189,10 @@ fixed enemy の skill60 は実際に盾資格を持つため、現trialの575/44
 5. SFC RNG seed / save / streamは次の未解決課題として維持する。今回のpure adapterを進めるために未決seedを捏造する必要はない。
 
 補助根拠: [防御/回避action consumer](https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/counter-action/REPORT.md)、[固定live入力・実際の盾資格](https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md)、[過去core-only一往復](https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/gm-native-diagnostic/README.md)。これらは保存済みの証拠として読んだもので、旧実験を再実行していない。
+
+
+## 8. 2026-10-18 続行結果
+
+- [SFC explicit-state kernel](sfc-resolution-kernel/README.md) を追加。攻守それぞれの限界値を用いた当否・自然critical・熱血の選択とdraw数を純C++17で実装。native O0/O2/ASan+UBSan、aarch64 GCC/QEMUで各11,933,869 checks通過。保存済み240 hit/RNG投影と10 criticalケースを照合。campaign seed/save、runtime抽選置換は未実装。
+- [特殊効果の静的契約](special-effect-contract/README.md) で22 source span一致を検査。固定enemyは盾skill60の資格が残るため、両方向のordinary-final実ゲーム試験は現時点で実行しない。盾が偶然不発だった観測を増やしてneutral認定する方法は採らない。barrierのdamage依存descriptor副作用、前段trait evasion、miss prefixの区別を記録。
+- pure final adapterとexplicit-state kernelは独立部品として成立。これらを接続済み、全SFC戦闘再現済みとは扱わない。次はSFC側の特殊能力対応とseed/save/stream所有、全対象の武器・能力mappingを閉じる。

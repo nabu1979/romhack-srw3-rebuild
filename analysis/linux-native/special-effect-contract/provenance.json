@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-10-18",
+  "github_writes": 0,
+  "old_programs_executed_or_imported": 0,
+  "new_game_execution": false,
+  "new_runtime_observation": false,
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/skill60-source-evidence.json",
+      "git_blob_sha": "5e5865dd08be425f8a9e723c288090d37b82c0c6",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/skill60-source-evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob_sha": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py",
+      "git_blob_sha": "6bcb60a4d0c93b01a6b2c453a2a51bfd61960991",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/live_adapter.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/README.md",
+      "git_blob_sha": "272fd2cd967796baf77fe84f0f0a9039a27896f1",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/ps1-final/README.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "git_blob_sha": "e251bb5ae61377946af1ded9b584c017dc552aff",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md",
+      "git_blob_sha": "941ad7773ddb7699e6d9fcff60f541edf25e71a2",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md"
+    }
+  ],
+  "private_inputs": "Supplied stock/UI BOOT and already-existing state7, represented only by hashes and selected scalar evidence",
+  "read_only_sourcecheck_spans": 22,
+  "host_validator_tests": {
+    "normal": 9,
+    "optimized": 9,
+    "distinct_tests": 9
+  },
+  "runtime_final_trial_decision": "decline fixed exchange because enemy shield coefficient1 remains reachable on ordinary-hit direction",
+  "publication_allowlist": [
+    "README.md",
+    "sourcecheck.py",
+    "sourcecheck.json",
+    "test_sourcecheck.py",
+    "tests.log",
+    "provenance.json"
+  ]
+}

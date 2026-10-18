@@ -1,0 +1,49 @@
+{
+  "read_date": "2026-10-18",
+  "repository": "nabu1979/romhack-srw3-rebuild",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md",
+      "git_blob_sha": "941ad7773ddb7699e6d9fcff60f541edf25e71a2",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/hit-resolution/hit_rules.py",
+      "git_blob_sha": "12f4cd26482bd1960dced57664307b2a28482dd2",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/hit-resolution/hit_rules.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "git_blob_sha": "e251bb5ae61377946af1ded9b584c017dc552aff",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final_damage.py",
+      "git_blob_sha": "3d978260ce812f42b89dcdf42f6b577259429d42",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final_damage.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/run_final.py",
+      "git_blob_sha": "ff11c81ef89d4d6c8cac1884b4b26eb9bf98a35f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/run_final.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/hit-resolution/bsnes_results.json",
+      "git_blob_sha": "acc384d8409289e994fc660de84c317ff64fbec9",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/hit-resolution/bsnes_results.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-runtime-results.json",
+      "git_blob_sha": "51c0bca502014a655961f624499c06f00cd26387",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-runtime-results.json"
+    }
+  ],
+  "contract": {
+    "reactions_and_limits": "Separate attacker and defender limits, all u8. See critical_outcome signature and run_final.py 1A86/1A88 writes.",
+    "heat": "Attacker SFC status word bit4000 only.",
+    "delta_half": "Attacker SFC raw flag word bit0100; UI meaning not inferred.",
+    "rng": "Exactly 64 u16 words and an even byte pointer in 0..126.",
+    "scope": "No seed/init/save/load policy or runtime integration."
+  },
+  "source_access": "Read-only GitHub connector. No repository writes."
+}

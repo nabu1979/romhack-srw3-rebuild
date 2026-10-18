@@ -1,0 +1,20 @@
+{
+  "date_utc": "2026-10-18",
+  "compiler": "GCC 14.2.0-19cross1 Debian aarch64-linux-gnu",
+  "runner": "QEMU user 10.0.13, no binfmt or host setting changes",
+  "flags": "-std=c++17 -O2 -DNDEBUG -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Werror",
+  "checks": 11933869,
+  "passed": true,
+  "not_verified": [
+    "handheld hardware",
+    "runtime integration",
+    "campaign initialization/save lifecycle"
+  ],
+  "source_sha256": {
+    "sfc_resolution_kernel.cpp": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+    "sfc_resolution_kernel.hpp": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4",
+    "test_sfc_resolution_kernel.cpp": "44b13abd10e6e5c45810da8d29ba68d34da8483b7086e236bc39d2a351ccac82",
+    "aarch64-tests.log": "84cd53479dd68cc5acf926bdfa3edb556ae3f62f9dc180dc22f5182a8a06c9ac"
+  },
+  "private_binary_sha256": "b01e7ae2d8e20325c1b75dcde775e4e9cb61412cb35b3255d940e085f9276272"
+}

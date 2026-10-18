@@ -1,0 +1,260 @@
+{
+  "schema": "srw3-special-effect-static-contract-v1",
+  "scope": "Static source and existing pre-confirmation snapshot, not helper execution or live final admission",
+  "source_hashes": {
+    "stock": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "state": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "offline_ram": "432e2b40b91c4e9fc27e9f3a395d037a02ebbbab5b4f103e20531c3d71cf0984",
+    "association_log": "4e6ee9827d5619df3c897251895a6e2864398652776e42ffafdb9d2805138f00"
+  },
+  "new_runtime_observation": false,
+  "game_or_state_mutation": false,
+  "spans": [
+    {
+      "name": "array_find",
+      "start": "0x8007c100",
+      "end_exclusive": "0x8007c154",
+      "sha256": "b947aee546260ecc18c7c9647865e153bea3d14e51ae1ee6c97f51fda3973b9d",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "outer_caller",
+      "start": "0x8009426c",
+      "end_exclusive": "0x80094c70",
+      "sha256": "79d049a94afc6e47bba9425ebee7a92f7c4100d36771c5982a88d587f87ec7ff",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "final_producer",
+      "start": "0x8009510c",
+      "end_exclusive": "0x80095794",
+      "sha256": "bf300a87fbb21298da2a6b8cd3d3c3a60743836b7021f6cba460ab8a2352889a",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "barrier",
+      "start": "0x80097cec",
+      "end_exclusive": "0x80097f44",
+      "sha256": "7a64f4bf69e580c82e6d4234f5bf71c2c1ab2e1b68a38f75187715a33eb9e5b3",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "earlier_trait_evasion",
+      "start": "0x80097f44",
+      "end_exclusive": "0x80098034",
+      "sha256": "3f0cdfff1879d000a6cbece8de1766ce272a47c7be546975a3491e14a2c24f3e",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "pilot_evasion",
+      "start": "0x80098034",
+      "end_exclusive": "0x80098140",
+      "sha256": "4bb8937656a009d0bbcf7208c1d63f87e0ebe13cd9cea0be60894e457671c191",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "shield",
+      "start": "0x80098140",
+      "end_exclusive": "0x80098224",
+      "sha256": "c499b5fa7775fb0ad1c3537effc1e29a7c970346ef7d5b37642ad26753e6a5ee",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "pilot_insertion",
+      "start": "0x800b3d48",
+      "end_exclusive": "0x800b3e08",
+      "sha256": "dd6269acc836f6ad9920105af8e4b97c020c0212caabb595141149a5d458653f",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "pilot_builder",
+      "start": "0x800b3e90",
+      "end_exclusive": "0x800b46c0",
+      "sha256": "09fc8524eedd6e829fc0b6f78d81a606130a7856e8b0209886de4c1c2139284d",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "robot_builder",
+      "start": "0x800b627c",
+      "end_exclusive": "0x800b6ee8",
+      "sha256": "5e2df876327873f7be47ba0aad188d33522c16c1b87c5390a82eefef48f4f35b",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "weapon_builder",
+      "start": "0x800b84b8",
+      "end_exclusive": "0x800b8888",
+      "sha256": "01164300350aef117c071964031c722966e9236cb30f7cf55e1193c3b7d56ec3",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "shield_coefficient_range",
+      "start": "0x80122748",
+      "end_exclusive": "0x80122751",
+      "sha256": "af9f09bfc1660997b53c4b0d0ac6399f8480df315527b3caa6285106741b6c6c",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "evasion_coefficient_range",
+      "start": "0x80122750",
+      "end_exclusive": "0x80122759",
+      "sha256": "79d76e5daf822e4df873bd8a808f348a1c8eaa1ea8c403006c393fe337047279",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "robot_root",
+      "start": "0x80021458",
+      "end_exclusive": "0x8002145c",
+      "sha256": "b2f77a7df33e9221b0a5b374618b7fcc4743ed34b3cef52e61da28792da8298f",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "pilot_root",
+      "start": "0x80027e6c",
+      "end_exclusive": "0x80027e70",
+      "sha256": "f4daad5596ad730ed68421e6dbdf3572a9b9522014cd5a1fbde9f3b1e2ab6682",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "weapon_root",
+      "start": "0x8002bd58",
+      "end_exclusive": "0x8002bd5c",
+      "sha256": "b947bc6a10ab21131e63b856ad5f9055fe69e729e7dd0b0f5540ba2cd4c5536d",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor0_robot_selected_prefix",
+      "start": "0x800253dc",
+      "end_exclusive": "0x8002540c",
+      "sha256": "b97722589a3fdf2255dff4fdb0c526e4fe9b8b0b80d3fe0dda85e4ce819994ad",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor0_pilot_selected_prefix",
+      "start": "0x8002b3b9",
+      "end_exclusive": "0x8002b3d8",
+      "sha256": "a392828a4228f25b6df0624efb51b68445d983c5a83429ffeba8396035a5a87c",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor0_weapon_selected_prefix",
+      "start": "0x800308e0",
+      "end_exclusive": "0x800308f2",
+      "sha256": "0898b61ffd3ae943e6f2e5c45b6bc9bbc94627baccd038242da90df33cc7ca6e",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor1_robot_selected_prefix",
+      "start": "0x80025096",
+      "end_exclusive": "0x800250c6",
+      "sha256": "798510df43d8935f06a7501d5318838c93a8cc787c0be393b0df5f844cdc93bb",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor1_pilot_selected_prefix",
+      "start": "0x80029fe7",
+      "end_exclusive": "0x8002a018",
+      "sha256": "b4149e7c3ed063cd380470131a41db658019f662a26bdea8a5a41cc26465e397",
+      "stock_ui_offline_ram_equal": true
+    },
+    {
+      "name": "actor1_weapon_selected_prefix",
+      "start": "0x80030627",
+      "end_exclusive": "0x80030639",
+      "sha256": "6c1b19b76cac95bee90e7eb646a10ae97fc6e943230669a466e2747df4b0ce49",
+      "stock_ui_offline_ram_equal": true
+    }
+  ],
+  "actors": [
+    {
+      "side": 0,
+      "map_slot": 62,
+      "robot_id": 224,
+      "pilot_id": 322,
+      "weapon_id": 825,
+      "weapon_slot": 1,
+      "associated_level": 4,
+      "associated_morale": 100,
+      "source_robot_record": "0x800253dc",
+      "source_robot_plus9": 48,
+      "source_shield_qualification_bit27": true,
+      "source_pilot_evasion_qualification_bit26": true,
+      "source_active_special_candidates_at_associated_level": [
+        60
+      ],
+      "source_robot_trait_ids": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_part_slot_count": 2,
+      "offline_parts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offline_status_word": 65535,
+      "offline_hp": 800,
+      "offline_en": 91,
+      "source_weapon_barrier_gate_bit9": false,
+      "source_weapon_pilot_evasion_gate_bit11": true,
+      "source_first_shield_coefficient": 1
+    },
+    {
+      "side": 1,
+      "map_slot": 7,
+      "robot_id": 211,
+      "pilot_id": 170,
+      "weapon_id": 784,
+      "weapon_slot": 2,
+      "associated_level": 2,
+      "associated_morale": 100,
+      "source_robot_record": "0x80025096",
+      "source_robot_plus9": 48,
+      "source_shield_qualification_bit27": true,
+      "source_pilot_evasion_qualification_bit26": true,
+      "source_active_special_candidates_at_associated_level": [],
+      "source_robot_trait_ids": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_part_slot_count": 2,
+      "offline_parts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offline_status_word": 65535,
+      "offline_hp": 900,
+      "offline_en": 80,
+      "source_weapon_barrier_gate_bit9": true,
+      "source_weapon_pilot_evasion_gate_bit11": false,
+      "source_first_shield_coefficient": null
+    }
+  ],
+  "conditional_direction_decisions": [
+    {
+      "attacker_side": 0,
+      "defender_side": 1,
+      "barrier": "return0 if source/offline projected effective inputs are revalidated",
+      "shield": "return0 because no effective skill60..68, conditional on revalidation",
+      "pilot_evasion": "return0 because no effective skill69..77, conditional on revalidation"
+    },
+    {
+      "attacker_side": 1,
+      "defender_side": 0,
+      "barrier": "return0 if source/offline projected effective inputs are revalidated",
+      "shield": "ordinary-hit branch remains RNG-capable; decline ordinary-neutral profile",
+      "pilot_evasion": "return0 because weapon bit11 clear and no effective skill69..77, conditional on revalidation"
+    }
+  ],
+  "ordinary_fixed_exchange_runtime_admitted": false,
+  "later_rng_results_or_writer_counts_proven": false,
+  "inputs_unchanged_after_check": true
+}

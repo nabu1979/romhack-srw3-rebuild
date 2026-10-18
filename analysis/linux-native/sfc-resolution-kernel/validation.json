@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-18T10:38:32.405436+00:00",
+  "scope": "Pure explicit-state C++17 SFC ordinary neutral hit/critical kernel; not runtime integration or campaign RNG policy.",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "command": "sh run_tests.sh",
+  "configurations": [
+    {
+      "name": "debug",
+      "flags": "-O0 -g",
+      "passed": true
+    },
+    {
+      "name": "optimized",
+      "flags": "-O2 -DNDEBUG",
+      "passed": true
+    },
+    {
+      "name": "sanitized",
+      "flags": "-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer",
+      "passed": true,
+      "environment": {
+        "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+        "UBSAN_OPTIONS": "halt_on_error=1"
+      },
+      "limit": "LeakSanitizer disabled for executor ptrace; ASan and UBSan enabled."
+    }
+  ],
+  "per_configuration": {
+    "synthetic_resolutions": 534280,
+    "failure_atomic_rejected_calls": 581,
+    "ring_steps": 16449,
+    "checks": 11933869,
+    "saved_hit_rng_cases": 240,
+    "saved_critical_cases": 10
+  },
+  "saved_evidence_scope": {
+    "hit_direct_rng_mod100": 6,
+    "normal_hit_prefixes": 117,
+    "counter_hit_prefixes": 117,
+    "ordinary_critical_cases_selected_from_existing_77": 10,
+    "new_game_observations": 0,
+    "critical_continuation_after_saved_hit_prefix": "synthetic independent oracle only"
+  },
+  "read_only_review": {
+    "result": "No must-fix findings; saved 240 + 10 cases independently compared with pinned source blobs.",
+    "test_hardening_applied": "All validation categories checked under miss/hit and heat/no-heat contexts."
+  },
+  "kernel_object_undefined_symbols": [],
+  "source_contract": {
+    "rng_words": "64 actual u16 values, length enforced by std::array type",
+    "rng_pointer": "uint32 boundary, even byte offset 0..126 only",
+    "attacker_limit_and_defender_limit": "separate u8 inputs",
+    "failure": "state and result object representations unchanged",
+    "accepted_status": "SFC attacker heat4000 and raw flag0100 only; neutral defender words",
+    "finalizer_dependency": "none; no final damage arithmetic duplicated"
+  },
+  "not_performed": [
+    "Game/emulator execution",
+    "Runtime hook or game-memory access",
+    "BIOS/PS1 RNG call",
+    "Campaign seed/init/save/load/rewind policy",
+    "Special effect or hit-adjustment inference",
+    "Final damage or HP commit"
+  ],
+  "files_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "8e1ba4738dc5317cbcf3478c2002dc6a62814c8ba1321c85bac870527efb89c7",
+    "generate_saved_vectors.py": "6eb0b140ca85ccd343e638839c7304837d7b687faf47191d9637c0f0d2fae080",
+    "run_tests.sh": "951d168d544619ad2fdbdb4768475ef6647cb9cd949027db2d12e890a58676aa",
+    "saved_vectors.json": "b73d02a7cb6da71fa9d7f515fce32c99950233568810b9f8018444c084c73033",
+    "sfc_resolution_kernel.cpp": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+    "sfc_resolution_kernel.hpp": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4",
+    "sources.json": "834fa6b58ce1c3ea0a464125d4296123e89dc7ec9138af236106ef9033e00195",
+    "test_sfc_resolution_kernel.cpp": "44b13abd10e6e5c45810da8d29ba68d34da8483b7086e236bc39d2a351ccac82",
+    "tests.log": "ace2a2c46e3a72a7e49668531db965e208a7a8cfba1ba6c71ffe9ca0b449b9d3"
+  },
+  "artifact_manifest_scope": "Original implementation files; aarch64 validation is recorded separately."
+}
