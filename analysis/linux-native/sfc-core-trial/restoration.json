@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-10-18",
+  "native_normal_rebuilt_sha256": "a7d99fbf3a3cd0943dd7fe92694e66c3d16f3eb5e8cf40a80d105e481b915a12",
+  "original_normal_sha256": "627bce82ac0dc6928d1bf4eb2105a7d999d064638eb94b6d1e5cd07757aa4155",
+  "restored_source_and_CMake_byte_equal_to_pre_trial": true,
+  "trial_and_association_symbols_absent": true,
+  "binary_not_byte_identical": true,
+  "note": "Full native rebuild includes crash_trace.c __DATE__/__TIME__; a changed binary hash is recorded, not claimed identical. Restored normal source/CMake checked byte-for-byte; no trial/association symbol was found with nm. Trial binaries retained privately.",
+  "restored_inputs": {
+    "shard128-pre-core-trial.c": "f661aefe46224356cad10db60edef9f10580c5a806b61b7e143e459c1b3ed44c",
+    "CMakeLists-pre-core-trial.txt": "7520f5627c9e51353792f040e6ae64bfd1e549dbaf0e4c259b263865c9a01092",
+    "CMakeLists-arm-pre-core-trial.txt": "152afdc4d41eacbe31c187a7eee5040723a3f9599bbcc57e8d27610c9c46ec30"
+  },
+  "aarch64_normal_restored_sha256": "e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a",
+  "aarch64_binary_byte_equal_to_preserved_baseline": true
+}

@@ -106,3 +106,7 @@ literal. The gate owner corrected it to `0x37eU + selector`. The owner also
 expanded the stack bound after deriving the actual call-frame value; all final
 runs above use `0x801ffa2c` as the upper bound. The test worker did not edit the
 gate or runtime bridge.
+
+## ARM64 cross-check
+
+The same 456 cases passed with Debian GCC14 aarch64, O2/NDEBUG, under Debian QEMU user-mode. This validates target instruction/ABI behavior, not physical handheld operation. The first compile command omitted required project include directories; after adding those paths the unchanged test/gate sources built and passed. See `aarch64.log`.

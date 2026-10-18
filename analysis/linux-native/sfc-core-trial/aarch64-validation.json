@@ -1,0 +1,45 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "opt-in fixed-state core-only implementation",
+  "runtime": "aarch64 Linux ELF under Debian QEMU user-mode; software renderer dummy SDL video/audio",
+  "source_ui_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "trial_executable_sha256": "b876da71b20b77b2d3acfc6aebf6cc462ddf2dce1360b684e25f0cbd36033604",
+  "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "directions_applied": 2,
+  "rejections": 0,
+  "core_values": [
+    325,
+    357
+  ],
+  "visible_battle_hp": {
+    "enemy": [
+      443,
+      800
+    ],
+    "GM": [
+      575,
+      900
+    ]
+  },
+  "visible_EN": {
+    "enemy": 91,
+    "GM": 80
+  },
+  "next_prompt_GM_HP": 575,
+  "exit": 0,
+  "SFC_final_rules_integrated": false,
+  "resource_writer_counts_verified": false,
+  "handheld_verified": false,
+  "images": {
+    "frame_240.png": "4278b187745cfd149aff34c91a0e271cf5d94b43c818f7124ada32ddd2cce763",
+    "frame_390.png": "1b8fec74f935609da37c4cddea6d0b21f74883f9ece6ad4367ce4effa2d10b94",
+    "frame_610.png": "76f8d8f0aa961912d9cddeb377871b9f9fff75f86eb203bcc6b5101f1f7cc4de",
+    "frame_550.png": "c7155f9b07c45902721bf741559f901ebe3fc873dafb416c247998686c2484e5"
+  },
+  "status": "completed fixed core-only exchange and next enemy prompt",
+  "quit_request_response": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_note": "The quit reply was not an accepted-command acknowledgment; the harness observed runtime exit0 afterward. No retry was made."
+}

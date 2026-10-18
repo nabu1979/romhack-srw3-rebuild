@@ -58,3 +58,11 @@ checked stack offset is5D0. Host tests precede the runtime experiment.
 ## First native execution
 
 The opt-in x86-64 experiment applied both directions once, with no rejection. Source-derived core325/357 led to visible GM575/900 and enemy443/800, EN80/91, then the next prompt retained GM575. Process exit0. Selected feature log and executable/state/image hashes are recorded. No full-state equivalence, helper-neutrality, ammo write count, or final SFC RNG claim is made. The earlier baseline visible values were GM564/enemy474.
+
+## ARM64 execution and normal-build restoration
+
+The same opt-in fixed exchange passed under Debian QEMU aarch64 user-mode: two directions applied once, core325/357, visible GM575/900 and enemy443/800, EN80/91, map return and next enemy prompt retaining GM575, exit0. The ARM pure guard also passed456 synthetic cases. This is instruction/ABI validation, not handheld speed/display/audio/controller acceptance. See aarch64-validation.json and tests/aarch64.log.
+
+The normal generated source and both CMake files were restored byte-for-byte. Native normal runtime was rebuilt; its new hash differs because the runtime embeds build date/time, so byte identity is not claimed. Trial/association symbols were absent. ARM normal binary was restored from its verified baseline copy. Private trial binaries remain separate. See restoration.json.
+
+The ARM quit request returned an emu-busy/frozen error response, followed by process exit0 observed by the harness. The exit is recorded separately from command acknowledgment; no quit retry was made.

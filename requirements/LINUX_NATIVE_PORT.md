@@ -65,6 +65,9 @@
 - [PortMaster骨格](../analysis/linux-native/portmaster-package/README.md)は自作host mock34テストで初回設定・更新時save/settings/cache保持・archive検証・途中失敗後再適用を確認した。実ゲームbinaryは同梱せず、CHD選択だけの導入と実メニュー起動は未完成。更新はfile単位atomicで、全体transactionではない。
 - [Linux caller契約](../analysis/linux-native/linux-caller-contract/README.md)で静的CPS引数・継続entry・2callerの前後条件を区別した。SFC計算・skipのゲーム接続は未完成。PortMaster実機、複数CFW、32bit ARM、ライセンス出典を含む配布受入れは未通過。
 
+- [SFC入力の実データ連鎖](../analysis/linux-native/sfc-fixed-exchange/README.md)で、所有するSFC入力のSHA-256を照合して能力成長・機体値・base-only武器・準備算術を連結した。別途承認された新Linuxの一度限りの入力確認は完了し、その診断は除去した。
+- [固定1戦のcore限定接続](../analysis/linux-native/sfc-core-trial/README.md)はopt-in試作としてx86-64とaarch64（QEMU user-mode）で同じ固定状態から攻撃・反撃・マップ復帰・次promptまで検証した。PS1側の命中・critical・最終補正・commitを保持した段階であり、全SFC戦闘仕様の完成ではない。既定buildへは有効化しない。
+
 ## 既存研究の引継ぎと停止条件
 
 - [現行の戦闘範囲と研究履歴](../analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)、[SFC/PS1ルール差分](../analysis/sfc-ps1-rules/REPORT.md)、[PS1 UI・演出索引](../analysis/ps1-ui/INDEX.md)、[既存PS1工具検証](../validation/ps1-tools/REPORT.md)を再利用する。
