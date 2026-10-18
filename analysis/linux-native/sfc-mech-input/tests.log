@@ -1,0 +1,16 @@
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+=== debug ===
+PASS: 12632268 checks; synthetic arithmetic/domain tests
+Exhaustive accepted input product: 4,194,304 base/stage combinations
+PASS: growth + machine -> fourteen prepared inputs -> core305/hit65
+Game executions/hooks and historical program reruns: 0
+=== optimized ===
+PASS: 12632268 checks; synthetic arithmetic/domain tests
+Exhaustive accepted input product: 4,194,304 base/stage combinations
+PASS: growth + machine -> fourteen prepared inputs -> core305/hit65
+Game executions/hooks and historical program reruns: 0
+=== sanitized ===
+PASS: 12632268 checks; synthetic arithmetic/domain tests
+Exhaustive accepted input product: 4,194,304 base/stage combinations
+PASS: growth + machine -> fourteen prepared inputs -> core305/hit65
+Game executions/hooks and historical program reruns: 0

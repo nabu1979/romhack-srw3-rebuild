@@ -1,0 +1,42 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "One invocation at existing Linux CPS caller800949F8; copied development state7; x86-64",
+  "user_approval_slack": "1792316636.500509",
+  "source_revision": "psxrecomp53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "diagnostic_source_sha256": "10c94de5494a2581abbe38f27d5097774b2f4b9e56ecf9e7e76dcea50e0c8873",
+  "diagnostic_executable_sha256": "9b4a22d84fee8f64646d97c03cc50f8eadd14bd77a908719c0ad651b91d841ee",
+  "new_guest_writes": false,
+  "old_Redux_or_callback_wrapper_used": false,
+  "calls_recorded": 1,
+  "game_state_result_equality": "Observed final battle HP matches previous native/ARM tests: enemy474/800, GM564/900; next prompt preserves GM564. Full-state equality not claimed.",
+  "actors": [
+    {
+      "side": 0,
+      "map_slot": 62,
+      "robot_id": 224,
+      "pilot_id": 322,
+      "level": 4,
+      "morale": 100,
+      "weapon_id": 825,
+      "weapon_slot": 1
+    },
+    {
+      "side": 1,
+      "map_slot": 7,
+      "robot_id": 211,
+      "pilot_id": 170,
+      "level": 2,
+      "morale": 100,
+      "weapon_id": 784,
+      "weapon_slot": 2
+    }
+  ],
+  "scope_limits": [
+    "Single fixed exchange, not all callers or campaign states",
+    "No SFC calculation injected",
+    "Raw PS1 effective weapon powers are not SFC base powers",
+    "SFC pilot322 alias selection161/169 still requires evidence",
+    "No blanket inference of neutral status from actor identity"
+  ],
+  "process_exit": 0
+}

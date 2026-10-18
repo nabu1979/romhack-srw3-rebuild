@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "implementation": "self-authored pure C++17; no game integration",
+  "native_architecture": "x86_64",
+  "test_configurations": [
+    {
+      "mode": "debug-O0",
+      "checks": 12632268,
+      "valid_input_product": 4194304,
+      "status": "PASS"
+    },
+    {
+      "mode": "optimized-O2-NDEBUG",
+      "checks": 12632268,
+      "valid_input_product": 4194304,
+      "status": "PASS"
+    },
+    {
+      "mode": "ASan-UBSan-O1",
+      "checks": 12632268,
+      "valid_input_product": 4194304,
+      "status": "PASS"
+    }
+  ],
+  "compiler": "Compiler: g++ (Debian 14.2.0-19) 14.2.0",
+  "source_files_sha256": {
+    "sfc_mech_input.hpp": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f",
+    "sfc_mech_input.cpp": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+    "test_sfc_mech_input.cpp": "fcdebed3407f30b0c066f405dacc1894bdd7c9cd88e40c9553636b1d53b8042e",
+    "run_tests.sh": "d4a8810c1048d26420b8796078416176d00456c2edc1c8991df7822166fcef22",
+    "README.md": "7c12e34eb055ef9a805abd46d51625ffae5cc59f76bf55b2365a8764f0026986",
+    "source_provenance.json": "73c5843a03a467013c91fada17fc9af0d1d89bd22769614b6d9b76859fb074d1",
+    ".gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "tests.log": "97a1cb28b62c644ad31d9371eb829f437b0a47e13e6b5ba45aa063c3205a8dc1",
+    "aarch64-test.log": "d34c9aa6680dc9f093cd98f5db03b1cebb9081a15816db8370c9f2d77bf8125e"
+  },
+  "linked_new_modules_sha256": {
+    "../sfc-growth-input/sfc_growth_input.hpp": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+    "../sfc-growth-input/sfc_growth_input.cpp": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "../sfc-prepared-input/sfc_prepared_input.hpp": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560",
+    "../sfc-prepared-input/sfc_prepared_input.cpp": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981",
+    "../sfc-core/sfc_core.hpp": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445",
+    "../sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+  },
+  "test_log_sha256": "97a1cb28b62c644ad31d9371eb829f437b0a47e13e6b5ba45aa063c3205a8dc1",
+  "synthetic_pipeline": {
+    "raw_attack_unit": [
+      4,
+      20
+    ],
+    "attack_stages": [
+      1,
+      2
+    ],
+    "upgraded_attack_unit": [
+      9,
+      40
+    ],
+    "raw_defense_unit": [
+      8,
+      30
+    ],
+    "defense_stages": [
+      2,
+      3
+    ],
+    "upgraded_defense_unit": [
+      18,
+      60
+    ],
+    "grown_pilot": [
+      16,
+      35,
+      54,
+      73,
+      50
+    ],
+    "sp": 102,
+    "prepared_fourteen": [
+      160,
+      420,
+      100,
+      100,
+      100,
+      275,
+      100,
+      100,
+      100,
+      120,
+      90,
+      145,
+      100,
+      100
+    ],
+    "damage_core": 305,
+    "hit_core": 65,
+    "game_battle_observation": false
+  },
+  "validation_limits": {
+    "asan": true,
+    "ubsan": true,
+    "leak_sanitizer": false,
+    "reason_lsan_disabled": "Executor ptrace restriction, matching existing sibling pure-module tests",
+    "arm64_execution_by_this_worker": false,
+    "physical_handheld_execution": false,
+    "historical_upgrade_cases_rerun": false,
+    "historical_saved_case_count_read": 35,
+    "rom_reads": 0,
+    "game_executions": 0,
+    "game_hooks": 0,
+    "external_source_programs_executed": 0
+  },
+  "parent_aarch64_qemu_validation": {
+    "status": "PASS",
+    "checks": 12632268,
+    "optimization": "O2",
+    "execution": "AArch64 binary under QEMU user-mode",
+    "performed_by": "parent task",
+    "log": "aarch64-test.log",
+    "log_sha256": "d34c9aa6680dc9f093cd98f5db03b1cebb9081a15816db8370c9f2d77bf8125e",
+    "physical_handheld_execution": false
+  }
+}

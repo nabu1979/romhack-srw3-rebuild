@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "scope": "Pure host arithmetic for SFC armor_raw/limit upgrades from explicit zero-stage bases and stages. No game integration or automatic identity/parts/status resolution.",
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/REPORT_ja.md",
+      "git_blob_sha": "6e5d11b5bf4b166843c2d00b9edf68c1f754c0bf",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/REPORT_ja.md",
+      "role": "Section1: armor_raw+5/stage, limit+10/stage, 3-bit stages0..7, byte saturation, routine/field locators."
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "role": "Read-only historical upgrade(base,packed) model; not executed."
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/evidence.json",
+      "git_blob_sha": "6af638f292d61d00d9e0f659a27bf45cb0935805",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/evidence.json",
+      "role": "Saved input identity, routine span hashes, named bit offsets and small numerical samples."
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/bsnes_results.json",
+      "git_blob_sha": "5434c4ca97df5e9a198db62fa9c6d7e728fd352c",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/bsnes_results.json",
+      "role": "Previously saved35/35 upgrade arithmetic cases; read, not rerun in this task."
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/test_sfc_rules.py",
+      "git_blob_sha": "3e20c5a8ab23ca8602256374996a75f300bf54a6",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/test_sfc_rules.py",
+      "role": "Existing boundary semantics; read, not imported or executed."
+    }
+  ],
+  "documented_original_input": {
+    "bytes": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "role": "Identity in previously saved evidence; this implementer did not read ROM or rerun historical code."
+  },
+  "relevant_record_fields": {
+    "armor_raw": "record+0x11",
+    "limit": "record+0x12"
+  },
+  "historical_packed_stage_selection": {
+    "limit": "(packed >> 6) & 7",
+    "armor_raw": "(packed >> 9) & 7",
+    "note": "Named stages only are accepted by this API; no packed/RAM decoder included. Other bits are not classified as unused or resolved by this module."
+  },
+  "arithmetic": {
+    "armor_raw": "min(255, raw_armor + 5*armor_stage)",
+    "limit": "min(255, raw_limit + 10*limit_stage)",
+    "stage_domain": [
+      0,
+      7
+    ],
+    "raw_domain": [
+      0,
+      255
+    ]
+  },
+  "relevant_source_spans": {
+    "upgrade_formula": {
+      "start": "0x2a2a",
+      "end_exclusive": "0x2a7e",
+      "sha256": "60eb1af4f1e7bbe50ef6ba218817c796b5694cf6aaaf947a8053d1c0e4d2d76a"
+    },
+    "upgrade_u8_helper": {
+      "start": "0x2642",
+      "end_exclusive": "0x2669",
+      "sha256": "8fe9c01db57848895fcab16da9dddb3c56938b62076706653b13611ef58e7a5d"
+    },
+    "multiply8": {
+      "start": "0x31b7",
+      "end_exclusive": "0x31d1",
+      "sha256": "4c2db5802b989d67d3887b95df000a335019cf0f931f6f8dbdbb2aa75d2db91f"
+    },
+    "multiply16by8": {
+      "start": "0x31d1",
+      "end_exclusive": "0x31ff",
+      "sha256": "3a3736c090ff58cc879f1c73f37c19455472b8879afe91782c33850e7e39acde"
+    }
+  },
+  "historical_saved_validation": {
+    "saved_case_count": 35,
+    "saved_passed": 35,
+    "rerun_here": false,
+    "note": "Historical35-case evidence establishes only the saved arithmetic slices, not this new C++ build or a complete game."
+  },
+  "current_task": {
+    "historical_programs_executed": 0,
+    "rom_reads": 0,
+    "game_executions": 0,
+    "game_hooks": 0,
+    "game_bytes_in_deliverable": false,
+    "game_tables_in_deliverable": false,
+    "unit_identity_map_added": false,
+    "weapon_upgrade_api_added": false,
+    "synthetic_valid_input_product": 4194304
+  }
+}
