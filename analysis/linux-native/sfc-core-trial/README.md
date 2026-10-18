@@ -1,0 +1,56 @@
+# Fixed-exchange Linux core-only prototype
+
+This is an opt-in implementation experiment for one copied episode1 state, not
+a generally enabled battle-system port. PS1 hit/critical/RNG, shield and later
+modifiers remain PS1 behavior. The source-derived SFC damage core alone is
+substituted; no claim is made that SFC final results are integrated.
+
+## Integration
+
+The private AOT shard128 is backed up and given one C ABI call after the existing
+8007BACC slice/yield check. The returned value replaces only gpr17/s1. All
+original builders AND original arithmetic have run; original tail, s2 division
+constant, epilogue, CPS return80095284, outer result writers and commit remain.
+No guest code bytes, generated game C or original assets are included here.
+
+runtime_bridge.cpp is disabled unless SRW_FIXED_CORE_TRIAL_ROM explicitly names
+the owned SFC source. That input is size/SHA-256 checked, then decoded through
+the new growth/mech/prepared/core components. Historical325/357 are not embedded
+as implementation results. Live prepared morale is passed to the core.
+
+trial_gate.cpp checks the fixed tuple, positions, current levels/morale, mode,
+tile, raw status, no mech upgrades/parts/variant, original weapon stages, weapon
+routing, raw/prepared HP/EN, descriptor EN, selected ammo and tail exceptions.
+Only the documented two directions qualify. Prediction callers and rejected
+profiles retain the original value. A rejection disqualifies this experiment;
+it is not success with reduced coverage. The wrapper allows each direction once
+per process and rejects subsequent matching actual calls. This is not general
+session/restore lifetime handling.
+
+## Backend and limits
+
+The wrapper requires registered clean reference ranges for8007B598/8009510C/
+800957A8/800B3E88, no forced interpreter overlap, precise-slice/lockstep disabled,
+and no PGXP/COSIM build. The UI BOOT hash is checked externally before building/
+running this privately fixed source. A function interpreted without entering
+BACC could bypass the host call. Therefore both direction applications AND the
+expected visible outcome are required for qualification. This is not a promise
+of mixed-interpreter support. No feature is enabled in normal configuration.
+
+The existing one-shot association diagnostic is removed. This implementation's
+stderr reports only feature application/rejection, not a new guest observation
+stream. No Redux/callback/breakpoint code is used.
+
+## Evidence and release boundary
+
+The earlier original-PS1 fixed diagnostic established the core-only ownership
+path: analysis/sfc-ps1-rules/integration/gm-native-diagnostic/README.md.
+Its old observer and media generator were read as documentation, not executed.
+This Linux implementation must establish its own result. Visible HP agreement
+does not independently prove helper neutrality or writer invocation counts.
+
+The first build failed because C++ tokenized 0x37e+selector as a numeric literal.
+Whitespace/U suffix fixed this own-code error; failed log is retained privately.
+No game ran on that failed build. The SP upper bound was then corrected using
+the actual nested frame sizes: caller801FF7C0−1F8−408=801FF1C0; the largest
+checked stack offset is5D0. Host tests precede the runtime experiment.
