@@ -1,0 +1,48 @@
+{
+  "schema": "srw-rifle-cold-card-trial-v1",
+  "binary_sha256": "62475f40a903374d00b1b09d9ac06c1caeced4cbc07b69d0cb29880d00c0f76e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "source_cards": {
+    "card1.mcd": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "savestate_loaded": false,
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 0,
+  "cleanups": 0,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "images": {
+    "continue-result.png": "3533c085217752ed08b9778172d773385edab75607c43ecb4977ebc62a509968",
+    "title-menu2.png": "ebc15a9ebc4396d65380c05a20c2210890953368a01a1cbb0c9d603dd7ded4f8",
+    "menu.png": "316b2aa38fccb8b5a8cc68b72596c5e60f3bbe2d32ef3314a0bc5e8e08694a81",
+    "title-menu.png": "750852951d3ae8c4d0aba1b8409169830970773c9539233de6bac88cb78c4f25",
+    "loaded-normal-menu.png": "c244a8da76848052b24a449f99de0d5cdb6132e3d370a4be46f6127f358e5ba0",
+    "cold-boot.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374"
+  },
+  "source_cards_unchanged": true,
+  "final_cards": {
+    "card1.mcd": "3da40daf5756580f087ee62f260b6335feab281e0ab7792ea457f982242278f9",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "no_pst_files": true,
+  "runtime_execution_success": true,
+  "runtime_log_sha256": "138b19c2f9e36ac5f1c5eb95954c306e1f1da3d5df0cb5a779906a08cb58f941",
+  "continue_loaded": true,
+  "normal_unit_menu_reached": true,
+  "success": true,
+  "visual_review": "Card-only cold CONTINUE restored map and normal unit menu after rifle-owned exchange and ordinary Save. No PST loaded. Host SFC RNG lifecycle is not yet runtime-connected."
+}

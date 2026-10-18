@@ -110,3 +110,20 @@ no map save, so a single system-creation-only explanation is insufficient.
 The writer/loader boundary is being isolated against a previously successful
 reference card. No host RNG persistence success or playable continuation is
 claimed from these failed UI tests.
+
+## Card-only continuation and fixture correction
+
+The same rifle-v3 binary cold-loaded the older known-good reference card in
+cold003. Static decoding then identified a fixture mismatch: the loaded PST
+contained a cached allocated SYS directory entry while the actual newly created
+card directory was empty. Original open-existing behavior wrote payload without
+creating a directory entry. Both failed cards had valid payload checksums; their
+completion screens did not establish a discoverable saved file.
+
+Run007 instead copied the valid reference cards before loading the existing PST.
+The rifle exchange and normal Save completed, with original source cards
+unchanged. Separate cold004 loaded only those resulting cards, restored the map
+and opened a normal unit menu, then exited0. No PST was copied or loaded in that
+cold process. This establishes a normal card save/CONTINUE round trip for the
+tested fixture. SFC host RNG persistence remains unconnected; subsequent battle
+support and full campaign behavior are not implied. Earlier failed tests remain.

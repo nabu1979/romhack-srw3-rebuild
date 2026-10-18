@@ -7,13 +7,20 @@ STATE_SHA='21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7'
 RNG_SHA='79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--binary',type=Path,required=True);ap.add_argument('--run',type=Path,required=True);ap.add_argument('--port',type=int,required=True);ap.add_argument('--static-only',action='store_true');ap.add_argument('--interactive-after-cleanup',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--binary',type=Path,required=True);ap.add_argument('--run',type=Path,required=True);ap.add_argument('--port',type=int,required=True);ap.add_argument('--static-only',action='store_true');ap.add_argument('--interactive-after-cleanup',action='store_true');ap.add_argument('--cards',type=Path);a=ap.parse_args()
  binary=a.binary.resolve();run=a.run.absolute();state=ROOT/'private/gundam-fresh-phase001/saves/openbios/state_8013C000_slot10.pst';rng=ROOT/'private/owned-fixtures-v1/ordinary_hits.rng'
  bv=json.loads((binary.parent/'build-validation.json').read_text());binary_sha=bv['binary_sha256']
  if bv['schema']!='srw-rifle-o2-build-validation-v1' or sha(binary)!=binary_sha or sha(state)!=STATE_SHA or sha(rng)!=RNG_SHA:raise ValueError('verified inputs required')
  if run!=run.resolve() or ROOT/'private' not in run.parents or run.exists():raise ValueError('new private run only')
  with socket.socket() as s:s.bind(('127.0.0.1',a.port))
  saves=run/'saves/openbios';saves.mkdir(parents=True);(saves/state.name).write_bytes(state.read_bytes())
+ source_cards={}
+ if a.cards:
+  card_source=a.cards.resolve()
+  for n in ('card1.mcd','card2.mcd'):
+   data=(card_source/n).read_bytes()
+   if len(data)!=131072:raise ValueError('128KiB card seed required')
+   source_cards[n]=sha(card_source/n);(run/'saves'/n).write_bytes(data)
  env={k:v for k,v in os.environ.items() if not k.startswith(('SRW_SFC_','PSX_SRW_VISUAL_'))}
  env.update(LD_LIBRARY_PATH=str(ROOT/'sysroot/usr/lib/x86_64-linux-gnu'),SDL_VIDEODRIVER='dummy',SDL_AUDIODRIVER='dummy',PSX_OVERLAY_AUTOCOMPILE_OFF='1',SRW_SFC_GUNDAM_RIFLE_TRIAL='player_first_rifle_nonlethal_fixture_v1',SRW_SFC_RIFLE_OUTCOME_AUDIT='1',SRW_SFC_OWNED_ROM=str(ROOT/'private/sfc-source/srw3-original.sfc'),SRW_SFC_OWNED_BOOT=str(ROOT/'private/project/disc/SLPS_025.30'),SRW_SFC_OWNED_RNG_FIXTURE=str(rng))
  game=ROOT/'private/project'/('game-rifle-static-v1.toml' if a.static_only else 'game.toml')
@@ -21,6 +28,7 @@ def main():
  if sha(game)!=game_sha:raise ValueError('game config identity')
  command=[str(binary),'--renderer','software','--game',str(game),'--bios',str(ROOT/'psxrecomp/bios/openbios.bin'),'--disc',str(ROOT/'private/decoded/SRW3_UI_20261013.cue'),'--memcard-dir',str(run/'saves'),'--debug-port',str(a.port)]
  result={'schema':'srw-rifle-native-trial-v1','binary_sha256':binary_sha,'state_sha256':STATE_SHA,'rng_fixture_sha256':RNG_SHA,'requests':[],'static_only':a.static_only,'game_config_sha256':game_sha}
+ result['seed_cards']=source_cards
  def query(cmd,**args):
   if cmd not in ('savestate','press','present_shot','present_shot_seq','quit'):raise ValueError('outside normal-control scope')
   q=dict(id=1,cmd=cmd,**args);result['requests'].append(q)
@@ -99,8 +107,9 @@ def main():
    result['cleanups']=text.count('SRW_SFC_RIFLE outcome=cleanup-completed admitted=1 cleanup_completed=1')
    result['rejected']='SRW_SFC_RIFLE rejected' in text
    result['inputs_unchanged']=sha(state)==STATE_SHA and sha(binary)==binary_sha and sha(rng)==RNG_SHA and sha(game)==game_sha
+   result['seed_cards_unchanged']=not a.cards or all(sha(card_source/n)==h for n,h in source_cards.items())
    result['images']={p.name:sha(p) for p in run.glob('*.png')}
-   result['success']=failure is None and result['exit_code']==0 and result['admissions']==1 and result['cleanups']==1 and not result['rejected'] and result['inputs_unchanged'] and not result.get('forced_termination')
+   result['success']=failure is None and result['exit_code']==0 and result['admissions']==1 and result['cleanups']==1 and not result['rejected'] and result['inputs_unchanged'] and result['seed_cards_unchanged'] and not result.get('forced_termination')
    (run/'result.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:result[k] for k in ('success','exit_code','admissions','cleanups','rejected')}),flush=True)
  if not result['success']:raise SystemExit(1)
 if __name__=='__main__':main()

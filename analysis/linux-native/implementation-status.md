@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 18:43 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 19:21 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -32,7 +32,9 @@ The frozen x86-64 combined runtime now runs SFC-owned ordinary hit calculations 
 
 The separately optimized ARM64 owned-trial binary now has 457 direct translation units at O2. Official QEMU execution confirmed one owned exchange, one cleanup, the next prompt and exit0. Earlier incomplete/no-audit runs are preserved and distinguished in `sfc-owned-lethal-trial/native-arm64-o2-validation.json`. This is not a controlled performance result or physical-device test.
 
-Normal gameplay produced a stationary Gundam rifle attack against the known enemy at range4 and a start-before-calculation checkpoint. Static producer/commit analysis confirms a one-sided call sequence, no secondary calculation, and one finite-ammo decrement. The authenticated source reader and declared-input arithmetic pass independent tests; the SFC core for that bounded declaration is damage725/hit124. A dedicated current-capture, publication and cleanup runtime has compiled and entered this battle. Revision2 passed the earlier source-field boundary but refused at the causal cleanup boundary; it has not completed the battle or map return. The failed trials are retained in `sfc-gundam-rifle-build/`; source-contract corrections remain in progress. See `gundam-player-first-contract/` and `sfc-gundam-rifle-arithmetic/`.
+Normal gameplay produced a stationary Gundam rifle attack against the known enemy at range4 and a start-before-calculation checkpoint. Static producer/commit analysis confirms a one-sided call sequence, no secondary calculation, and one finite-ammo decrement. The authenticated source reader and declared-input arithmetic pass independent tests; the SFC core for that bounded declaration is damage725/hit124. A dedicated current-capture, publication and cleanup runtime now completes that rifle battle on x86-64. Revision3 checks exact original action-flag/map-header transitions through a three-step causal cleanup receipt. The guarded endpoint verifies enemy HP75, player HP1500, rifle ammo9 and unchanged EN, then returns to the map and exits0. Earlier refused trials remain preserved. See `sfc-gundam-rifle-build/native-revision3-validation.json` and `gundam-player-first-contract/`.
+
+Ordinary Save followed by a separate card-only cold CONTINUE now restores the map and a normal unit menu in the rifle runtime. Initial failed fresh-card tests combined a PST containing a cached existing SYS entry with an empty on-disk directory; the corrected test seeds a copy of the existing valid card before restoring the PST. Original cards remain unchanged. This does not establish host SFC RNG persistence or subsequent battle coverage. See `sfc-gundam-rifle-build/cold-card-seeded-validation.json`.
 
 Snapshot work has a pure title codec, strict framing/preflight prototype, and independent MDEC/native-owner staging components. Accepted synthetic shapes and component tests do not prove usable whole-machine checkpoint restore. These optional results are preserved, but snapshot/rewind completion is not a new requirement. Normal in-game memory-card save/load plus SFC RNG continuity is the prioritized save path. Runtime SFC snapshot/rewind blocks remain in place; see `sfc-snapshot-preflight/` and `sfc-owned-checkpoint-stage/`.
 
@@ -42,7 +44,7 @@ The normal-card path now has a tested boot-lifetime RNG candidate and a pure reu
 
 ## Next useful work
 
-1. Expand beyond the accepted GM saber profile toward a source-qualified Gundam player-first encounter, including one-sided/death behavior rather than relaxing fixed enemy-first guards.
+1. Integrate the proven normal-card path with the boot-lifetime SFC RNG owner, then expand beyond the accepted fixed encounter profiles without relaxing their source-qualified guards.
 2. Retain the verified x86/ARM64 SFC/Square behavior while reducing the still-visible omission delay.
 3. Prioritize normal in-game memory-card save/load and correct SFC RNG continuation. Complete whole-machine snapshots are not an added trial/completion requirement; unsupported snapshot/rewind paths remain blocked.
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.

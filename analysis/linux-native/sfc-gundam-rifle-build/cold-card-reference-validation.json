@@ -1,0 +1,49 @@
+{
+  "schema": "srw-rifle-cold-card-trial-v1",
+  "binary_sha256": "62475f40a903374d00b1b09d9ac06c1caeced4cbc07b69d0cb29880d00c0f76e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "source_cards": {
+    "card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "savestate_loaded": false,
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 0,
+  "cleanups": 0,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "images": {
+    "menu-check.png": "88deb468ad7cb9225ac92581bbaba44fffc77306cfdb94e838f69db572eecd21",
+    "continue-selected.png": "01ebc72f6b742c2d3a22f1d396fba001a7bb964811c73abed78e7e8a5e61a35c",
+    "continue-result.png": "5609782938bd7a01390db95e03c4de0deed75eb321baa570411ec8606b18da76",
+    "continue-selected2.png": "649377ac2d8eaa8025b2361e7d2382f5ae60e91e4b09a2dfce976ce3050d0d17",
+    "loaded-unit-menu.png": "79e1480a226ca2990ae24159585d947c8cb4bcbbe5f5f4f2d22d96676d7a2eaa",
+    "title1.png": "0d120d0c7c89a0c58f6a0702f49f596b2003b920320f55ef1b11bf38265ac135",
+    "cold-boot.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374"
+  },
+  "source_cards_unchanged": true,
+  "final_cards": {
+    "card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "no_pst_files": true,
+  "runtime_execution_success": true,
+  "continue_loaded": true,
+  "normal_unit_menu_reached": true,
+  "success": true,
+  "visual_review": "Previously successful baseline card restored episode1 map and ordinary unit menu in same rifle-v3 static-only binary. This isolates new-card writing/content, not generic CONTINUE reading.",
+  "runtime_log_sha256": "87e6727935551a597e4b0a4a6a9be359344247150c99e1f8bdf2ca2fa71c4974"
+}
