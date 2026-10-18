@@ -1,0 +1,257 @@
+{
+  "schema": "sfc_rifle_lethal_plan_sources_v1",
+  "date_utc": "2026-10-18",
+  "status": "read_only_plan",
+  "tests_run": false,
+  "native_execution": false,
+  "saved_state_or_card_payload_included": false,
+  "artifacts": [
+    {
+      "path": "public/sfc-rifle-lethal-plan/README.md",
+      "bytes": 9189,
+      "sha256": "2f78d48526d01d9d83c9e2a10a77b234c28e21a19cc4341f6faaf2cbc1e444ac"
+    }
+  ],
+  "sources": [
+    {
+      "path": "public/sfc-gundam-rifle-owner/gundam_rifle_owner.hpp",
+      "bytes": 6482,
+      "sha256": "1e0e5967836d3fd8764bed78f339d57b8c50a2b7b4e8e05b19819bf3855b7fed",
+      "role": "Current nonlethal policy, Mutable and Cleanup declarations",
+      "reviewed_line_ranges_inclusive": [
+        [
+          13,
+          30
+        ],
+        [
+          107,
+          120
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-gundam-rifle-owner/gundam_rifle_owner.cpp",
+      "bytes": 11507,
+      "sha256": "e43e59e7c9175704a2944c21e09839609f8769dd0734f8a5d3ac53aa92e9d46c",
+      "role": "Admission, publication, nonlethal commit and alive-only cleanup",
+      "reviewed_line_ranges_inclusive": [
+        [
+          55,
+          92
+        ],
+        [
+          94,
+          174
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-gundam-rifle-runtime/runtime_reader.cpp",
+      "bytes": 21489,
+      "sha256": "1334bf051d083e2db5f4ecafe114052a2115ee6b3b4e06ddd5235f9a54499f94",
+      "role": "Live identity/resource and player-first cleanup guards",
+      "reviewed_line_ranges_inclusive": [
+        [
+          64,
+          123
+        ],
+        [
+          220,
+          296
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-profile-rifle-adapter/runtime_bridge.cpp",
+      "bytes": 18591,
+      "sha256": "cf0f54891fae8c33b2dbd3a2fa3fffcf92e75397c9500dd71df0e1418265728c",
+      "role": "Existing full kill-helper native coverage and backend gate",
+      "reviewed_line_ranges_inclusive": [
+        [
+          58,
+          67
+        ],
+        [
+          153,
+          164
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-profile-rifle-adapter/rifle_session_adapter.cpp",
+      "bytes": 5124,
+      "sha256": "2efa9efd41f5556c6fd1af0417ff470c08a82e5aedc677b67e89289fae9900b5",
+      "role": "One shared Lifetime publication and terminal lease release",
+      "reviewed_line_ranges_inclusive": [
+        [
+          11,
+          61
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-one-sided-packet/one_sided_packet.cpp",
+      "bytes": 1092,
+      "sha256": "0a37c63c7722358db9b445929762f2ca3fb0ba06ade22175330cad45c636fce8",
+      "role": "One resolution and proposed absent secondary",
+      "reviewed_line_ranges_inclusive": [
+        [
+          3,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-one-sided-packet/source-evidence.json",
+      "bytes": 2229,
+      "sha256": "df399e06af96cc0224a80fa063f48546c617b4a6810a2b070003b7df32b8e08a",
+      "role": "SFC response and secondary-gate span identities"
+    },
+    {
+      "path": "public/sfc-owned-packet/sfc_owned_packet.cpp",
+      "bytes": 1216,
+      "sha256": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+      "role": "Existing capped final arithmetic and semantic PS1 result flags",
+      "reviewed_line_ranges_inclusive": [
+        [
+          4,
+          22
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-gundam-rifle-arithmetic/gundam_rifle_arithmetic.cpp",
+      "bytes": 3197,
+      "sha256": "5c797e2d258c11d7d42910385005b3862b85746ad33a5f9a808d0068e462b89c",
+      "role": "Authenticated rifle source to one-sided packet wiring",
+      "reviewed_line_ranges_inclusive": [
+        [
+          3,
+          44
+        ]
+      ]
+    },
+    {
+      "path": "public/gundam-player-first-contract/README.md",
+      "bytes": 12312,
+      "sha256": "f7a2f3c35b2b49be7a33b036dfb855a2f8a6d12e195233d66587bca001262507",
+      "role": "Static caller, asymmetric producer and player-first VM contract",
+      "reviewed_line_ranges_inclusive": [
+        [
+          29,
+          90
+        ]
+      ]
+    },
+    {
+      "path": "public/gundam-player-first-contract/rifle-resource.md",
+      "bytes": 19093,
+      "sha256": "6fbfb99c70cbce4602e3b589d9f4ee1efa0524be1464e151a2d4bb466fda511e",
+      "role": "Original ammunition, descriptor EN and immediate resource ownership",
+      "reviewed_line_ranges_inclusive": [
+        [
+          24,
+          107
+        ]
+      ]
+    },
+    {
+      "path": "public/lethal-exchange-design/README.md",
+      "bytes": 27096,
+      "sha256": "cc27de2bdc4c09c89fa4bad6084e0a08622ddea130f16abb37887c67fbf0f322",
+      "role": "Earlier static commit/death semantics and reward-equivalence limit",
+      "reviewed_line_ranges_inclusive": [
+        [
+          33,
+          178
+        ],
+        [
+          207,
+          210
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-owned-lethal-trial/cleanup-return-audit.md",
+      "bytes": 13489,
+      "sha256": "f24693877acb229f8bf150d788199ed111bb7f862d3837b34cf149af3e1c36f5",
+      "role": "Original HP branch, death script, removal and return distinction",
+      "reviewed_line_ranges_inclusive": [
+        [
+          174,
+          233
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-owned-lethal-trial/cleanup_guard.cpp",
+      "bytes": 17321,
+      "sha256": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a",
+      "role": "Old typed enemy retirement witness; incompatible actor order/VM prefix",
+      "reviewed_line_ranges_inclusive": [
+        [
+          33,
+          70
+        ],
+        [
+          102,
+          177
+        ],
+        [
+          207,
+          263
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-owned-lethal-trial/runtime_owner.cpp",
+      "bytes": 25788,
+      "sha256": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de",
+      "role": "Bounded prior original-commit observation, not reward validation",
+      "reviewed_line_ranges_inclusive": [
+        [
+          162,
+          178
+        ],
+        [
+          254,
+          288
+        ]
+      ]
+    },
+    {
+      "path": "public/sfc-owned-trial/backend_ranges.hpp",
+      "bytes": 1090,
+      "sha256": "ee4a0638340594c6e3e0080ed8ba0dff259f603fe8878b799efc9e7fdc4e5810",
+      "role": "Conservative original helper closure",
+      "reviewed_line_ranges_inclusive": [
+        [
+          4,
+          18
+        ]
+      ]
+    },
+    {
+      "path": "private/project/generated/SLPS_025.30_full_136.c",
+      "bytes": 1305038,
+      "sha256": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+      "role": "Original pair loop and post-generation kill normalization, source only"
+    },
+    {
+      "path": "private/project/generated/SLPS_025.30_full_137.c",
+      "bytes": 1337001,
+      "sha256": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+      "role": "Original kill helper and death-marker handler, source only",
+      "reviewed_line_ranges_inclusive": [
+        [
+          14255,
+          17024
+        ],
+        [
+          17025,
+          25700
+        ]
+      ]
+    }
+  ]
+}
