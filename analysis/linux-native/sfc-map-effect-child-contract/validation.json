@@ -1,0 +1,41 @@
+{
+  "schema": "map-effect-child-source-check-v1",
+  "checks": 148,
+  "root_nodes": 20,
+  "children": [
+    {
+      "start": "0x149c",
+      "end_inclusive": "0x14ae",
+      "interpolation_steps": 16,
+      "post_wait_delay": 30
+    },
+    {
+      "start": "0x14af",
+      "end_inclusive": "0x14c0",
+      "interpolation_steps": 16,
+      "post_wait_delay": 0
+    },
+    {
+      "start": "0x14c1",
+      "end_inclusive": "0x14d2",
+      "interpolation_steps": 16,
+      "post_wait_delay": 0
+    },
+    {
+      "start": "0x14d3",
+      "end_inclusive": "0x14e4",
+      "interpolation_steps": 16,
+      "post_wait_delay": 0
+    },
+    {
+      "start": "0x14e5",
+      "end_inclusive": "0x14f8",
+      "interpolation_steps": 16,
+      "post_wait_delay": 0
+    }
+  ],
+  "game_execution": false,
+  "runtime_capture": false,
+  "resource_written": false,
+  "conditional_termination_only": true
+}
