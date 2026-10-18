@@ -1,0 +1,30 @@
+{
+  "schema": "srw-visual-wait-survey-source-proof-v2",
+  "files": {
+    "private/project/generated/SLPS_025.30_full_173.c": {
+      "sha256": "643ee2de054b19bec84e2b7bdba81bc30176fedf09faabab333d026146258a80",
+      "reviewed_anchors": [
+        "func_800FEA00: FEA1C query/FEAE4 getter branch/FEBE4 retry",
+        "func_800FEC9C: query; split FEE0C/FEEAC retry",
+        "func_800FF0F8: query; split FF268 retry",
+        "func_800FF768: FF7D0 query; DMA3 CHCR wait"
+      ]
+    },
+    "private/project/generated/SLPS_025.30_full_176.c": {
+      "sha256": "872cac7186bff0a3e4c182957c6d6504998bff0d19751f9fcf4aaa69267fba8f",
+      "reviewed_anchors": [
+        "func_80107114 query and timeout-counter increment",
+        "func_801072F4/801074D0/80107610 repeated helper callers"
+      ]
+    },
+    "private/project/generated/SLPS_025.30_full_172.c": {
+      "sha256": "283e5031e65bdaefd3fe18b5185fb5db7c2af40762b0443d12849b4f99d4eecd",
+      "reviewed_anchors": [
+        "func_800FD1D4 RAM halfword-only getter",
+        "negative VSync: GPUSTAT and Timer1 sampling/stack effects"
+      ]
+    }
+  },
+  "observed_categories_only": true,
+  "pure_backedge_or_time_frequency_not_measured": true
+}

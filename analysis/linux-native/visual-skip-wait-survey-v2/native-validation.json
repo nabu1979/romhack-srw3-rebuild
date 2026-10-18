@@ -1,0 +1,201 @@
+{
+  "schema": "srw-visual-wait-survey-native-validation-v2",
+  "trial_count": 1,
+  "result": {
+    "schema": "srw-owned-visual-trial-v1",
+    "binary_sha256": "1298ef8cf0dc8e07d74c1674c04008c72eeb373f169dc9811b75291bc84cdcf2",
+    "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "square": true,
+    "command_names": [
+      "savestate",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "press",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot_seq",
+      "present_shot",
+      "present_shot_seq",
+      "quit"
+    ],
+    "before_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "press_monotonic": 48311.121121733,
+    "begin_observed_monotonic": 48316.30424168,
+    "held_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 1,
+      "wrote": 1
+    },
+    "held_scope": [
+      1,
+      0,
+      0
+    ],
+    "pending_observed": true,
+    "resumed_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 2,
+      "wrote": 1
+    },
+    "resume_observed_monotonic": 48322.424402536,
+    "commit_complete_observed": true,
+    "completion_present": {
+      "id": 1,
+      "ok": true,
+      "seq": 3,
+      "wrote": 1
+    },
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "exit_code": 0,
+    "scope": [
+      1,
+      1,
+      0
+    ],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "owned_rejection": false,
+    "wait_applications": [
+      128511
+    ],
+    "source_state_unchanged": true,
+    "source_binary_unchanged": true,
+    "source_fixture_unchanged": true,
+    "sfc_finish_before_visual_end": true,
+    "success": true,
+    "survey_rows": [
+      {
+        "valid": 1,
+        "normal_end": 1,
+        "cd_retry_a": 457296,
+        "cd_retry_b": 53,
+        "cd_retry_c": 3738,
+        "dma_retry": 0,
+        "gpu_timeout": 124
+      }
+    ]
+  },
+  "image_comparison": {
+    "before-present.png": {
+      "current_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "baseline_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "size": [
+        640,
+        480
+      ],
+      "full_pixel_equal": true,
+      "difference_bbox": null
+    },
+    "completed-present.png": {
+      "current_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+      "baseline_sha256": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757",
+      "size": [
+        640,
+        480
+      ],
+      "full_pixel_equal": true,
+      "difference_bbox": null
+    }
+  },
+  "interpretation": {
+    "cd_retry_a": "457296 selected native retry-head entries; strongest remaining source candidate, not a pure-backedge count or CPU proportion",
+    "other_selected_counts": "B53/C3738/DMA0/GPU-timeout124; not complete attribution of all negative queries"
+  },
+  "limits": [
+    "no new guest read/value/PC logging or clock",
+    "only selected native paths counted",
+    "no performance estimate",
+    "no audible audio cleanup validation"
+  ],
+  "evidence_sha256": {
+    "private/visual-wait-survey-square002/result.json": "1c8a99f8bdd2fd844d0d377381466683b4c7e586ca5a129db7da711ddf873836",
+    "private/visual-wait-survey-square002/runtime.log": "2853648310ceb9f94355390899bf622e8c79df4beeb3ffcff3baf58cef185e98",
+    "private/visual-wait-survey-square002/image-comparison.json": "d28e0350e814b87125a2cf95f3d15087c672433d1a776176a687d6440d063986",
+    "private/visual-wait-survey-square002/before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+    "private/visual-wait-survey-square002/completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+  }
+}
