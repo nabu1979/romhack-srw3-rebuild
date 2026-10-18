@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "subject": "SFC first-scenario critical-halving flag provenance supplement",
+  "analysis_kind": "read-only bounded static source analysis and independent scalar checks",
+  "source": {
+    "size": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "mapping": "headerless LoROM"
+  },
+  "result": {
+    "fixed_pair_critical_halving": {
+      "dra_c_135_pilot_161_or_alias_169_level_4": true,
+      "gm_115_pilot_20_level_2": false
+    },
+    "fixed_pair_critical_raw_thresholds": {
+      "primary_enemy": 3,
+      "counter_gm": 1
+    },
+    "scope": "Candidate-consensus source mapping for the matched identities and initial deployment role; no current PS1 actor-slot, coordinate, or whole-scenario equivalence claim."
+  },
+  "source_reports": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/evidence.json",
+      "git_blob": "7aa5400c3173bda42479a461287da19e6991c0c3",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/first-scenario/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md",
+      "git_blob": "c78349a780a7a1c08f3b4e33cc7bb30f97b96b3e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md"
+    }
+  ],
+  "enemy_candidates": [
+    {
+      "file_offset": "0x302C0",
+      "record_bytes": 8,
+      "record_sha256": "47bfce8f9b258ded3e9e5d24791853610d6c3d72f89e00454621a202c27ad9fa",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 4,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    },
+    {
+      "file_offset": "0x302C8",
+      "record_bytes": 8,
+      "record_sha256": "8137f2c21f3894915d4ca91dd3318e2e23650abd21e742f7dbb74fdde981ecd2",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 4,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    },
+    {
+      "file_offset": "0x302D0",
+      "record_bytes": 8,
+      "record_sha256": "2b09f9b4cb8478bf0cb8d51457fdf04a12711be50fc6eedd96867846f9aefa2d",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 6,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    },
+    {
+      "file_offset": "0x302D8",
+      "record_bytes": 8,
+      "record_sha256": "470335c5706956cdf5eb0625f4d683f7f8b3695a8a2233bfedf7fcca9724cc8d",
+      "unit_id": 135,
+      "pilot_id": 161,
+      "level": 6,
+      "packed_flags": "0x9400",
+      "initial_raw_1306_base": "0x0140",
+      "critical_halving_flag": true
+    }
+  ],
+  "enemy_proof": [
+    "Scenario 0 pointer cell file 0x301C0 contains 0x8260, selecting the deployment list at file 0x30260 in bank 06.",
+    "01AB78..01AB86 copies each eight-byte row to direct-page 10..17. Thus row +6 flags feed direct-page word 16. The reviewed allocator, collision and pilot-growth helpers preserve word 16.",
+    "00A751..00A765 writes raw 1306 = ((packed_flags >> 4) & 0x01C0) | (packed_flags & 0x003F). Therefore packed bit 0x1000 becomes raw bit 0x0100 exactly. Flags 0x9400 produce base 0x0140.",
+    "00A7A3..00A7AC ORs the terrain helper result. All successful 02F4CA return values belong to {0x0000,0x0200,0x0400,0x0600,0x0800}; none affect bit 0x0100. Subsequent builder carrier-bit OR 0x2000 also preserves it. The post-build 00A86F graphics helper does not write 1306.",
+    "Both exact unit 135 / pilot 161 / level 4 rows agree, and both additional level 6 rows agree. Pilot 169 aliases the same ability record as 161; no scenario row containing 169 is asserted."
+  ],
+  "friendly_candidate": {
+    "roster_file_offset": "0x302F8",
+    "roster_record_bytes": 4,
+    "roster_record_sha256": "5986a0bf55155b98d17378f6a9915cce513bb320b6f5b3913b5f784b9f5942e2",
+    "unit_id": 115,
+    "pilot_id": 20,
+    "level": 2,
+    "roster_unit_flags": "0x40",
+    "explicit_placement_file_offset": "0x30320",
+    "explicit_placement_record_sha256": "cbcdd4a3b9bcafc0af1fe9b53f6308fce43b9b38e7696f841853530ea4327ecc",
+    "raw_1306_bit_0100": false
+  },
+  "friendly_proof": [
+    "The roster flag byte 0x40 is NOT copied as raw 1306. 01AC1D..01AC44 consumes the roster; 00901E checks its 0x4000 active/selection flag.",
+    "01AD1B..01AD3D builds direct-page 16 as terrain_flags | 0x00C0 | min(unit_roster_byte_offset >> 1,0x003F). Allocator and collision helper preserve word 16. 00A567..00A569 copies it to raw 1306.",
+    "Every bounded index 0..0x3F and every successful terrain return leaves bit 0x0100 clear. The builder later only ORs carrier bit 0x2000; the selected GM record +4 is 0x10, so even that carrier branch is absent.",
+    "This source role proof is independent of the preserved PS1 coordinates and of which adjacent coordinate the SFC collision-placement helper might choose."
+  ],
+  "critical_contract": {
+    "source_consumers": [
+      "02DB08..02DB11",
+      "02DC7E..02DC87"
+    ],
+    "rule": "Take nonnegative effective reaction delta, floor-half it if attacker raw 1306 bit 0x0100 is set, then add 1; with heat absent, a raw RNG byte below threshold is critical. These fixed inputs are far from the byte-wrap threshold edge.",
+    "inputs": {
+      "enemy_reaction": 59,
+      "gm_reaction": 54,
+      "enemy_limit": 115,
+      "gm_limit": 105,
+      "heat_status": false
+    },
+    "primary": {
+      "delta": 5,
+      "halving": true,
+      "threshold": 3,
+      "critical_raw_values": [
+        0,
+        1,
+        2
+      ],
+      "boundary_noncritical": 3
+    },
+    "counter": {
+      "delta": 0,
+      "halving": false,
+      "threshold": 1,
+      "critical_raw_values": [
+        0
+      ],
+      "boundary_noncritical": 1
+    },
+    "distribution_claim": "None. Raw-byte strict comparison only; no probability or RNG sequence claim."
+  },
+  "integration_boundary": [
+    "The previously open numerical critical-halving input can be supplied as enemy=true and GM=false for this narrowly source-matched initial-role profile. Do not derive it from PS1 array index or reuse PS1 flag storage.",
+    "The saved PS1 report identifies Dra-C / DC soldier level 4 against GM / Hayato level 2, consistent with the source identity tuple and allegiance roles. This is not proof that the current PS1 scene equals every aspect of SFC scenario 0.",
+    "The proof is bounded to initial deployment semantics. A future faction conversion or other later actor-flag mutation requires its own mapping; do not generalize the bit to every enemy in every campaign state.",
+    "Counter-policy and eligible weapon selection remain separate from this closed critical-flag provenance gap."
+  ],
+  "spans": [
+    {
+      "label": "scenario pointer and enemy row consumer",
+      "cpu_start": "0x01AB34",
+      "cpu_end_exclusive": "0x01ABBD",
+      "file_start": "0xAB34",
+      "file_end_exclusive": "0xABBD",
+      "bytes": 137,
+      "sha256": "7de84af41b9fdda2b8dd21cf2a21e594bfc3ade215868874ef1ac7e4a68a7d6e"
+    },
+    {
+      "label": "friendly and enemy allocator domains",
+      "cpu_start": "0x008F32",
+      "cpu_end_exclusive": "0x008F6B",
+      "file_start": "0xF32",
+      "file_end_exclusive": "0xF6B",
+      "bytes": 57,
+      "sha256": "a3b4773bcdf0396c01b46c03d9cd162573fb2ac064aed4f7e508ebef8756e512"
+    },
+    {
+      "label": "enemy builder",
+      "cpu_start": "0x00A739",
+      "cpu_end_exclusive": "0x00A82B",
+      "file_start": "0x2739",
+      "file_end_exclusive": "0x282B",
+      "bytes": 242,
+      "sha256": "85ff884a004a068b9173236e4e5ba6324c7f25f2d07fc717dbf8cb470b125fc3"
+    },
+    {
+      "label": "friendly builder",
+      "cpu_start": "0x00A511",
+      "cpu_end_exclusive": "0x00A642",
+      "file_start": "0x2511",
+      "file_end_exclusive": "0x2642",
+      "bytes": 305,
+      "sha256": "3726e4f5eca3a4aff7bef3a92dd4bb634b979e736ce9693d91676e59bec904c2"
+    },
+    {
+      "label": "pilot growth helpers preserve direct-page 16",
+      "cpu_start": "0x00A669",
+      "cpu_end_exclusive": "0x00A739",
+      "file_start": "0x2669",
+      "file_end_exclusive": "0x2739",
+      "bytes": 208,
+      "sha256": "76c6136712ce635b930e08501ee636cdaf9eb863b532f315ec25be4985751ce3"
+    },
+    {
+      "label": "roster consumer",
+      "cpu_start": "0x01AC1D",
+      "cpu_end_exclusive": "0x01AC46",
+      "file_start": "0xAC1D",
+      "file_end_exclusive": "0xAC46",
+      "bytes": 41,
+      "sha256": "0d308651c7a22eacaee5ef5de2d1fd141b161c34c36f38d6f8a437cc501bef6c"
+    },
+    {
+      "label": "active roster lookup",
+      "cpu_start": "0x00901E",
+      "cpu_end_exclusive": "0x00903E",
+      "file_start": "0x101E",
+      "file_end_exclusive": "0x103E",
+      "bytes": 32,
+      "sha256": "1e28ae3c00f6b1f6d3b26211b5df0c189c63f149861beb9e70abc85485562cfa"
+    },
+    {
+      "label": "friendly explicit placement",
+      "cpu_start": "0x01ACDF",
+      "cpu_end_exclusive": "0x01AD6B",
+      "file_start": "0xACDF",
+      "file_end_exclusive": "0xAD6B",
+      "bytes": 140,
+      "sha256": "33ef923ee5b11c6090e76287b74c23225f5673ff0c31e4f4d1e3436a72e3d04d"
+    },
+    {
+      "label": "terrain flag return domain",
+      "cpu_start": "0x02F4CA",
+      "cpu_end_exclusive": "0x02F590",
+      "file_start": "0x174CA",
+      "file_end_exclusive": "0x17590",
+      "bytes": 198,
+      "sha256": "7d72b3dded3e664c48a0e989b4e6307109d86c1bd95f64307d45a4e284f4d0a8"
+    },
+    {
+      "label": "collision placement preserves direct-page 16",
+      "cpu_start": "0x02F69D",
+      "cpu_end_exclusive": "0x02F7B8",
+      "file_start": "0x1769D",
+      "file_end_exclusive": "0x177B8",
+      "bytes": 283,
+      "sha256": "5a065aae46b4f67798cf47e5ea4bebdb036128f633a3a9e83ad1764d7be93caf"
+    },
+    {
+      "label": "coordinate helpers preserve direct-page 16",
+      "cpu_start": "0x0090F8",
+      "cpu_end_exclusive": "0x009116",
+      "file_start": "0x10F8",
+      "file_end_exclusive": "0x1116",
+      "bytes": 30,
+      "sha256": "29f5a315ef3a3af95d8e04dd429170f909795472894df166a2c0446d249f7bd0"
+    },
+    {
+      "label": "map flag helper preserves direct-page 16",
+      "cpu_start": "0x0094CB",
+      "cpu_end_exclusive": "0x009500",
+      "file_start": "0x14CB",
+      "file_end_exclusive": "0x1500",
+      "bytes": 53,
+      "sha256": "1f8bed3ed285f7c4c40917fc3ce5c5ce6d695898eb4ee40a4effbdb74e0edb33"
+    },
+    {
+      "label": "post-build graphics helper leaves raw 1306 alone",
+      "cpu_start": "0x00A86F",
+      "cpu_end_exclusive": "0x00A8E0",
+      "file_start": "0x286F",
+      "file_end_exclusive": "0x28E0",
+      "bytes": 113,
+      "sha256": "13f96b318403f814e1efabbac792c08e95bf31ce877d17ff81e65dc9a781fc5f"
+    },
+    {
+      "label": "primary critical flag consumer M8 X8",
+      "cpu_start": "0x02DB05",
+      "cpu_end_exclusive": "0x02DB24",
+      "file_start": "0x15B05",
+      "file_end_exclusive": "0x15B24",
+      "bytes": 31,
+      "sha256": "8cbacb8cb0f704250fb53b40c817892da28ba8e051ed42612b7ce1b1ed5f3259"
+    },
+    {
+      "label": "counter critical flag consumer M8 X8",
+      "cpu_start": "0x02DC7B",
+      "cpu_end_exclusive": "0x02DC9A",
+      "file_start": "0x15C7B",
+      "file_end_exclusive": "0x15C9A",
+      "bytes": 31,
+      "sha256": "d7369ab0fc99fdddf2711e8a8d11188e00b420714b06661c2bb6237f7b9caf34"
+    }
+  ],
+  "validation": {
+    "source_identity_verified": true,
+    "source_unchanged_after_analysis": true,
+    "existing_finalized_manifest_entries_verified": 8,
+    "existing_finalized_artifacts_modified": false,
+    "scalar_checks": 66388,
+    "checks_include": [
+      "all 65536 packed flags preserve exact 1000-to-0100 relation",
+      "four enemy candidates across five terrain return values",
+      "64 friendly indexes across five terrain return values",
+      "all 256 raw bytes for each fixed threshold"
+    ],
+    "game_cpu_executions": 0,
+    "rng_state_advances": 0,
+    "runtime_observer_executions": 0,
+    "rom_bytes_in_public_artifact": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "read_date": "2026-10-18",
+  "repository": "nabu1979/romhack-srw3-rebuild",
+  "sources": [
+    {
+      "path": "requirements/RECONSTRUCTION_PRINCIPLES.md",
+      "git_blob_sha": "ad1c6af193d86bc115dbfbfeac52affc01bfb985",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/requirements/RECONSTRUCTION_PRINCIPLES.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md",
+      "git_blob_sha": "90658003ca3851d6ff2414a4c4b334c7f1b15483",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md",
+      "git_blob_sha": "e251bb5ae61377946af1ded9b584c017dc552aff",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-evidence.json",
+      "git_blob_sha": "70f9ddbb414ff1adc1c6d8052ed74931f1aceb78",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/sfc-final/final-evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md",
+      "git_blob_sha": "941ad7773ddb7699e6d9fcff60f541edf25e71a2",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/hit-resolution/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md",
+      "git_blob_sha": "bc291bca0350efe6e0aaa01f8968aaca2d29dbbb",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/COMBAT_BOUNDARY_REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md",
+      "git_blob_sha": "e1117b0c4646cd38c719bce82b7961244cf40426",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md"
+    }
+  ],
+  "local_existing_evidence": [
+    "../special-effect-contract/README.md",
+    "../sfc-fixed-exchange/private-rom-result.json",
+    "../sfc-final-adapter/README.md"
+  ],
+  "source_input": {
+    "bytes": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "private_input_not_included": true
+  },
+  "new_evidence": "Exact source identity and bounded manual static decoding; not runtime observations.",
+  "public_contains_rom_bytes": false,
+  "public_contains_disassembly": false,
+  "game_or_state_mutations": 0,
+  "runtime_runs": 0,
+  "github_writes": 0,
+  "open_boundaries": [
+    "SFC global counter-policy versus PS1 chosen-counter semantics",
+    "scenario/prepared raw0100 mapping for critical threshold",
+    "RNG seed/stream/save ownership",
+    "atomic both-direction result publication and one-writer commit",
+    "UI labels for new capability branches not independently identified"
+  ]
+}

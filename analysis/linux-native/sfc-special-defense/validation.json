@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scope": "static_source_reader_and_synthetic_value_tests",
+  "test_runs": {
+    "normal": {
+      "returncode": 0,
+      "tests": 13,
+      "passed": true
+    },
+    "optimized": {
+      "returncode": 0,
+      "tests": 13,
+      "passed": true
+    }
+  },
+  "sourcecheck_optimized_equal": true,
+  "sourcecheck_existing_output_rejected": true,
+  "rom_unchanged": true,
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_span_count": 27,
+  "cpu_executions": 0,
+  "game_runs": 0,
+  "emulator_runs": 0,
+  "old_tools_executed": 0,
+  "game_or_save_writes": 0,
+  "github_writes": 0,
+  "runtime_eligibility_proven": false,
+  "coverage": {
+    "selected_defense_u16_values": 65536,
+    "evasion_raw_u16_values": 65536,
+    "capability_bytes": 256,
+    "beam_attribute_capability_en_combinations": 2048,
+    "barrier_cost_values": 256
+  }
+}

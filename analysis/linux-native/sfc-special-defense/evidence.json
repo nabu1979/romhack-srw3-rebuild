@@ -1,0 +1,291 @@
+{
+  "actors": [
+    {
+      "capability_byte": 0,
+      "capability_record_offset": 7,
+      "pilot_ids": [
+        161,
+        169
+      ],
+      "pilot_intuition": 160,
+      "pilot_pointer_cell_sha256": [
+        "eb81e19790f5788cc19fa90858dc659f909463782508e544acaade73dae2eccb",
+        "eb81e19790f5788cc19fa90858dc659f909463782508e544acaade73dae2eccb"
+      ],
+      "pilot_prefix_sha256": "b0f26cb4e5af8f9370901f1ce1941bec8069996eeadc4e0a60648b528f9ce778",
+      "pilot_record_file": "0x20e58",
+      "selected_level": 4,
+      "unit_id": 135,
+      "unit_pointer_cell_sha256": "5f804190f0f4a43be667eeb87bd391803e0da64ef0f32df70e4d96d838492597",
+      "unit_prefix_sha256": "2dafed28eeaf3941db443eef532c1a81f2eebb3168fffc94ff8503271215470c",
+      "unit_record_file": "0x22197",
+      "weapon_attribute_word": 64,
+      "weapon_id": 51,
+      "weapon_pointer_cell_sha256": "04dfdd1e7efc6d69a2c499d35ea9b3097cfb255b701e96a6177542a65c597fa8",
+      "weapon_record_file": "0x23479",
+      "weapon_record_sha256": "ce3c615cc3b0c2339892fe217807065a2d5ea4161a61b18f77b07b6df0355198"
+    },
+    {
+      "capability_byte": 0,
+      "capability_record_offset": 7,
+      "pilot_ids": [
+        20
+      ],
+      "pilot_intuition": 165,
+      "pilot_pointer_cell_sha256": [
+        "2c007dfda8e1689a93808bef840af929180b663489c52d38deac60b0834ef61d"
+      ],
+      "pilot_prefix_sha256": "66e317f2e4f07d5d3e01642474062d0d3f8c1a5d0e3d1856003b0ad056936163",
+      "pilot_record_file": "0x2031a",
+      "selected_level": 2,
+      "unit_id": 115,
+      "unit_pointer_cell_sha256": "27a26d9ac516eafef10f4cb842da4e3f88ca9da4d59a6ca982491c2f50d38966",
+      "unit_prefix_sha256": "5b717931d325951cfa99584fd33670e5ea54958738be6654fb41990b972e8340",
+      "unit_record_file": "0x21f11",
+      "weapon_attribute_word": 288,
+      "weapon_id": 178,
+      "weapon_pointer_cell_sha256": "c7816fd77d94edfba9679d55e3d7ef06dcc6a07d44cb8a4f945de681efedc3a6",
+      "weapon_record_file": "0x23a6d",
+      "weapon_record_sha256": "5a71562e37f43758bb5112ce51c886a2791db968925621d17cf9de0fdef16bf3"
+    }
+  ],
+  "animated_hp_effects_0_through_4_targets": [
+    "0x954b",
+    "0x9574",
+    "0x9574",
+    "0x9574",
+    "0x9561"
+  ],
+  "cpu_executions": 0,
+  "directions": [
+    {
+      "attacker_unit": 135,
+      "defender_unit": 115,
+      "eligibility": {
+        "beam_absorption_capability": false,
+        "beam_nullification_capability": false,
+        "incoming_beam_attribute": false,
+        "primary_weapon_10_effect_candidate": false,
+        "random_evasion_capability": false
+      },
+      "weapon_id": 51
+    },
+    {
+      "attacker_unit": 115,
+      "defender_unit": 135,
+      "eligibility": {
+        "beam_absorption_capability": false,
+        "beam_nullification_capability": false,
+        "incoming_beam_attribute": true,
+        "primary_weapon_10_effect_candidate": false,
+        "random_evasion_capability": false
+      },
+      "weapon_id": 178
+    }
+  ],
+  "game_or_save_writes": 0,
+  "game_runs": 0,
+  "github_writes": 0,
+  "live_ps1_eligibility_proven": false,
+  "old_tools_executed": 0,
+  "schema_version": 1,
+  "scope": "static_original_source_only",
+  "sfc_random_shield_in_reviewed_ordinary_producer": false,
+  "shield_absence_basis": "Bounded manual static review recorded in README; this reader verifies identity, fields and hashes, not an automated absence theorem.",
+  "source_bytes": 1572864,
+  "source_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "source_unchanged": true,
+  "spans": {
+    "alternate_actor_builder": {
+      "cpu_end_exclusive": "0xa82b",
+      "cpu_start": "0xa739",
+      "file_start": "0x2739",
+      "length": 242,
+      "sha256": "85ff884a004a068b9173236e4e5ba6324c7f25f2d07fc717dbf8cb470b125fc3"
+    },
+    "animated_effect_selector_counter": {
+      "cpu_end_exclusive": "0x285da",
+      "cpu_start": "0x285b0",
+      "file_start": "0x105b0",
+      "length": 42,
+      "sha256": "53af104307627c82e026c9b6ca36ea03ff6138faa39a3e3df0aa37d9c1c5bd17"
+    },
+    "animated_effect_selector_primary": {
+      "cpu_end_exclusive": "0x2851a",
+      "cpu_start": "0x284f4",
+      "file_start": "0x104f4",
+      "length": 38,
+      "sha256": "2b817d73f6b6f79df78a78d8ebb586e18e9f0734231eab4ad043a42b0a4dd4f0"
+    },
+    "animated_hp_dispatch_and_writers": {
+      "cpu_end_exclusive": "0x2957a",
+      "cpu_start": "0x29512",
+      "file_start": "0x11512",
+      "length": 104,
+      "sha256": "01e30532d212c921503750cc4d21521d29a46dac1ed778bb27ba8316d737b507"
+    },
+    "barrier_cost_augmentation": {
+      "cpu_end_exclusive": "0x2d57f",
+      "cpu_start": "0x2d53c",
+      "file_start": "0x1553c",
+      "length": 67,
+      "sha256": "82f059558d2d2e3761fcd78a042948cf804320375e5c38e2ec8dfb988e59e7e3"
+    },
+    "capability_refresh": {
+      "cpu_end_exclusive": "0xa9f0",
+      "cpu_start": "0xa9e3",
+      "file_start": "0x29e3",
+      "length": 13,
+      "sha256": "9a1e6b2664bdc2ae27f3f294a59f2f84aa9c917da131fa591266bdb12312e7fc"
+    },
+    "capability_ui_selectors": {
+      "cpu_end_exclusive": "0x1ca7d",
+      "cpu_start": "0x1ca2e",
+      "file_start": "0xca2e",
+      "length": 79,
+      "sha256": "49b85649f380fdbab04a75638758894941264b91766be533edc9c8a8920e4da8"
+    },
+    "counter_critical": {
+      "cpu_end_exclusive": "0x2dcaf",
+      "cpu_start": "0x2dc4a",
+      "file_start": "0x15c4a",
+      "length": 101,
+      "sha256": "a4f74debe9731bd364896047a4b1683770c33fdb736b987c9eb126e5164d175b"
+    },
+    "counter_minimum_and_special_tail": {
+      "cpu_end_exclusive": "0x2dd3b",
+      "cpu_start": "0x2dcaf",
+      "file_start": "0x15caf",
+      "length": 140,
+      "sha256": "7325d9396e45c53ee60ad80baf9ba04353cdf8df081a380a087258599d019eb9"
+    },
+    "counter_pre_hit": {
+      "cpu_end_exclusive": "0x2dc4a",
+      "cpu_start": "0x2dbe2",
+      "file_start": "0x15be2",
+      "length": 104,
+      "sha256": "220cb0f729a3e543446ef66cfbf342190ac91d3a6ff3090a03e934a10a3d4eab"
+    },
+    "defender_preparation": {
+      "cpu_end_exclusive": "0x9c5e",
+      "cpu_start": "0x9ba7",
+      "file_start": "0x1ba7",
+      "length": 183,
+      "sha256": "6dd5d107a605064b411267ab1666d275c37e24cad132fb1fbdd96dd22cc1265d"
+    },
+    "defense_policy_and_selected_half": {
+      "cpu_end_exclusive": "0x2d6d6",
+      "cpu_start": "0x2d666",
+      "file_start": "0x15666",
+      "length": 112,
+      "sha256": "627d271ec7e78a13a406b91b6fc6b005ebe8f038978ef47b789cc17169886d37"
+    },
+    "global_counter_policy_setter": {
+      "cpu_end_exclusive": "0x1dd48",
+      "cpu_start": "0x1dd15",
+      "file_start": "0xdd15",
+      "length": 51,
+      "sha256": "c8bd3366a4b2381884de4199228a2090462c5d30518d92b7e905a91bb6dcc8dd"
+    },
+    "hp_result_consumer": {
+      "cpu_end_exclusive": "0x1ff60",
+      "cpu_start": "0x1ff06",
+      "file_start": "0xff06",
+      "length": 90,
+      "sha256": "86423a05b4d14e7c0e6641b8735252615a74eff0fa24928d61d810a49338d4fb"
+    },
+    "mounted_weapon_selector": {
+      "cpu_end_exclusive": "0x9798",
+      "cpu_start": "0x9746",
+      "file_start": "0x1746",
+      "length": 82,
+      "sha256": "5a90971a3e73f9c5639cb1e81128d42994153092cddb5fe525067fbd79f979af"
+    },
+    "normal_critical": {
+      "cpu_end_exclusive": "0x2db39",
+      "cpu_start": "0x2dad4",
+      "file_start": "0x15ad4",
+      "length": 101,
+      "sha256": "a8cebfd72c72c4db41c77e3e4d567dfad590d7cbcd58354a88f2edf9398f74ac"
+    },
+    "normal_minimum_and_special_tail": {
+      "cpu_end_exclusive": "0x2dbe2",
+      "cpu_start": "0x2db39",
+      "file_start": "0x15b39",
+      "length": 169,
+      "sha256": "8de60da004c59a355022105405b608e0fd54ed88413822f762d8a8e23844565b"
+    },
+    "normal_pre_hit": {
+      "cpu_end_exclusive": "0x2dad4",
+      "cpu_start": "0x2da6c",
+      "file_start": "0x15a6c",
+      "length": 104,
+      "sha256": "c2ca6bf4bf3f3c14a74f6ad4bdbbf5c7ce25f61d39c8634e83ec8ada574b910d"
+    },
+    "ordinary_producer": {
+      "cpu_end_exclusive": "0x2d1b2",
+      "cpu_start": "0x2d10c",
+      "file_start": "0x1510c",
+      "length": 166,
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8"
+    },
+    "pilot_growth_dispatch": {
+      "cpu_end_exclusive": "0xa739",
+      "cpu_start": "0xa6be",
+      "file_start": "0x26be",
+      "length": 123,
+      "sha256": "8b4675007ce08b7263ffe41ad4b640838370116745fc9037c85cc5bf6cf7a89b"
+    },
+    "policy_weapon_scan_and_fallback": {
+      "cpu_end_exclusive": "0x2da6c",
+      "cpu_start": "0x2d6d6",
+      "file_start": "0x156d6",
+      "length": 918,
+      "sha256": "abf58bb5f98d1c9e38a2a1bdadb19892cf2d857c2d09b8f8ee65b54fd6d2811c"
+    },
+    "primary_actor_builder": {
+      "cpu_end_exclusive": "0xa642",
+      "cpu_start": "0xa511",
+      "file_start": "0x2511",
+      "length": 305,
+      "sha256": "3726e4f5eca3a4aff7bef3a92dd4bb634b979e736ce9693d91676e59bec904c2"
+    },
+    "raw_rng_byte_helper": {
+      "cpu_end_exclusive": "0xae2f",
+      "cpu_start": "0xae06",
+      "file_start": "0x2e06",
+      "length": 41,
+      "sha256": "1d4cb53a85cd12a3874f0eab1d2ef11076fd292b4b5e330c57348bf672350963"
+    },
+    "resource_commit": {
+      "cpu_end_exclusive": "0x2d28c",
+      "cpu_start": "0x2d1b2",
+      "file_start": "0x151b2",
+      "length": 218,
+      "sha256": "e4e09d21d03106837f0d2aec08fe009146ba34d6d22a7d02e6636febdab50417"
+    },
+    "rng_word": {
+      "cpu_end_exclusive": "0xae06",
+      "cpu_start": "0xadcf",
+      "file_start": "0x2dcf",
+      "length": 55,
+      "sha256": "8f4f9b92d5dbdc4fb05b98f2035c4ffd75f07879ab0b5b6ef205328fc7e0d69d"
+    },
+    "scenario_actor_input_loader": {
+      "cpu_end_exclusive": "0x1aba7",
+      "cpu_start": "0x1ab78",
+      "file_start": "0xab78",
+      "length": 47,
+      "sha256": "2ba312b00882830121892948dd5b5cb20bb5f813a73d43ba83704cfe60f78162"
+    },
+    "weapon_distance_helper": {
+      "cpu_end_exclusive": "0x90df",
+      "cpu_start": "0x90be",
+      "file_start": "0x10be",
+      "length": 33,
+      "sha256": "b9eb1d00d78bcff6c815da485c2ba4f49548b7bad84569ee6e901124c06e3bae"
+    }
+  },
+  "static_discovery_runtime_verified": false,
+  "whole_game_shield_absence_claimed": false
+}
