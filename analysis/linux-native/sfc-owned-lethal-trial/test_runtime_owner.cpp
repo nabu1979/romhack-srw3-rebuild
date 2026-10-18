@@ -31,7 +31,8 @@ struct Fixture {
         put(robot+7+ws[side]/2,side==0?3:0);put(pilot,key.pilot,2);put(pilot+2,side==0?4:2);put(pilot+8,255);put(pilot+9,morale);
         put(bases[3]+64*(19+side)+3,24);
     }
-    explicit Fixture(bool reference=false,const o::resolution::RngState& rng={}){
+    explicit Fixture(bool reference=false,const o::resolution::RngState& rng={},
+                     m::Policy policy=m::Policy::explicit_experimental_mixed_reference){
         script_entry();const unsigned roots[5]={0x8013bd28u,0x8013bd34u,0x8013bd38u,0x80150cf0u,0x8013bd3cu};
         for(unsigned k=0;k<5;++k)put(roots[k],bases[k],4);
         for(unsigned slot=0;slot<74;++slot)put(bases[0]+16*slot,255);
@@ -53,7 +54,7 @@ struct Fixture {
             a.grown.pilot={i==0?20u:12u,0,0,i==0?59u:54u,0};a.unit={5,i==0?115u:105u};
             a.weapon={20,i==0?153u:145u};a.joint_percent=a.weapon_percent=a.size_percent=100;
             source.values.exchanges[i].core={999999,999999};}
-        CHECK(o::initialize(state,{digest(1),digest(2),digest(3),digest(4)},rng)==o::Error::none);
+        CHECK(o::initialize(state,{digest(1),digest(2),digest(3),digest(4)},rng,policy)==o::Error::none);
     }
     void admit(){const auto before=ram;const auto registers=g;
         CHECK(o::admit(memory(),g.data(),source,state)==o::Error::none);CHECK(ram==before&&g==registers);}
@@ -101,12 +102,13 @@ struct Fixture {
         CHECK(c::pop_finish(memory(),g.data(),g[31],owner,s)==c::Error::none);
         put(0x8013bf78,0x800173b2,4);g[2]=0x800173b2;g[3]=0x82;put(0x8013bf7c,g[3],4);
         CHECK(c::decoded(memory(),g.data(),owner,s,witness,made)==c::Error::none&&made);
-        CHECK(m::complete_cleanup(owner,owner.active,witness)==m::Error::none);
+        CHECK(o::complete_cleanup(witness,state)==o::Error::none);
     }
 };
 template<class F>static void rejected(Fixture& f,F operation){const auto s=bytes(f.state);const auto g=bytes(f.g);const auto ram=f.ram;
     CHECK(operation()!=o::Error::none);CHECK(bytes(f.state)==s&&bytes(f.g)==g&&ram==f.ram);}
-static void owned_sequence(){Fixture f;f.admit();CHECK(f.state.model.active.route==m::Route::owned);
+static Fixture owned_sequence(m::Policy policy=m::Policy::explicit_experimental_mixed_reference){
+    Fixture f(false,{},policy);f.admit();CHECK(f.state.model.active.route==m::Route::owned);
     const auto rng=f.state.model.rng;f.at_e(0);auto bad=f;bad.put(bases[2]+12*22+9,101);
     rejected(bad,[&]{return o::evasion(bad.memory(),bad.g.data(),bad.state);});CHECK(bytes(f.state.model.rng)==bytes(rng));
     f.issue();f.at_commit();CHECK(o::commit_enter(f.memory(),f.g.data(),f.state)==o::Error::none);
@@ -131,6 +133,87 @@ static void owned_sequence(){Fixture f;f.admit();CHECK(f.state.model.active.rout
     f.issue();f.at_commit();CHECK(o::commit_enter(f.memory(),f.g.data(),f.state)==o::Error::none);
     f.tail(f.state.model.contract.final_hp);CHECK(o::commit_finish(f.memory(),f.g.data(),ra,f.state)==o::Error::none);f.cleanup();
     CHECK(f.state.model.terminal==m::Terminal::owned_death&&f.state.model.owned_completed==2);
+    return f;
+}
+static void terminal_reference_sequence(){
+    auto f=owned_sequence(m::Policy::explicit_experimental_post_enemy_reference_once);
+    CHECK(f.state.retired_enemy.present&&f.state.model.owned_enemy_retired&&f.state.cleanup.phase==c::Phase::absent);
+    const auto retained=bytes(f.state.retired_enemy);
+    const auto rng=bytes(f.state.model.rng);
+    const auto ticket=f.state.model.last_owned_ticket;
+    f.script_entry();f.actor({5,5,200,300},100,100,0);f.put(0x8013bffc,5);
+    f.put(bases[2]+12*9+9,106); // Later morale is ordinary PS1-reference state.
+    auto bad=f;bad.state.model.policy=m::Policy::explicit_experimental_mixed_reference;
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    bad=f;bad.state.retired_enemy={};
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    bad=f;bad.state.retired_enemy.binding.cleanup_trace=digest(99);
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    bad=f;bad.state.retired_enemy.after_rng.words[0]^=1;
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    bad=f;bad.state.retired_enemy.token.epoch++;
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    bad=f;bad.state.retired_enemy.roots[0]+=16;
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    for(const auto mutation:std::array<std::array<unsigned,3>,5>{{
+        {f.state.retired_enemy.unit,3,1},{f.state.retired_enemy.unit+2,21,1},
+        {f.state.retired_enemy.robot,224,2},{f.state.retired_enemy.pilot,322,2},
+        {f.state.retired_enemy.robot+22,1,2}}}){
+        bad=f;bad.put(mutation[0],mutation[1],mutation[2]);
+        rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    }
+    bad=f;bad.put(bases[1]+30*9+22,0,2);
+    rejected(bad,[&]{return o::admit(bad.memory(),bad.g.data(),bad.source,bad.state);});
+    // The fixed GM can be outside the one post-death reference pair. Its live
+    // HP/morale may change between encounters, but it must survive precommit.
+    auto unrelated=f;unrelated.actor({6,6,201,301},100,100,1);unrelated.put(0x8013bffd,6);
+    unrelated.put(bases[1]+30*9+22,123,2);unrelated.put(bases[2]+12*9+9,107);unrelated.admit();
+    unrelated.put(results[0],3,2);unrelated.put(results[1],2,2);unrelated.at_commit();
+    bad=unrelated;bad.put(bases[1]+30*9+22,0,2);
+    rejected(bad,[&]{return o::commit_enter(bad.memory(),bad.g.data(),bad.state);});
+    bad=unrelated;bad.put(bases[0]+16*7,255);
+    rejected(bad,[&]{return o::commit_enter(bad.memory(),bad.g.data(),bad.state);});
+    CHECK(o::commit_enter(unrelated.memory(),unrelated.g.data(),unrelated.state)==o::Error::none);
+    f.admit();CHECK(f.state.model.active.post_death_reference&&f.state.model.active.route==m::Route::reference);
+    for(unsigned i=0;i<2;++i){f.at_e(i);CHECK(o::evasion(f.memory(),f.g.data(),f.state)==o::Error::none);
+        f.at_b(i);CHECK(o::barrier(f.memory(),f.g.data(),f.state)==o::Error::none);}
+    f.put(results[0],3,2);f.put(results[1],2,2);f.put(results[0]+2,4,2);f.put(results[1]+2,3,2);f.at_commit();
+    bad=f;bad.put(bad.state.retired_enemy.robot+22,1,2);
+    rejected(bad,[&]{return o::commit_enter(bad.memory(),bad.g.data(),bad.state);});
+    bad=f;bad.put(results[0],11,2);
+    rejected(bad,[&]{return o::commit_enter(bad.memory(),bad.g.data(),bad.state);});
+    CHECK(o::commit_enter(f.memory(),f.g.data(),f.state)==o::Error::none);
+    auto hp=f.state.model.commit_entry_hp;hp[0]-=3;hp[1]-=4;f.tail(hp);
+    bad=f;bad.put(bad.state.retired_enemy.robot,224,2);
+    rejected(bad,[&]{return o::commit_finish(bad.memory(),bad.g.data(),ra,bad.state);});
+    bad=f;bad.put(bad.state.commit.robots[1]+22,0,2);
+    rejected(bad,[&]{return o::commit_finish(bad.memory(),bad.g.data(),ra,bad.state);});
+    CHECK(o::commit_finish(f.memory(),f.g.data(),ra,f.state)==o::Error::none);
+    // Receipt/alive checks also precede the early-return cleanup hook paths.
+    for(unsigned boundary=0;boundary<4;++boundary){
+        auto waiting=f;waiting.put(0x8013bf78,0x80011ef1,4);
+        waiting.g[29]=waiting.state.cleanup.outer_sp;waiting.g[31]=0x80069af4;
+        waiting.g[2]=0x80011ef1;waiting.g[3]=0x85;waiting.put(0x8013bf7c,0x85,4);
+        waiting.state.cleanup.first_decode_seen=boundary!=0;
+        auto invoke=[&](Fixture& v){m::CleanupWitness witness{};bool made=false;
+            if(boundary<2)return c::decoded(v.memory(),v.g.data(),v.state.model,v.state.cleanup,witness,made);
+            if(boundary==2)return c::pop_enter(v.memory(),v.g.data(),v.state.model,v.state.cleanup);
+            return c::pop_finish(v.memory(),v.g.data(),v.g[31],v.state.model,v.state.cleanup);};
+        auto valid=waiting;CHECK(invoke(valid)==c::Error::none);
+        for(const auto mutation:std::array<std::array<unsigned,3>,6>{{
+            {waiting.state.retired_enemy.robot+22,1,2},{waiting.state.retired_enemy.robot,224,2},
+            {waiting.state.retired_enemy.pilot,322,2},{bases[1]+30*9+22,0,2},
+            {bases[0]+16*7,255,1},{bases[1]+30*9,999,2}}}){
+            bad=waiting;bad.put(mutation[0],mutation[1],mutation[2]);
+            const auto before=bytes(bad.state);const auto ram=bad.ram;const auto registers=bad.g;
+            CHECK(invoke(bad)==c::Error::identity);CHECK(bytes(bad.state)==before&&bad.ram==ram&&bad.g==registers);
+        }
+    }
+    f.cleanup();
+    CHECK(f.state.model.phase==m::Phase::terminal&&f.state.model.terminal==m::Terminal::owned_death&&
+          f.state.model.post_death_reference_completed&&f.state.model.owned_completed==2&&f.state.model.last_owned_ticket==ticket);
+    CHECK(bytes(f.state.model.rng)==rng&&bytes(f.state.retired_enemy)==retained);
+    f.script_entry();rejected(f,[&]{return o::admit(f.memory(),f.g.data(),f.source,f.state);});
 }
 static void reference_sequence(){Fixture f(true);f.admit();CHECK(f.state.model.active.route==m::Route::reference);
     const auto before=bytes(f.state.model);for(unsigned i=0;i<2;++i){f.at_e(i);CHECK(o::evasion(f.memory(),f.g.data(),f.state)==o::Error::none);
@@ -222,4 +305,4 @@ static void admission_error_categories(){
         CHECK(std::strcmp(o::error_name(mutation.error),"unknown")!=0);
     }
 }
-int main(){owned_sequence();reference_sequence();admission_rejections();admission_error_categories();captured_energy_contract();std::printf("PASS %u synthetic runtime-owner checks; no game execution\n",checks);}
+int main(){owned_sequence();terminal_reference_sequence();reference_sequence();admission_rejections();admission_error_categories();captured_energy_contract();std::printf("PASS %u synthetic runtime-owner checks; no game execution\n",checks);}

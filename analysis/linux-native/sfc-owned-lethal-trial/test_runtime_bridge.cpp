@@ -47,6 +47,10 @@ static unsigned checks=0;
 #define CHECK(x) do{++checks;if(!(x)){std::fprintf(stderr,"FAIL %d: %s\n",__LINE__,#x);std::exit(1);}}while(0)
 template<class F>void rejected(F f){bool caught=false;try{f();}catch(const std::exception&){caught=true;}CHECK(caught);}
 int main(){
+    CHECK(profile_policy(profile)==m::Policy::explicit_experimental_mixed_reference);
+    CHECK(profile_policy(continuation_profile)==m::Policy::explicit_experimental_post_enemy_reference_once);
+    rejected([]{(void)profile_policy(nullptr);});
+    rejected([]{(void)profile_policy("automatic-fallback");});
     unsetenv("SRW_SFC_LETHAL_OUTCOME_AUDIT");CHECK(!outcome_option());
     setenv("SRW_SFC_LETHAL_OUTCOME_AUDIT","",1);CHECK(!outcome_option());
     setenv("SRW_SFC_LETHAL_OUTCOME_AUDIT","1",1);CHECK(outcome_option());

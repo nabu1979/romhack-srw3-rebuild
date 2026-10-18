@@ -1,0 +1,80 @@
+{
+  "schema": "srw-visual-wait-v2-validation",
+  "status": "pure-fakehost-and-independent-static-review-passed",
+  "native_guest_execution": false,
+  "variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSAN",
+    "ASAN+UBSAN"
+  ],
+  "checks_per_variant": {
+    "runtime_adapter": 395,
+    "c_irq_wrapper": 6
+  },
+  "python_tests": {
+    "normal": 5,
+    "optimized": 5
+  },
+  "independent_review": "no source-level must-fix; CPUState pointer ownership added before all candidate reads/planning and tested",
+  "native_origin": "only two source-pinned generated IRQ callsites; local parameter; nested/generic zero; no global permit",
+  "generic_boundaries": "never plan; exact same-owner Observation duplicate only preserves evidence; else reset",
+  "original_irq_body": "byte-restorable after removing feature seam/wrappers and function rename",
+  "original_shard172": "byte-restorable after reversing exactly two host-call replacements and removing one declaration include",
+  "mutation_and_deadline": "unchanged from frozen wait-v1/diagnostic companion",
+  "changed_translation_units": [
+    "runtime/src/interrupts.c",
+    "runtime/src/wait_runtime.cpp",
+    "generated/SLPS_025.30_full_172.c"
+  ],
+  "abi_warning": "replace both interrupts and wait_runtime together: internal note ABI has four arguments; exactly one shard172 object",
+  "required_native_validation": [
+    "begin1-normal_end1-cancel0",
+    "applications>0",
+    "composed present held and resumed",
+    "expected ordinary battle result and next prompt",
+    "host CPU/wall comparison"
+  ],
+  "authored_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "432f7bf43db0bdad541f53368bb80e9cbc216efdca8ba9e1ec5358ac04b49d14",
+    "native_evidence.inc": "b21893ba4eea6efa62c59dece1baa6323e1259c28446a8505248b4439df9007d",
+    "native_irq.inc": "570b498cb07f173fad8798e231faabd7cbb14345aae02cdc89766c405d2a222c",
+    "native_seam.inc": "5183fefd26634d1afdf1ad47bd6ee25b4d08d780c157878249f97cea91617866",
+    "prepare_wait.py": "59765d4b9dc5f9ba4dab617a83ab41c714c940218f7656b34449a11889b544a7",
+    "run_tests.sh": "87adf5799982d623d24cc8b1d1ba91207dda1268c070a199b22564187b9dfb81",
+    "test_irq_wrapper.c": "43912c32b3395e6b2c9041a6850991c264b716762da7fc96521cf4ffc31b7f76",
+    "test_native_evidence.inc": "ed2185478e975be18abf7e504db0ebd64d09b83da0f50267c6e10f2cdf091872",
+    "test_prepare.py": "b2787acda6647ed2790681a293189061f0cf9790f7839a8bc7a5234b0c0e3325",
+    "tests.log": "c0ebe8f624a3f8d60349a99df7ebe8186a0817ca830f393971b2066bf370c687"
+  },
+  "outputs_sha256": {
+    "runtime/src/debug_server.c": "d33dbc7e7669bf8463744d46c8fce706f1b16fd836eb617739fe239fb7922379",
+    "runtime/include/debug_server.h": "6e308b6eaf5cfd0c9a2832515cfcda202f0a2b75ab0a3f74d138ed65d76f32c4",
+    "runtime/src/main.cpp": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+    "runtime/runtime.cmake": "3db9ade95a1c833c2655747d8636ed48a2a490fede0ec0de1dd5e812d81a2bf0",
+    "runtime/src/srw_visual_skip_scope.cpp": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f",
+    "runtime/include/visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "runtime/include/host_output_scope.h": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+    "runtime/include/drc_output_reset.h": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+    "runtime/include/srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "runtime/src/srw_visual_skip_runtime_host.inc": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+    "runtime/src/interrupts.c": "be2b86c0b34206160338df2cf4ddfba28a2490c7b7d0c6d12151d8ffdbad5405",
+    "runtime/src/psx_cycles.c": "0c0a739d60fb607f49fd1f5a18f0d07344811e6ff6605ffcb91a6f70821d0247",
+    "runtime/src/memory.c": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177",
+    "runtime/include/wait_runtime.h": "2171621652b6efa4208c5ecb7eb0a60216b85249a7b8db0deae988f0892ca1fa",
+    "runtime/include/wait_plan.h": "314f5f6781f56df971098577b252490a536a9f97a05a84fe52bdbcd672ec236f",
+    "runtime/src/wait_runtime.cpp": "7f9ae979367b6ebcaae6b9d499794a05d6b21409d097bb1c94e387e16b75876d",
+    "runtime/src/wait_plan.cpp": "2661e4a427e7f42af5f3a3748fb09e2d7dfbbbacd2e98655cbf2b23175d8e988",
+    "runtime/include/srw_visual_wait_expected.h": "c25e21a95141921fa77d751c3ef4410981a85788cd7c824c74ab3b9baafebf81",
+    "runtime/include/wait_decisions.h": "1a7826c59346917a5f5638cfc91f2853dbca7c46a36da117c366a7f1cff3761c",
+    "generated/SLPS_025.30_full_172.c": "e6cc382ffa5f0c2d52725c6b644a26aa4b9ef6c1b9cb1dcb8282c92a18fa3486"
+  },
+  "author_pins": {
+    "native_irq.inc": "570b498cb07f173fad8798e231faabd7cbb14345aae02cdc89766c405d2a222c",
+    "native_seam.inc": "5183fefd26634d1afdf1ad47bd6ee25b4d08d780c157878249f97cea91617866",
+    "native_evidence.inc": "b21893ba4eea6efa62c59dece1baa6323e1259c28446a8505248b4439df9007d",
+    "../visual-skip-wait-admission-v1/prepare_wait_admission.py": "b525de2467a843dcf15bd0ad89c84b751e424b4534b85170aa07dc6dafce72e3"
+  }
+}

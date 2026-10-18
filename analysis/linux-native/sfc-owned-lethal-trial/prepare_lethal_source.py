@@ -29,6 +29,7 @@ def _load_v1():
 
 v1 = _load_v1()
 PROFILE = "experimental-two-owned-enemy-v1"
+CONTINUATION_PROFILE = "experimental-two-owned-enemy-reference-once-v1"
 RUNTIME_CONNECTION_READY = False
 CLEANUP_GATE_IMPLEMENTED = True
 KILL_FUNCTION_SHA = "7ece2e8333891ef1c95504614c8a06c5fc0430196f7bb7b5e33962d59ebaf67c"
@@ -245,6 +246,7 @@ def verify(boot, shard136, shard137, dispatch, shard122, shard133):
                "Input changed during verification")
     report = {
         "profile": PROFILE,
+        "runtime_profiles": [PROFILE, CONTINUATION_PROFILE],
         "verification_passed": True,
         "runtime_connection_ready": RUNTIME_CONNECTION_READY,
         "cleanup_gate_implemented": CLEANUP_GATE_IMPLEMENTED,

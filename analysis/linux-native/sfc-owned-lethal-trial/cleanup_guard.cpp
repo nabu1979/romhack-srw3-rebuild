@@ -29,6 +29,7 @@ void active(const Owner& owner,const Token& token) {
     need(classify(token.battle,classified)==sfc_owned_lethal_trial::Error::none&&route==classified,
          Error::token);
 }
+void fixed_pair_status(const Read& r,const State& s,const Owner& o);
 void context(const Read& r,const std::uint32_t* g,const Owner& owner,const State& s) {
     need(g&&g[0]==0,Error::frame);
     need(s.phase!=Phase::absent&&s.phase!=Phase::complete,Error::phase);
@@ -55,6 +56,9 @@ void context(const Read& r,const std::uint32_t* g,const Owner& owner,const State
              owner.commit_records.damage==s.committed_records.damage,Error::contract);
     need(g[28]==0x8013bcf0u,Error::frame);
     for(unsigned i=0;i<3;++i)need(r.u(root_words[i],4)==s.roots[i],Error::identity);
+    // The one post-death reference rechecks its retained receipt and live GM
+    // even on decode/pop hooks that are waiting for the canonical return.
+    if(s.token.post_death_reference)fixed_pair_status(r,s,owner);
 }
 void stack(const Read& r,const State& s,unsigned depth) {
     need(depth>=5&&depth<=7,Error::script);
@@ -65,10 +69,31 @@ void stack(const Read& r,const State& s,unsigned depth) {
     // Never replace the captured prefix with arbitrary live stack contents.
     if(depth==7)need(r.u(0x80150d20u,4)==0x80011e8au,Error::script);
 }
-void fixed_pair_alive(const Read& r,const State& s) {
+void retired_enemy_preserved(const Read& r,const State& s,const Owner& o) {
+    const auto& p=s.retired;
+    need(p.present&&p.token.route==Route::owned&&!p.token.post_death_reference&&
+         s.token.post_death_reference&&s.token.route==Route::reference&&
+         o.policy==Policy::explicit_experimental_post_enemy_reference_once&&
+         o.terminal==Terminal::owned_death&&o.owned_enemy_retired&&!o.post_death_reference_completed,Error::contract);
+    Route prior_route=Route::none;
+    need(classify(p.token.battle,prior_route)==sfc_owned_lethal_trial::Error::none&&prior_route==Route::owned&&
+         p.token.epoch<o.last_epoch&&p.token.epoch==o.last_epoch-1&&
+         p.token.owned_ticket==o.last_owned_ticket&&same(p.binding,o.binding)&&
+         same(p.after_rng,o.rng)&&p.roots==s.roots,Error::contract);
+    const auto& key=fixed_actors[0];
+    need(p.unit==p.roots[0]+16*key.slot&&p.robot==p.roots[1]+30*key.row&&p.pilot==p.roots[2]+12*key.row,
+         Error::identity);
+    for(unsigned i=0;i<3;++i)need(r.u(root_words[i],4)==p.roots[i],Error::identity);
+    need(r.u(p.unit)==255&&r.u(p.unit+2)==key.row&&r.u(p.unit+8)==255&&!(r.u(p.unit+4)&4u)&&
+         r.u(p.robot,2)==0&&r.u(p.robot+16)==key.row&&r.u(p.robot+22,2)==0&&
+         r.u(p.pilot,2)==0&&r.u(p.pilot+8)==255,Error::identity);
+}
+void fixed_pair_status(const Read& r,const State& s,const Owner& o) {
     // A nonlethal unrelated encounter alone does not prove these actors still
     // exist. Observe both fixed actors before emitting fixed_pair_alive=true.
-    for(const auto& key:fixed_actors){
+    if(s.token.post_death_reference)retired_enemy_preserved(r,s,o);
+    for(unsigned i=s.token.post_death_reference?1u:0u;i<fixed_actors.size();++i){
+        const auto& key=fixed_actors[i];
         const auto u=s.roots[0]+16*key.slot,robot=s.roots[1]+30*key.row,p=s.roots[2]+12*key.row;
         need(r.u(u)!=255&&!(r.u(u+4,4)&0x10000000u)&&r.u(u+2)==key.row&&r.u(robot,2)==key.robot&&
              r.u(robot+16)==key.row&&r.u(p,2)==key.pilot&&r.u(robot+22,2)>0,Error::identity);
@@ -89,7 +114,7 @@ void identities(const Read& r,const State& s,const Owner& o,bool removed=false) 
              r.u(s.pilots[i],2)==(dead?0u:key.pilot),Error::identity);
         need(r.u(s.robots[i]+22,2)==o.commit_finished_hp[i],Error::endpoint);
     }
-    if(s.token.route==Route::reference)fixed_pair_alive(r,s);
+    if(s.token.route==Route::reference)fixed_pair_status(r,s,o);
 }
 void removal_set(const Read& r,const State& s,bool before) {
     unsigned count=0;
@@ -112,7 +137,7 @@ template<class F> Error checked(F f) noexcept {
     try {f();return Error::none;}catch(const Rejected& e){return e.error;}catch(...){return Error::memory;}
 }
 }
-Error capture(Memory mem,const std::uint32_t* g,const Owner& owner,State& output) noexcept {
+Error capture(Memory mem,const std::uint32_t* g,const Owner& owner,State& output,const RetiredEnemy* prior) noexcept {
     return checked([&]{
         Read r(mem);need(g&&g[0]==0&&g[28]==0x8013bcf0u,Error::frame);
         need(output.phase==Phase::absent&&owner.phase==sfc_owned_lethal_trial::Phase::admitted,Error::phase);
@@ -123,6 +148,8 @@ Error capture(Memory mem,const std::uint32_t* g,const Owner& owner,State& output
                  Error::contract);
         }
         State next{};next.token=owner.active;next.binding=owner.binding;next.admission_rng=owner.admission_rng;
+        if(next.token.post_death_reference){need(prior&&prior->present,Error::contract);next.retired=*prior;}
+        else need(!prior||!prior->present,Error::contract);
         next.admitted_contract=owner.contract;next.outer_sp=g[29]+0x18u;
         need(g[29]==owner.active.battle.entry_sp&&g[29]<=0x801fffe4u&&
              g[31]==0x80093528u&&r.u(g[29]+0x10,4)==0x80069af4u,Error::frame);
@@ -145,9 +172,30 @@ Error capture(Memory mem,const std::uint32_t* g,const Owner& owner,State& output
             if(next.token.route==Route::owned)
                 need(next.admitted_hp[i]==owner.live.hp[i]&&next.admitted_hp[i]==owner.admitted_input.current_hp[i],Error::endpoint);
         }
-        if(next.token.route==Route::reference)fixed_pair_alive(r,next);
+        if(next.token.route==Route::reference)fixed_pair_status(r,next,owner);
         next.enemy_death=next.token.route==Route::owned&&owner.contract.final_hp[0]==0;
         next.phase=Phase::captured;output=next;
+    });
+}
+Error retain_removed_enemy(const Owner& completed,const State& finished,RetiredEnemy& output) noexcept {
+    return checked([&]{
+        need(!output.present&&finished.phase==Phase::complete&&finished.enemy_death&&finished.first_decode_seen&&
+             finished.token.route==Route::owned&&!finished.token.post_death_reference,Error::phase);
+        need(completed.phase==sfc_owned_lethal_trial::Phase::terminal&&completed.terminal==Terminal::owned_death&&
+             completed.policy==Policy::explicit_experimental_post_enemy_reference_once&&
+             completed.owned_enemy_retired&&!completed.post_death_reference_completed&&completed.active.route==Route::none&&
+             completed.last_epoch==finished.token.epoch&&completed.last_owned_ticket==finished.token.owned_ticket&&
+             completed.owned_completed>0&&same(completed.binding,finished.binding),Error::contract);
+        need(lethal::validate(finished.admitted_contract)==lethal::Error::none&&
+             finished.admitted_contract.outcome==lethal::Outcome::counter_kill&&
+             finished.finished_hp==finished.admitted_contract.final_hp&&finished.finished_hp[0]==0&&finished.finished_hp[1]>0&&
+             same(completed.rng,finished.admitted_contract.after)&&
+             lethal::check_result_records(finished.admitted_contract,finished.committed_records)==lethal::Error::none,Error::contract);
+        Route prior_route=Route::none;
+        need(classify(finished.token.battle,prior_route)==sfc_owned_lethal_trial::Error::none&&prior_route==Route::owned,Error::identity);
+        RetiredEnemy next{};next.present=true;next.token=finished.token;next.binding=finished.binding;
+        next.after_rng=completed.rng;next.roots=finished.roots;next.unit=finished.units[0];next.robot=finished.robots[0];next.pilot=finished.pilots[0];
+        output=next;
     });
 }
 Error arm(Memory mem,const std::uint32_t* g,std::uint32_t ret,const Owner& o,State& s) noexcept {
@@ -209,7 +257,8 @@ Error decoded(Memory mem,const std::uint32_t* g,const Owner& o,State& s,CleanupW
         identities(r,s,o,true);removal_set(r,s,false);
         CleanupWitness w{};w.token=s.token;w.reviewed_trace=s.binding.cleanup_trace;
         w.subdispatcher_restored=w.vm_class6_dispatched=w.title_extension_returned=w.normal_script_resumed=true;
-        w.dead_unit_cleanup_complete=s.enemy_death;w.fixed_pair_alive=!s.enemy_death;
+        w.dead_unit_cleanup_complete=s.enemy_death;w.fixed_pair_alive=!s.enemy_death&&!s.token.post_death_reference;
+        w.retired_enemy_preserved=s.token.post_death_reference;
         w.disposition=s.enemy_death?DeathDisposition::side0_enemy_removed:DeathDisposition::none;
         s.phase=Phase::complete;out=w;produced=true;
     });

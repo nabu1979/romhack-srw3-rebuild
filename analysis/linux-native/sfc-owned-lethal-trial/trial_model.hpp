@@ -15,7 +15,10 @@ using Digest = std::array<std::uint8_t,32>;
 namespace lethal = sfc_lethal_contract;
 namespace resolution = sfc_resolution;
 namespace packet = sfc_owned_packet;
-enum class Policy : std::uint32_t { unknown=0, explicit_experimental_mixed_reference=1 };
+enum class Policy : std::uint32_t {
+    unknown=0, explicit_experimental_mixed_reference=1,
+    explicit_experimental_post_enemy_reference_once=2,
+};
 enum class Route : std::uint32_t { none=0, owned=1, reference=2 };
 enum class Phase : std::uint32_t {
     absent, idle, admitted, evasion0, barrier0, published0,
@@ -45,6 +48,8 @@ struct Token {
     Route route=Route::none;
     Battle battle{};
     Digest admitted_snapshot{};
+    // Separately opted-in, one-use reference encounter after owned enemy death.
+    bool post_death_reference=false;
 };
 struct LiveCapture {
     std::uint64_t capture_epoch=0;
@@ -83,6 +88,9 @@ struct CleanupWitness {
     bool dead_unit_cleanup_complete=false;
     bool fixed_pair_alive=true;
     DeathDisposition disposition=DeathDisposition::none;
+    // Causal proof that the previously removed fixed enemy stayed retired.
+    // This is exclusive to a post-death reference cleanup witness.
+    bool retired_enemy_preserved=false;
 };
 struct State {
     Policy policy=Policy::unknown;
@@ -102,6 +110,9 @@ struct State {
     lethal::ResultRecords commit_records{};
     std::array<std::uint32_t,2> commit_entry_hp{}, commit_finished_hp{};
     bool death_path=false;
+    bool post_death_reference_completed=false;
+    // Set only by a checked owned counter-kill cleanup of fixed enemy side 0.
+    bool owned_enemy_retired=false;
 };
 
 // All rejecting calls leave destination objects unchanged. initialize requires
@@ -114,6 +125,9 @@ Error classify(const Battle&, Route&) noexcept;
 // morales. Never trust Source.values.exchanges or any PS1 computed operand.
 Error prepare_owned(const Source&, const LiveCapture&, std::uint32_t owned_index,
                     lethal::Input&) noexcept;
+// The default profile admits only from idle. The separate post-enemy profile
+// may admit exactly one reference from owned_death after checked enemy removal;
+// the retired enemy slot/row is ineligible and the owned terminal stays latched.
 Error begin(State&, const Battle&, const Source*, const LiveCapture*, Token&) noexcept;
 // A bridge asks for the latched route first. Reference returns to original guest
 // code without invoking owned helper/publication functions or changing RNG.
@@ -123,8 +137,9 @@ Error barrier(State&, const Token&) noexcept;
 Error publish(State&, const Token&, std::uint32_t direction, packet::Packet&) noexcept;
 // Reference observations remain original-PS1 data: retain entry records/HP,
 // require unchanged records and bounded non-increasing HP at finish. Either
-// kill8 or HP0 requires death cleanup. Owned observations must match the sealed
-// lethal value contract. Frame/source checks belong to the adapter.
+// kill8 or HP0 requires death cleanup. The one-use post-death reference must
+// remain nonlethal. Owned observations must match the sealed lethal value
+// contract. Frame/source checks belong to the adapter.
 Error commit_enter(State&, const Token&, const lethal::ResultRecords&,
                    const std::array<std::uint32_t,2>& raw_hp) noexcept;
 Error commit_finish(State&, const Token&, const lethal::ResultRecords&,

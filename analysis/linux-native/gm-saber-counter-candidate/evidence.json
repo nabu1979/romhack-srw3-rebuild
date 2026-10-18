@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "status": "source-grounded candidate design, not connected runtime",
+  "scope": "new selected counter action for the existing first fixed pair; not a new actor",
+  "source_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "counter_identity": {
+    "ps1": {
+      "robot": 211,
+      "pilot_context": 170,
+      "weapon": 783,
+      "mount_slot": 1,
+      "resource_group": 0,
+      "record_file": "0x20e16",
+      "mount_file": "0x158ca"
+    },
+    "sfc": {
+      "unit": 115,
+      "pilot": 20,
+      "weapon": 51,
+      "mount_slot": 1,
+      "resource_group": 8,
+      "record_file": "0x23479",
+      "mount_file": "0x21f29"
+    },
+    "name_sha256": "111bdc315d410cb8da9f9e770fb0e34d69c5fdd485f4e360b06a330fd1c5c232",
+    "conditional_mount": false,
+    "selected_mount_unique_in_bounded_terminated_list": true
+  },
+  "ps1_selected_record": {
+    "pointer_entry_cpu": "0x8002c998",
+    "self_relative": "0x3c7e",
+    "cpu": "0x80030616",
+    "storage_bytes": 17,
+    "storage_sha256": "6fc716f72c527760f146c916d0dcca2e6283930c197e35fd8146823156f09acb",
+    "stage0_power": 350,
+    "prepared_selector_bit100": 0,
+    "prepared_source_byte39": 1,
+    "base_en": 0,
+    "base_ammo": 0,
+    "qualification": 0
+  },
+  "legality": {
+    "source_counter_path": "02D10C -> D157 -> D666 -> D6D6/D72A/D7A3 -> D8A6",
+    "incoming_attribute80": false,
+    "counter_attribute80": false,
+    "exact_retained_coordinates": [
+      [
+        3,
+        19
+      ],
+      [
+        3,
+        20
+      ]
+    ],
+    "distance": 1,
+    "sfc_range_upper": 1,
+    "global_sfc_range_lower": null,
+    "environment": "existing typed space contract, not raw tile ID conversion",
+    "source_target_mask": "0x0038",
+    "source_weapon_environment_rank": 7,
+    "new_movement_or_already_acted_requirement": false,
+    "absence_scope": "reviewed ordinary counter path only",
+    "ai_policy40_filters_applied": false
+  },
+  "resource_contract": {
+    "sfc_managed_ammo": false,
+    "ps1_managed_ammo": false,
+    "base_en": 0,
+    "source_threshold": 0,
+    "no_selected_ammo_write_condition": "group0 -> mapFF -> skip8007A068",
+    "helper_en_suppressed": "existing commit weapon bit80 -> skip8007A0A8",
+    "total_zero_en_condition": "existing neutral source pair with attributes0040/capability0, and all related live descriptor EN fields zero",
+    "new_resource_writer": false
+  },
+  "counter_not_attack_menu": true,
+  "ps1_manual_counter_preserved": true,
+  "implementation_blockers": [
+    "new separately bound source/profile and bridge do not exist",
+    "live783/slot1/stage0 natural admission not executed",
+    "prepared values and original resource/HP/cleanup endpoints not observed in this candidate"
+  ],
+  "span_pins": [
+    {
+      "source": "sfc",
+      "label": "ordinary selection",
+      "cpu_start": "0x979a",
+      "cpu_end_exclusive": "0x98b7",
+      "file_start": "0x179a",
+      "bytes": 285,
+      "sha256": "88f25def8ed53efb404fd5f6284d18304931fa61fca782cddddd4f1cdcc19cc9"
+    },
+    {
+      "source": "sfc",
+      "label": "ordinary target loop",
+      "cpu_start": "0x98c7",
+      "cpu_end_exclusive": "0x9934",
+      "file_start": "0x18c7",
+      "bytes": 109,
+      "sha256": "57f59c557a1853009a966ed80daf9a35928bd9aa8668d45509e8e604228d5354"
+    },
+    {
+      "source": "sfc",
+      "label": "ordinary target filter",
+      "cpu_start": "0x99ef",
+      "cpu_end_exclusive": "0x9a40",
+      "file_start": "0x19ef",
+      "bytes": 81,
+      "sha256": "a5fd3b74bf5962d1fa565b52cb6e06ccad8c5f100b94c1c53013ca7350cb968a"
+    },
+    {
+      "source": "sfc",
+      "label": "ordinary command gate",
+      "cpu_start": "0x1d71e",
+      "cpu_end_exclusive": "0x1d73b",
+      "file_start": "0xd71e",
+      "bytes": 29,
+      "sha256": "d8d265b5bbde5bdf763c5f49639d30ed71f628a717fddb5d98b282617a9b1154"
+    },
+    {
+      "source": "sfc",
+      "label": "normal battle producer",
+      "cpu_start": "0x2d10c",
+      "cpu_end_exclusive": "0x2d1b2",
+      "file_start": "0x1510c",
+      "bytes": 166,
+      "sha256": "0cb7d6e3287c2a7409d7f0f2b679571c842ddd573551c3ce0dd01cfe774534a8"
+    },
+    {
+      "source": "sfc",
+      "label": "counter policy entry",
+      "cpu_start": "0x2d666",
+      "cpu_end_exclusive": "0x2d69e",
+      "file_start": "0x15666",
+      "bytes": 56,
+      "sha256": "8c2f8e3599b0683de1085b7100becf52b367ea10d6b36b63462870d7743ceb91"
+    },
+    {
+      "source": "sfc",
+      "label": "incoming attribute gate",
+      "cpu_start": "0x2d6d6",
+      "cpu_end_exclusive": "0x2d6e0",
+      "file_start": "0x156d6",
+      "bytes": 10,
+      "sha256": "cde5a541b78854f2ff934446b8616de105e4674f30e6e7c7d31f440bed298143"
+    },
+    {
+      "source": "sfc",
+      "label": "counter candidate legality before scoring",
+      "cpu_start": "0x2d8a6",
+      "cpu_end_exclusive": "0x2d9e6",
+      "file_start": "0x158a6",
+      "bytes": 320,
+      "sha256": "fc2600b7a75231dc24946940019fb4c86da056a7cca513bbcd6181abcb4a779e"
+    },
+    {
+      "source": "sfc",
+      "label": "Manhattan distance",
+      "cpu_start": "0x90be",
+      "cpu_end_exclusive": "0x90df",
+      "file_start": "0x10be",
+      "bytes": 33,
+      "sha256": "b9eb1d00d78bcff6c815da485c2ba4f49548b7bad84569ee6e901124c06e3bae"
+    },
+    {
+      "source": "sfc",
+      "label": "defender policy projection",
+      "cpu_start": "0x9ba7",
+      "cpu_end_exclusive": "0x9bbd",
+      "file_start": "0x1ba7",
+      "bytes": 22,
+      "sha256": "ac17665b4a4c0d1bc80c69e1c59c0fe2e0bb75bfe242c74204d4d9d30fd55ec6"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "selected resource helper",
+      "cpu_start": "0x80079fc4",
+      "cpu_end_exclusive": "0x8007a0d0",
+      "file_start": "0x6a7c4",
+      "bytes": 268,
+      "sha256": "7bec608b735213a191b2f10100ae2052ab0a2aa45ce2ec5da6c7073749f9df47"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "live selected resource map builder",
+      "cpu_start": "0x8007cc54",
+      "cpu_end_exclusive": "0x8007cd28",
+      "file_start": "0x6d454",
+      "bytes": 212,
+      "sha256": "01ed70614ceca99c36d4b7536accc85012d6aeabc42dc11a2a0447f66edd2f8d"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "mounted weapon and group map builder",
+      "cpu_start": "0x800b81a4",
+      "cpu_end_exclusive": "0x800b84b8",
+      "file_start": "0xa89a4",
+      "bytes": 788,
+      "sha256": "a12471264632ebdf5f158a1099e68beeef906ab1f61eaa80ab8c212382e599be"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "prepared selector bit100",
+      "cpu_start": "0x800b85e4",
+      "cpu_end_exclusive": "0x800b8614",
+      "file_start": "0xa8de4",
+      "bytes": 48,
+      "sha256": "3557f17827618115bbea24851dd73bfde53e7c33d8e84f5426e2aeb0c0f549ba"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "prepared source byte39",
+      "cpu_start": "0x800b865c",
+      "cpu_end_exclusive": "0x800b866c",
+      "file_start": "0xa8e5c",
+      "bytes": 16,
+      "sha256": "b5687a19675b43c4cc3182573048e1b3bdb2fadea1c7a3ef48d74d0404f5aff5"
+    },
+    {
+      "source": "ps1_ui",
+      "label": "base EN transfer",
+      "cpu_start": "0x800b8730",
+      "cpu_end_exclusive": "0x800b8748",
+      "file_start": "0xa8f30",
+      "bytes": 24,
+      "sha256": "f21171e5e019abd7ce731e146dc62e71b71acdda02fbb08613258a8404a74ab1"
+    }
+  ],
+  "checks": {
+    "selected_private_sources_read_only": true,
+    "whole_input_hashes_rechecked_unchanged": true,
+    "new_game_or_cpu_runs": 0,
+    "new_guest_observations": 0,
+    "third_party_program_execution": 0,
+    "original_source_mutations": 0,
+    "github_writes": 0,
+    "new_license_grants": 0,
+    "saved_raw_payloads": false
+  },
+  "references": [
+    {
+      "path": "analysis/sfc-ps1-rules/integration/sfc-resource-chain/README.md",
+      "git_blob_sha": "e1117b0c4646cd38c719bce82b7961244cf40426"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md",
+      "git_blob_sha": "41f988b253578044300e5237ee4a3e1a7c4cc2c7"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/ps1-en-chain/README.md",
+      "git_blob_sha": "57a709b0e1504c0d502d9b68cb90be669b0ec673"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/counter-ai/REPORT_ja.md",
+      "git_blob_sha": "e831cad3c48ca90f269108ef4466d1e0e182e6b7"
+    }
+  ]
+}

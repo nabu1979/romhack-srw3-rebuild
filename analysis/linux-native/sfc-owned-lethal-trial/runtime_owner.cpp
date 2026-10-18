@@ -199,21 +199,31 @@ Error arm_error(cleanup::Error e){
 template<class F>Error checked(F f)noexcept{try{f();return Error::none;}catch(const Rejected& e){return e.error;}catch(...){return Error::state;}}
 }
 
-Error initialize(State& out,const model::Binding& binding,const resolution::RngState& rng)noexcept{
+Error initialize(State& out,const model::Binding& binding,const resolution::RngState& rng,model::Policy policy)noexcept{
     return checked([&]{need(out.model.phase==model::Phase::absent&&out.cleanup.phase==cleanup::Phase::absent&&!out.commit.active,Error::state);
-        State next{};need(model::initialize(next.model,model::Policy::explicit_experimental_mixed_reference,binding,rng)==model::Error::none,Error::model_rejected);out=next;});
+        State next{};need(model::initialize(next.model,policy,binding,rng)==model::Error::none,Error::model_rejected);out=next;});
 }
 Error admit(Memory memory,const unsigned* g,const Source& source,State& out)noexcept{
-    return checked([&]{Read r(memory);need(g,Error::memory);need(out.model.phase==model::Phase::idle&&!out.commit.active,Error::sequence);
+    return checked([&]{Read r(memory);need(g,Error::memory);
+        const bool continuation=out.model.phase==model::Phase::terminal&&out.model.terminal==model::Terminal::owned_death&&
+            out.model.policy==model::Policy::explicit_experimental_post_enemy_reference_once&&out.model.owned_enemy_retired&&!out.model.post_death_reference_completed;
+        need((out.model.phase==model::Phase::idle||continuation)&&!out.commit.active,Error::sequence);
         const auto battle=classify(r,g);model::Route selected{};need(model::classify(battle,selected)==model::Error::none,Error::raw_actor_pair);
         State next=out;next.cleanup={};next.commit={};model::LiveCapture live{};
         need(out.model.last_epoch!=std::numeric_limits<std::uint64_t>::max(),Error::state);live.capture_epoch=out.model.last_epoch+1;
-        next.raw=capture_raw(r,battle,selected==model::Route::owned,out.model.owned_completed+1,live,next.selected_ws);next.raw_seal=digest(next.raw);
+        next.raw=capture_raw(r,battle,selected==model::Route::owned,out.model.owned_completed+1,live,next.selected_ws);
+        if(continuation){
+            need(next.retired_enemy.present,Error::cleanup_retirement);
+            for(unsigned k=0;k<16;++k)add(next.raw,r,next.retired_enemy.unit+k);
+            for(unsigned k=0;k<30;++k)add(next.raw,r,next.retired_enemy.robot+k);
+            for(unsigned k=0;k<12;++k)add(next.raw,r,next.retired_enemy.pilot+k);
+        }
+        next.raw_seal=digest(next.raw);
         model::Token token{};const auto admitted=model::begin(next.model,battle,selected==model::Route::owned?&source:nullptr,
             selected==model::Route::owned?&live:nullptr,token);
         need(admitted==model::Error::none,admitted==model::Error::live_domain?Error::admit_live_domain:Error::model_rejected);
         if(selected==model::Route::owned)need(next.model.contract.outcome!=model::lethal::Outcome::first_kill,Error::unsupported);
-        need(cleanup::capture(memory,g,next.model,next.cleanup)==cleanup::Error::none,Error::cleanup_rejected);out=next;});
+        need(cleanup::capture(memory,g,next.model,next.cleanup,next.retired_enemy.present?&next.retired_enemy:nullptr)==cleanup::Error::none,Error::cleanup_rejected);out=next;});
 }
 Error evasion(Memory memory,const unsigned* g,State& out)noexcept{
     return checked([&]{Read r(memory);const unsigned c=caller(r,g,out);const auto selected=route(out);
@@ -251,6 +261,15 @@ Error commit_enter(Memory memory,const unsigned* g,State& out)noexcept{
         p.saved[8]=g[30];
         for(unsigned i=0;i<2;++i){const auto& key=token.battle.actors[i];p.units[i]=p.roots[0]+16*key.slot;p.robots[i]=p.roots[1]+30*key.row;
             p.pilots[i]=p.roots[2]+12*key.row;p.results[i]=result_addresses[i];p.descriptors[i]=descriptors[2*i];}
+        if(token.post_death_reference){
+            // GM may be outside this reference pair; require it still alive
+            // before original commit without freezing its prior HP or morale.
+            const auto& key=model::fixed_actors[1];
+            const auto u=p.roots[0]+16*key.slot,robot=p.roots[1]+30*key.row,pilot=p.roots[2]+12*key.row;
+            need(r.u(u)!=255&&!(r.u(u+4,4)&0x10000000u)&&r.u(u+2)==key.row&&
+                 r.u(robot,2)==key.robot&&r.u(robot+16)==key.row&&r.u(pilot,2)==key.pilot&&
+                 r.u(robot+22,2)>0,Error::commit_identity);
+        }
         commit_script(r,p);const auto hp=actors(r,out,p,false);const auto actual=records(r);
         if(token.route==model::Route::reference)for(unsigned i=0;i<2;++i)
             need((actual.flags[i]&~7u)==0&&(actual.flags[i]&1u)==(i==0?1u:0u),Error::unsupported);
@@ -270,6 +289,17 @@ Error commit_finish(Memory memory,const unsigned* g,unsigned latched,State& out)
         need(armed==Error::none,armed);
         next.commit.active=false;out=next;});
 }
+Error complete_cleanup(const model::CleanupWitness& witness,State& out)noexcept{
+    return checked([&]{
+        need(out.cleanup.phase==cleanup::Phase::complete&&model::equal(witness.token,out.cleanup.token)&&
+             model::equal(witness.token,out.model.active)&&!out.commit.active,Error::sequence);
+        State next=out;
+        need(model::complete_cleanup(next.model,next.model.active,witness)==model::Error::none,Error::model_rejected);
+        if(out.cleanup.enemy_death&&next.model.policy==model::Policy::explicit_experimental_post_enemy_reference_once)
+            need(cleanup::retain_removed_enemy(next.model,out.cleanup,next.retired_enemy)==cleanup::Error::none,Error::cleanup_retirement);
+        next.cleanup={};out=next;
+    });
+}
 const char* error_name(Error e)noexcept{
     switch(e){case Error::none:return "none";case Error::memory:return "memory";case Error::source:return "source";
     case Error::raw_profile:return "raw-profile";case Error::state:return "state";case Error::sequence:return "sequence";
@@ -287,6 +317,7 @@ const char* error_name(Error e)noexcept{
     case Error::cleanup_arm_identity:return "cleanup-arm-identity";
     case Error::cleanup_arm_removal_set:return "cleanup-arm-removal-set";
     case Error::cleanup_arm_endpoint:return "cleanup-arm-endpoint";
+    case Error::cleanup_retirement:return "cleanup-retirement";
     case Error::raw_script_pointer:return "raw-script-pointer";
     case Error::raw_script_opcode:return "raw-script-opcode";
     case Error::raw_script_dispatch:return "raw-script-dispatch";

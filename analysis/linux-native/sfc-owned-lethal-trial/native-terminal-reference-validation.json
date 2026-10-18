@@ -1,0 +1,58 @@
+{
+  "validated_at_utc": "2026-10-18T16:31:24.673163+00:00",
+  "profile": "experimental-two-owned-enemy-reference-once-v1",
+  "architecture": "x86_64",
+  "binary_sha256": "c9c9999a823a8eeef48777014bab2ae1bb1a1d9508e937b6aab02dac01b40284",
+  "build_validation_sha256": "fdc05b5021992f7ccaa250d8605bf0d860869c1976f575283887e881cb00c2b8",
+  "source_identity_sha256": "15bbc14f8763ac7bc816acb095cebb349ac1874462fe694376f1bb152878543b",
+  "source_and_headers_identity_sha256": "b1622d7476d8422c70635fb6072f3a00a13d6cb4ea938789b2bc6b51fcad254f",
+  "run": "lethal-native-run011",
+  "exit_code": 0,
+  "exit_evidence": "normal-control runner reported exit0; quit acknowledgement was busy, not counted as acknowledgement success",
+  "fixture_sha256": "6a086f38afeedf2bf78067114eb3f8081400042e05c88b0e74aef2954a5d5266",
+  "fixture_kind": "one-time explicit test seed, not production policy",
+  "owned_completed": 2,
+  "reference_completed": 2,
+  "cleanup_completed": 4,
+  "host_lifecycle_events": [
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1",
+    "SRW_SFC_LETHAL outcome=admitted route=reference owned_completed=1 reference_completed=0 cleanup_completed=1",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=reference owned_completed=1 reference_completed=1 cleanup_completed=2",
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=1 reference_completed=1 cleanup_completed=2",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=2 reference_completed=1 cleanup_completed=3",
+    "SRW_SFC_LETHAL outcome=admitted route=reference owned_completed=2 reference_completed=1 cleanup_completed=3",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=reference owned_completed=2 reference_completed=2 cleanup_completed=4"
+  ],
+  "runtime_log_sha256": "506226d04da6b3a408f4417fc69ff0d775354bae955c4a98582bfc8cd7a3363b",
+  "new_guest_value_logging": false,
+  "sequence": [
+    "owned enemy miss / GM ordinary hit",
+    "one explicit PS1 reference encounter",
+    "normal end player phase, normal weapon menu selects GM beam spray",
+    "owned enemy miss / GM critical counterkill",
+    "one post-counterkill explicit nonlethal PS1 reference encounter",
+    "normal map restored, quit"
+  ],
+  "visible_after_counterkill": {
+    "fixed_enemy_removed": true,
+    "next_enemy_is_different_actor": true,
+    "gm_hp": 564,
+    "gm_en": 80,
+    "gm_morale": 105
+  },
+  "screenshot_sha256": {
+    "second_prompt.png": "f8ccd018afeb1bfcb2133e3e4edab57f84766220b820eb381114dad20a60180f",
+    "second_selected.png": "f8ccd018afeb1bfcb2133e3e4edab57f84766220b820eb381114dad20a60180f",
+    "after_second.png": "256e1b2761e0dff1c6ba8bc8d9c4472fca4c50d4f9734c6dcf1b10587c2d679b",
+    "after_terminal_reference.png": "6d068a301251c85631e20ecc051113e158fbcbfce4ee23565b61ebb3a8a8efb9"
+  },
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "original_state_unchanged": true,
+  "scope_limits": [
+    "Exactly one post-death reference accepted; no indefinite continuation",
+    "Reference encounters use original PS1 behavior",
+    "No full campaign or full roster support",
+    "UI presentation alone is not proof of all SFC rule adoption"
+  ]
+}

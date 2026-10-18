@@ -1,0 +1,21 @@
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.123s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.130s
+
+OK
+runtime o0: PASS 395 checks
+irq o0: PASS 6 checks; nested and longjmp paths cannot inherit native authority
+runtime o2: PASS 395 checks
+irq o2: PASS 6 checks; nested and longjmp paths cannot inherit native authority
+runtime ndebug: PASS 395 checks
+irq ndebug: PASS 6 checks; nested and longjmp paths cannot inherit native authority
+runtime ubsan: PASS 395 checks
+irq ubsan: PASS 6 checks; nested and longjmp paths cannot inherit native authority
+runtime asan: PASS 395 checks
+irq asan: PASS 6 checks; nested and longjmp paths cannot inherit native authority
+PASS native-origin and generic-only decisions, exact-opt-in fixed output

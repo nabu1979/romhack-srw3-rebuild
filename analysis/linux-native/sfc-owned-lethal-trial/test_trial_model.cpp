@@ -42,9 +42,9 @@ static m::LiveCapture live(std::uint64_t epoch=1){
     m::LiveCapture v{};v.capture_epoch=epoch;v.hp=v.maximum_hp={800,900};v.morale={100,100};v.en={91,80};
     v.linked_target={255,255};v.gm_ammo=8;v.fixed_fields_verified=true;v.raw_snapshot=digest(7);return v;
 }
-static m::State initial(unsigned pointer=0){
+static m::State initial(unsigned pointer=0,m::Policy policy=m::Policy::explicit_experimental_mixed_reference){
     m::State s{};r::RngState rng{};rng.byte_pointer=pointer;
-    CHECK(m::initialize(s,m::Policy::explicit_experimental_mixed_reference,binding(),rng)==m::Error::none);
+    CHECK(m::initialize(s,policy,binding(),rng)==m::Error::none);
     CHECK(same_rng(s.rng,rng)&&s.phase==m::Phase::idle);return s;
 }
 static l::ResultRecords records(const m::State& s){return {s.contract.commit_flags,
@@ -305,8 +305,191 @@ static void commit_evidence_regressions(){
     rejected(owned,[&]{return m::complete_cleanup(owned,t,w);});
     CHECK(m::complete_cleanup(owned,t,witness(owned))==m::Error::none);
 }
+
+static m::State enemy_counterkill_terminal(m::Policy policy){
+    auto s=initial(0,policy);const auto src=source();auto v=live();m::Token t{};
+    CHECK(m::begin(s,battle(),&src,&v,t)==m::Error::none);
+    CHECK(!t.post_death_reference&&!s.post_death_reference_completed&&!s.owned_enemy_retired);
+    issue(s,t);commit_owned(s,t);
+    auto w=witness(s);w.retired_enemy_preserved=true;
+    rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+    CHECK(m::complete_cleanup(s,t,witness(s))==m::Error::none);
+    // Synthetic current-HP capture with both actors alive and a lethal counter.
+    // It does not claim to reproduce a runtime turn or saved game.
+    v.capture_epoch=2;v.hp={1,900};v.morale={101,101};v.gm_ammo=7;v.raw_snapshot=digest(8);
+    CHECK(m::begin(s,battle(),&src,&v,t)==m::Error::none);
+    CHECK(s.contract.outcome==l::Outcome::counter_kill);
+    CHECK(s.contract.final_hp[0]==0&&s.contract.final_hp[1]>0);
+    issue(s,t);commit_owned(s,t);
+    w=witness(s);CHECK(w.disposition==m::DeathDisposition::side0_enemy_removed);
+    CHECK(m::complete_cleanup(s,t,w)==m::Error::none);
+    CHECK(s.phase==m::Phase::terminal&&s.terminal==m::Terminal::owned_death);
+    CHECK(s.owned_completed==2&&s.last_owned_ticket==2&&!s.post_death_reference_completed&&s.owned_enemy_retired);
+    return s;
+}
+static m::CleanupWitness post_reference_witness(const m::State& s){
+    auto w=witness(s);w.fixed_pair_alive=false;w.retired_enemy_preserved=true;return w;
+}
+static void post_death_reference_tests(){
+    constexpr auto opt_in=m::Policy::explicit_experimental_post_enemy_reference_once;
+    auto old=enemy_counterkill_terminal(m::Policy::explicit_experimental_mixed_reference);
+    m::Token t{};const auto untouched=bytes(t);
+    rejected(old,[&]{return m::begin(old,other(),nullptr,nullptr,t);});
+    CHECK(bytes(t)==untouched);
+    const auto terminal=enemy_counterkill_terminal(opt_in);
+    for(bool touches_survivor:{false,true}){
+        auto s=terminal;const auto rng=s.rng;const auto ticket=s.last_owned_ticket;
+        const auto count=s.owned_completed;const auto epoch=s.last_epoch;
+        CHECK(m::begin(s,other(touches_survivor),nullptr,nullptr,t)==m::Error::none);
+        CHECK(t.post_death_reference&&t.route==m::Route::reference&&t.epoch==epoch+1);
+        CHECK(s.terminal==m::Terminal::owned_death&&!s.post_death_reference_completed&&s.owned_enemy_retired);
+        CHECK(t.owned_ticket==ticket&&s.last_owned_ticket==ticket&&s.owned_completed==count);
+        CHECK(same_rng(s.rng,rng)&&same_rng(s.admission_rng,rng));
+        m::Route route=m::Route::none;
+        CHECK(m::hook_route(s,t,route)==m::Error::none&&route==m::Route::reference);
+        auto stale=t;stale.post_death_reference=false;
+        CHECK(!m::equal(t,stale));
+        CHECK(m::hook_route(s,stale,route)==m::Error::token);
+        m::Token replacement{};rejected(s,[&]{return m::begin(s,other(),nullptr,nullptr,replacement);});
+        rejected(s,[&]{return m::evasion(s,t);});
+        rejected(s,[&]{return m::barrier(s,t);});
+        p::Packet packet{};const auto packet_before=bytes(packet);
+        rejected(s,[&]{return m::publish(s,t,0,packet);});CHECK(bytes(packet)==packet_before);
+        for(unsigned i=0;i<2;++i){
+            l::ResultRecords kill{};kill.flags[i]=8;
+            rejected(s,[&]{return m::commit_enter(s,t,kill,{100,200});});
+            std::array<std::uint32_t,2> zero_hp{100,200};zero_hp[i]=0;
+            rejected(s,[&]{return m::commit_enter(s,t,{},zero_hp);});
+        }
+        const l::ResultRecords actual{{2,2},{5,7}};
+        CHECK(m::commit_enter(s,t,actual,{100,200})==m::Error::none);
+        CHECK(!s.death_path&&s.terminal==m::Terminal::owned_death);
+        for(unsigned i=0;i<2;++i){
+            auto kill=actual;kill.flags[i]|=8;
+            rejected(s,[&]{return m::commit_finish(s,t,kill,{95,193},tail(t));});
+            std::array<std::uint32_t,2> zero_hp{95,193};zero_hp[i]=0;
+            rejected(s,[&]{return m::commit_finish(s,t,actual,zero_hp,tail(t));});
+        }
+        CHECK(m::commit_finish(s,t,actual,{95,193},tail(t))==m::Error::none);
+        CHECK(!s.death_path&&s.terminal==m::Terminal::owned_death);
+        auto w=post_reference_witness(s);
+        w.retired_enemy_preserved=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.fixed_pair_alive=true;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        for(auto disposition:{m::DeathDisposition::side0_enemy_removed,
+                             m::DeathDisposition::side1_allied_event_resolved,
+                             m::DeathDisposition::reference_original_path_complete}){
+            w=post_reference_witness(s);w.disposition=disposition;
+            rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        }
+        w=post_reference_witness(s);w.subdispatcher_restored=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.vm_class6_dispatched=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.title_extension_returned=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.normal_script_resumed=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.reviewed_trace=digest(99);rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.token.post_death_reference=false;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        w=post_reference_witness(s);w.token.epoch--;rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+        auto broken=s;broken.death_path=true;
+        rejected(broken,[&]{return m::complete_cleanup(broken,t,post_reference_witness(broken));});
+        broken=s;broken.commit_finished_hp[0]=0;broken.death_path=true;
+        w=post_reference_witness(broken);w.dead_unit_cleanup_complete=true;
+        w.disposition=m::DeathDisposition::reference_original_path_complete;
+        rejected(broken,[&]{return m::complete_cleanup(broken,t,w);});
+        broken=s;broken.commit_records.flags[1]|=8;broken.death_path=true;
+        w=post_reference_witness(broken);w.dead_unit_cleanup_complete=true;
+        w.disposition=m::DeathDisposition::reference_original_path_complete;
+        rejected(broken,[&]{return m::complete_cleanup(broken,t,w);});
+        CHECK(m::complete_cleanup(s,t,post_reference_witness(s))==m::Error::none);
+        CHECK(s.phase==m::Phase::terminal&&s.terminal==m::Terminal::owned_death);
+        CHECK(s.post_death_reference_completed&&s.owned_enemy_retired&&s.active.route==m::Route::none&&!s.active.post_death_reference);
+        CHECK(same_rng(s.rng,rng)&&s.last_owned_ticket==ticket&&s.owned_completed==count&&s.last_epoch==epoch+1);
+        CHECK(s.any_reference_seen&&s.reference_touched_fixed_actor==touches_survivor);
+        rejected(s,[&]{return m::begin(s,other(),nullptr,nullptr,replacement);});
+        rejected(s,[&]{return m::begin(s,battle(),nullptr,nullptr,replacement);});
+        rejected(s,[&]{return m::complete_cleanup(s,t,w);});
+    }
+    // Terminal admission still performs the real classifier and rejects any
+    // attempt to reuse the dead enemy's exact identity, slot, or occupied row.
+    auto s=terminal;
+    CHECK(m::begin(s,battle(),nullptr,nullptr,t)==m::Error::wrong_route);
+    CHECK(bytes(s)==bytes(terminal));
+    for(unsigned side=0;side<2;++side){
+        auto b=other();b.actors[side]=m::fixed_actors[0];
+        m::Route route=m::Route::none;
+        CHECK(m::classify(b,route)==m::Error::none&&route==m::Route::reference);
+        rejected(s,[&]{return m::begin(s,b,nullptr,nullptr,t);});
+        b=other();b.actors[side].slot=m::fixed_actors[0].slot;
+        rejected(s,[&]{return m::begin(s,b,nullptr,nullptr,t);});
+        b=other();b.actors[side].row=m::fixed_actors[0].row;
+        rejected(s,[&]{return m::begin(s,b,nullptr,nullptr,t);});
+    }
+    auto b=battle();std::swap(b.actors[0],b.actors[1]);
+    CHECK(m::begin(s,b,nullptr,nullptr,t)==m::Error::reversed_pair);
+    b=other();b.ordinary_dispatch_verified=false;
+    CHECK(m::begin(s,b,nullptr,nullptr,t)==m::Error::identity);
+    b=other();b.actors[1].pilot=65536;
+    CHECK(m::begin(s,b,nullptr,nullptr,t)==m::Error::identity);
+    for(auto reason:{m::Terminal::none,m::Terminal::two_owned_complete,m::Terminal::fixed_actor_lost_in_reference}){
+        auto invalid=terminal;invalid.terminal=reason;
+        rejected(invalid,[&]{return m::begin(invalid,other(),nullptr,nullptr,t);});
+    }
+    auto invalid=terminal;invalid.owned_completed=0;
+    rejected(invalid,[&]{return m::begin(invalid,other(),nullptr,nullptr,t);});
+    invalid=terminal;invalid.post_death_reference_completed=true;
+    rejected(invalid,[&]{return m::begin(invalid,other(),nullptr,nullptr,t);});
+    invalid=terminal;invalid.owned_enemy_retired=false;
+    rejected(invalid,[&]{return m::begin(invalid,other(),nullptr,nullptr,t);});
+    invalid=terminal;invalid.last_epoch=std::numeric_limits<std::uint64_t>::max();
+    CHECK(m::begin(invalid,other(),nullptr,nullptr,t)==m::Error::overflow);
+
+    // Opt-in must remain present through the active token's entire lifecycle.
+    s=terminal;CHECK(m::begin(s,other(),nullptr,nullptr,t)==m::Error::none);
+    invalid=s;invalid.policy=m::Policy::explicit_experimental_mixed_reference;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.terminal=m::Terminal::none;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.post_death_reference_completed=true;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.owned_enemy_retired=false;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.owned_completed=0;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.rng.words[0]^=1;
+    rejected(invalid,[&]{return m::commit_enter(invalid,t,{}, {100,200});});
+    invalid=s;invalid.active.post_death_reference=false;auto unmarked=t;unmarked.post_death_reference=false;
+    rejected(invalid,[&]{return m::commit_enter(invalid,unmarked,{}, {100,200});});
+    invalid=s;invalid.active.route=m::Route::owned;auto wrong_route=t;wrong_route.route=m::Route::owned;
+    rejected(invalid,[&]{return m::commit_enter(invalid,wrong_route,{}, {100,200});});
+
+    // Allied first-kill cleanup is terminal even under the opt-in profile.
+    auto allied_death=initial(0,opt_in);const auto src=source();auto v=live();
+    CHECK(m::begin(allied_death,battle(),&src,&v,t)==m::Error::none);
+    const auto next_hp=allied_death.contract.final_hp;
+    issue(allied_death,t);commit_owned(allied_death,t);
+    CHECK(m::complete_cleanup(allied_death,t,witness(allied_death))==m::Error::none);
+    CHECK(!allied_death.owned_enemy_retired);
+    v.capture_epoch=2;v.hp=next_hp;v.morale={101,101};v.gm_ammo=7;v.raw_snapshot=digest(8);
+    CHECK(m::begin(allied_death,battle(),&src,&v,t)==m::Error::none);
+    CHECK(allied_death.contract.outcome==l::Outcome::first_kill);
+    issue(allied_death,t);commit_owned(allied_death,t);
+    CHECK(m::complete_cleanup(allied_death,t,witness(allied_death))==m::Error::none);
+    CHECK(allied_death.terminal==m::Terminal::owned_death&&!allied_death.owned_enemy_retired);
+    rejected(allied_death,[&]{return m::begin(allied_death,other(),nullptr,nullptr,t);});
+
+    // Ordinary references under either profile cannot claim retired-enemy proof.
+    for(auto policy:{m::Policy::explicit_experimental_mixed_reference,opt_in}){
+        auto ordinary=initial(0,policy);CHECK(m::begin(ordinary,other(),nullptr,nullptr,t)==m::Error::none);
+        CHECK(!t.post_death_reference&&ordinary.terminal==m::Terminal::none);
+        CHECK(m::commit_enter(ordinary,t,{}, {100,200})==m::Error::none);
+        CHECK(m::commit_finish(ordinary,t,{}, {100,200},tail(t))==m::Error::none);
+        auto w=witness(ordinary);w.retired_enemy_preserved=true;
+        rejected(ordinary,[&]{return m::complete_cleanup(ordinary,t,w);});
+        CHECK(m::complete_cleanup(ordinary,t,witness(ordinary))==m::Error::none);
+        CHECK(ordinary.phase==m::Phase::idle&&!ordinary.post_death_reference_completed);
+    }
+}
+
 int main(){
     two_owned_sequences();classification_tests();admission_tests();lifecycle_rejections();corruption_and_reference_death();
-    commit_evidence_regressions();
+    commit_evidence_regressions();post_death_reference_tests();
     std::printf("PASS %u isolated trial-model checks; synthetic cleanup witnesses; no game execution\n",checks);
 }

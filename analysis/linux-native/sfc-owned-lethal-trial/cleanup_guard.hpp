@@ -9,6 +9,17 @@ enum class Error { none, memory, phase, token, contract, unsupported, frame,
                    script, identity, removal_set, endpoint };
 enum class Phase { absent, captured, armed, scanning, scanned, popping, popped,
                    resumed, outer_popping, outer_popped, complete };
+// Receipt made only from a completed, token-bound enemy-removal guard.
+// Carries the prior roots/identity and retained owned RNG into ONE explicitly
+// opted-in later reference encounter. It is never a fabricated alive witness.
+struct RetiredEnemy {
+    bool present=false;
+    Token token{};
+    Binding binding{};
+    resolution::RngState after_rng{};
+    std::array<std::uint32_t,3> roots{};
+    std::uint32_t unit=0,robot=0,pilot=0;
+};
 struct State {
     Phase phase=Phase::absent;
     Token token{};
@@ -24,10 +35,16 @@ struct State {
     std::array<std::uint32_t,6> vm_stack{};
     std::uint32_t outer_sp=0;
     bool enemy_death=false, first_decode_seen=false;
+    RetiredEnemy retired{};
 };
 // Capture after the trial model has accepted its owned/reference token.
 // The dedicated adapter must separately pin code/backend and raw eligibility.
-Error capture(Memory, const std::uint32_t* gpr, const sfc_owned_lethal_trial::State&, State&) noexcept;
+Error capture(Memory, const std::uint32_t* gpr, const sfc_owned_lethal_trial::State&, State&,
+              const RetiredEnemy* prior=nullptr) noexcept;
+// Pure host receipt construction after complete_cleanup succeeds. No RAM read
+// or change to the completed model/guard. Rejects reused or incomplete receipts.
+Error retain_removed_enemy(const sfc_owned_lethal_trial::State& completed,
+                           const State& finished,RetiredEnemy& output) noexcept;
 // Called only after the original commit tail and successful model commit_finish.
 // Allied first-kill and reference death are unsupported. The bridge must reject
 // reference kill bits at commit entry, before allowing the original commit.

@@ -1,11 +1,13 @@
 # Two-owned-battle lethal trial: isolated connection contract
 
-Experimental connection source with synthetic/static validation. Initial
+Experimental connection source with synthetic/static validation and bounded
+parent-run x86_64 nonlethal/counterkill results. Initial
 parent-run connections failed closed at the cleanup stack guard; the source
 correction and its validation are recorded in `cleanup-return-audit.md`. Existing
 `sfc-owned-trial` fixture-v1, its source preparation and results remain unchanged.
-No new license grant, game execution, guest logger, Redux run, ROM/save edit or
-original generated-source edit is part of this work. The opt-in preparation
+No new license grant, guest logger, Redux run, ROM/save edit or original
+generated-source edit is part of this authored-source work. Native gameplay
+results below were obtained separately by the parent through ordinary controls. The opt-in preparation
 command can emit additive shard copies only into a new private directory.
 
 ## Scope and route decision
@@ -82,7 +84,8 @@ rejected. Other reference death scripts are not declared supported.
 7. After verified cleanup, retain the owner RNG/ticket history and admit a
    new token only if fewer than two owned battles completed and both fixed
    actors remain eligible. Finish the bounded trial after battle2 or earlier
-   fixed-actor death. Save/rewind/active restore remain blocked throughout.
+   fixed-actor death. The separate v4 option below permits one checked reference
+   after enemy counterkill. Save/rewind/active restore remain blocked throughout.
 
 ## Review gates before a runtime connection
 
@@ -99,7 +102,9 @@ rejected. Other reference death scripts are not declared supported.
 - Parent run006 reached the second fixed-pair prompt by normal controls, but
   admission rejected before publication. See `admission-turn-audit.md` for the
   classification-only revision, current-energy proposal, and one-time seeds.
-  Successful second-owned admission and actual enemy death remain unverified.
+  Run009 subsequently proved two owned nonlethal completions through the
+  opt-in host outcome checks. Run010 then proved the fixed enemy counterkill
+  and original causal cleanup, as described below.
   The previously hypothetical route below requires fresh current-state checks.
   The `(86,575)` enemy/ally HP endpoint from an ordinary first attack and a
   critical counter is an enemy-counterkill candidate: if both morales become
@@ -126,8 +131,9 @@ bounded error message. A separately enabled host outcome summary is described
 below; default operation adds no successful-boundary messages.
 
 The `runtime_connection_ready=false` constant/report is validation metadata,
-not a compile or execution switch: first-owned/reference cleanup has parent-run
-evidence, but second-owned and lethal completion remain unverified. There is
+not a compile or execution switch. Its legacy false value is not a current
+test-result summary: run009/010 establish the bounded nonlethal/counterkill
+connections below. It does not enable broader inputs or future encounters. There is
 no unconditional compile stop. The tests use
 synthetic memory/source values; they do not execute generated game code.
 
@@ -195,7 +201,98 @@ incompatible with the admitted fixed pair's source-derived ordinary counter
 damage at allowed morales. See `admission-turn-audit.md`; do not call this
 second-owned success pending explicit host outcome evidence.
 
+Run009 supplies that separate evidence: the unchanged v3 bridge reported
+owned cleanup1, reference cleanup1, then owned cleanup2 (three successful
+causal cleanups total), and the parent exited normally. It used the
+`miss_then_ordinary` fixture and does not exercise enemy death. Run008's
+individual screenshots remain insufficient to assign its route retrospectively.
+
+### Native enemy-counterkill result (run010)
+
+[`native-counterkill-validation.json`](native-counterkill-validation.json)
+records the x86_64 O2 v3 binary, source, fixture and existing evidence hashes.
+Using ordinary controls and the one-time synthetic counterkill seed, the parent
+completed owned1, reference1 and owned2, with three checked causal cleanups and
+exit0. Before owned2 the UI showed enemy443 HP/96 EN and GM564 HP/80 EN,
+both morale101, with GM Beam spray gun selected.
+
+Pinned-source recalculation predicts enemy ordinary damage328 and GM critical
+damage722 capped to enemy443 HP: result flags3/14 and final HP0/236. This was
+not inferred from the next enemy's displayed474 HP. The existing runtime guard
+requires the exact result records and HP endpoint, then the original removal
+scan must remove exactly the fixed dead enemy and clear its robot/pilot IDs.
+The token-bound inner/outer VM returns must complete before the owned2 success
+count is emitted. The later UI independently showed GM236 HP and morale106.
+
+This establishes fixed-pair enemy counterkill plus original normal-script
+cleanup in the dedicated profile, with the hash-bound title interpreter
+interval still explicit. It does not establish allied death, reference death,
+arbitrary actor mapping, production RNG, or an unrestricted campaign. V3 is
+terminal after this outcome; a subsequent combat admission is still rejected.
+
+The next minimal extension is a separately opted-in **single nonlethal PS1
+reference encounter after verified enemy death**. It must retain the removed
+enemy's checked identity/tombstone, keep the owned RNG/ticket unchanged, check
+the next original calculation/commit/cleanup, and reject reference death or
+unknown paths. Merely clearing terminal state, skipping all hooks, or claiming
+the dead fixed pair is alive would invalidate the established safety contract.
+
+### Single post-counterkill reference option (v4)
+
+Set `SRW_SFC_OWNED_LETHAL_TRIAL=experimental-two-owned-enemy-reference-once-v1`
+from launch to select the separate rule binding. The old exact option retains
+its previous terminal behavior. Missing, unknown or changed options after
+initialization fail closed; neither option can recover from failed eligibility.
+The original actor/weapon/domain guards, two-owned budget, one-time seed and
+source-derived packets are unchanged.
+
+Only a successfully completed owned enemy-counterkill may enable the next
+**single nonlethal original-PS1 reference encounter**. Completion atomically
+retains the cleanup token, rule/source binding, after-RNG, table roots and the
+exact removed enemy record addresses. It never clears the historical death
+terminal, creates another owned ticket, resets the RNG, or claims both fixed
+actors are alive. The next pair must classify as reference and must not touch
+the retired enemy's slot or row.
+
+The read-only guard requires that enemy's unit remain absent with HP0 and
+cleared robot/pilot IDs, while the fixed GM remains present with positive HP.
+It binds the retired record bytes through original calculation and commit entry,
+checks GM again before original commit even when GM is outside the reference
+pair, and rechecks the receipt/GM at every cleanup hook including waiting
+opcode/pop paths. Fresh later GM HP/morale are allowed on reference paths;
+there is no substitution of earlier owned values. Reference kill8/special
+results, HP0, identity/root drift, unknown cleanup and missing receipts reject.
+
+Both original VM returns must complete again. The reference witness explicitly
+says the previously retired enemy remains removed; it does not manufacture a
+new death or set `fixed_pair_alive=true`. Success consumes the one-reference
+budget and retains the terminal state. A further combat admission is rejected.
+On the proposed two-owned/one-intervening-reference route, the existing optional
+host summary will then show `route=reference owned_completed=2
+reference_completed=2 cleanup_completed=4`. Admission alone is insufficient.
+
+This v4 continuation is pure/static-tested; actual normal-UI continuation
+remains pending. The protected run010 v3 result above is independent evidence
+for enemy removal, not a claim that v4 has run. The dedicated build keeps the
+same four prepared shards, 13 sources and 10 include directories. Incremental
+rebuilds need `runtime_bridge.cpp`, `runtime_owner.cpp`, `trial_model.cpp`, and
+`cleanup_guard.cpp`; no shard splice changes are required.
+
+A distinct private one-time seed for that next experiment has SHA256
+`6a086f38afeedf2bf78067114eb3f8081400042e05c88b0e74aef2954a5d5266`.
+Pure evaluation gives first enemy miss/GM ordinary hit (HP443/900), then enemy
+miss/GM critical. If second live HP is443/564 with both morale101, the endpoint
+is0/564, with RNG byte pointer0→6→12. The full allowed morale grid gives GM
+critical damage708..736; actual second enemy HP≤708 and positive GM HP suffice
+for that owned counterkill. Original-reference damage before or afterward is
+not predicted by this seed; its own nonlethal guards still decide acceptance.
+The run010 seed and original save are preserved.
+
 `run_tests.sh` compiles/runs the model, causal guard, raw adapter and real bridge
 with host API stubs at O0/O2, then checks source-splice regressions. Optional
 `SANITIZE=1` repeats the C++ tests with ASan/UBSan. In this ptrace executor use
 `ASAN_OPTIONS=detect_leaks=0`; no LeakSanitizer result is claimed.
+
+## Native v4 continuation result
+
+The 2026-10-18 x86-64 run011 completed two owned encounters, two explicit PS1 reference encounters, and four causal cleanups. After the fixed enemy counterkill, the single permitted nonlethal reference completed and the map was restored; the process exited0. See native-terminal-reference-validation.json. This closes the bounded post-death continuation test, not campaign-wide ownership.

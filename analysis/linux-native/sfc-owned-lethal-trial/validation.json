@@ -1,7 +1,7 @@
 {
-  "validated_at_utc": "2026-10-18T15:51:15.578804+00:00",
-  "profile": "experimental-two-owned-enemy-v1",
-  "scope": "author-owned synthetic tests and read-only static verification; parent first-owned/reference evidence retained, later same-named run008 route unresolved; optional host outcome summary awaiting parent runtime validation",
+  "validated_at_utc": "2026-10-18T16:21:25.974732+00:00",
+  "profile": "experimental-two-owned-enemy-reference-once-v1",
+  "scope": "v4 one-post-enemy-counterkill-reference pure/static validation; parent v3 run009 nonlethal and run010 enemy-counterkill connections established; v4 native continuation pending",
   "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
   "cpp_validation": {
     "command": "ASAN_OPTIONS=detect_leaks=0 SANITIZE=1 sh public/sfc-owned-lethal-trial/run_tests.sh",
@@ -18,17 +18,17 @@
       "O1 ASan+UBSan"
     ],
     "checks_per_configuration": {
-      "trial_model": 7492,
+      "trial_model": 7831,
       "cleanup_guard": 560,
-      "runtime_owner": 20897,
-      "real_bridge_host_stubs": 69,
-      "total": 29018
+      "runtime_owner": 27910,
+      "real_bridge_host_stubs": 73,
+      "total": 36374
     },
     "all_passed": true,
     "game_generated_code_executed": false,
     "leak_sanitizer_claimed": false,
     "leak_sanitizer_note": "detect_leaks=0 is required by this ptrace executor",
-    "run_log_sha256": "33b58b7bf41160bc96329eab6798fb798116414a37cf31a86eda57dd3f03d300",
+    "run_log_sha256": "1614e6e304309afe70401635fb06f9af9d6047b97756e818eb15cf1dd7cff6da",
     "host_outcome_default_off_and_exact_output_tested": true
   },
   "python_preparation_validation": {
@@ -38,14 +38,16 @@
     "includes_private_writer_synthetic_only": true,
     "sources_count": 13,
     "include_directories_count": 10,
-    "run_log_sha256": "33b58b7bf41160bc96329eab6798fb798116414a37cf31a86eda57dd3f03d300"
+    "run_log_sha256": "1614e6e304309afe70401635fb06f9af9d6047b97756e818eb15cf1dd7cff6da"
   },
   "static_source_verification": {
     "report": "source-verification.json",
     "eleven_semantic_sites_verified": true,
     "original_bytes_and_stores_retained": true,
     "original_inputs_unchanged": true,
-    "proposal_has_unconditional_compile_stop": false
+    "proposal_has_unconditional_compile_stop": false,
+    "runtime_profiles_metadata_updated": true,
+    "prepared_shard_bytes_unchanged_from_v3": true
   },
   "saved_state_verification": {
     "report": "saved-cleanup-evidence.json",
@@ -61,35 +63,39 @@
     "new_game_derived_source_output_by_this_worker": false,
     "original_rom_save_generated_source_writes": false,
     "new_runtime_observers_or_recurring_diagnostic_loggers": false,
-    "actual_second_owned_battle_ui_reachability": "parent runs006/007 reached fixed-pair next-turn prompt by normal controls; second admission rejected before publication (raw-profile, then raw-unit-header)",
-    "actual_enemy_death_cleanup_liveness": "unverified; causal guard remains pending/fail until original boundaries are reached",
+    "actual_second_owned_battle_ui_reachability": "parent run009 ordinary UI reached and completed second fixed-pair owned encounter, confirmed by host lifecycle counts",
+    "actual_enemy_death_cleanup_liveness": "parent run010 v3: fixed enemy counterkill, exact strict commit endpoint and original causal removal/inner+outer returns completed; owned2/reference1/cleanup3; exit0",
     "terminal_boundary": "calling script opcode decode; no claim of next-opcode completion or map UI interactivity",
-    "corrected_two_return_live_validation": "parent reports run004 owned completion and run005 owned plus reference completion; next reference admission proves prior owner idle; no actual lethal cleanup claimed",
-    "optional_host_outcome_summary": "implemented, default off; reads existing host model only; no guest reads or input values; runtime not yet exercised by this worker",
-    "actual_second_owned_completion": "unverified; run008 later same-named encounter completed but existing screenshots/log cannot establish its actor keys or owned/reference route"
+    "corrected_two_return_live_validation": "runs004/005 first supported normal cleanup; run009 two owned nonlethal; run010 enemy counterkill cleanup; scoped results retained in separate native reports",
+    "optional_host_outcome_summary": "parent v3 runs009/010 exercised owned/reference admission and successful causal cleanup summaries; no guest values logged",
+    "actual_second_owned_completion": "parent run009 v3 host outcome proves second owned causal cleanup, after one reference cleanup; exit0; nonlethal only",
+    "runtime_connection_ready_metadata_note": "legacy source-only false marker, not a current test-result summary or execution gate",
+    "v4_actual_post_death_reference_continuation": "pending independent build and parent normal-control run"
   },
   "file_sha256": {
     ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
-    "README.md": "d7786aba1642aaa5bc0eaf8d01f58ab39e5a742ab0fc7ae6b38d6229c7850d45",
-    "admission-turn-audit.md": "d1a8187a903984ea2baf29e4687d660aea0345d0ce77e966d5a6ea9bfb97e254",
+    "README.md": "06b5af21cdc63ea42a43205d0920a9fc948656de042071896f317f5bfce698ac",
+    "admission-turn-audit.md": "c5665002146087b9969cf7843e386c545d7041c3b2909001c80d31d94ddccd14",
     "cleanup-return-audit.md": "f24693877acb229f8bf150d788199ed111bb7f862d3837b34cf149af3e1c36f5",
-    "cleanup_guard.cpp": "387429ab08d7fd00fce5d6879537f4bcb67e11d7b64fdfbfd3d21160e83a439a",
-    "cleanup_guard.hpp": "54ab48d1cb318854700506fac101af1dd2ecd5d47e15d960a3bfeebd745d38ff",
+    "cleanup_guard.cpp": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a",
+    "cleanup_guard.hpp": "21aecb24160159d59b84595d889c4136f35bd8c9af6bd65b542ce3b8d23df102",
     "lifecycle_outcome.hpp": "5574c02cf07204d809b3d0cb43faed9a68bee5c496439a0a1357f0579e187498",
-    "prepare_lethal_source.py": "b4f550b1a166c61a5762720929dec697ff10fedd3678ae895277da67a2830384",
+    "native-counterkill-validation.json": "83a8719ddd81b9a8fb7a592e2b0495ffd12ecc71813ca33c20e78ca99a50cb48",
+    "native-two-encounter-validation.json": "425b5730623fb9bf9be32c672bc5713f83f66cdb539b6397b6713de76e932f54",
+    "prepare_lethal_source.py": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59",
     "run_tests.sh": "3c68726931f04280b518b977ddafe15334d7a4dcf5229a85998524212f675ec4",
-    "runtime_bridge.cpp": "1ac6671a8247f2912a673c9f2ae9ea4fea3c5dd55c7a1bd9e87969f214efb45d",
-    "runtime_owner.cpp": "762d577363925a6ec0b7cebcc4f1b6e7ca2a8e19020fd578121c42bd840a4e74",
-    "runtime_owner.hpp": "4bd773a8f74250c4d6e90404304c30f75876390ef27067e1f8327877bf42d24a",
+    "runtime_bridge.cpp": "012c1bc5b119cccaa960e051260d70c7cdcc029d4e56b5a8b80064207beafa1e",
+    "runtime_owner.cpp": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de",
+    "runtime_owner.hpp": "52245cd1fc6d92f20e6691eb632d7b84f21b8392a77753a6d2400891f65ba476",
     "saved-cleanup-evidence.json": "484d7da4bc9db317043320e899793ded739afa7c7b052dad9a4d10fce7ff3f76",
-    "source-verification.json": "2ef589d269a8e9276ed174d6eb57218035bb0f45ffcc4113b090fe8f6b53d636",
+    "source-verification.json": "99e203e8c6fa9b2309c650fc0911c608679e6cf6938311308d6280463b557319",
     "test_cleanup_guard.cpp": "53b0377124f0a38c74a12b25c073595f949b082ef445e4c776f08a73143b2a7d",
     "test_prepare_lethal_source.py": "07c3a75804ac54a76abbd44ffdf780e1098ca60d115a1dffeac6d3e9b07a1841",
-    "test_runtime_bridge.cpp": "2626ca92c49366e284043bb3a88552bb95d80eb1fd208d97e07b7e71b370f051",
-    "test_runtime_owner.cpp": "194919e867f26894b88e85677ecc30bc3b15ad9303c3ba0b57972f685228df1b",
-    "test_trial_model.cpp": "0478a47ebd508d31fc75472600a13075f345d3490cacc03bab1c8e868b744f50",
-    "trial_model.cpp": "d2bf251caa313ccc2ec90f0537967f005b20b979ed3cc2197158720ef439e9a6",
-    "trial_model.hpp": "a655ed008492db5d592af1db02a81709d68c9bed614019f0782870a727b8f3b0",
+    "test_runtime_bridge.cpp": "c634ac695dafd255c854bf92e24446b7107f4062b29bc9938a38896ede039dcc",
+    "test_runtime_owner.cpp": "882ad57a85f5a1952e1a097465f7af3fd9a3d1f074037340f890b3e911ca6b69",
+    "test_trial_model.cpp": "6889f4ae47e1d201b467272e898dab680e71827f0ca8b004cbacbfcda3378a00",
+    "trial_model.cpp": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353",
+    "trial_model.hpp": "7f6f3eeaab6f4a850f628325353b815d31e90a9b07ca275b8b296afe42d1d7b6",
     "verify_saved_cleanup.py": "6ca8120a9be22315cc2153a8b3f582b662fd01372af2d5ba696b7dbc53c4840e"
   },
   "source_correction": {
@@ -221,6 +227,41 @@
         "confirmed_weapon_prompt.png": "1fa5605657f1c87e2a16d2808d578f68a4d272caf09cbc486103a2fe966679b4",
         "second_owned_after.png": "ac1d9c89e72e2bcc39ec9313e41a5b413feb925437d2583840a621602921d7b4"
       }
+    },
+    {
+      "run": 9,
+      "reported_outcome": "two SFC-owned nonlethal exchanges with one intervening explicit PS1 reference exchange; checked causal cleanup completed for all three",
+      "exit_code_reported_by_parent": 0,
+      "runtime_log_sha256": "7e66324fc7fd933915e64efb900a0e738b24c4bf018f5dcb94c3d601f92d8bb3",
+      "parent_validation_sha256": "425b5730623fb9bf9be32c672bc5713f83f66cdb539b6397b6713de76e932f54",
+      "binary_sha256": "0c908fdca73084548beb84d5218af08a3cd09c45bf34fac6a373158f200ecb85",
+      "fixture_sha256": "36e24834d942ec67c5838db0b2f2ae20c07791a15b2337ba5ca69b4916ab3f45",
+      "host_lifecycle_events": [
+        "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+        "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1",
+        "SRW_SFC_LETHAL outcome=admitted route=reference owned_completed=1 reference_completed=0 cleanup_completed=1",
+        "SRW_SFC_LETHAL outcome=cleanup-completed route=reference owned_completed=1 reference_completed=1 cleanup_completed=2",
+        "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=1 reference_completed=1 cleanup_completed=2",
+        "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=2 reference_completed=1 cleanup_completed=3"
+      ],
+      "owned_completed": 2,
+      "reference_completed": 1,
+      "cleanup_completed": 3,
+      "actual_lethal_exercised": false
+    },
+    {
+      "run": 10,
+      "reported_outcome": "fixed ordered enemy counterkill and original causal cleanup completed",
+      "exit_code_reported_by_parent": 0,
+      "report": "native-counterkill-validation.json",
+      "report_sha256": "83a8719ddd81b9a8fb7a592e2b0495ffd12ecc71813ca33c20e78ca99a50cb48",
+      "binary_sha256": "0c908fdca73084548beb84d5218af08a3cd09c45bf34fac6a373158f200ecb85",
+      "fixture_sha256": "7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125",
+      "runtime_log_sha256": "acf4b2f7fe2d37792ec7259925e1621d73c91414a529fc98d3369f9d5c8c1d99",
+      "owned_completed": 2,
+      "reference_completed": 1,
+      "cleanup_completed": 3,
+      "actual_lethal_exercised": true
     }
   ],
   "admission_classification": {
@@ -230,7 +271,7 @@
     "guest_values_dumped": false,
     "specific_raw_categories": 23,
     "model_live_domain_classified": true,
-    "enemy_energy_96_acceptance": "implemented for second owned admission only; first91/80 preserved, second91|96/80; pure/static tested, actual next admission pending",
+    "enemy_energy_96_acceptance": "second-only91|96/80 domain passed parent runs009/010; first91/80 unchanged",
     "firstkill_runtime": "still unsupported before publication"
   },
   "second_admission_revision": {
@@ -313,5 +354,123 @@
     "fixed_slot": 62,
     "initial_slot63_en": 96,
     "identifies_future_run008_actor": false
+  },
+  "conditional_counterkill_fixture": {
+    "file": "private/lethal-fixtures-v2/miss_ordinary_then_ordinary_critical.rng",
+    "sha256": "7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125",
+    "manifest_sha256": "d017332977727cf001c051609005450f9c0b1e29248f492115f2791d991f6295",
+    "pure_verified": true,
+    "parent_runtime_pending": false,
+    "production_seed": false,
+    "draws": [
+      99,
+      0,
+      100,
+      0,
+      100,
+      0,
+      0
+    ],
+    "owned_byte_pointers": [
+      0,
+      6,
+      14
+    ],
+    "first_expected_hp": [
+      443,
+      900
+    ],
+    "second_assumed_hp": [
+      443,
+      564
+    ],
+    "second_assumed_morale": [
+      101,
+      101
+    ],
+    "second_conditional_final_hp": [
+      0,
+      236
+    ],
+    "reference_result_guaranteed": false,
+    "runtime_result_report": "native-counterkill-validation.json"
+  },
+  "supported_profiles": [
+    "experimental-two-owned-enemy-v1",
+    "experimental-two-owned-enemy-reference-once-v1"
+  ],
+  "terminal_reference_revision": {
+    "name": "v4 one post-enemy-counterkill reference",
+    "environment": "SRW_SFC_OWNED_LETHAL_TRIAL=experimental-two-owned-enemy-reference-once-v1",
+    "old_profile_terminal_behavior_preserved": true,
+    "activation": "only completed owned enemy counterkill with original removal, both VM returns and final opcode decode",
+    "retained_receipt": [
+      "completed owned token",
+      "source/rules/mapping/cleanup bindings",
+      "owned after-RNG",
+      "table roots",
+      "exact removed unit/robot/pilot addresses"
+    ],
+    "next_route": "one positively classified nonlethal original-PS1 reference excluding retired slot/row",
+    "retired_bytes_bound_through_commit_entry": true,
+    "off_battle_gm_positive_hp_and_identity_checked_before_commit": true,
+    "receipt_and_gm_rechecked_at_every_cleanup_hook": true,
+    "fixed_pair_alive_not_fabricated": true,
+    "owned_rng_ticket_and_count_unchanged": true,
+    "terminal_owned_death_not_cleared": true,
+    "further_admission_rejected_after_one_reference": true,
+    "unknown_or_missing_cleanup_rejects": true,
+    "source_splices_changed": false,
+    "guest_writes_added": false,
+    "lifecycle_summary_fields_changed": false,
+    "incremental_runtime_translation_units": [
+      "runtime_bridge.cpp",
+      "runtime_owner.cpp",
+      "trial_model.cpp",
+      "cleanup_guard.cpp"
+    ],
+    "independent_readonly_review": "initial waiting-hook and off-battle-GM precommit gaps fixed; reviewer verified fixes and regressions; no remaining blocker in changed scope",
+    "actual_native_continuation_tested": false
+  },
+  "conditional_post_counterkill_reference_fixture": {
+    "file": "private/lethal-fixtures-v3/miss_ordinary_then_miss_critical.rng",
+    "sha256": "6a086f38afeedf2bf78067114eb3f8081400042e05c88b0e74aef2954a5d5266",
+    "manifest_sha256": "adb89d24dee4ae834707ce098bc962e36d066cffc962ee98a9169e870abf1210",
+    "pure_verified": true,
+    "parent_runtime_pending": true,
+    "production_seed": false,
+    "one_time_load": true,
+    "draw_stream": [
+      99,
+      0,
+      100,
+      99,
+      0,
+      0
+    ],
+    "owned_byte_pointers": [
+      0,
+      6,
+      12
+    ],
+    "first_expected_hp": [
+      443,
+      900
+    ],
+    "second_assumed_hp": [
+      443,
+      564
+    ],
+    "second_assumed_morale": [
+      101,
+      101
+    ],
+    "second_conditional_final_hp": [
+      0,
+      564
+    ],
+    "reference_result_guaranteed": false,
+    "previous_fixture_hashes_preserved": true,
+    "protected_original_hashes_preserved": true
   }
 }

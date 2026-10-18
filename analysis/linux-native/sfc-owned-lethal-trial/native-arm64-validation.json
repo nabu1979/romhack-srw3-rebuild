@@ -1,0 +1,42 @@
+{
+  "validated_at_utc": "2026-10-18T16:32:52.895934+00:00",
+  "architecture": "aarch64 under official Debian qemu-user",
+  "profile": "experimental-two-owned-enemy-v1",
+  "binary_sha256": "5e64a4b5eb89cbd5dd155d697a2397eb0c16f624e457b14e634896a8e264760e",
+  "build_validation_sha256": "4373d4a8ab8ebf9b4848bd4b85ae6d067bb33e1351d66542797a9a6d5f55e44a",
+  "scope": "First source-qualified SFC owned exchange on existing private ARM64 trial basis",
+  "run": "lethal-arm64-run001",
+  "exit_code": 0,
+  "exit_evidence": "normal-control runner exit0; busy quit acknowledgement is not acknowledgement success",
+  "owned_completed": 1,
+  "reference_completed": 0,
+  "cleanup_completed": 1,
+  "runtime_log_sha256": "6242769848f461ed7d743289e6401a09f8ab04dcc259840c3832cdae2f90524c",
+  "host_lifecycle_events": [
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1"
+  ],
+  "new_guest_value_logging": false,
+  "visible_result": {
+    "fixed_enemy_hp_after": 443,
+    "fixed_enemy_en_after": 91,
+    "gm_hp_after": 900,
+    "gm_en_after": 80,
+    "normal_next_counter_prompt_reached": true
+  },
+  "fixture_sha256": "7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125",
+  "fixture_kind": "one-time explicit test seed; not product seed policy",
+  "original_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "original_state_unchanged": true,
+  "screenshot_sha256": {
+    "frame_360.png": "ffdc1d7b29687945383055d085d40e75389f37bb9f69272a2f8b72926bd15cb1",
+    "frame_480.png": "8a50ce6fe4864f29382392ff7066f4105bcc3dad60c95753d6bbf8c156631529",
+    "next_prompt.png": "a68c722b44feae36c276bd9bd5a0107dac5fba6a48965670fbc1eed530a06ae2"
+  },
+  "limits": [
+    "QEMU runtime was slow; no physical handheld performance or compatibility claim",
+    "Only first owned exchange tested on ARM64; x86 later-turn result does not prove ARM continuation",
+    "No full SFC roster/campaign or Square integration in this binary",
+    "No newly delivered package from this experimental binary"
+  ]
+}

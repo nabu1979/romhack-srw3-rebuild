@@ -1,5 +1,9 @@
 {
   "profile": "experimental-two-owned-enemy-v1",
+  "runtime_profiles": [
+    "experimental-two-owned-enemy-v1",
+    "experimental-two-owned-enemy-reference-once-v1"
+  ],
   "verification_passed": true,
   "runtime_connection_ready": false,
   "cleanup_gate_implemented": true,

@@ -49,6 +49,7 @@ r::State state{};
 r::Source source{};
 std::vector<unsigned char> boot;
 constexpr const char* profile="experimental-two-owned-enemy-v1";
+constexpr const char* continuation_profile="experimental-two-owned-enemy-reference-once-v1";
 constexpr const char* boot_sha="2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319";
 constexpr unsigned extra_native_ranges[]={
     0x957a8,0x9f8, // complete original commit and lethal helper
@@ -95,10 +96,16 @@ m::Digest digest(const std::vector<unsigned char>& bytes){
     return d;
 }
 m::Digest text_digest(const char* text){return digest(std::vector<unsigned char>(text,text+std::strlen(text)));}
+m::Policy profile_policy(const char* value){
+    if(value&&std::strcmp(value,profile)==0)return m::Policy::explicit_experimental_mixed_reference;
+    if(value&&std::strcmp(value,continuation_profile)==0)return m::Policy::explicit_experimental_post_enemy_reference_once;
+    throw std::runtime_error("explicit experimental profile required");
+}
 bool enabled(){
     const char* value=std::getenv("SRW_SFC_OWNED_LETHAL_TRIAL");
     if(!ready&&(!value||!*value))return false;
-    require(value&&std::strcmp(value,profile)==0,"explicit experimental profile required");
+    const auto policy=profile_policy(value);
+    if(ready)require(state.model.policy==policy,"experimental profile changed after initialization");
     const char* old=std::getenv("SRW_SFC_OWNED_TRIAL");require(!old||!*old,"v1 and lethal profile conflict");return true;
 }
 bool outcome_option(){
@@ -120,6 +127,7 @@ void report_outcome(m::outcome::Event event,m::Route route){
 }
 void load(){
     if(ready)return;
+    const auto policy=profile_policy(std::getenv("SRW_SFC_OWNED_LETHAL_TRIAL"));
     outcome_audit=outcome_option();
     const auto rom=read_file("SRW_SFC_OWNED_ROM",fixed_exchange::rom_size,fixed_exchange::rom_size);
     source.values=fixed_exchange::verify(rom);source.verified_source=digest(rom);
@@ -130,10 +138,10 @@ void load(){
     const auto wire=read_file("SRW_SFC_OWNED_RNG_FIXTURE",srw3::sfc_rng_wire::wire_size,srw3::sfc_rng_wire::wire_size);
     m::resolution::RngState rng{};
     check(srw3::sfc_rng_wire::decode(wire.data(),wire.size(),rng),"explicit RNG fixture wire");
-    const m::Binding binding{source.verified_source,text_digest(profile),
+    const m::Binding binding{source.verified_source,text_digest(policy==m::Policy::explicit_experimental_mixed_reference?profile:continuation_profile),
         text_digest("fixed-ordered-slot62-row22-224-322-to-slot7-row9-211-170;fresh-live-current-morale-ammo;EN1=91/80;EN2=91|96/80;no-carrier2;second-header26-only"),
         text_digest("BOOT2c8fb04e:11E87>11EE9;95DA4>11EF0>8C2D8/8C3C8>11F50/69F18/69F48>11E8B>11E94/69F18/69F48>69D38:173B2;enemy-only")};
-    check(r::initialize(state,binding,rng),"owner initialize");ready=true;
+    check(r::initialize(state,binding,rng,policy),"owner initialize");ready=true;
 }
 r::Memory memory(){return {memory_get_ram_ptr(),memory_get_ram_bytes()};}
 bool overlap(unsigned lo,unsigned hi,const unsigned* spans,unsigned count){
@@ -228,7 +236,7 @@ extern "C" int srw_sfc_lethal_vm_decode_finish(CPUState* cpu)noexcept{
     return call(cpu,"vm-decode",[&]{m::CleanupWitness witness{};bool produced=false;
         check(c::decoded(memory(),cpu->gpr,state.model,state.cleanup,witness,produced),"original VM return");
         if(produced){const auto route=state.model.active.route;
-            check(m::complete_cleanup(state.model,state.model.active,witness),"owner cleanup completion");state.cleanup={};
+            check(r::complete_cleanup(witness,state),"owner cleanup completion");
             report_outcome(m::outcome::Event::cleanup_completed,route);}
         return 0;});
 }

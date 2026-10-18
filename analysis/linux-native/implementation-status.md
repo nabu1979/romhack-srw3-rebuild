@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 16:17 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 16:31 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -12,7 +12,9 @@ Native Linux x86-64 and ARM64/QEMU have reached the existing UI game and battle/
 
 The separate x86-64 experimental runtime owns hit, critical, damage, and RNG for a tightly verified ordered GM/Dra-C profile. A native trial completed two owned exchanges separated by an explicit original-PS1 reference exchange. A second fixture produced an enemy counterkill and completed the original removal/cleanup before the next normal counter-selection prompt. The tested packet/HP/flags/actor-removal and VM-return guards are more specific evidence than a screenshot of another same-named enemy.
 
-See `sfc-owned-lethal-trial/native-two-encounter-validation.json` and `sfc-owned-lethal-trial/native-counterkill-validation.json`. Test seeds are explicit one-time fixtures, not a product campaign seed policy. Reference encounters remain PS1 behavior and are reported as such. Full roster/campaign coverage, all SFC movement/range/resource/status rules, save-state ownership, and status-screen consistency remain incomplete. The PS1 manual per-battle counter choice is the owner's explicit exception to SFC gameplay fidelity.
+A bounded fourth cleanup now completed on x86-64: after the enemy counterkill, one explicit nonlethal PS1 reference encounter returned normally to the map. ARM64/QEMU also completed the first owned exchange and its original cleanup, reached the next normal counter prompt and exited0; later ARM exchanges remain untested.
+
+See `sfc-owned-lethal-trial/native-two-encounter-validation.json`, `sfc-owned-lethal-trial/native-counterkill-validation.json`, and `sfc-owned-lethal-trial/native-terminal-reference-validation.json`. Test seeds are explicit one-time fixtures, not a product campaign seed policy. Reference encounters remain PS1 behavior and are reported as such. Full roster/campaign coverage, all SFC movement/range/resource/status rules, save-state ownership, and status-screen consistency remain incomplete. The PS1 manual per-battle counter choice is the owner's explicit exception to SFC gameplay fidelity.
 
 ## Square animation omission
 
@@ -20,13 +22,13 @@ A separate experimental runtime accepts a one-frame Square request at the guarde
 
 The experimental ordinary secondary-result profile is exactly 0/2/6, with all other result/caller/native/cleanup checks retained. One fixed battle completed admission and normal cleanup. Other normal trials were refused before entry and are retained as excluded results, not counted as supported battles.
 
-The first VSync loop-compression candidate made zero applications. Fixed-category diagnostics identified rejection before its planner: the interpreter wrapper flag can remain set while a nested compiled function executes. A source-pinned native-origin seam is being investigated without globally relaxing that guard. No measured wait-compression speedup is claimed.
+The first VSync loop-compression candidate made zero applications. Fixed-category diagnostics identified rejection before its planner: the interpreter wrapper flag can remain set while a nested compiled function executes. A source-pinned native-origin seam now permits only two compiled callsites while retaining generic boundary checks. It made 136,356 applications in a fixed-battle run, completed normal restoration, and exited0. The complete 640x480 composed pre/post images match the diagnostic baseline. Observed active time fell from roughly 14.03 to 8.02 seconds, but one-second polling, concurrent tasks, and diagnostic overhead mean this is preliminary rather than a controlled benchmark. Audible output and full architectural equivalence remain unverified. Eight seconds still falls short of satisfactory omission. See `visual-skip-wait-v2/native-validation.json`.
 
 ## Next useful work
 
-1. Verify guarded normal continuation after the tested enemy death.
-2. Establish actual event-safe VSync compression and normal output/state recovery.
-3. Cross-link the connected SFC behavior into the existing ARM64 trial basis and execute it under QEMU.
-4. Expand source-qualified game coverage, starting from the best-supported actor/weapon associations rather than substituting guessed data.
+1. Expand source-qualified game coverage to the GM saber as a separate bounded profile; preserve current source guards.
+2. Identify remaining host CPU costs in the eight-second omitted battle and reduce latency without discarding guest state.
+3. Complete ARM64 execution reporting and preserve the existing trial basis.
+4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.
 
 Original game data, generated game C, binaries, screenshots, and saved states remain private. The old stopped Redux monitoring test has not been resumed. The new runtime still has interpreter fallback; neither complete AOT coverage nor full game completion is claimed.

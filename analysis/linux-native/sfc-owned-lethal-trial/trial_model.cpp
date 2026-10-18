@@ -4,6 +4,10 @@
 
 namespace srw3::sfc_owned_lethal_trial {
 namespace {
+bool supported_policy(Policy p) noexcept {
+    return p==Policy::explicit_experimental_mixed_reference||
+        p==Policy::explicit_experimental_post_enemy_reference_once;
+}
 bool nonzero(const Digest& d) noexcept { for(auto v:d) if(v) return true; return false; }
 bool same(const ActorKey& a,const ActorKey& b) noexcept {
     return std::tie(a.slot,a.row,a.robot,a.pilot)==std::tie(b.slot,b.row,b.robot,b.pilot);
@@ -18,6 +22,16 @@ bool touches_fixed(const Battle& b) noexcept {
     for(const auto& a:b.actors) for(const auto& f:fixed_actors) if(a.slot==f.slot) return true;
     return false;
 }
+bool touches_retired_enemy(const Battle& b) noexcept {
+    for(const auto& a:b.actors)
+        if(a.slot==fixed_actors[0].slot||a.row==fixed_actors[0].row)return true;
+    return false;
+}
+bool post_reference_available(const State& s) noexcept {
+    return s.policy==Policy::explicit_experimental_post_enemy_reference_once&&
+        s.terminal==Terminal::owned_death&&s.owned_enemy_retired&&
+        !s.post_death_reference_completed&&s.owned_completed>0;
+}
 bool same_rng(const resolution::RngState& a,const resolution::RngState& b) noexcept {
     return a.words==b.words&&a.byte_pointer==b.byte_pointer;
 }
@@ -30,11 +44,19 @@ bool commit_death(const State& s,bool finished) noexcept {
         (s.commit_finished_hp[0]==0||s.commit_finished_hp[1]==0));
 }
 Error active(const State& s,const Token& t) noexcept {
-    if(s.policy!=Policy::explicit_experimental_mixed_reference) return Error::policy;
+    if(!supported_policy(s.policy)) return Error::policy;
     if(s.phase==Phase::absent||s.phase==Phase::idle||s.phase==Phase::terminal) return Error::phase;
     if(!equal(s.active,t)) return Error::token;
     if(t.epoch!=s.last_epoch||t.owned_ticket!=s.last_owned_ticket) return Error::token;
     if(t.route!=Route::owned&&t.route!=Route::reference)return Error::wrong_route;
+    if(t.post_death_reference){
+        if(!post_reference_available(s))return Error::token;
+        if(t.route!=Route::reference)return Error::wrong_route;
+        Route classified=Route::none;
+        const auto e=classify(t.battle,classified);if(e!=Error::none)return e;
+        if(classified!=Route::reference)return Error::wrong_route;
+        if(touches_retired_enemy(t.battle))return Error::target_mapping;
+    }else if(s.terminal!=Terminal::none||s.post_death_reference_completed||s.owned_enemy_retired)return Error::token;
     const bool published=t.route==Route::owned&&
         (s.phase==Phase::published0||s.phase==Phase::evasion1||s.phase==Phase::barrier1||
          s.phase==Phase::published1||s.phase==Phase::committing||s.phase==Phase::awaiting_cleanup);
@@ -57,11 +79,11 @@ bool fixed_selection(const fixed_exchange::Selection& a,const fixed_exchange::Se
 
 bool equal(const Token& a,const Token& b) noexcept {
     return a.epoch==b.epoch && a.owned_ticket==b.owned_ticket && a.route==b.route && same(a.battle,b.battle)&&
-           a.admitted_snapshot==b.admitted_snapshot;
+           a.admitted_snapshot==b.admitted_snapshot&&a.post_death_reference==b.post_death_reference;
 }
 Error initialize(State& out,Policy policy,const Binding& binding,const resolution::RngState& rng) noexcept {
     if(out.phase!=Phase::absent||out.policy!=Policy::unknown)return Error::phase;
-    if(policy!=Policy::explicit_experimental_mixed_reference)return Error::policy;
+    if(!supported_policy(policy))return Error::policy;
     if(!nonzero(binding.source)||!nonzero(binding.rules)||!nonzero(binding.mapping)||!nonzero(binding.cleanup_trace))return Error::binding;
     auto check=rng;resolution::RngDraw draw{};
     if(resolution::step_rng(check,draw)!=resolution::Error::none)return Error::packet;
@@ -125,12 +147,19 @@ Error prepare_owned(const Source& source,const LiveCapture& live,std::uint32_t i
     }catch(...){return Error::source;}
 }
 Error begin(State& out,const Battle& battle,const Source* source,const LiveCapture* live,Token& token) noexcept {
-    if(out.policy!=Policy::explicit_experimental_mixed_reference)return Error::policy;
-    if(out.phase!=Phase::idle)return Error::phase;
-    if(out.owned_completed>=2)return Error::limit;
+    if(!supported_policy(out.policy))return Error::policy;
+    const bool post_reference=out.phase==Phase::terminal&&post_reference_available(out);
+    if(out.phase!=Phase::idle&&!post_reference)return Error::phase;
+    if(!post_reference&&(out.terminal!=Terminal::none||out.post_death_reference_completed||out.owned_enemy_retired))return Error::phase;
+    if(!post_reference&&out.owned_completed>=2)return Error::limit;
     if(out.last_epoch==std::numeric_limits<std::uint64_t>::max())return Error::overflow;
     Route route=Route::none;auto e=classify(battle,route);if(e!=Error::none)return e;
+    if(post_reference){
+        if(route!=Route::reference)return Error::wrong_route;
+        if(touches_retired_enemy(battle))return Error::target_mapping;
+    }
     State next=out;next.active={out.last_epoch+1,out.last_owned_ticket,route,battle};
+    next.active.post_death_reference=post_reference;
     next.last_epoch=next.active.epoch;next.live={};next.admitted_input={};
     next.admission_rng=out.rng;next.contract={};next.death_path=false;
     next.commit_records={};next.commit_entry_hp={};next.commit_finished_hp={};
@@ -180,6 +209,7 @@ Error commit_enter(State& s,const Token& t,const lethal::ResultRecords& records,
         if(lethal::check_actor_hp(s.contract,lethal::HpBoundary::admitted_current,hp)!=lethal::Error::none)return Error::hp;
     }else{
         if(s.phase!=Phase::admitted)return Error::phase;
+        if(t.post_death_reference&&has_kill(records))return Error::records;
         for(unsigned i=0;i<2;++i){
             if(records.flags[i]>65535u||records.damage[i]>65535u)return Error::records;
             if(hp[i]==0||hp[i]>65535u)return Error::hp;
@@ -202,8 +232,10 @@ Error commit_finish(State& s,const Token& t,const lethal::ResultRecords& records
         if(lethal::check_actor_hp(s.contract,lethal::HpBoundary::committed_current,hp)!=lethal::Error::none)return Error::hp;
     }else{
         if(records.flags!=s.commit_records.flags||records.damage!=s.commit_records.damage)return Error::records;
+        if(t.post_death_reference&&has_kill(records))return Error::records;
         for(unsigned i=0;i<2;++i){
-            if(s.commit_entry_hp[i]==0||s.commit_entry_hp[i]>65535u||hp[i]>s.commit_entry_hp[i])return Error::hp;
+            if(s.commit_entry_hp[i]==0||s.commit_entry_hp[i]>65535u||hp[i]>s.commit_entry_hp[i]||
+               (t.post_death_reference&&hp[i]==0))return Error::hp;
         }
     }
     s.commit_finished_hp=hp;s.death_path=commit_death(s,true);
@@ -217,7 +249,8 @@ Error complete_cleanup(State& s,const Token& t,const CleanupWitness& witness) no
     if(!equal(witness.token,t))return Error::token;
     // A script-reported fixed-actor loss is also a death requiring proof, even
     // when it was not indicated by this battle's original result records.
-    const bool death=s.death_path||(t.route==Route::reference&&!witness.fixed_pair_alive);
+    const bool death=s.death_path||
+        (t.route==Route::reference&&!t.post_death_reference&&!witness.fixed_pair_alive);
     if(witness.reviewed_trace!=s.binding.cleanup_trace||!witness.subdispatcher_restored||
        !witness.vm_class6_dispatched||!witness.title_extension_returned||!witness.normal_script_resumed||
        (death&&!witness.dead_unit_cleanup_complete))return Error::cleanup_incomplete;
@@ -226,6 +259,12 @@ Error complete_cleanup(State& s,const Token& t,const CleanupWitness& witness) no
         s.contract.outcome==lethal::Outcome::first_kill?DeathDisposition::side1_allied_event_resolved:
         DeathDisposition::side0_enemy_removed;
     if(witness.disposition!=required_disposition)return Error::cleanup_incomplete;
+    if(t.post_death_reference){
+        if(!witness.retired_enemy_preserved||witness.fixed_pair_alive||s.death_path||
+           has_kill(s.commit_records)||s.commit_entry_hp[0]==0||s.commit_entry_hp[1]==0||
+           s.commit_finished_hp[0]==0||s.commit_finished_hp[1]==0||
+           witness.disposition!=DeathDisposition::none)return Error::cleanup_incomplete;
+    }else if(witness.retired_enemy_preserved)return Error::cleanup_incomplete;
     if(t.route==Route::reference&&witness.fixed_pair_alive){
         for(unsigned i=0;i<2;++i)for(const auto& f:fixed_actors)
             if(same(t.battle.actors[i],f)&&s.commit_finished_hp[i]==0)return Error::cleanup_incomplete;
@@ -234,9 +273,13 @@ Error complete_cleanup(State& s,const Token& t,const CleanupWitness& witness) no
     if(t.route==Route::owned){
         if(next.owned_completed>=2)return Error::limit;
         ++next.owned_completed;
-        if(next.death_path)next.terminal=Terminal::owned_death;
-        else if(next.owned_completed==2)next.terminal=Terminal::two_owned_complete;
-    }else if(!witness.fixed_pair_alive)next.terminal=Terminal::fixed_actor_lost_in_reference;
+        if(next.death_path){
+            next.terminal=Terminal::owned_death;
+            next.owned_enemy_retired=s.contract.outcome==lethal::Outcome::counter_kill&&
+                witness.disposition==DeathDisposition::side0_enemy_removed;
+        }else if(next.owned_completed==2)next.terminal=Terminal::two_owned_complete;
+    }else if(t.post_death_reference)next.post_death_reference_completed=true;
+    else if(!witness.fixed_pair_alive)next.terminal=Terminal::fixed_actor_lost_in_reference;
     if(t.route==Route::owned&&next.death_path&&witness.fixed_pair_alive)return Error::cleanup_incomplete;
     if(t.route==Route::owned&&!next.death_path&&!witness.fixed_pair_alive)return Error::cleanup_incomplete;
     next.phase=next.terminal==Terminal::none?Phase::idle:Phase::terminal;

@@ -255,3 +255,38 @@ V3 validation: O0/O2/O1 ASan+UBSan each pass29,018 checks, including69
 real-bridge host-stub checks and exact output/default-off verification.
 Preparation regressions remain12/12 and static source verification is
 byte-identical. These execute only authored pure/stub code, no game runtime.
+
+## Run009: two owned nonlethal completions established
+
+The parent used unchanged v3 with the outcome option and the same
+`miss_then_ordinary` seed. Its existing runtime log records, in order,
+successful owned admission/cleanup, reference admission/cleanup, and second
+owned admission/cleanup. The last event is `cleanup-completed route=owned
+owned_completed=2 reference_completed=1 cleanup_completed=3`; exit0 and no
+fatal rejections are recorded. This proves the narrow two-owned nonlethal
+connection and causal normal-script cleanup. It does not prove enemy death,
+whole-map completion, or campaign behavior. The route of run008's separately
+named after-image remains unknown; the positive result comes from run009's
+checked host model lifecycle, not a reinterpretation of graphics.
+
+### Separate one-time counterkill fixture
+
+A pure evaluator using the pinned source reader and existing lethal contract
+validated the parent's seed: pointer0, all64u16 words zero except9=99,11=100,
+13=100. The separate private160-byte fixture is
+`lethal-fixtures-v2/miss_ordinary_then_ordinary_critical.rng`, SHA-256
+`7122c75e6509b9609afcae92623edb1f6b4e44377e26110f885e9c30ddaa7125`.
+
+Owned1 draws99,0,100: enemy miss, ordinary GM hit357, HP443/900,
+pointer0→6. Owned2 draws0,100,0,0: ordinary enemy hit then critical GM
+counter, pointer6→14. With **assumed fresh** HP443/564 and morales101/101,
+the damage is328 and722 capped to443; final HP0/236, normalized flags3/14.
+Those live HP/morales after intervening reference combat are not guaranteed.
+
+Across all nine admitted morale pairs100..102, second enemy ordinary damage
+is322..335 and GM critical pre-cap damage is708..736. Thus positive enemy
+HP≤708 and GM HP>335 suffice arithmetically for counterkill, provided every
+unchanged live/source/frame/weapon/resource guard also passes. The fixture is
+loaded only once; reference battles do not advance this owned RNG. Existing
+fixtures and original ROM/BOOT/state hashes remained unchanged. This is a
+conditional test input, not proof of actual lethal cleanup or a production seed.
