@@ -1,0 +1,60 @@
+{
+  "schema": "srw-visual-game-admission-v3-validation",
+  "status": "pure-and-fakehost-passed",
+  "native_guest_executed": false,
+  "variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSAN",
+    "ASAN+UBSAN"
+  ],
+  "checks_per_variant": {
+    "decoder": 69209,
+    "bridge": 70631
+  },
+  "python_tests": {
+    "normal": 4,
+    "optimized": 4
+  },
+  "output_vocabulary": "same 38 fixed categories; no guest values",
+  "new_guard": "primary exactly 3; secondary exactly 0,2,6",
+  "comparison_to_v2": "only title predicate and new pure helper header; all guest reads and preceding short-circuit order unchanged",
+  "original_shards": "byte-identical prepared v6/v2; stripping 16 insertions restores original",
+  "changed_translation_units": [
+    "srw_visual_title_decoder.cpp"
+  ],
+  "all_loaded_script_branches_proven": false,
+  "fixed_battle_native_validation_required": true,
+  "authored_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "32d0b52c0512ab06ac09178359bf32c99eedd35a57cf0e6c0cd5d499671e1614",
+    "ordinary_secondary_result.h": "9facc359bb24beb4e60af27a035cfcb00134cc1ba98ddfe5e8a59fe70e2bcdaa",
+    "prepare_game_admission.py": "ea903895716da85a17b99f345ad5c83116fab1ce7693930c94635194f6470269",
+    "run_tests.sh": "0a4556ac34cf431328ba1384fe9738a88a83f4706fa7cf955042c04e0a8ef203",
+    "source-evidence.json": "c22fc02d8e845d77e86452483639b84516a1d650c1021e9788ee3e190c9095fa",
+    "test_diagnostics.inc": "66d9d0949654230689ad344e01ddc5150a1c07187d22e66d22e9733a30af09f9",
+    "test_prepare.py": "119642654d70af91d29fe6bf2e4fe7fac0f6315221082dcb2e6d7efc9fa48a2a",
+    "test_result_flags.inc": "7a6abbd5573734aa8661d9032dc3d6db807b7b238db7eb80e535c99159e4cdb7",
+    "tests.log": "bd0ccb84e65fd54df6ebfc73c6c7cada0ceb79f19c137e62fecd00b9154c4d33"
+  },
+  "outputs_sha256": {
+    "SLPS_025.30_full_115.c": "797d4e3bb86ffcd1abe8e1874483ec00f867a5050b313ceb334c4802c43afa83",
+    "SLPS_025.30_full_122.c": "9628138f15dcc01202d9afc6c2e4d72b2d3c57327a7cd3857ab9d373cc8235f4",
+    "SLPS_025.30_full_123.c": "001f8f560221b23b9f210faab8fccd8ffa7046e3e6a5799a501f14d5bb8d135b",
+    "SLPS_025.30_full_137.c": "49df3b18490fd7c29217697e08e0a214e2437df38a0d9999b9f43ee906e1394d",
+    "SLPS_025.30_full_158.c": "3fa91c0c457e224f41c626e450c5aca10771111c28447ef8fb1cdfff33963df4",
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "title_decoder.h": "d568aef48764f776f13d38b49fdf340fe7daa05748f4a03332f5dfc7dfe72582",
+    "srw_visual_title_decoder.cpp": "9f1c8038b1ab1aa3eba08ed9cfde5f7c961360f46bbdc2312acf512304bb67d5",
+    "srw_visual_runtime_bridge.cpp": "a411643e1c693630f8c83d547fea8e4015a341568a5187e9ab0d12409db5c841",
+    "visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "admission_counts.h": "823111838f3ab4b53ea9daf0994352af4b1b02cf7ce7f4f4dc691197df5bff67",
+    "ordinary_secondary_result.h": "9facc359bb24beb4e60af27a035cfcb00134cc1ba98ddfe5e8a59fe70e2bcdaa"
+  },
+  "dependency_pins": {
+    "ordinary_secondary_result.h": "9facc359bb24beb4e60af27a035cfcb00134cc1ba98ddfe5e8a59fe70e2bcdaa",
+    "../visual-skip-game-admission-v2/prepare_game_admission.py": "5b8c357d0a712a3fadd4e486f6e6415fef7dd0499f246f766dc9c65c3d25eb4c"
+  }
+}

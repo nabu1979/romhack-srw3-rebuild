@@ -1,0 +1,51 @@
+{
+  "schema": "srw-visual-game-admission-v2-validation",
+  "status": "pure-and-fakehost-passed",
+  "native_guest_executed": false,
+  "variants": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSAN",
+    "ASAN+UBSAN"
+  ],
+  "checks_per_variant": {
+    "decoder": 2150,
+    "bridge": 856
+  },
+  "python_tests": {
+    "normal": 4,
+    "optimized": 4
+  },
+  "output_vocabulary": "38 fixed categories, no values",
+  "route_predicate": "same token order, short circuit and reads as v6",
+  "original_shards": "byte-identical to v6",
+  "changed_translation_units": [
+    "srw_visual_title_decoder.cpp",
+    "srw_visual_runtime_bridge.cpp"
+  ],
+  "authored_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "6ddc919e64d264fa93cb1e6304ec8705d691108f85a4e6f55698a582d7baf087",
+    "prepare_game_admission.py": "5b8c357d0a712a3fadd4e486f6e6415fef7dd0499f246f766dc9c65c3d25eb4c",
+    "route_predicate.inc": "22d72b2c0ea9fe23040bc8691d6e9f0deb35b31cb8fe39c9be5757d996355890",
+    "run_tests.sh": "0a4556ac34cf431328ba1384fe9738a88a83f4706fa7cf955042c04e0a8ef203",
+    "test_diagnostics.inc": "66d9d0949654230689ad344e01ddc5150a1c07187d22e66d22e9733a30af09f9",
+    "test_prepare.py": "4fe43d68ea4784832f3ae9d0aa7e30df4d690bbb631b6da0d1619190b9f8455e",
+    "tests.log": "0cfa39ef2a2a52f1eba843e44d8e6360b3a554758c87add46081209b1a17fcca"
+  },
+  "prepared_output_sha256": {
+    "SLPS_025.30_full_115.c": "797d4e3bb86ffcd1abe8e1874483ec00f867a5050b313ceb334c4802c43afa83",
+    "SLPS_025.30_full_122.c": "9628138f15dcc01202d9afc6c2e4d72b2d3c57327a7cd3857ab9d373cc8235f4",
+    "SLPS_025.30_full_123.c": "001f8f560221b23b9f210faab8fccd8ffa7046e3e6a5799a501f14d5bb8d135b",
+    "SLPS_025.30_full_137.c": "49df3b18490fd7c29217697e08e0a214e2437df38a0d9999b9f43ee906e1394d",
+    "SLPS_025.30_full_158.c": "3fa91c0c457e224f41c626e450c5aca10771111c28447ef8fb1cdfff33963df4",
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "title_decoder.h": "d568aef48764f776f13d38b49fdf340fe7daa05748f4a03332f5dfc7dfe72582",
+    "srw_visual_title_decoder.cpp": "0921df4048cf587738b0f244f242b78f6a67f5fd97b7479ccab41d71edb1ee7a",
+    "srw_visual_runtime_bridge.cpp": "a411643e1c693630f8c83d547fea8e4015a341568a5187e9ab0d12409db5c841",
+    "visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "admission_counts.h": "823111838f3ab4b53ea9daf0994352af4b1b02cf7ce7f4f4dc691197df5bff67"
+  }
+}

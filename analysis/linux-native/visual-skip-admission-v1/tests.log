@@ -1,0 +1,16 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.088s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.100s
+
+OK
+o0: PASS 29117 checks; fake SDL/guest host boundary with real pinned DRC
+o2: PASS 29117 checks; fake SDL/guest host boundary with real pinned DRC
+ndebug: PASS 29117 checks; fake SDL/guest host boundary with real pinned DRC
+ubsan: PASS 29117 checks; fake SDL/guest host boundary with real pinned DRC
+asan-ubsan: PASS 29117 checks; fake SDL/guest host boundary with real pinned DRC
+PASS opt-in output vocabulary and one outcome per host begin

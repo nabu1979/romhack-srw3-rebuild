@@ -1,0 +1,21 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.249s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.246s
+
+OK
+decoder o0: PASS 2150 checks; synthetic CPU/RAM events, no guest execution
+bridge o0: PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+decoder o2: PASS 2150 checks; synthetic CPU/RAM events, no guest execution
+bridge o2: PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+decoder ndebug: PASS 2150 checks; synthetic CPU/RAM events, no guest execution
+bridge ndebug: PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+decoder ubsan: PASS 2150 checks; synthetic CPU/RAM events, no guest execution
+bridge ubsan: PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+decoder asan: PASS 2150 checks; synthetic CPU/RAM events, no guest execution
+bridge asan: PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS fixed title decision counters, exact opt-in, no guest values

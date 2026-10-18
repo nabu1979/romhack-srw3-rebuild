@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-18",
+  "architecture": "x86_64",
+  "private_run": "visual-game-admission-square003",
+  "binary_sha256": "d10283f376c6387c73511bde0b7311c93718e1fcd127d59dc98245a619d79673",
+  "exit_code": 0,
+  "input": "normal one-frame Square press from approved fixed battle state",
+  "admission_accepted": 1,
+  "begin": 1,
+  "normal_end": 1,
+  "cancel": 0,
+  "actual_presentation_sequence_during_lease": 1,
+  "actual_presentation_sequence_after_cleanup": 2,
+  "wait_compression_applications": 0,
+  "observed_active_wall_seconds": 15.039313181,
+  "observed_active_child_cpu_seconds": 15.03,
+  "timing_limitations": [
+    "1 second polling resolution",
+    "diagnostic instrumented build",
+    "another native game test concurrently active",
+    "not a speed improvement claim"
+  ],
+  "scope": "experimental fixed battle only; broader animation branch interaction not established",
+  "status": "admission and normal cleanup verified; useful wait compression remains unverified",
+  "runtime_log_sha256": "27e706d896edc4b6041339f28711c868208fe947d52b59790ed8f154a7f551b6"
+}

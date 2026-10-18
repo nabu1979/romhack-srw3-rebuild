@@ -1,0 +1,33 @@
+{
+  "schema": "srw-visual-secondary-result-evidence-v1",
+  "method": "static original generated source and BOOT identity only",
+  "observed_runtime_values": false,
+  "primary_required": 3,
+  "secondary_allowed": [
+    0,
+    2,
+    6
+  ],
+  "excluded": "all other halfword values; no lethal or primary-profile expansion",
+  "sources_sha256": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/generated/SLPS_025.30_full_136.c": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+    "private/project/generated/SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "private/project/generated/SLPS_025.30_full_138.c": "26d13b86244aaf239c4de7228bed9c60493b0d661e4f75853288cee4ad968c86",
+    "private/project/generated/SLPS_025.30_full_158.c": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+    "private/project/generated/SLPS_025.30_full_159.c": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1"
+  },
+  "original_result_sites": {
+    "setup": "80094690..80094768",
+    "miss_exit": "800951EC..80095204 -> 80095758",
+    "hit_bit": "80095214/80095218",
+    "critical_bit": "8009522C..80095244",
+    "critical_helper": "80098224..80098344",
+    "lethal_bit": "80095734..80095754",
+    "damage_stores": "80095758/8009575C",
+    "secondary_firstkill_clear": "80094A24;80094A50/80094A54",
+    "miss_cleanup": "80094A68..80094AF4"
+  },
+  "loaded_script_all_branch_termination_proven": false,
+  "native_guest_execution": false
+}
