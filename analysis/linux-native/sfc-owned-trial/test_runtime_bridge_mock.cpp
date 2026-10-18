@@ -48,12 +48,16 @@ int srw_sfc_owned_admit(CPUState*) noexcept;
 int srw_sfc_owned_evasion(CPUState*) noexcept;
 int srw_sfc_owned_barrier(CPUState*) noexcept;
 int srw_sfc_owned_publish(CPUState*) noexcept;
+int srw_sfc_owned_commit_enter(CPUState*) noexcept;
+int srw_sfc_owned_commit_finish(CPUState*, unsigned) noexcept;
 }
+static int finish_hook(CPUState* cpu) noexcept { return srw_sfc_owned_commit_finish(cpu,0x800c1234u); }
 
 int main(int argc, char** argv) {
     using Hook = int (*)(CPUState*) noexcept;
-    const std::array<Hook, 4> hooks{{srw_sfc_owned_admit, srw_sfc_owned_evasion,
-                                   srw_sfc_owned_barrier, srw_sfc_owned_publish}};
+    const std::array<Hook, 6> hooks{{srw_sfc_owned_admit, srw_sfc_owned_evasion,
+                                   srw_sfc_owned_barrier, srw_sfc_owned_publish,
+                                   srw_sfc_owned_commit_enter, finish_hook}};
     CPUState cpu{};
     // Deliberately non-neutral values detect even seemingly harmless resets.
     for (unsigned i = 0; i < 32; ++i) {
@@ -84,5 +88,5 @@ int main(int argc, char** argv) {
         assert(hook(nullptr) == 0);
         assert(callbacks == 0);
     }
-    std::puts("bridge disabled: 4 hooks preserve entire CPU/RAM; no runtime callbacks");
+    std::puts("bridge disabled: 6 hooks preserve entire CPU/RAM; no runtime callbacks");
 }

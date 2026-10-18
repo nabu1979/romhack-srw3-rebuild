@@ -1,14 +1,26 @@
 {
   "status": "PASS",
-  "test_count": 29,
+  "test_count": 38,
   "skipped": 0,
   "failures": 0,
   "errors": 0,
   "synthetic_cps_native_executable": true,
+  "synthetic_commit_lifecycle_optimizations": [
+    "O0",
+    "O2"
+  ],
+  "commit_fixture_checks": [
+    "entry and tail slice yields do not complete",
+    "intermediate CPS yields remain pending",
+    "restored registers/SP and latched target forwarded",
+    "finish runs after delay/flush before interrupt/PC return",
+    "inactive hooks preserve original work",
+    "duplicate entry/finish and reversed finish reach failure guards"
+  ],
   "generated_shards_compiled": false,
   "private_game_inputs_read": false,
   "source_sha256": {
-    "prepare_owned_source.py": "5d360dfe7bb6623c63a245251b1ce92be00caa72bac69e91a063146130bd6277",
-    "test_prepare_owned_source.py": "c7f8e717ebcffb495d3b547645fbbf109cb7b22dc76bb1ca7ddb651e8f1b4325"
+    "prepare_owned_source.py": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059",
+    "test_prepare_owned_source.py": "df69e7fba7c2f5a9e3ab7ae75d40f8ef8a5a2bfc33d2b84842310e2c1a4df48d"
   }
 }

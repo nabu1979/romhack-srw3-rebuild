@@ -62,11 +62,11 @@ def run():
                 raise RuntimeError(f"{name}: exit={result.returncode}; {result.stdout} {result.stderr}")
             cases.append({"case": name, "exit": result.returncode})
 
-        check("unset profile preserves CPU/RAM for all four hooks", {})
-        check("empty profile preserves CPU/RAM for all four hooks", {"SRW_SFC_OWNED_TRIAL": ""})
+        check("unset profile preserves CPU/RAM for all six hooks", {})
+        check("empty profile preserves CPU/RAM for all six hooks", {"SRW_SFC_OWNED_TRIAL": ""})
         bad = directory / "synthetic-one-byte.bin"
         bad.write_bytes(b"x")
-        for hook in range(4):
+        for hook in range(6):
             check(f"hook {hook}: invalid profile fail-stop",
                   {"SRW_SFC_OWNED_TRIAL": "unsupported"}, hook, 86, "profile must be fixture-v1")
             check(f"hook {hook}: missing explicit file fail-stop",

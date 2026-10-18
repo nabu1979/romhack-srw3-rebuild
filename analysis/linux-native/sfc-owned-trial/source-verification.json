@@ -8,16 +8,21 @@
     "8009426C": "dcfdfd3b21817fb61473112aefbaac690e5c339a71dbdbd9e21333727b1d68e2",
     "80094618": "bbe67ad48e268aa5dc151f02fbbdbe191fda86c850448f60ff5ec5a46af6a9f2",
     "80094D24": "47fdb5e8430bf75a33b3da9fbfefb27b913e636830403bedde7ac4985d2203de",
-    "80095194": "eca1d1102f0158496acc65c47b761eb29153355e3f3211af94e0e38eac99c14f"
+    "80095194": "eca1d1102f0158496acc65c47b761eb29153355e3f3211af94e0e38eac99c14f",
+    "800957A8": "6cb94ab3f2f94cc78568d888858bdf9758aa9992420a422f8174e2ca93e0975d"
   },
   "main_and_alias_tail_sha256": "ee0bc4af724e8837182f4ae971586e32ac5c4a12fe2952d0449f65051f0fe380",
+  "commit_function_sha256": "5572321e5276aaedf98912adc298fa5c74cf0332762121fc772aedd79888d7b8",
+  "commit_final_tail_sha256": "20eaab71c32c71cb7e9158106f7a86a105bc6621bebf76ee48c27c4c9cf0cbea",
   "patched_shard136_sha256": "acb331edd5a0d3c57b786bb380ab1ecd8f94e0c5bcca40968773c015daf6af6e",
-  "patched_shard137_sha256": "ebf8166295bb56bd2c71d1f2475ff58eb855f9eb8dc82bccad6cddf085c14a7a",
+  "patched_shard137_sha256": "16f1bae5f7f10fbaae5c9049bf8c3fd728cda48c2e441198b527d9facd182dc4",
   "semantic_sites": [
     "8009426C",
     "8009461C",
     "80094D38",
-    "80095194"
+    "80095194",
+    "800957A8",
+    "80095DA4"
   ],
   "dispatch_unchanged": true,
   "all_original_bytes_retained": true,
@@ -27,6 +32,11 @@
   ],
   "main_alias_tail_identical": true,
   "cps_dispatch_verified": true,
+  "commit_original_store_count": 28,
+  "commit_intermediate_cps_transfers_retained": 7,
+  "commit_dispatch_sites_verified": 49,
+  "commit_finish_uses_latched_return": true,
+  "commit_finish_after_delay_and_flush_before_interrupt_check": true,
   "input_unchanged": true,
   "generated_source_written": false,
   "scope": "static source verification; no build or game execution"

@@ -6,25 +6,28 @@
     "O2_NDEBUG": "PASS",
     "ASan_UBSan": "PASS"
   },
-  "source_preparation_tests": 29,
-  "runtime_mock_cases": 21,
+  "source_preparation_tests": 38,
+  "runtime_mock_cases": 29,
   "game_runs": 0,
   "original_generated_writes": 0,
   "checks_log": [
     "=== debug ===",
-    "PASS 14627 synthetic checks; no game execution",
+    "PASS 16874 synthetic checks; no game execution",
     "=== optimized ===",
-    "PASS 14627 synthetic checks; no game execution",
+    "PASS 16874 synthetic checks; no game execution",
     "=== sanitized ===",
-    "PASS 14627 synthetic checks; no game execution"
+    "PASS 16874 synthetic checks; no game execution"
   ],
   "source_sha256": {
-    "test_owned_trial.cpp": "119946d63bc9bcaabf3241947ac9f7393a053d46fa4b69e8191854a46bba6df3",
-    "owned_trial.cpp": "b3d5f47149db88409284f77869609b16a5d2ddf68112ea93ec26056517c48fe6",
-    "test_runtime_bridge_mock.cpp": "7440065e54a3bf4c92a171111eb69bd72e92bca8c5542e054a65d0d4a08fa861",
-    "runtime_bridge.cpp": "3c2fed858ce674e1afe355c5f8d1fc6728822206e2348e989266dfe941fe7b68",
-    "owned_trial.hpp": "ddb9c01a83d5b909da2747c29bca655e1caa3ff01ab402461df5745d6424ef40",
-    "backend_ranges.hpp": "14312b9eccb0725ce064e303df50327b4217fbee07ea3b8f5885c9eadd20404c"
+    "test_owned_trial.cpp": "98d883517f7f87310432141e20d3289d031a74092e533608879441ebcd47a09a",
+    "owned_trial.cpp": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3",
+    "test_runtime_bridge_mock.cpp": "51c07e49ca1193bc0038318f6c705546e1a3bb7178040fbae830f8fa5b1db3c2",
+    "runtime_bridge.cpp": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e",
+    "owned_trial.hpp": "cd66b0e1bd229e50800617dce7d422de52189862d45e9a9aba1f39f1555c4e87",
+    "backend_ranges.hpp": "ee4a0638340594c6e3e0080ed8ba0dff259f603fe8878b799efc9e7fdc4e5810",
+    "prepare_owned_source.py": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059",
+    "test_prepare_owned_source.py": "df69e7fba7c2f5a9e3ab7ae75d40f8ef8a5a2bfc33d2b84842310e2c1a4df48d",
+    "test_runtime_bridge_mock.py": "d0246835c62cc678935d10db177591e4b018ed0e765d448eb02ba4e9637e741a"
   },
   "prepared_guard_corrections": {
     "effective_weapon_39": "pinned static weapon byte2 &0x3f; values1/0, not ammunition",
@@ -33,9 +36,23 @@
     "failure_diagnostics": "field names only; no input observer"
   },
   "native_backend_coverage": {
-    "checked_ranges": 17,
+    "checked_ranges": 21,
     "transitive_builder_functions": 26,
-    "source": "read-only generated CPS-call review; B627C and B3E90 roots; no jalr in closure",
+    "additional_commit_and_caller_functions": 6,
+    "source": "read-only CPS-call closure; commit-lifecycle-design.md",
     "endpoint_and_full_extent_tests": "PASS"
+  },
+  "commit_lifetime": {
+    "stages": [
+      7,
+      8,
+      9
+    ],
+    "terminal_rearm": false,
+    "owner_finish_at_original_tail_only": true,
+    "pure_guest_mutation": false,
+    "optional_ammo_delta_assertion": false,
+    "save_rewind_blockers_remain": true,
+    "new_game_runs_by_implementation_worker": 0
   }
 }

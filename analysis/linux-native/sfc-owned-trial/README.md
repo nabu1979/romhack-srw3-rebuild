@@ -8,7 +8,7 @@ This is an opt-in, one-exchange development profile, `sfc_owned_ps1_selected_act
 - `runtime_bridge.cpp` supplies the C ABI and opt-in input/backend checks. It can only set helper return v0 to zero, then publish a checked result flags halfword and s2 damage. The original generated stores write display/commit amounts and restore the original callee-save frame.
 - `prepare_owned_source.py` verifies exact BOOT, two generated shards and dispatch identity and constructs additive private copies. See [source preparation](source-preparation.md). The original generated sources, normal build and dispatch are not edited by this script.
 
-The four semantic splice sites are 8009426C admission before guest SP changes, 8009461C and 80094D38 helper bypass after their original JAL/delay-slot/flush, and 80095194 publication before any PS1 result arithmetic. Publication goes to the same main-body 80095758 stores and epilogue. The overlapping alias's identical tail is verified but untouched. No host bridge calls a CPS guest function synchronously.
+The first four semantic splice sites are 8009426C admission before guest SP changes, 8009461C and 80094D38 helper bypass after their original JAL/delay-slot/flush, and 80095194 publication before any PS1 result arithmetic. Publication goes to the same main-body 80095758 stores and epilogue. The overlapping alias's identical tail is verified but untouched. Two further lifecycle-only hooks bracket the original800957A8 commit: entry after its slice check, and its unique final return after register/SP restoration, latched return, delay slot and deferred flush. No host bridge calls a CPS guest function synchronously.
 
 ## Admission and ownership
 
@@ -26,9 +26,17 @@ Prepared-field checks distinguish HP, maximum HP, EN, morale, weapon ID/power/se
 
 The original descriptor builders, result queues, animation, HP/EN/ammo commit and map return remain the owners of those effects. A published packet diagnostic is not a claim that animation or HP/resource commit has completed. No commit is added or made idempotent, and no HP is written by the bridge.
 
+## Original commit lifetime
+
+The six-site protocol advances stage7 (pair published) → stage8 (original commit entered) → stage9 (original normal tail reached). The last hook calls `owner::finish` once, retaining the committed RNG, binding and last ticket while clearing the owner's transaction. Stage9 is terminal, never stage0; another admission stays rejected and save/rewind remain blocked.
+
+The commit proof binds the admitted ticket, caller SP/RA, the fixed VM89/05 script and dispatch tables, participant/action selection, captured roots/actor/result/primary-descriptor addresses, and S0..S7/FP. Entry requires raw HP still at the admitted endpoints and result flags/damage matching the sealed cached packets. Finish checks original restored registers and saved frame slots, actual latched return, V0=6001, unchanged RNG, result fields, positive HP after the opposite packet, neutral EN inputs, and both final map flag bits. It does not require animated descriptor HP or whole actor/resource records to remain unchanged. No optional ammunition endpoint assertion or extra consumer is added.
+
+Intermediate CPS transfers and slice returns never finish the owner. An abandoned path remains active and blocked until another semantic hook can reject it; there is no observer or timeout. A tail rejection occurs after original guest effects and does not roll them back. The one completion line means original commit normal-tail completion, not outer VM/map return, exactly-once certification of every writer, or a safe whole-machine snapshot. See [commit lifecycle contract](commit-lifecycle-design.md).
+
 ## Runtime restrictions and fixtures
 
-The bridge requires static native code, registered clean native ranges covering the caller, descriptor/result/commit functions, link reader, and all26 functions in both effective builders' transitive static CPS-call closure. The17 coalesced checked ranges are in `backend_ranges.hpp`; conditional builder paths remain conservatively included. It requires no forced-interpreter overlap, precise-slice0, lockstep/replay0, recording0, render-pass0, DMA0, no active exception/cache isolation, no overlay-flush callback, and the exact normal `psx_write_half` callback. PGXP, COSIM and overlay-DLL builds are rejected at compile time.
+The bridge requires static native code, registered clean native ranges covering the caller, descriptor/result/commit functions, link reader, all26 functions in both effective builders' transitive static CPS-call closure, and six added caller/commit dependencies. The21 coalesced checked ranges are in `backend_ranges.hpp`; conditional builder paths remain conservatively included. The hit-and-survive7CEA4 path is included; kill-only95DAC is excluded by the guarded absence of result bit8. It requires no forced-interpreter overlap, precise-slice0, lockstep/replay0, recording0, render-pass0, DMA0, no active exception/cache isolation, no overlay-flush callback, and the exact normal `psx_write_half` callback. PGXP, COSIM and overlay-DLL builds are rejected at compile time.
 
 A single host exclusion guard rejects callback/concurrent reentry. All failure-prone calculation and guest-address checks precede the flag store. The write uses the runtime store barrier and normal memory callback; no direct RAM mutation bypasses the runtime. The bridge changes no guest HI/LO, unrelated GPR, saved-frame or load/timing bookkeeping. Skipped helpers do not accrue invented guest cycles; this is not a cycle-equivalence claim.
 
@@ -45,7 +53,7 @@ SRW_SFC_OWNED_RNG_FIXTURE=/private/path/to/explicit-160-byte-wire.rng
 
 With the opt-in absent, all hooks return inactive without touching CPU/RAM or loading files. An invalid opt-in or missing/malformed input is a trial failure. After initialization the opt-in cannot be removed to obtain a fallback. The RNG input's SHA-256 is printed once and labelled `fixture-v1`. No default seed is invented. Parent-provided synthetic fixtures in `../sfc-owned-fixtures` cover ordinary hits, both critical, and both miss. Their expected results are325/357,650/714 and0/0 respectively. Those are test expectations, not embedded replacement damage values.
 
-Only a short fixture-identification line, two publication-result lines, or an explicit rejection line is printed to stdout. There is no observer stream, callback logger or Redux path.
+Only a short fixture-identification line, two publication-result lines, one original-commit completion line, or an explicit rejection line is printed to stdout. There is no observer stream, callback logger or Redux path.
 
 ## Verification and remaining boundary
 

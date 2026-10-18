@@ -17,6 +17,19 @@ import prepare_owned_source as prep
 
 HERE = Path(__file__).resolve().parent
 FLUSH = "#ifdef PSX_ENABLE_BLOCK_CYCLES\n    psx_cyc_bb_defer_flush();\n#endif\n"
+SYNTHETIC_HEADER = """#ifndef SYNTHETIC_HEADER
+#define SYNTHETIC_HEADER
+typedef struct CPUState {
+    unsigned pc, gpr[32], saved[32];
+    void (*write_half)(unsigned,unsigned short);
+    void (*write_word)(unsigned,unsigned);
+} CPUState;
+void note(unsigned);
+int psx_slice_block(CPUState*,unsigned,unsigned,int);
+void psx_cyc_bb_defer_flush(void);
+void psx_check_interrupts_at(CPUState*,unsigned);
+#endif
+"""
 
 
 def synthetic_sources():
@@ -60,6 +73,44 @@ block_80095758:
 void untouched_alias(CPUState* cpu)
 {
     cpu->write_word(8, 99);
+}
+void func_800957A8(CPUState* cpu)
+{
+    if (cpu->pc != 0u) {
+        unsigned continuation = cpu->pc; cpu->pc = 0;
+        switch (continuation) {
+            case 0x80095824u: goto block_80095824;
+            case 0x80095D30u: goto block_80095D30;
+            default: break;
+        }
+    }
+block_800957A8:
+""" + "#ifdef PSX_ENABLE_BLOCK_CYCLES\n" + prep.slice_anchor("800957A8", 28) + """
+    note(40); /* synthetic prologue, not a reconstructed game frame */
+    for (unsigned k=16; k<24; ++k) cpu->saved[k] = cpu->gpr[k];
+    cpu->saved[29] = cpu->gpr[29];
+    cpu->saved[30] = cpu->gpr[30];
+    cpu->saved[31] = cpu->gpr[31];
+    cpu->gpr[29] -= 16;
+    cpu->gpr[16] = 1234;
+    cpu->gpr[31] = 0x80095824u;
+    cpu->write_word(10, 101);
+""" + FLUSH + prep.cps_anchor("80090000") + """
+block_80095824:
+    if (cpu->gpr[1]) {
+""" + FLUSH + prep.cps_anchor("80090004") + """
+    }
+block_80095D30:
+""" + "#ifdef PSX_ENABLE_BLOCK_CYCLES\n" + prep.slice_anchor("80095D30", 31) + """
+    cpu->write_word(11, 102); /* synthetic final map-store sentinel */
+    for (unsigned k=16; k<24; ++k) cpu->gpr[k] = cpu->saved[k];
+    cpu->gpr[29] = cpu->saved[29];
+    cpu->gpr[30] = cpu->saved[30];
+    cpu->gpr[31] = cpu->saved[31];
+    note(41); /* original epilogue completed */
+    unsigned _jt_80095DA4 = cpu->gpr[31];
+    note(42); /* synthetic delay-slot marker */
+""" + FLUSH + prep.COMMIT_RETURN + """
 }
 """
     return a, b
@@ -120,12 +171,14 @@ class SpliceTests(unittest.TestCase):
             self.assertIn("PSX_PGXP", text)
 
     def test_no_fictitious_guest_cycle_steps_added(self):
-        for text in (prep.ADMIT, prep.PUBLISH, prep.bypass("evasion", "80094624")):
+        for text in (prep.ADMIT, prep.PUBLISH, prep.bypass("evasion", "80094624"),
+                     prep.COMMIT_ENTER, prep.COMMIT_FINISH):
             self.assertNotIn("psx_cyc_step", text)
             self.assertNotIn("psx_icache_fetch", text)
 
     def test_no_direct_register_or_ram_publication_in_splice(self):
-        for text in (prep.ADMIT, prep.PUBLISH, prep.bypass("barrier", "80094D40")):
+        for text in (prep.ADMIT, prep.PUBLISH, prep.bypass("barrier", "80094D40"),
+                     prep.COMMIT_ENTER, prep.COMMIT_FINISH):
             self.assertNotIn("cpu->gpr[", text)
             self.assertNotIn("write_half", text)
 
@@ -157,6 +210,57 @@ class SpliceTests(unittest.TestCase):
     def test_unpinned_semantics_rejected(self):
         with self.assertRaisesRegex(ValueError, "Semantic block differs"):
             prep.verify_structure(self.a, self.b, "")
+
+    def test_commit_enter_after_slice_before_prologue(self):
+        body = prep.function(self.pb, "func_800957A8")
+        positions = [body.index(value) for value in (
+            "goto block_80095824;", prep.slice_anchor("800957A8", 28),
+            prep.COMMIT_ENTER, "note(40)", "cpu->gpr[29] -= 16;")]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(body.count(prep.COMMIT_ENTER), 1)
+
+    def test_commit_finish_only_at_final_return_after_flush(self):
+        body = prep.function(self.pb, "func_800957A8")
+        final = body[body.index("block_80095D30:"):]
+        positions = [final.index(value) for value in (
+            "cpu->write_word(11, 102);", "cpu->gpr[29] = cpu->saved[29];",
+            "unsigned _jt_80095DA4 = cpu->gpr[31];", "note(42)",
+            "psx_cyc_bb_defer_flush();", prep.COMMIT_FINISH, prep.COMMIT_RETURN)]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(body.count(prep.COMMIT_FINISH), 1)
+        self.assertEqual(final.count("psx_cyc_bb_defer_flush();"), 1)
+
+    def test_commit_hook_results_never_bypass_original_work(self):
+        self.assertEqual(prep.COMMIT_ENTER, "    (void)srw_sfc_owned_commit_enter(cpu);\n")
+        self.assertEqual(prep.COMMIT_FINISH,
+                         "    (void)srw_sfc_owned_commit_finish(cpu, _jt_80095DA4);\n")
+        self.assertIn("extern int srw_sfc_owned_commit_finish(CPUState*, unsigned);", self.pb)
+
+    def test_commit_intermediate_transfers_unchanged(self):
+        for target in ("80090000", "80090004"):
+            self.assertEqual(self.b.count(prep.cps_anchor(target)), 1)
+            self.assertEqual(self.pb.count(prep.cps_anchor(target)), 1)
+        original = prep.function(self.b, "func_800957A8")
+        patched = prep.function(self.pb, "func_800957A8")
+        self.assertEqual(original, patched.replace(prep.COMMIT_ENTER, "").replace(prep.COMMIT_FINISH, ""))
+
+    def test_missing_commit_entry_rejected(self):
+        with self.assertRaisesRegex(ValueError, "commit entry slice"):
+            prep.patch_sources(self.a, self.b.replace("28u", "27u"))
+
+    def test_missing_commit_finish_anchor_rejected(self):
+        with self.assertRaisesRegex(ValueError, "commit final return"):
+            prep.patch_sources(self.a, self.b.replace("_jt_80095DA4; return;", "_jt_80095DA4; /* changed */ return;"))
+
+    def test_duplicate_commit_finish_anchor_rejected(self):
+        changed = self.b.replace(prep.COMMIT_RETURN, prep.COMMIT_RETURN + prep.COMMIT_RETURN)
+        with self.assertRaisesRegex(ValueError, "commit final return"):
+            prep.patch_sources(self.a, changed)
+
+    def test_similar_finish_outside_commit_is_untouched(self):
+        extra = "void another_return(CPUState* cpu)\n{\n" + prep.COMMIT_RETURN + "}\n"
+        _, result = prep.patch_sources(self.a, self.b + extra)
+        self.assertTrue(result.endswith(extra))
 
 
 class PathTests(unittest.TestCase):
@@ -238,22 +342,123 @@ class PathTests(unittest.TestCase):
 
 class SyntheticNativeTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("cc"), "C compiler not available")
+    def test_synthetic_commit_lifecycle_forwarding(self):
+        # The mock guards prove forwarding and ordering, not the production
+        # owner's eligibility rules or exactly-once behavior of guest writers.
+        harness = """#include "SLPS_025.30_decls.h"
+#include <assert.h>
+#include <setjmp.h>
+#include <string.h>
+static CPUState cpu, before;
+static unsigned active, stage, enters, finishes, finish_attempts, writes, interrupts;
+static unsigned pause_slice, events[128], count, rejected, latched_target;
+static jmp_buf failure;
+void note(unsigned x) { assert(count<128); events[count++]=x; }
+int psx_slice_block(CPUState* c,unsigned address,unsigned cost,int delay) {
+ assert(c==&cpu);
+ if(pause_slice==address){pause_slice=0;c->pc=address;return 1;}
+ return 0;
+}
+void psx_cyc_bb_defer_flush(void) { note(10); }
+void psx_check_interrupts_at(CPUState* c,unsigned target) {
+ assert(c==&cpu); ++interrupts; note(target);
+ if(target==before.gpr[31] && active) assert(stage==9 && finishes==1);
+}
+int srw_sfc_owned_admit(CPUState* c) { return 0; }
+int srw_sfc_owned_evasion(CPUState* c) { return 0; }
+int srw_sfc_owned_barrier(CPUState* c) { return 0; }
+int srw_sfc_owned_publish(CPUState* c) { return 0; }
+int srw_sfc_owned_commit_enter(CPUState* c) {
+ assert(c==&cpu); note(15);
+ if(!active)return 0;
+ if(stage!=7){rejected=1;longjmp(failure,1);}
+ assert(c->gpr[29]==before.gpr[29] && c->gpr[31]==before.gpr[31]);
+ ++enters;stage=8;return 1;
+}
+int srw_sfc_owned_commit_finish(CPUState* c,unsigned target) {
+ assert(c==&cpu); note(16); ++finish_attempts; latched_target=target;
+ if(!active)return 0;
+ if(stage!=8){rejected=2;longjmp(failure,1);}
+ assert(target==before.gpr[31] && c->gpr[29]==before.gpr[29]);
+ for(unsigned k=16;k<24;++k)assert(c->gpr[k]==before.gpr[k]);
+ assert(c->gpr[30]==before.gpr[30] && c->gpr[31]==before.gpr[31]);
+ ++finishes;stage=9;return 1;
+}
+static void wh(unsigned a,unsigned short b) { ++writes; note(100+a); }
+static void ww(unsigned a,unsigned b) { ++writes; note(100+a); }
+void func_800957A8(CPUState*);
+static void reset(unsigned enabled) {
+ memset(&cpu,0,sizeof(cpu));
+ for(unsigned k=0;k<32;++k)cpu.gpr[k]=k+100;
+ cpu.gpr[1]=0;cpu.gpr[29]=0x800ff000u;cpu.gpr[31]=0x80093528u;
+ cpu.write_half=wh;cpu.write_word=ww;before=cpu;
+ active=enabled;stage=7;enters=finishes=finish_attempts=writes=interrupts=0;
+ pause_slice=count=rejected=latched_target=0;
+}
+static void finish_from_resume(void) {
+ cpu.pc=0x80095824u;cpu.gpr[1]=0;func_800957A8(&cpu);
+}
+int main(void) {
+ /* Slice yield at entry cannot enter or complete the commit. */
+ reset(1);pause_slice=0x800957A8u;func_800957A8(&cpu);
+ assert(stage==7 && !enters && !finishes && !writes && !count);
+ /* A series of intermediate CPS returns remains unfinished indefinitely. */
+ func_800957A8(&cpu);assert(stage==8 && enters==1 && !finishes);
+ assert(cpu.pc==0x80090000u && writes==1);
+ cpu.gpr[1]=1;
+ for(unsigned i=0;i<8;++i){cpu.pc=0x80095824u;func_800957A8(&cpu);
+  assert(cpu.pc==0x80090004u && stage==8 && enters==1 && !finish_attempts && writes==1);}
+ /* Fresh fixture: tail slice does not finish; exact final tail does. */
+ reset(1);func_800957A8(&cpu);pause_slice=0x80095D30u;finish_from_resume();
+ assert(cpu.pc==0x80095D30u && stage==8 && enters==1 && !finish_attempts && writes==1);
+ count=0;func_800957A8(&cpu);
+ {unsigned expected[]={111,41,42,10,16,0x80093528u};
+  assert(count==6 && !memcmp(events,expected,sizeof(expected)));}
+ assert(stage==9 && enters==1 && finishes==1 && writes==2);
+ assert(cpu.pc==before.gpr[31] && latched_target==before.gpr[31]);
+ for(unsigned k=16;k<24;++k)assert(cpu.gpr[k]==before.gpr[k]);
+ assert(cpu.gpr[29]==before.gpr[29] && cpu.gpr[30]==before.gpr[30] && cpu.gpr[31]==before.gpr[31]);
+ /* Duplicate entry is forwarded to its guard before prologue/map stores. */
+ unsigned old_writes=writes,old_interrupts=interrupts;cpu.pc=0;
+ if(setjmp(failure)==0){func_800957A8(&cpu);assert(0);}
+ assert(rejected==1 && stage==9 && writes==old_writes && interrupts==old_interrupts);
+ /* Duplicate finish reaches its guard and cannot issue the final CPS return. */
+ rejected=0;cpu.pc=0x80095D30u;old_interrupts=interrupts;
+ if(setjmp(failure)==0){func_800957A8(&cpu);assert(0);}
+ assert(rejected==2 && stage==9 && finishes==1 && interrupts==old_interrupts && cpu.pc==0);
+ /* Reversed finish-before-enter is likewise forwarded, never silently closed. */
+ reset(1);memcpy(cpu.saved,cpu.gpr,sizeof(cpu.saved));cpu.pc=0x80095D30u;
+ if(setjmp(failure)==0){func_800957A8(&cpu);assert(0);}
+ assert(rejected==2 && stage==7 && !enters && !finishes && !interrupts && cpu.pc==0);
+ /* Disabled hooks return zero yet leave all original work and CPS flow intact. */
+ reset(0);func_800957A8(&cpu);assert(cpu.pc==0x80090000u && writes==1);
+ finish_from_resume();assert(cpu.pc==before.gpr[31] && writes==2 && stage==7);
+ assert(!enters && !finishes && finish_attempts==1 && latched_target==before.gpr[31]);
+ for(unsigned k=16;k<24;++k)assert(cpu.gpr[k]==before.gpr[k]);
+ assert(cpu.gpr[29]==before.gpr[29] && cpu.gpr[30]==before.gpr[30] && cpu.gpr[31]==before.gpr[31]);
+ return 0;
+}
+"""
+        with tempfile.TemporaryDirectory(prefix=".pure-commit-cps-", dir=HERE) as temporary:
+            directory = Path(temporary)
+            a, b = prep.patch_sources(*synthetic_sources())
+            for name, content in (("SLPS_025.30_decls.h", SYNTHETIC_HEADER),
+                                  ("a.c", a), ("b.c", b), ("test.c", harness)):
+                (directory / name).write_text(content)
+            for optimization in ("-O0", "-O2"):
+                command = [shutil.which("cc"), "-std=c11", "-DPSX_ENABLE_BLOCK_CYCLES", optimization,
+                           str(directory / "a.c"), str(directory / "b.c"), str(directory / "test.c"),
+                           "-o", str(directory / "pure-test")]
+                result = subprocess.run(command, text=True, capture_output=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                result = subprocess.run([str(directory / "pure-test")], text=True, capture_output=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+
+    @unittest.skipUnless(shutil.which("cc"), "C compiler not available")
     def test_synthetic_cps_order_and_publication(self):
         # Only this self-authored integration grammar is compiled. Real pinned
         # shards are neither read nor compiled by this test suite.
-        header = """#ifndef SYNTHETIC_HEADER
-#define SYNTHETIC_HEADER
-typedef struct CPUState {
-    unsigned pc, gpr[32];
-    void (*write_half)(unsigned,unsigned short);
-    void (*write_word)(unsigned,unsigned);
-} CPUState;
-void note(unsigned);
-int psx_slice_block(CPUState*,unsigned,unsigned,int);
-void psx_cyc_bb_defer_flush(void);
-void psx_check_interrupts_at(CPUState*,unsigned);
-#endif
-"""
+        header = SYNTHETIC_HEADER
         harness = """#include "SLPS_025.30_decls.h"
 #include <assert.h>
 #include <string.h>
@@ -267,6 +472,8 @@ int srw_sfc_owned_admit(CPUState* c) { assert(c==expected); note(11); return act
 int srw_sfc_owned_evasion(CPUState* c) { assert(c==expected); assert(c->gpr[31]==0x80094624u); note(12); return active; }
 int srw_sfc_owned_barrier(CPUState* c) { assert(c==expected); assert(c->gpr[31]==0x80094D40u); note(13); return active; }
 int srw_sfc_owned_publish(CPUState* c) { assert(c==expected); note(14); if(active)c->gpr[18]=321; return active; }
+int srw_sfc_owned_commit_enter(CPUState* c) { assert(c==expected); return active; }
+int srw_sfc_owned_commit_finish(CPUState* c,unsigned target) { assert(c==expected); return active; }
 static void wh(unsigned a,unsigned short b) { note(20+a); note(b); }
 static void ww(unsigned a,unsigned b) { note(30+a); note(b); }
 void func_8009426C(CPUState*);

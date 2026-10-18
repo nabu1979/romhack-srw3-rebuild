@@ -24,8 +24,11 @@ BLOCK_DIGESTS = {
     "80094618": "bbe67ad48e268aa5dc151f02fbbdbe191fda86c850448f60ff5ec5a46af6a9f2",
     "80094D24": "47fdb5e8430bf75a33b3da9fbfefb27b913e636830403bedde7ac4985d2203de",
     "80095194": "eca1d1102f0158496acc65c47b761eb29153355e3f3211af94e0e38eac99c14f",
+    "800957A8": "6cb94ab3f2f94cc78568d888858bdf9758aa9992420a422f8174e2ca93e0975d",
 }
 TAIL_SHA = "ee0bc4af724e8837182f4ae971586e32ac5c4a12fe2952d0449f65051f0fe380"
+COMMIT_TAIL_SHA = "20eaab71c32c71cb7e9158106f7a86a105bc6621bebf76ee48c27c4c9cf0cbea"
+COMMIT_FUNCTION_SHA = "5572321e5276aaedf98912adc298fa5c74cf0332762121fc772aedd79888d7b8"
 SOURCES = (
     "sfc-owned-trial/runtime_bridge.cpp", "sfc-owned-trial/owned_trial.cpp",
     "sfc-owned-packet/sfc_owned_packet.cpp",
@@ -72,9 +75,9 @@ def block(text, address):
     return text[start:start + following.start() + 1]
 
 
-def tail(text, name):
+def tail(text, name, address="80095758"):
     body = function(text, name)
-    start = unique(body, "block_80095758:\n", name + " tail")
+    start = unique(body, "block_" + address + ":\n", name + " tail")
     stop = body.find("    ;  /* label compatibility", start)
     require(stop >= 0, "Missing tail end: " + name)
     return body[start:stop]
@@ -99,6 +102,10 @@ def bypass(hook, continuation):
 
 
 ADMIT = "    (void)srw_sfc_owned_admit(cpu);\n"
+COMMIT_ENTER = "    (void)srw_sfc_owned_commit_enter(cpu);\n"
+COMMIT_FINISH = "    (void)srw_sfc_owned_commit_finish(cpu, _jt_80095DA4);\n"
+COMMIT_RETURN = ("    psx_check_interrupts_at(cpu, _jt_80095DA4);\n"
+                 "    cpu->pc = _jt_80095DA4; return;  /* CPS: jr $ra */\n")
 PUBLISH = """    if (srw_sfc_owned_publish(cpu)) {
 #ifdef PSX_ENABLE_BLOCK_CYCLES
         psx_cyc_bb_defer_flush();
@@ -111,19 +118,31 @@ PUBLISH = """    if (srw_sfc_owned_publish(cpu)) {
 
 def declarations(hooks):
     return BUILD_GUARD + "".join(
-        "extern int srw_sfc_owned_" + name + "(CPUState*);\n" for name in hooks
+        "extern int srw_sfc_owned_" + name + "(CPUState*" +
+        (", unsigned" if name == "commit_finish" else "") + ");\n" for name in hooks
     ) + "\n"
 
 
 def verify_structure(text136, text137, dispatch):
     require("srw_sfc_owned_" not in text136 + text137, "Input is already patched")
     for address, original in (("8009426C", text136), ("80094618", text136),
-                              ("80094D24", text137), ("80095194", text137)):
+                              ("80094D24", text137), ("80095194", text137),
+                              ("800957A8", text137)):
         require(sha(block(original, address).encode()) == BLOCK_DIGESTS[address],
                 "Semantic block differs: " + address)
-    for address, owner in (("8009426C", "8009426C"), ("80094624", "8009426C"),
+    commit = function(text137, "func_800957A8")
+    require(sha(commit.encode()) == COMMIT_FUNCTION_SHA, "Commit function differs")
+    require(sha(tail(text137, "func_800957A8", "80095D30").encode()) == COMMIT_TAIL_SHA,
+            "Commit final tail differs")
+    require(commit.count("/* CPS: jr $ra */") == 1, "Commit final return differs")
+    require(commit.count("/* CPS jal ->") == 7, "Commit intermediate transfers differ")
+    continuations = re.findall(r"case 0x([0-9A-F]+)u: goto block_\1;", commit)
+    require(len(continuations) == 48, "Commit continuation count differs")
+    dispatch_sites = (("8009426C", "8009426C"), ("80094624", "8009426C"),
                            ("80094D40", "80094C70"), ("80095194", "8009510C"),
-                           ("80095758", "80095468")):
+                           ("80095758", "80095468"), ("800957A8", "800957A8"))
+    dispatch_sites += tuple((address, "800957A8") for address in continuations)
+    for address, owner in dispatch_sites:
         pattern = (r"^    \{0x" + address + r"u, 0x[0-9A-F]+u, [0-9]+u, 1u, "
                    r"func_" + owner + r"\},$")
         require(len(re.findall(pattern, dispatch, re.M)) == 1,
@@ -151,8 +170,8 @@ def patch_sources(text136, text137):
     require("srw_sfc_owned_" not in text136 + text137, "Input is already patched")
     additions136 = (declarations(("admit", "evasion")), ADMIT,
                     bypass("evasion", "80094624"))
-    additions137 = (declarations(("barrier", "publish")),
-                    bypass("barrier", "80094D40"), PUBLISH)
+    additions137 = (declarations(("barrier", "publish", "commit_enter", "commit_finish")),
+                    bypass("barrier", "80094D40"), PUBLISH, COMMIT_ENTER, COMMIT_FINISH)
     a = insert_at(text136, INCLUDE, additions136[0], True, "shard136 include")
     a = insert_at(a, slice_anchor("8009426C", 33), ADMIT, True, "admission slice")
     # Scope CPS anchor uniqueness to the owned caller, then replace that whole
@@ -167,6 +186,14 @@ def patch_sources(text136, text137):
                      False, "barrier transfer")
     b = b.replace(original_body, body, 1)
     b = insert_at(b, slice_anchor("80095194", 12), PUBLISH, True, "publish slice")
+    original_body = function(b, "func_800957A8")
+    body = insert_at(original_body, slice_anchor("800957A8", 28), COMMIT_ENTER,
+                     True, "commit entry slice")
+    # Only the unique final JR tail closes lifecycle. Intermediate CPS returns
+    # and every original commit store remain untouched. Use the already latched
+    # target, after the original delay slot and flush, before interrupt polling.
+    body = insert_at(body, COMMIT_RETURN, COMMIT_FINISH, False, "commit final return")
+    b = b.replace(original_body, body, 1)
     for original, patched, additions in ((text136, a, additions136),
                                          (text137, b, additions137)):
         restored = patched
@@ -200,12 +227,19 @@ def verify(boot, shard136, shard137, dispatch):
         "original_dispatch_sha256": DISPATCH_SHA,
         "semantic_block_sha256": BLOCK_DIGESTS,
         "main_and_alias_tail_sha256": TAIL_SHA,
+        "commit_function_sha256": COMMIT_FUNCTION_SHA,
+        "commit_final_tail_sha256": COMMIT_TAIL_SHA,
         "patched_shard136_sha256": sha(patched[0].encode()),
         "patched_shard137_sha256": sha(patched[1].encode()),
-        "semantic_sites": ["8009426C", "8009461C", "80094D38", "80095194"],
+        "semantic_sites": ["8009426C", "8009461C", "80094D38", "80095194", "800957A8", "80095DA4"],
         "dispatch_unchanged": True, "all_original_bytes_retained": True,
         "original_instruction_store_counts": [len(stores(text136)), len(stores(text137))],
         "main_alias_tail_identical": True, "cps_dispatch_verified": True,
+        "commit_original_store_count": len(stores(function(text137, "func_800957A8"))),
+        "commit_intermediate_cps_transfers_retained": 7,
+        "commit_dispatch_sites_verified": 49,
+        "commit_finish_uses_latched_return": True,
+        "commit_finish_after_delay_and_flush_before_interrupt_check": True,
         "input_unchanged": True, "generated_source_written": False,
         "scope": "static source verification; no build or game execution",
     }

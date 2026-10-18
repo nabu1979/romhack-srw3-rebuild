@@ -48,6 +48,24 @@ An earlier run stopped with exit86 before publication because two prepared-field
 guards used incorrect PS1 field interpretations. Those were corrected against
 the existing generated/static source and the feature was rebuilt; the failed
 run remains preserved privately. Original normal executable and state7 hashes
-remained unchanged. The new SFC-owned feature has not yet been tested on ARM.
+remained unchanged. The later ARM critical test is recorded below.
 Full campaign mapping, production RNG/save lifecycle, range/cost integration,
 exact resource-writer counts and animation skip remain incomplete.
+
+The same four-site trial also completed the critical fixture on AArch64 under
+official Debian QEMU user mode: visible GM250/900, enemy86/800, then next enemy
+response prompt with GM250/900 and EN80/80, process exit0. See arm-run-validation.json.
+The first attempt failed before game execution on a mods symlink; preserving the
+symlink and copying the normal mods directory into the private output allowed
+startup. This is not physical handheld validation or unrestricted campaign support.
+
+## Six-site original commit lifecycle
+
+The next isolated revision adds guards at the normal commit entry and tail,
+keeping the original stores, continuations and register behavior. All three
+x86-64 fixtures completed their original commit tail exactly once, returned to
+the next manual-response prompt, and exited0. See lifecycle-native-validation.json.
+The single-use terminal state continues to block save/rewind and a second
+exchange; this is not a campaign-ready feature. The ARM64 build of the same
+revision is recorded in arm-lifecycle-build-validation.json; its separate
+normal-hit runtime test is in progress and is not yet counted as passed.

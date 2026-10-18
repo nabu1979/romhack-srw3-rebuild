@@ -46,7 +46,8 @@ constexpr const char* boot_sha="2c8fb04e5229702a09d02b81001faf8eea4740c92dd00672
 // The source pin, raw mounts and narrow builder profile establish both weapons
 // at admission; prepared-buffer guards are subsequent consistency assertions.
 constexpr unsigned static_spans[]={0x21458,0x664,0x27e6c,0x644,0x2bd58,0x14d0,
-  0x253dc,58,0x2b3b9,31,0x308e0,17,0x25096,62,0x29fe7,49,0x30627,17};
+  0x253dc,58,0x2b3b9,31,0x308e0,17,0x25096,62,0x29fe7,49,0x30627,17,
+  0x11de2c,4,0x122770,8,0x11e4f,2,0x11eee,2};
 [[noreturn]] void stop(const char* site,const char* why) noexcept {
  std::printf("SRW_SFC_OWNED rejected site=%s reason=%s; no PS1 fallback\n",site,why);
  std::fflush(stdout);std::_Exit(86);
@@ -122,5 +123,13 @@ extern "C" int srw_sfc_owned_publish(CPUState* cpu) noexcept {
   if((unsigned(m.bytes[a])|(unsigned(m.bytes[a+1])<<8))!=p.flags)stop("publish","store failed");
   cpu->gpr[18]=p.damage;state=next;
   std::printf("SRW_SFC_OWNED published direction=%u flags=%u damage=%u; original stores/commit follow\n",p.direction,p.flags,p.damage);std::fflush(stdout);
+ });
+}
+extern "C" int srw_sfc_owned_commit_enter(CPUState* cpu) noexcept {
+ return call(cpu,"commit-enter",[&]{checked(commit_enter(memory(),cpu->gpr,state),"commit-enter");});
+}
+extern "C" int srw_sfc_owned_commit_finish(CPUState* cpu,unsigned latched_return) noexcept {
+ return call(cpu,"commit-finish",[&]{checked(commit_finish(memory(),cpu->gpr,latched_return,state),"commit-finish");
+  std::puts("SRW_SFC_OWNED original commit tail complete; single-use terminal; save/rewind blocked");std::fflush(stdout);
  });
 }

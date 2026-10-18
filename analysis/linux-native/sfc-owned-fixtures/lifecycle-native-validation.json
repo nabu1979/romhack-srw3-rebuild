@@ -1,0 +1,53 @@
+{
+  "binary_sha256": "8cf2f0c50490039adaa9160880f94f58ee5333390eafc02339032d14e3a26ff0",
+  "scope": "Six-site single fixed exchange completion lifecycle; state9 terminal; no campaign/save unlock",
+  "runs": [
+    {
+      "run": "owned-native-run005",
+      "fixture": "ordinary_hits",
+      "expected_gm_hp": 575,
+      "feature_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7 profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=3 damage=325; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=2 damage=357; original stores/commit follow",
+        "SRW_SFC_OWNED original commit tail complete; single-use terminal; save/rewind blocked"
+      ],
+      "normal_commit_tail_complete": true,
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_prompt_frame100_sha256": "76f8d8f0aa961912d9cddeb377871b9f9fff75f86eb203bcc6b5101f1f7cc4de"
+    },
+    {
+      "run": "owned-native-run006",
+      "fixture": "both_critical",
+      "expected_gm_hp": 250,
+      "feature_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=a2a1a3628ba1369fe1662826ee115056652427ee7612e3dbda89ef358369e81b profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=7 damage=650; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=6 damage=714; original stores/commit follow",
+        "SRW_SFC_OWNED original commit tail complete; single-use terminal; save/rewind blocked"
+      ],
+      "normal_commit_tail_complete": true,
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_prompt_frame100_sha256": "5a3e98cfc9a420bd8cd6c71c5bff2869a45e0d8edfbfe65bf59389f6f174ea2e"
+    },
+    {
+      "run": "owned-native-run007",
+      "fixture": "both_miss",
+      "expected_gm_hp": 900,
+      "feature_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=e65bf027cd08756cdd981cae26de0272197009f5d9952cc8e713eea278cf2678 profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=1 damage=0; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=0 damage=0; original stores/commit follow",
+        "SRW_SFC_OWNED original commit tail complete; single-use terminal; save/rewind blocked"
+      ],
+      "normal_commit_tail_complete": true,
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_prompt_frame100_sha256": "fa9ed5063f263348dfa5558497c33cdddafa886c1b3a7fc147166de4175cfdd1"
+    }
+  ],
+  "miss_pending": false,
+  "arm_new_lifecycle_pending": true
+}

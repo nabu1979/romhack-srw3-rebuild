@@ -1,0 +1,63 @@
+{
+  "scope": "Post-build staging helper correction; no relink or game run",
+  "observed_failure": "Parent reported initial ARM launch exit 1: cannot create mods directory: Not a directory",
+  "cause_status": "Underlying QEMU/filesystem/symlink cause is unconfirmed. Only the failing top-level mods symlink and successful real-directory workaround are observed.",
+  "helper": "public/sfc-owned-fixtures/build_arm_trial.py",
+  "original_build_helper_sha256": "9c169ae649974ad6ab3252cc39ac04323935ddef001bd9096ea54af49903a4e9",
+  "updated_helper_sha256": "41d60965cb3968eb4d5e5bddb1a166bd5da002cbb62c4c438a6b2fa919290d00",
+  "behavior_change": "Future outputs copy normal/mods with shutil.copytree into an independent real directory; assets/bios/psx_execution keep their previous symlinks.",
+  "existing_trial_recovery": "Parent retained prior link as mods.original-symlink, then copied the normal mods directory. This worker did not change the live trial tree.",
+  "existing_trial_mods_is_real_directory": true,
+  "preserved_original_mods_symlink": true,
+  "tests": {
+    "scope": "synthetic staging only; no real baseline, compiler or game changes",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "helper_sha256": "41d60965cb3968eb4d5e5bddb1a166bd5da002cbb62c4c438a6b2fa919290d00"
+  },
+  "normal_inputs_checked": 457,
+  "normal_input_changes": [],
+  "normal_binary_sha256": "f71379cf424d2951fc3558c46090d8b8fc24226e87a3f03aae095f760e1f47a9",
+  "trial_binary_sha256": "9a2a15d621c90f568a98330203833b8b22d524687c08e2d32c5cfdfff3f136fb",
+  "trial_binary_unchanged": true,
+  "current_sources_differ_from_build_snapshot": [
+    {
+      "path": "public/sfc-owned-fixtures/build_arm_trial.py",
+      "build_time_sha256": "9c169ae649974ad6ab3252cc39ac04323935ddef001bd9096ea54af49903a4e9",
+      "current_sha256": "41d60965cb3968eb4d5e5bddb1a166bd5da002cbb62c4c438a6b2fa919290d00"
+    },
+    {
+      "path": "public/sfc-owned-trial/backend_ranges.hpp",
+      "build_time_sha256": "14312b9eccb0725ce064e303df50327b4217fbee07ea3b8f5885c9eadd20404c",
+      "current_sha256": "ee4a0638340594c6e3e0080ed8ba0dff259f603fe8878b799efc9e7fdc4e5810"
+    },
+    {
+      "path": "public/sfc-owned-trial/owned_trial.cpp",
+      "build_time_sha256": "b3d5f47149db88409284f77869609b16a5d2ddf68112ea93ec26056517c48fe6",
+      "current_sha256": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3"
+    },
+    {
+      "path": "public/sfc-owned-trial/owned_trial.hpp",
+      "build_time_sha256": "ddb9c01a83d5b909da2747c29bca655e1caa3ff01ab402461df5745d6424ef40",
+      "current_sha256": "cd66b0e1bd229e50800617dce7d422de52189862d45e9a9aba1f39f1555c4e87"
+    },
+    {
+      "path": "public/sfc-owned-trial/prepare_owned_source.py",
+      "build_time_sha256": "5d360dfe7bb6623c63a245251b1ce92be00caa72bac69e91a063146130bd6277",
+      "current_sha256": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059"
+    },
+    {
+      "path": "public/sfc-owned-trial/runtime_bridge.cpp",
+      "build_time_sha256": "3c2fed858ce674e1afe355c5f8d1fc6728822206e2348e989266dfe941fe7b68",
+      "current_sha256": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e"
+    }
+  ],
+  "source_difference_note": "Parent confirmed the five SFC-owned file changes are intentional next-stage six-site commit-lifetime work. The existing 9a2a15 trial and its preserved build hashes describe the four-site revision. No new ARM rebuild was requested or performed.",
+  "build_time_inventory_preserved": true,
+  "game_run_by_this_worker": false,
+  "github_operation": false,
+  "existing_trial_revision": "four-site",
+  "new_source_revision_parent_report": "six-site commit lifetime"
+}

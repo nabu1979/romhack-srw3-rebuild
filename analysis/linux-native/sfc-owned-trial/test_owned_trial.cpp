@@ -13,7 +13,7 @@ namespace {
 unsigned checks=0;
 void check(bool b,const char* why){++checks;if(!b)throw std::runtime_error(why);}
 template<class T> bool same(const T&a,const T&b){return std::memcmp(&a,&b,sizeof(T))==0;}
-constexpr unsigned c=0x801fe840u,entry=c+0x7c0,ra=0x800c1234u;
+constexpr unsigned c=0x801fe840u,entry=c+0x7c0,ra=0x80093528u;
 constexpr unsigned slots[2]={62,7},rows[2]={22,9},hp[2]={800,900},en[2]={91,80},ws[2]={1,2},weapons[2]={825,784};
 constexpr unsigned ds[4]={0x8015a428u,0x801557c0u,0x8015d948u,0x80156278u};
 struct Fixture {
@@ -66,6 +66,17 @@ struct Fixture {
   put(u+0x1f4,0x80094a00u,4);put(u+0x1fc,ds[2*(1-i)],4);put(u+0x208,c+0x1d0,4);put(u+0x20c,c+0x6e0,4);put(u+0x210,c+0x380,4);put(u+0x214,c+0x710,4);put(u+0x218,255,4);put(u+0x1c8,255);put(g[19],i==0?1u:0u,2);
  }
  void to_p(unsigned i){at_e(i);check(evasion(memory(),g.data(),state)==Error::none,"evasion");at_b(i);check(barrier(memory(),g.data(),state)==Error::none,"barrier");at_p(i);}
+ void at_commit(){g[29]=entry;g[31]=ra;g[2]=0x800957a8u;g[3]=0x80122760u;
+  put(entry+0x10,0x80069af4u,4);put(0x8013bf78u,0x80011eefu,4);put(0x80011eeeu,0x0589,2);
+  put(0x8011de2cu,0x800934f4u,4);put(0x80122770u,0x8009426cu,4);put(0x80122774u,0x800957a8u,4);
+  for(unsigned k=0;k<8;++k)g[16+k]=0x13570000u+k;
+  g[30]=0x24681234u;
+ }
+ void model_commit_tail(){const auto& p=state.commit;
+  for(unsigned i=0;i<2;++i){put(p.robots[i]+22,hp[i]-state.packets[1-i].arithmetic.damage_result,2);put(p.units[i]+4,0x20001234u,4);}
+  for(unsigned k=0;k<8;++k){g[16+k]=p.saved[k];put(entry-0x28+4*k,p.saved[k],4);}
+  g[30]=p.saved[8];put(entry-8,p.saved[8],4);put(entry-4,ra,4);g[29]=entry;g[31]=ra;g[2]=0x6001;
+ }
 };
 void reject_admit(Fixture f){const auto ram=f.ram;const auto g=f.g;const auto s=f.state;check(admit(f.memory(),f.g.data(),f.source,f.state)!=Error::none,"must reject admit");check(f.ram==ram&&f.g==g&&same(f.state,s),"admit atomicity");}
 void reject_hook(Fixture f,unsigned hook,Error expected=Error::none){const auto ram=f.ram;const auto g=f.g;const auto s=f.state;State next{};Publication p{55,66,77,88};const auto old=next;const auto po=p;
@@ -79,6 +90,48 @@ void lifecycle(unsigned mode){Fixture f(mode);auto rng=f.state.owner.rng;const a
   f.put(p.result_address,p.flags,2);f.put(p.result_address+4,p.damage,2);f.put(p.result_address+2,p.damage,2);
  }
  check(f.state.stage==7&&f.state.owner.phase==owner::Phase::published_1,"issued pair phase");reject_hook(f,2);reject_admit(f);
+ f.at_commit();const auto before_ram=f.ram;const auto before_g=f.g;const auto before_owner=f.state.owner;
+ check(commit_enter(f.memory(),f.g.data(),f.state)==Error::none,"commit entry");
+ check(f.state.stage==8&&f.state.commit.active&&owner::equal(f.state.owner,before_owner)&&f.ram==before_ram&&f.g==before_g,"entry host-only");
+ f.model_commit_tail();const auto tail_ram=f.ram;const auto tail_g=f.g;const auto committed_rng=f.state.owner.rng;
+ check(commit_finish(f.memory(),f.g.data(),ra,f.state)==Error::none,"commit tail");
+ check(f.state.stage==9&&!f.state.commit.active&&f.state.owner.phase==owner::Phase::idle&&f.state.owner.last_ticket==1,"single-use terminal");
+ check(f.ram==tail_ram&&f.g==tail_g&&same(f.state.owner.rng,committed_rng),"finish guest/RNG immutable");
+ check(f.state.owner.binding.source==before_owner.binding.source&&f.state.owner.binding.rules==before_owner.binding.rules&&f.state.owner.binding.mapping==before_owner.binding.mapping,"finish binding retained");
+ check(owner::equal(f.state.owner.transaction.identity,owner::Identity{}),"finish transaction cleared");reject_admit(f);
+}
+Fixture issued(){Fixture f;f.admitted();for(unsigned i=0;i<2;++i){f.to_p(i);State next{};Publication p{};check(prepare_publication(f.memory(),f.g.data(),f.state,next,p)==Error::none,"issued fixture");f.state=next;f.put(p.result_address,p.flags,2);f.put(p.result_address+2,p.damage,2);f.put(p.result_address+4,p.damage,2);}f.at_commit();return f;}
+void reject_commit(Fixture f,bool tail,unsigned target=ra){const auto ram=f.ram;const auto g=f.g;const auto s=f.state;
+ check((tail?commit_finish(f.memory(),f.g.data(),target,f.state):commit_enter(f.memory(),f.g.data(),f.state))!=Error::none,"must reject commit hook");
+ check(f.ram==ram&&f.g==g&&same(f.state,s),"commit rejection atomicity");}
+void commit_rejections(){
+ auto base=issued();reject_commit(base,true);
+ for(unsigned reg:{29u,31u,2u,3u}){auto x=base;x.g[reg]++;reject_commit(x,false);}
+ for(unsigned addr:{entry+0x10,0x8013bf78u,0x8011de2cu,0x80122770u,0x80122774u}){auto x=base;x.put(addr,0,4);reject_commit(x,false);}
+ for(unsigned addr:{0x80011eeeu,0x80011eefu,0x8013bffcu,0x8013bffdu,0x8013c0acu,0x8013c0adu}){auto x=base;x.put(addr,0);reject_commit(x,false);}
+ for(unsigned addr:{0x8013bd28u,0x8013bd34u,0x8013bd38u,0x80150cf0u,0x8013bd3cu}){auto x=base;x.put(addr,0x800a0000u,4);reject_commit(x,false);}
+ for(unsigned i=0;i<2;++i){
+  for(unsigned addr:{0x80010000u+16*slots[i]+2,0x80010000u+16*slots[i]+8,0x80040000u+30*rows[i],0x80040000u+30*rows[i]+16,0x80050000u+12*rows[i]}){auto x=base;x.put(addr,0);reject_commit(x,false);}
+  for(unsigned off:{0u,2u}){auto x=base;x.put((i?0x8013c108u:0x8013c110u)+off,999,2);reject_commit(x,false);}
+  auto x=base;x.state.packets[i].arithmetic.damage_result++;reject_commit(x,false);
+ }
+ for(unsigned stage:{0u,1u,3u,6u,8u,9u}){auto x=base;x.state.stage=stage;reject_commit(x,false);}
+ {auto x=base;x.state.owner.last_ticket++;reject_commit(x,false);x=base;x.state.owner.transaction.identity.caller_ra++;reject_commit(x,false);x=base;x.state.owner.binding.rules[0]^=1;reject_commit(x,false);}
+ check(commit_enter(base.memory(),base.g.data(),base.state)==Error::none,"enter for rejection fixtures");
+ reject_commit(base,false);reject_commit(base,true); // No guest-tail effects: not complete.
+ auto before=base.state;check(base.state.stage==8&&owner::equal(base.state.owner,before.owner),"interrupted stage remains active");
+ base.model_commit_tail();
+ for(unsigned reg:{29u,31u,2u,16u,17u,18u,19u,20u,21u,22u,23u,30u}){auto x=base;x.g[reg]++;reject_commit(x,true);}
+ reject_commit(base,true,ra+4);
+ for(unsigned addr:{entry-4,entry-8,entry-0x28,entry+0x10,0x8013bf78u}){auto x=base;x.put(addr,0,4);reject_commit(x,true);}
+ for(unsigned i=0;i<2;++i){auto x=base;x.put(x.state.commit.robots[i]+22,hp[i],2);reject_commit(x,true);
+  x=base;x.put(x.state.commit.units[i]+4,0,4);reject_commit(x,true);
+  x=base;x.put(x.state.commit.results[i]+2,0xffff,2);reject_commit(x,true);
+  x=base;x.state.commit.robots[i]+=30;reject_commit(x,true);
+ }
+ {auto x=base;x.state.commit.identity.ticket++;reject_commit(x,true);x=base;x.state.commit.rng.words[0]^=1;reject_commit(x,true);x=base;x.state.commit.active=false;reject_commit(x,true);}
+ check(commit_finish(base.memory(),base.g.data(),ra,base.state)==Error::none,"valid tail after all rejections");
+ reject_commit(base,true);reject_commit(base,false);reject_admit(base);
 }
 void rejections(){
  for(unsigned result:{0x8013c110u,0x8013c108u}){Fixture f;f.put(result,0x8000,2);reject_admit(f);}
@@ -120,7 +173,7 @@ void rejections(){
 }
 void all_pointers(){for(unsigned ptr=0;ptr<128;ptr+=2){Fixture f;resolution::RngState rng{};for(unsigned k=0;k<64;++k)rng.words[k]=static_cast<unsigned short>(k*997u+ptr);rng.byte_pointer=ptr;f.state=State{};check(initialize(f.state,rng)==Error::none,"pointer init");f.admitted();check(same(f.state.owner.rng,rng),"pointer local RNG");unsigned draws=0;for(unsigned i=0;i<2;++i){const auto& p=f.state.packets[i];draws+=p.resolution.draw_count;check(p.arithmetic.damage_result<hp[1-i],"all draws nonlethal");if(p.resolution.hit)check(p.resolution.critical_threshold==(i==0?3u:1u),"all threshold");}check(draws>=2&&draws<=4,"draw count");}}
 void backend_ranges(){
- check(native_range_count==17,"complete native range table");
+ check(native_range_count==21,"complete native range table");
  check(!forced_native_overlap(0,0),"inactive forced span");
  for(unsigned k=0;k<2*native_range_count;k+=2){
   unsigned lo=native_ranges[k],hi=lo+native_ranges[k+1];
@@ -146,6 +199,11 @@ void backend_ranges(){
    contained|=closure[k]>=native_ranges[j]&&closure[k]+closure[k+1]<=native_ranges[j]+native_ranges[j+1];
   check(contained,"complete transitive builder function extent");
  }
+ constexpr unsigned commit_closure[]={0x934f4,0x44,0x79fc4,0x10c,0x7cc54,0xd4,0x7cea4,0x36c,0x7d210,0x1cc,0xb61d4,0xa8};
+ for(unsigned k=0;k<12;k+=2){bool contained=false;
+  for(unsigned j=0;j<2*native_range_count;j+=2)contained|=commit_closure[k]>=native_ranges[j]&&commit_closure[k]+commit_closure[k+1]<=native_ranges[j]+native_ranges[j+1];
+  check(contained,"commit dependency full extent");
+ }
 }
 }
-int main(){try {for(unsigned mode=0;mode<3;++mode)lifecycle(mode);rejections();all_pointers();backend_ranges();std::cout<<"PASS "<<checks<<" synthetic checks; no game execution\n";return 0;}catch(const std::exception&e){std::cerr<<"FAIL after "<<checks<<": "<<e.what()<<'\n';return 1;}}
+int main(){try {for(unsigned mode=0;mode<3;++mode)lifecycle(mode);rejections();all_pointers();backend_ranges();commit_rejections();std::cout<<"PASS "<<checks<<" synthetic checks; no game execution\n";return 0;}catch(const std::exception&e){std::cerr<<"FAIL after "<<checks<<": "<<e.what()<<'\n';return 1;}}

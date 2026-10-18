@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "ARM64 under official Debian QEMU user mode; single neutral fixed critical exchange, explicit synthetic RNG",
+  "binary_sha256": "9a2a15d621c90f568a98330203833b8b22d524687c08e2d32c5cfdfff3f136fb",
+  "source_version": "4-site trial before commit lifecycle extension",
+  "fixture_sha256": "a2a1a3628ba1369fe1662826ee115056652427ee7612e3dbda89ef358369e81b",
+  "publication_lines": [
+    "SRW_SFC_OWNED fixture-v1 rng_sha256=a2a1a3628ba1369fe1662826ee115056652427ee7612e3dbda89ef358369e81b profile=sfc_owned_ps1_selected_actions_fixed_v1",
+    "SRW_SFC_OWNED published direction=0 flags=7 damage=650; original stores/commit follow",
+    "SRW_SFC_OWNED published direction=1 flags=6 damage=714; original stores/commit follow"
+  ],
+  "visible": {
+    "frame180": "GM250/900",
+    "frame400": "enemy86/800 and GM250/900",
+    "frame620": "next enemy response prompt GM250/900 EN80/80"
+  },
+  "exit0": true,
+  "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+  "first_attempt": "run001 exited1 before game: mods symlink path rejected by old runtime filesystem. Original symlink retained under another private name and normal mods copied into private output; no original mods changed.",
+  "screen_sha256": {
+    "frame_180.png": "1d1f16223a13c948969bc850988f87bf80271ed60c39fd28ad1933f0ec8e5536",
+    "frame_400.png": "b484be119ccf598bc5d0743f3f6b441c70a0ad6ad390c298380c96e3b3786dce",
+    "frame_620.png": "d75ca38b2f7e0d78bed33394521daa91ad0c94f17ab13e99280393c48ad695be",
+    "frame_700.png": "b838c7719fee1dac987693f3dbdc1dcbc055d0bb83f1241f668a633830cb8d62"
+  },
+  "physical_handheld_verified": false,
+  "remaining": [
+    "general campaign mappings",
+    "production RNG/save lifecycle",
+    "range/cost full integration",
+    "animation skip",
+    "exact resource writer counts"
+  ]
+}

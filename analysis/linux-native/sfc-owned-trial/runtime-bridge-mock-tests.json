@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "case_count": 21,
+  "case_count": 29,
   "cases": [
     {
       "case": "compile guard PSX_OVERLAY_DLL_BUILD",
@@ -15,11 +15,11 @@
       "rejected": true
     },
     {
-      "case": "unset profile preserves CPU/RAM for all four hooks",
+      "case": "unset profile preserves CPU/RAM for all six hooks",
       "exit": 0
     },
     {
-      "case": "empty profile preserves CPU/RAM for all four hooks",
+      "case": "empty profile preserves CPU/RAM for all six hooks",
       "exit": 0
     },
     {
@@ -85,14 +85,46 @@
     {
       "case": "hook 3: wrong-size synthetic file fail-stop",
       "exit": 86
+    },
+    {
+      "case": "hook 4: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 4: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 4: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 4: wrong-size synthetic file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 5: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 5: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 5: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 5: wrong-size synthetic file fail-stop",
+      "exit": 86
     }
   ],
   "compiled_real_bridge": true,
   "real_runtime_cpu_header": true,
   "runtime_header_sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
   "component_sha256": {
-    "public/sfc-owned-trial/runtime_bridge.cpp": "3c2fed858ce674e1afe355c5f8d1fc6728822206e2348e989266dfe941fe7b68",
-    "public/sfc-owned-trial/owned_trial.cpp": "b3d5f47149db88409284f77869609b16a5d2ddf68112ea93ec26056517c48fe6",
+    "public/sfc-owned-trial/runtime_bridge.cpp": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e",
+    "public/sfc-owned-trial/owned_trial.cpp": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3",
     "public/sfc-owned-packet/sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
     "public/sfc-exchange-state/sfc_exchange_state.cpp": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff",
     "public/sfc-rng-wire/sfc_rng_wire.cpp": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e",
