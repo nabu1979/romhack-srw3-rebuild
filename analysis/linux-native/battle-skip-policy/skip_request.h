@@ -1,6 +1,9 @@
 #ifndef SRW3_SKIP_REQUEST_H
 #define SRW3_SKIP_REQUEST_H
 #include <stdint.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
 /* Host-owned, ephemeral request only. No guest memory, RNG, timers or results. */
 #define SRW3_INPUT_SQUARE UINT16_C(0x8000)
 typedef struct {
@@ -19,4 +22,7 @@ int srw3_skip_sample(Srw3SkipRequest *s, uint64_t epoch, uint64_t battle,
  * It grants one animation-only request, not authority to skip calculation. */
 int srw3_skip_consume(Srw3SkipRequest *s, uint64_t epoch, uint64_t battle,
                      uint64_t prompt);
+#ifdef __cplusplus
+}
+#endif
 #endif
