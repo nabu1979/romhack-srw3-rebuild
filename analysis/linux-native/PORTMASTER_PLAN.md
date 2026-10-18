@@ -16,8 +16,9 @@
 1. **描画:** gpu_gl_renderer.cはdesktop GLSL 330を使い、main.cppはcore 3.3 contextを要求。PortMasterのGLES2環境でそのまま成立するとは言えない。runtime.cmakeはGL rendererを無条件にsourceへ含め、GLライブラリを探索・linkするため、設定をsoftwareにするだけではELFのGL依存を除去できない。
 2. **最小構成案:** SDL2、Vulkan OFF、追加launcher UI OFFでsoftware GPUのSDL表示を先に試す。必要ならOpenGL backendをbuild時に外すoptionと同じ公開APIを持つstubを実装し、GL header/link依存を完全に切り離す。SDL_RendererのGLES2/KMSDRM経路とsoftware GPUの実機性能は未検証。
 3. **ARM ABI:** overlay_toolchain/compile_overlays.pyはx64/arm64/x86を区別するが32bit ARMはunknownとなる。ARM32は独立した対応作業・検証が必要。クロスbuildでhostのplatform.machine()がcache ABIに混ざらないこと、runtime側ABIとの一致を確認する。
-4. **設定・保存:** settings.tomlはexe隣接を基準とし、memcard_dirはgame root相対で扱われる経路がある。XDG変数だけで保存先変更が完了すると仮定しない。読み書きする全パスを実測し、更新で本人saveを失わせない。
-5. **ライセンス:** PolyForm Noncommercialと上流provenance議論は継続確認。PortMaster形式での本人利用と、公開カタログ登録・第三者配布の可否は別。
+4. **ARM向けrelease工具:** tools/release_stage.pyはLinux Python配布URLとmusl header準備のARCHをx86_64固定にしている。上流release梱包をそのままaarch64へ流用しない。TinyCC自動処理案を選ぶ場合、ARM向けPython/TCC/libtcc1.a/libc headersの版・ABI・権利を揃える。runtime/src/psx_fiber.cのuintptr_t上位32bit結合もARM32では未定義動作候補で、別検証を要する。
+5. **設定・保存:** settings.tomlはexe隣接を基準とし、memcard_dirはgame root相対で扱われる経路がある。XDG変数だけで保存先変更が完了すると仮定しない。読み書きする全パスを実測し、更新で本人saveを失わせない。
+6. **ライセンス:** PolyForm Noncommercialと上流provenance議論は継続確認。PortMaster形式での本人利用と、公開カタログ登録・第三者配布の可否は別。
 
 ## 配布レイアウト候補
 
