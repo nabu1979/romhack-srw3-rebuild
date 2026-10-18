@@ -1,0 +1,58 @@
+{
+  "schema": "srw3-visual-game-v6-validation",
+  "scope": "authored_decoder_and_linked_bridge_fake_host_only_no_guest_execution",
+  "tests": {
+    "python_normal": 13,
+    "python_optimized": 13,
+    "header_syntax": [
+      "C11",
+      "C++17"
+    ],
+    "variants": [
+      "O0",
+      "O2",
+      "O2_NDEBUG",
+      "UBSan",
+      "ASan_UBSan"
+    ],
+    "decoder_checks_each": 1834,
+    "linked_bridge_checks_each": 856,
+    "asan_detect_leaks": false
+  },
+  "changes": [
+    "commit_entry_and_normal_tail_depth7_prefix6_return11E8A",
+    "original_05_cleanup_call_and_F000_positive_fixture",
+    "precleanup51_reset_tested_separately"
+  ],
+  "runtime_required": "visual-skip-runtime-v4; unchanged ABI and runtime objects",
+  "real_guest_status": "pending_parent_build_and_feature_trial; v5_square006_begin1_normal_end0_cancel1_not_success",
+  "v5_retained": {
+    "test_title_decoder.cpp": "cafbe30d4c61cdcfa4c79b82f513e49f39f516aa9a11d4cb9381464ab61ba061",
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "test_prepare_game.py": "bdc680b791909f1b9933e592ed12dc3e31a5860266147e5ce60906ae9e78e865",
+    "title_decoder.h": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb",
+    "tests.log": "04fc3f9a2b94301c66d62b4309d6b2fa672b45cfaf9327b187b04e3ff900eed2",
+    "source-verification.json": "e72407ca82bce63e3d4518108519bcc4322123f84294b13f7cc8b2277e07bf87",
+    ".gitignore": "cac9b2270f3acc7fdcff18fbd2416bf2360a4dfb1bb49b28c2b29a103a1fb75e",
+    "title_decoder.cpp": "3e5fcc1810ed5467e76159720f428efaeb7756397aeac2cdb7acc6840f123c69",
+    "README.md": "196f3d442d601a39303f8c95207de2551a689ec1def10e47c8aaa4d5b8d6c623",
+    "validation.json": "467629e1263d6720ba13fc3b9c8eb905152a19b1a2d11a28fc99c8f47c15d8d7",
+    "runtime_bridge.cpp": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7",
+    "prepare_game.py": "d7db34425424fd92b319dbf5cf13060b2b6d480364a07a29fa72a261d00554f3",
+    "run_tests.sh": "c9cf4724735f09272e0695e22894a37d32b9e7e716cc307366bbf1a14f79b32f"
+  },
+  "sources": {
+    "test_title_decoder.cpp": "b33944d49fc23fcf7dffc5ae6b8300a643572061b5cc31f1d2108bc36bcfc687",
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "test_prepare_game.py": "afc0b2e348f93b9668a35294588d39b900b222a0e407aff5c432375f768a5a8f",
+    "title_decoder.h": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb",
+    "tests.log": "404ad46fc9c9838e7ec47160ff71ffb7779767b121053866f46687f81a6356e8",
+    "source-verification.json": "9dd648c5c48ca82cb79c6e1dfe6d26ec8c18e8dc63b2daf0ed5fc6e0e5015279",
+    ".gitignore": "cac9b2270f3acc7fdcff18fbd2416bf2360a4dfb1bb49b28c2b29a103a1fb75e",
+    "title_decoder.cpp": "8945d7ce446473343d20f136d55d4bdf45771157a6adadb27346a0e317e6bbe3",
+    "README.md": "944b90c521be565406819760d0c10ef23fbf21b017cd27b52c3ada5c35f1a1fe",
+    "runtime_bridge.cpp": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7",
+    "prepare_game.py": "89ad6ec9781f38e3db5e6d33cc7cb8da66206ea93dfd69a3cc2775ef803d4854",
+    "run_tests.sh": "c9cf4724735f09272e0695e22894a37d32b9e7e716cc307366bbf1a14f79b32f"
+  }
+}

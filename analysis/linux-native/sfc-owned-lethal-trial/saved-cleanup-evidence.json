@@ -1,0 +1,233 @@
+{
+  "date": "2026-10-18",
+  "method": "read-only existing v9 Linux state section decode",
+  "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "header_words": [
+    "0x50535842",
+    "0x9",
+    "0xc4daeb88",
+    "0x8013c000",
+    "0x1b6950cb",
+    "0x1e",
+    "0x12",
+    "0x13",
+    "0xa4579985"
+  ],
+  "sections": [
+    {
+      "tag": "0x1",
+      "zlib": true,
+      "stored_bytes": 157,
+      "raw_bytes": 524
+    },
+    {
+      "tag": "0x2",
+      "zlib": true,
+      "stored_bytes": 779187,
+      "raw_bytes": 2097152
+    },
+    {
+      "tag": "0x3",
+      "zlib": true,
+      "stored_bytes": 23,
+      "raw_bytes": 1024
+    },
+    {
+      "tag": "0x4",
+      "zlib": false,
+      "stored_bytes": 12,
+      "raw_bytes": 12
+    },
+    {
+      "tag": "0x5",
+      "zlib": false,
+      "stored_bytes": 48,
+      "raw_bytes": 48
+    },
+    {
+      "tag": "0x6",
+      "zlib": false,
+      "stored_bytes": 8,
+      "raw_bytes": 8
+    },
+    {
+      "tag": "0x7",
+      "zlib": true,
+      "stored_bytes": 119,
+      "raw_bytes": 288
+    },
+    {
+      "tag": "0x8",
+      "zlib": true,
+      "stored_bytes": 330819,
+      "raw_bytes": 1048576
+    },
+    {
+      "tag": "0x9",
+      "zlib": true,
+      "stored_bytes": 2067,
+      "raw_bytes": 3316
+    },
+    {
+      "tag": "0xa",
+      "zlib": true,
+      "stored_bytes": 307955,
+      "raw_bytes": 524288
+    },
+    {
+      "tag": "0xb",
+      "zlib": true,
+      "stored_bytes": 16505,
+      "raw_bytes": 23744
+    },
+    {
+      "tag": "0xc",
+      "zlib": false,
+      "stored_bytes": 253,
+      "raw_bytes": 253
+    },
+    {
+      "tag": "0xd",
+      "zlib": true,
+      "stored_bytes": 74,
+      "raw_bytes": 549
+    },
+    {
+      "tag": "0xf",
+      "zlib": true,
+      "stored_bytes": 201,
+      "raw_bytes": 340
+    },
+    {
+      "tag": "0x10",
+      "zlib": true,
+      "stored_bytes": 1428,
+      "raw_bytes": 4096
+    },
+    {
+      "tag": "0xe",
+      "zlib": false,
+      "stored_bytes": 64,
+      "raw_bytes": 64
+    },
+    {
+      "tag": "0x12",
+      "zlib": false,
+      "stored_bytes": 4,
+      "raw_bytes": 4
+    },
+    {
+      "tag": "0x15",
+      "zlib": false,
+      "stored_bytes": 4,
+      "raw_bytes": 4
+    },
+    {
+      "tag": "0x14",
+      "zlib": false,
+      "stored_bytes": 48,
+      "raw_bytes": 48
+    }
+  ],
+  "copied_helper": {
+    "ram_start": "0x8015d9b4",
+    "boot_file_offset": "0x12c880",
+    "length": 1920,
+    "equal": true,
+    "sha256": "9a964ed5d91c2c0caabd509897135b154c899f1b7b9846a96f004549ce3b9039",
+    "helper_bytes": 1832,
+    "zero_padding_bytes": 88
+  },
+  "scope_hook": {
+    "ram_start": "0x8015dd00",
+    "boot_file_offset": "0x12cbcc",
+    "length": 244,
+    "equal": true,
+    "sha256": "442b82374b5956e778449c48f2d6b8e4c8ecfdaa34cc447c62ccd2508b847cad"
+  },
+  "saved_code_spans": [
+    {
+      "name": "subdispatcher",
+      "cpu_start": "0x800934f4",
+      "length": "0x44",
+      "saved_ram_equals_boot": true,
+      "sha256": "98baaa266e07bce5e50b2177363bf8dfeaefed1649bb363903b4aaa0ff187029"
+    },
+    {
+      "name": "post_commit_hp_branch",
+      "cpu_start": "0x80089860",
+      "length": "0x54",
+      "saved_ram_equals_boot": true,
+      "sha256": "960d6d32da62d23d52567e9058f49655bc8c703678fa5f1b0cbfefbaa6306270"
+    },
+    {
+      "name": "enemy_removal_scan",
+      "cpu_start": "0x8008c2d8",
+      "length": "0xf8",
+      "saved_ram_equals_boot": true,
+      "sha256": "253ab1bf65e958dc544e8f5f2dd94de5cb7b1f90b396b162dcfc914e4d85dfc9"
+    },
+    {
+      "name": "vm_return_pop",
+      "cpu_start": "0x80069f18",
+      "length": "0x38",
+      "saved_ram_equals_boot": true,
+      "sha256": "2ae17d5785afa64b49e3f3e0191db35c0dcac9ccbc46d192ea5e9724f40787e1"
+    },
+    {
+      "name": "battle_cleanup_script",
+      "cpu_start": "0x80011eee",
+      "length": "0x63",
+      "saved_ram_equals_boot": true,
+      "sha256": "12cb5ade79d1762c7f142caff7804d7e8dbac7f377f91867e8d096fdc139d093"
+    },
+    {
+      "name": "common_death_script",
+      "cpu_start": "0x800121f4",
+      "length": "0x44",
+      "saved_ram_equals_boot": true,
+      "sha256": "272d4977e1f5bd70cd0aaef9f595733c1b9d840c14b70c981c5c30be446ae789"
+    }
+  ],
+  "saved_vm": {
+    "cpu_pc": "0x80075474",
+    "operand_pointer": "0x80011d56",
+    "depth": 6,
+    "return_stack": [
+      "0x80010e06",
+      "0x800170a9",
+      "0x8001716e",
+      "0x80191638",
+      "0x80017276",
+      "0x800173b1"
+    ],
+    "outer_return_candidate": "0x800173b1"
+  },
+  "read_source_sha256": {
+    "generated/SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "generated/SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "runtime/include/boot_state.h": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19",
+    "runtime/src/boot_state.c": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+    "runtime/src/dirty_ram_interp.c": "d3a10aa5e24106f2c3d6e28dc48e1c3d213492f5e653d68b9deff220f5fdcf5a",
+    "runtime/src/main.cpp": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "runtime/include/overlay_loader.h": "3fc38ba1ccde82b6cf940732bf27037d612a79db32c43c6b2fd4e6964ff8aeb5",
+    "runtime/src/overlay_loader.c": "a8340b0b48e7706cfafe8c9561a5b8dfc276aa7525aaf6aac1f15b8530cad1aa"
+  },
+  "establishes": [
+    "saved copied helper equals pinned BOOT carrier",
+    "saved cleanup code equals pinned BOOT code",
+    "saved VM stack contains proposed outer return"
+  ],
+  "does_not_establish": [
+    "a later killed battle reaches that return",
+    "normal UI reaches a second fixed-pair battle",
+    "future runtime source/native safety or source-state acceptance"
+  ],
+  "inputs_unchanged": true,
+  "runtime_executions": 0,
+  "new_state_captures": 0,
+  "state_writes": 0,
+  "game_source_writes": 0,
+  "runtime_observers_added": 0
+}

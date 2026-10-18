@@ -1,0 +1,124 @@
+{
+  "validated_at_utc": "2026-10-18T14:47:44.095848+00:00",
+  "profile": "experimental-two-owned-enemy-v1",
+  "scope": "author-owned synthetic tests and read-only static verification; three parent-run fail-closed trials inform the source-derived two-return correction",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "cpp_validation": {
+    "command": "ASAN_OPTIONS=detect_leaks=0 SANITIZE=1 sh public/sfc-owned-lethal-trial/run_tests.sh",
+    "common_flags": [
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "configurations": [
+      "O0",
+      "O2",
+      "O1 ASan+UBSan"
+    ],
+    "checks_per_configuration": {
+      "trial_model": 7481,
+      "cleanup_guard": 560,
+      "runtime_owner": 7161,
+      "real_bridge_host_stubs": 40,
+      "total": 15242
+    },
+    "all_passed": true,
+    "game_generated_code_executed": false,
+    "leak_sanitizer_claimed": false,
+    "leak_sanitizer_note": "detect_leaks=0 is required by this ptrace executor",
+    "run_log_sha256": "146b199f4adeed027e30de55ff00195ad70282cc44c36764c9c8101803241746"
+  },
+  "python_preparation_validation": {
+    "command": "python3 public/sfc-owned-lethal-trial/test_prepare_lethal_source.py",
+    "regressions": 12,
+    "all_passed": true,
+    "includes_private_writer_synthetic_only": true,
+    "sources_count": 13,
+    "include_directories_count": 10,
+    "run_log_sha256": "e28598d2764e25d885ac43aaed89285efb6d3861d401db8e28db3b6d19dacf00"
+  },
+  "static_source_verification": {
+    "report": "source-verification.json",
+    "eleven_semantic_sites_verified": true,
+    "original_bytes_and_stores_retained": true,
+    "original_inputs_unchanged": true,
+    "proposal_has_unconditional_compile_stop": false
+  },
+  "saved_state_verification": {
+    "report": "saved-cleanup-evidence.json",
+    "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "inputs_unchanged": true,
+    "claim": "existing saved RAM helper/code identity and VM stack only; not future reachability"
+  },
+  "execution_status": {
+    "runtime_connection_ready": false,
+    "cleanup_gate_implemented": true,
+    "ready_flag_is_live_validation_metadata_not_execution_gate": true,
+    "live_game_build_or_run_by_this_worker": false,
+    "new_game_derived_source_output_by_this_worker": false,
+    "original_rom_save_generated_source_writes": false,
+    "new_runtime_observers_or_recurring_diagnostic_loggers": false,
+    "actual_second_owned_battle_ui_reachability": "unverified",
+    "actual_enemy_death_cleanup_liveness": "unverified; causal guard remains pending/fail until original boundaries are reached",
+    "terminal_boundary": "calling script opcode decode; no claim of next-opcode completion or map UI interactivity",
+    "corrected_two_return_live_validation": "parent-owned; not claimed by these synthetic/static results"
+  },
+  "file_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "bbe9f6a8cdd16d93d7529826ca9721a3c067154be82d39a52007d92ae1f27360",
+    "cleanup-return-audit.md": "b83d80abe5d3ddb230b4873dcadc9db57165b07cb214562ceddc286894b05e33",
+    "cleanup_guard.cpp": "387429ab08d7fd00fce5d6879537f4bcb67e11d7b64fdfbfd3d21160e83a439a",
+    "cleanup_guard.hpp": "54ab48d1cb318854700506fac101af1dd2ecd5d47e15d960a3bfeebd745d38ff",
+    "prepare_lethal_source.py": "b4f550b1a166c61a5762720929dec697ff10fedd3678ae895277da67a2830384",
+    "run_tests.sh": "3c68726931f04280b518b977ddafe15334d7a4dcf5229a85998524212f675ec4",
+    "runtime_bridge.cpp": "281d5ac30061a93bce36e73e337b86eb52ef6c00e91ee3fd7707d5fe3c12b0af",
+    "runtime_owner.cpp": "7463f727396414a99b24ccadf2056166cf6d1a56d2c65a33797a8267d57e1fee",
+    "runtime_owner.hpp": "4d0f1cde98a6062fb3b5b2adceffa115702ef8e915b2d67cdfb5321a44ab7e70",
+    "saved-cleanup-evidence.json": "484d7da4bc9db317043320e899793ded739afa7c7b052dad9a4d10fce7ff3f76",
+    "source-verification.json": "2ef589d269a8e9276ed174d6eb57218035bb0f45ffcc4113b090fe8f6b53d636",
+    "test_cleanup_guard.cpp": "53b0377124f0a38c74a12b25c073595f949b082ef445e4c776f08a73143b2a7d",
+    "test_prepare_lethal_source.py": "07c3a75804ac54a76abbd44ffdf780e1098ca60d115a1dffeac6d3e9b07a1841",
+    "test_runtime_bridge.cpp": "be2f841e9289bd0fe6d98b2662027c2c77ee4ea7f08a8f819ffc3ac21f85d56f",
+    "test_runtime_owner.cpp": "223dfd1223585169a7fd867fada0cd34f7d3e073a7e3eb80816a422c1d48b6d8",
+    "test_trial_model.cpp": "188eef8bdb1f6e43970698a58411a55d9b27aade5523f4b7c67007e1dc34defa",
+    "trial_model.cpp": "5926ab0496e7d8c1018b3ed1b6f80699fbf78cdabdc517c83e997af2302d591a",
+    "trial_model.hpp": "5e6c99dab3edc45e37f1f0bd20ae3b64f1d7a66e15731dc9b6e408166649f993",
+    "verify_saved_cleanup.py": "6ca8120a9be22315cc2153a8b3f582b662fd01372af2d5ba696b7dbc53c4840e"
+  },
+  "source_correction": {
+    "old_false_assumption": "admission depth6 and top173B1 persist into original commit;11F50 alone pops to outer return",
+    "exact_source_derived_transition": "relative05 at11E87 pushes11E8A and enters11EE9; depth6 to7 with captured prefix6 unchanged; inner08 at11F50 pops7 to6; decode11E8B; outer08 at11E94 pops6 to5; decode173B2 completes",
+    "guest_writes_changed": false,
+    "semantic_sites_added": 0,
+    "prepared_shard_bytes_changed": false,
+    "diagnosis": "existing fatal error classifications only; no guest values, PC or RAM dump",
+    "original_bridge_sha256": "caba4fb38f11470ac3d1908a7828b0485a4bc4c5be34dada95965e53c4ad9089",
+    "original_bridge_preserved_and_hash_verified": true,
+    "document": "cleanup-return-audit.md"
+  },
+  "parent_run_failures": [
+    {
+      "run": 1,
+      "exit_code_reported_by_parent": 86,
+      "bounded_reason": "original commit endpoint (generic label)",
+      "runtime_log_sha256": "e833caf2005a5ffa6d2b99a408edbc806bd7a50ee394a6f7553b40b7923a298a",
+      "original_state_modified": false
+    },
+    {
+      "run": 2,
+      "exit_code_reported_by_parent": 86,
+      "bounded_reason": "cleanup-rejected",
+      "runtime_log_sha256": "90b007b5203824d9faa1ce987d2f15198f336300b255b326ecfe9961b9c7e597",
+      "original_state_modified": false
+    },
+    {
+      "run": 3,
+      "exit_code_reported_by_parent": 86,
+      "bounded_reason": "cleanup-arm-script",
+      "runtime_log_sha256": "969789ca99af5a1f762ef483a881e4d8fc7510492f69ed6c790e3abcc49fbff4",
+      "original_state_modified": false
+    }
+  ]
+}

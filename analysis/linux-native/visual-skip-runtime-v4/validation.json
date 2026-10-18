@@ -1,0 +1,81 @@
+{
+  "schema": "srw3-private-visual-skip-runtime-validation-v4",
+  "date": "2026-10-18",
+  "scope": "software_sdl2_output_scope_static_title_health_separate_cancel_optin_host_audit",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpp_checks_per_variant": 26007,
+  "variants": {
+    "O0": "PASS",
+    "O2": "PASS",
+    "NDEBUG": "PASS",
+    "UBSan": "PASS",
+    "ASan+UBSan": "PASS"
+  },
+  "c_nonconsuming_debug_query_checks": 41984,
+  "python_source_tests": 8,
+  "python_modes": {
+    "normal": "PASS",
+    "optimized": "PASS"
+  },
+  "audit_optin_test": {
+    "status": "PASS",
+    "host_only_transition_lines": 20,
+    "allowed_fields": [
+      "begin",
+      "normal_end",
+      "cancel"
+    ],
+    "fake_final_counts": [
+      10,
+      3,
+      7
+    ],
+    "absent_zero_non_one_silent": true
+  },
+  "leak_sanitizer": "disabled_not_a_leak_check_pass",
+  "full_runtime_built_by_this_task": false,
+  "game_executed_by_this_task": false,
+  "original_sources_modified": false,
+  "runtime_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "runtime_pins": {
+    "runtime/src/debug_server.c": "82ce243cc480aabca8a268e2973b98a4fbea06a3e487e400e9ba6ea49aa1809f",
+    "runtime/include/debug_server.h": "c0a03161df5e0c332f9f4133123a5c029b650e52ee564021e34f0a7f7b8ad213",
+    "runtime/src/main.cpp": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+    "runtime/runtime.cmake": "461a98aeca86eefdc9a913700040f6d31f0d59eb8dedd2050eb4d00f4de359a2",
+    "runtime/src/recomp_audio_drc.h": "1f947669341eafab39f6a5a654924f0fdf98d67a73858947173262080eac95b2",
+    "runtime/src/psx_sdl_audio.cpp": "cbe09011c2db52cf0a421616b21422793b3456eab1a2497e9176a665a42e0814"
+  },
+  "coordinator_pins": {
+    "visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "visual_skip_scope.cpp": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f"
+  },
+  "patched_outputs": {
+    "runtime/src/debug_server.c": "d33dbc7e7669bf8463744d46c8fce706f1b16fd836eb617739fe239fb7922379",
+    "runtime/include/debug_server.h": "6e308b6eaf5cfd0c9a2832515cfcda202f0a2b75ab0a3f74d138ed65d76f32c4",
+    "runtime/src/main.cpp": "64ed5c1f6d75a49ea6e168b980bb009de433bd5c7dfb796e29be469c3c172077",
+    "runtime/runtime.cmake": "3867e73934d7b23c6a623683ce9787c9bf3b4f18378b37acd23085c31d9201b9",
+    "runtime/src/srw_visual_skip_scope.cpp": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f",
+    "runtime/include/visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "runtime/include/host_output_scope.h": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+    "runtime/include/drc_output_reset.h": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+    "runtime/include/srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "runtime/src/srw_visual_skip_runtime_host.inc": "45e7402359c592b0f5d8c2b492fa66d3628c4201ca013d7d74d8f4b91e6da681"
+  },
+  "sources": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "eeb6fd7974f3a03987c75df93c235b974183e3b8a5f73e2410eaf5db5683b95a",
+    "debug_input_pending.inc": "7f2fec18842ea39b084410a4a6a6da01249ac25db2db6d636e3a0a2c3da056ce",
+    "drc_output_reset.h": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+    "host_output_scope.h": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+    "prepare_runtime.py": "a9845e82d1f75406487351d8169901631ebb19b7f0d11d70207627c2e6cff9c0",
+    "run_tests.sh": "e4c15d2d7e40324d713a78d8806d273977fe944c1a21651644d89eefcda5ee4a",
+    "runtime_host.inc": "45e7402359c592b0f5d8c2b492fa66d3628c4201ca013d7d74d8f4b91e6da681",
+    "software-profile.env.example": "ffb9d9711cb053ddd3b831793ca5154c74b1762903ca2aea6aec87cf0c6422db",
+    "srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+    "test_audit_output.py": "de0878e706ae87af61d83c546eda34559d40dedc4b8e14162f89d1753ae56af4",
+    "test_debug_input_pending.c": "ab1dabcbc36d1085e8ddcf0cbbcb571931dc34fb94df671b7180a6f7bc4400a7",
+    "test_prepare_runtime.py": "d1cbef558a8cbf2631f1df8b7e3e1e4ca4138f2c7fb0861239fb7a4aaa1e689b",
+    "test_runtime_host.cpp": "b287fb210a525cf23fccb1cca345e9674c6246e6ac1e26ea5214107625e9535b",
+    "tests.log": "291ff271919a5e6e0026be8c4df177465d0f8dbd9bc23111a855a96efd2da95e"
+  }
+}

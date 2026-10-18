@@ -1,0 +1,172 @@
+{
+  "schema": "srw3-visual-game-notification-recipe-v6",
+  "status": "unlinked_title_bridge_fakehost_tested_no_guest_execution",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "dispatch_sha256": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8",
+  "input_pins": {
+    "SLPS_025.30_full_115.c": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985",
+    "SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "SLPS_025.30_full_123.c": "15e36e2cf24eb88a4fe1092b91a3bf4df4205241373b42b82afb2c8452d3bb28",
+    "SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "SLPS_025.30_full_158.c": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b"
+  },
+  "sites": [
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "8005499C",
+      "kind": "slice",
+      "event": "INPUT_BEGIN",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "800549E0",
+      "kind": "slice",
+      "event": "INPUT_PORT_BEGIN",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "800549FC",
+      "kind": "instruction",
+      "event": "INPUT_HEADER",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "80054A14",
+      "kind": "slice",
+      "event": "INPUT_VALID_BRANCH",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "80054A38",
+      "kind": "instruction",
+      "event": "INPUT_WORD",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_115.c",
+      "owner": "func_8005499C",
+      "pc": "80054BB4",
+      "kind": "slice",
+      "event": "INPUT_PUBLISH",
+      "owner_sha256": "6806c926c0cdf03957d7619ea8fcca42adcc36e84b78f4ae5e4ad2ab4e8ea4b5"
+    },
+    {
+      "shard": "SLPS_025.30_full_122.c",
+      "owner": "func_80069850",
+      "pc": "80069850",
+      "kind": "slice",
+      "event": "VM_ROOT_RESET",
+      "owner_sha256": "29a398af3fa64a2cb5d91123143d6ccd9f8890943f271ccef1028329fc0f86ba"
+    },
+    {
+      "shard": "SLPS_025.30_full_122.c",
+      "owner": "func_80069AAC",
+      "pc": "80069AEC",
+      "kind": "return",
+      "event": "VM_DISPATCH",
+      "owner_sha256": "61bdb1c4e24563140c0f104d8d3082c8b4ac8e21fba39f8b4fbfcd23de504ed9"
+    },
+    {
+      "shard": "SLPS_025.30_full_122.c",
+      "owner": "psx_alias_body_80069AAC",
+      "pc": "80069AEC",
+      "kind": "return",
+      "event": "VM_DISPATCH",
+      "owner_sha256": "458aa9c25bd5732488c8f365fb5c0ceb7cc2a8a409b0c5995aa4385732175b64"
+    },
+    {
+      "shard": "SLPS_025.30_full_122.c",
+      "owner": "func_80069AAC",
+      "pc": "80069AF4",
+      "kind": "slice",
+      "event": "VM_RETURN",
+      "owner_sha256": "61bdb1c4e24563140c0f104d8d3082c8b4ac8e21fba39f8b4fbfcd23de504ed9"
+    },
+    {
+      "shard": "SLPS_025.30_full_122.c",
+      "owner": "psx_alias_body_80069AAC",
+      "pc": "80069AF4",
+      "kind": "slice",
+      "event": "VM_RETURN",
+      "owner_sha256": "458aa9c25bd5732488c8f365fb5c0ceb7cc2a8a409b0c5995aa4385732175b64"
+    },
+    {
+      "shard": "SLPS_025.30_full_123.c",
+      "owner": "func_8006A72C",
+      "pc": "8006A72C",
+      "kind": "slice",
+      "event": "CONFIRM_ENTER",
+      "owner_sha256": "b46856ed291a0772bcc4d9cadac6b857215979e17a393542669f6dc5ad97fb39"
+    },
+    {
+      "shard": "SLPS_025.30_full_123.c",
+      "owner": "func_8006A72C",
+      "pc": "8006A7A8",
+      "kind": "instruction",
+      "event": "CONFIRM_OR",
+      "owner_sha256": "b46856ed291a0772bcc4d9cadac6b857215979e17a393542669f6dc5ad97fb39"
+    },
+    {
+      "shard": "SLPS_025.30_full_137.c",
+      "owner": "func_800957A8",
+      "pc": "800957A8",
+      "kind": "slice",
+      "event": "COMMIT_ENTER",
+      "owner_sha256": "5572321e5276aaedf98912adc298fa5c74cf0332762121fc772aedd79888d7b8"
+    },
+    {
+      "shard": "SLPS_025.30_full_137.c",
+      "owner": "func_800957A8",
+      "pc": "80095DA4",
+      "kind": "return",
+      "event": "COMMIT_TAIL",
+      "owner_sha256": "5572321e5276aaedf98912adc298fa5c74cf0332762121fc772aedd79888d7b8"
+    },
+    {
+      "shard": "SLPS_025.30_full_158.c",
+      "owner": "func_800D5638",
+      "pc": "800D5660",
+      "kind": "slice",
+      "event": "ANIMATION_BEGIN",
+      "owner_sha256": "5ac207cbe9068b9af74252e5c1111692ca26ca9b809d45cb2c816e468bba687f"
+    }
+  ],
+  "original_bytes_recoverable": true,
+  "authored_dependency_pins": {
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "title_decoder.h": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb",
+    "title_decoder.cpp": "8945d7ce446473343d20f136d55d4bdf45771157a6adadb27346a0e317e6bbe3",
+    "runtime_bridge.cpp": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7",
+    "../visual-skip-scope/visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "../visual-skip-scope/visual_skip_scope.cpp": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f",
+    "../visual-skip-runtime-v4/srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c"
+  },
+  "requires_runtime": "visual-skip-runtime v4 timeline-serial and static title-health and separate cancel APIs, one scope object",
+  "compile_cpp": [
+    "srw_visual_title_decoder.cpp",
+    "srw_visual_runtime_bridge.cpp"
+  ],
+  "do_not_duplicate_runtime_object": "srw_visual_skip_scope.cpp",
+  "outputs": {
+    "SLPS_025.30_full_115.c": "797d4e3bb86ffcd1abe8e1874483ec00f867a5050b313ceb334c4802c43afa83",
+    "SLPS_025.30_full_122.c": "9628138f15dcc01202d9afc6c2e4d72b2d3c57327a7cd3857ab9d373cc8235f4",
+    "SLPS_025.30_full_123.c": "001f8f560221b23b9f210faab8fccd8ffa7046e3e6a5799a501f14d5bb8d135b",
+    "SLPS_025.30_full_137.c": "49df3b18490fd7c29217697e08e0a214e2437df38a0d9999b9f43ee906e1394d",
+    "SLPS_025.30_full_158.c": "3fa91c0c457e224f41c626e450c5aca10771111c28447ef8fb1cdfff33963df4",
+    "game_notifications.h": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+    "title_decoder.h": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb",
+    "srw_visual_title_decoder.cpp": "8945d7ce446473343d20f136d55d4bdf45771157a6adadb27346a0e317e6bbe3",
+    "srw_visual_runtime_bridge.cpp": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7",
+    "visual_skip_scope.h": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4",
+    "srw_visual_skip_host.h": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c"
+  }
+}

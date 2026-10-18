@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-18",
+  "architecture": "x86_64",
+  "profile": "experimental-two-owned-enemy-v1",
+  "original_state_unchanged": true,
+  "original_binary_unchanged": true,
+  "failures": [
+    {
+      "build": "v1",
+      "site": "commit-finish",
+      "reason": "initial generic error",
+      "exit": 86
+    },
+    {
+      "build": "v2",
+      "site": "commit-finish",
+      "reason": "cleanup-rejected",
+      "exit": 86
+    },
+    {
+      "build": "v3",
+      "site": "commit-finish",
+      "reason": "cleanup-arm-script",
+      "exit": 86
+    }
+  ],
+  "fix": "Original relative call at 11E87 enters commit cleanup at depth7; preserve two-stage return to depth6 then depth5",
+  "v4_ordinary": {
+    "next_manual_counter_prompt": true,
+    "gm_hp": 575,
+    "gm_max_hp": 900,
+    "gm_en": 80,
+    "exit": 0
+  },
+  "v4_first_owned_then_reference": {
+    "fixture": "explicit synthetic first ordinary hit/counter critical",
+    "first_owned_and_following_reference_admitted": true,
+    "map_return": true,
+    "exit": 0
+  },
+  "second_owned_battle_verified": false,
+  "enemy_death_cleanup_verified": false,
+  "full_campaign_support": false,
+  "new_guest_value_logging": false
+}

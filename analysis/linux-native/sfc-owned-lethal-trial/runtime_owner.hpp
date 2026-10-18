@@ -1,0 +1,51 @@
+#pragma once
+#include "cleanup_guard.hpp"
+#include <array>
+
+// Read-only guest-memory adapter. Publication is prospective host state plus
+// values; the separately guarded bridge owns the three existing result stores.
+namespace srw_lethal_runtime {
+namespace model = srw3::sfc_owned_lethal_trial;
+namespace cleanup = model::cleanup;
+namespace resolution = model::resolution;
+using Memory = cleanup::Memory;
+using Source = model::Source;
+enum class Error { none, memory, source, raw_profile, state, sequence, frame,
+                   prepared, flags, model_rejected, unsupported, commit_identity,
+                   commit_result, commit_endpoint, cleanup_rejected,
+                   cleanup_arm_memory, cleanup_arm_phase, cleanup_arm_token,
+                   cleanup_arm_contract, cleanup_arm_unsupported, cleanup_arm_frame,
+                   cleanup_arm_script, cleanup_arm_identity, cleanup_arm_removal_set,
+                   cleanup_arm_endpoint };
+struct Sample { unsigned address=0,value=0,width=0; };
+struct Snapshot { std::array<Sample,256> fields{}; unsigned count=0; };
+struct CommitProof {
+    bool active=false;
+    model::Token token{};
+    model::Binding binding{};
+    resolution::RngState rng{};
+    unsigned entry_sp=0,return_pc=0,outer_return=0,operand=0;
+    std::array<unsigned,9> saved{};
+    std::array<unsigned,5> roots{};
+    std::array<unsigned,2> units{},robots{},pilots{},results{},descriptors{};
+};
+struct State {
+    model::State model{};
+    cleanup::State cleanup{};
+    Snapshot raw{};
+    model::Digest raw_seal{};
+    std::array<unsigned,2> selected_ws{};
+    CommitProof commit{};
+};
+struct Publication { unsigned result_address=0,flags=0,damage=0,direction=0; };
+Error initialize(State&, const model::Binding&, const resolution::RngState&) noexcept;
+Error admit(Memory, const unsigned* gpr, const Source&, State&) noexcept;
+// A valid reference route keeps its model phase/RNG unchanged and returns none;
+// the bridge must then retain the original PS1 transfer rather than bypass it.
+Error evasion(Memory, const unsigned* gpr, State&) noexcept;
+Error barrier(Memory, const unsigned* gpr, State&) noexcept;
+Error prepare_publication(Memory, const unsigned* gpr, const State&, State& next, Publication&) noexcept;
+Error commit_enter(Memory, const unsigned* gpr, State&) noexcept;
+Error commit_finish(Memory, const unsigned* gpr, unsigned latched_return, State&) noexcept;
+const char* error_name(Error) noexcept;
+} // namespace srw_lethal_runtime
