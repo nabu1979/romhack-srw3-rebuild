@@ -1,0 +1,49 @@
+{
+  "schema": "production-title-native-validation-v1",
+  "binary_sha256": "2b069d94204f6e7d0963f10aee02904fc45db2d8cbba9be3b3cce4b12c8ea80f",
+  "architecture": "Linux x86-64",
+  "renderer": "software",
+  "fresh_root_reused_across_boots": true,
+  "new_empty_card_directories_per_run": true,
+  "reservation_codec_and_transition_exact_match": true,
+  "seed_values_emitted": false,
+  "normal_gameplay_verified": false,
+  "ordinary_card_connected": false,
+  "native_product_ready": false,
+  "runs": [
+    {
+      "cold_boot": 1,
+      "boot_generation": 1,
+      "entropy_requests": 1,
+      "guest_entries": 1,
+      "publications": 0,
+      "completed_battles": 0,
+      "title_image_visually_confirmed": true,
+      "exit_code": 0,
+      "quit_response_ok": false,
+      "quit_response_error": "emu busy or frozen",
+      "existing_cards_copied": false,
+      "savestate_load_requests": 0,
+      "source_inputs_unchanged": true,
+      "fixed_host_lifecycle_matches": true,
+      "private_image": "private/production-title-run001/title-check.png"
+    },
+    {
+      "cold_boot": 2,
+      "boot_generation": 2,
+      "entropy_requests": 0,
+      "guest_entries": 1,
+      "publications": 0,
+      "completed_battles": 0,
+      "title_image_visually_confirmed": true,
+      "exit_code": 0,
+      "quit_response_ok": false,
+      "quit_response_error": "emu busy or frozen",
+      "existing_cards_copied": false,
+      "savestate_load_requests": 0,
+      "source_inputs_unchanged": true,
+      "fixed_host_lifecycle_matches": true,
+      "private_image": "private/production-title-run002/title-check2.png"
+    }
+  ]
+}
