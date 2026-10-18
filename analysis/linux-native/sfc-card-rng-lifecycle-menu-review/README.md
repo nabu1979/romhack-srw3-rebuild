@@ -47,7 +47,7 @@ These establish the baseline progress route. They do not establish same-process 
 Source observations:
 
 - `memcard.c:120-165`: absent explicit slot paths, the configured root resolves `card1.mcd` and `card2.mcd`; each raw image is 128 KiB. A missing file is formatted and created. A short existing file is not accepted as a present card.
-- `main.cpp:18368-18387,19863-19870`: `--memcard-dir` resolves the selected root and clears inherited explicit card paths. Without configured root, the fallback is beside the executable (`3662-3663`).
+- `main.cpp:18368-18387,19863-19870`: `--memcard-dir` resolves the selected root and clears inherited explicit card paths. Without configured root, the fallback is beside the executable (`3662-3663`). These cited CLI spans resolve/reapply paths; the separate call to `memcard_init_slots` is at `main.cpp:20413-20421`. This reference clarification does not change the behavior finding.
 - Combined trial: `public/owned-visual-integration-v1/run_trial.py:15-24` requires a fresh run directory, copies only `saves/openbios/state_8013C000_slot07.pst`, then passes `--memcard-dir <run>/saves`. Card paths are therefore `<run>/saves/card1.mcd` and `card2.mcd`; `openbios/` is the `.pst` namespace, not the card directory. No existing card image is copied by that runner.
 - Product wrapper: `public/portmaster-first-run/launch_private.sh:117` passes `--memcard-dir "$GAMEDIR/saves"`; default resulting cards are `$GAMEDIR/saves/card1.mcd` and `card2.mcd`.
 - Whole-machine files are `<root>/<bios_token>/state_<entry_pc>_slotNN.pst` (`runtime/include/savestate.h:35-44`). Debug `savestate` commands and those slot numbers are not game memory-card operations.

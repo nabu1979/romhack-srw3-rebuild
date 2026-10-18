@@ -1,0 +1,54 @@
+{
+  "schema": "srw-reusable-owner-validation-v1",
+  "date": "2026-10-18",
+  "runtime_connected": false,
+  "product_profile_complete": false,
+  "game_executed": false,
+  "original_runtime_sources_modified": false,
+  "original_saves_modified": false,
+  "card_payload_codec_added": false,
+  "fixed_profile_guards_relaxed": false,
+  "ps1_fallback_added": false,
+  "new_checks_each": 3404,
+  "frozen_legacy_checks_each": 16874,
+  "new_total": 10212,
+  "total": 60834,
+  "modes": [
+    "O0",
+    "O2/NDEBUG",
+    "O1 ASan+UBSan"
+  ],
+  "strict_warnings": [
+    "Wall",
+    "Wextra",
+    "Wpedantic",
+    "Wconversion",
+    "Wsign-conversion",
+    "Werror"
+  ],
+  "boot_setup": "private-source authentication plus disposable POSIX metadata and injected synthetic entropy",
+  "exchange_and_card_tests": "pure host state/synthetic RAM; no guest execution or card files",
+  "sequential_transactions_per_seed": 3,
+  "explicit_boot_seeds_tested": 4,
+  "authority": "one noncopyable Session privately inside one noncopyable Owner; const-only view",
+  "failure_checks": "all mutable semantic fields including full legacy proof, Session, output, RAM and GPR",
+  "new_native_struct_memcmp_tests": false,
+  "frozen_regression_memcmp_retained": true,
+  "independent_production_code_review": true,
+  "independent_review_must_fix_remaining": false,
+  "review_recommendations_added": [
+    "same-counter wrong-owner token",
+    "stale card token during active lease",
+    "static-span corruption at every hook",
+    "interrupted/invalid commit remains active"
+  ],
+  "counter_exhaustion_scope": "actual increment primitive rejects UINT64_MAX unchanged; live 2^64-operation exhaustion is not simulated",
+  "actual_big_endian_or_arm_execution": false,
+  "lsan_enabled": false,
+  "tests_log_sha256": "17d9ed3883b84aebe9194f2e8f5986f072171e7e67033dac0bf5a301cce83bf0",
+  "binaries": {
+    "public/sfc-reusable-owner/.build/test-debug": "cd64d6528895ca23c1aec53c112b55a078f6621cb1f486b21851d8f644237644",
+    "public/sfc-reusable-owner/.build/test-optimized": "56124f9d6bbd1f036950d9ed625f38f057557da581d394cb423f2270b2128b0e",
+    "public/sfc-reusable-owner/.build/test-sanitized": "e3258e82c1464e89494ec30b6b9a3826df4f6ca3ba8cd914565a538b921ba998"
+  }
+}
