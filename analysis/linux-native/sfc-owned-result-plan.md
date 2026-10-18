@@ -174,3 +174,9 @@ map復帰・表示一致は必要な機能証拠だが全writerのexactly-once�
 - generated dispatch: `4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8`
 
 元bytes /disassembly /生成game C /ROM /RAM /stateはこの文書に含めない。補助: [caller contract](linux-caller-contract/README.md)、[special-effect contract](special-effect-contract/README.md)、[旧final計画](final-integration-plan.md)、[kernel](sfc-resolution-kernel/README.md)、[RNG wire](sfc-rng-wire/README.md)。旧special-effect contractの「PS1-resolved fixed trial不適格」は依然正しい。本案は所有する処理とprofileを明示的に変更する別段階である。
+
+## 実装済み独立部品（2026-10-18追記）
+
+[SFC-owned packet](sfc-owned-packet/README.md)は明示SFC kernel→final→PS1 flagsをfailure-atomicに合成する。[交換state owner](sfc-exchange-state/README.md)は2方向kernel結果の事前admission・順序付き公開・乱数一回commit・portable codecを持つ。後者はfinal damage/PS1 flagsをまだ保存せず、active-phaseのlive restoreを拒否する。これらのpure testsは本書4点native spliceの実装・gameplay成功ではない。
+
+scenario bit0100の限定根拠は[critical補足](sfc-special-defense/critical_flag_supplement.json)、初期反撃policy40の武器選択は[条件付き補足](sfc-special-defense/default_policy_weapon_selection.json)を参照。PS1武器選択からSFC距離・現在弾数を推定しない。

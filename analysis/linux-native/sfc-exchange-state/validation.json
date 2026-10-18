@@ -1,0 +1,48 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "Pure explicit-state owner for two externally prepared normal/nonlethal SFC resolution packets; no gameplay policy or live integration",
+  "passed": true,
+  "checks_each": 44063,
+  "synthetic_wire_fingerprint": "4d58a6d8e9597a9f",
+  "wire_bytes": 896,
+  "configurations": [
+    "native O0",
+    "native O2",
+    "native ASan+UBSan (LeakSanitizer disabled)",
+    "aarch64 Debian GCC14.2.0-19cross1 O2 / QEMU user10.0.13"
+  ],
+  "initial_rng_selected": false,
+  "counter_policy_selected": false,
+  "omitted_packets_supported": false,
+  "final_damage_or_ps1_flags_stored": false,
+  "active_semantic_decode_supported": true,
+  "active_live_restore_supported": false,
+  "game_execution": false,
+  "runtime_modified": false,
+  "github_modified": false,
+  "independent_review": "Parent-coordinated read-only review: no mandatory code changes; clarified incoming-only decode_compatible checks, independent load safe boundary, joint CPU/RAM apply, no automatic snapshot_safe call, and stale host-token discard.",
+  "files_sha256": {
+    ".gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "README.md": "db448b3ac0543295db842d4f426e28231706081fb69e1744a09923fefcc1b147",
+    "sfc_exchange_state.hpp": "e45c84f7882ab254cb0efca51947276b5bfcdefb505c1a35bf67d4578b17595a",
+    "sfc_exchange_state.cpp": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff",
+    "test_sfc_exchange_state.cpp": "64dd79ee02e0d278599c8c456a236bab88476955f843f765a04d21cdae1d1426",
+    "run_tests.sh": "2de24fc4ad62f7bc0aef3db8a8322fdfeafdeff8d38b68edfe455fd38e5c5f9b",
+    "tests.log": "3c925a1084917828a614d5946485bec25468764ee3dd12e9beb908cd7c765045",
+    "aarch64-tests.log": "76f5147541a4e91817b8e4fe99e18e3ff32c006a46b00570a71ee870278619e9"
+  },
+  "dependencies_sha256": {
+    "../sfc-resolution-kernel/sfc_resolution_kernel.hpp": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4",
+    "../sfc-resolution-kernel/sfc_resolution_kernel.cpp": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+    "../sfc-rng-wire/sfc_rng_wire.hpp": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af",
+    "../sfc-rng-wire/sfc_rng_wire.cpp": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e"
+  },
+  "not_verified": [
+    "actual nonlethality and game-state binding",
+    "guest result publication and continuation",
+    "PST/rewind attachment",
+    "ordinary-save or boot-seed persistence",
+    "runtime same-PC canonicality",
+    "handheld hardware"
+  ]
+}
