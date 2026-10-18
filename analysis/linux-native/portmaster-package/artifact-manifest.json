@@ -1,0 +1,20 @@
+{
+  "prototype_only": true,
+  "release_eligible": false,
+  "real_game_binary_included": false,
+  "host_mock_tests": 34,
+  "files_sha256": {
+    ".gitignore": "2c5a7174fab1224fb28834eee936c71a6a3ba6f61149cbe42fb32fe1717a2e45",
+    "README.md": "440c9f8ae87967039de2bc7b042a4cd5767a10a9747290cf76dfb69ae47dd247",
+    "dist/SHA256SUMS": "72f1ea97b54db153bc6e56ed5a87b768db84ae0113ca3fd09b3a1554c8912175",
+    "dist/srw3-prototype-skeleton.zip": "a09f2da85c8d1a16fd441286d51218ed70cc1e698fabc744c9e9a7b21420aee9",
+    "package_tool.py": "f2959096f0dce2c6962787e6ea1a82ecb3ea3785f5b0e9576f3564e525c8c528",
+    "payload/SRW3 Prototype.sh": "2b56140bead42f0d260638a03a69620eb70d1861eb7ee22f36f7bc3f7cfe262d",
+    "payload/srw3/README.txt": "545a4ddcda36a6cc7e64aa246f70066ca50e6a8153dc687bf1d390970b53ef20",
+    "payload/srw3/defaults/settings.toml": "597b38844728ab09b86904aeaf9d0a8b85e788cef452a10d9cfe026c2de89732",
+    "payload/srw3/licenses/LICENSE-launcher.txt": "a974df46d016e6f565ae5f4e4dbf086073b13ecf930bbe88cad7ee1e2249564d",
+    "test-results.json": "c511233807fd7ca0beb59df99cab79fa98594d418b910d5c8c66ffb7db55911c",
+    "tests/test_package.py": "08f3f60977d29305560269c607909854f641093e996c8d45e289b6912df9dfd2"
+  },
+  "mutable_test_log": "TEST-RESULTS.txt (regenerated on each test run; elapsed time is intentionally not pinned)"
+}

@@ -1,0 +1,39 @@
+test_alternate_disc_plain_relative_filename (__main__.PackageTests.test_alternate_disc_plain_relative_filename) ... ok
+test_archive_build_is_deterministic (__main__.PackageTests.test_archive_build_is_deterministic) ... ok
+test_archive_path_traversals_and_reserved_state_rejected (__main__.PackageTests.test_archive_path_traversals_and_reserved_state_rejected) ... ok
+test_archive_sha_mismatch_no_change (__main__.PackageTests.test_archive_sha_mismatch_no_change) ... ok
+test_asset_free_skeleton_contains_no_runtime (__main__.PackageTests.test_asset_free_skeleton_contains_no_runtime) ... ok
+test_bash_syntax (__main__.PackageTests.test_bash_syntax) ... ok
+test_command_substitution_in_pointer_is_not_executed (__main__.PackageTests.test_command_substitution_in_pointer_is_not_executed) ... ok
+test_destination_leaf_symlink_rejected (__main__.PackageTests.test_destination_leaf_symlink_rejected) ... ok
+test_destination_parent_symlink_rejected (__main__.PackageTests.test_destination_parent_symlink_rejected) ... ok
+test_disc_symlink_escape_rejected (__main__.PackageTests.test_disc_symlink_escape_rejected) ... ok
+test_disc_traversal_rejected (__main__.PackageTests.test_disc_traversal_rejected) ... ok
+test_duplicate_entry_rejected (__main__.PackageTests.test_duplicate_entry_rejected) ... ok
+test_empty_existing_settings_not_reseeded (__main__.PackageTests.test_empty_existing_settings_not_reseeded) ... ok
+test_first_launch_plain_pointer_paths_controls_and_runtime_contract (__main__.PackageTests.test_first_launch_plain_pointer_paths_controls_and_runtime_contract) ... ok
+test_gptokeyb_command_has_no_eval (__main__.PackageTests.test_gptokeyb_command_has_no_eval) ... ok
+test_launch_lock_rejects_without_control_side_effects (__main__.PackageTests.test_launch_lock_rejects_without_control_side_effects) ... ok
+test_long_lived_exit_helper_is_stopped (__main__.PackageTests.test_long_lived_exit_helper_is_stopped) ... ok
+test_malicious_cfw_name_rejected (__main__.PackageTests.test_malicious_cfw_name_rejected) ... ok
+test_member_hash_mismatch_no_change (__main__.PackageTests.test_member_hash_mismatch_no_change) ... ok
+test_mid_commit_failure_preserves_user_data_and_retry_recovers (__main__.PackageTests.test_mid_commit_failure_preserves_user_data_and_retry_recovers) ... ok
+test_missing_controls_fails_before_runtime (__main__.PackageTests.test_missing_controls_fails_before_runtime) ... ok
+test_missing_gamedata_is_explained (__main__.PackageTests.test_missing_gamedata_is_explained) ... ok
+test_mock_requires_explicit_builder_flag (__main__.PackageTests.test_mock_requires_explicit_builder_flag) ... ok
+test_multiline_pointer_rejected_without_execution (__main__.PackageTests.test_multiline_pointer_rejected_without_execution) ... ok
+test_platform_helper_failure_does_not_run_game (__main__.PackageTests.test_platform_helper_failure_does_not_run_game) ... ok
+test_pm_finish_exit_does_not_mask_game_failure (__main__.PackageTests.test_pm_finish_exit_does_not_mask_game_failure) ... ok
+test_real_elf_refused_by_builder (__main__.PackageTests.test_real_elf_refused_by_builder) ... ok
+test_runtime_failure_preserved_finish_once_and_lock_removed (__main__.PackageTests.test_runtime_failure_preserved_finish_once_and_lock_removed) ... ok
+test_saves_symlink_rejected (__main__.PackageTests.test_saves_symlink_rejected) ... ok
+test_second_launch_uses_stored_gamedata (__main__.PackageTests.test_second_launch_uses_stored_gamedata) ... ok
+test_settings_symlink_rejected (__main__.PackageTests.test_settings_symlink_rejected) ... ok
+test_update_lock_preserves_all_files (__main__.PackageTests.test_update_lock_preserves_all_files) ... ok
+test_update_preserves_saves_settings_cache_unknown_and_pointer (__main__.PackageTests.test_update_preserves_saves_settings_cache_unknown_and_pointer) ... ok
+test_zip_symlink_rejected (__main__.PackageTests.test_zip_symlink_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.727s
+
+OK

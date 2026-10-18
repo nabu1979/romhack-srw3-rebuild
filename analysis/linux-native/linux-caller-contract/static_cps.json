@@ -1,0 +1,24 @@
+{
+  "scope": "Static private generated-C metadata only; not dynamic association proof",
+  "input_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "psxrecomp_revision": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "private_source_sha256": {
+    "SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "SLPS_025.30_full_136.c": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83"
+  },
+  "callee": "8009510C",
+  "continuation_case_count": 74,
+  "cps_helper_callsite_count": 9,
+  "distinct_helper_targets": [
+    "0x8007B17C",
+    "0x8007B598",
+    "0x8007C798",
+    "0x80097CEC",
+    "0x80098034",
+    "0x80098140",
+    "0x80098224",
+    "0x800B627C"
+  ],
+  "native_sync_call_assumed": false,
+  "runtime_modified": false
+}

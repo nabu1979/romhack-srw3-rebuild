@@ -1,0 +1,16 @@
+{
+  "scope": "Read-only absolute pointer table copied by caller; not proof of runtime pointee state",
+  "cpu_address": "0x80052818",
+  "file_offset": "0x43018",
+  "bytes": 16,
+  "rows": 2,
+  "columns": 2,
+  "row_stride": 8,
+  "column_stride": 4,
+  "original_sha256": "af0013de5b6876de9efd36533b6abedef08b6fdc62cad7071d8665767fc61381",
+  "ui_sha256": "af0013de5b6876de9efd36533b6abedef08b6fdc62cad7071d8665767fc61381",
+  "byte_identical": true,
+  "saved_expected_pointers_match_original": true,
+  "saved_expected_pointers_match_ui": true,
+  "historical_span_hash_available": false
+}
