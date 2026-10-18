@@ -54,3 +54,7 @@ Whitespace/U suffix fixed this own-code error; failed log is retained privately.
 No game ran on that failed build. The SP upper bound was then corrected using
 the actual nested frame sizes: caller801FF7C0−1F8−408=801FF1C0; the largest
 checked stack offset is5D0. Host tests precede the runtime experiment.
+
+## First native execution
+
+The opt-in x86-64 experiment applied both directions once, with no rejection. Source-derived core325/357 led to visible GM575/900 and enemy443/800, EN80/91, then the next prompt retained GM575. Process exit0. Selected feature log and executable/state/image hashes are recorded. No full-state equivalence, helper-neutrality, ammo write count, or final SFC RNG claim is made. The earlier baseline visible values were GM564/enemy474.

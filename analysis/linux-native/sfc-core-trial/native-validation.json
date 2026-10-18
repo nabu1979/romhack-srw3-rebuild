@@ -1,0 +1,38 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "opt-in fixed-state core-only implementation",
+  "runtime": "x86-64 software renderer dummy SDL video/audio",
+  "source_ui_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "trial_executable_sha256": "c8918fb46100ea59ea9773ef328c7766bf7c7ffe6539f85209802fadea40f9ee",
+  "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "directions_applied": 2,
+  "rejections": 0,
+  "core_values": [
+    325,
+    357
+  ],
+  "visible_battle_hp": {
+    "enemy": [
+      443,
+      800
+    ],
+    "GM": [
+      575,
+      900
+    ]
+  },
+  "visible_EN": {
+    "enemy": 91,
+    "GM": 80
+  },
+  "next_prompt_GM_HP": 575,
+  "exit": 0,
+  "SFC_final_rules_integrated": false,
+  "resource_writer_counts_verified": false,
+  "handheld_verified": false,
+  "images": {
+    "frame_20.png": "ffae52628086c2dbab09f3b35ca21db2e23f754a9473577640be432fc8cee5c6",
+    "frame_40.png": "9f2bb8107204c5305dabe59938461ed230278298e6deabdb38c839d117a3702e",
+    "frame_70.png": "9582202330f5a0a6d26a59080aa791f7a39b07790e2a5b3d697943221a08ba09"
+  }
+}
