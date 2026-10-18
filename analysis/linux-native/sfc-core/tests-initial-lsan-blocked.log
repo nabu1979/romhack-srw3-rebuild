@@ -1,0 +1,8 @@
+=== debug ===
+PASS: 2692072 checks; 21 core goldens (18 stored CPU + 3 documented), 74 stored resolved-final goldens, 20000 synthetic core cases, 652864 exhaustive resolved-final cases; no game integration.
+=== optimized ===
+PASS: 2692072 checks; 21 core goldens (18 stored CPU + 3 documented), 74 stored resolved-final goldens, 20000 synthetic core cases, 652864 exhaustive resolved-final cases; no game integration.
+=== sanitized ===
+==31==LeakSanitizer has encountered a fatal error.
+==31==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==31==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
