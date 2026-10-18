@@ -1,0 +1,30 @@
+{
+  "schema": "neutral-profile-harness-validation-v1",
+  "validated_at_utc": "2026-10-18T20:40:48.702354+00:00",
+  "python_unit_tests": 5,
+  "tests_passed": true,
+  "read_only_input_preflights": [
+    {
+      "schema": "neutral-harness-input-preflight-v1",
+      "profile": "rifle_fixture_v3",
+      "input_identities_verified": true,
+      "source_cards_present": 2,
+      "output_written": false,
+      "game_execution": false
+    },
+    {
+      "schema": "neutral-harness-input-preflight-v1",
+      "profile": "gm_saber_initial_nonlethal_v1",
+      "input_identities_verified": true,
+      "source_cards_present": 2,
+      "output_written": false,
+      "game_execution": false
+    }
+  ],
+  "source_pins_verified": 10,
+  "native_game_execution": false,
+  "fixed_binary_sha256": "786b936dd2c80732a210d513894d8f027ce116fcc43a5699c4e76af64e04b259",
+  "game_result_claimed": false,
+  "source_cards_mutated": false,
+  "no_new_license_grant": true
+}

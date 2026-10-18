@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "files": {
+    "public/sfc-profile-card-build/run_trial.py": "cb2a8c4c5085c4bda2e0fdf6d6f7832bb03a9a2b4be5625c8aa894496571b415",
+    "public/sfc-profile-neutral-build/artifact-manifest.json": "803bc5a7e5d81746bcfb4e995b49fa95f2f8f13c032a7be33f91ef8673c4db2c",
+    "public/sfc-profile-neutral-runtime/artifact-manifest.json": "9152d8ffb6be06452a9eafb94df15b04a88c20e0290d303d539ecca76684af56",
+    "public/sfc-profile-card-neutral/artifact-manifest.json": "a8075b95f1529deb64e9334f5305aa910d81e4900ddccda6b141c24c77a2f671",
+    "public/sfc-profile-rifle-neutral/artifact-manifest.json": "e9f073f2e8df64243a1ea364cb0890377b29b755a0261aaa21b07b3ea3db0084",
+    "public/sfc-profile-saber-neutral/dependency_pins.json": "9e11c1df182f41e80d9b7e6564dcf9e38a67c7accd3a948cdcb9f7e8627b5e5d",
+    "public/sfc-profile-neutral-runtime/runtime_bridge.cpp": "d622527253abe821073a079026078019f28063950745548beb6fc8f5cbaa1849",
+    "public/sfc-profile-card-neutral/card_native_bridge.cpp": "23fb5fb3cc2b19d0e2667dfb1663098d47029a6be70ccb88455bb2056f6db636",
+    "private/sfc-profile-neutral-native-o2-v1/build-validation.json": "c3b557dfeb9246df8fa3d712e7c9b9b100ee905c304898717b38a5018d5e6d51",
+    "private/sfc-profile-neutral-native-o2-v1/boot_state.c": "25b1cf756885ce2192c61a70264826c5fe601417dcbf9769cb3ac1b044ade136"
+  },
+  "scope": "source/build metadata hashes only; no game/save/card payload content"
+}

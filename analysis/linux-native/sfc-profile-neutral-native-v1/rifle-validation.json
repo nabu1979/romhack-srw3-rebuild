@@ -1,0 +1,245 @@
+{
+  "schema": "neutral-profile-native-trial-v1",
+  "profile": "rifle_fixture_v3",
+  "binary_sha256": "786b936dd2c80732a210d513894d8f027ce116fcc43a5699c4e76af64e04b259",
+  "initial_restore_requests": 1,
+  "accepted_buffer_hash_observed_by_harness": false,
+  "source_file_hash_is_not_load_success": true,
+  "cleanup_acknowledged_before_card_controls": true,
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "lifecycle": {
+    "boots": 1,
+    "publications": 1,
+    "completed": 1,
+    "admissions": 1,
+    "cleanups": 1,
+    "rejected": false,
+    "unexpected_host_events": false,
+    "one_complete": true,
+    "card_counts": {
+      "save_completed": 1,
+      "load_completed": 1,
+      "load_cancelled": 0
+    },
+    "card_assertions_valid": true
+  },
+  "source_inputs_unchanged": true,
+  "copied_initial_state_unchanged": true,
+  "accepted_buffer_receipt_enforced_by_native_admission": true,
+  "battle_success": true,
+  "same_process_card_roundtrip_host_counts": true,
+  "required_card_roundtrip": true,
+  "success": true,
+  "forced_termination": false,
+  "normal_controls": [
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "fixed-rifle-confirm"
+    },
+    {
+      "cmd": "shot",
+      "name": "after-cleanup.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65407,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "map-menu.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65519,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "save-confirm.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 8,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "save-done.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65471,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 8,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "farewell.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65535,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 5,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65527,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "title.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 5,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65527,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "title-menu.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65527,
+      "frames": 3,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 2,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "title-choices.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65503,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65503,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "continue-selected.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "wait",
+      "seconds": 20,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "continue-map.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "shot",
+      "name": "loaded-unit-menu.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "finish",
+      "phase": "ordinary-card"
+    }
+  ],
+  "visually_reviewed": [
+    "normal map after original cleanup",
+    "Save completion",
+    "color title CONTINUE selected",
+    "map restored",
+    "Move/Attack/Spirit/Ability menu responds"
+  ],
+  "scope": "one fixed test-ring bootstrap, not campaign/product boot"
+}

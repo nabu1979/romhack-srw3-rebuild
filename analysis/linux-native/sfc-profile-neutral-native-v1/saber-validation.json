@@ -1,0 +1,105 @@
+{
+  "schema": "neutral-profile-native-trial-v1",
+  "profile": "gm_saber_initial_nonlethal_v1",
+  "binary_sha256": "786b936dd2c80732a210d513894d8f027ce116fcc43a5699c4e76af64e04b259",
+  "initial_restore_requests": 1,
+  "accepted_buffer_hash_observed_by_harness": false,
+  "source_file_hash_is_not_load_success": true,
+  "cleanup_acknowledged_before_card_controls": true,
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "lifecycle": {
+    "boots": 1,
+    "publications": 1,
+    "completed": 1,
+    "admissions": 1,
+    "cleanups": 1,
+    "rejected": false,
+    "unexpected_host_events": false,
+    "one_complete": true,
+    "card_counts": {
+      "save_completed": 0,
+      "load_completed": 0,
+      "load_cancelled": 0
+    },
+    "card_assertions_valid": true
+  },
+  "source_inputs_unchanged": true,
+  "copied_initial_state_unchanged": true,
+  "accepted_buffer_receipt_enforced_by_native_admission": true,
+  "battle_success": true,
+  "same_process_card_roundtrip_host_counts": false,
+  "required_card_roundtrip": false,
+  "success": true,
+  "forced_termination": false,
+  "normal_controls": [
+    {
+      "cmd": "press",
+      "buttons": 65471,
+      "frames": 1,
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "shot",
+      "name": "weapon-menu.png",
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "press",
+      "buttons": 65471,
+      "frames": 1,
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "shot",
+      "name": "saber-highlight.png",
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "shot",
+      "name": "saber-confirm.png",
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "press",
+      "buttons": 57343,
+      "frames": 1,
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "await_cleanup",
+      "phase": "saber-selection"
+    },
+    {
+      "cmd": "shot",
+      "name": "after-saber.png",
+      "phase": "ordinary-card"
+    },
+    {
+      "cmd": "finish",
+      "phase": "ordinary-card"
+    }
+  ],
+  "visually_reviewed": [
+    "normal weapon menu beam saber selected",
+    "counter prompt names beam saber",
+    "original cleanup returns to map",
+    "next ordinary counter prompt, no second battle initiated"
+  ],
+  "scope": "one fixed test-ring bootstrap, not campaign/product boot"
+}
