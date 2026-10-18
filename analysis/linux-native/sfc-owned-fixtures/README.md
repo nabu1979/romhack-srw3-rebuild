@@ -1,0 +1,53 @@
+# Explicit synthetic RNG fixtures for a fixed native trial
+
+These three 160-byte RNG states are authored test vectors, not extracted source
+state, a real campaign seed, or a proposed production RNG initialization.
+`prepare.py` writes a new private directory only; it refuses an existing output.
+The independently written Python equations produce scalar expectations.
+`check.cpp` decodes the wire and checks the actual C++ packet implementation
+against all six expected damage/pointer pairs. Native optimized check passed.
+The first compile used a wrong result field name and failed; corrected to the
+component's `damage_result` before any execution.
+
+- ordinary_hits: 325 / 357 damage, GM575 / enemy443 HP, pointer8.
+- both_critical: 650 / 714 damage, GM250 / enemy86 HP, pointer8.
+- both_miss: zero / zero damage, GM900 / enemy800 HP, pointer4.
+
+These values describe the documented neutral, nonlethal fixed exchange only.
+Actual native game integration must separately verify visible damage, critical
+and miss behavior, next prompt/map return, and component acceptance. Test setup
+and pure packet results are not game integration success.
+
+`build_native_trial.py` is a private, isolated relink helper: reads the normal
+Ninja compilation database, compiles two verified prepared shard copies and
+new authored components, reuses other normal objects, and writes a separate
+executable. It leaves original sources, objects and binary unchanged. Its
+normal executable hash is checked before/after. This is a development helper,
+not a user-facing PortMaster build/install process. The reused execution
+manifest describes the base execution profile, not a claim of unchanged game
+behavior. Actual source-preparation manifest must accompany the build record.
+
+`run_native_trial.py` uses a fresh private save directory and a verified copy of
+the existing development state7. Only standard savestate-load, button input,
+screenshot and quit controls are used. It does not add a runtime observer or
+collect guest registers/memory. No in-trial save/load is requested. The source
+state remains unchanged. Review captured frames to decide acceptance; elapsed
+capture duration or exit0 alone is not success.
+
+## 2026-10-18 native game verification
+
+The isolated x86-64 executable completed all three fixed exchange fixtures and
+returned to the map and next enemy manual-response prompt. Ordinary hit packets
+were325/357 with visible GM575/900; critical packets650/714 with both visible
+GM250/900 and enemy86/800; miss packets0/0 with visible GM900/900 and enemy800/800.
+Ordinary enemy443 is the expected result, not a clearly captured screen result.
+Each process exited0 after a quit request; the debug response itself said busy,
+so it is not counted as an acknowledged quit. See native-validation.json.
+
+An earlier run stopped with exit86 before publication because two prepared-field
+guards used incorrect PS1 field interpretations. Those were corrected against
+the existing generated/static source and the feature was rebuilt; the failed
+run remains preserved privately. Original normal executable and state7 hashes
+remained unchanged. The new SFC-owned feature has not yet been tested on ARM.
+Full campaign mapping, production RNG/save lifecycle, range/cost integration,
+exact resource-writer counts and animation skip remain incomplete.

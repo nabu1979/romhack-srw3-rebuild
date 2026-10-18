@@ -1,0 +1,6 @@
+ordinary_hits side=0 damage=325 flags=2 pointer=4
+ordinary_hits side=1 damage=357 flags=2 pointer=8
+both_critical side=0 damage=650 flags=6 pointer=4
+both_critical side=1 damage=714 flags=6 pointer=8
+both_miss side=0 damage=0 flags=0 pointer=2
+both_miss side=1 damage=0 flags=0 pointer=4

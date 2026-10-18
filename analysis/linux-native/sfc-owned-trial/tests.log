@@ -1,0 +1,40 @@
+=== debug ===
+PASS 14627 synthetic checks; no game execution
+=== optimized ===
+PASS 14627 synthetic checks; no game execution
+=== sanitized ===
+PASS 14627 synthetic checks; no game execution
+test_cli_requires_explicit_mode (__main__.PathTests.test_cli_requires_explicit_mode) ... ok
+test_cmake_injection_rejected (__main__.PathTests.test_cmake_injection_rejected) ... ok
+test_component_fragment_exact_sources (__main__.PathTests.test_component_fragment_exact_sources) ... ok
+test_existing_output_rejected (__main__.PathTests.test_existing_output_rejected) ... ok
+test_identity_mismatch_emits_nothing (__main__.PathTests.test_identity_mismatch_emits_nothing) ... ok
+test_input_directory_output_rejected (__main__.PathTests.test_input_directory_output_rejected) ... ok
+test_missing_component_emits_nothing (__main__.PathTests.test_missing_component_emits_nothing) ... ok
+test_missing_parent_rejected (__main__.PathTests.test_missing_parent_rejected) ... ok
+test_private_new_destination_allowed (__main__.PathTests.test_private_new_destination_allowed) ... ok
+test_public_output_rejected (__main__.PathTests.test_public_output_rejected) ... ok
+test_symlink_escape_rejected (__main__.PathTests.test_symlink_escape_rejected) ... ok
+test_admission_after_slice_before_first_instruction (__main__.SpliceTests.test_admission_after_slice_before_first_instruction) ... ok
+test_admission_not_at_function_entry (__main__.SpliceTests.test_admission_not_at_function_entry) ... ok
+test_alias_is_untouched (__main__.SpliceTests.test_alias_is_untouched) ... ok
+test_barrier_after_delay_store_and_original_flush (__main__.SpliceTests.test_barrier_after_delay_store_and_original_flush) ... ok
+test_declarations_follow_header (__main__.SpliceTests.test_declarations_follow_header) ... ok
+test_duplicate_admission_anchor_rejected (__main__.SpliceTests.test_duplicate_admission_anchor_rejected) ... ok
+test_duplicate_helper_in_other_function_untouched (__main__.SpliceTests.test_duplicate_helper_in_other_function_untouched) ... ok
+test_evasion_after_delay_and_original_flush (__main__.SpliceTests.test_evasion_after_delay_and_original_flush) ... ok
+test_missing_admission_anchor_rejected (__main__.SpliceTests.test_missing_admission_anchor_rejected) ... ok
+test_missing_helper_transfer_rejected (__main__.SpliceTests.test_missing_helper_transfer_rejected) ... ok
+test_missing_publish_anchor_rejected (__main__.SpliceTests.test_missing_publish_anchor_rejected) ... ok
+test_no_direct_register_or_ram_publication_in_splice (__main__.SpliceTests.test_no_direct_register_or_ram_publication_in_splice) ... ok
+test_no_fictitious_guest_cycle_steps_added (__main__.SpliceTests.test_no_fictitious_guest_cycle_steps_added) ... ok
+test_original_store_lines_unchanged (__main__.SpliceTests.test_original_store_lines_unchanged) ... ok
+test_publish_pre_instruction_same_body_jump (__main__.SpliceTests.test_publish_pre_instruction_same_body_jump) ... ok
+test_repatch_rejected (__main__.SpliceTests.test_repatch_rejected) ... ok
+test_unpinned_semantics_rejected (__main__.SpliceTests.test_unpinned_semantics_rejected) ... ok
+test_synthetic_cps_order_and_publication (__main__.SyntheticNativeTests.test_synthetic_cps_order_and_publication) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.270s
+
+OK

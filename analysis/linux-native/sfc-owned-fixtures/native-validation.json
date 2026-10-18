@@ -1,0 +1,120 @@
+{
+  "date_utc": "2026-10-18",
+  "scope": "Private x86-64 fixed neutral nonlethal exchange; explicit synthetic RNG fixtures; PS1 manual selection retained",
+  "build_sha256": "e2cd662ad62e7ae26d100538b41c16a27b1a02ff456b7478a5257b4ae72d9821",
+  "normal_binary_unchanged": true,
+  "original_state_unchanged": true,
+  "runs": [
+    {
+      "run": "owned-native-run002",
+      "fixture": "ordinary_hits",
+      "expected_damage": [
+        325,
+        357
+      ],
+      "expected_remaining_hp_gm_enemy": [
+        575,
+        443
+      ],
+      "publication_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7 profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=3 damage=325; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=2 damage=357; original stores/commit follow"
+      ],
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_enemy_prompt_gm_hp": 575,
+      "visible_enemy_hp": null,
+      "visible_enemy_hp_note": "Not captured clearly; do not claim visual confirmation",
+      "screen_sha256": {
+        "frame_020.png": "18e9af231bd937663e1ec10891fe05b63b39936be6d0874ae0bfdbb2cc98e349",
+        "frame_070.png": "9582202330f5a0a6d26a59080aa791f7a39b07790e2a5b3d697943221a08ba09",
+        "frame_040.png": "599184b8b5c149a77bae4e7f1c708cedeafa4de3f58dc2fc382549bf4f69202d",
+        "frame_100.png": "482405373dc68ead16b1f84df0053bd4a5c3a56b9e456c81e42dbd40f3facc1a",
+        "frame_010.png": "f1cc911101a57585c01bd8a3e47117d54cfd63592eaa9cc26b98e45ae7e9935b",
+        "frame_060.png": "9588a6283b482fb3bd57742777da6407c2ca9bb3bcab8733af7cebf8dc296dc7",
+        "frame_030.png": "1d9cf18ea542f60ac8c634dde7755121a22ceb0e07df00b2dbe63ad6c93a6ea4",
+        "frame_090.png": "b951e73b65e561bc5bec8df9b41435916a337bbafb7f39a72d2a3ca5b4140da1",
+        "frame_050.png": "ee2b4f0af45abcc093965b5c2356337fc2a8d8548cc9ce8dfb1adcbcc4f448b2",
+        "frame_080.png": "a56042314203f6630cfd8bba47cc2dd23919f5361200e80aa8f820475564f7ff"
+      }
+    },
+    {
+      "run": "owned-native-run003",
+      "fixture": "both_critical",
+      "expected_damage": [
+        650,
+        714
+      ],
+      "expected_remaining_hp_gm_enemy": [
+        250,
+        86
+      ],
+      "publication_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=a2a1a3628ba1369fe1662826ee115056652427ee7612e3dbda89ef358369e81b profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=7 damage=650; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=6 damage=714; original stores/commit follow"
+      ],
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_enemy_prompt_gm_hp": 250,
+      "visible_enemy_hp": 86,
+      "visible_enemy_hp_note": "frame040",
+      "screen_sha256": {
+        "frame_020.png": "9dd4689fc3f9c708b2574cf376d53fc1f6562ea1167b0338b27463c50849b2e3",
+        "frame_070.png": "8462deec23ac8d5f00824800311e574f5520d7eb2fd86b3cde5d44464b6d54bd",
+        "frame_040.png": "e0cfbd403c405c0352ecde857d48b63d5f65ae89f9d83d40248fbebef5855e5c",
+        "frame_100.png": "602f0ebaee98c3c5ac95a3447ed061558456ad9bb5ecaa005e74339b2926e2e1",
+        "frame_010.png": "e48601a263172facbc5862ec0aa2de95620b84bb1876e2335654159df75bb088",
+        "frame_060.png": "c37eee3f23f2a113c171bfee4700cdebee8ddbe26194c8ca0df1a1a8d07137b4",
+        "frame_030.png": "53a3e7ab5405cf249ca7078cf3e6cfb178352398d9266cc931ecdeaabf8423d0",
+        "frame_090.png": "d75ca38b2f7e0d78bed33394521daa91ad0c94f17ab13e99280393c48ad695be",
+        "frame_050.png": "ba8639e0332781d2d1a027d3e147413594f6294925950744c5d8d327e96f63c7",
+        "frame_080.png": "6378d94e305c0e19d272c9326338b17a9adb70f5b76135d8f62e0e9e43f9377c"
+      }
+    },
+    {
+      "run": "owned-native-run004",
+      "fixture": "both_miss",
+      "expected_damage": [
+        0,
+        0
+      ],
+      "expected_remaining_hp_gm_enemy": [
+        900,
+        800
+      ],
+      "publication_lines": [
+        "SRW_SFC_OWNED fixture-v1 rng_sha256=e65bf027cd08756cdd981cae26de0272197009f5d9952cc8e713eea278cf2678 profile=sfc_owned_ps1_selected_actions_fixed_v1",
+        "SRW_SFC_OWNED published direction=0 flags=1 damage=0; original stores/commit follow",
+        "SRW_SFC_OWNED published direction=1 flags=0 damage=0; original stores/commit follow"
+      ],
+      "process_exit_0": true,
+      "quit_ack": "quit_ack {'ok': False, 'err': 'emu busy or frozen'}",
+      "next_enemy_prompt_gm_hp": 900,
+      "visible_enemy_hp": 800,
+      "visible_enemy_hp_note": "frame030; unchanged after both prepared miss packets",
+      "screen_sha256": {
+        "frame_020.png": "f0101b059c6596dc0c730f9f40213dc4b990306d128b14035fd220243934ce46",
+        "frame_070.png": "4f53833b17af7a0969d046e303d4512d51bdad4f27f92fedb734d5912e8d1d6a",
+        "frame_040.png": "599184b8b5c149a77bae4e7f1c708cedeafa4de3f58dc2fc382549bf4f69202d",
+        "frame_100.png": "a4cf5c52664d70c4915e23399a0100217f53666e013b0705602a8a6b063d2dd7",
+        "frame_010.png": "24afcbc277ea328c0eee9b065b2446935e6734007a89f2840146054ae0d0db1b",
+        "frame_060.png": "b838ce02a3e1ec330ec87832700e5af1b048d73a5b1be9a3580dff17f2ef13d8",
+        "frame_030.png": "fde2b62a84177199062b6c54edf947aa8ba29086f82c64c3bcb26cdc7d36f2c6",
+        "frame_090.png": "27244757baa8148ac68a7c65c0dcc7664937b9e212ef2180c2362730ad19870a",
+        "frame_050.png": "4f53833b17af7a0969d046e303d4512d51bdad4f27f92fedb734d5912e8d1d6a",
+        "frame_080.png": "9f96db775dab906a4aa74a46e35e00b6d36df4400fe4041aeecec6a0d5149916"
+      }
+    }
+  ],
+  "initial_failure": "run001 exited86 before publication due to prepared-field guards. Corrected effective weapon+39 source-byte interpretation and trait offset+1a4; no forced acceptance.",
+  "unverified": [
+    "ARM execution of this new feature",
+    "general scenarios and actor mappings",
+    "production RNG ownership and save/load",
+    "exact resource writer counts",
+    "animation skip",
+    "all physical PortMaster devices"
+  ]
+}

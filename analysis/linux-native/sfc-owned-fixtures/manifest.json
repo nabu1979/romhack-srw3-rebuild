@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "kind": "explicit_synthetic_fixed_exchange_rng_fixture",
+  "production_seed": false,
+  "game_run": false,
+  "source_game_bytes_included": false,
+  "fixtures": [
+    {
+      "name": "ordinary_hits",
+      "file": "ordinary_hits.rng",
+      "sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "expected": [
+        {
+          "hit_word": 0,
+          "critical_word": 100,
+          "hit": true,
+          "critical": false,
+          "damage": 325,
+          "result_hp": 575,
+          "pointer_after": 4
+        },
+        {
+          "hit_word": 0,
+          "critical_word": 100,
+          "hit": true,
+          "critical": false,
+          "damage": 357,
+          "result_hp": 443,
+          "pointer_after": 8
+        }
+      ]
+    },
+    {
+      "name": "both_critical",
+      "file": "both_critical.rng",
+      "sha256": "a2a1a3628ba1369fe1662826ee115056652427ee7612e3dbda89ef358369e81b",
+      "expected": [
+        {
+          "hit_word": 0,
+          "critical_word": 0,
+          "hit": true,
+          "critical": true,
+          "damage": 650,
+          "result_hp": 250,
+          "pointer_after": 4
+        },
+        {
+          "hit_word": 0,
+          "critical_word": 0,
+          "hit": true,
+          "critical": true,
+          "damage": 714,
+          "result_hp": 86,
+          "pointer_after": 8
+        }
+      ]
+    },
+    {
+      "name": "both_miss",
+      "file": "both_miss.rng",
+      "sha256": "e65bf027cd08756cdd981cae26de0272197009f5d9952cc8e713eea278cf2678",
+      "expected": [
+        {
+          "hit_word": 99,
+          "critical_word": null,
+          "hit": false,
+          "critical": false,
+          "damage": 0,
+          "result_hp": 900,
+          "pointer_after": 2
+        },
+        {
+          "hit_word": 99,
+          "critical_word": null,
+          "hit": false,
+          "critical": false,
+          "damage": 0,
+          "result_hp": 800,
+          "pointer_after": 4
+        }
+      ]
+    }
+  ]
+}

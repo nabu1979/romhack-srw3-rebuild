@@ -1,0 +1,33 @@
+{
+  "profile": "sfc_owned_ps1_selected_actions_fixed_v1",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "original_shard136_sha256": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+  "original_shard137_sha256": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+  "original_dispatch_sha256": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8",
+  "semantic_block_sha256": {
+    "8009426C": "dcfdfd3b21817fb61473112aefbaac690e5c339a71dbdbd9e21333727b1d68e2",
+    "80094618": "bbe67ad48e268aa5dc151f02fbbdbe191fda86c850448f60ff5ec5a46af6a9f2",
+    "80094D24": "47fdb5e8430bf75a33b3da9fbfefb27b913e636830403bedde7ac4985d2203de",
+    "80095194": "eca1d1102f0158496acc65c47b761eb29153355e3f3211af94e0e38eac99c14f"
+  },
+  "main_and_alias_tail_sha256": "ee0bc4af724e8837182f4ae971586e32ac5c4a12fe2952d0449f65051f0fe380",
+  "patched_shard136_sha256": "acb331edd5a0d3c57b786bb380ab1ecd8f94e0c5bcca40968773c015daf6af6e",
+  "patched_shard137_sha256": "ebf8166295bb56bd2c71d1f2475ff58eb855f9eb8dc82bccad6cddf085c14a7a",
+  "semantic_sites": [
+    "8009426C",
+    "8009461C",
+    "80094D38",
+    "80095194"
+  ],
+  "dispatch_unchanged": true,
+  "all_original_bytes_retained": true,
+  "original_instruction_store_counts": [
+    217,
+    273
+  ],
+  "main_alias_tail_identical": true,
+  "cps_dispatch_verified": true,
+  "input_unchanged": true,
+  "generated_source_written": false,
+  "scope": "static source verification; no build or game execution"
+}

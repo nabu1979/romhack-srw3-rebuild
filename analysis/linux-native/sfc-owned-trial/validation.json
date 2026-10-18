@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic and static validation only; no game execution",
+  "profile": "sfc_owned_ps1_selected_actions_fixed_v1",
+  "native": {
+    "O0": "PASS",
+    "O2_NDEBUG": "PASS",
+    "ASan_UBSan": "PASS"
+  },
+  "source_preparation_tests": 29,
+  "runtime_mock_cases": 21,
+  "game_runs": 0,
+  "original_generated_writes": 0,
+  "checks_log": [
+    "=== debug ===",
+    "PASS 14627 synthetic checks; no game execution",
+    "=== optimized ===",
+    "PASS 14627 synthetic checks; no game execution",
+    "=== sanitized ===",
+    "PASS 14627 synthetic checks; no game execution"
+  ],
+  "source_sha256": {
+    "test_owned_trial.cpp": "119946d63bc9bcaabf3241947ac9f7393a053d46fa4b69e8191854a46bba6df3",
+    "owned_trial.cpp": "b3d5f47149db88409284f77869609b16a5d2ddf68112ea93ec26056517c48fe6",
+    "test_runtime_bridge_mock.cpp": "7440065e54a3bf4c92a171111eb69bd72e92bca8c5542e054a65d0d4a08fa861",
+    "runtime_bridge.cpp": "3c2fed858ce674e1afe355c5f8d1fc6728822206e2348e989266dfe941fe7b68",
+    "owned_trial.hpp": "ddb9c01a83d5b909da2747c29bca655e1caa3ff01ab402461df5745d6424ef40",
+    "backend_ranges.hpp": "14312b9eccb0725ce064e303df50327b4217fbee07ea3b8f5885c9eadd20404c"
+  },
+  "prepared_guard_corrections": {
+    "effective_weapon_39": "pinned static weapon byte2 &0x3f; values1/0, not ammunition",
+    "raw_ammunition_gate": "unchanged: selected GM resource count8",
+    "opposing_machine_traits": "effective robot+0x1a4",
+    "failure_diagnostics": "field names only; no input observer"
+  },
+  "native_backend_coverage": {
+    "checked_ranges": 17,
+    "transitive_builder_functions": 26,
+    "source": "read-only generated CPS-call review; B627C and B3E90 roots; no jalr in closure",
+    "endpoint_and_full_extent_tests": "PASS"
+  }
+}

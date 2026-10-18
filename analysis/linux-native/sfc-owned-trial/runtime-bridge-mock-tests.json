@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "case_count": 21,
+  "cases": [
+    {
+      "case": "compile guard PSX_OVERLAY_DLL_BUILD",
+      "rejected": true
+    },
+    {
+      "case": "compile guard PSX_COSIM",
+      "rejected": true
+    },
+    {
+      "case": "compile guard PSX_PGXP=1",
+      "rejected": true
+    },
+    {
+      "case": "unset profile preserves CPU/RAM for all four hooks",
+      "exit": 0
+    },
+    {
+      "case": "empty profile preserves CPU/RAM for all four hooks",
+      "exit": 0
+    },
+    {
+      "case": "hook 0: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 0: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 0: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 0: wrong-size synthetic file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 1: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 1: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 1: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 1: wrong-size synthetic file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 2: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 2: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 2: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 2: wrong-size synthetic file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 3: invalid profile fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 3: missing explicit file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 3: nonexistent file fail-stop",
+      "exit": 86
+    },
+    {
+      "case": "hook 3: wrong-size synthetic file fail-stop",
+      "exit": 86
+    }
+  ],
+  "compiled_real_bridge": true,
+  "real_runtime_cpu_header": true,
+  "runtime_header_sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
+  "component_sha256": {
+    "public/sfc-owned-trial/runtime_bridge.cpp": "3c2fed858ce674e1afe355c5f8d1fc6728822206e2348e989266dfe941fe7b68",
+    "public/sfc-owned-trial/owned_trial.cpp": "b3d5f47149db88409284f77869609b16a5d2ddf68112ea93ec26056517c48fe6",
+    "public/sfc-owned-packet/sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+    "public/sfc-exchange-state/sfc_exchange_state.cpp": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff",
+    "public/sfc-rng-wire/sfc_rng_wire.cpp": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+    "public/sfc-fixed-exchange/fixed_exchange.cpp": "c9a593e343a0aec1427ad63ae2df3dc6e17738f7df0f51df080d1ed640e20be3",
+    "public/sfc-growth-input/sfc_growth_input.cpp": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "public/sfc-mech-input/sfc_mech_input.cpp": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b",
+    "public/sfc-prepared-input/sfc_prepared_input.cpp": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981",
+    "public/sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+  },
+  "generated_shards_compiled": false,
+  "private_game_inputs_read": false,
+  "limitations": [
+    "No admitted-token backend/publication path is exercised.",
+    "No real RAM writes, save/load/rewind exclusion, or callback reentry is exercised.",
+    "These are native mock tests, not a game trial or ARM runtime result."
+  ]
+}
