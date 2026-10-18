@@ -1,6 +1,7 @@
 // Dedicated experimental bridge. Original game HP/resource/death writes remain
 // in guest code. No guest observer, new diagnostic logger or per-battle RNG reset.
 #include "runtime_owner.hpp"
+#include "lifecycle_outcome.hpp"
 #include "../sfc-owned-trial/backend_ranges.hpp"
 #include "../sfc-rng-wire/sfc_rng_wire.hpp"
 #include "../sfc-fixed-exchange/sha256.hpp"
@@ -9,6 +10,7 @@
 #include "overlay_capture.h"
 #include "autocompile.h"
 #include <atomic>
+#include <cinttypes>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -42,6 +44,7 @@ namespace c=m::cleanup;
 namespace r=srw_lethal_runtime;
 std::atomic_flag busy=ATOMIC_FLAG_INIT;
 bool ready=false;
+bool outcome_audit=false;
 r::State state{};
 r::Source source{};
 std::vector<unsigned char> boot;
@@ -70,7 +73,7 @@ constexpr unsigned static_spans[]={
 void require(bool yes,const char* why){if(!yes)throw std::runtime_error(why);}
 template<class E>void check(E e,const char* why){require(static_cast<unsigned>(e)==0,why);}
 // Existing fatal report uses the adapter's bounded error classification only.
-// No guest values are captured and no successful-boundary logging is added.
+// Optional successful-boundary output below contains only host outcome counts.
 void check(r::Error e,const char*){require(e==r::Error::none,r::error_name(e));}
 std::vector<unsigned char> read_file(const char* variable,std::size_t exact,std::size_t maximum){
     const char* path=std::getenv(variable);require(path&&*path,"missing explicit source/fixture input");
@@ -98,8 +101,26 @@ bool enabled(){
     require(value&&std::strcmp(value,profile)==0,"explicit experimental profile required");
     const char* old=std::getenv("SRW_SFC_OWNED_TRIAL");require(!old||!*old,"v1 and lethal profile conflict");return true;
 }
+bool outcome_option(){
+    const char* value=std::getenv("SRW_SFC_LETHAL_OUTCOME_AUDIT");
+    require(!value||!*value||std::strcmp(value,"1")==0,"outcome audit option");
+    return value&&*value;
+}
+void report_outcome(m::outcome::Event event,m::Route route){
+    if(!outcome_audit)return;
+    m::outcome::Summary summary{};
+    require(m::outcome::summarize(state.model,event,route,summary),"host outcome state");
+    // Only route and completed host-model counts. No guest read, actor ID,
+    // arithmetic/RNG value, PC, or success claim before causal cleanup.
+    std::fprintf(stderr,"SRW_SFC_LETHAL outcome=%s route=%s owned_completed=%u reference_completed=%" PRIu64 " cleanup_completed=%" PRIu64 "\n",
+        event==m::outcome::Event::admitted?"admitted":"cleanup-completed",
+        summary.route==m::Route::owned?"owned":"reference",summary.owned_completed,
+        summary.reference_completed,summary.cleanup_completed);
+    std::fflush(stderr);
+}
 void load(){
     if(ready)return;
+    outcome_audit=outcome_option();
     const auto rom=read_file("SRW_SFC_OWNED_ROM",fixed_exchange::rom_size,fixed_exchange::rom_size);
     source.values=fixed_exchange::verify(rom);source.verified_source=digest(rom);
     for(unsigned i=0;i<2;++i){source.capability[i]=le(rom,source.values.actors[i].unit_record+7,1);
@@ -160,7 +181,8 @@ template<class F>int cleanup_call(CPUState* cpu,const char* site,F fn)noexcept{
 }
 extern "C" int srw_sfc_lethal_admit(CPUState* cpu)noexcept{
     return call(cpu,"admit",[&]{check(r::admit(memory(),cpu->gpr,source,state),"admission/eligibility");
-        psx_mod_set_savestate_blocked(1);psx_mod_set_rewind_blocked(1);return 1;},true);
+        psx_mod_set_savestate_blocked(1);psx_mod_set_rewind_blocked(1);
+        report_outcome(m::outcome::Event::admitted,state.model.active.route);return 1;},true);
 }
 extern "C" int srw_sfc_lethal_evasion(CPUState* cpu)noexcept{
     return call(cpu,"evasion",[&]{check(r::evasion(memory(),cpu->gpr,state),"evasion boundary");
@@ -205,6 +227,8 @@ extern "C" int srw_sfc_lethal_vm_decode_finish(CPUState* cpu)noexcept{
     if(!ready||!waiting())return 0;
     return call(cpu,"vm-decode",[&]{m::CleanupWitness witness{};bool produced=false;
         check(c::decoded(memory(),cpu->gpr,state.model,state.cleanup,witness,produced),"original VM return");
-        if(produced){check(m::complete_cleanup(state.model,state.model.active,witness),"owner cleanup completion");state.cleanup={};}
+        if(produced){const auto route=state.model.active.route;
+            check(m::complete_cleanup(state.model,state.model.active,witness),"owner cleanup completion");state.cleanup={};
+            report_outcome(m::outcome::Event::cleanup_completed,route);}
         return 0;});
 }

@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-18",
+  "architecture": "x86_64",
+  "optimization": "O2 with debug sections stripped",
+  "binary_sha256": "0c908fdca73084548beb84d5218af08a3cd09c45bf34fac6a373158f200ecb85",
+  "fixture_sha256": "36e24834d942ec67c5838db0b2f2ae20c07791a15b2337ba5ca69b4916ab3f45",
+  "controlled_test_rng": true,
+  "normal_ui_only": true,
+  "sequence": [
+    "owned first exchange",
+    "explicit PS1 reference exchange",
+    "normal player phase end",
+    "GM beam spray gun selected via normal menu",
+    "owned second exchange"
+  ],
+  "host_lifecycle_events": [
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=0 reference_completed=0 cleanup_completed=0",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=1 reference_completed=0 cleanup_completed=1",
+    "SRW_SFC_LETHAL outcome=admitted route=reference owned_completed=1 reference_completed=0 cleanup_completed=1",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=reference owned_completed=1 reference_completed=1 cleanup_completed=2",
+    "SRW_SFC_LETHAL outcome=admitted route=owned owned_completed=1 reference_completed=1 cleanup_completed=2",
+    "SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=2 reference_completed=1 cleanup_completed=3"
+  ],
+  "owned_completed": 2,
+  "reference_completed": 1,
+  "cleanup_completed": 3,
+  "fatal_rejections": 0,
+  "exit_code": 0,
+  "original_savestate_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "limits": [
+    "fixed pair and two-owned experimental scope only",
+    "next prompt screenshot may identify another same-model enemy, not the committed pair",
+    "no lethal result exercised",
+    "not a full-campaign or production SFC integration result"
+  ]
+}

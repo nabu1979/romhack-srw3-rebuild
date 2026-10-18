@@ -198,3 +198,60 @@ Validation: native O0/O2 and O1 ASan+UBSan each pass28,989 synthetic checks
 (7,492 model,560 cleanup,20,897 runtime-owner,40 real-bridge host stubs); the
 12 preparation regressions pass. No generated game code executes in these
 tests. The existing11-site static source-verification report is byte-identical.
+
+## Run008: later same-named encounter is not proved owned
+
+The parent ran the v2 O2 binary with the one-time `miss_then_ordinary.rng`
+fixture (SHA-25636e248...f45 above) and ended gracefully without a fatal error.
+`confirmed_weapon_prompt.png` shows enemy HP800/EN96/morale100 and GM
+HP564/EN80/morale101, with GM Beam spray gun. The later
+`second_owned_after.png` shows enemy HP474/EN94/morale101 and GM
+HP240/EN80/morale102. The filename is not an ownership assertion.
+
+The same existing source evaluator gives second-owned ordinary damages324
+and362 at morales100/101, hence a same-actor endpoint of enemy438, GM240.
+Critical counter would be724, not the initial-morale714. Across the allowed
+morale pairs100..102, ordinary counter damage ranges354..368. The displayed
+enemy reduction326 does not match that owned contract. Original owned commit
+also requires EN equal to its admission value, so EN94 is not an owned
+commit-endpoint value for an EN96 admission. A later prompt can follow other
+movement and can show another instance; screenshots alone do not distinguish
+these possibilities.
+
+The initial approved Linux state contains four occupied Dra-C robot224
+instances. Their slots are62,63,64,65; the fixed instance is slot62/row22,
+while slot63/row21 already has EN96 in that initial state. This is a read-only
+fact about the pinned existing state, not a capture or claim about run008's
+future actor slots. `frame_050.png` and `frame_090.png` visibly show a later
+Dra-C prompt with enemy details hidden as `????`; it is not a Dopp prompt.
+Same-name graphics and HP/EN therefore do not establish the fixed actor key.
+
+The classifier owns only exact ordered keys62/22/224/322 →7/9/211/170.
+Another Dra-C slot and row may deliberately use the experimental reference
+route. Any key mismatch touching a fixed slot or row, reversed pair, or
+owned eligibility failure remains fatal. There is no eligibility-to-reference
+fallback. The existing run008 log contains no successful route record, so
+the route and second-owned completion remain unknown.
+
+### V3 outcome-only verification
+
+Parent approved an opt-in host summary to resolve that specific ambiguity.
+`SRW_SFC_LETHAL_OUTCOME_AUDIT=1` emits only admission/cleanup event,
+owned/reference route, and completed owned/reference/cleanup counts.
+`lifecycle_outcome.hpp` derives counts from existing host model epochs; it
+introduces no guest reads, actor values, RNG values or mutable audit counters.
+Admission is reported only after all admission checks succeed. Cleanup is
+reported only after the original causal guard and `complete_cleanup` succeed.
+The existing v2 bridge is retained in authored `.build` scratch and the parent
+retains its immutable v2 binary/source snapshot. No admission, arithmetic,
+resource, publication, cleanup, or source-splice rule changes in v3.
+
+A third confirm in v2 was not used as a substitute proof: although a completed
+owned2 makes `begin` reject subsequent admission, raw capture precedes that
+check and its limit is currently a generic model-rejected result. The parent
+ended run008 normally rather than infer ownership from an ambiguous failure.
+
+V3 validation: O0/O2/O1 ASan+UBSan each pass29,018 checks, including69
+real-bridge host-stub checks and exact output/default-off verification.
+Preparation regressions remain12/12 and static source verification is
+byte-identical. These execute only authored pure/stub code, no game runtime.

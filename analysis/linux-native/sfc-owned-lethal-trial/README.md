@@ -121,12 +121,14 @@ token-bound witness only after the original removal scan, specific inner08 pop,
 its inner return decode, the later outer08 pop, and outer opcode decode.
 `runtime_bridge.cpp` binds these to11 semantic hooks,
 loads verified source inputs, retains one owner RNG, and performs only the
-already-reviewed packet publication write/GPR update. No new recurring
-diagnostic logging is added. Fatal rejections use a bounded error message.
+already-reviewed packet publication write/GPR update. Fatal rejections use a
+bounded error message. A separately enabled host outcome summary is described
+below; default operation adds no successful-boundary messages.
 
 The `runtime_connection_ready=false` constant/report is validation metadata,
-not a compile or execution switch: source integration exists, but no live run
-has been verified. There is no unconditional compile stop. The tests use
+not a compile or execution switch: first-owned/reference cleanup has parent-run
+evidence, but second-owned and lethal completion remain unverified. There is
+no unconditional compile stop. The tests use
 synthetic memory/source values; they do not execute generated game code.
 
 [`cleanup-return-audit.md`](cleanup-return-audit.md) identifies the original
@@ -169,6 +171,29 @@ one-time test seed loaded at first admission; no per-battle reset occurs. This
 does not establish a campaign seed policy. Load the unchanged approved initial
 state before admission using normal permitted controls; no save rewriting is
 provided or needed by this code.
+
+### Optional host outcome verification (v3)
+
+Set `SRW_SFC_LETHAL_OUTCOME_AUDIT=1` before launching the dedicated trial to
+emit one line after each successful admission and one after each verified
+causal cleanup. The only fields are event, route (`owned`/`reference`),
+`owned_completed`, `reference_completed`, and `cleanup_completed`. Unset/empty
+keeps this off. Other option values fail closed during initial loading.
+
+`lifecycle_outcome.hpp` reads existing host model state only. At admission,
+all earlier epochs completed, so successful cleanup count is `last_epoch-1`;
+after cleanup it is `last_epoch`. Subtracting `owned_completed` gives completed
+references. No new counter, guest read, actor ID, HP/EN/RNG/PC dump, input
+observer, seed reset or altered route is introduced. A cleanup message appears
+only after `complete_cleanup` succeeds; an admission message is not a completion
+claim. Two-owned success requires `cleanup-completed route=owned` with
+`owned_completed=2`. Same-named enemy graphics cannot establish that outcome.
+
+Run008 reached later same-named Dra-C prompts without fatal errors, but its
+screenshots/log do not identify the route. The displayed enemy damage326 is
+incompatible with the admitted fixed pair's source-derived ordinary counter
+damage at allowed morales. See `admission-turn-audit.md`; do not call this
+second-owned success pending explicit host outcome evidence.
 
 `run_tests.sh` compiles/runs the model, causal guard, raw adapter and real bridge
 with host API stubs at O0/O2, then checks source-splice regressions. Optional

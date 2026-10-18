@@ -2,6 +2,7 @@
 #include "runtime_bridge.cpp"
 #include <array>
 #include <cassert>
+#include <unistd.h>
 static std::vector<unsigned char> mock_ram(0x200000);
 static int mock_loader=0,mock_registered=0,mock_depth=0,mock_capture=0,mock_compiler=0,mock_busy=0;
 static unsigned mock_progress=0,mock_lo=0,mock_hi=0;
@@ -46,6 +47,55 @@ static unsigned checks=0;
 #define CHECK(x) do{++checks;if(!(x)){std::fprintf(stderr,"FAIL %d: %s\n",__LINE__,#x);std::exit(1);}}while(0)
 template<class F>void rejected(F f){bool caught=false;try{f();}catch(const std::exception&){caught=true;}CHECK(caught);}
 int main(){
+    unsetenv("SRW_SFC_LETHAL_OUTCOME_AUDIT");CHECK(!outcome_option());
+    setenv("SRW_SFC_LETHAL_OUTCOME_AUDIT","",1);CHECK(!outcome_option());
+    setenv("SRW_SFC_LETHAL_OUTCOME_AUDIT","1",1);CHECK(outcome_option());
+    setenv("SRW_SFC_LETHAL_OUTCOME_AUDIT","true",1);rejected([]{(void)outcome_option();});
+    unsetenv("SRW_SFC_LETHAL_OUTCOME_AUDIT");
+    m::State model{};m::outcome::Summary summary{};
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::admitted,m::Route::owned,summary));
+    model.phase=m::Phase::admitted;model.last_epoch=1;model.active.route=m::Route::owned;
+    CHECK(m::outcome::summarize(model,m::outcome::Event::admitted,m::Route::owned,summary));
+    CHECK(summary.owned_completed==0&&summary.reference_completed==0&&summary.cleanup_completed==0);
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    model.phase=m::Phase::idle;model.active={};model.owned_completed=1;
+    CHECK(m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    CHECK(summary.owned_completed==1&&summary.reference_completed==0&&summary.cleanup_completed==1);
+    model.phase=m::Phase::admitted;model.last_epoch=2;model.active.route=m::Route::reference;
+    CHECK(m::outcome::summarize(model,m::outcome::Event::admitted,m::Route::reference,summary));
+    CHECK(summary.owned_completed==1&&summary.reference_completed==0&&summary.cleanup_completed==1);
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::admitted,m::Route::owned,summary));
+    model.phase=m::Phase::idle;model.active={};
+    CHECK(m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::reference,summary));
+    CHECK(summary.owned_completed==1&&summary.reference_completed==1&&summary.cleanup_completed==2);
+    model.phase=m::Phase::terminal;model.last_epoch=3;model.owned_completed=2;
+    CHECK(m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    CHECK(summary.owned_completed==2&&summary.reference_completed==1&&summary.cleanup_completed==3);
+    for(auto phase:{m::Phase::absent,m::Phase::committing,m::Phase::awaiting_cleanup}){
+        model.phase=phase;
+        CHECK(!m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    }
+    model.phase=m::Phase::idle;model.last_epoch=1;model.owned_completed=2;
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    model.last_epoch=3;model.owned_completed=3;
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::owned,summary));
+    model.owned_completed=2;
+    CHECK(!m::outcome::summarize(model,m::outcome::Event::cleanup_completed,m::Route::none,summary));
+    CHECK(!m::outcome::summarize(model,static_cast<m::outcome::Event>(99),m::Route::owned,summary));
+    // Exercise the actual formatter/default-off path using synthetic host state.
+    // This captures this pure test's stderr only, never a game process or input.
+    FILE* captured=std::tmpfile();CHECK(captured!=nullptr);
+    std::fflush(stderr);const int previous=dup(fileno(stderr));CHECK(previous>=0);
+    CHECK(dup2(fileno(captured),fileno(stderr))>=0);
+    outcome_audit=false;report_outcome(m::outcome::Event::admitted,m::Route::none);
+    std::fflush(stderr);CHECK(std::ftell(captured)==0);
+    outcome_audit=true;state.model=model;
+    report_outcome(m::outcome::Event::cleanup_completed,m::Route::owned);
+    std::fflush(stderr);std::rewind(captured);char line[256]{};
+    const bool read_line=std::fgets(line,sizeof(line),captured)!=nullptr;
+    const int restored=dup2(previous,fileno(stderr));close(previous);std::fclose(captured);
+    CHECK(restored>=0&&read_line&&std::strcmp(line,"SRW_SFC_LETHAL outcome=cleanup-completed route=owned owned_completed=2 reference_completed=1 cleanup_completed=3\n")==0);
+    outcome_audit=false;state={};
     check(r::Error::none,"unused");
     for(auto error:{r::Error::frame,r::Error::commit_identity,r::Error::commit_endpoint,
                     r::Error::model_rejected,r::Error::cleanup_rejected}){
