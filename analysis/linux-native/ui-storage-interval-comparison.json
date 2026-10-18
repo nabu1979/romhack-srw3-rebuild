@@ -1,0 +1,124 @@
+{
+  "scope": "Selected physical storage intervals bounded by the next strictly larger same-table self-relative pointer. Not complete semantic record proof.",
+  "input_original_sha256": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+  "input_ui_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "rows": [
+    {
+      "kind": "robot",
+      "id": 224,
+      "start_file_offset": "0x15bdc",
+      "next_distinct_pointer_file_offset": "0x15c16",
+      "bytes": 58,
+      "original_sha256": "ce79c8e14aa7b57beb018131e5882117e55f175fdb7c626ed5ed9d2e86701d1f",
+      "ui_sha256": "ce79c8e14aa7b57beb018131e5882117e55f175fdb7c626ed5ed9d2e86701d1f",
+      "identical": true,
+      "pointer_alias_ids": [
+        224
+      ],
+      "next_distinct_pointer_ids": [
+        225
+      ],
+      "mount_terminator_within_interval": true,
+      "mount_nonzero_entries": 2,
+      "terminator_relative_offset": 56
+    },
+    {
+      "kind": "pilot",
+      "id": 322,
+      "start_file_offset": "0x1bbb9",
+      "next_distinct_pointer_file_offset": "0x1bbd8",
+      "bytes": 31,
+      "original_sha256": "a392828a4228f25b6df0624efb51b68445d983c5a83429ffeba8396035a5a87c",
+      "ui_sha256": "a392828a4228f25b6df0624efb51b68445d983c5a83429ffeba8396035a5a87c",
+      "identical": true,
+      "pointer_alias_ids": [
+        322
+      ],
+      "next_distinct_pointer_ids": [
+        323
+      ],
+      "skill_zero_terminator_within_interval": true,
+      "old_extractor_threshold_read_within_interval": true,
+      "skill_nonzero_pairs": 3,
+      "terminator_relative_offset": 29
+    },
+    {
+      "kind": "weapon",
+      "id": 825,
+      "start_file_offset": "0x210e0",
+      "next_distinct_pointer_file_offset": "0x210f1",
+      "bytes": 17,
+      "original_sha256": "6fc716f72c527760f146c916d0dcca2e6283930c197e35fd8146823156f09acb",
+      "ui_sha256": "6fc716f72c527760f146c916d0dcca2e6283930c197e35fd8146823156f09acb",
+      "identical": true,
+      "pointer_alias_ids": [
+        825
+      ],
+      "next_distinct_pointer_ids": [
+        826
+      ]
+    },
+    {
+      "kind": "robot",
+      "id": 211,
+      "start_file_offset": "0x15896",
+      "next_distinct_pointer_file_offset": "0x158d4",
+      "bytes": 62,
+      "original_sha256": "e6acf48be2619831e06f5f0f869f539006190ca5e618bece2301b824d2f21a41",
+      "ui_sha256": "e6acf48be2619831e06f5f0f869f539006190ca5e618bece2301b824d2f21a41",
+      "identical": true,
+      "pointer_alias_ids": [
+        211
+      ],
+      "next_distinct_pointer_ids": [
+        212
+      ],
+      "mount_terminator_within_interval": true,
+      "mount_nonzero_entries": 3,
+      "terminator_relative_offset": 60
+    },
+    {
+      "kind": "pilot",
+      "id": 170,
+      "start_file_offset": "0x1a7e7",
+      "next_distinct_pointer_file_offset": "0x1a818",
+      "bytes": 49,
+      "original_sha256": "b4149e7c3ed063cd380470131a41db658019f662a26bdea8a5a41cc26465e397",
+      "ui_sha256": "b4149e7c3ed063cd380470131a41db658019f662a26bdea8a5a41cc26465e397",
+      "identical": true,
+      "pointer_alias_ids": [
+        170
+      ],
+      "next_distinct_pointer_ids": [
+        171
+      ],
+      "skill_zero_terminator_within_interval": true,
+      "old_extractor_threshold_read_within_interval": true,
+      "skill_nonzero_pairs": 12,
+      "terminator_relative_offset": 47
+    },
+    {
+      "kind": "weapon",
+      "id": 784,
+      "start_file_offset": "0x20e27",
+      "next_distinct_pointer_file_offset": "0x20e38",
+      "bytes": 17,
+      "original_sha256": "b7f8e6aa79d197b455b893c9c5b466bfce810402c0438325aa693b492b8d27b3",
+      "ui_sha256": "b7f8e6aa79d197b455b893c9c5b466bfce810402c0438325aa693b492b8d27b3",
+      "identical": true,
+      "pointer_alias_ids": [
+        784
+      ],
+      "next_distinct_pointer_ids": [
+        785
+      ]
+    }
+  ],
+  "identical_count": 6,
+  "limits": [
+    "Inferred table lengths from historical metadata",
+    "Out-of-line growth, name dictionaries, external references and runtime associations are not covered",
+    "Terminator checks are bounded observations, not a claimed maximum game format length",
+    "UI revision remains rejected by proposal lookup; no game state changed"
+  ]
+}

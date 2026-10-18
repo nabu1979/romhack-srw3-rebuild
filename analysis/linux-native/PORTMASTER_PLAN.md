@@ -84,3 +84,9 @@ x86 GL-free版の追加回帰では、コピーした開発savestateから敵att
 `aarch64-cold-continue-validation.json` に画像hashとfallback countersを記録。ARM64上の独立core2,692,072、prepared-input312,763、skip393,273検査およびGL stub170exportsもPASS（`aarch64-independent-tests.json`）。ゲーム仕様へはまだ接続していない。
 
 最初の`--help`呼出しはusage表示ではなく通常起動に入り、30秒の試験timeoutで終了124だった。続く明示game/disc/SDL dummy設定で上記cold continueを確認。終了はdebug quitがbusy応答を返した後process0となった。成功の範囲を、実機動作や全戦闘/保存確認へ拡張しない。
+
+## 2026-10-18 ARM64戦闘往復の限定回帰
+
+同一のコピー済み開発savestateから、QEMU user-modeでARM64版の敵攻撃・反撃・マップ復帰・次敵promptを確認した。GM HP900→564、敵800→474、次promptでGM564保持。x86 GL-free版の観測値と一致し、process exit0。`aarch64-battle-validation.json` に条件・画像hash・fallbackを保存。実機性能、実audio/pad、全state一致、campaign網羅は未確認。SFC仕様・skipは未接続。
+
+静的な原版/UI比較も、2組の機体・pilot・weaponについて次の異なるpointerまでの6物理区間が一致した（`ui-storage-interval-comparison.json`）。robot mountとpilot skillの終端は各区間内。これは完全な意味recordや外部growth・live associationの同一性証明ではなく、UI mappingのfail-closedは維持する。

@@ -1,0 +1,240 @@
+{
+  "date_utc": "2026-10-18",
+  "runtime_sha256": "e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a",
+  "runner": "Debian QEMU 10.0.13 user-mode aarch64 on x86-64",
+  "scenario": "Copied baseline development savestate slot7; same state used for x86 GL-free battle regression",
+  "input_state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+  "renderer": "software",
+  "SDL_VIDEO": "dummy",
+  "SDL_AUDIO": "dummy",
+  "battle_observations": {
+    "GM_HP_before": 900,
+    "GM_HP_after": 564,
+    "enemy_HP_before": 800,
+    "enemy_HP_after": 474,
+    "returned_to_map": true,
+    "next_enemy_prompt": true,
+    "GM_HP_retained": 564
+  },
+  "process_exit": 0,
+  "screenshots": {
+    "before_battle.png": {
+      "sha256": "554f9dfe8fccf5f8e7a21ea30c959edc6c42bba4eb29e0e2762d351d6022a099",
+      "width": 320,
+      "height": 230
+    },
+    "frame_260.png": {
+      "sha256": "34ccf521d9999151616942fdef0d40ae693e27308847e53249454dec7e670f1c",
+      "width": 320,
+      "height": 238
+    },
+    "frame_450.png": {
+      "sha256": "83d6f756bed9a698851dc8216be0e4912e48b3a22287de634ec953ab409d38ea",
+      "width": 320,
+      "height": 238
+    },
+    "returned_map.png": {
+      "sha256": "fc4f3087d9d06d675fa0df7ac707d1e03a80bf6998123c4fb22791546ba7a123",
+      "width": 320,
+      "height": 230
+    },
+    "next_enemy_prompt.png": {
+      "sha256": "02ac7b050b6c209a20faff5b0e91facad858bba0ea0c0b0bbdc28850ea7ecbf8",
+      "width": 320,
+      "height": 230
+    }
+  },
+  "fallback": {
+    "overlay_loader_status": {
+      "id": 1,
+      "ok": true,
+      "active": 1,
+      "registered": 0,
+      "regions_checked": 3,
+      "last_crc": "0x00000000",
+      "file_found": 0,
+      "cache_dir": "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/project-aarch64/build/cache",
+      "game_id": "SLPS-02530",
+      "last_msg": "",
+      "checked": [
+        "0x00000000",
+        "0x0015D000",
+        "0x0015E000"
+      ],
+      "regions": 0,
+      "loads": 0,
+      "invalidations": 0,
+      "revalidations": 0,
+      "unregistered_funcs": 0,
+      "dispatch_native": 0,
+      "dispatch_interp_fallback": 8086,
+      "stale_blocked": 0,
+      "last_write_pc": "0x00000000",
+      "last_write_addr": "0x00000000",
+      "last_write_size": 0,
+      "r0_valid": 0,
+      "r0_writes_since_invalid": 0,
+      "r0_fn_lo": "0x00000000",
+      "r0_fn_hi": "0x00000000",
+      "r0_crc_live": "0x00000000",
+      "reval_attempts": 0,
+      "reval_crc_miss": 0,
+      "last_reval_crc": "0x00000000",
+      "gen_fastpath": 0,
+      "range_links": 0,
+      "range_index_overflow": 0,
+      "lazy_manifests": 0,
+      "lazy_manifest_overflow": 0,
+      "candidate_overflow": 0,
+      "pair_aliases": 0,
+      "segment_alias_interp": 7046,
+      "segment_native": 0,
+      "irq_need_defer": 0,
+      "irq_need_delivery": 0,
+      "irq_skip_none": 0,
+      "irq_skip_sr": 0,
+      "irq_skip_cooldown": 0,
+      "irq_skip_nested": 0,
+      "image_warm_loaded": 0,
+      "image_warm_pending": 0
+    },
+    "dirty_ram_stats": {
+      "id": 1,
+      "ok": true,
+      "blocks_run": 8085,
+      "insns_run": 53334,
+      "aborts": 0,
+      "guard_yields": 0,
+      "native_handoffs": 7045,
+      "dirty_bitmap": "0x00006FFF",
+      "per_pc": [
+        {
+          "pc": "0x0015E174",
+          "hits": 1,
+          "insns": 11,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800D4708"
+        },
+        {
+          "pc": "0x0000281C",
+          "hits": 7045,
+          "insns": 21135,
+          "entries": 7045,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x000027EC"
+        },
+        {
+          "pc": "0x0015DA54",
+          "hits": 25,
+          "insns": 638,
+          "entries": 25,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800A52C8"
+        },
+        {
+          "pc": "0x0015DDF4",
+          "hits": 3,
+          "insns": 96,
+          "entries": 3,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800589BC"
+        },
+        {
+          "pc": "0x0015DD00",
+          "hits": 1008,
+          "insns": 21168,
+          "entries": 1008,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80069AF4"
+        },
+        {
+          "pc": "0x0015DAAC",
+          "hits": 3,
+          "insns": 72,
+          "entries": 3,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80086614"
+        }
+      ],
+      "per_pc_matching": 6,
+      "per_pc_skipped": 0,
+      "per_pc_emitted": 6,
+      "dirty_bitmap_words": [
+        "0x00006FFF",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0xC0000020",
+        "0x00000000",
+        "0x00000000",
+        "0x001E3C78",
+        "0x07F00000",
+        "0xFFFFFFFF",
+        "0x0000FFFF"
+      ],
+      "text_native_blocked": 1,
+      "text_diverged_pages": 0,
+      "text_exact_mismatches": 0,
+      "text_exact_last_range": "0x00000000",
+      "text_exact_last_len": 0,
+      "text_exact_last_mismatch": "0x00000000",
+      "text_exact_last_live": 0,
+      "text_exact_last_ref": 0,
+      "text_modified_bitmap_words": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000C00",
+        "0x1800063C",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ],
+      "text_diverged_bitmap_words": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ]
+    }
+  },
+  "limits": [
+    "Not a cold boot save/load test; see separate ARM cold-continue validation",
+    "No physical ARM handheld, real audio, display or controller validation",
+    "No full state equality or campaign coverage claim",
+    "Not full AOT: overlay native dispatch remained zero and interpreter fallback was active",
+    "Battle formulas are existing UI PS1 behavior; SFC core and animation skip policy are not hooked into this runtime"
+  ]
+}
