@@ -23,5 +23,11 @@ int main(void){
  }
  CHECK(srw3_skip_begin(&s,2,2,3));srw3_skip_reset(&s);CHECK(!srw3_skip_consume(&s,2,2,3));
  CHECK(!srw3_skip_begin(NULL,1,2,3));CHECK(!srw3_skip_consume(NULL,1,2,3));
+ for(unsigned word=0;word<=65535u;++word){
+  srw3_skip_reset(&s);CHECK(srw3_skip_begin(&s,1,2,3));CHECK(!SAMPLE(0,0,0));
+  CHECK(SAMPLE((uint16_t)word,(uint16_t)word,0)==(word==SRW3_INPUT_SQUARE));
+  srw3_skip_reset(&s);CHECK(srw3_skip_begin(&s,1,2,3));CHECK(!SAMPLE(0,0,0));
+  CHECK(SAMPLE(SRW3_INPUT_SQUARE,(uint16_t)word,0)==(word==SRW3_INPUT_SQUARE));
+ }
  printf("PASS %u checks\n",checks);return 0;
 }
