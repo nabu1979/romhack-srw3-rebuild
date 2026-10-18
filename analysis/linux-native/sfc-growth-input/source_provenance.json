@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "scope": "Pure host arithmetic from explicitly supplied neutral SFC bases, selected growth spans and displayed level. Implementer read existing literature; parent separately supplied private original-ROM streams to its new verifier.",
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "documented_original_sfc_input": {
+    "bytes": 1572864,
+    "sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "role": "Existing saved-evidence identity, independently matched by the parent's private input validation. No ROM included; caller-side hash gate required before private verifier."
+  },
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/sfc_rules.py",
+      "git_blob_sha": "5f33d2cb6c72861f4a259781c1a8cb35c656c522",
+      "role": "pilot_growth; pilot_sample field/group/selector routing",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/sfc_rules.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/level-display/REPORT_ja.md",
+      "git_blob_sha": "85b9b6cc6d6099faf603306bc9181910f8dee0f2",
+      "role": "Normal unflagged stored/displayed level identity and first increment at level1",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/level-display/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/level-display/evidence.json",
+      "git_blob_sha": "e7859eee11f05e664bd4526b30b4699ca5970afb",
+      "role": "Static level consumer offsets, source hashes, saved numerical samples",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/level-display/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/level-display/bsnes_results.json",
+      "git_blob_sha": "0b4658a575ca15c85ea3f2350d200477aeeca12a",
+      "role": "Previously saved8/8 level/growth/display results; not rerun here",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/level-display/bsnes_results.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/evidence.json",
+      "git_blob_sha": "6af638f292d61d00d9e0f659a27bf45cb0935805",
+      "role": "Pilot3 step-zero bases, descriptor, model outputs and routine span hashes",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py",
+      "git_blob_sha": "7c3ad4601b390a3c20b69fadae2c8703121020d4",
+      "role": "Saved L8 prepared numeric fixture; no embedded growth streams",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-pure-fixture/fixture.py"
+    }
+  ],
+  "sources_executed": 0,
+  "new_rom_reads_by_module_implementer": 0,
+  "game_executions": 0,
+  "game_hooks": 0,
+  "game_bytes_in_deliverable": false,
+  "game_growth_stream_bytes_embedded_in_tests": false,
+  "game_growth_golden_vectors_in_synthetic_test": 0,
+  "parent_private_golden_verification": {
+    "reader": "verify_private_rom.cpp",
+    "input_hash_evidence": "private-rom-validation.json",
+    "native_log": "private-rom-test.log",
+    "aarch64_qemu_log": "aarch64-private-rom-test.log",
+    "displayed_levels": [1, 2, 8],
+    "pilot_id": 3,
+    "vectors_matched_each_architecture": 3,
+    "module_source_sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+    "reader_source_sha256": "51c601dad29f4da134eb70746478b2a9907c0da0c83f9e564dd2e8b840b13989",
+    "raw_streams_published": false,
+    "old_tools_executed": false,
+    "reader_requires_external_input_sha256_check": true
+  },
+  "synthetic_streams": "Self-authored byte/base exhaustive cases, generated term arrays, boundary values and a distinct five-stream pipeline sample. Never inferred from named pilot outputs.",
+  "level_contract": {
+    "minimum": 1,
+    "maximum": 99,
+    "meaning": "Validated host domain; not proof of game maximum level",
+    "display_to_steps_addend": 0,
+    "level_one_uses_first_high_nibble": true,
+    "step_zero_base_semantics": true,
+    "flagged_level_support": false
+  },
+  "field_sources": [
+    {
+      "name": "piloting",
+      "record_offset": "0x0D",
+      "group": 0,
+      "descriptor_shift": 12,
+      "amuro3_pattern": 3,
+      "amuro3_pointer_word_file_offset": "0x22ABD"
+    },
+    {
+      "name": "accuracy",
+      "record_offset": "0x0E",
+      "group": 1,
+      "descriptor_shift": 9,
+      "amuro3_pattern": 1,
+      "amuro3_pointer_word_file_offset": "0x22AC9"
+    },
+    {
+      "name": "attack",
+      "record_offset": "0x0F",
+      "group": 2,
+      "descriptor_shift": 6,
+      "amuro3_pattern": 2,
+      "amuro3_pointer_word_file_offset": "0x22ADB"
+    },
+    {
+      "name": "reaction",
+      "record_offset": "0x10",
+      "group": 3,
+      "descriptor_shift": 3,
+      "amuro3_pattern": 1,
+      "amuro3_pointer_word_file_offset": "0x22AE9"
+    },
+    {
+      "name": "sp",
+      "record_offset": "0x11",
+      "group": 4,
+      "descriptor_shift": 0,
+      "amuro3_pattern": 1,
+      "amuro3_pointer_word_file_offset": "0x22AF9"
+    },
+    {
+      "name": "intuition",
+      "record_offset": "0x0A",
+      "growth": "none; copied unchanged"
+    }
+  ],
+  "table_selection_reference": "u16LE file0x22AB7 +2*(group*8+pattern); bank04 pointer p maps to file0x20000+(p&0x7FFF). Selection/reading is outside this module.",
+  "historical_saved_numeric_reference": {
+    "pilot": 3,
+    "level8_pilot_values_in_api_order": [
+      34,
+      47,
+      77,
+      73,
+      200
+    ],
+    "level8_sp": 86,
+    "interpretation": "Saved diagnostic mirror fixture; not claimed campaign initial level or a new raw-stream golden test"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-10-18",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "language": "C++17",
+  "warnings": "-Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Werror",
+  "checks_each_native_configuration": 568534,
+  "configurations_passed": [
+    {
+      "name": "debug",
+      "flags": "-O0 -g",
+      "exit_code": 0
+    },
+    {
+      "name": "optimized",
+      "flags": "-O2 -DNDEBUG",
+      "exit_code": 0
+    },
+    {
+      "name": "sanitized",
+      "flags": "-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer",
+      "exit_code": 0
+    }
+  ],
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1",
+    "leak_sanitizer": "Disabled for executor ptrace constraint; ASan and UBSan enabled"
+  },
+  "native_test_log": "tests.log",
+  "native_test_log_sha256": "42ca1bf5b7af7d7ede4ce8126d417d1741e415cfe1fa0e7baf74fed8abce2807",
+  "module_cpp_sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+  "module_hpp_sha256": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b",
+  "test_source_sha256": "184b584bc9019f7e555e94cd9682c2e151f6266b755fc312bfdc4fed36606284",
+  "dependencies": [
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.hpp",
+      "sha256": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560"
+    },
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.cpp",
+      "sha256": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981"
+    },
+    {
+      "path": "../sfc-core/sfc_core.hpp",
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    {
+      "path": "../sfc-core/sfc_core.cpp",
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    }
+  ],
+  "synthetic_coverage": [
+    "256 raw bases x256 byte values x L1/L2, independent division/modulo oracle",
+    "All six raw input fields reject256 and UINT32_MAX",
+    "Unknown profiles and all32 special flag bits rejected",
+    "Validated displayed level1..99; zero, flagged and out-of-range levels rejected",
+    "All five span roles reject null and short spans, including raw255",
+    "All256 bases and99 levels, five independently generated term arrays",
+    "Five fields x100 single-impulse nibble positions x99 levels without early saturation",
+    "Exact spans, odd final nibble exclusion, extra byte exclusion, cap255",
+    "Failed output unchanged, input scalar and stream data unchanged",
+    "Synthetic growth -> prepared fourteen fields -> core385/hit79"
+  ],
+  "parent_additional_validation": {
+    "private_original_rom": "See private-rom-validation.json and native/AArch64 private-rom logs; pilot3 L1/L2/L8 matched3/3 each",
+    "aarch64_synthetic_log": "aarch64-test.log",
+    "aarch64_synthetic_checks_at_documentation_time": 568534,
+    "aarch64_note": "Final test source184b584b executed on Debian QEMU user-mode AArch64, O2, exit0"
+  },
+  "independent_source_review": "Read-only review found no correctness blockers; sparse-position test suggestion incorporated",
+  "game_integration": false,
+  "old_analysis_tools_executed": false,
+  "game_executions": 0,
+  "game_bytes_published": false,
+  "publication_excludes": [
+    ".build",
+    "ROM",
+    "private input streams",
+    "executables",
+    "generated game C"
+  ]
+}

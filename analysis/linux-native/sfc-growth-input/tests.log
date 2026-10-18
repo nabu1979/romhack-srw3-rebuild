@@ -1,0 +1,13 @@
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+=== debug ===
+PASS: 568534 checks; synthetic arithmetic/domain tests
+PASS: growth -> prepared fourteen inputs -> core (synthetic385/79)
+Game growth-table golden vectors: 0; game executions/hooks: 0
+=== optimized ===
+PASS: 568534 checks; synthetic arithmetic/domain tests
+PASS: growth -> prepared fourteen inputs -> core (synthetic385/79)
+Game growth-table golden vectors: 0; game executions/hooks: 0
+=== sanitized ===
+PASS: 568534 checks; synthetic arithmetic/domain tests
+PASS: growth -> prepared fourteen inputs -> core (synthetic385/79)
+Game growth-table golden vectors: 0; game executions/hooks: 0

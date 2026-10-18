@@ -1,0 +1,35 @@
+{
+  "date_utc": "2026-10-18",
+  "input_rom_sha256": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+  "input_bytes": 1572864,
+  "source": "Existing user-owned project game-images archive; read-only acquisition",
+  "old_tools_executed": false,
+  "rom_or_growth_streams_published": false,
+  "module_source_sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c",
+  "reader_source_sha256": "51c601dad29f4da134eb70746478b2a9907c0da0c83f9e564dd2e8b840b13989",
+  "documented_rom_vectors": {
+    "pilot_id": 3,
+    "display_levels": [
+      1,
+      2,
+      8
+    ],
+    "all_matched": true,
+    "native_O2_exit": 0,
+    "aarch64_QEMU_O2_exit": 0
+  },
+  "native_O0_O2_ASan_UBSan_checks_each": 568534,
+  "aarch64_QEMU_O2_synthetic_checks": 568534,
+  "executables": {
+    "native_rom_test": "caba74febe78eee26fef896412612882fd7e966037bdbb203b6cde19b73759ff",
+    "aarch64_rom_test": "6125332bc191ae07e31cb481cba9c8895dee8e5389c4142452cc3f81e2dc0662",
+    "aarch64_synthetic_test": "35f6bd196687dcc8c18844b5debc94f0d1b8da5850c5d672b835fa6b67d4c7da"
+  },
+  "limits": [
+    "Private input streams read using documented pointer selection; not inferred from output values",
+    "Growth arithmetic only; no game live association, pattern selection implementation or status integration",
+    "Actual PortMaster device/ABI not qualified",
+    "Displayed level99 is a validated domain boundary, not a claimed game cap"
+  ],
+  "test_source_sha256": "184b584bc9019f7e555e94cd9682c2e151f6266b755fc312bfdc4fed36606284"
+}
