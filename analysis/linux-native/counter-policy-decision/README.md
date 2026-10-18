@@ -2,6 +2,12 @@
 
 Date: 2026-10-18. Scope: new bounded static reads of the privately held original SFC ROM; no game/CPU/emulator execution, ROM/save mutation, runtime hook, or GitHub write.
 
+### 2026-10-18 反撃選択の明示例外（本人 message1792322477.214209 / 1792322520.736709）
+
+本人は反撃方式について「ここはPS1のままにしよう」と決定した。**戦闘ごとのPS1手動選択を維持し、SFCの全体4方針へ置換しない。** SFC方式とPS1方式の切替案は採用されていない。能力・成長・射程・消費・戦闘計算等のSFC準拠は引き続き適用する。
+
+本人は理由を「実装が難しいし、指摘してくれた通り検証の範囲が広くなる」と述べた。これは実装・検証負担を踏まえた本人の判断であり、SFC方式が技術的に不可能という結論ではない。選択方式に明示例外があるため、原SFC版と難易度が完全に同一になるとは保証しない。仕様上の保留は解除するが、個々の接続・検証が完成したという意味ではない。
+
 ## Confirmed menu labels and behavior
 
 The menu text 003C (CPU 03C3DD, file 01C3DD) contains these four rows in this order. They were visually read from a private, bounded original-font reconstruction; no font, source text bytes, full text table, or image is included here.

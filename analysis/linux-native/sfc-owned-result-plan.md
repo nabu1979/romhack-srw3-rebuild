@@ -2,18 +2,24 @@
 
 2026-10-18。アドレス・構造offsetは16進表記。承認済み UI BOOT、私有生成 C / dispatch、既存の自作 component と保存済み資料を静的に読んだ設計。新しいゲーム実行・動的観測・旧 Redux / observer 実行・生成 source / runtime の変更は行っていない。
 
-## 結論と残る意味上の gate
+### 2026-10-18 反撃選択の明示例外（本人 message1792322477.214209 / 1792322520.736709）
+
+本人は反撃方式について「ここはPS1のままにしよう」と決定した。**戦闘ごとのPS1手動選択を維持し、SFCの全体4方針へ置換しない。** SFC方式とPS1方式の切替案は採用されていない。能力・成長・射程・消費・戦闘計算等のSFC準拠は引き続き適用する。
+
+本人は理由を「実装が難しいし、指摘してくれた通り検証の範囲が広くなる」と述べた。これは実装・検証負担を踏まえた本人の判断であり、SFC方式が技術的に不可能という結論ではない。選択方式に明示例外があるため、原SFC版と難易度が完全に同一になるとは保証しない。仕様上の保留は解除するが、個々の接続・検証が完成したという意味ではない。
+
+## 結論と残る実装上の gate
 
 **実装可能な native 境界はある。** 8009426C の初回入口で両方向を一括 admission / 計算し、先行する二つの特殊 helper 呼出しを限定的に bypass、80095194 で cached packet を既存 80095758 の store / epilogue へ渡す。PS1 の descriptor 構築、演出、HP / EN / 弾数 commit は残す。BACC または最終 damage だけの置換ではない。
 
-ただし新 profile の意味を先に明示する必要がある。
+最新の本人決定により、次の chosen-action profile は製品方針と整合する。ただし固定試作の入力範囲・実装済み範囲は引き続き限定する。
 
-- 実行可能な限定開発 profile: **PS1 の選択済み通常攻撃・反撃武器を受け取り、SFC の source-derived 能力 / 当否 / critical / ordinary final で解決する**。提案識別子は `sfc_owned_ps1_selected_actions_fixed_v1`。
+- 実行可能な限定開発 profile: **PS1 の選択済み通常攻撃・反撃武器を受け取り、SFC の source-derived 能力 / 当否 / critical / ordinary final で解決する**。識別子は `sfc_owned_ps1_selected_actions_fixed_v1`。
 - 未証明: 原 SFC campaign と同じ自動反撃方針・武器選択・scenario flags まで再現したという主張。これはこの接続境界の実装と別の gate。
 - SFC raw1306 bit0100 は scenario 由来。追加のfirst-scenario候補照合により、対応する敵L4候補2/2で1、味方GM配置経路で0を確定した。固定profileはこのrole /actor /level候補合意を採用できる。PS1とSFCのmap slot /座標が同じという証明ではない。
 - SFC の counter-policy00 は「今回プレイヤーが反撃を選んだ」の符号ではない。global1004 low2 から全 allied slot へ反映する自動反撃設定で、00でも武器評価へ進む。PS1 の反撃選択を原 SFC の同じ操作と認定しない。
 
-従って最初の実装は上記 chosen-action profile を明示するか、忠実 campaign profile の場合は残る反撃policy /weapon AIを解決してから有効化する。単に enemy skill60 を無視して旧 `ps1_resolved` ordinary adapter を通す案ではない。
+従って最初の実装は上記 chosen-action profile を明示する。SFC自動反撃policyへの置換は実装条件にせず、PS1手動選択を保持する。単に enemy skill60 を無視して旧 `ps1_resolved` ordinary adapter を通す案ではない。
 
 ## 1. 固定 domain と SFC 入力
 
