@@ -1,9 +1,9 @@
 # SFC第3次 → PS1単品第3次: ルール差分の最初の実証
 
-> 現在の移植範囲はPS1単品版のマップ・配置維持＋SFC戦闘能力値・計算式等。以下の実測差分は有効なまま、scenario変換は今回対象外。[最新範囲](integration/COMBAT_PORT_SCOPE.md)を優先する。
+> **現行方針（2026-10-18）:** Linuxネイティブ版を目指し、SFC戦闘・育成仕様と武器改造除外を再び実装要件とする。以下のPS1実機必須の記述や比較方式は当時の研究条件であり、現在の成果物の制約ではない。測定結果は保持する。[Linux移植計画](../../requirements/LINUX_NATIVE_PORT.md)と[現行scope](integration/COMBAT_PORT_SCOPE.md)を優先する。
 2026-10-11。仕様正本はSFC版。PS1の第一候補は単品版 **SLPS-02530**。F/F完結編のルールを採用する判断はしていない。
 
-完成物のPS1動作は必須。実装方式は未決で本体変更は未着手。[方式候補・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)を先に参照する。この文書の移植/差替え候補は、既存PS1 engineを採用した場合の条件付き情報である。
+2026-10-11当時は完成物のPS1動作を必須としていた。実装方式は当時未決で本体変更は未着手だった。[方式候補・判断条件](integration/IMPLEMENTATION_COST_AND_GATES.md)を先に参照する。この文書の移植/差替え候補は、既存PS1 engineを採用した場合の条件付き情報である。
 
 ## 結論
 
