@@ -1,0 +1,26 @@
+{
+  "schema": "srw-postrestore-counts-publication-v1",
+  "files": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "dcc335e104ad1c18599d5e89548d519e8fe87b15cbd9f758d458311f05e60997",
+    "bridge-validation.json": "ac809dcb8a98546045e1ff9586bbc46114940b17e1c18b64dc20011699dac676",
+    "build-validation.json": "12d99cf49b66df6e70e68f553b861c5c89e35d2ff58c119b8d79d52f5448a49c",
+    "build_o2.py": "70f1d3907e79fa7d89a7d71c79caf4416cbb80b21605a06f275eeab957465865",
+    "native-validation.json": "f8d2b29289a0c21372ca9333796fb59e28af561b45a9da3261862ca90ede6d44",
+    "postrestore_counts.h": "c1683d75732a1ac4bbe2a784a0dddac9a8a7894cee691298b58e065f683954bf",
+    "prepare.py": "ccf5a16a7e9d7802c97b40779b4a6607d034c55dce09a966f6cc648f365f1b02",
+    "pure-validation.json": "babbe069eff4be2bf28d69710f83f449134156d24afd1944deedd003ae27951d",
+    "review-validation.json": "310455f14361330bcf0537312b4cc2d92e69c8e596e075d3f119c4b90368eec8",
+    "run_trial.py": "9a88576e164e301195d33664bfe50b61f7bce9d8fefb683f2e774201c46e8e17",
+    "test_bridge.inc": "b69c01168c3b3397f03ca8c30e6069c38a5839fd83c85eaa4ff063161843c845",
+    "test_bridge.py": "a04b4e67745c504a409e8fc6f8a211a421f64caa343efed8ba489bfe146d76a3",
+    "test_counts.cpp": "7a57bb4ed48f8ef11ea641022097c81c06ce486360185079e8784098c2ba0dd2",
+    "test_integration.inc": "0aeb232fe315269fbdcfc89923c41bc32bbdd349a7bff59da5c24e1f827805ed",
+    "test_prepare.py": "52870613b4a71ab6a133b75b8f235d0f8c26c788f75004ae6260d2e0879de161"
+  },
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false,
+  "diagnostic_only": true
+}

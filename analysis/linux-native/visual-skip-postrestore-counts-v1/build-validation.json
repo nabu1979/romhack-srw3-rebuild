@@ -1,0 +1,16 @@
+{
+  "schema": "srw-postrestore-counts-build-validation-v1",
+  "binary_sha256": "1049cc0fa57b62eccae2a40da86b4f2559fa4250de7ef986eb54eda68fdcddb2",
+  "compiled": 2,
+  "replaced": 2,
+  "reused": 467,
+  "linked": 469,
+  "O2": true,
+  "protected_inputs": 1158,
+  "protected_inputs_unchanged": true,
+  "hermetic_build": false,
+  "new_guest_logging": false,
+  "original_voice_settings_preserved": true,
+  "build_plan_sha256": "853dbd1bd78d91199708db58279162192a9377a33017f16292950573e38de214",
+  "object_map_sha256": "dabfa3b7eea438768167bca360f8b3fa0a9ea9df756cd5d56efe4ac2c2d3ace1"
+}

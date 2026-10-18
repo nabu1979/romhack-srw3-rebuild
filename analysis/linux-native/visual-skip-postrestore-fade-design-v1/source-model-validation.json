@@ -1,0 +1,99 @@
+{
+  "schema": "srw-postrestore-fade-source-model-v1",
+  "source_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "carrier_sha256": "cf38af90d964dc5c21568adc2906ccc52321620a02a6704a15f417e7eef27c4b",
+  "arithmetic_sha256": "2986cf9ee6a2b8b2415e8c003f970a4ce9148b0106a2931459b3c4a0e3ea53b2",
+  "initializer_derived_from_instruction": 256,
+  "original_step_derived_from_script": 12,
+  "original_positive_passes": 21,
+  "original_last_positive": 4,
+  "matching_byte_candidates": [
+    {
+      "step": 4,
+      "positive_passes": 63,
+      "last_positive": 4
+    },
+    {
+      "step": 6,
+      "positive_passes": 42,
+      "last_positive": 4
+    },
+    {
+      "step": 7,
+      "positive_passes": 36,
+      "last_positive": 4
+    },
+    {
+      "step": 9,
+      "positive_passes": 28,
+      "last_positive": 4
+    },
+    {
+      "step": 12,
+      "positive_passes": 21,
+      "last_positive": 4
+    },
+    {
+      "step": 14,
+      "positive_passes": 18,
+      "last_positive": 4
+    },
+    {
+      "step": 18,
+      "positive_passes": 14,
+      "last_positive": 4
+    },
+    {
+      "step": 21,
+      "positive_passes": 12,
+      "last_positive": 4
+    },
+    {
+      "step": 28,
+      "positive_passes": 9,
+      "last_positive": 4
+    },
+    {
+      "step": 36,
+      "positive_passes": 7,
+      "last_positive": 4
+    },
+    {
+      "step": 42,
+      "positive_passes": 6,
+      "last_positive": 4
+    },
+    {
+      "step": 63,
+      "positive_passes": 4,
+      "last_positive": 4
+    },
+    {
+      "step": 84,
+      "positive_passes": 3,
+      "last_positive": 4
+    },
+    {
+      "step": 126,
+      "positive_passes": 2,
+      "last_positive": 4
+    },
+    {
+      "step": 252,
+      "positive_passes": 1,
+      "last_positive": 4
+    }
+  ],
+  "synthetic_arithmetic_checks": 131072,
+  "source_arithmetic_verified": true,
+  "guest_execution": false,
+  "new_guest_logging": false,
+  "runtime_changed": false,
+  "ready_for_runtime": false,
+  "remaining_obligations": [
+    "source/destination palette writers across removed frame opportunities",
+    "fixed site/VM owner and same timeline binding",
+    "normal phase0/1 and resource/callback processing preserved",
+    "callsite copied-code and palette identities; no saved-state substitution"
+  ]
+}

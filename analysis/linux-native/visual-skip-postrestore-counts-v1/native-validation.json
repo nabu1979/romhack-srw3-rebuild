@@ -1,0 +1,96 @@
+{
+  "schema": "srw-postrestore-counts-native-v1",
+  "binary_sha256": "1049cc0fa57b62eccae2a40da86b4f2559fa4250de7ef986eb54eda68fdcddb2",
+  "private_run": "private/visual-postrestore-counts-square001",
+  "result_sha256": "740a111655709f2c2726c20416e2a7ae872643013735a6554739e07b16c55644",
+  "runtime_log_sha256": "97e96a132f76e92dee094dd8cb728dd2a8093a9c3435579d9c34b1a617b09578",
+  "success": true,
+  "counts": {
+    "immediate": 1,
+    "pending": 0,
+    "completion": 0,
+    "valid": 1,
+    "incomplete": 0,
+    "capped": 0
+  },
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "semantic_events": [
+    "installed",
+    "second-resource-ready",
+    "restored",
+    "audio-cleanup",
+    "normal-terminal"
+  ],
+  "existing_fixed_sfc_publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "original_commit_completions": 1,
+  "original_wait_applications": [
+    96730
+  ],
+  "present_pending_observed": true,
+  "present_sequences": [
+    1,
+    2,
+    3
+  ],
+  "next_prompt_visually_verified": true,
+  "gm_hp_en_visible": "575/900,80/80",
+  "images_against_voice_baseline": {
+    "before-present.png": {
+      "same_rgb_pixels": true,
+      "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "after-present.png": {
+      "same_rgb_pixels": true,
+      "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+    },
+    "completed-present.png": {
+      "same_rgb_pixels": true,
+      "sha256": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+    }
+  },
+  "host_timing_diagnostic_only": {
+    "cpu_seconds": 5.07,
+    "wall_seconds_lower": 5.004771628,
+    "wall_seconds_upper": 5.005032041,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 63335,
+    "end_read_duration_ns": 197078,
+    "process_cpu_ticks_delta": 507,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "exit_code": 0,
+  "quit_response": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "quit_note": "Existing quit command received busy/frozen response while process exited cleanly with status 0; no forced termination.",
+  "source_state_binary_fixture_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "protected_input_count": 1158,
+  "new_guest_logging": false,
+  "new_guest_reads": false,
+  "audio_cleanup_event": true,
+  "listening_verified": false,
+  "audio_backend": "dummy",
+  "conclusion": "No qualifying pending return was observed at this post-restoration operation in the fixed battle. It is excluded as a shortening candidate for this fixture; internal branch and live implementation are not inferred.",
+  "performance_improvement_claim": false
+}

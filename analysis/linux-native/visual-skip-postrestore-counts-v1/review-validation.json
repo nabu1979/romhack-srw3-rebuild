@@ -1,0 +1,11 @@
+{
+  "schema": "srw-postrestore-counts-independent-review-v1",
+  "read_only": true,
+  "prepared_manifest_hashes_verified": true,
+  "exact_original_source_inverse_verified": true,
+  "new_guest_access_found": false,
+  "functional_policy_change_found": false,
+  "lifecycle_cap_opt_in_errno_pass": true,
+  "runtime_executed_by_reviewer": false,
+  "interpretation": "Existing qualified VM return sequence only; no inference of internal branch, flag value, live copied implementation, palette invariance or retiming permission."
+}

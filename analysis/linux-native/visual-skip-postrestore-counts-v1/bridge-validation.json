@@ -1,0 +1,28 @@
+{
+  "schema": "srw-postrestore-counts-bridge-v1",
+  "runs": [
+    {
+      "setting": "1",
+      "stdout": "PASS 432 bridge checks",
+      "summary_lines": 3
+    },
+    {
+      "setting": "0",
+      "stdout": "PASS 432 bridge checks",
+      "summary_lines": 0
+    },
+    {
+      "setting": "01",
+      "stdout": "PASS 432 bridge checks",
+      "summary_lines": 0
+    },
+    {
+      "setting": "",
+      "stdout": "PASS 432 bridge checks",
+      "summary_lines": 0
+    }
+  ],
+  "new_guest_execution": false,
+  "errno_preserved": true,
+  "fixed_fields_only": true
+}
