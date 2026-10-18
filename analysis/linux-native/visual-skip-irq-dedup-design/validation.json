@@ -1,0 +1,14 @@
+{
+  "schema": "srw-irq-dedup-design-validation-v1",
+  "date": "2026-10-18",
+  "runtime_changes": false,
+  "new_runtime_execution": false,
+  "new_guest_observation": false,
+  "tests": "source assertions and frozen authored hash verification only; adversarial suite is proposed, not executed",
+  "files": {
+    "README.md": "c2369af6ea7bbdad1ce82437c3221c52f4c9ccff072948eab1dde4f0edb1cb24",
+    "adversarial-tests.md": "4fa7708a4e28c0e6b20f0444d3cf6abdc4bc9a6eb388dd26f2db3199a1b64818",
+    "contract.md": "9120517b74c8a51956d87883300dc17ce9743a0d8d3f478d1562a7cf5f436ddc",
+    "source-proof.json": "3b1960ada45a16dea4c9230eb8b35706251e25a9ad6e9df1dbcb046ed118f8aa"
+  }
+}

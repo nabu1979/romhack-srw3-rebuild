@@ -1,0 +1,153 @@
+{
+  "date": "2026-10-18",
+  "status": "detached strict framing and reset-template candidate validation only",
+  "writes_scoped_to": "public/sfc-snapshot-preflight",
+  "runtime_connection_ready": false,
+  "atomic_restore_implemented": false,
+  "runtime_or_game_executed": false,
+  "existing_save_read_or_changed": false,
+  "runtime_blocks_removed": false,
+  "new_software_downloaded": false,
+  "independent_source_audit": true,
+  "independent_final_code_review": false,
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "host": "x86_64",
+  "command": "sh public/sfc-snapshot-preflight/run_tests.sh",
+  "source_evidence_hashes_verified": 21,
+  "tests": {
+    "strict_conversion_compile": "passed",
+    "O0": {
+      "status": "passed",
+      "checks": 117172
+    },
+    "O2": {
+      "status": "passed",
+      "checks": 117172
+    },
+    "ASan_UBSan": {
+      "status": "passed",
+      "checks": 117172,
+      "leak_sanitizer": false
+    },
+    "fixture_bytes": 3705334,
+    "fixture_fingerprint_fnv1a64": "7f50795797d1c8c1",
+    "virtual_big_endian": "passed scalar-storage fixture comparison; no real big-endian host",
+    "coverage": [
+      "all structural-byte single-bit mutations",
+      "every reset-template payload byte mutated",
+      "5,000 deterministic whole-bundle single-byte mutations",
+      "header reason buffer absent/0..32 capacity does not change acceptance",
+      "unknown/critical/duplicate/order/missing/flags/exact lengths/EOF limits",
+      "title schema/profile/source identity and limited terminal checks",
+      "checkpoint PC/code/VM/root/actor retirement mismatches",
+      "CPU timing index and clock-overflow rejection",
+      "unaligned readable input",
+      "failure output bytes unchanged"
+    ]
+  },
+  "limitations": [
+    "Reset-shaped devices are a source-supported synthetic fixture domain, not a useful gameplay checkpoint demonstrated.",
+    "No host activation, causal checkpoint history or scheduler/materialized-local proof.",
+    "No immutable owning bundle, detached allocations or non-failing commit.",
+    "Existing CD audio volume matrices and SIO configuration-dependent state are not made complete.",
+    "Existing host loader remains fallible and must not be called merely after candidate success.",
+    "No runtime linkage, original save/card changes or license grant.",
+    "Additional final code reviewer could not start because agent thread limit was reached."
+  ],
+  "artifacts": [
+    {
+      "path": ".gitignore",
+      "sha256": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7"
+    },
+    {
+      "path": "README.md",
+      "sha256": "24e1addfb8319f08fd785bb8a03597b5b9b7e3742ad51bf9ebabec6276fd4306"
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "5d9cb11ddd74cea6215eefa0e4684ac84acf4c0067977a39adf7a732620fdcd5"
+    },
+    {
+      "path": "payload-scope.md",
+      "sha256": "5b64170710e0878f358c67e23405c1d328baa15a2ec50e9fa0c384d34f53d427"
+    },
+    {
+      "path": "run_tests.sh",
+      "sha256": "11fb0feb2eb132877ad18906172b8fa366159e91024e97f95df6a43454a70cc2"
+    },
+    {
+      "path": "sfc_snapshot_preflight.cpp",
+      "sha256": "dc85262d37bc3e7c459776288ff8e12b0522d158e7e4cff2678c29c02b70c400"
+    },
+    {
+      "path": "sfc_snapshot_preflight.hpp",
+      "sha256": "88d9972b0ebaee0fe36fcd99cbb9de455d4626575b8bf5d3782b20d06e17676a"
+    },
+    {
+      "path": "test_sfc_snapshot_preflight.cpp",
+      "sha256": "d99ea53d39f76beddcd7cea9cf5b60591a755801b9f98f51d683abd9fe1ef2d0"
+    },
+    {
+      "path": "tests.log",
+      "sha256": "1cfffad1f3ad9bd094eb535fc2d36c78ca53e8e0c438db05f55ea9b81c5fccef"
+    },
+    {
+      "path": "verify_sources.py",
+      "sha256": "9b74a63eaf13067124b47ad752d6e803f18928d3ec6605fad65e2fd8874c046a"
+    }
+  ],
+  "compiled_source_inputs": [
+    {
+      "path": "sfc_snapshot_preflight.cpp",
+      "sha256": "dc85262d37bc3e7c459776288ff8e12b0522d158e7e4cff2678c29c02b70c400"
+    },
+    {
+      "path": "../sfc-save-codec/sfc_save_codec.cpp",
+      "sha256": "8a1735fd7c1be7c72d4f03265b0e4d2c8edbd43cfd019e760eb764f5fb1218f0"
+    },
+    {
+      "path": "../sfc-exchange-state/sfc_exchange_state.cpp",
+      "sha256": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/trial_model.cpp",
+      "sha256": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353"
+    },
+    {
+      "path": "../sfc-lethal-contract/sfc_lethal_contract.cpp",
+      "sha256": "7f434d0a8adc71853623f9db33ae962cb83833a9f486949a216c27adedd0c886"
+    },
+    {
+      "path": "../sfc-owned-packet/sfc_owned_packet.cpp",
+      "sha256": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f"
+    },
+    {
+      "path": "../sfc-rng-wire/sfc_rng_wire.cpp",
+      "sha256": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e"
+    },
+    {
+      "path": "../sfc-resolution-kernel/sfc_resolution_kernel.cpp",
+      "sha256": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e"
+    },
+    {
+      "path": "../sfc-fixed-exchange/fixed_exchange.cpp",
+      "sha256": "c9a593e343a0aec1427ad63ae2df3dc6e17738f7df0f51df080d1ed640e20be3"
+    },
+    {
+      "path": "../sfc-growth-input/sfc_growth_input.cpp",
+      "sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c"
+    },
+    {
+      "path": "../sfc-mech-input/sfc_mech_input.cpp",
+      "sha256": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b"
+    },
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.cpp",
+      "sha256": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981"
+    },
+    {
+      "path": "../sfc-core/sfc_core.cpp",
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    }
+  ]
+}

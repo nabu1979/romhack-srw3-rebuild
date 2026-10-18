@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-18",
+  "runtime_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "kind": "read-only source evidence for detached strict parser and reset-template fixtures",
+  "runtime_or_game_executed": false,
+  "existing_runtime_or_save_modified": false,
+  "source_only_independent_payload_audit": true,
+  "independent_final_code_review": false,
+  "final_code_review_limit": "Additional reviewer start rejected by agent thread limit; no review claimed.",
+  "sources": [
+    {
+      "path": "../../psxrecomp/runtime/include/boot_state.h",
+      "sha256": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/boot_state.c",
+      "sha256": "df8b3e7511b481afee58c3fdf7e2e312337388d2988bba55a83aa3af7fcbd807",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/gpu.c",
+      "sha256": "4c89ffd4b467d2ea643d09c3b0c537a0d2fa8647daaf4df3053bab200863ce71",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/dma.c",
+      "sha256": "5462a62a0f4c08461534b3fe437ffee632317b3b02b0bccd695445e7227c4ac3",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/mdec.c",
+      "sha256": "83f219fde6ffa5d1286051632c691563d093d4de211c15905fe5907d624b6b63",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/spu.c",
+      "sha256": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/cdrom.c",
+      "sha256": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/sio.c",
+      "sha256": "004a508a780617537a7df287f4856e67a037fdf2ddd03b7605791bfa042fd12b",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/sio.h",
+      "sha256": "43f899e3ddf2886911708a05ca9d83680a6e67e1be96afe642d91b055b3edd43",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/timers.c",
+      "sha256": "7c1f826b7fb064667791dbc2437277841a210594a5bb09d1ad19b74eeeb2dc9c",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/psx_icache.c",
+      "sha256": "d22ffe2bc12c49d87fa6094742bfb6d1cbdd849e902b6595d8ab35b16c40aa17",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/psx_icache.h",
+      "sha256": "fc9454ae4fe06bfe337e0a218ea37c890baab99f4cd7d6659b84a8cee9c42005",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/memory.c",
+      "sha256": "32063349188a99b6651e84ebfa3ce8061137a2abac9b85d1c5045b468684b915",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/psx_cyc.h",
+      "sha256": "ce8622933e7321b7dadc945cc4a0c03a2232c8df18421aaee8be31a6c61f36b2",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/include/cpu_state.h",
+      "sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../../psxrecomp/runtime/src/interrupts.c",
+      "sha256": "c590e6dab481915a6649aa13e57c7666581bb248f865bd9050c017ae258fa373",
+      "matches_pinned_commit": true
+    },
+    {
+      "path": "../sfc-save-codec/sfc_save_codec.hpp",
+      "sha256": "015d24807be7d3c97fe4bddf5b418be15a4dc78101bf124c2743613fe2c81ba1"
+    },
+    {
+      "path": "../sfc-save-codec/sfc_save_codec.cpp",
+      "sha256": "8a1735fd7c1be7c72d4f03265b0e4d2c8edbd43cfd019e760eb764f5fb1218f0"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/cleanup_guard.cpp",
+      "sha256": "1a4f22b7032b0d7192e412568cb65098e61970fcf77cd7cc3df86d5fac24cc4a"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/prepare_lethal_source.py",
+      "sha256": "5435b4c1959a41745800a0c72ec0f506978833b68b19e5bd7d32bd417de53c59"
+    },
+    {
+      "path": "../sfc-owned-lethal-trial/trial_model.cpp",
+      "sha256": "63d1199ae59cf77a459a3fe5ba64af8f39121d3e6ba80a91e7e1259798619353"
+    }
+  ]
+}

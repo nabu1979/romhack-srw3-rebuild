@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "scope": "Source-qualified independent player-first candidate, not connected or live-admitted",
+  "candidate": {
+    "ps1": {
+      "scenario_selector": 1,
+      "attacker": {
+        "map_slot": 10,
+        "row": 0,
+        "robot": 1,
+        "pilot": 181,
+        "weapon": 2,
+        "weapon_slot": 1
+      },
+      "defender": {
+        "map_slot": 62,
+        "row": 22,
+        "robot": 224,
+        "pilot": 322
+      },
+      "distance_candidate": 4
+    },
+    "sfc": {
+      "scenario": 0,
+      "attacker": {
+        "unit": 39,
+        "pilot": 3,
+        "weapon": 56,
+        "weapon_slot": 1
+      },
+      "defender": {
+        "unit": 135,
+        "pilot_record_aliases": [
+          161,
+          169
+        ]
+      }
+    },
+    "defender_nonweapon_action": null,
+    "stationary_player_first": true
+  },
+  "source_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "saved_snapshots": [
+    {
+      "label": "slot05_player_menu",
+      "path_reference": "private/run007/saves/openbios/state_8013C000_slot05.pst",
+      "sha256": "69d8fea45f40acbb6458c30b0a81218b86747556cdd22ebb002fdde04d5c86de",
+      "bytes": 1427126,
+      "scenario_selector": 1,
+      "map_selector": 1,
+      "environment_mode": 9,
+      "vm_operand": "0x800117e1",
+      "vm_depth": 1,
+      "actors": [
+        {
+          "map_slot": 10,
+          "row": 0,
+          "robot_id": 1,
+          "pilot_id": 181,
+          "xy": [
+            6,
+            20
+          ],
+          "level": 8,
+          "hp": 1500,
+          "en": 100,
+          "morale": 100,
+          "machine_stages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "weapon_stages_slot0_slot1": [
+            0,
+            0
+          ],
+          "ammo_mapped_index0_index1": [
+            10,
+            5
+          ],
+          "tile": 24,
+          "movement_environment": 1,
+          "raw_unit_header": "0xf001406",
+          "raw_map_flags": "0x20ffff10",
+          "link_byte8": 255,
+          "robot_special4": 0,
+          "robot_special6_bit0": 0,
+          "pilot_byte8": 255
+        },
+        {
+          "map_slot": 62,
+          "row": 22,
+          "robot_id": 224,
+          "pilot_id": 322,
+          "xy": [
+            4,
+            6
+          ],
+          "level": 4,
+          "hp": 800,
+          "en": 100,
+          "morale": 100,
+          "machine_stages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "weapon_stages_slot0_slot1": [
+            3,
+            3
+          ],
+          "ammo_mapped_index0_index1": [
+            5,
+            0
+          ],
+          "tile": 24,
+          "movement_environment": 1,
+          "raw_unit_header": "0x2f160604",
+          "raw_map_flags": "0xffff08",
+          "link_byte8": 255,
+          "robot_special4": 0,
+          "robot_special6_bit0": 0,
+          "pilot_byte8": 255
+        }
+      ],
+      "distance": 16,
+      "future_callsite_values_proven": false,
+      "input_unchanged": true
+    },
+    {
+      "label": "slot07_enemy_first_prompt",
+      "path_reference": "private/run014/saves/openbios/state_8013C000_slot07.pst",
+      "sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "bytes": 1439316,
+      "scenario_selector": 1,
+      "map_selector": 1,
+      "environment_mode": 9,
+      "vm_operand": "0x80011d56",
+      "vm_depth": 6,
+      "actors": [
+        {
+          "map_slot": 10,
+          "row": 0,
+          "robot_id": 1,
+          "pilot_id": 181,
+          "xy": [
+            6,
+            20
+          ],
+          "level": 8,
+          "hp": 1500,
+          "en": 100,
+          "morale": 100,
+          "machine_stages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "weapon_stages_slot0_slot1": [
+            0,
+            0
+          ],
+          "ammo_mapped_index0_index1": [
+            10,
+            5
+          ],
+          "tile": 24,
+          "movement_environment": 1,
+          "raw_unit_header": "0xf001406",
+          "raw_map_flags": "0x20ffff10",
+          "link_byte8": 255,
+          "robot_special4": 0,
+          "robot_special6_bit0": 0,
+          "pilot_byte8": 255
+        },
+        {
+          "map_slot": 62,
+          "row": 22,
+          "robot_id": 224,
+          "pilot_id": 322,
+          "xy": [
+            3,
+            19
+          ],
+          "level": 4,
+          "hp": 800,
+          "en": 91,
+          "morale": 100,
+          "machine_stages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "weapon_stages_slot0_slot1": [
+            3,
+            3
+          ],
+          "ammo_mapped_index0_index1": [
+            5,
+            0
+          ],
+          "tile": 24,
+          "movement_environment": 1,
+          "raw_unit_header": "0x2b161303",
+          "raw_map_flags": "0x8ffff08",
+          "link_byte8": 255,
+          "robot_special4": 0,
+          "robot_special6_bit0": 0,
+          "pilot_byte8": 255
+        }
+      ],
+      "distance": 4,
+      "future_callsite_values_proven": false,
+      "input_unchanged": true
+    }
+  ],
+  "static_selected_facts": {
+    "gundam_space": {
+      "pilot_rank": 7,
+      "unit_rank": 7,
+      "joint_percent": 100,
+      "size_percent": 100,
+      "unit_capability": 0
+    },
+    "dra_c_space": {
+      "pilot_rank": 6,
+      "unit_rank": 7,
+      "joint_percent": 95,
+      "size_percent": 100,
+      "unit_capability": 0
+    },
+    "rifle": {
+      "sfc_attribute_word": "0x0120",
+      "sfc_range_upper": 4,
+      "global_sfc_range_lower": null,
+      "sfc_group": 0,
+      "ps1_group": 1,
+      "ps1_mapped_index": 0,
+      "base_ammo": 10,
+      "base_en": 0,
+      "threshold": 0,
+      "space_rank": 7,
+      "space_percent": 100
+    },
+    "gundam_unupgraded_movement_base": {
+      "sfc": 6,
+      "ps1": 6,
+      "full_movement_rules_equivalent": false
+    },
+    "dra_c_mounted_range_exclusion": {
+      "ps1": [
+        {
+          "weapon": 826,
+          "slot": 0,
+          "range_lower": 1,
+          "range_upper": 1
+        },
+        {
+          "weapon": 825,
+          "slot": 1,
+          "range_lower": 1,
+          "range_upper": 1
+        }
+      ],
+      "sfc": [
+        {
+          "weapon": 51,
+          "slot": 0,
+          "range_upper": 1
+        },
+        {
+          "weapon": 61,
+          "slot": 1,
+          "range_upper": 1
+        }
+      ],
+      "new_826_to_61_combat_mapping_created": false
+    },
+    "tile": {
+      "exact_sfc_class": null,
+      "candidates": [
+        24,
+        36,
+        37,
+        38
+      ],
+      "hit_percent": 100,
+      "damage_percent": 100,
+      "scope": "Known scenario0/tileset2 space correspondence only"
+    }
+  },
+  "conditional_offline_rifle_core": {
+    "attacker_level": 8,
+    "defender_level": 4,
+    "morale_both": 100,
+    "neutral_preparation_required": true,
+    "machine_stages_zero": true,
+    "core_damage": 725,
+    "hit_core": 124,
+    "actual_hit_or_final_damage": null,
+    "unhalved_double_exceeds_saved_defender_hp": true
+  },
+  "same_type_not_same_actor": {
+    "slot05_other_224_322": {
+      "map_slot": 64,
+      "row": 20,
+      "level": 6,
+      "xy": [
+        23,
+        10
+      ],
+      "distance": 27
+    },
+    "substitution_allowed": false
+  },
+  "ps1_ui_spans": [
+    {
+      "label": "scenario_selector_reader",
+      "cpu_start": "0x800ba2b0",
+      "cpu_end_exclusive": "0x800ba2dc",
+      "bytes": 44,
+      "sha256": "9dda8ae876f67ab27fa754ebe9db2695aeaa79dd602fb56b8db0c6589160b9b3"
+    },
+    {
+      "label": "scenario_archive_loader",
+      "cpu_start": "0x800b2198",
+      "cpu_end_exclusive": "0x800b21e4",
+      "bytes": 76,
+      "sha256": "25c408eb81eed0902f83e31bebeb9516ae251a10320934dbce380609b9d7d92e"
+    },
+    {
+      "label": "ordinary_weapon_menu",
+      "cpu_start": "0x8008c710",
+      "cpu_end_exclusive": "0x8008cc18",
+      "bytes": 1288,
+      "sha256": "2e7386bbb1e29ccaa9ea988554f5cae72a418f9a4eeb95629fe3f3e93520d78d"
+    },
+    {
+      "label": "prepared_range_consumer",
+      "cpu_start": "0x8007c4e8",
+      "cpu_end_exclusive": "0x8007c510",
+      "bytes": 40,
+      "sha256": "8b1b1ac67c6c4474dc5f6e5cad8340c8cb5c81411d968c0a26ed8d72a41aa5ea"
+    },
+    {
+      "label": "resource_map_builder",
+      "cpu_start": "0x800b81a4",
+      "cpu_end_exclusive": "0x800b84b8",
+      "bytes": 788,
+      "sha256": "a12471264632ebdf5f158a1099e68beeef906ab1f61eaa80ab8c212382e599be"
+    },
+    {
+      "label": "original_resource_commit_helper",
+      "cpu_start": "0x80079fc4",
+      "cpu_end_exclusive": "0x8007a0d0",
+      "bytes": 268,
+      "sha256": "7bec608b735213a191b2f10100ae2052ab0a2aa45ce2ec5da6c7073749f9df47"
+    }
+  ],
+  "local_references": [
+    {
+      "path": "public/scene1-actor-mapping/scene1_actor_mapping.cpp",
+      "sha256": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834"
+    },
+    {
+      "path": "public/scene1-source-adapter/scene1_source_adapter.cpp",
+      "sha256": "0b80d2c8b32bc430ad21c3da1855b6342c47492ad444f00707f1235bf9680dd6"
+    },
+    {
+      "path": "public/weapon-range-comparison/evidence.json",
+      "sha256": "949e82b21538781da0b8c8f914ac416e73f8d9d020532ee85baf7970a13d9ee7"
+    },
+    {
+      "path": "public/linux-caller-contract/shadow-input-contract.md",
+      "sha256": "fd38b0c749dbe3acc484797b2ab90a8d97f39ac77703a7d345d85787c679e488"
+    },
+    {
+      "path": "public/gm-saber-counter-candidate/evidence.json",
+      "sha256": "6a75a2c8a056894f2be96c9979f421ca9a5b999a5af86d3bddee9287084829cb"
+    },
+    {
+      "path": "public/sfc-owned-lethal-trial/runtime_owner.cpp",
+      "sha256": "f8cab70e1921f9f34b4ac808c7d9f19357d729416cc3ed7f7072702ae743d2de"
+    },
+    {
+      "path": "public/native-boot007.log",
+      "sha256": "cbf38223a3ba1ef60f8fbbf356b0943979e23178df873af602ad87a9a517e0d0"
+    },
+    {
+      "path": "public/native-boot007-observations.log",
+      "sha256": "a9a54fe64995538202728f91035c25fe72e3b71943677f25d0e67284946ad3fe"
+    },
+    {
+      "path": "private/run007/requests.jsonl",
+      "sha256": "b85928bed47942c245fd3a729ac473c93f0f330831fd93a739f95bce37b7aacc"
+    }
+  ],
+  "repository_references": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/REPORT.md",
+      "blob_sha": "a0e324fa7ba771868af189b2374add2d894aa8cd"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/inspect_selector1.py",
+      "blob_sha": "83c87faecf17490f4e219953d82b857e2d593b9e"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/ps1-ammo-chain/README.md",
+      "blob_sha": "41f988b253578044300e5237ee4a3e1a7c4cc2c7"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/README.md",
+      "blob_sha": "4400930825824132534c54262241bb5148322a70"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/REPORT_ja.md",
+      "blob_sha": "6e5d11b5bf4b166843c2d00b9edf68c1f754c0bf"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/REPORT.md",
+      "blob_sha": "a132c56ffd0480bd9e130ed7f1ab75842ffd15d5"
+    }
+  ],
+  "remaining_contracts": [
+    "original player-turn action eligibility and no-move binding",
+    "ordinary SFC attack target legality, not counter-only filter",
+    "current level/stage/status/parts/morale/HP/EN/ammo at actual admission",
+    "nonweapon enemy response and SFC policy fallback",
+    "finite resource single commit including miss/cancel/first kill",
+    "player-first result direction, suppressed-counter draw schedule and cleanup/reward",
+    "host RNG/owner save-restore lifecycle"
+  ],
+  "new_game_runs": 0,
+  "new_guest_observers": 0,
+  "original_source_writes": 0,
+  "github_writes": 0,
+  "new_license_grants": 0
+}

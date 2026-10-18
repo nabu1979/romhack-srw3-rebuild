@@ -1,0 +1,275 @@
+{
+  "schema": "srw-irq-dedup-static-source-proof-v1",
+  "reviewed_files": {
+    "private/psxrecomp-bullseye/runtime/src/interrupts.c": {
+      "ranges": [
+        "181-188",
+        "630-750",
+        "812-838",
+        "875-949",
+        "1073-1090",
+        "1121-1360",
+        "1448",
+        "1545",
+        "2230-2241"
+      ],
+      "findings": [
+        "shared resume latches and counter accessors",
+        "restore and deferred switching",
+        "original prologue, fast paths, maintenance and suppression epilogue",
+        "existing same-cycle cache"
+      ],
+      "sha256": "c590e6dab481915a6649aa13e57c7666581bb248f865bd9050c017ae258fa373",
+      "bytes": 117253
+    },
+    "private/psxrecomp-visual-wait-v3/runtime/src/interrupts.c": {
+      "ranges": [
+        "1123-1141",
+        "2230-2268"
+      ],
+      "findings": [
+        "wait notification placement",
+        "native-origin local argument and generic wrapper",
+        "unchanged public cache semantics"
+      ],
+      "sha256": "be2b86c0b34206160338df2cf4ddfba28a2490c7b7d0c6d12151d8ffdbad5405",
+      "bytes": 118627
+    },
+    "private/psxrecomp-visual-wait-v3/runtime/src/wait_runtime.cpp": {
+      "ranges": [
+        "25-49",
+        "126-148",
+        "149-205"
+      ],
+      "findings": [
+        "planner evidence lifetime and exact generic comparison",
+        "pre-application native observation",
+        "generic never grants application authority"
+      ],
+      "sha256": "793f44fbbe111b415513e78fd0bccdf8c1baacdb9b5b3695e2a67d4601e3f19f",
+      "bytes": 11731
+    },
+    "private/psxrecomp-bullseye/runtime/include/psx_cycles.h": {
+      "ranges": [
+        "223-257"
+      ],
+      "findings": [
+        "local and batch publication may advance cycles"
+      ],
+      "sha256": "d52d4390d5735810fb9cf126f2f6bd4c27358a9f330d6dd1a29df7357f6f9bdc",
+      "bytes": 13685
+    },
+    "private/psxrecomp-bullseye/runtime/src/psx_cycles.c": {
+      "ranges": [
+        "527-531",
+        "890-910",
+        "950-966",
+        "1170-1220"
+      ],
+      "findings": [
+        "cycle getter includes pending charges",
+        "restore and freeze boundaries"
+      ],
+      "sha256": "1bffce1d408336471196fdf43f814423b48079e79e0870836628cfd07a0b6b29",
+      "bytes": 54232
+    },
+    "private/psxrecomp-bullseye/runtime/src/memory.c": {
+      "ranges": [
+        "646-710",
+        "783-795"
+      ],
+      "findings": [
+        "native range validation is mandatory",
+        "mismatch/refusal statistics and force-interpreter gate"
+      ],
+      "sha256": "32063349188a99b6651e84ebfa3ce8061137a2abac9b85d1c5045b468684b915",
+      "bytes": 118579
+    },
+    "private/psxrecomp-bullseye/runtime/src/dirty_ram_interp.c": {
+      "ranges": [
+        "940-952",
+        "2584-2654",
+        "3013-3033"
+      ],
+      "findings": [
+        "public cache consumer",
+        "native child within dirty wrapper",
+        "periodic outer dirty IRQ pump and lockstep hooks"
+      ],
+      "sha256": "d3a10aa5e24106f2c3d6e28dc48e1c3d213492f5e653d68b9deff220f5fdcf5a",
+      "bytes": 204718
+    },
+    "private/project/generated/SLPS_025.30_dispatch.c": {
+      "ranges": [
+        "66924-66939"
+      ],
+      "findings": [
+        "native validity before entry IRQ check"
+      ],
+      "sha256": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8",
+      "bytes": 3944807
+    },
+    "private/project/generated/SLPS_025.30_full_172.c": {
+      "ranges": [
+        "28600-28615",
+        "28848-28862"
+      ],
+      "findings": [
+        "original native wait tail IRQ/CPS surfaces preserved"
+      ],
+      "sha256": "283e5031e65bdaefd3fe18b5185fb5db7c2af40762b0443d12849b4f99d4eecd",
+      "bytes": 1360890
+    },
+    "private/psxrecomp-bullseye/generated/OpenBIOS_dispatch.c": {
+      "ranges": [
+        "9092-9305"
+      ],
+      "findings": [
+        "return trampoline",
+        "fntrace/mod/HLE calls before later game entry",
+        "RFE/bail control transfers"
+      ],
+      "sha256": "8cfe2f8cc2416df211a5d20a96b30cb93934ec3b92d3b971a8a67dbc478a75be",
+      "bytes": 539237
+    },
+    "private/psxrecomp-bullseye/runtime/src/fntrace.c": {
+      "ranges": [
+        "55-89",
+        "133-245"
+      ],
+      "findings": [
+        "mod and translation hooks are not pure observers",
+        "possible guest RAM reads and game-start changes"
+      ],
+      "sha256": "57a4d1a09151812e052261d573607a457ee425f88966e907666c7a761132ed49",
+      "bytes": 14517
+    },
+    "private/psxrecomp-bullseye/runtime/src/traps.c": {
+      "ranges": [
+        "723-747",
+        "850-913"
+      ],
+      "findings": [
+        "context restore and resume dispatch can reuse CPU identity"
+      ],
+      "sha256": "704cb7e0f1a719c5da0154876ec6c3024462171af8e54ed364d7c91d9744ca85",
+      "bytes": 65388
+    },
+    "private/psxrecomp-bullseye/runtime/src/savestate.c": {
+      "ranges": [
+        "120-140"
+      ],
+      "findings": [
+        "last IRQ PC participates in resume selection"
+      ],
+      "sha256": "f2966b0a0dc3a41e9e9daf1727b6a2b87576c887ded814118f0d419c9efe21e8",
+      "bytes": 39127
+    },
+    "private/psxrecomp-bullseye/runtime/src/psx_rewind.c": {
+      "ranges": [
+        "330-352"
+      ],
+      "findings": [
+        "last IRQ PC participates in resume selection"
+      ],
+      "sha256": "b2925a199724e61f49d1de21f488623f01daf9a3bb6ac4cec768ad42384af95f",
+      "bytes": 28319
+    },
+    "private/psxrecomp-bullseye/runtime/src/gpu.c": {
+      "ranges": [
+        "4100-4130"
+      ],
+      "findings": [
+        "netplay deferred-present consumes last IRQ PC"
+      ],
+      "sha256": "4c89ffd4b467d2ea643d09c3b0c537a0d2fa8647daaf4df3053bab200863ce71",
+      "bytes": 363261
+    },
+    "private/psxrecomp-bullseye/runtime/src/debug_server.c": {
+      "ranges": [
+        "137-149",
+        "16302-16332",
+        "16925-17017"
+      ],
+      "findings": [
+        "TCP worker stages commands",
+        "handlers execute at emulation-thread safe point"
+      ],
+      "sha256": "82ce243cc480aabca8a268e2973b98a4fbea06a3e487e400e9ba6ea49aa1809f",
+      "bytes": 774566
+    },
+    "private/psxrecomp-bullseye/runtime/src/main.cpp": {
+      "ranges": [
+        "2855-2905",
+        "18640-18660",
+        "20990-21010"
+      ],
+      "findings": [
+        "SDL audio callback is output consumer",
+        "optional overlay worker and netplay lifecycle"
+      ],
+      "sha256": "d6ef6ccfae9635ab78e6a94486d9f1b04822ad469e41f31af05ff4e7386f45d5",
+      "bytes": 1070934
+    },
+    "public/visual-skip-runtime-v4/runtime_host.inc": {
+      "ranges": [
+        "109-145"
+      ],
+      "findings": [
+        "software scope excludes render/present workers and netplay"
+      ],
+      "sha256": "45e7402359c592b0f5d8c2b492fa66d3628c4201ca013d7d74d8f4b91e6da681",
+      "bytes": 9540
+    },
+    "private/psxrecomp-bullseye/runtime/src/psx_netplay.c": {
+      "ranges": [
+        "440-447",
+        "3429-3432",
+        "4040-4066",
+        "4404-4412",
+        "4725-4757"
+      ],
+      "findings": [
+        "configured and stub active getter",
+        "session lifecycle writes"
+      ],
+      "sha256": "c76c114118f32994a58e960d8746cef91ec83ab09f68e457b2c1abd28ea7eca9",
+      "bytes": 223234
+    }
+  },
+  "history": [
+    [
+      "553d9933d15a2398b894297409a490e5ef76cf05",
+      "fix mmx6 timing divergences with cosim oracle",
+      "2026-07-01T09:28:50-07:00"
+    ],
+    [
+      "fb585541ece8feba9a54327869024977bcbd8380",
+      "opengl: sustain full-rate gameplay and FMV presentation",
+      "2026-07-11T14:07:17-07:00"
+    ],
+    [
+      "31015ceab1810c62ed0df09a8ba1759dac7f5aa1",
+      "feat: launcher polish and recomp-net lobby netplay",
+      "2026-07-21T21:37:57-07:00"
+    ]
+  ],
+  "frozen_artifacts_verified": {
+    "visual-skip-performance-next": {
+      "validation_sha256": "2864a869d09f2d2b52f2e56e04fb5d43d51bbdbec0d10083fb2eb15d5f458f65",
+      "listed_files_checked": 4,
+      "all_match": true
+    },
+    "visual-skip-phase-profile-v1": {
+      "validation_sha256": "4ea7bd69cd84ca5494c2bf0187dcfcc9b241b61330bcb776b794c7589bed63f5",
+      "listed_files_checked": 3,
+      "all_match": true
+    },
+    "visual-skip-irq-cost-v1": {
+      "validation_sha256": "f19ca935217d4c365c1a29bb45c9ee807820394a3915fedfe959d0389ba1d238",
+      "listed_files_checked": 12,
+      "all_match": true
+    }
+  },
+  "scope": "targeted static review; not an exhaustive thread-writer proof"
+}
