@@ -61,7 +61,9 @@
 - [SFC独立算術](../analysis/linux-native/sfc-core/README.md)を新規C++17で実装。保存済み観測21 core／74 finalと合成境界を用い、O0・O2・ASan/UBSan各2,692,072 checksを通した。これはprepared入力と歴史的ordinary-finalの参考計算で、ゲーム接続・RNG・能力準備・武器改造除外の完成ではない。未決の原挙動を製品方針へ自動採用しない。
 - [□リクエストの独立状態機械](../analysis/linux-native/battle-skip-policy/README.md)は単押し・対象戦闘・入力持越し・一回消費を検証した。ゲーム内のアニメ省略経路は未接続。
 - 次はLinux側の入力準備／結果所有権／省略境界の契約を確定し、通常と変更時の結果・副作用を対にして検証する。以前の安全停止したRedux/live adapterを再実行することで代替しない。
-- aarch64実行、PortMaster実機、複数CFW、32bit ARMは未検証。ライセンス出典の未解決事項を含め、配布受入れは未通過。
+- aarch64版の本体・runtimeをリンクし、公式Debian QEMU user-mode上でcold起動→タイトル→中断セーブのコンティニュー→第1話操作を確認した。別のコピー済み開発savestateからの戦闘回帰では攻撃・反撃・次敵prompt復帰を確認し、GM900→564・敵800→474がx86版の観測値と一致した。[ARM cold continue](../analysis/linux-native/aarch64-cold-continue-validation.json)、[ARM戦闘](../analysis/linux-native/aarch64-battle-validation.json)。物理ARMでの速度・表示・音声・pad確認ではない。現在ELFはGLIBC_2.38を要求し、PortMaster配布ABIとして未成立。
+- [PortMaster骨格](../analysis/linux-native/portmaster-package/README.md)は自作host mock34テストで初回設定・更新時save/settings/cache保持・archive検証・途中失敗後再適用を確認した。実ゲームbinaryは同梱せず、CHD選択だけの導入と実メニュー起動は未完成。更新はfile単位atomicで、全体transactionではない。
+- [Linux caller契約](../analysis/linux-native/linux-caller-contract/README.md)で静的CPS引数・継続entry・2callerの前後条件を区別した。SFC計算・skipのゲーム接続は未完成。PortMaster実機、複数CFW、32bit ARM、ライセンス出典を含む配布受入れは未通過。
 
 ## 既存研究の引継ぎと停止条件
 
