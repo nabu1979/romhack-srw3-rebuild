@@ -1,0 +1,30 @@
+{
+  "date_utc": "2026-10-18",
+  "result": "PASS",
+  "comparison_cases": 5,
+  "all_five_static_fields_match_in_each_case": true,
+  "historical_consumer_span_checks": 21,
+  "new_ps1_range_instruction_gates": 16,
+  "synthetic_tests_normal": 11,
+  "synthetic_tests_optimized": 11,
+  "two_extractions_identical": true,
+  "input_hashes_unchanged": true,
+  "new_game_or_cpu_executions": 0,
+  "old_programs_executed_or_imported": 0,
+  "runtime_or_input_changes": 0,
+  "github_writes": 0,
+  "writes_scoped_to": "public/weapon-range-comparison",
+  "artifact_sha256": {
+    "compare.py": "21a1366a2fc114e6ec82c3cec39497f5991234372f0e636a62ca06286c814539",
+    "test_compare.py": "5220e9638cb55023bf61f825b20b3af949780f916ffaaf6c38ac90553e82db82",
+    "evidence.json": "949e82b21538781da0b8c8f914ac416e73f8d9d020532ee85baf7970a13d9ee7",
+    "source_provenance.json": "ed144be7b44bd055692981d78596c4536f40e44487150e0915ddca5d29bc2144",
+    "README.md": "ac9f77f5008d2275051aa6944e3ca69ca503b8b1eb398e99432b9ae70ae808e4",
+    "tests.log": "447a4fc2f20485b611d73c7de44d5675b2f28b20c92a9d7e9c4b196004615adc"
+  },
+  "limits": [
+    "Static verification and parser tests, not runtime range or eligibility integration",
+    "SFC minimum-distance policy is not derived from a local upper-bound-only branch",
+    "SFC conformance is decided; full mapping and implementation remain incomplete"
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "sources_unchanged": true,
+  "scope": "Five documented mounted-weapon associations, static inputs only",
+  "policy": "SFC conformance decided by user message 1792319171; individual integration incomplete",
+  "rows": [
+    {
+      "label": "ガンダム / ビームサーベル",
+      "ps1_unit_weapon": [
+        1,
+        1
+      ],
+      "sfc_unit_weapon": [
+        39,
+        52
+      ],
+      "sfc": {
+        "base_power": 400,
+        "range_upper_field": 1,
+        "base_ammo": 0,
+        "base_en": 0,
+        "separate_threshold_raw": 0,
+        "normal_target_branch_bit80_clear": true,
+        "ammo_managed": false,
+        "range_lower_bound": null,
+        "record_file_offset": "0x23485",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 0,
+          "group": 8,
+          "file_offset": "0x215f2",
+          "list_bytes_through_terminator": 12,
+          "list_sha256": "5ca036ba49f51176fdb7a6f9e6edd41062562f858d36f38f4b1ce5b9e3bbd7cd"
+        }
+      },
+      "ps1": {
+        "base_power": 400,
+        "range_lower_field": 1,
+        "range_upper_field": 1,
+        "base_ammo": 0,
+        "base_en": 0,
+        "qualification_raw": 0,
+        "ammo_managed": false,
+        "record_file_offset": "0x1da28",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 0,
+          "group": 0,
+          "file_offset": "0x12322",
+          "list_bytes_through_terminator": 22,
+          "list_sha256": "d9d60447646451da918856655462d0b6a75a9d31883d20fa31f2e13c956cf806"
+        }
+      },
+      "equal_static_fields": [
+        "base_power",
+        "range_upper_field",
+        "base_ammo",
+        "base_en",
+        "ammo_managed"
+      ],
+      "full_range_and_use_equivalence_proven": false
+    },
+    {
+      "label": "ガンダム / ビームライフル",
+      "ps1_unit_weapon": [
+        1,
+        2
+      ],
+      "sfc_unit_weapon": [
+        39,
+        56
+      ],
+      "sfc": {
+        "base_power": 550,
+        "range_upper_field": 4,
+        "base_ammo": 10,
+        "base_en": 0,
+        "separate_threshold_raw": 0,
+        "normal_target_branch_bit80_clear": true,
+        "ammo_managed": true,
+        "range_lower_bound": null,
+        "record_file_offset": "0x234b5",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 1,
+          "group": 0,
+          "file_offset": "0x215f4",
+          "list_bytes_through_terminator": 12,
+          "list_sha256": "5ca036ba49f51176fdb7a6f9e6edd41062562f858d36f38f4b1ce5b9e3bbd7cd"
+        }
+      },
+      "ps1": {
+        "base_power": 550,
+        "range_lower_field": 1,
+        "range_upper_field": 4,
+        "base_ammo": 10,
+        "base_en": 0,
+        "qualification_raw": 0,
+        "ammo_managed": true,
+        "record_file_offset": "0x1da39",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 1,
+          "group": 1,
+          "file_offset": "0x12326",
+          "list_bytes_through_terminator": 22,
+          "list_sha256": "d9d60447646451da918856655462d0b6a75a9d31883d20fa31f2e13c956cf806"
+        }
+      },
+      "equal_static_fields": [
+        "base_power",
+        "range_upper_field",
+        "base_ammo",
+        "base_en",
+        "ammo_managed"
+      ],
+      "full_range_and_use_equivalence_proven": false
+    },
+    {
+      "label": "ガンダム / バルカン",
+      "ps1_unit_weapon": [
+        1,
+        3
+      ],
+      "sfc_unit_weapon": [
+        39,
+        362
+      ],
+      "sfc": {
+        "base_power": 300,
+        "range_upper_field": 1,
+        "base_ammo": 5,
+        "base_en": 0,
+        "separate_threshold_raw": 0,
+        "normal_target_branch_bit80_clear": true,
+        "ammo_managed": true,
+        "range_lower_bound": null,
+        "record_file_offset": "0x242e9",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 2,
+          "group": 1,
+          "file_offset": "0x215f6",
+          "list_bytes_through_terminator": 12,
+          "list_sha256": "5ca036ba49f51176fdb7a6f9e6edd41062562f858d36f38f4b1ce5b9e3bbd7cd"
+        }
+      },
+      "ps1": {
+        "base_power": 300,
+        "range_lower_field": 1,
+        "range_upper_field": 1,
+        "base_ammo": 5,
+        "base_en": 0,
+        "qualification_raw": 0,
+        "ammo_managed": true,
+        "record_file_offset": "0x1da4a",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 2,
+          "group": 2,
+          "file_offset": "0x1232a",
+          "list_bytes_through_terminator": 22,
+          "list_sha256": "d9d60447646451da918856655462d0b6a75a9d31883d20fa31f2e13c956cf806"
+        }
+      },
+      "equal_static_fields": [
+        "base_power",
+        "range_upper_field",
+        "base_ammo",
+        "base_en",
+        "ammo_managed"
+      ],
+      "full_range_and_use_equivalence_proven": false
+    },
+    {
+      "label": "GM / ビームスプレーガン",
+      "ps1_unit_weapon": [
+        211,
+        784
+      ],
+      "sfc_unit_weapon": [
+        115,
+        178
+      ],
+      "sfc": {
+        "base_power": 420,
+        "range_upper_field": 3,
+        "base_ammo": 8,
+        "base_en": 0,
+        "separate_threshold_raw": 0,
+        "normal_target_branch_bit80_clear": true,
+        "ammo_managed": true,
+        "range_lower_bound": null,
+        "record_file_offset": "0x23a6d",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 2,
+          "group": 1,
+          "file_offset": "0x21f2b",
+          "list_bytes_through_terminator": 8,
+          "list_sha256": "4cdc61ab2be564e588a6d718b264a76df55f5dcc96bd38e853058b71b2c6c8ca"
+        }
+      },
+      "ps1": {
+        "base_power": 420,
+        "range_lower_field": 1,
+        "range_upper_field": 3,
+        "base_ammo": 8,
+        "base_en": 0,
+        "qualification_raw": 0,
+        "ammo_managed": true,
+        "record_file_offset": "0x20e27",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 2,
+          "group": 2,
+          "file_offset": "0x158ce",
+          "list_bytes_through_terminator": 14,
+          "list_sha256": "913c481ee441ef3eb6d61401c4b080131582cc30e56e1d4a68834d89a3b70e6e"
+        }
+      },
+      "equal_static_fields": [
+        "base_power",
+        "range_upper_field",
+        "base_ammo",
+        "base_en",
+        "ammo_managed"
+      ],
+      "full_range_and_use_equivalence_proven": false
+    },
+    {
+      "label": "ドラッツェ / ビームサーベル",
+      "ps1_unit_weapon": [
+        224,
+        825
+      ],
+      "sfc_unit_weapon": [
+        135,
+        51
+      ],
+      "sfc": {
+        "base_power": 350,
+        "range_upper_field": 1,
+        "base_ammo": 0,
+        "base_en": 0,
+        "separate_threshold_raw": 0,
+        "normal_target_branch_bit80_clear": true,
+        "ammo_managed": false,
+        "range_lower_bound": null,
+        "record_file_offset": "0x23479",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 0,
+          "group": 8,
+          "file_offset": "0x221ad",
+          "list_bytes_through_terminator": 6,
+          "list_sha256": "91c2436c85e71533681574124120b3847626a9d1dfd141fef505973ece27dbc3"
+        }
+      },
+      "ps1": {
+        "base_power": 350,
+        "range_lower_field": 1,
+        "range_upper_field": 1,
+        "base_ammo": 0,
+        "base_en": 0,
+        "qualification_raw": 0,
+        "ammo_managed": false,
+        "record_file_offset": "0x210e0",
+        "name_hash_matches_saved": true,
+        "mount": {
+          "slot": 1,
+          "group": 0,
+          "file_offset": "0x15c10",
+          "list_bytes_through_terminator": 10,
+          "list_sha256": "da3fef2cba17b48311cfaf0b7e2431be2a50b73df14f4c3dcbebcf349d39b1cd"
+        }
+      },
+      "equal_static_fields": [
+        "base_power",
+        "range_upper_field",
+        "base_ammo",
+        "base_en",
+        "ammo_managed"
+      ],
+      "full_range_and_use_equivalence_proven": false
+    }
+  ],
+  "ps1_range_consumer": {
+    "instruction_gate_count": 16,
+    "builder_span_sha256": "90ece2706529a51103deb306c22ee1bd39c22fdc60575ec7641caed314b7ba69",
+    "selector_span_sha256": "8b1b1ac67c6c4474dc5f6e5cad8340c8cb5c81411d968c0a26ed8d72a41aa5ea",
+    "meaning": "record+9/+0A become inclusive lower/upper bounds against selector r14 distance-map byte",
+    "distance_map_producer_reverified": false,
+    "full_use_qualification_proven": false
+  },
+  "saved_consumer_span_checks": [
+    {
+      "version": "sfc",
+      "name": "range/normal_callee",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "range/normal_candidate",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "range/distance",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "range/mask_table",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "range/existing_cache_copy",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/selection",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/weapon_prepare_prefix",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/initialization_tail",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/normal_counter_prepare",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/normal_counter_commit",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/additional_flag_cost",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "sfc",
+      "name": "resource/ammo_decrement",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/capacity_pack",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/capacity_reader",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/mount_builder",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/mapping_wrapper",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/list_pointer_helper",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/count_initializer",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/consume_helper",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/resource_gate",
+      "matches_saved_sha256": true
+    },
+    {
+      "version": "ps1",
+      "name": "resource/commit_call",
+      "matches_saved_sha256": true
+    }
+  ],
+  "new_game_or_cpu_executions": 0,
+  "legacy_programs_executed_or_imported": 0,
+  "runtime_or_source_writes": 0,
+  "github_writes": 0,
+  "adapter_ready": false,
+  "limits": [
+    "No SFC minimum-distance claim from the upper-only local branch",
+    "PS1 distance-map producer and full eligibility are not closed here",
+    "Same base EN/ammo does not mean same total cost, state representation or use constraints",
+    "No full-roster mapping or game integration is proved"
+  ]
+}

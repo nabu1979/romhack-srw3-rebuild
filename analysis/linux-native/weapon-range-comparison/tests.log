@@ -1,0 +1,32 @@
+test_bad_address (test_compare.ReadOnlyParserTests.test_bad_address) ... ok
+test_bounds (test_compare.ReadOnlyParserTests.test_bounds) ... ok
+test_little_endian (test_compare.ReadOnlyParserTests.test_little_endian) ... ok
+test_name_bound (test_compare.ReadOnlyParserTests.test_name_bound) ... ok
+test_name_includes_terminator (test_compare.ReadOnlyParserTests.test_name_includes_terminator) ... ok
+test_outside_selected_ids (test_compare.ReadOnlyParserTests.test_outside_selected_ids) ... ok
+test_ps1_address (test_compare.ReadOnlyParserTests.test_ps1_address) ... ok
+test_ps1_relative_pointer (test_compare.ReadOnlyParserTests.test_ps1_relative_pointer) ... ok
+test_range_gates_reject_unknown (test_compare.ReadOnlyParserTests.test_range_gates_reject_unknown) ... ok
+test_sfc_high_half (test_compare.ReadOnlyParserTests.test_sfc_high_half) ... ok
+test_sfc_mount_missing_duplicate_and_conditional (test_compare.ReadOnlyParserTests.test_sfc_mount_missing_duplicate_and_conditional) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
+test_bad_address (test_compare.ReadOnlyParserTests.test_bad_address) ... ok
+test_bounds (test_compare.ReadOnlyParserTests.test_bounds) ... ok
+test_little_endian (test_compare.ReadOnlyParserTests.test_little_endian) ... ok
+test_name_bound (test_compare.ReadOnlyParserTests.test_name_bound) ... ok
+test_name_includes_terminator (test_compare.ReadOnlyParserTests.test_name_includes_terminator) ... ok
+test_outside_selected_ids (test_compare.ReadOnlyParserTests.test_outside_selected_ids) ... ok
+test_ps1_address (test_compare.ReadOnlyParserTests.test_ps1_address) ... ok
+test_ps1_relative_pointer (test_compare.ReadOnlyParserTests.test_ps1_relative_pointer) ... ok
+test_range_gates_reject_unknown (test_compare.ReadOnlyParserTests.test_range_gates_reject_unknown) ... ok
+test_sfc_high_half (test_compare.ReadOnlyParserTests.test_sfc_high_half) ... ok
+test_sfc_mount_missing_duplicate_and_conditional (test_compare.ReadOnlyParserTests.test_sfc_mount_missing_duplicate_and_conditional) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
+
+OK
