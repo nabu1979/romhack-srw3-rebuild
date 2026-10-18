@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 17:51 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 18:10 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -34,7 +34,7 @@ The separately optimized ARM64 owned-trial binary now has 457 direct translation
 
 Normal gameplay produced a stationary Gundam rifle attack against the known enemy at range4 and a start-before-calculation checkpoint. Static producer/commit analysis confirms a one-sided call sequence, no secondary calculation, and one finite-ammo decrement. The authenticated source reader and declared-input arithmetic pass independent tests; the SFC core for that bounded declaration is damage725/hit124. The dedicated current-capture, publication and cleanup owner is still being implemented. See `gundam-player-first-contract/` and `sfc-gundam-rifle-arithmetic/`.
 
-Snapshot work now has a pure title codec and strict framing/preflight prototype. Accepted synthetic reset-device shapes are not proof of a usable game checkpoint or atomic restore. Runtime SFC save/rewind blocks remain in place; see `sfc-snapshot-preflight/`.
+Snapshot work has a pure title codec, strict framing/preflight prototype, and independent MDEC/native-owner staging components. Accepted synthetic shapes and component tests do not prove usable whole-machine checkpoint restore. These optional results are preserved, but snapshot/rewind completion is not a new requirement. Normal in-game memory-card save/load plus SFC RNG continuity is the prioritized save path. Runtime SFC snapshot/rewind blocks remain in place; see `sfc-snapshot-preflight/` and `sfc-owned-checkpoint-stage/`.
 
 A separate x86 host PCM capture confirmed 6.502 seconds of all-zero samples inside the quiet interval and resumed nonzero output about 0.163–0.209 seconds after the observed end boundary, followed by about 20 seconds of continuous output. This is numerical output evidence, not listening or proof that the correct music/voice content resumed. An existing disabled-SPU canonical CD FIFO condition remains outside this result. See `visual-audio-resume-review/capture-results.json`.
 
@@ -42,7 +42,7 @@ A separate x86 host PCM capture confirmed 6.502 seconds of all-zero samples insi
 
 1. Expand beyond the accepted GM saber profile toward a source-qualified Gundam player-first encounter, including one-sided/death behavior rather than relaxing fixed enemy-first guards.
 2. Retain the verified x86/ARM64 SFC/Square behavior while reducing the still-visible omission delay.
-3. Establish a useful, fully staged SFC snapshot checkpoint without weakening existing save/rewind protections.
+3. Prioritize normal in-game memory-card save/load and correct SFC RNG continuation. Complete whole-machine snapshots are not an added trial/completion requirement; unsupported snapshot/rewind paths remain blocked.
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.
 
 Original game data, generated game C, binaries, screenshots, and saved states remain private. The old stopped Redux monitoring test has not been resumed. The new runtime still has interpreter fallback; neither complete AOT coverage nor full game completion is claimed.
