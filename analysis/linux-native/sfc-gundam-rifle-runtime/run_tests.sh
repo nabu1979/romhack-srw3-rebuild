@@ -19,3 +19,10 @@ for mode in debug optimized sanitized; do
  echo "=== bridge $mode ==="
  ASAN_OPTIONS=detect_leaks=0:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1 .build/bridge-$mode "$1" "$2" "$3"
 done
+for optimization in normal optimized; do
+ if [ "$optimization" = optimized ]; then pyflags='-B -O'; else pyflags='-B'; fi
+ echo "=== static writer $optimization ==="
+ python3 $pyflags test_writer_fields.py
+ echo "=== original splice $optimization ==="
+ python3 $pyflags test_prepare.py
+done

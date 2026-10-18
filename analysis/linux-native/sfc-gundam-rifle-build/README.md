@@ -65,3 +65,24 @@ admission. It then refused at the evasion boundary, before publication/cleanup.
 This remains a failed trial (exit86, admissions1, cleanups0). The composed pre-battle
 image shows the intended Gundam/Amuro rifle and enemy-counter-unavailable fixture;
 it does not establish an SFC result. See native-static-validation.json.
+
+## Revision 2 actual run
+
+The original writer proves prepared +39 is source byte2 masked to six bits,
+not maximum range; prepared +32 selector bit8 comes from source byte1 bit4
+and is distinct from the primary context bit0. Revision2 corrects these reader
+expectations, authenticates actual selected source records and adds independent
+original-instruction transfer tests. Actual ranges remain separately guarded.
+
+The revision2 native build again compiled 25 translation units and linked
+466 objects (441 unchanged). Its binary SHA-256 is
+64a2eb868cb2c3da80f98f019637ba3e008e66f13e651e87b94dd9eae365767e.
+Run003 admitted the battle and progressed beyond the former evasion rejection,
+but rejected scan-enter at causal cleanup boundary/identity. Exit86 and zero
+completed cleanups make this a failed trial. No final result, map return or
+ordinary card save is established. The source-level cleanup contract remains
+under investigation. No guest-value logger or fallback was added.
+
+The runner's optional post-cleanup interactive mode accepts only bounded normal
+button presses, bounded waits and composed screenshots; it cannot issue arbitrary
+debug commands. Run003 failed before entering that mode.

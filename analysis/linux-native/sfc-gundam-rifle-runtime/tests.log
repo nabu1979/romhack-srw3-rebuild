@@ -1,16 +1,42 @@
 === reader debug ===
-checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge debug ===
-checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
 === reader optimized ===
-checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge optimized ===
-checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
 === reader sanitized ===
-checks=378 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+checks=715 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
 === bridge sanitized ===
-checks=186 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
-ordinary_hits.rng: O0/O2/ASan+UBSan each379 checks; ordinary source outcome725, enemy endpoint75, rifle9, terminal cleanup in synthetic callsite sequence.
-Python source tests:6 checks each normal/-O.
-Prepared syntax-only compilation:5 generated C shards + boot_state.c + savestate.c.
-No game execution.
+checks=227 actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false
+=== static writer normal ===
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+=== original splice normal ===
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.931s
+
+OK
+=== static writer optimized ===
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+=== original splice optimized ===
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.827s
+
+OK
+=== ordinary ring debug ===
+checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+=== ordinary ring optimized ===
+checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false
+=== ordinary ring sanitized ===
+checks=716 source_and_checkpoint_readonly=true synthetic_callsite_sequence=true guest_execution=false

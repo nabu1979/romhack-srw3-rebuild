@@ -54,7 +54,11 @@ constexpr unsigned extra_native_ranges[]={
 };
 constexpr unsigned static_spans[]={
  0x10000,0x10000, // complete original fixed script area, including wait/start
- 0x21458,0x664,0x27e6c,0x644,0x2bd58,0x14d0,
+ 0x21458,0x664,0x27e6c,0x644,0x2bd58,0x14d0, // relative table roots/entries
+ // Selected unit/pilot records through the next distinct record, and all
+ // mounted weapon records used by the original preparation of this pair.
+ 0x21af2,0x46,0x253dc,0x3a,0x2a1b8,0x3d,0x2b3b9,0x1f,
+ 0x2d228,0x55,0x308e0,0x22,
  0x52818,16,0x11de2c,4,0x122770,12,0x11e000,0x2000,
 };
 [[noreturn]] void stop(const char* site,const char* why) noexcept {
@@ -62,7 +66,20 @@ constexpr unsigned static_spans[]={
  std::fflush(stderr);std::_Exit(86);
 }
 void require(bool v,const char* why){if(!v)throw std::runtime_error(why);}
-void check(r::Error e,const char* why){require(e==r::Error::none,why);}
+const char* error_name(r::Error e)noexcept{
+ switch(e){
+ case r::Error::none:return "none";case r::Error::memory:return "memory";
+ case r::Error::source:return "source";case r::Error::fixture:return "fixture";
+ case r::Error::frame:return "frame";case r::Error::script:return "script";
+ case r::Error::identity:return "identity";case r::Error::neutral:return "neutral";
+ case r::Error::graph:return "graph";case r::Error::alias:return "alias";
+ case r::Error::sequence:return "sequence";case r::Error::prepared:return "prepared";
+ case r::Error::model:return "model";case r::Error::cleanup:return "cleanup";
+ }return "unknown";
+}
+void check(r::Error e,const char* why){
+ if(e!=r::Error::none)throw std::runtime_error(std::string(why)+"/"+error_name(e));
+}
 struct Scope {Scope(){if(busy.test_and_set())stop("reentry","concurrent/nested bridge");}~Scope(){busy.clear();}};
 r::Memory memory(){return {memory_get_ram_ptr(),memory_get_ram_bytes()};}
 r::Digest from_hex(const char* hex){

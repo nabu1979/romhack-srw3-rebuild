@@ -1,33 +1,34 @@
 {
   "date": "2026-10-18",
-  "scope": "authored source-qualified rifle runtime, actual accepted-blob receipt, original-source additive preparation; native reachability unverified",
+  "scope": "authored revision2 source-writer field correction and selected-record bindings; native endpoint/cleanup not yet validated",
   "author_sha256": {
-    "runtime_reader.cpp": "02bf73d0016e7f3236f8c11d3b42372ecccf7bf778cb70ab6576a90d5e36733a",
-    "source_proof.hpp": "5b65bd361ee323754736a588ed3e52f6bb473339aa185ccc76beac098b9a20cd",
-    "test_bridge.cpp": "61255c06972d11b21298d044b06892849cb3c81e747b0b1ccb1170efa6b22ca7",
-    "prepare_runtime.py": "da5f33a9baf818f008a3969b56725bb0c0c85f54da85876e71f01237385a5d7e",
-    "dependency_pins.json": "f4b3a2f52c87f2e8b748c946182335a6807bc5d0c91759b39e8059275efb41a3",
-    "source-evidence.json": "f3d134000d66c530b4ac877cd93e26e2cd2bf32202b49d9739e0ada582b4e67a",
-    "runtime_reader.hpp": "92150f26a107c54ff4f6f68f4744f4db2fbab337209cad02918b46fe9bf6b55f",
-    "tests.log": "b9bab76f835aef0fa5474cec12fca25212f583a67e3e6fb14a1217616247bf4d",
-    "source-verification.json": "8d0b0312fac0609d306d201391f928e468747dbaca7efeef0aaf3129dca4af5a",
-    "contract_pins.hpp": "711b3dbfe098f29be6fea7cc2ae69242931ebbd51ca0ac1c672abc071ee4b492",
-    "README.md": "9101364a80724ac0d7d9df3ce44228b713b1c7bb4206b1bf8646d396d81b8b6e",
-    "source-contract.md": "0a8774b94c07f39e6836fe96e2ea5c161ef3858e28b34d064acdf28222f065e2",
-    "source_proof.cpp": "35d99c3a2fd7c2e7967560de596e872b45178435042686be23ccb88760027a0f",
+    "README.md": "7562830c8e0f4a21bf473f3ba5d6b536e35fb8cf8dd39a2717f0a3bbc77ca5a5",
+    "contract_pins.hpp": "a718ad79ea8a62dde11383caed9c5e4ef2e7f043d167bba591d3faff60ef5cbf",
+    "dependency_pins.json": "576985b2ddb3b9d6acbc26e93bcc330f708bab0d8ce989e49c15fb417d937959",
     "fixture_gate.cpp": "ea425f82e0f10e42d1a446af55e4dc8d87f54e0190af4de1d42d9b545bca84dc",
-    "runtime_bridge.cpp": "448ed15c90085bef4b2d373aa2b5409c777e39356349822fa5331799a61b1e36",
     "fixture_gate.hpp": "4a99d13a4e5d81dda68d78fe5c138daa5768a16d02a1500400e4b25d4f4ea110",
-    "run_tests.sh": "5416f0a9df0e39dd40ba28ba498625d73cd6e3eac240212da08b22fa2a747663",
+    "prepare_runtime.py": "bf80a85794c3def8f85eb2db79cac069451e8dbaff9b0e7083a82cfc529d9d2a",
+    "run_tests.sh": "0b835c14773b965f65fc7d9aff58d3f4dd15528a5183e89e25eb3da17fe0a31f",
+    "runtime_bridge.cpp": "4c898bd811b81298610fad8c3fcaf7560b63c039b18c4e77a98e5575daa82b42",
+    "runtime_reader.cpp": "6618aa5d0639a3c5a1d3ba0e9290b570ea28314e68ac4338054cec9802fc5286",
+    "runtime_reader.hpp": "a6cb320aa11940686cf6b1ab1c9c0f8b2f0952aecebf06dbd9d30b58e5d8e5a0",
+    "source-contract.md": "42001247eaa496753efeb28b26858a815132db818f21d5c2aa7bf5f69b469ca2",
+    "source-evidence.json": "931097de55071caab957817a7a64f2b61ba47b3b0b140fd0096fae93c5c8c9b8",
+    "source-verification.json": "c7edd5185ea6a41df7efef51585ccd33e54b0359878f078aadd9afb9b5aa43da",
+    "source_proof.cpp": "c6cb1a406556e14b4201fb9b1314458689f3066f462be71b34dc68da393f055c",
+    "source_proof.hpp": "4c710588bfe3b05dbce938511b64ab86a0e841f005403224e586528c335878b0",
+    "test_bridge.cpp": "bb87850c4ae56ee56d784dcfd8132cf3796a73b8194b0f08cbf1b0046b19b811",
     "test_prepare.py": "e0898b96415f3175ccf68d369a4b1e4417a055b8af6cf8a6473ed9b673a07272",
-    "test_reader.cpp": "244838d413203c617352dcae0c9d9edcacba80a4ffe5966edc90f14b7e0353a9"
+    "test_reader.cpp": "f586072545015df9c048d768014b5671b6d6e76c857acbc0d3fcdb8b645754ba",
+    "test_writer_fields.py": "2202d8b4a92b0082c53a51abb549b2be4cbc1beb6a7ed9b041f5aee067724772",
+    "tests.log": "e9c937fba06cbe0c8c71cbf3a04dcc21f15f2b0c49f34798ed738ae30e4f6775"
   },
   "dependency_count": 48,
-  "dependency_manifest_sha256": "f4b3a2f52c87f2e8b748c946182335a6807bc5d0c91759b39e8059275efb41a3",
+  "dependency_manifest_sha256": "576985b2ddb3b9d6acbc26e93bcc330f708bab0d8ce989e49c15fb417d937959",
   "binding_sha256": {
-    "cleanup": "f6743d4f703abc3ab326c1cbba65368cc27096716fb3a37123b8941bfa20be28",
-    "native": "e943cdbd93a33f051f828e361db2dfca21706d7e7e30db337f100504985c4033",
-    "rules": "69b8305a1ad2a1932be250a6550c04dc1c005e57b0dc9357fff7ffb380f83bbf"
+    "cleanup": "0ca4a51fd02792cbb66869ab99bc9b7d8927f880ec70704122e6a58557e2618f",
+    "native": "72e8ef6bf75a21f46f07af54769e6f72458e670f840cda33720cd7c76a3724c4",
+    "rules": "936b068ef8f90e4ab9756ec77d2c38bc02054dede894969f8dca2bb580235ccc"
   },
   "tests": {
     "modes": [
@@ -35,12 +36,14 @@
       "O2",
       "ASan+UBSan"
     ],
-    "reader_per_mode": 378,
-    "actual_bridge_host_stubs_per_mode": 186,
-    "ordinary_ring_reader_per_mode": 379,
+    "reader_per_mode": 715,
+    "actual_bridge_host_stubs_per_mode": 227,
+    "ordinary_ring_reader_per_mode": 716,
     "python_source_tests": 6,
     "python_optimized_tests": 6,
-    "prepared_syntax_only_translation_units": 7
+    "prepared_syntax_only_translation_units": 7,
+    "python_independent_writer_tests": 4,
+    "python_independent_writer_optimized_tests": 4
   },
   "input_sha256": {
     "SFC": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
@@ -48,12 +51,25 @@
     "accepted_fixture": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
     "ordinary_rng": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7"
   },
-  "prepared_private_directory": "private/sfc-gundam-rifle-prepared002",
-  "prepared_manifest_sha256": "8d615edd8d9ea9a08e2dc317585dbe3f703572f61adc7fbdd14b21cd9ee579fe",
+  "prepared_private_directory": "private/sfc-gundam-rifle-prepared003",
+  "prepared_manifest_sha256": "0a5a9d4476ad17790767130739d5603261b2bbb8797cc38b95dc5450bc2b4e04",
   "native_runtime_validated": false,
   "game_executions": 0,
   "new_dynamic_observations": 0,
   "original_file_modifications": 0,
   "new_license_grants": false,
-  "tests_use_synthetic_callsite_memory": true
+  "tests_use_synthetic_callsite_memory": true,
+  "revision": 2,
+  "prepared_game_restore_sources_unchanged_from_revision1": true,
+  "historical_revision1_trials": {
+    "run001": "restore-commit overlay/capture/compiler rejection under overlay_cache=true",
+    "run002": "static-only restore/admission then evasion-boundary rejection; two deterministic prepared field mistakes established statically",
+    "artifacts_preserved": true
+  },
+  "revision2_changes": [
+    "source-derived distinct prepared context/selector/absorption/source-byte2/EN/range projections",
+    "exact selected record live binding",
+    "existing returned Error enum fixed failure label only",
+    "independent original writer instruction and source record tests"
+  ]
 }

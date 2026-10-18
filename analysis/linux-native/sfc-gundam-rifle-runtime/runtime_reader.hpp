@@ -17,6 +17,7 @@ struct Snapshot {std::array<Field,256> fields{};std::size_t count=0;};
 struct State {
     model::Owner owner{};model::Token token{};
     model::Admission admission{};
+    PreparedRifleSource rifle_source{};
     Snapshot immutable{};model::Digest seal{};
     std::array<std::uint32_t,5> roots{};
     std::uint64_t capture=0,generation=0;

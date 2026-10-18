@@ -27,6 +27,16 @@ bool verify_source_proof(const std::vector<std::uint8_t>& rom,
     for(unsigned terrain:{0u,0x200u,0x400u,0x600u,0x800u})
         for(unsigned index=0;index<64;++index)
             if((terrain|0xc0u|index)&0x100u)return false;
-    SourceProof next;next.verified_=true;out=next;return true;
+    // decode_sources authenticated the complete BOOT and selected this exact
+    // record. These are original B85B4..B8764 writer projections, not values
+    // learned from a checkpoint or a current prepared stack frame.
+    const auto w=source.rifle.ps1_record_offset;
+    if(w!=0x1da39u||w>boot.size()||17u>boot.size()-w)return false;
+    const PreparedRifleSource rifle{unsigned(boot[w]>>6),unsigned((boot[w+1]>>4)&1u),
+        unsigned(boot[w+1]>>7),unsigned(boot[w+2]&0x3fu),
+        unsigned(boot[w+13])|(unsigned(boot[w+14])<<8),boot[w+9],boot[w+10]};
+    if(rifle.context_low2!=0||rifle.selector_bit8!=1||rifle.absorption_bit9!=1||
+       rifle.source_byte2_low6!=0||rifle.base_en!=0||rifle.range_lower!=1||rifle.range_upper!=4)return false;
+    SourceProof next;next.verified_=true;next.rifle_=rifle;out=next;return true;
 }
 }

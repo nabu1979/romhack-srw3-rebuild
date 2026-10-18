@@ -1,0 +1,21 @@
+{
+  "schema": "srw-rifle-native-trial-v1",
+  "binary_sha256": "64a2eb868cb2c3da80f98f019637ba3e008e66f13e651e87b94dd9eae365767e",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "pressed": true,
+  "failure": "RuntimeError: process exited before cleanup",
+  "exit_code": 86,
+  "admissions": 1,
+  "cleanups": 0,
+  "rejected": true,
+  "inputs_unchanged": true,
+  "success": false,
+  "guard_site": "scan-enter",
+  "guard_reason": "causal cleanup boundary/identity",
+  "runtime_log_sha256": "88ae98e1688461de0e79d9320ddb42a68ad9ea3da65049bf52fbdbcf241d6cd4",
+  "game_battle_completed": false,
+  "source_diagnosis_pending": true
+}

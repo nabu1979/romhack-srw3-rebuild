@@ -33,6 +33,9 @@ int autocompile_busy(void){return mock_busy;}
 }
 template<class F>void rejects(F f){bool caught=false;try{f();}catch(const std::exception&){caught=true;}ck(caught);}
 int main(int argc,char**argv){if(argc!=4)return 2;try{
+ const char* labels[]={"none","memory","source","fixture","frame","script","identity","neutral","graph","alias","sequence","prepared","model","cleanup"};
+ for(unsigned i=0;i<sizeof(labels)/sizeof(labels[0]);++i){const auto e=static_cast<r::Error>(i);ck(std::strcmp(error_name(e),labels[i])==0);if(i){try{check(e,"synthetic boundary");ck(false);}catch(const std::runtime_error& x){ck(std::string(x.what())==std::string("synthetic boundary/")+labels[i]);}}}
+ ck(std::strcmp(error_name(static_cast<r::Error>(999)),"unknown")==0);check(r::Error::none,"unused");
  const auto save=file(argv[3]);mock_ram=ram(save);CPUState cpu{};cpu.write_half=psx_write_half;
  unsetenv("SRW_SFC_GUNDAM_RIFLE_TRIAL");for(const char* p:{"SRW_SFC_OWNED_TRIAL","SRW_SFC_OWNED_LETHAL_TRIAL","SRW_SFC_GM_SABER_TRIAL"})unsetenv(p);
  const auto pristine=mock_ram;ck(srw_sfc_rifle_admit(&cpu)==0);ck(srw_sfc_rifle_publish(&cpu)==0);srw_sfc_rifle_restore_request();srw_sfc_rifle_restore_buffer_begin();srw_sfc_rifle_restore_buffer_applied(save.data(),save.size(),&cpu);srw_sfc_rifle_restore_commit(&cpu);ck(!ready&&writes==0&&mock_ram==pristine);
@@ -50,7 +53,7 @@ int main(int argc,char**argv){if(argc!=4)return 2;try{
  restore();srw_sfc_rifle_reset();ck(fixture.phase()==r::FixturePhase::invalid);
  backend(&cpu);for(int* flag:{&mock_loader,&mock_registered,&mock_depth,&mock_capture,&mock_compiler,&mock_busy,&g_psx_precise_slice,&g_ls_mode,&g_ls_replay_active,&g_dma_exec_depth,&g_psx_render_pass_active,&mock_exception,&mock_rewind}){*flag=1;rejects([&]{backend(&cpu);});*flag=0;backend(&cpu);}
  g_ds_recording=1;rejects([&]{backend(&cpu);});g_ds_recording=0;mock_native=0;rejects([&]{backend(&cpu);});mock_native=1;mock_registered_text=0;rejects([&]{backend(&cpu);});mock_registered_text=1;mock_progress=1;rejects([&]{backend(&cpu);});mock_progress=0;
- for(unsigned a:{0x10000u,0x11dcbu,0x52818u,0x11de2cu,0x15dd00u}){mock_ram[a]^=1;rejects([&]{backend(&cpu);});mock_ram[a]^=1;}
+ for(unsigned a:{0x10000u,0x11dcbu,0x52818u,0x11de2cu,0x15dd00u,0x21af2u,0x21b37u,0x253dcu,0x25415u,0x2a1b8u,0x2a1f4u,0x2b3b9u,0x2b3d7u,0x2d228u,0x2d239u,0x2d27cu,0x308e0u,0x30901u}){mock_ram[a]^=1;rejects([&]{backend(&cpu);});mock_ram[a]^=1;}
  mock_lo=0x6b7cc;mock_hi=mock_lo+4;rejects([&]{backend(&cpu);});mock_lo=mock_hi=0;
  ck(writes==0&&mock_ram==pristine);ck(fixed_exchange::sha256(file(argv[3]))==fixed_exchange::sha256(save));
  std::cout<<"checks="<<checks<<" actual_bridge=true real_checkpoint_readonly=true synthetic_host=true guest_execution=false\n";

@@ -91,6 +91,18 @@
       "cpu_start": "0x8007b17c",
       "cpu_end_exclusive": "0x8007b598",
       "sha256": "f0047c25fc7dc0f3880665038a0c9aee19fcf84c841752f2cf12b459a9bfaa1e"
+    },
+    {
+      "label": "rifle context selector absorption and source-byte2 projections",
+      "cpu_start": "0x800b85b4",
+      "cpu_end_exclusive": "0x800b866c",
+      "sha256": "647e864f1a05a5dae6b95ef2103cf2324970b1d425ab28379980e954725fbc56"
+    },
+    {
+      "label": "rifle base EN and independent lower upper range copies",
+      "cpu_start": "0x800b8730",
+      "cpu_end_exclusive": "0x800b8768",
+      "sha256": "5b2f872f443351cac89734db6816a3fe0e8ced90d4d2fb773dec1a035eb05b72"
     }
   ],
   "initial_role": {
@@ -142,5 +154,60 @@
   },
   "game_execution": false,
   "new_dynamic_observation": false,
-  "original_modifications": false
+  "original_modifications": false,
+  "revision": 2,
+  "prepared_rifle_revision2": {
+    "record_file_offset": "0x1da39",
+    "context_low2": 0,
+    "selector_bit8": 1,
+    "absorption_bit9": 1,
+    "source_byte2_low6": 0,
+    "base_en": 0,
+    "range_lower": 1,
+    "range_upper": 4,
+    "old_guard_errors": [
+      "source_byte2_low6 incorrectly required upper range 4",
+      "selector_bit8 incorrectly required saber-like 0"
+    ],
+    "source_derived_not_save_or_observation": true,
+    "runtime_attempt_fixed_error_only": true
+  },
+  "selected_record_live_bindings": [
+    {
+      "label": "Gundam unit",
+      "physical_ram_start": "0x21af2",
+      "size": 70,
+      "sha256": "2c8ae13f278effd6965f2fc3f8e6b797e3e961d15cdd57d66b3a17a6469de547"
+    },
+    {
+      "label": "Dra-C unit",
+      "physical_ram_start": "0x253dc",
+      "size": 58,
+      "sha256": "ce79c8e14aa7b57beb018131e5882117e55f175fdb7c626ed5ed9d2e86701d1f"
+    },
+    {
+      "label": "Amuro pilot181",
+      "physical_ram_start": "0x2a1b8",
+      "size": 61,
+      "sha256": "6c368c043e5ab639a2ef9adbe2a062da444eba57d858e9411d3d679c34501611"
+    },
+    {
+      "label": "enemy pilot322",
+      "physical_ram_start": "0x2b3b9",
+      "size": 31,
+      "sha256": "a392828a4228f25b6df0624efb51b68445d983c5a83429ffeba8396035a5a87c"
+    },
+    {
+      "label": "Gundam mounted weapon record closure",
+      "physical_ram_start": "0x2d228",
+      "size": 85,
+      "sha256": "81593b899a145dee477d01526da373e7bccbfe7e2b236d074876a740fbdb1648"
+    },
+    {
+      "label": "enemy mounted weapon record closure",
+      "physical_ram_start": "0x308e0",
+      "size": 34,
+      "sha256": "9b52c491a0ae094a70dec33ce411b5b9eb3c123850ea277fe7294d1c8aac0fbb"
+    }
+  ]
 }

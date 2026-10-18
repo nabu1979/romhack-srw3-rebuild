@@ -25,10 +25,31 @@ std::vector<std::uint8_t> ram(const std::vector<std::uint8_t>&b){
 }
 void put(std::vector<std::uint8_t>&b,unsigned p,unsigned v,unsigned n=1){p-=0x80000000;ck(p<=b.size()&&n<=b.size()-p);for(unsigned k=0;k<n;++k)b[p+k]=static_cast<std::uint8_t>(v>>(8*k));}
 unsigned get(const std::vector<std::uint8_t>&b,unsigned p,unsigned n=1){return le(b,p-0x80000000,n);}
+// Independent host construction from the authenticated source record, using
+// the original writer's bit transfers. No reader expected-value getter is used.
+// test_writer_fields.py separately verifies the original instruction operands,
+// masks and shifts behind these formulas. This does not execute guest code.
+unsigned writer_attributes(const std::vector<std::uint8_t>& boot,std::size_t w){
+ const unsigned a=boot.at(w),b=boot.at(w+1),c=boot.at(w+8);
+ return (a>>6)|((a&63u)<<2)|((b<<4)&0x100u)|((b>>7)<<9)|
+        ((b<<4)&0x400u)|((b<<6)&0x800u)|((b<<11)&0x4000u)|(((c>>4)&1u)<<15);
+}
+void write_rifle(std::vector<std::uint8_t>& ram,unsigned destination,const std::vector<std::uint8_t>& boot){
+ constexpr std::size_t w=0x1da39;
+ put(ram,destination+0x2c,2,2);put(ram,destination+0x32,writer_attributes(boot,w),2);
+ put(ram,destination+0x36,unsigned(boot.at(w+13))|(unsigned(boot.at(w+14))<<8),2);
+ put(ram,destination+0x39,boot.at(w+2)&63u);
+ put(ram,destination+0x3d,boot.at(w+9));put(ram,destination+0x3e,boot.at(w+10));
+}
 void chk(Error e){if(e!=Error::none)throw std::runtime_error("reader error "+std::to_string(static_cast<unsigned>(e)));++checks;}
 int main(int argc,char**argv){if(argc!=4&&argc!=5)return 2;try{
  const auto rom=file(argv[1]),boot=file(argv[2]),save=file(argv[3]);auto b=ram(save);Memory m{b.data(),b.size()};
  SourceProof proof;ck(!proof.verified());ck(verify_source_proof(rom,boot,request(),proof)&&proof.verified());ck(confirmation_checkpoint(m));
+ const auto& src=proof.prepared_rifle();const auto attrs=writer_attributes(boot,0x1da39);
+ ck(src.context_low2==(attrs&3u)&&src.selector_bit8==((attrs>>8)&1u)&&src.absorption_bit9==((attrs>>9)&1u));
+ ck(src.source_byte2_low6==(boot.at(0x1da3b)&63u)&&src.range_lower==boot.at(0x1da42)&&src.range_upper==boot.at(0x1da43));
+ ck(src.context_low2==0&&src.selector_bit8==1&&src.source_byte2_low6==0&&src.range_lower==1&&src.range_upper==4);
+ auto wrong_boot=boot;wrong_boot[0x1da3b]^=1;SourceProof untouched;ck(!verify_source_proof(rom,wrong_boot,request(),untouched)&&!untouched.verified());
  auto bad=b;put(bad,0x8013c0ad,0xfc);ck(!confirmation_checkpoint({bad.data(),bad.size()}));
  Digest d{};d[0]=1;FixtureGate gate;ck(gate.configure(d));gate.restore_request();gate.buffer_begin();gate.buffer_applied(d);gate.restore_commit(true);ck(gate.phase()==FixturePhase::waiting);gate.original_decision(true,0x5007);ck(!gate.starting());gate.original_decision(true,0x5003);ck(gate.starting());ck(!gate.consume(gate.generation()+1));ck(gate.consume(gate.generation()));ck(!gate.consume(gate.generation()));
  for(unsigned what=0;what<4;++what){FixtureGate x;ck(x.configure(d));x.buffer_begin();auto hash=d;if(what==0)hash[1]=1;x.buffer_applied(hash);if(what==1)x.restore_abort();x.restore_commit(what!=2);if(what==3)x.original_decision(true,0x5005);ck(!x.starting());ck(!x.consume(x.generation()));}
@@ -39,11 +60,18 @@ int main(int argc,char**argv){if(argc!=4&&argc!=5)return 2;try{
  Authority a{5,1,true,true};chk(admit(m,g.data(),a,proof,rom,boot,s));ck(s.owner.phase()==model::Phase::admitted);
  auto now=[&](){++a.tick;return a;};
  auto prepare=[&](unsigned direction){put(b,c+0x7bc,0x80093528,4);for(unsigned i=0;i<4;++i)put(b,c+0x778+4*i,get(b,0x80052818+4*i,4),4);for(unsigned i=0;i<2;++i){put(b,c+0x770+4*i,i?0x8013c108:0x8013c110,4);put(b,c+0x788+i,255);}
-  for(unsigned n=0;n<2;++n){unsigned i=n?1-direction:direction,rob=c+(n?0x380:0x1d0),pil=c+(n?0x710:0x6e0);put(b,rob+0x16,i?800:1500,2);put(b,rob+0x1a,i?800:1500,2);put(b,rob+0x18,i?96:100,2);put(b,rob+0x1c,100,2);put(b,pil+9,100);put(b,rob+0x1a4,0,4);if(!i){auto w=rob+20;put(b,w+0x2c,2,2);put(b,w+0x32,0,2);put(b,w+0x36,0,2);put(b,w+0x39,4);put(b,w+0x3e,0);}}
+  for(unsigned n=0;n<2;++n){unsigned i=n?1-direction:direction,rob=c+(n?0x380:0x1d0),pil=c+(n?0x710:0x6e0);put(b,rob+0x16,i?800:1500,2);put(b,rob+0x1a,i?800:1500,2);put(b,rob+0x18,i?96:100,2);put(b,rob+0x1c,100,2);put(b,pil+9,100);put(b,rob+0x1a4,0,4);if(!i){write_rifle(b,rob+20,boot);}}
  };
  auto ev=[&](unsigned i){prepare(i);g=entry;g[29]=c;g[31]=0x80094624;g[19]=i;g[20]=1-i;g[4]=c+0x380;g[5]=c+0x710;chk(evasion(m,g.data(),now(),s));};
  prepare(0);g=entry;g[29]=c;g[31]=0x80094624;g[19]=0;g[20]=1;g[4]=c+0x380;g[5]=c+0x710;
- for(unsigned mode=0;mode<2;++mode){const auto w=c+0x1d0+20;put(b,w+0x32,mode?0:0x200,2);put(b,w+0x3e,mode?2:0);put(b,c+0x380+0x1a4,mode?0x80:0x20,4);const auto capture=s.capture;ck(evasion(m,g.data(),now(),s)==Error::prepared);ck(s.capture==capture&&s.owner.phase()==model::Phase::admitted);}
+ // Each checked weapon field is independently perturbed; rejected boundaries
+ // must retain the admitted owner and capture counter. Includes both old errors.
+ for(const auto& v:std::array<std::array<unsigned,3>,7>{{{{0x2c,3,2}},{{0x32,attrs^1u,2}},{{0x32,attrs^0x100u,2}},{{0x32,attrs^0x200u,2}},{{0x36,1,2}},{{0x39,4,1}},{{0x3d,2,1}}}}){
+  prepare(0);put(b,c+0x1d0+20+v[0],v[1],v[2]);const auto capture=s.capture;
+  ck(evasion(m,g.data(),now(),s)==Error::prepared);ck(s.capture==capture&&s.owner.phase()==model::Phase::admitted);
+ }
+ prepare(0);put(b,c+0x1d0+20+0x3e,0);{const auto capture=s.capture;ck(evasion(m,g.data(),now(),s)==Error::prepared);ck(s.capture==capture);}
+ for(unsigned mode=0;mode<2;++mode){prepare(0);put(b,c+0x380+0x1a4,mode?0x80:0x20,4);const auto capture=s.capture;ck(evasion(m,g.data(),now(),s)==Error::prepared);ck(s.capture==capture&&s.owner.phase()==model::Phase::admitted);}
  ev(0);g=entry;g[29]=c-0x38;g[31]=0x80094d40;g[20]=0;g[18]=0x8015a428;g[4]=c+0x1d0;g[5]=1;g[6]=c+0x10;g[7]=0xfb;put(b,g[29]+0x30,0x800947dc,4);put(b,g[29]+0x10,0,4);chk(barrier(m,g.data(),now(),s));
  const unsigned ds[]={0x8015a428,0x801557c0,0x8015d948,0x80156278};for(auto p:ds){put(b,p+0x16,0,2);put(b,p+0x18,0,2);put(b,p+0x1a,0,2);}
  g=entry;g[29]=u;g[31]=0x80094a00;g[21]=0;g[23]=1;g[19]=0x8013c110;g[30]=c+0x380;

@@ -7,7 +7,7 @@ STATE_SHA='21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7'
 RNG_SHA='79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--binary',type=Path,required=True);ap.add_argument('--run',type=Path,required=True);ap.add_argument('--port',type=int,required=True);ap.add_argument('--static-only',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--binary',type=Path,required=True);ap.add_argument('--run',type=Path,required=True);ap.add_argument('--port',type=int,required=True);ap.add_argument('--static-only',action='store_true');ap.add_argument('--interactive-after-cleanup',action='store_true');a=ap.parse_args()
  binary=a.binary.resolve();run=a.run.absolute();state=ROOT/'private/gundam-fresh-phase001/saves/openbios/state_8013C000_slot10.pst';rng=ROOT/'private/owned-fixtures-v1/ordinary_hits.rng'
  bv=json.loads((binary.parent/'build-validation.json').read_text());binary_sha=bv['binary_sha256']
  if bv['schema']!='srw-rifle-o2-build-validation-v1' or sha(binary)!=binary_sha or sha(state)!=STATE_SHA or sha(rng)!=RNG_SHA:raise ValueError('verified inputs required')
@@ -66,6 +66,24 @@ def main():
    else:raise RuntimeError('cleanup not completed within trial window')
    result['elapsed_to_cleanup_seconds']=time.monotonic()-start
    result['after']=snapshot('after.png');time.sleep(2);result['completed']=snapshot('completed.png')
+   if a.interactive_after_cleanup:
+    print('CLEANUP COMPLETE; ordinary-control input ready',flush=True)
+    import sys
+    for line in sys.stdin:
+     req=json.loads(line);op=req.pop('cmd')
+     if op=='finish':break
+     if op=='wait':
+      seconds=float(req['seconds'])
+      if not 0<=seconds<=60:raise ValueError('bounded wait')
+      time.sleep(seconds);print('WAIT DONE',flush=True);continue
+     if op=='shot':
+      name=req['name']
+      if Path(name).name!=name or not name.endswith('.png'):raise ValueError('image basename')
+      print(json.dumps(snapshot(name)),flush=True);continue
+     if op!='press':raise ValueError('ordinary button input only')
+     buttons=int(req['buttons']);frames=int(req['frames'])
+     if not 0<=buttons<=65535 or not 1<=frames<=10:raise ValueError('bounded press')
+     print(json.dumps(query('press',buttons=buttons,frames=frames)),flush=True)
   except Exception as e:failure=type(e).__name__+': '+str(e);result['failure']=failure;print(failure,flush=True)
   finally:
    if p is not None and p.poll() is None:

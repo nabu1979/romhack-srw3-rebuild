@@ -132,8 +132,11 @@ void prepared(const Reader& r,unsigned c,unsigned direction,const State& s){
         need(r.u(m+0x16,2)==s.admission.at.raw.hp[i]&&r.u(m+0x1a,2)==(i?800u:1500u)&&
             r.u(m+0x18,2)==s.admission.at.raw.en[i]&&r.u(m+0x1c,2)==100&&r.u(p+9)==100,Error::prepared);
         if(i==0){const auto w=m+20;
-            need(r.u(w+0x2c,2)==2&&(r.u(w+0x32,2)&3u)==0&&
-                ((r.u(w+0x32,2)>>8)&1u)==0&&r.u(w+0x36,2)==0&&r.u(w+0x39)==4,Error::prepared);
+            const auto& src=s.rifle_source;const auto attributes=r.u(w+0x32,2);
+            need(r.u(w+0x2c,2)==2&&(attributes&3u)==src.context_low2&&
+                ((attributes>>8)&1u)==src.selector_bit8&&((attributes>>9)&1u)==src.absorption_bit9&&
+                r.u(w+0x36,2)==src.base_en&&r.u(w+0x39)==src.source_byte2_low6&&
+                r.u(w+0x3d)==src.range_lower&&r.u(w+0x3e)==src.range_upper,Error::prepared);
             const auto other=c+(n?0x1d0:0x380);
             // Original special/absorption consumers remain guest-owned. FB
             // supplies no weapon; inspect only the player's actual rifle.
@@ -159,6 +162,7 @@ Error admit(Memory m,const std::uint32_t* g,const Authority& authority,const Sou
     const std::vector<std::uint8_t>& rom,const std::vector<std::uint8_t>& boot,State& output) noexcept {
     return checked([&]{Reader r(m);need(authority.exact_fixture_starting&&authority.native_verified&&authority.generation&&authority.tick&&proof.verified(),Error::fixture);
         State s=output;need(s.owner.phase()==model::Phase::idle&&s.capture==0,Error::sequence);
+        s.rifle_source=proof.prepared_rifle();
         const auto fr=frame(g);need(fr.sp>=0x8013d1b8&&fr.sp<=0x801fffecu&&(fr.sp&3u)==0,Error::frame);
         exact_vm(r,0x80011e50,1);need(r.u(0x80011e4f)==0x89&&r.u(0x80011e50)==4,Error::script);dispatch(r);
         s.roots=get_roots(r,fr.sp);actor_keys(r,s.roots);graph(r,s.roots);removal_set(r,s.roots);

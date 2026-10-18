@@ -1,8 +1,8 @@
 {
   "binding_sha256": {
-    "cleanup": "f6743d4f703abc3ab326c1cbba65368cc27096716fb3a37123b8941bfa20be28",
-    "native": "e943cdbd93a33f051f828e361db2dfca21706d7e7e30db337f100504985c4033",
-    "rules": "69b8305a1ad2a1932be250a6550c04dc1c005e57b0dc9357fff7ffb380f83bbf"
+    "cleanup": "0ca4a51fd02792cbb66869ab99bc9b7d8927f880ec70704122e6a58557e2618f",
+    "native": "72e8ef6bf75a21f46f07af54769e6f72458e670f840cda33720cd7c76a3724c4",
+    "rules": "936b068ef8f90e4ab9756ec77d2c38bc02054dede894969f8dca2bb580235ccc"
   },
   "date": "2026-10-18",
   "files": {
@@ -25,16 +25,16 @@
     "sfc-gundam-rifle-arithmetic/gundam_rifle_arithmetic.hpp": "0110dcf96215999d9b0f710bfcd34952f683e18452c3c3740d2429f59009ef66",
     "sfc-gundam-rifle-owner/gundam_rifle_owner.cpp": "e43e59e7c9175704a2944c21e09839609f8769dd0734f8a5d3ac53aa92e9d46c",
     "sfc-gundam-rifle-owner/gundam_rifle_owner.hpp": "1e0e5967836d3fd8764bed78f339d57b8c50a2b7b4e8e05b19819bf3855b7fed",
-    "sfc-gundam-rifle-runtime/contract_pins.hpp": "711b3dbfe098f29be6fea7cc2ae69242931ebbd51ca0ac1c672abc071ee4b492",
+    "sfc-gundam-rifle-runtime/contract_pins.hpp": "a718ad79ea8a62dde11383caed9c5e4ef2e7f043d167bba591d3faff60ef5cbf",
     "sfc-gundam-rifle-runtime/fixture_gate.cpp": "ea425f82e0f10e42d1a446af55e4dc8d87f54e0190af4de1d42d9b545bca84dc",
     "sfc-gundam-rifle-runtime/fixture_gate.hpp": "4a99d13a4e5d81dda68d78fe5c138daa5768a16d02a1500400e4b25d4f4ea110",
-    "sfc-gundam-rifle-runtime/prepare_runtime.py": "da5f33a9baf818f008a3969b56725bb0c0c85f54da85876e71f01237385a5d7e",
-    "sfc-gundam-rifle-runtime/runtime_bridge.cpp": "448ed15c90085bef4b2d373aa2b5409c777e39356349822fa5331799a61b1e36",
-    "sfc-gundam-rifle-runtime/runtime_reader.cpp": "02bf73d0016e7f3236f8c11d3b42372ecccf7bf778cb70ab6576a90d5e36733a",
-    "sfc-gundam-rifle-runtime/runtime_reader.hpp": "92150f26a107c54ff4f6f68f4744f4db2fbab337209cad02918b46fe9bf6b55f",
-    "sfc-gundam-rifle-runtime/source-evidence.json": "f3d134000d66c530b4ac877cd93e26e2cd2bf32202b49d9739e0ada582b4e67a",
-    "sfc-gundam-rifle-runtime/source_proof.cpp": "35d99c3a2fd7c2e7967560de596e872b45178435042686be23ccb88760027a0f",
-    "sfc-gundam-rifle-runtime/source_proof.hpp": "5b65bd361ee323754736a588ed3e52f6bb473339aa185ccc76beac098b9a20cd",
+    "sfc-gundam-rifle-runtime/prepare_runtime.py": "bf80a85794c3def8f85eb2db79cac069451e8dbaff9b0e7083a82cfc529d9d2a",
+    "sfc-gundam-rifle-runtime/runtime_bridge.cpp": "4c898bd811b81298610fad8c3fcaf7560b63c039b18c4e77a98e5575daa82b42",
+    "sfc-gundam-rifle-runtime/runtime_reader.cpp": "6618aa5d0639a3c5a1d3ba0e9290b570ea28314e68ac4338054cec9802fc5286",
+    "sfc-gundam-rifle-runtime/runtime_reader.hpp": "a6cb320aa11940686cf6b1ab1c9c0f8b2f0952aecebf06dbd9d30b58e5d8e5a0",
+    "sfc-gundam-rifle-runtime/source-evidence.json": "931097de55071caab957817a7a64f2b61ba47b3b0b140fd0096fae93c5c8c9b8",
+    "sfc-gundam-rifle-runtime/source_proof.cpp": "c6cb1a406556e14b4201fb9b1314458689f3066f462be71b34dc68da393f055c",
+    "sfc-gundam-rifle-runtime/source_proof.hpp": "4c710588bfe3b05dbce938511b64ab86a0e841f005403224e586528c335878b0",
     "sfc-gundam-rifle-source/gundam_rifle_source.cpp": "1e2336e831a53428e2bfe195c38f542233da879673a8bed6119726f9c0411a70",
     "sfc-gundam-rifle-source/gundam_rifle_source.hpp": "b52ad4bd9a41cf19d3a0eb7bf5c37c41e8011e9d2ed27b555534f8def924b69d",
     "sfc-gundam-rifle-source/test_support.hpp": "62f8bb78abceeb09979d130a6d36b42f0fcc48938287b51eb0c02f2f89816984",
@@ -70,5 +70,6 @@
     "shard136": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
     "shard137": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683"
   },
+  "revision": 2,
   "scope": "read-only source and authored dependency identities; no game data"
 }

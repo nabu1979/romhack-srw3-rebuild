@@ -1,6 +1,6 @@
 # Private fixed-fixture Gundam rifle runtime
 
-2026-10-18. Newly authored private prototype. No new third-party license grant.
+2026-10-18. Revision2, newly authored private prototype. No new third-party license grant.
 Existing dependency notices are retained. No original game payload, generated
 C, RAM dump, state or asset is included here.
 
@@ -110,6 +110,12 @@ with other SFC-owner bridges. These copies are based on original generated C;
 they do not merge prior visual-skip notifications in overlapping shards. A
 combined visual-skip build requires its own additive-recipe validation.
 
+The fixed runtime also requires a fresh process configured with
+`runtime.overlay_cache=false`. The original true setting initializes an active
+overlay loader even when automatic compilation is disabled, and is rejected.
+Use the parent-authored same-directory static-only config copy, preserving its
+relative paths. See `source-contract.md` for the two preserved failed v1 runs.
+
 Required explicit environment:
 
 - `SRW_SFC_GUNDAM_RIFLE_TRIAL=player_first_rifle_nonlethal_fixture_v1`
@@ -132,6 +138,15 @@ checks actual accepted-blob hashing, checkpoint/decision lifetime and backend
 rejections. Neither runs original game code. Python tests verify the full-source
 pins, additive roundtrip, hook set, delay/flush/interrupt placement and restore
 ordering, also under `python -O`. Prepared C copies receive syntax-only checks.
+
+Revision2 corrects two source-writer-proved prepared fields: rifle selector
+bit8 is1 and +39 is source byte2 low6=0. It independently verifies live lower /
+upper range1/4, preserves primary context0 and absorption bit9=1, and adds
+selected-record live source bindings. `test_writer_fields.py` verifies the
+original transfer instructions separately from the authored C++ reader and
+constructs no guest execution. The complete field table is in
+`source-contract.md`. Only fixed Error enum names augment failed-boundary
+messages; success output is unchanged.
 
 Native reachability, real original endpoint/cleanup and final display remain
 parent-owned validation. They are not inferred from host test success.

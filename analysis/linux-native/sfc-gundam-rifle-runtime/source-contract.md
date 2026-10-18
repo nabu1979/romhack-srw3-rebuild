@@ -1,8 +1,8 @@
 # Narrow rifle runtime: source and current-state obligations
 
 2026-10-18. New authored design for the independently frozen
-`sfc-gundam-rifle-owner`. This directory is not a connected or validated game
-runtime yet. It contains no original code, tables, RAM, save payload or new
+`sfc-gundam-rifle-owner`. Revision1 has been connected in parent-owned trials but has not completed
+a battle; revision2 awaits its separate native validation. It contains no original code, tables, RAM, save payload or new
 license grant. Original files and the GM integration are unchanged.
 
 ## Source-owned role and neutral resolution
@@ -114,3 +114,98 @@ Owner's nonzero digest checks do not authenticate arbitrary external values.
 Only prospective P0 publication advances the owned RNG. Original HP, EN,
 finite-ammo, morale, action-bit and cleanup writers remain responsible for
 their changes, with the separate endpoint checks in the frozen owner.
+
+## Revision2: prepared-field writer audit
+
+The preserved revision1 native run002 reached admission under the static-only
+configuration, then stopped at its evasion boundary. Static inspection found
+two unconditional contradictions in the authored prepared guard. It required
+rifle +39 to equal upper range4, although original B865C..B8668 writes source
+byte2 low6 there (0). It also required selector bit8 to be0, although
+B85E4..B85F8 projects source byte1 bit4 there (1). The source record and writer
+prove both errors without reading new guest state. The old generic failure
+message cannot establish which check was encountered first or whether further
+boundary errors remain.
+
+Here m is the current prepared robot, p the current prepared pilot and
+w=m+0x14*selected_mount. All offsets below are hexadecimal; mount1 means w=m+14.
+The actual slot1 weapon fields occupy m+40..m+53 and do not alias the next slot.
+
+| Checked field | Original writer / derivation | Fixed-domain obligation |
+| --- | --- | --- |
+| m+16 current HP | B6470/B6478, live robot row+16 | Equals this admission's current HP |
+| m+18 current EN | B6960/B6970, live robot row+18 | Equals this admission's current EN |
+| m+1A maximum HP | B65C8..B65DC, unit source+24/+25 | Gundam1500, Dra-C800 |
+| m+1C maximum EN | B692C..B6940, unit source+22/+23 | Both100 |
+| p+9 morale | B3FD4/B3FDC, live pilot row+9 | Both100 in this profile |
+| w+2C weapon ID | B83A4, selected mount word masked07FF | Rifle2, exact mount1 |
+| w+32 low2 | B85B4..B85C8, source byte0 >>6 | Context/type0; result bit0 uses its low bit |
+| w+32 bit8 | B85E4..B85F8, source byte1 bit4 | Selector1, separate from context |
+| w+32 bit9 | B85FC..B8610, source byte1 bit7 | Absorption selector1; opposing capability20 still forbidden |
+| w+36 base EN | B8730..B8740, source+0D/+0E little endian | 0 |
+| w+39 | B865C..B8668, source byte2 &3F | 0; no range meaning is assigned |
+| w+3D lower range | B8750/B8758, source+09 | 1 |
+| w+3E upper range | B875C/B8764, source+0A | 4; opposing capability80 still forbidden |
+
+SourceProof now carries these distinct immutable rifle projections from the
+fully authenticated record at file1DA39; the current reader compares live
+prepared fields to that proof. SFC range qualification remains separate in the
+source reader. Neither the current save nor PS1 prepared fields replace it.
+The checked flags mask is0303 with expected0300. Other flag bits are not silently
+claimed to have been proved by this mask.
+
+Later-writer conditions are material: B8AC4/B8AFC may raise maxima, so current
+zero upgrades and absent parts remain required. B8C6C can extend upper range;
+the rifle source qualification byte at+10 is0, making the B8820..B8830 skill-range
+path ineligible. The existing parts guard excludes B709C's separate extension.
+The current exact range comparison also rejects any unexpected extension.
+B83E8 affects only flag bits12/13. Later halfword updates at weapon+38 mask and
+replace only low-byte pairs, preserving +39.
+
+Tests do not copy the reader's expected constants into the positive fixture:
+C++ constructs weapon fields from the actual authenticated record using the
+original bit transfers. A separate static Python test decodes and verifies
+writer instruction kinds, register operands, source/destination offsets,
+shifts and masks, then derives the projections from those instruction fields.
+It does not run instructions or an emulator. Old selector0/field39=4 and
+independent context, absorption, EN and range mutations fail without advancing
+the owner/capture. Actual bridge host-stub tests mutate selected static record
+boundaries to confirm source-binding rejection.
+
+Revision2 additionally compares the live selected unit/pilot records and all
+mounted weapon records against authenticated BOOT, through the exact next-record
+boundaries listed in source-evidence.json. Revision1's relative-table spans
+bound the pointers but did not cover these record payloads. This stronger guard
+is not a claim of complete transitive data-table auditing. The independent
+source SFC arithmetic and existing live/current safety guards remain necessary.
+
+On reader failure, only the already-returned Error enum's fixed name is added
+to the existing fixed site/reason text. There are no added guest reads, register
+values, addresses, numbers or success logs in this diagnostic change.
+
+## Static-only backend configuration and restore guarantee point
+
+The preserved revision1 run001 stopped at restore-commit with the existing
+fixed reason overlay/capture/compiler. Its original game.toml had
+runtime.overlay_cache=true (SHA256
+0ace8bb38b609453a88359c6e97e650c52e7116187d252b613cd2119aebc041b).
+Main maps that flag to deferred_overlay_cache. That worker enables overlay
+capture and calls overlay_loader_init; loader initialization sets its active
+state even without a registered replacement. PSX_OVERLAY_AUTOCOMPILE_OFF=1
+only disables compiler command setup. It does not skip loader initialization
+or capture setup, so it cannot satisfy this static-only bridge contract.
+
+The independently copied same-directory game-rifle-static-v1.toml changes only
+overlay_cache to false (SHA256
+5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86).
+Keeping the same directory preserves all relative paths. In a fresh process
+this skips that complete deferred worker: no loader registration/active state,
+no overlay native nesting or in-progress overlay call, no automatic capture
+and no configured/busy compiler. The actual backend getters remain checked.
+Native nesting here counts overlay candidate frames, not ordinary static
+compiled-C call depth. Ordinary savestate restore does not restore the host
+loader configuration. Thus no source reason exists to weaken or relocate the
+restore-commit guarantee point. Run002 passed restore and admission under this
+configuration, then revealed the independent prepared-field errors above.
+The original configuration, both old runs, binary and prepared002 remain
+historical artifacts; revision2 is a separate build candidate.
