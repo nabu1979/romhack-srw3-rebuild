@@ -1,0 +1,1241 @@
+{
+  "all_pairs_identical": true,
+  "pair_count": 247,
+  "pairs": [
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/spu.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/spu.h",
+      "sha256": "690162bb62c33ded47068fea98bf924655b994abdde5ce79db76d90a8480f92e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/disc_path.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/disc_path.h",
+      "sha256": "1befd0b8541e96b66fc22a9d8019afa41b8fdd6cefc92de7342a0783cddce56b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/savestate.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/savestate.h",
+      "sha256": "8e0f82add3cd0f10b50ea2acc6d08613b5aea410f5e1cd2e8069af1330930c84"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/dynamic_resolution.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/dynamic_resolution.h",
+      "sha256": "01f9d518115b667f4f17153f251d25bc13412a92ac3a2ffbc7978576550d7c91"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_sprite_scene.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_sprite_scene.hpp",
+      "sha256": "d8366cdcfe446d57f111ca36a541676b44bbdc83036f8395554a9db9944de622"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/present_thread.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/present_thread.h",
+      "sha256": "e715967433385eeac5ec16d81dbacf1d6c5383b1657b57a6a9312183caff638e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_runtime.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_runtime.h",
+      "sha256": "aa64310e71376f02b8646962b6d6cd8a6e87afe23cb7f3539746285830c8bb03"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_input_hist.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_input_hist.h",
+      "sha256": "76097156a804abf310030a6c38f11e6d295ce9c8ba099d2501954d8e2162f981"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/execution_profile.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/execution_profile.h",
+      "sha256": "c32a076cc752d5777e032729552478df164611bc84e81b3bb3b4ea47ec1dd6e2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_packages.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_packages.h",
+      "sha256": "bf107dc6ed2ef8261473eaacad881c19c0ba03c3eb766fa855c64d4372550371"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_posix.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_posix.h",
+      "sha256": "795a85dad3b1a2f0eb70ba35698a49b85702eafd4f6ab470e91782690bed24e9"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/frame_gen.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/frame_gen.h",
+      "sha256": "4f8c6dc9816cb2ec00b8b275135e826f6f73186c5f5d816ceeaf1cf562e407c0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/spu_shadow.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/spu_shadow.h",
+      "sha256": "685a761c085a7c2e7163a176a3072da9742f41366c14109ac01d94ebd4164c7a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/latency_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/latency_ring.h",
+      "sha256": "6a83ba7057ff157f84e151f8f15fbee915188924d2e914eceb9d6033aa29c32c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/present_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/present_ring.h",
+      "sha256": "1ab6c4c28274291706e28f2bf52d39bd79c334b5ff5673aaf3b502db06a838f1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_savestate_menu.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_savestate_menu.h",
+      "sha256": "ddf4e9533238587e3fb91c6d0849032746cb87e53e7264de3e2c610339270345"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_ot.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_ot.hpp",
+      "sha256": "5138d2216d8275271538c68a4d43f1c9d152cf159fbf78ef6be99e5763bb2f53"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_vk_renderer.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_vk_renderer.h",
+      "sha256": "8097a79c5969fdf14dad969720ad0619678bc067d6284dfd9e522a6727069faf"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_masked_reject.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_masked_reject.h",
+      "sha256": "d7bbab74df35b5cf32f1189358c9bf9003e1e1524c98ce107e0a47336453ed14"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_aspect_cone_math.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_aspect_cone_math.h",
+      "sha256": "e00ca953c02a2afe870d06fec39e25b388f44b63ef262dcc2e4fc04abeecd031"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_render.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_render.h",
+      "sha256": "63fd710464546b099a9cb8e9a42a7be572ea49c748f3783d792ee0230120c7ef"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_sw_renderer.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_sw_renderer.h",
+      "sha256": "dd6ae98d0a478eba79256d4bed3b39ff2c18becac31d7b2abc799791cf3549ad"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/display_scanout.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/display_scanout.h",
+      "sha256": "97ff1c4042e918dd9816d8eecbfc1d34ffa0ef7f8f5860ff0c1d140075db4e40"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/crash_trace.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/crash_trace.h",
+      "sha256": "099c0e1e8fe4adb559266f4978b070e550d62e1b208656e9d63e4f3601b64f6a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/guest_cycle_profile.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/guest_cycle_profile.h",
+      "sha256": "10fb6bdc56dfb06eda449f7e0f03ef1df807fc55dd8347a6a36ac962b7858fd5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_ot_relocation.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_ot_relocation.hpp",
+      "sha256": "f5a19d0c9f172137f5fca2f5a1973a82184c2e5034f95b49aabd5a4d0b5a19ed"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/card_read_summary.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/card_read_summary.h",
+      "sha256": "8a6cb07370584fa0f2b25f618b66457e4e2d9df24fb7801769c02c146fa52068"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/pgxp_session.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/pgxp_session.h",
+      "sha256": "3986b3f2f93f41887a09b5b38d01a94eeffba2d3a4d9db7a7e9b411c6d37ad8b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_hd_textures.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_hd_textures.h",
+      "sha256": "99a16cc193d9d597609594145c24a5896cfdbb9b41fd93c2ee33bd09784ab6a7"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bss.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bss.h",
+      "sha256": "95c1effb7cbeeee6b760c0bcf214d591d23f3e8e711f52d1e791c2b80680f963"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/dirty_ram_interp.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/dirty_ram_interp.h",
+      "sha256": "1cc7b3fa3862f030bde6d4b180c019b3a9d15debc2ac1be0146f9c0d02531d39"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_runtime.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_runtime.h",
+      "sha256": "f169fbc2d879ebd1060e8b809a33538fafe6ca7c984f95abe2a8edcb3682d331"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_thread.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_thread.h",
+      "sha256": "80c38a228377292c3d15b97a60434028b2f2a8af1e507f22431b7e13d55d76e3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/data_shards.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/data_shards.h",
+      "sha256": "e4749a1490c469d55e50e6efaa070712a1b7c4750c1e3e66d87dd34008a3847a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bios_known_images.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bios_known_images.h",
+      "sha256": "6477af9d71045921f99f51df83aec21abafa8cbc8c6b213114b24fa2d4b8f248"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/pgxp_hooks.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/pgxp_hooks.h",
+      "sha256": "cf087f594a1fbb1572f09a59ece7fbb29ed766b52d7462d8fabf489cdd3494e9"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_replay.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_replay.hpp",
+      "sha256": "eb0f03b0be78d0a2f6006fdad014c1098721195a13ac5e2651d2df5e32447a30"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/frame_interpolation.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/frame_interpolation.h",
+      "sha256": "056a5cb0ebca4d131cbf66c98a301961bcb24aff9e948de5deb3b70012c87b46"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/timers.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/timers.h",
+      "sha256": "b1741b61d5c62756f5502da87e08be50f215c8c906f245d556e3daa6953c95e2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_motion.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_motion.h",
+      "sha256": "dfaccac7aa5e54af52d4e6f62280d153deb61a51b3de545aaf76e749738723f3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_repeat_rect.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_repeat_rect.h",
+      "sha256": "a9298a4899cd3fa441f03ac9cc92c8d8483afa3d71bea6892d3bb8e330541f88"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_instr_cost.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_instr_cost.h",
+      "sha256": "9b28f96c8354085f42606d16a68142f14fe3cfd8ca3f9ce3c8079d596fc43c5d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_hotkey_pad.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_hotkey_pad.h",
+      "sha256": "89caaf37a124d6264145b0fbaa0f9277a4067f3db5196934f69fb84491a07984"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_ui_group.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_ui_group.h",
+      "sha256": "19336694e0a56df7c2477eb77b70a0375307fd8034344e8aca55906e6f519595"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_state_digest.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_state_digest.h",
+      "sha256": "7861c09128a36ff99f72d6468edb7da3ce29def40542aa70a9098e835e279a61"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/nd_intro_ot.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/nd_intro_ot.h",
+      "sha256": "7070f6df59dd932e4d33f2cb8668f522b6cebb2d3c749c60c01a0a9a0c9e54cd"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_snap_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_snap_ring.h",
+      "sha256": "922002ca0e5e7e040a61c07a391892a79dbce4da5642e08b48a1ae24b810b683"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/game_mode.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/game_mode.h",
+      "sha256": "6edada61fbbd8904ab1d5f2a396ccec4838bc27797e7f07f8b38a0fb219e0c78"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/audio_shadow.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/audio_shadow.h",
+      "sha256": "a2f042a66f699ac05031de8d5fa1df5422bb1cd7ce545efa48be7969feccc392"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/freeze_heartbeat.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/freeze_heartbeat.h",
+      "sha256": "b1036332def5d47d5dee0c75b429c68f4da6d7c6d50108839698ea7ec6ecb465"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/draw_distance.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/draw_distance.h",
+      "sha256": "1c877beb5669ab6b62e90aad597bf2ff2b9841e239967d01444e6dc0f5a51f61"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_backend.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_backend.h",
+      "sha256": "d868cf9820cb0cc45083d722e5595f42ea5f097fec62f5bbb23607975c28fe69"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_stick.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_stick.h",
+      "sha256": "ac1f2c62e58a52bc1c69ee1b71c6b158ea867a7548a8564415454b64dc7b67fc"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_interpreter.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_interpreter.h",
+      "sha256": "35f5c76c10e31e5ffda341ed26ba9f03886195a50cab0bfc9e8e5f56caaf74d3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/window_size.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/window_size.h",
+      "sha256": "24322b6ec65069f865e7f5ebc04d36c1f9e04c8c324fe3e80ecbfbef85a73195"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/text_xlate.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/text_xlate.h",
+      "sha256": "b64be725c03b64189f6c004f13894bd4cc46edf7db35ec4f08b52c42c4027df6"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_peer_frontier.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_peer_frontier.h",
+      "sha256": "26b6c8bbf44cdc8484b86d380604771b19971b0d68451a7b7091e7a7d77d947d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_sampler.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_sampler.h",
+      "sha256": "eef4fc5e9a0469c5088f36719d956d07f3079607fb115d47a2fab77c32d15ccb"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/disc_identity.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/disc_identity.h",
+      "sha256": "dbfe175b4e7b47a206a999d5ef3ff23c89f1b2c4cb3ed2fb6e43bdef8536b968"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_backdrop_detect.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_backdrop_detect.h",
+      "sha256": "620e5707b2ae8d61097807e63f4231c0c3b90a75de562a7c58d89f3d8fa454f6"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/hle_gte.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/hle_gte.h",
+      "sha256": "b8cf38a53ac6e3e5003216abc869b5ffe24a249a1a7070324168a31297d0404c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_bios_settle.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_bios_settle.h",
+      "sha256": "fb74b066fa8de7efe39b93062ffdf645d2b4d46656a8917f8afb418e9e44ce56"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_rb_post.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_rb_post.h",
+      "sha256": "928070f9038e81c665ae0e1c15486d2c9dcf082d16992dfb3855520b8529e014"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mdec.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mdec.h",
+      "sha256": "09d597ed960941fb257c25c51a45d288219b73d01c6fbcc18ed1fd53f482bfcf"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/bios_hle_plan.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/bios_hle_plan.h",
+      "sha256": "cea02bc26828e9ac4aa1834d08ee9359c1aada3d988e5338f6f255dafeebafb3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bios_module_glue.c.inc",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bios_module_glue.c.inc",
+      "sha256": "e07a14fb5ece6bafc461c5ab6fee6fefeab7c34e0452e0d723bb2cbd7c8dc066"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_plan.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_plan.h",
+      "sha256": "d557987731ca3c11a042f5ddf915fd4ab3fd5aea9f4e33ca17a97a835b07de35"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_vram_dirty.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_vram_dirty.h",
+      "sha256": "0d4bce7a7a61e20377549489bbefc6f3148930e14226f97e9112d690b3b41ada"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_exit_reason.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_exit_reason.h",
+      "sha256": "888792a38f1bddc905c5898f9bb45d34693a9edca39960b6b8e6890ed8681fb1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/drc_output_reset.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/drc_output_reset.h",
+      "sha256": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_fmv_confirm.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_fmv_confirm.h",
+      "sha256": "3c838399ed4b875ef77a252e5cbc9808e0572cb1be2e9cb727dbb203934ae1a4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_cull_edge.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_cull_edge.h",
+      "sha256": "de93809e8f7b4ff439f1642acaaee6b5d8fe0b6bdbdef57f00e3b6199dbec2d1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/execution_identity.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/execution_identity.h",
+      "sha256": "27e1ba7d3d1eca088e0e31c2c012e3831a1e6d23403c69c1dfc17543c7e8f3c0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_time.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_time.h",
+      "sha256": "fe4ad3ecdf4aeef0e1c0df40db0690d6e85a5772f46e133c89aebb46f21e51ac"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_path_canon.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_path_canon.h",
+      "sha256": "a3ec6df17165bc1ee6d1eeb663ed596a7a7a90eb14dba0068dc067c75b3590e2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_lobby_launch_transport.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_lobby_launch_transport.h",
+      "sha256": "951d053643082a5da881cf81b94aac270fbd6ceeb2b87300d9bd20be52412895"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_align.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_align.h",
+      "sha256": "175c909cf6bc059fa9c72b60cf8e0aeb400ecc207e56bdef2f050656aae04792"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_memory.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_memory.h",
+      "sha256": "12216569ce2096dca26146de1ebb5c92f41340f6e252e3034df21869e02cbac3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_netplay.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_netplay.h",
+      "sha256": "0c09903b613ccf0b5142fdc582c18c2390c92c9e02f4adc68e41070cd204327b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_trigger.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_trigger.h",
+      "sha256": "3b0df2f547f7daaaf2d83130f4e27dec976e3c41eabd5f6209d32ddaf4f5a372"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/packet_address_index.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/packet_address_index.h",
+      "sha256": "41070a8d1ad3a00f2ab9b53d1324090cf3097463979f558aadb6c330c6003413"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/spu_gauss.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/spu_gauss.h",
+      "sha256": "3c109236f9cd593742d257b9658ce10c5b9b218712cfc705548579c77f04852a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/cosim_state.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/cosim_state.h",
+      "sha256": "c5c293548439d3647cfa80a79eaaee1fafa3c01738f39204740566531c6b5e0d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bios_image.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bios_image.h",
+      "sha256": "48c278274328e1147167380cad41ff423684cecb79b9d4703d52f333997fe486"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/texture_image_decode.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/texture_image_decode.h",
+      "sha256": "aa172edca2f335b2bd58362aaf0ddf09f0bf5cf06304d98342829dbf722f98f8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_keybinds.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_keybinds.h",
+      "sha256": "3640ff4c2e549a1b4be93248ad100660c0d2312043c18fe3efc5ae1ff75a3f86"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/parity_trace.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/parity_trace.h",
+      "sha256": "a66766bc683f4ad3dbccfa1b8b7a67aa3020bc8a3effafce135b8e3febb517d5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/beetle_history.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/beetle_history.h",
+      "sha256": "ca61f24d82a39758c23c5d0168016259a740055906cda24653207156777b4181"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass.h",
+      "sha256": "aa78a687bb9d32680fe1a29837c93617825f17453aa7912c4b55d2411282560a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/load_transition_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/load_transition_ring.h",
+      "sha256": "f65408f124aa547f378a8e071ec380445a8a9b79ce70affac4ef265b2965e0c0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_load_probe.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_load_probe.h",
+      "sha256": "b2c002a8c3b03184c58ad655f37672098ecea86173fba6863e26a4c9e891b42e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_dispatch_preamble.c.inc",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_dispatch_preamble.c.inc",
+      "sha256": "09478b0c69f15d3bedd8fa5468377e1d14b8a7f30bed4480c0c0e7f1e82ecec6"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_launch_timing.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_launch_timing.h",
+      "sha256": "e4640f8bb1b8761b04852eb3c4ed1b1038051d7ce11c1eeba4b7fba67d8dc734"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/internal_resolution.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/internal_resolution.h",
+      "sha256": "fd9b1c8d5f44d16c19c553e8ad0e9aea8ab5076a59ffadfff2ed126115d353f0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_sha256.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_sha256.h",
+      "sha256": "cd565a2cb0ec81fb93aedd6ba045c28e14e6c63671bff45de68ec9861fcdd9f1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/sbi_setup.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/sbi_setup.h",
+      "sha256": "a866bf5d9ed25677ecee323568bccc8d637bf65e995080e9f8661b62df5c219a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_capture.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_capture.h",
+      "sha256": "c6df3e151ed22a7517a2af2339703cd0eaf1cd9d83a0440870d5dca55570cc6d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bios_backend.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bios_backend.h",
+      "sha256": "2a5b4d4a1814d54387bf2390cbb50e84cb8cdc2f6c67b7034fa585d8aa51cbaa"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/starvation_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/starvation_ring.h",
+      "sha256": "467d1694b03495232e7e54df84b3d67fbdf1abac6b057d985fff7d2e60daf67d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_hud_anchor.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_hud_anchor.h",
+      "sha256": "72cbccca0ae16f7041c914dd38f61e8f02aaa6e1f965845e3612d9be6d653962"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_cycle_freeze.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_cycle_freeze.h",
+      "sha256": "12686240885002e384956561561bd00e2d430ad5b17fa120fe2a19e9f61c4bac"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/srw_visual_wait_expected.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/srw_visual_wait_expected.h",
+      "sha256": "c25e21a95141921fa77d751c3ef4410981a85788cd7c824c74ab3b9baafebf81"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/sbi_registry.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/sbi_registry.h",
+      "sha256": "8c4c4c0cc321dd2db73e8f7063e699e71710bdaa2fbe0ab056572a9424572aaf"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_resident.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_resident.h",
+      "sha256": "e1ba7939c21442714f2f2d7b365b5647b80d9d4bb0bc2461e4f09e53912c2492"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/code_provider.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/code_provider.h",
+      "sha256": "a0faf1d868964d2e00933cf846646f176b83d20feb062c6bb3880608c9447118"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_sha256_file.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_sha256_file.h",
+      "sha256": "45e2183e7bfa0ea8fd1a74e45ce37a567e0ade98776b409d4098bcbac7d75cc5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_openxr.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_openxr.h",
+      "sha256": "cb6ef010a583a83ecacf9fb0bad47814aadef4e1a2a49e5b04f5bd1c0a7e82c1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/game_options.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/game_options.h",
+      "sha256": "036977b3b15ced2c5c278147098e7be570d3d8155323139c705d07720a7574fb"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_output_scope.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_output_scope.h",
+      "sha256": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/load_accel.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/load_accel.h",
+      "sha256": "81ee73172b035bf9ed0771e04c9af7e538faa2ad27964c5aae8bec1561679d20"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/pgxp.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/pgxp.h",
+      "sha256": "215785df3c905bb53a79c63cee1a0d9b1ad4efe42d9b1c64675b18e691bd5f7e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/color_lut.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/color_lut.h",
+      "sha256": "04a0f7f6f51ff57f5290eadb69547cd4543afe84214cf0c9166a6044abfd9685"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_primitive_reject.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_primitive_reject.h",
+      "sha256": "346292bd7a14cdfd53babc83cca941dae508b25769108c288f0777cd2a7e2f9a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_jogcon_ffb_sdl.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_jogcon_ffb_sdl.h",
+      "sha256": "5cbc6944686fd3ecf26bc54e61a6cc80d5d3d9bbab36234be204d69d75b31a0d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_sim_pad_cache.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_sim_pad_cache.h",
+      "sha256": "8ca9c3397cf8481aa8f1f2f523ff771202f38944d886838ad7c6a143db43ca4b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/memcard.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/memcard.h",
+      "sha256": "df1a80cfc93a55315cc468db447ac2c3e5d201eaeb8d9a198904613ba940a3cd"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_visible_placements.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_visible_placements.h",
+      "sha256": "38057be120b029016085ea044ce402c850eba4cd3053b19b61d908d76ee5fb41"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_gpu_submit.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_gpu_submit.hpp",
+      "sha256": "afb0c06965c14974c750d8f14c106f47bcad120ccde8e20d3e8ea69dc3785dd1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/visual_skip_scope.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/visual_skip_scope.h",
+      "sha256": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gte_view.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gte_view.h",
+      "sha256": "30fd1ae05055b60b39eff14eee3e71bf065c549802ae0528094b1488af527e9a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/card_data_writes.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/card_data_writes.h",
+      "sha256": "a5ec9b5d99664a7d603dc24f3cb3a0b3d51c44f442843466e5acd1feb28618b2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gte_nclip_stats.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gte_nclip_stats.h",
+      "sha256": "921085113c59fa4ce63278f95e65baf9b4feef29fc9db0d12af63ec2f6daf6df"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_controller_source.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_controller_source.h",
+      "sha256": "34d3b09b8fc074129930160d99515cb83803acf84ce980d73e7ac3e9bd036fd7"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_named_wad.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_named_wad.hpp",
+      "sha256": "e2d75db895f3119473d7197377b045418de80e74204fd8f3a3534e53d52b02c0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/window_fullscreen.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/window_fullscreen.h",
+      "sha256": "5d49122e797bea49257c411d102fd134063b2411bc0de4a3813dc9027c05033e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_backdrop_margin.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_backdrop_margin.h",
+      "sha256": "b2b5e3f4189af3b1f92d1180e2f83d5ae3e4674e4cbe905325247d99fe415053"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/device_trace.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/device_trace.h",
+      "sha256": "f2d6d0ae38d6a897bc9883c4a7187f002c8538ea353a43456ea365154002186b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_cycles.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_cycles.h",
+      "sha256": "d52d4390d5735810fb9cf126f2f6bd4c27358a9f330d6dd1a29df7357f6f9bdc"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/quality_tier.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/quality_tier.h",
+      "sha256": "f52f0eb42f9d27c4a076b2b6f6cba6ab5ab601a231f7fec80610148b2a0784b8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_content_gate.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_content_gate.h",
+      "sha256": "c823a62c2b69315bc1160a2089189b858496afca305ee2b94b65e5e23826b9b0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_api.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_api.h",
+      "sha256": "d15bfd7590cb4874921d6a5b1cc57f7ecb2ae4ae711fcb7d4c776507dd6ec70e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_primitive_roles.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_primitive_roles.h",
+      "sha256": "610cad43d3782ee6360f31d499575c69376e7cf5dba76523b452d097a44780cd"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_pad_transform.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_pad_transform.h",
+      "sha256": "b47da628f6a9670b604796b9b3179152c84103e9fc26452a099532a2811897d5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/dma_gpu_ll.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/dma_gpu_ll.h",
+      "sha256": "62640652bd95b9206ff7d0b9af47d01230d025501dbfd1574a086b1f970c21ad"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_bios_module.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_bios_module.h",
+      "sha256": "4006a83c34e80dbe7211d8a2acabdf70b6ce07f7dbf55ff100a34461832d4159"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/fntrace.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/fntrace.h",
+      "sha256": "270e2cf48d684898c0ce430881d256d4542e10e7aed0e2427a18cf4fc7c1e1f2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_projective_clip.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_projective_clip.h",
+      "sha256": "fc7ab52ef2343512f9e0c94c76e1ba8e9e2771a0959904c94ed0c4726c2f214d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_video_timing.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_video_timing.h",
+      "sha256": "44a6d12eb54bee3cd625e3744997e5a08b2a786bc3b5221a5fd74dda9fe15ec4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_window_icon.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_window_icon.h",
+      "sha256": "9bee5da8d11afa07a97e9c117460d20dc7faa2594fb267e2598c65c078404825"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/event_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/event_ring.h",
+      "sha256": "6d9ec7fd42dc941b3f1449fede2edefa2923f1dcda381bcff33d0f8ab8071189"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/bios_hle.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/bios_hle.h",
+      "sha256": "6836da234b5c1c57c458ea1aadab83b952c40e1bd113e5940f2193df78220548"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_plugins.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_plugins.h",
+      "sha256": "94d31137e3c3c5d8f8a694343f734259788419782b30e8d78e981ac3ccdf158a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_cull_detect.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_cull_detect.h",
+      "sha256": "41d70109c398965c7c6e92401fc32757bba1307fd9bc175154eb00ce8779402e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/wait_runtime.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/wait_runtime.h",
+      "sha256": "2171621652b6efa4208c5ecb7eb0a60216b85249a7b8db0deae988f0892ca1fa"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_ice_hub.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_ice_hub.h",
+      "sha256": "446623964eb4ef3ed2114b90d6f9371131a47507b798585b2d1907d1d77d4b16"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/lockstep.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/lockstep.h",
+      "sha256": "02e0b7f234bdf4db2927e42b70f8d6e574e0e7fe4cd5d329e5652679129540b8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/boot_state.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/boot_state.h",
+      "sha256": "619c39c0e74d267d7a710a557c374a58dfca5e36c7ff55858a23306cac64ee19"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_scheduler.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_scheduler.h",
+      "sha256": "b641f0d1474d2a29fd1d9f02656d8194ba63ff077d8824e3f5f50a0e646b3cb2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_screen_mask.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_screen_mask.h",
+      "sha256": "4ceb12c5c3068facd4930fe82cda54d65d041234f7c46000561392392a77c66a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_file_identity.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_file_identity.h",
+      "sha256": "ae82ef493bbd28462136bedf16f5e17406b2b6f07a45dc1a50a5311399763e2f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_vblank_clock.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_vblank_clock.h",
+      "sha256": "70a09eff89d5e4ad5a8c82d4696ffb2958bc14af2a6cb546a66f31ace960eda4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/cue_sheet.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/cue_sheet.h",
+      "sha256": "8b2413ffefb789803a9e5144bfa15786b1b548549bc545f3a355a6e4352adf35"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_timeline.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_timeline.h",
+      "sha256": "72d3a7013d51e21c4d389d3807b5aee1625825ffd5056ef95c755794a87f867b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/interrupts.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/interrupts.h",
+      "sha256": "54076ebc051cea3d6ace2747c1b1d573da03c218b70e4ad517c79b0a4f7e1c9e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/debug_server.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/debug_server.h",
+      "sha256": "6e308b6eaf5cfd0c9a2832515cfcda202f0a2b75ab0a3f74d138ed65d76f32c4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/launcher_device.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/launcher_device.h",
+      "sha256": "9547cfac4e823f648255c2f9bd48c81e0986a6a35982d265467728d4de2d7c58"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/kernel_patch_ranges.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/kernel_patch_ranges.h",
+      "sha256": "21aec1d768dcb3ff0131aac36190e4e8f6f836b33ac89a0c5362d463809952a9"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_aligned_archive.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_aligned_archive.hpp",
+      "sha256": "a3bdbb76e598f86ac6f8a2af88aea66a2cc06dfddcf079d4a767911d8cfd3eb3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_fiber.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_fiber.h",
+      "sha256": "deae62f499024afc853a9e4942adf4f5a0e0843b1c66c2575305765e06731589"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_view_anchor.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_view_anchor.h",
+      "sha256": "d12faec575b67f34b458e6a51ff65cd33f9559f68ffad323adf8d8d2b992a628"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/present_image_ring.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/present_image_ring.h",
+      "sha256": "e6900bf785774498f4362ad4f28144a8fc3c0feae2af19b93ac109b0af9623fd"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/render_pass_projection.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/render_pass_projection.h",
+      "sha256": "4e2b9e4429f1de0e805d960182937e7b653c37c433bc69cfb82facfbc4d1181f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/cpu_state.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/cpu_state.h",
+      "sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_overlay.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_overlay.h",
+      "sha256": "d2a1986d98dcce9e4aa410c601bbfd7686f3fbf6049a1c961f927ee9602d43ca"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_session_baseline.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_session_baseline.h",
+      "sha256": "94f194ecf16f7c83fb9821849b0dd0daf61dd45f029517ffb7beb5f9f8ecf7f8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/duckstation_texture_pack.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/duckstation_texture_pack.h",
+      "sha256": "1be8b634534435fe8de1ec8de362f855a00f606965345bcc45f38d73046a6bab"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/crc32.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/crc32.h",
+      "sha256": "3428afa13ef2aa03c6f71ccd78749e343452dc20810cb939052d00a4d2a7bd3f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/audio_trace.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/audio_trace.h",
+      "sha256": "887a9d100b1679fd0ab97cf78c5f487e1db073b07e2e097213c00bb16f62cc88"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gl_scale_limits.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gl_scale_limits.h",
+      "sha256": "18b7289415c8201e8426e5f9fdeb2d6d6f19e9b414d4235117878294775e8b81"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_hash_confirm.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_hash_confirm.h",
+      "sha256": "2348fe31b0d7d02855a8b3b8e0c902c0815b24c19b999c5fe47792b836b36d42"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_prepass_guard.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_prepass_guard.h",
+      "sha256": "62929f9ca53eb2060311252814de62512a4c93d34c734ab09aec1abd5e5f0710"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_netplay_sched.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_netplay_sched.h",
+      "sha256": "b813dd1f42eeb9872f7f0abe19d76563f4d28d66ed5d22dc1341295aba7417c0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/vr_pose_math.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/vr_pose_math.h",
+      "sha256": "e0db2db7533c09f112d8a87474f27177ff9064e1e322f51b011143d245dba548"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_backdrop_extent.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_backdrop_extent.h",
+      "sha256": "6f9a8883b695965e2762dfbce6dfdbedd89a1add8c992f6f5a7c3514b550c0f8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_loader.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_loader.h",
+      "sha256": "3fc38ba1ccde82b6cf940732bf27037d612a79db32c43c6b2fd4e6964ff8aeb5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_menu_host.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_menu_host.h",
+      "sha256": "0fa1adaab33b82d0db805b6da6f92914c78bdcc8e8385420e17fc8a9aaddbf4d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_sdl_audio.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_sdl_audio.h",
+      "sha256": "ae578fdcc875d1ab6f0f71a345893354b09d1afd1a8efa14132ba7864ac01ea8"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/frame_pacing.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/frame_pacing.h",
+      "sha256": "9e682c3d55bdb8bed87b84d9edb8af1cb851e1dee1a70b6edd956c53809838b0"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/quality_presets.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/quality_presets.h",
+      "sha256": "b0fd26c8473be142ebec56f90a44232f69594e0258c506676b37852760e280d7"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_jogcon_ffb.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_jogcon_ffb.h",
+      "sha256": "3f48cec8b20915f24bcd63b2e213c7e1cbe1cdc3f888b13d9537df19ca8a341f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/projection_scale.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/projection_scale.hpp",
+      "sha256": "3b29c6606dc0098c0b5e0d6f098ff0efd02facc80c24d33ea2840e08b13f172d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/cdrom.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/cdrom.h",
+      "sha256": "726ae7f96ff48f9560ab18e5fc9be5f4364ec4ca4996336d31b8ec84b8b20f9c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/iso_reader.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/iso_reader.h",
+      "sha256": "c3473927f1df9e4988c75c330de2f8a825238af46e1e274b613f10ab08c3efdb"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_host_rumble.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_host_rumble.h",
+      "sha256": "607bf62062c1f36b72f441e27a07362d0bacf124c83cb846a93d7a7e301bfada"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_selfcheck.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_selfcheck.h",
+      "sha256": "efd91ebcc224e820edac5ff9f3530e2435500dba419faad52418f44489ea5b8f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_texture_banks.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_texture_banks.h",
+      "sha256": "99d7bb92cdef774752a660e5aac6b14872c1b1d2f41c035ec97c60b637ddaefe"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/netplay_local_view.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/netplay_local_view.h",
+      "sha256": "5037b2f1c7a26d1cab2c0488644e5336ddb49aca7ce2318d3d9728136c87f7ed"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu_gl_renderer.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu_gl_renderer.h",
+      "sha256": "cd034f4e2b8e1fbbfc938133025254ffe0ea514cb1e2edbdb9f909c3cf8b257c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_resident_sector.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_resident_sector.hpp",
+      "sha256": "1f75d55d0dd3bbd082788da4ab8aae28e12b25d843484d5306f4964c1a307e3a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_controller_type.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_controller_type.h",
+      "sha256": "25a60c56899eee5d9a65816481236c11a31ae6f7e18322fabf0a07d243e7ea8d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/pst_wire.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/pst_wire.h",
+      "sha256": "264991facb38195a8ff72b1a4ac96a1e395617237c4f2329c56f2fa6499dbd48"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_media.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_media.h",
+      "sha256": "91cf609bf523e89d35f7f970c87165960835b80ab20bc073fac71b9be4cfcc14"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_radial_screen_mask.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_radial_screen_mask.h",
+      "sha256": "fdc4b96c38fc87aa1f6a717b0b89697bfea2e22ee702a0fbe5fd29f77381d542"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_capcom_bg2d.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_capcom_bg2d.h",
+      "sha256": "812bfefadb851109de0d24fb7c8e3f2271294e708f434c7e2df5dfff3c320603"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/dma.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/dma.h",
+      "sha256": "a8f4f4515eed9b85fc6d50f588b6876da0e37267bacbd3e1fae1a30c0b86e1ae"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gpu.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gpu.h",
+      "sha256": "c0b3f26c364e913015d64f5527fc320b43d26a38c633177980fa61f4fda8e603"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_netplay_rb.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_netplay_rb.h",
+      "sha256": "d10bc0bced4fb446c05a0635336c4b19adb3c86dff307bee541b7970e8b4a2d5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/guest_tty.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/guest_tty.h",
+      "sha256": "c9bff51ef506fd221b3f84f9c62c14a7497fbef3e6e51b722c5d386e2b72231e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/sio.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/sio.h",
+      "sha256": "43f899e3ddf2886911708a05ca9d83680a6e67e1be96afe642d91b055b3edd43"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_icache.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_icache.h",
+      "sha256": "fc9454ae4fe06bfe337e0a218ea37c890baab99f4cd7d6659b84a8cee9c42005"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_sdl.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_sdl.h",
+      "sha256": "89a07dbe79097c0c357d797105dd8b3b651ac1a8303a477d30fcd7fcda832e3a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_segment_miss.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_segment_miss.h",
+      "sha256": "2fa19ded9e2c9e160ff23e18634056131c9f8f9388713e22824762cb83f88804"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/postfx_chain.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/postfx_chain.h",
+      "sha256": "73aea24aed1658ef55e4d0ff57113833f1d5affc7a7b0b151e1797ada10d2c35"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_netplay.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_netplay.h",
+      "sha256": "66792c349b59ffa6aad933fc9af6fc0f621cba8f9fe658036a7de111ed688f4e"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/projection_scale_config.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/projection_scale_config.hpp",
+      "sha256": "fd5f6182918e93718d5eac8715021cc1872b66539c03c2129ff025667f2fcc5b"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/video_texture_filter.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/video_texture_filter.h",
+      "sha256": "8a77629e9a345b7f8c39acbc2991c6ef12068ea394478f6531f1b52b420ea354"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/gte.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/gte.h",
+      "sha256": "0d3ba05a7cb2aeac0e6cf689bb1721823dd9ac1690eb03ce365358acc5260ae2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_lobby_client.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_lobby_client.h",
+      "sha256": "3475af815f628106a0e07c290fe74eaef9790d7fcda80681d09da0e1e55f43fd"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_neversoft_renderer.hpp",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_neversoft_renderer.hpp",
+      "sha256": "135ca5127a33046cf6e2df33d94f031274a835e84423fe8ede5266bfe2b03733"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_memory.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_memory.h",
+      "sha256": "1102b2b2a6fd61f59dec25f5d61301e14a61c9d8c7277fd21de7aba563d37aa2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/wait_decisions.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/wait_decisions.h",
+      "sha256": "1a7826c59346917a5f5638cfc91f2853dbca7c46a36da117c366a7f1cff3761c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/srw_visual_skip_host.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/srw_visual_skip_host.h",
+      "sha256": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/wait_plan.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/wait_plan.h",
+      "sha256": "314f5f6781f56df971098577b252490a536a9f97a05a84fe52bdbcd672ec236f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_osd.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_osd.h",
+      "sha256": "6934c3a45b20a3087328ed38524bb1d3b5d6705ccf58aadf547f2ae0dd2f97af"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_scene_latch.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_scene_latch.h",
+      "sha256": "fb8d9dce344cc9cf107743e6a76d61df5794ae7c1983fe9d895193ed87721fd4"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/overlay_codegen_hash.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/overlay_codegen_hash.h",
+      "sha256": "331b128f425d8aa3168f0872adf04151fc8f1698bf5c0977b1a4259b54b92aac"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/mod_internal_resolution.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/mod_internal_resolution.h",
+      "sha256": "ed2c344698be10b9952dccb49f3ef406a87d64aa6dbdb86bd9a67c169c6b4093"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/openxr_color.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/openxr_color.h",
+      "sha256": "b0aae5e43934416028aeddd3a4857e86c5f7ba76a9b442e53739e3136ebbd639"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/debug_trace_ranges.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/debug_trace_ranges.h",
+      "sha256": "1b9d5ab6e3c3fd214c1a109b448f831cd066b85cf80d0b54479256b2bb6d6a1d"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_cyc.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_cyc.h",
+      "sha256": "ce8622933e7321b7dadc945cc4a0c03a2232c8df18421aaee8be31a6c61f36b2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/xr_surface_math.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/xr_surface_math.h",
+      "sha256": "70aa2aaebf42e8ce0b2435da05a8685a3f536c89cda2c42a48c33ff14057d8f7"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/autocompile.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/autocompile.h",
+      "sha256": "af37c658f4f3e8e9598287a3424b3e52b3c13372d19728d7022b80e83f1a9db5"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/frame_fingerprint.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/frame_fingerprint.h",
+      "sha256": "0bb157dac60cf738981dca88f6a16e0f1865898eed5e814540862e6cfdbfcaf1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_disasm.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_disasm.h",
+      "sha256": "e7190ef35b7da058bace9f684d0ebe0f2cf382eb72f454d6dc5c774ba85ccb9f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/psx_rewind.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/psx_rewind.h",
+      "sha256": "060ee3667c3d712b2fd3df54180e38f12523e9b882283da70b1e6025cae8f6dc"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/hd_texture_pack.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/hd_texture_pack.h",
+      "sha256": "9c2900bc1cab2eb25b0cca245b0e014ad928da9982ed65854db3ddd5777ef8a1"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/ws_scene_hold.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/ws_scene_hold.h",
+      "sha256": "3aa81f6e7c8dbcdd1a8f5ae75e4bc76cf88067a0e8e054ed428da1898c5a4e3f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/include/host_keymap.h",
+      "current": "private/psxrecomp-visual-wait-v3/runtime/include/host_keymap.h",
+      "sha256": "08d67ee7f2ed8b8d00fd4ceb05c4e573cd339630734c6030314a6e05a373e71f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/local_mouse_sdl.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/local_mouse_sdl.h",
+      "sha256": "be237a791b2ba82ea431f4e80e3282e8c5367bd79492a1c328747785ee2cc723"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/cdrom_lid.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/cdrom_lid.h",
+      "sha256": "d08f30d1a71402335625aa7fa33805f678abd2e21e4a5ae2aa621a6b526be092"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/gpu_sw_edges.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/gpu_sw_edges.h",
+      "sha256": "6194bfe1dee855ef9bc90ace253e8181bb8854eed3a3da5f582e1eb342eee16f"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/gpu_uv.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/gpu_uv.h",
+      "sha256": "d0cdd4a0642b17826ebd6983154a1cc38fe7a88a3499eb8abd34a7a566428616"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/pad_external_input.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/pad_external_input.h",
+      "sha256": "8a11b6aa77233abad4be3e91bd2fcec81b5c15419777120c31db8596d0ddc4c3"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/gl_batch_policy.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/gl_batch_policy.h",
+      "sha256": "8d1ff8bc6745f3831c855d0ff9e383c1a292fdd129520a50ea1978c9457e000c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/cdrom_irq.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/cdrom_irq.h",
+      "sha256": "b0b0da0c3b0a81490c930ef1a5e1bcff735071730147ae4b4da5957f46d6d5ab"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/gpu_vk_upload.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/gpu_vk_upload.h",
+      "sha256": "685a85e569c79c94501a9eb93dac6e4517bb471617c16abc09905f9c47427da2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/freeze_dump_policy.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/freeze_dump_policy.h",
+      "sha256": "e621769b2efc10f636af7c105fb5506a5796af3351e94f523b6da3e5877fcead"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/gl_postfx.inc",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/gl_postfx.inc",
+      "sha256": "7e2f489b6ac944e18b33fc08188bda4d72fe318fbefbc0d6c7623c3c08e72b18"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/srw_visual_skip_runtime_host.inc",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/srw_visual_skip_runtime_host.inc",
+      "sha256": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/mod_local_input_policy.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/mod_local_input_policy.h",
+      "sha256": "709447d992f9287cc882246fca63517852d7c4730997d7d41e243ac761b76e6a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/png_write.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/png_write.h",
+      "sha256": "e0ea7306efba2996edb44f3d167fb07667eb123e3b8db45000a77ed170169bb7"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/recomp_audio_drc.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/recomp_audio_drc.h",
+      "sha256": "1f947669341eafab39f6a5a654924f0fdf98d67a73858947173262080eac95b2"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/debug_socket_io.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/debug_socket_io.h",
+      "sha256": "9155e4e212157b41c3b5a21a3a97361200a0a1522051a7b13a7f5f83e7107841"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/local_mouse_policy.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/local_mouse_policy.h",
+      "sha256": "b5125021b3cf0038c50931d1b9922e94ae37aff7e454ba3d8a34a4e0a4857b9a"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/lobby_ws/rnet_ws.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/lobby_ws/rnet_ws.h",
+      "sha256": "9ed49cca5215b15a7361ece1ff1ac7ac45f26835e0483738d165a8615ce0944c"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/runtime/src/lobby_ws/rnet_sha1.h",
+      "current": "private/psxrecomp-visual-wait-v2/runtime/src/lobby_ws/rnet_sha1.h",
+      "sha256": "1bc5180e11c3bb8b4ebf1790ae75f6e53af1edc5e0931726365fcb748d000abb"
+    },
+    {
+      "baseline": "private/owned-visual-arm64-o2-v1/source-snapshot/public/visual-skip-scope/visual_skip_scope.h",
+      "current": "public/visual-skip-scope/visual_skip_scope.h",
+      "sha256": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4"
+    }
+  ]
+}

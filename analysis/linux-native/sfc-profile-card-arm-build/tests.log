@@ -1,0 +1,12 @@
+test_dependency_preflight (__main__.BuildContract.test_dependency_preflight) ... ok
+test_exact_object_delta (__main__.BuildContract.test_exact_object_delta) ... ok
+test_existing_abi (__main__.BuildContract.test_existing_abi) ... ok
+test_frozen_source_and_inputs (__main__.BuildContract.test_frozen_source_and_inputs) ... ok
+test_independent_staging (__main__.BuildContract.test_independent_staging) ... ok
+test_isolated_target_commands (__main__.BuildContract.test_isolated_target_commands) ... ok
+test_strip_outputs_preserve_macros (__main__.BuildContract.test_strip_outputs_preserve_macros) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.421s
+
+OK

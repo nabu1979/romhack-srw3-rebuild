@@ -1,0 +1,90 @@
+{
+  "schema": "srw-profile-card-arm64-trial-v1",
+  "qemu_sha256": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+  "architecture": "aarch64 under official QEMU user mode",
+  "hardware_performance_measured": false,
+  "binary_sha256": "44e661fc733c5ea7c6f292f9f7e0517726af883466c1912519268284fb0a74be",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "seed_cards": {
+    "card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "host_stage_seconds": {
+    "endpoint": 6.932050954004808,
+    "cleanup": 197.33586263000325
+  },
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "pressed": true,
+  "elapsed_to_cleanup_seconds": 187.97691567899892,
+  "after": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 1,
+  "cleanups": 1,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "seed_cards_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "session_events": [
+    "SRW_SFC_SESSION outcome=boot boot=1 publication=0 completed=0",
+    "SRW_SFC_SESSION outcome=publication boot=1 publication=1 completed=0",
+    "SRW_SFC_SESSION outcome=completed boot=1 publication=1 completed=1",
+    "SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1"
+  ],
+  "bootstrap_count": 1,
+  "publication_count": 1,
+  "save_completions": 1,
+  "load_completions": 0,
+  "snapshot_load_count": 1,
+  "expected_final_card_event": false,
+  "images": {
+    "title-choices.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e",
+    "no-selected.png": "9b70e8b219f0a7d2e37ee576e5887a11d3b7024ca7524fabe11ae48aeda3bc77",
+    "explicit-release-circle-start.png": "c565d22551e1735c767c12ef45893ec9b007105ca15fb1ab0c8be7f9fe5b30b1",
+    "title-after-circle.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e",
+    "after.png": "7e5158ab5de8c9e0a958a7d70af0fe9f968255725fa2df97f861c3aa1d7c8b83",
+    "title-after-no.png": "04965720186cbbdbd6f6b9aa9b1823ba344c97c0309501274f2972a124590dde",
+    "save-confirm.png": "5468d9a19f204cbf699dd09185deed622b6e8438858cd461e90b63b7ac49d85c",
+    "before.png": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+    "title-dialog-advanced.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e",
+    "save-selected.png": "bdf8051289698a1b29bf916c2437d115c41f52261d4f3eba3c2946f2375b091c",
+    "title-start-after-dialog.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e",
+    "title-second-start-after-dialog.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e",
+    "save-result.png": "da0e92c5f09bcdb75619f5b745c6791fe0f4b1c201266e3f2a5a94fa2010230b",
+    "completed.png": "9e46fe02d8d1d54329ac0f13b9e7709cb0986755f706c6f075391e8ae824b738",
+    "explicit-release-circle.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374",
+    "map-menu.png": "2663da9edf8fc14307c42909177382ecf4362d49719928f784b947563195e341",
+    "title-menu-ready.png": "10c30ed0563723f944baecff0922061c24363d988411b51d9439b007fcbac64e"
+  },
+  "success": false,
+  "acceptance": "partial: one battle, ordinary Save, normal title reached; CONTINUE was not attempted",
+  "normal_title_visually_verified": true,
+  "continue_attempted": false,
+  "map_after_continue_verified": false,
+  "termination_reason": "Controller sent finish in the same tool call as image retrieval before inspecting that image. The image showed normal title progress.",
+  "unknown_cause_note": "Prior short controls and waits did not advance the end-dialog image; progress was observed after explicit neutral input, Circle, waiting and Start. No guest PC or completion-wait state was read, so input versus wait timing causality is unresolved.",
+  "runtime_log_sha256": "ceb85ecc0321b208d22c1e623c1e166617045eaa59faadacbda657fecf58514b",
+  "test_bootstrap_only": true
+}

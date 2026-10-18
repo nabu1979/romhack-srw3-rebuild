@@ -1,0 +1,195 @@
+{
+  "schema": "srw-profile-card-arm64-trial-v1",
+  "qemu_sha256": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+  "architecture": "aarch64 under official QEMU user mode",
+  "hardware_performance_measured": false,
+  "binary_sha256": "44e661fc733c5ea7c6f292f9f7e0517726af883466c1912519268284fb0a74be",
+  "state_sha256": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+  "rng_fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+  "static_only": true,
+  "game_config_sha256": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+  "seed_cards": {
+    "card1.mcd": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+    "card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+  },
+  "host_stage_seconds": {
+    "endpoint": 7.027930816999287,
+    "cleanup": 204.26048523999634
+  },
+  "before": {
+    "id": 1,
+    "ok": true,
+    "seq": 1,
+    "wrote": 1
+  },
+  "pressed": true,
+  "elapsed_to_cleanup_seconds": 194.79879600900313,
+  "after": {
+    "id": 1,
+    "ok": true,
+    "seq": 2,
+    "wrote": 1
+  },
+  "completed": {
+    "id": 1,
+    "ok": true,
+    "seq": 3,
+    "wrote": 1
+  },
+  "quit_ack": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "exit_code": 0,
+  "admissions": 1,
+  "cleanups": 1,
+  "rejected": false,
+  "inputs_unchanged": true,
+  "seed_cards_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "session_events": [
+    "SRW_SFC_SESSION outcome=boot boot=1 publication=0 completed=0",
+    "SRW_SFC_SESSION outcome=publication boot=1 publication=1 completed=0",
+    "SRW_SFC_SESSION outcome=completed boot=1 publication=1 completed=1",
+    "SRW_SFC_CARD outcome=save_completed boot=1 publication=1 completed=1 save=1 load=0 cancel=0 ring_unchanged=1",
+    "SRW_SFC_CARD outcome=load_completed boot=1 publication=1 completed=1 save=1 load=1 cancel=0 ring_unchanged=1"
+  ],
+  "bootstrap_count": 1,
+  "publication_count": 1,
+  "save_completions": 1,
+  "load_completions": 1,
+  "snapshot_load_count": 1,
+  "expected_final_card_event": true,
+  "images": {
+    "ending-released-again.png": "26e09e018f28f65f1f73a700e605e2adb1c4c31786a6543f6cb938551ee1c374",
+    "no-selected.png": "a76886c3e67f4f10c34bbbd7443393075821f2f3f49a4ea6098f07bec222c39a",
+    "continue-selected.png": "f30113221ca4f630cacefea41394ae7f6f2df7defcfc8187f1e899cfa3245602",
+    "ending-after-quiet-wait.png": "00d8b0701738dbc7426a7683451dc3bd99a8c361d3bee63dfe69238ae69d5cc4",
+    "after.png": "7e5158ab5de8c9e0a958a7d70af0fe9f968255725fa2df97f861c3aa1d7c8b83",
+    "save-confirm.png": "9178f4ebf6f5ed1f96f647502ab23c3f4fda956918d0cf0932b0941305f8d297",
+    "loaded-input-menu.png": "eabd5594c52ab22a810249658bdf84c431cb1b92251ae0e612dc18bd316a97e7",
+    "before.png": "442f2354954f82a1657f4cca06576d5f704f1a29bbf342133accac3d1cb3b886",
+    "save-selected.png": "5aa898798f5964a60022bf1907acb7187762e3a850e4153d24d64d686cd39f4f",
+    "normal-title.png": "9af4abd3bc7c44fe6ac5f7c2b8f4c944e7d54344ffd950dff1a8f7d2472113f4",
+    "title-after-start.png": "00d8b0701738dbc7426a7683451dc3bd99a8c361d3bee63dfe69238ae69d5cc4",
+    "save-result.png": "efde05a84633016b550da3e6aa2cdbc246977de4969a88af70bc14d38aa1c255",
+    "completed.png": "9e46fe02d8d1d54329ac0f13b9e7709cb0986755f706c6f075391e8ae824b738",
+    "loaded-map-later.png": "998081dc6b5af16c587ed39686cc649554bfd3bd5ab97765d341efbe8f09068c",
+    "ending-dialog-ready.png": "00d8b0701738dbc7426a7683451dc3bd99a8c361d3bee63dfe69238ae69d5cc4",
+    "ending-dialog.png": "04965720186cbbdbd6f6b9aa9b1823ba344c97c0309501274f2972a124590dde",
+    "ending-after-release-circle.png": "00d8b0701738dbc7426a7683451dc3bd99a8c361d3bee63dfe69238ae69d5cc4",
+    "map-menu.png": "8438c9d8db9d42bc9e1698932f939a4fd3ee90377bd6d2cb715ef1bb9d182422",
+    "title-load-selected.png": "7cf4c38bc03d9981e45a3b7bae1fce3f76b6e7ca9fb7f178cbc32123d28abf3d",
+    "loaded-map.png": "1dd4ed57468a348103f8de65f0111ed7514fad011b33524e2e7bac66502cb1db"
+  },
+  "success": true,
+  "test_bootstrap_only": true,
+  "product_boot_policy_connected": false,
+  "same_process_title_continue": true,
+  "normal_title_visually_verified": true,
+  "normal_map_input_visually_verified": true,
+  "post_admission_snapshot_restore": false,
+  "final_map_menu": "Move / Attack / Spirit / Ability displayed after ordinary Circle",
+  "normal_button_actions": [
+    {
+      "buttons": 57343,
+      "frames": 1
+    },
+    {
+      "buttons": 65407,
+      "frames": 1
+    },
+    {
+      "buttons": 57343,
+      "frames": 1
+    },
+    {
+      "buttons": 65519,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 65471,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 65535,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 65527,
+      "frames": 3
+    },
+    {
+      "buttons": 65535,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 65527,
+      "frames": 3
+    },
+    {
+      "buttons": 65503,
+      "frames": 3
+    },
+    {
+      "buttons": 65503,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    },
+    {
+      "buttons": 57343,
+      "frames": 3
+    }
+  ],
+  "command_names": [
+    "present_shot",
+    "present_shot_seq",
+    "press",
+    "quit",
+    "savestate"
+  ],
+  "all_controls_omit_pad_identity_override": true,
+  "runtime_log_sha256": "83a13250d7648d7d94c99b93280ae6ed9b38c2451c05474e1e72112621f58664",
+  "runner_sha256": "2c6fa9f155ae80e0e440353e3f8ecaea06b6dadd73a577ef899e3f5b6dd89fab",
+  "protected_input_count": 10,
+  "protected_input_sha256": {
+    "private/sfc-profile-card-arm64-o2-v1/SRW3_UI_Native_Prototype": "44e661fc733c5ea7c6f292f9f7e0517726af883466c1912519268284fb0a74be",
+    "private/gundam-fresh-phase001/saves/openbios/state_8013C000_slot10.pst": "21dd4ed2717dbd5fd57b753d870f24a49be46cbcb71a82df229d2bcde0d69fe7",
+    "private/owned-fixtures-v1/ordinary_hits.rng": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "private/project/game-rifle-static-v1.toml": "5c7a46622b3054d13ec635fdc381cb32ddbb46916c2835ceaf924cbb53ceac86",
+    "private/qemu-user-root/usr/bin/qemu-aarch64": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+    "private/sfc-source/srw3-original.sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "psxrecomp/bios/openbios.bin": "fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57",
+    "private/decoded/SRW3_UI_20261013.cue": "6041b34b6d7b985d39182471aa50ff8b7d786357465f38dc1912dd1e30ce74f5",
+    "private/decoded/SRW3_UI_20261013.bin": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f"
+  },
+  "source_card_directory": "private/sfc-profile-session-native-run001/saves",
+  "private_run": "private/sfc-profile-card-arm64-run002",
+  "initial_present_matches_native_reference": true,
+  "end_dialog_observation": "The ending dialog required substantial host waiting and ordinary neutral/Circle/Start controls before title progression. No guest PC, wait state or ring bytes were observed; waiting versus button causality is not determined.",
+  "timing_scope": "Host wall-clock observations under QEMU, not guest timings or real ARM hardware performance"
+}

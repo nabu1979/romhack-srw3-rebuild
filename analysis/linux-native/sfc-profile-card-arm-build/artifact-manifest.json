@@ -1,0 +1,19 @@
+{
+  "schema": "srw-profile-card-arm64-artifacts-v1",
+  "files": {
+    "README.md": "8fc0c216e33e60c22c3e1b296c9522bc112335e0c766b65ec7159bee665b7350",
+    "abi-validation.json": "8cfb4c89d14f31b3318321bd8c45f43b2c643d998915acde206a4ab8a1e98ee5",
+    "build-validation.json": "f60bbc41856e065f0a54368dbc5c03b3390f9428660881037b8826454f5ff489",
+    "build_arm64.py": "12e569ffcf2feabfefeed3ce62254e260caa54b00943250e1af4110134eccc25",
+    "notice-correction-tests.log": "5e793857c231d41d38f733ce6c0168d56575fc4339f4c5f51e1add8cbfdd20ac",
+    "qemu-validation.json": "ad7c8c2088c55867a0d4be4b401b1766dc438695deab80e62c9a6f1610fe1291",
+    "reuse-header-validation.json": "6701b4971978ae5d4d94024338e81cbe7c5be5ca6a6f7b3b4aea037155bb065b",
+    "run001-partial-validation.json": "ec48590b69f8854640d61888de8c9546100366f9f53220662ade7593e6fde989",
+    "run_arm64.py": "2c6fa9f155ae80e0e440353e3f8ecaea06b6dadd73a577ef899e3f5b6dd89fab",
+    "test_build_contract.py": "2a926d2f25a259c5db356c1625d85a68c1784ddb436e172a100a3276dad0501a",
+    "tests.log": "ab419ddb8705a325060980576b4669a779b1b98993804031c6f700973f2ba146"
+  },
+  "game_derived_source_or_assets_included": false,
+  "binaries_included": false,
+  "hardware_performance_claim": false
+}
