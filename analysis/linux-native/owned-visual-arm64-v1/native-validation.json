@@ -1,0 +1,275 @@
+{
+  "schema": "srw-owned-visual-arm64-native-validation-v1",
+  "timestamp_utc": "2026-10-18T17:50:39.164668+00:00",
+  "binary_sha256": "5e232aec923af952aa8a12df7685cacede7d13e90d210169e016dd7d18d268df",
+  "official_qemu_sha256": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+  "official_package_provenance": "public/qemu-user-packages.json",
+  "attempts": {
+    "normal": 1,
+    "square": 1
+  },
+  "profile": "old fixed GM ordinary_hits; no Gundam profile2",
+  "runs": {
+    "normal": {
+      "directory": "private/owned-visual-arm64-normal001",
+      "runtime_log_sha256": "a66e75b5037a2dd9d999176d1eeb5b10f09c775fefb81804a069044e321147af",
+      "result_sha256": "9b2070ebbb408d3d17caac5387ccaa9ff57243d8031ed5d4108fbb437ef91588",
+      "result": {
+        "schema": "srw-owned-visual-arm64-trial-v1",
+        "qemu_sha256": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+        "architecture": "aarch64 under official QEMU",
+        "binary_sha256": "5e232aec923af952aa8a12df7685cacede7d13e90d210169e016dd7d18d268df",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": false,
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "animation_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "after_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 4,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          0,
+          0,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true
+      }
+    },
+    "square": {
+      "directory": "private/owned-visual-arm64-square001",
+      "runtime_log_sha256": "7727028b75af84d05cb8340f5651b6d62459102c47e5f5f9eb1a885b385bd248",
+      "result_sha256": "3323c30fdbb51a327d1bef5aab2d0c91d7ca2d66ce8b0fe04f469de5fcccee11",
+      "result": {
+        "schema": "srw-owned-visual-arm64-trial-v1",
+        "qemu_sha256": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+        "architecture": "aarch64 under official QEMU",
+        "binary_sha256": "5e232aec923af952aa8a12df7685cacede7d13e90d210169e016dd7d18d268df",
+        "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+        "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+        "square": true,
+        "before_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 1,
+          "wrote": 1
+        },
+        "held_scope": [
+          1,
+          0,
+          0
+        ],
+        "pending_observed": true,
+        "resumed_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 2,
+          "wrote": 1
+        },
+        "commit_complete_observed": true,
+        "completion_present": {
+          "id": 1,
+          "ok": true,
+          "seq": 3,
+          "wrote": 1
+        },
+        "quit_ack": {
+          "ok": false,
+          "err": "emu busy or frozen"
+        },
+        "exit_code": 0,
+        "scope": [
+          1,
+          1,
+          0
+        ],
+        "publications": [
+          [
+            0,
+            3,
+            325
+          ],
+          [
+            1,
+            2,
+            357
+          ]
+        ],
+        "commit_completions": 1,
+        "owned_rejection": false,
+        "wait_applications": [
+          134091
+        ],
+        "source_state_unchanged": true,
+        "source_binary_unchanged": true,
+        "source_fixture_unchanged": true,
+        "sfc_finish_before_visual_end": true,
+        "success": true
+      }
+    }
+  },
+  "image_comparisons": {
+    "before-present.png": {
+      "normal_sha256": "2a3e531769fb782ad9bcd053517859c5c23de2278b0e8a0a92f24f871126a320",
+      "square_sha256": "2a3e531769fb782ad9bcd053517859c5c23de2278b0e8a0a92f24f871126a320",
+      "byte_identical": true,
+      "pixel_identical": true
+    },
+    "completed-present.png": {
+      "normal_sha256": "9c28b75825debed1096caecf04c7d72f281102c24de5f412b59e0c7e157d774d",
+      "square_sha256": "9c28b75825debed1096caecf04c7d72f281102c24de5f412b59e0c7e157d774d",
+      "byte_identical": true,
+      "pixel_identical": true
+    }
+  },
+  "visible_endpoint": {
+    "both_next_counterattack_prompt": true,
+    "GM_HP": "575/900",
+    "GM_EN": "80/80",
+    "entire_paired_completion_images_identical": true,
+    "no_second_exchange_started": true
+  },
+  "cross_architecture_x86_normal_comparison": {
+    "full_image_equal": false,
+    "differing_pixels": 2735,
+    "difference_bbox_half_open": [
+      447,
+      265,
+      515,
+      345
+    ],
+    "matching_regions": {
+      "status": {
+        "bbox_half_open": [
+          0,
+          0,
+          640,
+          264
+        ],
+        "pixel_identical": true
+      },
+      "menu": {
+        "bbox_half_open": [
+          260,
+          275,
+          390,
+          425
+        ],
+        "pixel_identical": true
+      }
+    },
+    "difference_location": "map-unit drawing area; pictures were not synchronized to a guest-frame phase"
+  },
+  "RNG_and_cleanup": {
+    "same_initial_fixture_hash": true,
+    "same_source_and_deterministic_SFC_pair": true,
+    "existing_authoritative_after_state_and_normal_tail_checks_passed_both": true,
+    "no_new_final_RNG_read_or_hash": true,
+    "SFC_finish_before_visual_end": true,
+    "save_rewind_blockers_retained": true,
+    "PS1_FX_rng_or_all_guest_RAM_equality_claimed": false,
+    "audible_output_tested": false
+  },
+  "post_trial_input_preservation": {
+    "original_object_hashes": {
+      "count": 457,
+      "all_unchanged": true
+    },
+    "original_dependency_hashes": {
+      "count": 772,
+      "all_unchanged": true
+    },
+    "copied_input_hashes": {
+      "count": 319,
+      "all_unchanged": true
+    },
+    "protected_hashes": {
+      "count": 15,
+      "all_unchanged": true
+    }
+  },
+  "ELF": {
+    "architecture": "AArch64 little-endian ELF64",
+    "required_versions_equal_base": true,
+    "required_version_set": [
+      "CXXABI_1.3",
+      "CXXABI_1.3.3",
+      "CXXABI_1.3.5",
+      "CXXABI_1.3.9",
+      "GLIBCXX_3.4",
+      "GLIBCXX_3.4.11",
+      "GLIBCXX_3.4.14",
+      "GLIBCXX_3.4.18",
+      "GLIBCXX_3.4.19",
+      "GLIBCXX_3.4.20",
+      "GLIBCXX_3.4.21",
+      "GLIBCXX_3.4.22",
+      "GLIBCXX_3.4.26",
+      "GLIBCXX_3.4.9",
+      "GLIBC_2.17",
+      "GLIBC_2.27",
+      "GLIBC_2.29"
+    ]
+  },
+  "new_guest_logging": false,
+  "new_observer_or_profiler": false,
+  "host_devices": "software SDL2 dummy video/audio",
+  "physical_handheld_tested": false,
+  "performance_claim": null,
+  "limits": [
+    "One admitted nonlethal ordinary-hit SFC exchange only.",
+    "Normal confirmation and Square deliberately differ; this is not identical controller-history execution.",
+    "Dummy-device QEMU does not prove physical controller, driver audio cleanup or real ARM speed.",
+    "No global proof of every loaded-script branch, every writer count, entire RAM or visual RNG equivalence.",
+    "Existing authoritative SFC RNG checks provide contract evidence; final RNG was not independently dumped."
+  ]
+}

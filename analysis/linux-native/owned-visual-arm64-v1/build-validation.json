@@ -1,0 +1,17 @@
+{
+  "schema": "srw-owned-visual-arm64-build-validation-v1",
+  "architecture": "aarch64",
+  "optimization": "O2",
+  "compile_count": 21,
+  "reused_objects": 439,
+  "removed_objects": 5,
+  "linked_objects": 460,
+  "binary_sha256": "5e232aec923af952aa8a12df7685cacede7d13e90d210169e016dd7d18d268df",
+  "build_plan_sha256": "0d1ba0108cf6b48321bf71b5a0319ff9b103bba77780f2dd6a9d50574d0cc610",
+  "object_map_sha256": "fa0a3dfedd65fe267b5befd75fe41e43ec2d0e224f14e1fad0120f7e8107f882",
+  "old_sources_headers_objects_binaries_unchanged": true,
+  "existing_ARM_macros_ABI_and_library_tail_preserved": true,
+  "old_kernel_snapshot_preserved": true,
+  "game_execution": false,
+  "elapsed_seconds": null
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "srw-owned-visual-arm64-deliverable-v1",
+  "timestamp_utc": "2026-10-18T17:50:59.494804+00:00",
+  "authored_sha256": {
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "README.md": "409712afaf8dc299557a9b2f752382b845ef180fc30760b6b76c9562ad420918",
+    "build-validation.json": "1c704a48342f2f6ece3ce2c83cb673af7d1c2fb8dc58d154984c4076925057a0",
+    "build_arm64.py": "fb67bea88ed42c55231e0527b2b6a301ff3a745176eb300f598c509613711e88",
+    "dependency-review.json": "4a51525ba184701b41fedf112830fb951d2cf7b843f078a4f1c288b8a5e88719",
+    "native-validation.json": "30eb9163cd2b307aa8bf531669dcc5a2fc8133dece12c0df15830d6d9dad8183",
+    "run_trial.py": "7dee478ff877c3d768085a9007073b41531e33eff289ebf08061f944634c803d",
+    "test_build_contract.py": "665c668b6bf5704f5049b21e123a18496e8ba909fe2c4cfdb4dcd700efcbcee0",
+    "tests.log": "f2009a35062f9e98c9eedc67fe891f47127ecfc9023926407c76ee5742767ec0"
+  },
+  "build_contract_tests_passed": 6,
+  "ARM_O2_compile_link_passed": true,
+  "normal_QEMU_trial_passed": true,
+  "Square_QEMU_trial_passed": true,
+  "original_objects_headers_sources_binaries_preserved": true,
+  "new_license_grant": false,
+  "new_guest_observer_or_logging": false,
+  "GitHub_write": false,
+  "limitations": [
+    "fixed ordinary-hit GM exchange only",
+    "dummy-device QEMU, no physical handheld or audible test",
+    "no hardware speed claim",
+    "old kernel snapshot kept; no Gundam profile2 update"
+  ]
+}

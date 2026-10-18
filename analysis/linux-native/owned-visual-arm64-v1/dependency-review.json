@@ -1,0 +1,10 @@
+{
+  "schema": "srw-owned-visual-arm64-dependency-validation-v1",
+  "new_dependency_files": 21,
+  "all_new_dependencies_match_prebuild_source_or_header_bytes": true,
+  "host_include_sha256": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+  "host_include_matches_frozen_wait_v2_manifest": true,
+  "private_full_report_sha256": "a9ed2d8ca6b0699fe9e541d7c29cfa07fd77f647f7d62f49eecc865dfe1b6d35",
+  "baseline_runtime_dependency_files": 740,
+  "independent_read_only_review": "No remaining source/header/ABI/GL-off blocker; actual behavior requires QEMU and hardware tests separately."
+}

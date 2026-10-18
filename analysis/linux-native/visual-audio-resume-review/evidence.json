@@ -1,0 +1,292 @@
+{
+  "schema": "srw-visual-audio-source-evidence-v1",
+  "date": "2026-10-18",
+  "runtime_base_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "frozen_title_snapshot_verified_count": 51,
+  "frozen_title_files": [
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-trial/runtime_bridge.cpp",
+      "sha256": "69d13eafe602ddc639881d14524a6fd3f50006bc9b1becaef8cb6b4c14285e4e"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-trial/owned_trial.cpp",
+      "sha256": "1bf852b76f8aecddcc9bfbd2ac762c930af117423e21a5900410234dcdc35ee3"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-packet/sfc_owned_packet.cpp",
+      "sha256": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-exchange-state/sfc_exchange_state.cpp",
+      "sha256": "3807471f1f2998742abd7e7108f7b4388506f85ca33b8b2bf29319ae7123a5ff"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-rng-wire/sfc_rng_wire.cpp",
+      "sha256": "8cfa3ab9da8b97be2dbf3df3bad1747a8f04a931c8a67f6f5c3fa6c5df8b859e"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-resolution-kernel/sfc_resolution_kernel.cpp",
+      "sha256": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-fixed-exchange/fixed_exchange.cpp",
+      "sha256": "c9a593e343a0aec1427ad63ae2df3dc6e17738f7df0f51df080d1ed640e20be3"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-growth-input/sfc_growth_input.cpp",
+      "sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-mech-input/sfc_mech_input.cpp",
+      "sha256": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-prepared-input/sfc_prepared_input.cpp",
+      "sha256": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-core/sfc_core.cpp",
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-trial/owned_trial.hpp",
+      "sha256": "cd66b0e1bd229e50800617dce7d422de52189862d45e9a9aba1f39f1555c4e87"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-trial/backend_ranges.hpp",
+      "sha256": "ee4a0638340594c6e3e0080ed8ba0dff259f603fe8878b799efc9e7fdc4e5810"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-packet/sfc_owned_packet.hpp",
+      "sha256": "90b18543618402f13b10fc8275241f27bf8aae33e5d8c17f62d3b43d1ab3a252"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-exchange-state/sfc_exchange_state.hpp",
+      "sha256": "e45c84f7882ab254cb0efca51947276b5bfcdefb505c1a35bf67d4578b17595a"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-rng-wire/sfc_rng_wire.hpp",
+      "sha256": "966bd2c64891e9d9e026ebb240b97ea120f3fd39c87fd1b4c27e3776cc48e1af"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-resolution-kernel/sfc_resolution_kernel.hpp",
+      "sha256": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-fixed-exchange/sha256.hpp",
+      "sha256": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-fixed-exchange/fixed_exchange.hpp",
+      "sha256": "b879b5270c781fce4026dad06c06d86943edeed82da7db0b697bc09830ef3b74"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-growth-input/sfc_growth_input.hpp",
+      "sha256": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-mech-input/sfc_mech_input.hpp",
+      "sha256": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-prepared-input/sfc_prepared_input.hpp",
+      "sha256": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-core/sfc_core.hpp",
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/sfc-owned-trial/prepare_owned_source.py",
+      "sha256": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v1/bridge_report.inc",
+      "sha256": "9fd6daf93f310d7c8c7ba62fd75d02756509da07d6cfc6c44dff70bbebc0441c"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v1/admission_counts.h",
+      "sha256": "a437419b3ece5e9a70dd29031dcb772d232e30cbce459f8866872a04becbd939"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v1/prepare_game_admission.py",
+      "sha256": "85897c6284a76152585b699f96661b011a624e66783a036c7875adcfcc153eca"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v1/test_diagnostics.inc",
+      "sha256": "12d975b23b2699622c7560e3a77ace4b0b2b6337ea1a863ff372c95196028f0b"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v1/test_prepare.py",
+      "sha256": "346c69a42ecdaffb5a909eb38c81351ea6e7273ba3189a66e550890fe337e5d7"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v2/prepare_game_admission.py",
+      "sha256": "5b8c357d0a712a3fadd4e486f6e6415fef7dd0499f246f766dc9c65c3d25eb4c"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v2/test_diagnostics.inc",
+      "sha256": "66d9d0949654230689ad344e01ddc5150a1c07187d22e66d22e9733a30af09f9"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v2/route_predicate.inc",
+      "sha256": "22d72b2c0ea9fe23040bc8691d6e9f0deb35b31cb8fe39c9be5757d996355890"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v2/test_prepare.py",
+      "sha256": "4fe43d68ea4784832f3ae9d0aa7e30df4d690bbb631b6da0d1619190b9f8455e"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v3/ordinary_secondary_result.h",
+      "sha256": "9facc359bb24beb4e60af27a035cfcb00134cc1ba98ddfe5e8a59fe70e2bcdaa"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v3/prepare_game_admission.py",
+      "sha256": "ea903895716da85a17b99f345ad5c83116fab1ce7693930c94635194f6470269"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v3/test_diagnostics.inc",
+      "sha256": "66d9d0949654230689ad344e01ddc5150a1c07187d22e66d22e9733a30af09f9"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v3/test_result_flags.inc",
+      "sha256": "7a6abbd5573734aa8661d9032dc3d6db807b7b238db7eb80e535c99159e4cdb7"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-admission-v3/test_prepare.py",
+      "sha256": "119642654d70af91d29fe6bf2e4fe7fac0f6315221082dcb2e6d7efc9fa48a2a"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/test_title_decoder.cpp",
+      "sha256": "b33944d49fc23fcf7dffc5ae6b8300a643572061b5cc31f1d2108bc36bcfc687"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/game_notifications.h",
+      "sha256": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/test_prepare_game.py",
+      "sha256": "afc0b2e348f93b9668a35294588d39b900b222a0e407aff5c432375f768a5a8f"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/title_decoder.h",
+      "sha256": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/title_decoder.cpp",
+      "sha256": "8945d7ce446473343d20f136d55d4bdf45771157a6adadb27346a0e317e6bbe3"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/build_optimized_trial.py",
+      "sha256": "c96ef904866756f6d973fa604a61998df772494af2b75c1bbc09fd834ca714fa"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/runtime_bridge.cpp",
+      "sha256": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-game-recipe-v6/prepare_game.py",
+      "sha256": "89ad6ec9781f38e3db5e6d33cc7cb8da66206ea93dfd69a3cc2775ef803d4854"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-scope/visual_skip_scope.h",
+      "sha256": "bc39f6bc16ff3d216e1959397acb363a1f57b870b04497d477e6308e6b5fc2d4"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-scope/visual_skip_scope.cpp",
+      "sha256": "7106b482f5927d9efe04fcd66f800e2524b2df574d3c5b8a3daedd907d2f2b0f"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/visual-skip-runtime-v4/srw_visual_skip_host.h",
+      "sha256": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/owned-visual-integration-v1/prepare_combined.py",
+      "sha256": "f153fd6bb7132d9f5179b3200f9aa03af537c02764a0216aec960bbcc76bfe13"
+    },
+    {
+      "snapshot_path": "private/owned-visual-reproduction-v1/public/owned-visual-integration-v1/dependency-pins.json",
+      "sha256": "c3db1b8d816815756306550e24295e2205a907b28892b5a3ee42183de84ba291"
+    }
+  ],
+  "mapped_audio_objects": [
+    {
+      "source": "private/psxrecomp-visual-wait-v2/runtime/src/wait_plan.cpp",
+      "source_sha256": "2661e4a427e7f42af5f3a3748fb09e2d7dfbbbacd2e98655cbf2b23175d8e988",
+      "object": "private/visual-wait-decisions-native-o2-v1/objects/wait_plan.cpp.o",
+      "object_sha256": "91f2c6eea530278d937b3ff0e84ba945695231bd44c6455ea8ab5620115cfdb3",
+      "source_matches_frozen_plan": true
+    },
+    {
+      "source": "private/psxrecomp-visual-wait-v3/runtime/src/wait_runtime.cpp",
+      "source_sha256": "793f44fbbe111b415513e78fd0bccdf8c1baacdb9b5b3695e2a67d4601e3f19f",
+      "object": "private/visual-wait-native-o2-v3/objects/wait_runtime.cpp.o",
+      "object_sha256": "872f4a1c298126f2a35b78ddb1eefa6125999d3fe357efa4b4f37b7dc03b7706",
+      "source_matches_frozen_plan": true
+    },
+    {
+      "source": "private/psxrecomp-visual-wait-v2/runtime/src/main.cpp",
+      "source_sha256": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+      "object": "private/visual-admission-native-o2-v1/objects/0.o",
+      "object_sha256": "e1eb4db6dc230f0908571016aa8448659e9171a1f80e2470f9e968da517c2f12",
+      "source_matches_frozen_plan": true
+    },
+    {
+      "source": "private/psxrecomp-visual-wait-v2/runtime/src/psx_sdl_audio.cpp",
+      "source_sha256": "cbe09011c2db52cf0a421616b21422793b3456eab1a2497e9176a665a42e0814",
+      "object": "private/visual-game-native-v6-o2/objects/2.o",
+      "object_sha256": "a1b694a5fad8a49ea7f056aadf8c6747a5d351003544a262e6d553d8fe3d3a69",
+      "source_matches_frozen_plan": true
+    },
+    {
+      "source": "psxrecomp/runtime/src/cdrom.c",
+      "source_sha256": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+      "object": "private/visual-game-native-v6-o2/objects/100.o",
+      "object_sha256": "d35ac1bb26c244fa50cd2ab6ef03ec4b6abbe2ab30c6437e15a5a5384c34c896",
+      "source_matches_frozen_plan": true
+    },
+    {
+      "source": "psxrecomp/runtime/src/spu.c",
+      "source_sha256": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+      "object": "private/visual-game-native-v6-o2/objects/101.o",
+      "object_sha256": "c066261f6a7de378f8185b6de52b88de6be687cdc151961c7d568d87341833a7",
+      "source_matches_frozen_plan": true
+    }
+  ],
+  "reviewed_files": {
+    "private/psxrecomp-visual-wait-v3/runtime/src/main.cpp": "f6b255e9542074814fc6d070ecb82145a1346692db0fb86671c34163304e1213",
+    "private/psxrecomp-visual-wait-v3/runtime/src/spu.c": "cd9571e30717577c5fdc5752db26ff540532dd3c83213d074fb823d138f99d85",
+    "private/psxrecomp-visual-wait-v3/runtime/src/cdrom.c": "454eda387419af1655a10d64c377dd3eb2ac2b72577bd550ca16baccf8dad63e",
+    "private/psxrecomp-visual-wait-v3/runtime/src/psx_sdl_audio.cpp": "cbe09011c2db52cf0a421616b21422793b3456eab1a2497e9176a665a42e0814",
+    "private/psxrecomp-visual-wait-v3/runtime/src/recomp_audio_drc.h": "1f947669341eafab39f6a5a654924f0fdf98d67a73858947173262080eac95b2",
+    "private/psxrecomp-visual-wait-v3/runtime/src/srw_visual_skip_runtime_host.inc": "7d6455a980d79d4307ef93a9a37ff78f0708dd37a5f68780d3ee802d1e56f12a",
+    "private/psxrecomp-visual-wait-v3/runtime/include/host_output_scope.h": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+    "private/psxrecomp-visual-wait-v3/runtime/include/drc_output_reset.h": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+    "private/bullseye-sdl-src/src/audio/disk/SDL_diskaudio.c": "26c29ca5014451ba1ded40b56aee3836892f5d8c4303b237b7b29944de22c159",
+    "sysroot/usr/include/SDL2/SDL_audio.h": "047afc29591ac43a90f06169f67ee7d99a6256c6bbe5efe5de79a52565bb6853",
+    "private/owned-visual-native-o2-v1/build-plan.json": "254ea357d69963bcb02c9dbc449ace91c8f7327b8d9997655e77a530470719e8",
+    "private/owned-visual-native-o2-v1/object-map.json": "9c9d93d38217692d930558d47385c9a4690b895ab4e51f04133b0500d8f3b865",
+    "private/owned-visual-reproduction-v1/source-proof.json": "6de6e34ab632e415974e69bea5d019fc40475d3942536114f4f2a5aefc26bc4a",
+    "public/visual-skip-runtime-v4/test_runtime_host.cpp": "b287fb210a525cf23fccb1cca345e9674c6246e6ac1e26ea5214107625e9535b"
+  },
+  "protected_originals": {
+    "public/owned-visual-integration-v1/run_trial.py": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80",
+    "private/owned-visual-native-o2-v1/SRW3_UI_Native_Prototype": "19328a4b0ab3d847d6d7d24ba64b1e14bde0052a67c9deca9db8a8dc721cb9a2",
+    "private/run014/saves/openbios/state_8013C000_slot07.pst": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+    "private/owned-fixtures-v1/ordinary_hits.rng": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/sfc-source/srw3-original.sfc": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "private/project/game.toml": "0ace8bb38b609453a88359c6e97e650c52e7116187d252b613cd2119aebc041b",
+    "private/owned-visual-native-o2-v1/game.toml": "0ace8bb38b609453a88359c6e97e650c52e7116187d252b613cd2119aebc041b",
+    "private/owned-visual-native-o2-v1/input.ini": "93c78ec3a5240e59490da98572816ebcf1afe7462d9493f81102315239709803"
+  },
+  "installed_sdl_library": {
+    "path": "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4",
+    "sha256": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f",
+    "loaded_library_path_measured": false
+  },
+  "sdl_disk_driver_confirmed_by_each_capture_log": true,
+  "binary_directory_settings_toml_present": false,
+  "no_runtime_changes": true,
+  "no_listening": true
+}

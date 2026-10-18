@@ -1,6 +1,6 @@
 # Linux / PortMaster implementation status
 
-Updated 2026-10-18 17:38 UTC. This is an implementation checkpoint, not a completed-port claim.
+Updated 2026-10-18 17:51 UTC. This is an implementation checkpoint, not a completed-port claim.
 
 ## What can currently be tried
 
@@ -28,7 +28,7 @@ The first VSync loop-compression candidate made zero applications. Fixed-categor
 
 ## New integrated and ARM64 checkpoints
 
-The frozen x86-64 combined runtime now runs SFC-owned ordinary hit calculations and scoped Square omission together. Normal and Square trials produced the same two result packets, completed the original commit, returned to the next counter prompt and exited0. Square began/ended once without cancellation, compressed 128,511 waits and resumed normal presentation. The final stats and menu pixels match; the full image differs in the map animation area. Audible output and global FX/state equivalence are not established. See `owned-visual-integration-v1/native-validation.json`. This is still one accepted nonlethal fixed encounter, not campaign support. ARM64 integration of that combination is in progress.
+The frozen x86-64 combined runtime now runs SFC-owned ordinary hit calculations and scoped Square omission together. Normal and Square trials produced the same two result packets, completed the original commit, returned to the next counter prompt and exited0. Square began/ended once without cancellation, compressed 128,511 waits and resumed normal presentation. The final stats and menu pixels match; the full image differs in the map animation area. Audible output and global FX/state equivalence are not established. See `owned-visual-integration-v1/native-validation.json`. This is still one accepted nonlethal fixed encounter, not campaign support. ARM64/QEMU also completed the same normal and Square trials, each with the next prompt and exit0. The before/completed images in this ARM pair match fully. Square began/ended once without cancellation, compressed 134,091 waits and resumed held then normal presentation. See `owned-visual-arm64-v1/native-validation.json`; physical handheld behavior and speed remain unverified.
 
 The separately optimized ARM64 owned-trial binary now has 457 direct translation units at O2. Official QEMU execution confirmed one owned exchange, one cleanup, the next prompt and exit0. Earlier incomplete/no-audit runs are preserved and distinguished in `sfc-owned-lethal-trial/native-arm64-o2-validation.json`. This is not a controlled performance result or physical-device test.
 
@@ -36,10 +36,12 @@ Normal gameplay produced a stationary Gundam rifle attack against the known enem
 
 Snapshot work now has a pure title codec and strict framing/preflight prototype. Accepted synthetic reset-device shapes are not proof of a usable game checkpoint or atomic restore. Runtime SFC save/rewind blocks remain in place; see `sfc-snapshot-preflight/`.
 
+A separate x86 host PCM capture confirmed 6.502 seconds of all-zero samples inside the quiet interval and resumed nonzero output about 0.163–0.209 seconds after the observed end boundary, followed by about 20 seconds of continuous output. This is numerical output evidence, not listening or proof that the correct music/voice content resumed. An existing disabled-SPU canonical CD FIFO condition remains outside this result. See `visual-audio-resume-review/capture-results.json`.
+
 ## Next useful work
 
 1. Expand beyond the accepted GM saber profile toward a source-qualified Gundam player-first encounter, including one-sided/death behavior rather than relaxing fixed enemy-first guards.
-2. Carry the verified SFC/Square combination to ARM64; retain state correctness while improving the still-visible omission delay.
+2. Retain the verified x86/ARM64 SFC/Square behavior while reducing the still-visible omission delay.
 3. Establish a useful, fully staged SFC snapshot checkpoint without weakening existing save/rewind protections.
 4. Continue campaign mapping only where actor, weapon, range, resource, and terrain evidence is established.
 

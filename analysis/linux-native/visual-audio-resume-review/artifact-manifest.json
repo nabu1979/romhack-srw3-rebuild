@@ -1,0 +1,98 @@
+{
+  "schema": "srw-visual-audio-frozen-artifacts-v1",
+  "date": "2026-10-18",
+  "files": {
+    "private/owned-visual-audio-v1/capture.log": {
+      "bytes": 563,
+      "sha256": "488331b88ef2ef98e3336881a61303ff307da6df74a54fedd178a8a0f8d29d06"
+    },
+    "private/owned-visual-audio-v1/capture_pair.py": {
+      "bytes": 9188,
+      "sha256": "fb519a68cf0dc60588100187e1bd10ae587a50036f04a8bcc0de7de5eb49795f"
+    },
+    "private/owned-visual-audio-v1/normal001/host-output-s16-stereo.raw": {
+      "bytes": 9187328,
+      "sha256": "f4c9b34f77e3971591dddd52d1ada76ca6be631fc49b56044ee457a118964e00"
+    },
+    "private/owned-visual-audio-v1/normal001/result.json": {
+      "bytes": 129381,
+      "sha256": "65829c535ff7f67c9be856759e8ad7dbab22cfac51cac6d5829a9992e58da139"
+    },
+    "private/owned-visual-audio-v1/normal001/runtime.log": {
+      "bytes": 3522,
+      "sha256": "a0de65a6a9fa4783ca6799ef727db54ba3451be1567d6fc665694d6b754ba666"
+    },
+    "private/owned-visual-audio-v1/normal001/saves/.pst_bios_isolated": {
+      "bytes": 49,
+      "sha256": "a36d2b03d1975aeda92aecc77617e6a754305aa04b0313bcab87df786d4d515e"
+    },
+    "private/owned-visual-audio-v1/normal001/saves/card1.mcd": {
+      "bytes": 131072,
+      "sha256": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+    },
+    "private/owned-visual-audio-v1/normal001/saves/card2.mcd": {
+      "bytes": 131072,
+      "sha256": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+    },
+    "private/owned-visual-audio-v1/normal001/saves/openbios/state_8013C000_slot07.pst": {
+      "bytes": 1439316,
+      "sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421"
+    },
+    "private/owned-visual-audio-v1/original-run_trial.py": {
+      "bytes": 8706,
+      "sha256": "5f6285a4d7d58a9b7724f6cec639b25359249fec359621785873b520f0dadc80"
+    },
+    "private/owned-visual-audio-v1/protected-inputs.json": {
+      "bytes": 1051,
+      "sha256": "1462ad3d5aece2ce97625187318d15509f33bb17f2d0814def2912992ac25837"
+    },
+    "private/owned-visual-audio-v1/square001/host-output-s16-stereo.raw": {
+      "bytes": 5906432,
+      "sha256": "aceb55fa1c07afbddb5c79851d2469936814062dff21b2614ffeec72e08fe5dd"
+    },
+    "private/owned-visual-audio-v1/square001/result.json": {
+      "bytes": 84505,
+      "sha256": "78f33ddc4c1ee8314a64d14c7dbe9e77edc6e152db34d077dd975082cc8391ca"
+    },
+    "private/owned-visual-audio-v1/square001/runtime.log": {
+      "bytes": 4599,
+      "sha256": "ebd90855b37c9e53c997c2cbad6c433cba11f32193cc4931a1b195e768b2d9ce"
+    },
+    "private/owned-visual-audio-v1/square001/saves/.pst_bios_isolated": {
+      "bytes": 49,
+      "sha256": "a36d2b03d1975aeda92aecc77617e6a754305aa04b0313bcab87df786d4d515e"
+    },
+    "private/owned-visual-audio-v1/square001/saves/card1.mcd": {
+      "bytes": 131072,
+      "sha256": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+    },
+    "private/owned-visual-audio-v1/square001/saves/card2.mcd": {
+      "bytes": 131072,
+      "sha256": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8"
+    },
+    "private/owned-visual-audio-v1/square001/saves/openbios/state_8013C000_slot07.pst": {
+      "bytes": 1439316,
+      "sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421"
+    },
+    "public/visual-audio-resume-review/README.md": {
+      "bytes": 9887,
+      "sha256": "2ab3a4e2587f0286e87e1eea7a030c74fe80f75900b9ad5f468e1191a34d2e54"
+    },
+    "public/visual-audio-resume-review/analyze_capture.py": {
+      "bytes": 4029,
+      "sha256": "8fdfbcd832f9b3ab18e630adf221ed03998c2f93dde9aa1b459f4c5655cf9d13"
+    },
+    "public/visual-audio-resume-review/capture-results.json": {
+      "bytes": 4441,
+      "sha256": "27246144b9b12a1a304f804807d53e59df02eafde56005aa5ee24ceb924ea8ed"
+    },
+    "public/visual-audio-resume-review/evidence.json": {
+      "bytes": 16515,
+      "sha256": "135fdd0fab655278a013c529c03435b047468e09a7d19a99d695344f4f351dcf"
+    },
+    "public/visual-audio-resume-review/verification-plan.md": {
+      "bytes": 4705,
+      "sha256": "5a3f6a673b3efead5e70c9528858823b3ad72935cd1d2bcd80c9c8f086eeb555"
+    }
+  }
+}

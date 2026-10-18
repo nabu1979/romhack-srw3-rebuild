@@ -1,0 +1,169 @@
+{
+  "schema": "srw-visual-audio-measurements-v1",
+  "date": "2026-10-18",
+  "format": {
+    "sample_rate_hz_assumed": 44100,
+    "channels": 2,
+    "sample_encoding": "signed 16-bit little-endian",
+    "bytes_per_stereo_frame": 4,
+    "basis": "Runtime defaults request 44100 Hz S16SYS stereo with 1024 frames; no binary-dir settings.toml exists; little-endian host; installed SDL disk driver confirmed by each run log. Device have.freq was not independently queried."
+  },
+  "alignment": "Observed log/poll file positions, with callback and file buffering uncertainty; these are not exact guest event or physical-device timestamps.",
+  "listened": false,
+  "new_guest_logging": false,
+  "internal_spu_reads": false,
+  "normal": {
+    "pcm_bytes": 9187328,
+    "pcm_sha256": "f4c9b34f77e3971591dddd52d1ada76ca6be631fc49b56044ee457a118964e00",
+    "duration_seconds": 52.082358276643994,
+    "lifecycle_counts": [
+      0,
+      0,
+      0
+    ],
+    "wait_applications": [],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "exit_code": 0,
+    "disk_driver_confirmed": true,
+    "protected_inputs_unchanged": true,
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "whole_capture": {
+      "frames": 2296832,
+      "nonzero_stereo_frames": 2286590,
+      "rms_int16": 3636.8294033058532,
+      "peak_abs_int16": 32767,
+      "full_scale_samples": 6
+    },
+    "zero_runs": [
+      {
+        "begin_frame": 0,
+        "end_frame_exclusive": 10242,
+        "duration_seconds": 0.23224489795918368
+      }
+    ],
+    "commit_marker_file_position_bracket_frames": [
+      1412096,
+      1414144
+    ],
+    "post_commit_20s_from_upper_marker": {
+      "frames": 882000,
+      "nonzero_stereo_frames": 882000,
+      "rms_int16": 3289.984761918064,
+      "peak_abs_int16": 23321,
+      "full_scale_samples": 0
+    }
+  },
+  "square": {
+    "pcm_bytes": 5906432,
+    "pcm_sha256": "aceb55fa1c07afbddb5c79851d2469936814062dff21b2614ffeec72e08fe5dd",
+    "duration_seconds": 33.483174603174604,
+    "lifecycle_counts": [
+      1,
+      1,
+      0
+    ],
+    "wait_applications": [
+      130977
+    ],
+    "publications": [
+      [
+        0,
+        3,
+        325
+      ],
+      [
+        1,
+        2,
+        357
+      ]
+    ],
+    "commit_completions": 1,
+    "exit_code": 0,
+    "disk_driver_confirmed": true,
+    "protected_inputs_unchanged": true,
+    "quit_ack": {
+      "ok": false,
+      "err": "emu busy or frozen"
+    },
+    "whole_capture": {
+      "frames": 1476608,
+      "nonzero_stereo_frames": 1167337,
+      "rms_int16": 2832.2044258057217,
+      "peak_abs_int16": 23301,
+      "full_scale_samples": 0
+    },
+    "zero_runs": [
+      {
+        "begin_frame": 0,
+        "end_frame_exclusive": 12304,
+        "duration_seconds": 0.27900226757369617
+      },
+      {
+        "begin_frame": 303104,
+        "end_frame_exclusive": 600071,
+        "duration_seconds": 6.7339455782312925
+      }
+    ],
+    "commit_marker_file_position_bracket_frames": [
+      590848,
+      592896
+    ],
+    "post_commit_20s_from_upper_marker": {
+      "frames": 882000,
+      "nonzero_stereo_frames": 874825,
+      "rms_int16": 3297.0612501850273,
+      "peak_abs_int16": 23301,
+      "full_scale_samples": 0
+    },
+    "begin_marker_file_position_bracket_frames": [
+      302080,
+      304128
+    ],
+    "conservative_hidden_interior_frames": [
+      304128,
+      590848
+    ],
+    "conservative_hidden_interior": {
+      "frames": 286720,
+      "nonzero_stereo_frames": 0,
+      "rms_int16": 0.0,
+      "peak_abs_int16": 0,
+      "full_scale_samples": 0
+    },
+    "first_nonzero_after_end_frame": 600071,
+    "resume_delay_from_marker_bracket_seconds": [
+      0.1626984126984127,
+      0.20913832199546487
+    ],
+    "all_remaining_after_resume": {
+      "frames": 876537,
+      "nonzero_stereo_frames": 876537,
+      "rms_int16": 3307.558442256709,
+      "peak_abs_int16": 23301,
+      "full_scale_samples": 0
+    }
+  },
+  "protected_input_count": 9,
+  "all_protected_inputs_unchanged": true,
+  "limits": [
+    "One fixed synthetic RNG exchange per mode.",
+    "Normal end only; cancellation source-reviewed, not dynamically captured.",
+    "Nonzero resumed output does not identify its BGM/voice content or prove retained CD input freshness.",
+    "No physical-device or listening validation."
+  ]
+}
