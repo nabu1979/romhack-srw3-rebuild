@@ -1,0 +1,79 @@
+{
+  "author_sha256": {
+    ".gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "README.md": "32ab6931f00359a573991accca3f80aae59bfdc735c236b232bbda604cd3c9b3",
+    "frozen_v1_inputs.json": "52b5805fbc64f09ab944aefd78cbb36e4685ecf44b1b48ec743e792bdd60f3ae",
+    "profile_session.cpp": "7b5002a7485b6c73cc21ee14156fe9c66bfd8ebcc6465ed60e485af7b5b1fc96",
+    "profile_session.hpp": "8398711da68771e40fb51a3a92033b602c0be366b0682a65e54312bc9b4eebd0",
+    "run_tests.sh": "7480d7aac1bc635e58c3ffa9405729169ddbf1daa906894849df4ca765fb7b77",
+    "test_profiles.cpp": "80b59c4175fc6710650e0cba344e516c3eed77026afb1f34a40e2c9006c345f6",
+    "test_session.cpp": "4d0f571584793f20ce9878dca3c83e8a9697cc566c736609c08dc65887ef1a8b",
+    "tests.log": "56df6076766dd6a07002d5eef3f0635a7a022674463fada97bebb6e8b43b8ac7",
+    "verify_frozen_inputs.py": "2a5f6aa2ff2fdf609b57ba46a53ab3f6984ea3c6c0bca91a013bf99df286be11"
+  },
+  "checks_per_mode": 13276,
+  "common_flags": "-Wall -Wextra -Wpedantic -Werror",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "date_utc": "2026-10-18T19:58:35.932813+00:00",
+  "declaration_dependency_sha256": {
+    "sfc-card-rng-lifecycle/card_rng_lifecycle.hpp": "5ca883a3ea29f2bc0f679d79417c9f5ca7bceb3d6ec4f9521e5538337bc1743a",
+    "sfc-resolution-kernel/sfc_resolution_kernel.hpp": "9fc3d0f7913ffc0adc8a974b98bde2d65d2b3e6ceaeb7ce9110b5a6371019d69",
+    "sfc-seed-contract/reset_seed.hpp": "bf1214fa6d2fba5a2face54e047b40d3c873d18200b8469ec4f536b218253221"
+  },
+  "dependent_recompilation_required_for_future_v2_migration": true,
+  "frozen_v1_sha256": {
+    "sfc-profile-session/.gitignore": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7",
+    "sfc-profile-session/README.md": "5c6d87d93c302d2a1f4bb7410093df6f708d8273e820f88c060af38c933ce5b7",
+    "sfc-profile-session/profile_session.cpp": "4d28f236ba511cb935f3dcf9ae3b8997d8184b223e98af173f3806f00b880fb8",
+    "sfc-profile-session/profile_session.hpp": "00f91dbc3e4e08d8de1d6df9df4e9e630654dd7b1e0292e8fabc4f0ff0983d6d",
+    "sfc-profile-session/run_tests.sh": "8332d3fa8d41d9295a2ade8e8a2859220b7ceef3058d58d5a1bec90051e01d0f",
+    "sfc-profile-session/test_session.cpp": "4d0f571584793f20ce9878dca3c83e8a9697cc566c736609c08dc65887ef1a8b",
+    "sfc-profile-session/tests.log": "181a63f19fafc31f6631bd335ca793587ed5958d3f077cefa4144202a88e6288",
+    "sfc-profile-session/validation.json": "4c819eaaa944c45facadc9d31174a9a0b2332f87713f0ab7fc3263d3d68c6794"
+  },
+  "frozen_v1_unchanged_verified_before_and_after": true,
+  "game_data_in_public_output": false,
+  "guest_execution": false,
+  "header_implementation_delta": "one appended Profile enumerator; explicit rifle/saber checks in begin_battle and battle_matches only",
+  "limits": [
+    "Synthetic authored inputs only; no game arithmetic or native gameplay verification.",
+    "Full 64-bit counter exhaustion is not exercised.",
+    "ASan leak detection disabled consistently with v1.",
+    "No runtime target or dependent adapter migrated.",
+    "validation.json does not hash itself; ignored build products are excluded from author hashes."
+  ],
+  "modes": {
+    "ASan+UBSan": "-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer",
+    "O0": "-O0 -g",
+    "O2": "-O2 -DNDEBUG"
+  },
+  "native_game_connection": false,
+  "new_license_grant": false,
+  "new_rng_api": false,
+  "reference_or_no_draw_profile": false,
+  "result": "pass",
+  "runtime_connected": false,
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "schema": "sfc-profile-session-validation-v2",
+  "single_version_per_test_binary": "v2 only; v1 and v2 must never coexist in one linked process",
+  "standard": "C++17",
+  "suites": {
+    "test_profiles.cpp": {
+      "checks_per_mode": 9631,
+      "synthetic_battles_per_mode": 136
+    },
+    "test_session.cpp": {
+      "checks_per_mode": 3645,
+      "synthetic_battles_per_mode": 128,
+      "unchanged_from_frozen_v1": true
+    }
+  },
+  "supported_profiles": [
+    "rifle_fixture_v3",
+    "gm_saber_initial_nonlethal_v1"
+  ],
+  "synthetic_battles_per_mode": 264
+}

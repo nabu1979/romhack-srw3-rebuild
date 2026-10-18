@@ -1,0 +1,14 @@
+frozen_v1_inputs=unchanged original_regression_copy=identical production_delta=exact
+=== debug session ===
+checks=3645 pure_shared_lifetime=true guest_execution=false
+=== debug profiles ===
+checks=9631 profile_isolation=true supported_profiles=2 synthetic_battles=136 guest_execution=false
+=== optimized session ===
+checks=3645 pure_shared_lifetime=true guest_execution=false
+=== optimized profiles ===
+checks=9631 profile_isolation=true supported_profiles=2 synthetic_battles=136 guest_execution=false
+=== sanitized session ===
+checks=3645 pure_shared_lifetime=true guest_execution=false
+=== sanitized profiles ===
+checks=9631 profile_isolation=true supported_profiles=2 synthetic_battles=136 guest_execution=false
+frozen_v1_inputs=unchanged original_regression_copy=identical production_delta=exact

@@ -1,0 +1,68 @@
+{
+  "author_sha256": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "99abb14664a8e63f0578163a3b590c0a5b268e739592dff02e53a704984fe599",
+    "dependency_pins.json": "fd736c961de3e7b9d268463afc6de754114df0e64518956b59d211af2c42ef5d",
+    "run_tests.sh": "552366112f20949341fe9e6baa355c20e7d6858148f9c7893b6f151a40bb674e",
+    "saber_session_adapter.cpp": "05fadc2c83237f6915b86d666baec9d29b52d81ed7b9bcda09a59961a3d3817e",
+    "saber_session_adapter.hpp": "c4ebcb015a5836e608c57a8db9b546d453a706963a0bf9189eb28466f09da9e5",
+    "test_adapter.cpp": "97989edf512f900b6b09fea46cc73145d48979884898cbcf86d6046b2c6ce53c",
+    "tests.log": "246563780bd02df8bd91c3b99655a82f28a344e3631d7065dede788cd0f6a39b",
+    "verify_components.py": "efc9a6ad2b3a42ea8eb3501de0deeebefb706068baf0f2aac7d77b7c44592959"
+  },
+  "checks_per_mode": {
+    "new_shared_adapter": 2809,
+    "total": 15965,
+    "unchanged_legacy_runtime_owner": 13156
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "date_utc": "2026-10-18T20:04:59.176191+00:00",
+  "dependency_checks": {
+    "all_compiled_TU_dependencies_pinned_via_gxx_MM": true,
+    "frozen_v1_manifest_and_exact_v2_delta_verified": true,
+    "prior_rifle_card_manifest_hashes_unchanged": true,
+    "python_normal_and_optimized": true
+  },
+  "dependency_manifest_sha256": "fd736c961de3e7b9d268463afc6de754114df0e64518956b59d211af2c42ef5d",
+  "guest_execution": false,
+  "lifetime_v2_separate_validation_sha256": "1ac8f267237a3341cb3276643891dd7cc22b4a757257a8600dfb56011652267d",
+  "lifetime_version": 2,
+  "limits": [
+    "No native hookup or mixed gameplay demonstration.",
+    "Prior/subsequent rifle leases use synthetic ring candidates only.",
+    "Source and Binding authenticity remain the enclosing bridge responsibility.",
+    "No spray, reference/no-draw lease, repeated saber qualification, or card-load rearm.",
+    "The adapter is serialized, not thread safe.",
+    "Post-guest-store failure must remain fatal; pure acceptance is not guest rollback.",
+    "Never mix v1/v2 definitions or reuse v1 dependent objects in a future v2 binary.",
+    "System compiler/standard-library headers are not included in dependency hashes.",
+    "validation.json does not hash itself; ignored build products are excluded."
+  ],
+  "modes": [
+    "O0",
+    "O2 -DNDEBUG",
+    "O1 ASan+UBSan"
+  ],
+  "new_license_grant": false,
+  "private_inputs_read": false,
+  "profile": "gm_saber_initial_nonlethal_v1",
+  "result": "pass",
+  "runtime_connected": false,
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "schema": "shared-saber-pure-validation-v1",
+  "standard": "C++17",
+  "tested_contracts": [
+    "current ring after prior synthetic rifle lease",
+    "P0 sole pair publication; P1 same ring",
+    "foreign/duplicate/stale publication capability rejection",
+    "terminal Pending during subsequent rifle profile epoch rejected",
+    "prepublication commit/decode and no-publication completion rejection",
+    "full frozen causal cleanup before lease completion",
+    "card exclusion and permanent initial-role invalidation",
+    "local State/Lifetime/memory/GPR invariance on rejected adapter actions"
+  ],
+  "warnings_as_errors": true
+}
