@@ -1,0 +1,394 @@
+{
+  "date_utc": "2026-10-18",
+  "runtime_sha256": "e3b13dca2172f9c5412db275acd0b927406a4e342fe6ae51f555d3be945d479a",
+  "runner": "Debian QEMU 10.0.13 user-mode aarch64 on x86-64",
+  "method": "cold boot with copied x86 memory cards only; no emulator savestate",
+  "renderer": "software",
+  "SDL_VIDEO": "dummy",
+  "SDL_AUDIO": "dummy",
+  "milestones": [
+    "title",
+    "START menu",
+    "continue selection",
+    "episode1 map",
+    "unit move/spirit/ability menu"
+  ],
+  "memory_card_sha256": "268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c",
+  "card_unchanged": true,
+  "emulator_state_file_count": 0,
+  "process_exit": 0,
+  "quit_response": "emu busy or frozen",
+  "screenshots": {
+    "frame_570.png": {
+      "sha256": "37f7bd2b6ddf385fc9e7945cbba762b131079b5f3fad2291b8072291bfb2afcf",
+      "width": 320,
+      "height": 230
+    },
+    "title_menu2.png": {
+      "sha256": "8b932882db891e85a2808a40d9ca58525cc8fc45d37c866c66da666910c04b4b",
+      "width": 320,
+      "height": 230
+    },
+    "continue_selected.png": {
+      "sha256": "6dfa4e955313af2dfc434e036f251e6ce68993accd0fce3e15eea249bf780d4c",
+      "width": 320,
+      "height": 230
+    },
+    "cold_map.png": {
+      "sha256": "d09eb61157529a4a61592c39e5f45918c36e9bdc8f5c1e71fca7e6e363b1eb77",
+      "width": 320,
+      "height": 230
+    },
+    "cold_unit_menu.png": {
+      "sha256": "c5bd99f690f00a0db224682461f541b1d3194a0a0052d9283740c3278530a395",
+      "width": 320,
+      "height": 230
+    }
+  },
+  "fallback": {
+    "dirty_ram_stats": {
+      "id": 1,
+      "ok": true,
+      "blocks_run": 148989,
+      "insns_run": 854536,
+      "aborts": 0,
+      "guard_yields": 0,
+      "native_handoffs": 13011,
+      "dirty_bitmap": "0x00006FFF",
+      "per_pc": [
+        {
+          "pc": "0x0010BE28",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BE28"
+        },
+        {
+          "pc": "0x0010BEC8",
+          "hits": 3,
+          "insns": 6,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000DFC0",
+          "hits": 65919,
+          "insns": 263676,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000357C",
+          "hits": 21973,
+          "insns": 65919,
+          "entries": 21973,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x0000282C"
+        },
+        {
+          "pc": "0x0015E174",
+          "hits": 2,
+          "insns": 26,
+          "entries": 2,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800D4708"
+        },
+        {
+          "pc": "0x0010BE18",
+          "hits": 2,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010A64C",
+          "hits": 1,
+          "insns": 2,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000281C",
+          "hits": 34984,
+          "insns": 39033,
+          "entries": 34984,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x000027EC"
+        },
+        {
+          "pc": "0x0010BE08",
+          "hits": 2,
+          "insns": 6,
+          "entries": 2,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BB68"
+        },
+        {
+          "pc": "0x0010BEA0",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BEA0"
+        },
+        {
+          "pc": "0x0015D9B4",
+          "hits": 1,
+          "insns": 157,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80054308"
+        },
+        {
+          "pc": "0x0015DA54",
+          "hits": 3,
+          "insns": 132,
+          "entries": 3,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800A52C8"
+        },
+        {
+          "pc": "0x0010BE90",
+          "hits": 2,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0000DFD4",
+          "hits": 21973,
+          "insns": 87892,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010A61C",
+          "hits": 1,
+          "insns": 3,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010A61C"
+        },
+        {
+          "pc": "0x0010BED4",
+          "hits": 3,
+          "insns": 12,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010BE80",
+          "hits": 2,
+          "insns": 6,
+          "entries": 2,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010BB58"
+        },
+        {
+          "pc": "0x0010A658",
+          "hits": 1,
+          "insns": 4,
+          "entries": 1,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x8010A658"
+        },
+        {
+          "pc": "0x0015DDF4",
+          "hits": 11,
+          "insns": 348,
+          "entries": 11,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x800589BC"
+        },
+        {
+          "pc": "0x0015DD00",
+          "hits": 4090,
+          "insns": 85890,
+          "entries": 4090,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80069AF4"
+        },
+        {
+          "pc": "0x0000DFAC",
+          "hits": 21973,
+          "insns": 87892,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0010BE60",
+          "hits": 3,
+          "insns": 15,
+          "entries": 0,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x00000000"
+        },
+        {
+          "pc": "0x0015DAAC",
+          "hits": 11,
+          "insns": 262,
+          "entries": 11,
+          "occ_crc": "0x00000000",
+          "occ_ok": 0,
+          "ext_ra": "0x80086614"
+        }
+      ],
+      "per_pc_matching": 23,
+      "per_pc_skipped": 0,
+      "per_pc_emitted": 23,
+      "dirty_bitmap_words": [
+        "0x00006FFF",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0xC0000020",
+        "0x00000000",
+        "0x00000000",
+        "0x001E0000",
+        "0x07F00000",
+        "0xFFFFFFFF",
+        "0x0000FFFF"
+      ],
+      "text_native_blocked": 38,
+      "text_diverged_pages": 1,
+      "text_exact_mismatches": 37,
+      "text_exact_last_range": "0x0010BE08",
+      "text_exact_last_len": 112,
+      "text_exact_last_mismatch": "0x0010BE28",
+      "text_exact_last_live": 0,
+      "text_exact_last_ref": 108,
+      "text_modified_bitmap_words": [
+        "0xFFFF0000",
+        "0xFFFFFFFF",
+        "0xFFFFFE7F",
+        "0xFFFFFFFF",
+        "0xFFFFFFFF",
+        "0xFFFFFFFF",
+        "0xFFFFFFFF",
+        "0xFFFFFFFF",
+        "0xFFFFFFFF",
+        "0x1FFFFFFF",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ],
+      "text_diverged_bitmap_words": [
+        "0x00000000",
+        "0x00010000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x00000000"
+      ]
+    },
+    "overlay_loader_status": {
+      "id": 1,
+      "ok": true,
+      "active": 1,
+      "registered": 0,
+      "regions_checked": 4,
+      "last_crc": "0x00000000",
+      "file_found": 0,
+      "game_id": "SLPS-02530",
+      "last_msg": "",
+      "checked": [
+        "0x0015D000",
+        "0x00000000",
+        "0x0000D000",
+        "0x0015E000"
+      ],
+      "regions": 0,
+      "loads": 0,
+      "invalidations": 0,
+      "revalidations": 0,
+      "unregistered_funcs": 0,
+      "dispatch_native": 0,
+      "dispatch_interp_fallback": 170966,
+      "stale_blocked": 0,
+      "last_write_pc": "0x00000000",
+      "last_write_addr": "0x00000000",
+      "last_write_size": 0,
+      "r0_valid": 0,
+      "r0_writes_since_invalid": 0,
+      "r0_fn_lo": "0x00000000",
+      "r0_fn_hi": "0x00000000",
+      "r0_crc_live": "0x00000000",
+      "reval_attempts": 0,
+      "reval_crc_miss": 0,
+      "last_reval_crc": "0x00000000",
+      "gen_fastpath": 0,
+      "range_links": 0,
+      "range_index_overflow": 0,
+      "lazy_manifests": 0,
+      "lazy_manifest_overflow": 0,
+      "candidate_overflow": 0,
+      "pair_aliases": 0,
+      "segment_alias_interp": 166826,
+      "segment_native": 0,
+      "irq_need_defer": 0,
+      "irq_need_delivery": 0,
+      "irq_skip_none": 0,
+      "irq_skip_sr": 0,
+      "irq_skip_cooldown": 0,
+      "irq_skip_nested": 0,
+      "image_warm_loaded": 0,
+      "image_warm_pending": 0
+    }
+  },
+  "limits": [
+    "No handheld execution, performance, real display/audio/controller qualification",
+    "One cross-architecture save/continue example",
+    "No ARM battle or new save verification in this run",
+    "Independent SFC/skip code not integrated",
+    "Fallback remains; no full-AOT claim"
+  ]
+}

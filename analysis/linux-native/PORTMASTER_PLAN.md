@@ -76,3 +76,11 @@ Debian公式依存をSHA256検証・隔離展開し、UI生成CとOpenBIOS・run
 `aarch64-runtime-validation.json` と `arm64-runtime-packages.lock.json` に構成を保存した。現在のELFはGLIBC_2.38を要求し、古いCFW向け配布基盤ではない。SDL2 multiarch header不足と、隔離sysrootのlibc/libm linker script絶対参照を修正した。runtime-rootをsysrootとし、内部lib→usr/lib、target library優先探索を使用。ホストOSの設定は変えていない。
 
 x86 GL-free版の追加回帰では、コピーした開発savestateから敵attack/counterを実行し、GM HP900→564、敵800→474、次敵promptとGM HP保持を確認。`software-only-port/battle-regression.json`。これは限定的な開発state回帰で、実機音声/表示や全戦闘状態一致は未検証。
+
+## 2026-10-18 ARM64実行の限定確認
+
+公式Debian QEMU10.0.13のuser-modeでARM64試作を実行し、cold boot→タイトル→コンティニュー→第1話マップ→移動/精神/能力menuまで確認した。x86試作で作ったmemory cardのコピーだけを使用し、emulator savestateは0件。card1 SHA256 `268a30d7ff695634036b866df0ee2328acf8e7fb68004945dfd0e717ce89228c` は前後一致。QEMUは開発検証用で、PortMaster成果物にPS1エミュレータを包んだものではない。物理ARM機・実表示/音声/pad・速度は未検証。
+
+`aarch64-cold-continue-validation.json` に画像hashとfallback countersを記録。ARM64上の独立core2,692,072、prepared-input312,763、skip393,273検査およびGL stub170exportsもPASS（`aarch64-independent-tests.json`）。ゲーム仕様へはまだ接続していない。
+
+最初の`--help`呼出しはusage表示ではなく通常起動に入り、30秒の試験timeoutで終了124だった。続く明示game/disc/SDL dummy設定で上記cold continueを確認。終了はdebug quitがbusy応答を返した後process0となった。成功の範囲を、実機動作や全戦闘/保存確認へ拡張しない。

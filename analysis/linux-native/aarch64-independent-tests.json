@@ -1,0 +1,44 @@
+{
+  "date_utc": "2026-10-18",
+  "runner": "Debian qemu-user 10.0.13 user-mode, x86-64 host translating aarch64",
+  "binfmt_registered": false,
+  "host_configuration_changed": false,
+  "tests": [
+    {
+      "name": "sfc-core",
+      "executable_sha256": "618d562b32d4ea9ab2d6df9eebab6334c37118f4a640e7c2382e0b1ccfff4b2f",
+      "optimization": "O2",
+      "checks_or_exports": 2692072,
+      "exit_code": 0,
+      "output": "PASS: 2692072 checks; 21 core goldens (18 stored CPU + 3 documented), 74 stored resolved-final goldens, 20000 synthetic core cases, 652864 exhaustive resolved-final cases; no game integration."
+    },
+    {
+      "name": "sfc-prepared-input",
+      "executable_sha256": "8092a5c8a0722089f27fcb8010a8b5a92041ec72f3fc117d3d82b3f98cce49c1",
+      "optimization": "O2",
+      "checks_or_exports": 312763,
+      "exit_code": 0,
+      "output": "PASS: 312763 checks; 3 documented linked fixtures, 65536 cap pairs, 10000 synthetic preparations; unknown profile/terrain and invalid fields rejected; no game integration."
+    },
+    {
+      "name": "skip-request",
+      "executable_sha256": "04767cfa3a1677757a7fb0d7dc6c005a45cb83ac8cf38e3b60527857481a0a10",
+      "optimization": "O2",
+      "checks_or_exports": 393273,
+      "exit_code": 0,
+      "output": "PASS 393273 checks"
+    },
+    {
+      "name": "gl-stub-contract",
+      "executable_sha256": "95857c14c71ee5cbe8dba9be90b0aef0bc6a5d7866df27a48b78aa9dc0d9886e",
+      "optimization": "O2",
+      "checks_or_exports": 170,
+      "exit_code": 0,
+      "output": "PASS: all 170 GL/XR function exports linked; disabled-backend contracts verified"
+    }
+  ],
+  "limits": [
+    "No handheld hardware execution or performance qualification",
+    "Independent modules are not integrated into game behavior"
+  ]
+}
