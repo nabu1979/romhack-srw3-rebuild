@@ -36,7 +36,7 @@
 - 配布バイナリと書込み可能なセーブ・設定・cache・ゲームデータを分離し、通常更新でセーブ・設定を置換しない。失敗時の旧版復帰、設定移行、空容量不足、初回データ欠落・不一致を扱う。
 - 実機受入れ表は端末・SoC・CPU ABI・CFW/版・画面・描画API・メモリ・入力・到達範囲を記録する。複数端末/CFWの代表条件を通るまで「PortMaster全対応」としない。32bit ARMはpointer/ABI、compiler、メモリ・性能・依存をaarch64と別に判定する。
 
-## 方式候補（未採用）
+## 方式候補と私的試作の選定
 
 - [RetroPortingToolKit/psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp): PS1向け静的再コンパイル／Linux向けランタイムの第一調査候補。ディスクからロードするコード（overlay）と未変換コード、BIOS・GPU・SPU・CD・セーブへの対応を対象タイトルで評価する。
 - [PS1Recomp/ps1-recomp](https://github.com/PS1Recomp/ps1-recomp): MIPS→C++、Linux向け実行環境、Ghidra連携の比較候補。対象タイトルの実行互換は未確認。
@@ -55,7 +55,13 @@
 | 6. aarch64移植 | 本体・overlay・依存のARM向け事前buildとruntime | 正しいABIを確認し、実機で描画・音声・入力・第1話戦闘・save/loadを検証。利用者側の開発環境構築を不要にする |
 | 7. PortMaster配布受入れ | 複数端末/CFW、画面/API/メモリ差、更新保持 | メニュー直接起動、初回データ設定、padのみの操作、更新後save/設定保持を代表機で検証。32bit ARMは別評価 |
 
-**現状:** 段階0以降のLinux向け検証は未実施。過去のPS1媒体変更・Redux試験で得た限定結果をLinux版の完了証明に流用しない。
+**現状（2026-10-18）:** psxrecomp `53a057f548cd1f93f1b4d8300caaeded72f4160d` を私的試作の基盤として選定し、UI統合CHDと復元BINのSHA-256を照合した。x86-64 Debug/SDL2/software GPU/OpenBIOS構成でタイトル、第1話操作、代表攻撃・反撃、ゲーム内中断セーブ、新プロセスの「コンティニュー」復帰まで実行確認した。音声実聴・実コントローラー・全描画一致は未検証であり、段階1の全受入れ通過ではない。chapter-clear用「ロード」は今回の中断セーブとは別経路で未検証。native overlay cacheは未登録で、dirty RAM/overlayのinterpreter fallbackが残る。完全AOTとは呼ばない。
+
+- 実行条件・入力hash・画面hash・fallback数値・未検証項目は[一巡検証](../analysis/linux-native/X86_RECOMPILE_20261018.md)に記録した。保存済みPS1参考画像との共通マップ外周は5bit RGBで一致したが、フレーム全体の原版A/B照合ではない。
+- [SFC独立算術](../analysis/linux-native/sfc-core/README.md)を新規C++17で実装。保存済み観測21 core／74 finalと合成境界を用い、O0・O2・ASan/UBSan各2,692,072 checksを通した。これはprepared入力と歴史的ordinary-finalの参考計算で、ゲーム接続・RNG・能力準備・武器改造除外の完成ではない。未決の原挙動を製品方針へ自動採用しない。
+- [□リクエストの独立状態機械](../analysis/linux-native/battle-skip-policy/README.md)は単押し・対象戦闘・入力持越し・一回消費を検証した。ゲーム内のアニメ省略経路は未接続。
+- 次はLinux側の入力準備／結果所有権／省略境界の契約を確定し、通常と変更時の結果・副作用を対にして検証する。以前の安全停止したRedux/live adapterを再実行することで代替しない。
+- aarch64実行、PortMaster実機、複数CFW、32bit ARMは未検証。ライセンス出典の未解決事項を含め、配布受入れは未通過。
 
 ## 既存研究の引継ぎと停止条件
 
