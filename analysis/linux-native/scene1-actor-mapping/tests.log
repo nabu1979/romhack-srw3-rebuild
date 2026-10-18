@@ -1,0 +1,17 @@
+=== debug ===
+PASS {"checks":7871578,"lookups":2623835,"numeric_single_field_substitutions":1966080,"revision_single_field_substitutions":589824,"candidate_cross_products":56160,"synthetic_tuples":10000}
+=== optimized ===
+PASS {"checks":7871578,"lookups":2623835,"numeric_single_field_substitutions":1966080,"revision_single_field_substitutions":589824,"candidate_cross_products":56160,"synthetic_tuples":10000}
+=== sanitized ===
+PASS {"checks":7871578,"lookups":2623835,"numeric_single_field_substitutions":1966080,"revision_single_field_substitutions":589824,"candidate_cross_products":56160,"synthetic_tuples":10000}
+PASS compile rejection: wide_integer
+PASS compile rejection: signed_integer
+PASS compile rejection: floating
+PASS compile rejection: boolean
+PASS compile rejection: implicit_integer
+PASS compile rejection: cross_version
+PASS compile rejection: cross_role
+PASS compile rejection: scene_scenario
+PASS compile rejection: weapon_slot
+PASS compile rejection: revision
+PASS: optimized lookup object has zero undefined symbols

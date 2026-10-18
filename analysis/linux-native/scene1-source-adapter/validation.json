@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "status": "passed",
+  "scope": "Bounded authenticated Scene1 actor-source adapter only; not live battle integration",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "synthetic_tests": {
+    "modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "checks_per_mode": 266359,
+    "level_stage_weapon_combinations_per_mode": 19008,
+    "uses_valid_nonzero_failure_sentinels": true,
+    "log": "tests.log"
+  },
+  "private_source_verification": {
+    "modes": [
+      "O0",
+      "O2",
+      "ASan+UBSan"
+    ],
+    "boot_inputs": [
+      "original",
+      "UI"
+    ],
+    "checks_per_boot_per_mode": 163,
+    "authenticated_actor_vectors_per_boot_per_mode": 18,
+    "synthetic_composition_smoke_vectors_per_boot_per_mode": 3,
+    "scalar_reference": "independent reads and growth/mech calculations from input ROM in memory only",
+    "independent_damage_hit_golden_comparison": false,
+    "input_buffers_immutable_verified": true,
+    "original_files_freshly_reread_and_hash_verified": true,
+    "source_sha256": {
+      "sfc_original": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+      "ps1_ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+      "ps1_original": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7"
+    },
+    "log": "private-verification.log"
+  },
+  "production_linkage": {
+    "test_seam_symbols_present": false,
+    "fixed_exchange_actor_or_selections_symbols_present": false,
+    "sha_utility_reused_unchanged": true
+  },
+  "sanitizer_options": {
+    "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "source_artifacts": [
+    {
+      "path": ".gitignore",
+      "sha256": "99921edb369e12a35a87d768ae481f8c944573626abd4b8f3a1fe78846f30ba7"
+    },
+    {
+      "path": "README.md",
+      "sha256": "78018555f64a8e2a1c23aeda7b46d1a179bacafd560199c6b9f520a328c44528"
+    },
+    {
+      "path": "private-verification.log",
+      "sha256": "4fc0397d5f48f340286148b7b68504a06097eb7bac5e29bf46197e641eb9240c"
+    },
+    {
+      "path": "run_tests.sh",
+      "sha256": "4107c56dbcdb9af33ea5541368839c928503061b3e63771c63de322a29e7c765"
+    },
+    {
+      "path": "scene1_source_adapter.cpp",
+      "sha256": "0b80d2c8b32bc430ad21c3da1855b6342c47492ad444f00707f1235bf9680dd6"
+    },
+    {
+      "path": "scene1_source_adapter.hpp",
+      "sha256": "b20a3f5fb95144c692b56a3ac691e2dd455480d84e871eb32924c99c0e7e0485"
+    },
+    {
+      "path": "scene1_source_adapter_test_seam.hpp",
+      "sha256": "469f27ed7e5c7c2e42401680dd4b952612e178e2900b1ceca9e8e8fda770af4a"
+    },
+    {
+      "path": "source_provenance.json",
+      "sha256": "75415380cb6714a69e5c4532f94bbd3d3720b6ed104ada3df97740f2cff7f0c6"
+    },
+    {
+      "path": "static-boundary.md",
+      "sha256": "e60e8d5601cabc0cc228b88cfdd1e2d945cee7b56b6938b35613adb6cf1aacb7"
+    },
+    {
+      "path": "test_scene1_source_adapter.cpp",
+      "sha256": "120bde21e6853b8075aa2207aa552bd2871d2f51c1f95e0046f33164aa6f94b8"
+    },
+    {
+      "path": "tests.log",
+      "sha256": "c607104df4c7a9adfface0b0ef1e5adae7ea1f46cd32166159f78c747bc8decf"
+    },
+    {
+      "path": "verify_private_sources.cpp",
+      "sha256": "84cf92e56b8189187759b5b93752a01b6bc5e9638d42c5d8a436268626894fa1"
+    },
+    {
+      "path": "verify_private_sources.sh",
+      "sha256": "acc875da8153081426b0de4835f834c785c6592b609f094667f31a2cbfad2066"
+    }
+  ],
+  "game_guest_emulator_executions": 0,
+  "runtime_observers_or_loggers_added": false,
+  "private_source_writes": 0,
+  "github_writes": 0,
+  "new_license_grants_added": false
+}

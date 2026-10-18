@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "method": "New self-authored C++17 authenticated source adapter; unchanged typed lookup and pure growth/mech builders; unchanged standard SHA utility only from fixed-exchange module.",
+  "source_revisions": {
+    "sfc_original": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34",
+    "ps1_original": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "ps1_ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+  },
+  "source_sizes": {
+    "sfc_original": 1572864,
+    "ps1_original": 1230848,
+    "ps1_ui": 1232896
+  },
+  "exact_identity_lookup": "../scene1-actor-mapping/source_provenance.json",
+  "source_boundary": "static-boundary.md",
+  "private_reads": "Explicit authorized ROM and both BOOT inputs read-only. Each private verifier separately checks immutable in-memory input hashes and freshly re-read source-file hashes. Game-derived scalar/growth/table golden literals are not added to the verifier; reference values are independently calculated only in memory.",
+  "selected_decode_fields": {
+    "pilot": "attack+0xf, piloting+0xd, accuracy+0xe, reaction+0x10, intuition+0xa, SP+0x11, descriptor+0xb",
+    "unit": "raw armor+0x11, limit+0x12, bounded mounted-weapon list+0x16",
+    "weapon": "power_tens+5, accuracy_unsigned+6"
+  },
+  "growth_source_values_exported": false,
+  "full_growth_tables_copied": false,
+  "borrowed_source_pointers_in_output": false,
+  "source_snapshot_accepted_as_build_input": false,
+  "unknown_live_state_defaults": false,
+  "live_tuple_authentication_by_adapter": false,
+  "new_game_cpu_or_emulator_executions": 0,
+  "runtime_integration_added": false,
+  "fixed_exchange_derive_actor_or_selections_linked": false,
+  "github_writes": 0,
+  "new_license_grants_added": false,
+  "references": [
+    {
+      "path": "../scene1-actor-mapping/scene1_actor_mapping.hpp",
+      "sha256": "59ae035253f8cbee90e60f6212ecff8a39b71ec8e1adbedf3b547a4e81b34e3a"
+    },
+    {
+      "path": "../scene1-actor-mapping/scene1_actor_mapping.cpp",
+      "sha256": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834"
+    },
+    {
+      "path": "../scene1-actor-mapping/source_provenance.json",
+      "sha256": "d8b2634feadde41a8c5bf1fdf3860548d23f2cbd7229a306de80c264060238e8"
+    },
+    {
+      "path": "../sfc-growth-input/sfc_growth_input.hpp",
+      "sha256": "e81096501e921d38a335aea6e94199434e97403070c12a8d9409436f6228aa4b"
+    },
+    {
+      "path": "../sfc-growth-input/sfc_growth_input.cpp",
+      "sha256": "0d6018dd872a48745b8e629d77e2344334cf987fb09e4222f944f2683f25025c"
+    },
+    {
+      "path": "../sfc-growth-input/verify_private_rom.cpp",
+      "sha256": "51c601dad29f4da134eb70746478b2a9907c0da0c83f9e564dd2e8b840b13989"
+    },
+    {
+      "path": "../sfc-mech-input/sfc_mech_input.hpp",
+      "sha256": "1c403d148e1b6698f07bf4ca5eeb030b9f3469051087d555278a3e14bb1ed60f"
+    },
+    {
+      "path": "../sfc-mech-input/sfc_mech_input.cpp",
+      "sha256": "326f52163fd241ae4615599e5e7dfe0dd58c4e083500c3b545544c6a6f221a2b"
+    },
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.hpp",
+      "sha256": "503afd9293a29a6e9179648a790eed4f91cb212529f046874e7350d27eef9560"
+    },
+    {
+      "path": "../sfc-prepared-input/sfc_prepared_input.cpp",
+      "sha256": "3bd021f4ccb206a4f5ea568519ad3dc3a36a982c74e86e4877a92775edb48981"
+    },
+    {
+      "path": "../sfc-core/sfc_core.hpp",
+      "sha256": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+    },
+    {
+      "path": "../sfc-core/sfc_core.cpp",
+      "sha256": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb"
+    },
+    {
+      "path": "../sfc-fixed-exchange/sha256.hpp",
+      "sha256": "c04a632d55e8537a8163ae486c62b637443b2f565626bcffa43deb38aa25ea8d"
+    },
+    {
+      "path": "static-boundary.md",
+      "sha256": "e60e8d5601cabc0cc228b88cfdd1e2d945cee7b56b6938b35613adb6cf1aacb7"
+    }
+  ],
+  "verification_reference": "Independent selected raw-source reads and high-nibble-first L-term arithmetic in memory; public pure growth/mech builder results compared against those values. Prepared/core is an explicitly synthetic composition smoke test, not an independent damage/hit golden test."
+}

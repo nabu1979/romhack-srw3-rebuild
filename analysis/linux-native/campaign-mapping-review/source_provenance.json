@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "scope": "Authored static campaign mapping review; no runtime or game data payload",
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/REPORT.md",
+      "git_blob_sha": "a0e324fa7ba771868af189b2374add2d894aa8cd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/first-scenario/REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md",
+      "git_blob_sha": "c78349a780a7a1c08f3b4e33cc7bb30f97b96b3e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/first-scenario/comparison.json",
+      "git_blob_sha": "9761e2fb6d11bdc5a35c4bc4866fe1216f44943f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/first-scenario/comparison.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "git_blob_sha": "6e4da61236f4b9abb6d459f2ba08792cc509f07f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md",
+      "git_blob_sha": "71e73c041c0aa777c1a7dd301a98f9fdf6308983",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json",
+      "git_blob_sha": "5aeda3f01880631b87955d3b1e8a5409ed92e0ec",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/name-mapping/name-evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-input/input-contract.json",
+      "git_blob_sha": "a3b533c74bc77faba120c1f16f200e295aab6201",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-input/input-contract.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/evidence.json",
+      "git_blob_sha": "51e709d29b70b33511b864c987d84bb953474ee5",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-space-table/evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/REPORT-variant.md",
+      "git_blob_sha": "aded12eeb09a5b4da749bcb3df11e4d1d11f321a",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/REPORT-variant.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/variant-evidence.json",
+      "git_blob_sha": "66585b8c0888da5f64b6d26646cedb7dff695098",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/variant-evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md",
+      "git_blob_sha": "ba50c9841b302e0bfe78cff3fae6869481f98efd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/COMBAT_INPUT_WORKLIST.md",
+      "git_blob_sha": "7e3aae33df134e789a4ad23b5edf2d2c16eec167",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/COMBAT_INPUT_WORKLIST.md"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/rule-evidence.json",
+      "git_blob_sha": "dc77c83873e69d4c7b540f1a51549c47cace7d50",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/rule-evidence.json"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/inspect_scene.py",
+      "git_blob_sha": "037f1d9b90de099f22ab7ac97b4b4b7ad968d3c8",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/first-scenario/inspect_scene.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py",
+      "git_blob_sha": "7b762961a8d456b08a180b8bdb6dfe3b33dc64d7",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/live-stat-adapter/source_stats.py"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md",
+      "git_blob_sha": "efd1c98262369e085ad030fcd245d1e5300cfcfa",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/combat-boundary/live-adapter/REPORT_ja.md"
+    }
+  ],
+  "new_game_cpu_executions": 0,
+  "legacy_program_executions": 0,
+  "new_runtime_observers": 0,
+  "private_input_mutations": 0,
+  "github_writes": 0,
+  "full_campaign_coverage": null,
+  "conditional_gundam_tuples": 3,
+  "mazinger_lookup_included": false,
+  "mazinger_exclusion_reason": "Initial scenario roster36 is established; same-scene later phase/variant identity is not established by scene/tuple/slot alone.",
+  "private_read_checks": {
+    "hashes_verified_before_and_after": true,
+    "source_inputs": 3,
+    "ps1_selected_pilot_ids": [
+      10,
+      151,
+      181
+    ],
+    "prefix_bytes": 23,
+    "next_pointer_storage_intervals_semantically_complete": false,
+    "old_ui_selected_prefix_names_intervals_all_equal": true,
+    "old_ui_code_spans_equal": 4,
+    "sfc_initial_amuro_pilot": 3,
+    "sfc_initial_amuro_unit": 39,
+    "sfc_initial_amuro_level": 8,
+    "ps1_scenario_archive_read": false
+  },
+  "no_ability_equality_identity_inference": true,
+  "local_sources": [
+    {
+      "path": "sfc-id-mapping-proposal/README.md",
+      "sha256": "b2e0e25a26501b4a6ffabd803990d8d56cb3090303e90cca3836f8d9d9315327"
+    },
+    {
+      "path": "sfc-id-mapping-proposal/sfc_id_mapping.cpp",
+      "sha256": "5b55c9c0b730324ad42fb5c63d07be6450ede3aa904a602b0c3c859592d6a407"
+    },
+    {
+      "path": "sfc-growth-input/README.md",
+      "sha256": "8a641a5310a21019e9982d1a7bc31d31e05ff8bb3c346ffdb8074fb319baa972"
+    },
+    {
+      "path": "sfc-mech-input/README.md",
+      "sha256": "7c12e34eb055ef9a805abd46d51625ffae5cc59f76bf55b2365a8764f0026986"
+    },
+    {
+      "path": "sfc-prepared-input/README.md",
+      "sha256": "6215287e17515eb91721c7d2c3ce1e063b11fd679d3374f898fae5a9923d1653"
+    },
+    {
+      "path": "sfc-owned-trial/README.md",
+      "sha256": "2386393aead551fa2f68c4eeb298bab75cd87ddb1dea2d58ca7b0b33c503a4c6"
+    },
+    {
+      "path": "weapon-range-comparison/evidence.json",
+      "sha256": "949e82b21538781da0b8c8f914ac416e73f8d9d020532ee85baf7970a13d9ee7"
+    },
+    {
+      "path": "weapon-range-comparison/README.md",
+      "sha256": "ac9f77f5008d2275051aa6944e3ca69ca503b8b1eb398e99432b9ae70ae808e4"
+    },
+    {
+      "path": "ui-mapping-span-comparison.json",
+      "sha256": "6a40bd8e24f825fa2111af48f37c1cce4689021a09b04edc66a6d09643bf9b3c"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "validated_at_utc": "2026-10-18T13:35:28.331592+00:00",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "host_architecture": "x86_64",
+  "language": "C++17",
+  "warning_flags": [
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wsign-conversion",
+    "-Werror"
+  ],
+  "modes": {
+    "debug": {
+      "status": "passed",
+      "checks": 7871578,
+      "lookups": 2623835,
+      "numeric_single_field_substitutions": 1966080,
+      "revision_single_field_substitutions": 589824,
+      "candidate_cross_products": 56160,
+      "synthetic_tuples": 10000
+    },
+    "optimized": {
+      "status": "passed",
+      "checks": 7871578,
+      "lookups": 2623835,
+      "numeric_single_field_substitutions": 1966080,
+      "revision_single_field_substitutions": 589824,
+      "candidate_cross_products": 56160,
+      "synthetic_tuples": 10000
+    },
+    "sanitized": {
+      "status": "passed",
+      "checks": 7871578,
+      "lookups": 2623835,
+      "numeric_single_field_substitutions": 1966080,
+      "revision_single_field_substitutions": 589824,
+      "candidate_cross_products": 56160,
+      "synthetic_tuples": 10000
+    }
+  },
+  "compile_rejection_cases_passed": 10,
+  "source_revision_pairs_supported": 2,
+  "actor_weapon_mount_tuples_per_source_pair": 3,
+  "full_revision_scene_actor_mount_tuples_supported": 6,
+  "undefined_symbols_in_optimized_lookup_object": [],
+  "object_undefined_symbol_check": "passed",
+  "asan_enabled": true,
+  "ubsan_enabled": true,
+  "leak_sanitizer_enabled": false,
+  "leak_sanitizer_limit": "Disabled because this executor runs under ptrace; no LSan result claimed.",
+  "input_and_failed_output_preservation": "Checked on every instrumented lookup, including source tags and all typed fields.",
+  "numeric_domain": "All numeric API fields use uint32 storage; values above 65535 are rejected before exact tuple lookup. This is an API bound, not a native game field-width claim.",
+  "exhaustiveness_limit": "Exhaustive 0..65535 substitutions per coordinate around supported tuples and exhaustive stated candidate cross-products, not the whole multidimensional input space.",
+  "source_tags_are_caller_metadata_not_hash_authentication": true,
+  "conditional_source_selection_only": true,
+  "aarch64_tested": false,
+  "new_game_or_cpu_executions": 0,
+  "private_game_sources_read_by_this_module_author": 0,
+  "legacy_programs_executed_or_imported": 0,
+  "runtime_integration_added": false,
+  "ps1_identity_writeback_added": false,
+  "manual_counter_policy_changed": false,
+  "github_writes": 0,
+  "sha256": {
+    "scene1_actor_mapping.hpp": "59ae035253f8cbee90e60f6212ecff8a39b71ec8e1adbedf3b547a4e81b34e3a",
+    "scene1_actor_mapping.cpp": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834",
+    "test_scene1_actor_mapping.cpp": "4b30a2298b5a8c38fab0f4f0d1f3b822474038ef49a792d604f93fa5c8f865f6",
+    "run_tests.sh": "4d551d47171b194f1b83d62a3824abf0a3c067502294bc9cb634895728a074c9",
+    "README.md": "98a905e1918212a81faac98926738cd06d9b2a58255af82d8b640d58cceb56f3",
+    "source_provenance.json": "d8b2634feadde41a8c5bf1fdf3860548d23f2cbd7229a306de80c264060238e8"
+  },
+  "log": "tests.log"
+}

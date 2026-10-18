@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-18",
+  "scope": "Pure typed lookup under official Debian qemu-aarch64, not game runtime",
+  "checks": 7871578,
+  "lookups": 2623835,
+  "result": "PASS",
+  "binary_sha256": "6a0f0ce5b914a8f204916eaf4dbca532052abba3234dcfb82b1bdb08708a74fd",
+  "initial_link_failure": "Cross default libc script referenced /usr/aarch64-linux-gnu; resolved by explicit official target library search directories",
+  "source_files": {
+    "scene1_actor_mapping.hpp": "59ae035253f8cbee90e60f6212ecff8a39b71ec8e1adbedf3b547a4e81b34e3a",
+    "scene1_actor_mapping.cpp": "1f90ce3896ccac694b3a9105dc35767e9c1aec355bd98b1ca145bceea2171834",
+    "test_scene1_actor_mapping.cpp": "4b30a2298b5a8c38fab0f4f0d1f3b822474038ef49a792d604f93fa5c8f865f6"
+  },
+  "physical_arm_device": false,
+  "runtime_integration": false,
+  "no_grant_revision_rebuilt_and_tested": true
+}

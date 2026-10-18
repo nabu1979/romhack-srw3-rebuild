@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-18",
+  "scope": "independent authored pure value contract; not runtime-connected",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "command": "ASAN_OPTIONS=detect_leaks=0 SANITIZE=1 sh public/sfc-lethal-contract/run_tests.sh",
+  "runs": [
+    {
+      "mode": "O0",
+      "checks": 302889,
+      "result": "PASS"
+    },
+    {
+      "mode": "O2",
+      "checks": 302889,
+      "result": "PASS"
+    },
+    {
+      "mode": "O1 AddressSanitizer+UndefinedBehaviorSanitizer",
+      "checks": 302889,
+      "result": "PASS"
+    }
+  ],
+  "leak_sanitizer": {
+    "result": "not checked",
+    "reason": "initial attempt stopped because LeakSanitizer cannot operate under environment ptrace; explicit detect_leaks=0 used for successful ASan/UBSan run"
+  },
+  "independent_review": "read-only design/code/test/doc review; no blocking issue, not an independent test run",
+  "source_sha256": {
+    "public/sfc-lethal-contract/sfc_lethal_contract.hpp": "ae3388a231721217330a94cd9e0599b80a1537623aa2a969342c069f90cad249",
+    "public/sfc-lethal-contract/sfc_lethal_contract.cpp": "7f434d0a8adc71853623f9db33ae962cb83833a9f486949a216c27adedd0c886",
+    "public/sfc-lethal-contract/test_sfc_lethal_contract.cpp": "704bcb633685a8b2913ee987f6009fb5699635527ba8bbeefea29bff43b639e2",
+    "public/sfc-lethal-contract/run_tests.sh": "2f9ea76b1bb725975d36ed47eaf38dc5111d847864835e6f64447cd81c7842f0",
+    "public/sfc-lethal-contract/README.md": "0eb0e5576cac2e70c15a0541bbed6752dbb91e76f169bf3507f725d6f6f8a793",
+    "public/sfc-owned-packet/sfc_owned_packet.cpp": "e0537c07a61526fa1bbbdd6f2e8061a62db929704c0f31a6a14246e8ee8d3f8f",
+    "public/sfc-owned-packet/sfc_owned_packet.hpp": "90b18543618402f13b10fc8275241f27bf8aae33e5d8c17f62d3b43d1ab3a252",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.cpp": "38d15c36eb0ae27c92aaeaff2c6c96207b4bd04f91b9a1a30e7b8948a6f02a1e",
+    "public/sfc-resolution-kernel/sfc_resolution_kernel.hpp": "ec86f1c6cc3d595152defe6210434cfbb72a7e30e00034c5c6634ced7b99f5f4",
+    "public/sfc-core/sfc_core.cpp": "d25e2b7d218127ec8b413e69df102d7c137289466ec9af97046f4b002f676efb",
+    "public/sfc-core/sfc_core.hpp": "1458da656af62dd01fc6f3ce17d809e3bc072a914c619b3b126ffd85bd882445"
+  },
+  "runtime_connected": false,
+  "game_runs": 0,
+  "emulator_runs": 0,
+  "runtime_observers_added": 0,
+  "rom_or_save_writes": 0,
+  "generated_game_source_edits": 0,
+  "existing_nonlethal_profile_edits": 0,
+  "public_source_data_copied": false,
+  "new_license_grant": false
+}

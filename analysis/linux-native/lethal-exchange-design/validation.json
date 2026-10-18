@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-18",
+  "scope": "static source verification and authored pure design test only",
+  "static_verifier": "PASS; pinned source identities/spans and kill-helper closure",
+  "pure_tests": [
+    {
+      "command": "sh public/lethal-exchange-design/run_pure_test.sh",
+      "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+      "optimization": "-O2",
+      "checks": 15616,
+      "result": "PASS"
+    },
+    {
+      "executor": "parent-reported earlier test revision",
+      "checks": 14976,
+      "result": "PASS",
+      "note": "superseded by expanded 15616-check design test"
+    }
+  ],
+  "source_sha256": {
+    "public/lethal-exchange-design/README.md": "cc27de2bdc4c09c89fa4bad6084e0a08622ddea130f16abb37887c67fbf0f322",
+    "public/lethal-exchange-design/verify_static.py": "e79360fb37a54718c74266a54894509dccac902d2452f6d3a19eea2adac06091",
+    "public/lethal-exchange-design/test_contract.cpp": "d078b81b511c2fc062a545034cd1488e7cc2bfe2b504248bf78f952d49d4522a",
+    "public/lethal-exchange-design/run_pure_test.sh": "dacf0d6c9432841774bff5da6a8cb43dc9e928fa9f5c2cdc709cf6fa4f6e9a59",
+    "public/lethal-exchange-design/evidence.json": "3ae9f4ef1522811cc2801ca589b18484909fcd6d4484d8fadfdb74a150d0be2f"
+  },
+  "game_runs": 0,
+  "runtime_observers_added": 0,
+  "rom_or_save_writes": 0,
+  "generated_game_source_edits": 0,
+  "existing_nonlethal_profile_edits": 0,
+  "ordinary_ui_second_battle_reachability": "not executed or established"
+}

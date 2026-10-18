@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "method": "New self-authored pure C++17 conditional lookup from provided evidence and local reports. No private game input read or old analysis program executed by this module author.",
+  "source_repository": "nabu1979/romhack-srw3-rebuild",
+  "identity_evidence_review": "../campaign-mapping-review/README.md",
+  "sources": [
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/first-scenario/REPORT.md",
+      "git_blob_sha": "a0e324fa7ba771868af189b2374add2d894aa8cd",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/first-scenario/REPORT.md",
+      "claim": "PS1 scene selector1 explicit deployment pilot key181; full C7/root CFG not established.",
+      "reviewed_by": "campaign-mapping-review"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md",
+      "git_blob_sha": "c78349a780a7a1c08f3b4e33cc7bb30f97b96b3e",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/first-scenario/REPORT_ja.md",
+      "claim": "SFC scenario0 pilot3/unit39 registration and deployment context.",
+      "reviewed_by": "campaign-mapping-review"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "git_blob_sha": "6e4da61236f4b9abb6d459f2ba08792cc509f07f",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/ps1/name-mapping/REPORT.md",
+      "claim": "PS1 actual name consumer; 151/181/10 are distinct keys, not automatically aliases.",
+      "reviewed_by": "campaign-mapping-review"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md",
+      "git_blob_sha": "71e73c041c0aa777c1a7dd301a98f9fdf6308983",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/sfc/name-mapping/REPORT_ja.md",
+      "claim": "SFC names and actual Gundam weapon mounts.",
+      "reviewed_by": "campaign-mapping-review"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/amuro-space-table/evidence.json",
+      "git_blob_sha": "51e709d29b70b33511b864c987d84bb953474ee5",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/amuro-space-table/evidence.json",
+      "claim": "Existing Amuro actor/weapon association context; no global campaign alias.",
+      "reviewed_by": "campaign-mapping-review"
+    },
+    {
+      "path": "analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/REPORT-variant.md",
+      "git_blob_sha": "aded12eeb09a5b4da749bcb3df11e4d1d11f321a",
+      "url": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/main/analysis/sfc-ps1-rules/integration/mazinger-scene-conditions/REPORT-variant.md",
+      "claim": "Initial unit36 is established; same-scene later variant/phase is not closed, so excluded.",
+      "reviewed_by": "campaign-mapping-review"
+    }
+  ],
+  "local_sources": [
+    {
+      "path": "../campaign-mapping-review/README.md",
+      "sha256": "e0214e667e80d1fba2e5fe058ffe3e2bcc836a2499c35ed2e57bb5c3c956b673",
+      "claim": "Identity/scene review, UI correspondence rechecks, conditional lookup limits."
+    },
+    {
+      "path": "../campaign-mapping-review/source_provenance.json",
+      "sha256": "6523577157a3daab004f25587de5f7218615eaf0f9321147b165be55f2218d28",
+      "claim": "Parent-reviewed exact source blobs and bounded read-only original/UI verification."
+    },
+    {
+      "path": "../weapon-range-comparison/evidence.json",
+      "sha256": "949e82b21538781da0b8c8f914ac416e73f8d9d020532ee85baf7970a13d9ee7",
+      "claim": "rows[0:3], current-UI/SFC name and actual mounted weapon/slot correspondences."
+    },
+    {
+      "path": "../sfc-id-mapping-proposal/README.md",
+      "sha256": "b2e0e25a26501b4a6ffabd803990d8d56cb3090303e90cca3836f8d9d9315327",
+      "claim": "Historical record only; unchanged and not linked or imported by this module."
+    }
+  ],
+  "source_revisions": {
+    "ps1_original": "c15799c0c9be04106b47bb2ab6a24065885ff92afa678414cd8a50eec8a8ddd7",
+    "ps1_current_ui": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "sfc_original": "1edfef0c416d3b9a104bef28a9dd68448401808e933542b4634e7c8946c69b34"
+  },
+  "accepted_actor_tuples": [
+    {
+      "ps1_scene_selector": 1,
+      "ps1_robot_stat_id": 1,
+      "ps1_pilot_stat_id": 181,
+      "ps1_weapon_stat_id": 1,
+      "ps1_mount_slot": 0,
+      "sfc_scenario_index": 0,
+      "sfc_unit_stat_id": 39,
+      "sfc_pilot_stat_id": 3,
+      "sfc_weapon_stat_id": 52,
+      "sfc_mount_slot": 0
+    },
+    {
+      "ps1_scene_selector": 1,
+      "ps1_robot_stat_id": 1,
+      "ps1_pilot_stat_id": 181,
+      "ps1_weapon_stat_id": 2,
+      "ps1_mount_slot": 1,
+      "sfc_scenario_index": 0,
+      "sfc_unit_stat_id": 39,
+      "sfc_pilot_stat_id": 3,
+      "sfc_weapon_stat_id": 56,
+      "sfc_mount_slot": 1
+    },
+    {
+      "ps1_scene_selector": 1,
+      "ps1_robot_stat_id": 1,
+      "ps1_pilot_stat_id": 181,
+      "ps1_weapon_stat_id": 3,
+      "ps1_mount_slot": 2,
+      "sfc_scenario_index": 0,
+      "sfc_unit_stat_id": 39,
+      "sfc_pilot_stat_id": 3,
+      "sfc_weapon_stat_id": 362,
+      "sfc_mount_slot": 2
+    }
+  ],
+  "supported_source_pairs": 2,
+  "source_revision_tags_are_caller_metadata_not_hash_authentication": true,
+  "scope": "Conditional source association only for an incoming exact tuple; no natural-spawn reachability, whole-campaign alias, combat legality or live admission proof.",
+  "current_ui_scene_archive_equivalence_proven": false,
+  "current_ui_pilot181_basis": "Parent review verified known23byte prefix, next-pointer-bounded storage interval, full/short name, registration/key lookup/C7 consumer/pair-builder span equality. This is not a full semantic decode.",
+  "current_ui_mount_basis": "../weapon-range-comparison/evidence.json rows0..2",
+  "ps1_identity_writeback": false,
+  "stats_levels_rom_bytes_or_extracted_tables_included": false,
+  "mazinger_included": false,
+  "manual_counter_choice_changed": false,
+  "runtime_integration_added": false,
+  "private_game_input_reads_by_this_module_author": 0,
+  "legacy_programs_executed_or_imported": 0,
+  "new_game_or_cpu_executions": 0,
+  "github_writes": 0
+}
