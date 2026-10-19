@@ -1,0 +1,18 @@
+{
+  "schema": "ordinary-saber-owner-validation-v2",
+  "native_ready": false,
+  "native_game_run": false,
+  "checks_per_mode": 11953,
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "same_production_lifetime": true,
+  "fixture_restore_capability": false,
+  "original_game_or_card_modified": false,
+  "six_explicit_source_derivatives_verified": true,
+  "new_license_grant": false,
+  "scenario_index": 1,
+  "original_non_dialogue_event_route": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "ordinary-saber-native-host-validation-v2",
+  "native_ready": false,
+  "native_game_execution": false,
+  "parent_assertions_per_mode": 333,
+  "child_assertions_additionally_executed": true,
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "source_fed_actual_c_abi": true,
+  "single_session": true,
+  "card_roundtrip_after_battle": true,
+  "between_preparation_change_rejected": true,
+  "post_store_readback_failure_stops": true,
+  "recipe_tests_per_mode": 3,
+  "recipe_python_modes": [
+    "normal",
+    "optimized"
+  ],
+  "new_license_grant": false,
+  "scenario_index": 1,
+  "explicit_revision_verified_files": 6,
+  "new_original_executable_spans": 5
+}

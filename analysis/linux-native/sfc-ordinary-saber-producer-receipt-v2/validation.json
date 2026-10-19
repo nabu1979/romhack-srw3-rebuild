@@ -1,0 +1,22 @@
+{
+  "schema": "ordinary-producer-receipt-validation-v2",
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "checks_per_mode": 15281,
+  "source_tests_per_python_mode": 3,
+  "original_instruction_cases": 42,
+  "route_nodes": 40,
+  "source_checks": 59,
+  "source_spans": 26,
+  "scenario_index": 1,
+  "native_ready": false,
+  "battle_authority": false,
+  "guest_execution": false,
+  "save_inputs": false,
+  "session_rng_unchanged": true,
+  "v1_scene_index_error_corrected": true,
+  "original_event_comparisons_not_reimplemented": true
+}
