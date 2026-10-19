@@ -1,0 +1,18 @@
+{
+  "schema": "ordinary-producer-receipt-validation-v1",
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "checks_per_mode": 12323,
+  "source_tests_per_python_mode": 3,
+  "original_instruction_cases": 36,
+  "source_checks": 44,
+  "native_ready": false,
+  "battle_authority": false,
+  "guest_execution": false,
+  "save_inputs": false,
+  "session_rng_unchanged": true,
+  "old_root_envelope_model_corrected": true
+}

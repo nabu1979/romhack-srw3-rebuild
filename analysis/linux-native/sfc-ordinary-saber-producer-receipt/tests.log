@@ -1,0 +1,18 @@
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 44}
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.719s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.666s
+
+OK
+=== ordinary producer receipt debug ===
+PASS 12323 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary producer receipt optimized ===
+PASS 12323 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary producer receipt sanitized ===
+PASS 12323 synthetic selection checks; original instruction-derived outcomes; no battle authority
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 44}
