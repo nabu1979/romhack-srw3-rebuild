@@ -1,0 +1,20 @@
+{
+  "schema": "srw-semantic-core-recovery-source-pins-v1",
+  "historical_recovery": false,
+  "runtime_qualified": false,
+  "files": {
+    ".gitignore": "cb83c09ffd08a7115943b51e7025e42e52c4c466740cae97ec0d3b244a652906",
+    "README.md": "f68a3790455fd87a25c2b502fde2b2b14862568f8405b8de77639ad831ca7c43",
+    "evidence/palette-sources.json": "a368a6098e5637d1f1c79efbefa451a83e3348fbf63f65f0e60ed77e00096bb8",
+    "evidence/saved-sources.json": "f495ff422561105e34a206d85d3374326098a4b7bdc300ddd6a585ffdf7c59bf",
+    "host-tests.log": "7bfea17eb0dd46bd1650e5188b8aabffe9475972eb4ec0c951c6f9e9d596702a",
+    "run_host_tests.sh": "ba432dbb4f496cfd3ad820efc7d98ca894ee64903229e07d393f8457898985a7",
+    "script_owner.cpp": "bfcd7e86f85a202b893cb16d23ab880cfbe1d463f061cc5958bb5c640fee96f8",
+    "script_owner.hpp": "0e385a574a9133410b3e413d62197115b15e817b48abd69473caecd811aed659",
+    "source-validation.json": "2646eedcf5523bd5e6f85a3a1a7393ceffa7e4adbed108435e9c2b6517464fa3",
+    "tape.py": "279a86c78f710c37bb9ec355e1b55b4ef934f402e2173a8d6dd09338dfc66dc5",
+    "test_script_owner.cpp": "2b52abca3143d8cf23519b250811d7c9eafd5ede9d35cc26424471d20b0d5706",
+    "test_tape.py": "302d3ef0026efe4d239e6736ea88b4c1db373d02390fe9f83eac65c750964b06",
+    "validate_original_inputs.py": "f88da54c6ec1d6c98e562fab9b10b699949f6ca83d50a9e8563aef3b3b0a50b0"
+  }
+}

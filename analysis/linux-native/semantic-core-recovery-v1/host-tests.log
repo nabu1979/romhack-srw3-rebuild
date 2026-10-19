@@ -1,0 +1,19 @@
+test_bad_edit_shapes (test_tape.CandidateTests.test_bad_edit_shapes) ... ok
+test_bad_source_shapes (test_tape.CandidateTests.test_bad_source_shapes) ... ok
+test_every_original_byte_authenticates (test_tape.CandidateTests.test_every_original_byte_authenticates) ... ok
+test_exact_auth_and_finite_delta (test_tape.CandidateTests.test_exact_auth_and_finite_delta) ... ok
+test_tail_and_complete_mutation_extent (test_tape.CandidateTests.test_tail_and_complete_mutation_extent) ... ok
+test_every_control_byte_rejects_unknown_shape (test_tape.PaletteTests.test_every_control_byte_rejects_unknown_shape) ... ok
+test_fake_source_never_qualifies (test_tape.PaletteTests.test_fake_source_never_qualifies) ... ok
+test_finite_order_and_exact_delta (test_tape.PaletteTests.test_finite_order_and_exact_delta) ... ok
+test_four_walk_intro_floor (test_tape.PaletteTests.test_four_walk_intro_floor) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.280s
+
+OK
+debug: PASS 2481 synthetic owner cases, 40619 checks; no game/runtime executed
+optimized: PASS 2481 synthetic owner cases, 40619 checks; no game/runtime executed
+ndebug: PASS 2481 synthetic owner cases, 40619 checks; no game/runtime executed
+ubsan: PASS 2481 synthetic owner cases, 40619 checks; no game/runtime executed
+asan: PASS 2481 synthetic owner cases, 40619 checks; no game/runtime executed

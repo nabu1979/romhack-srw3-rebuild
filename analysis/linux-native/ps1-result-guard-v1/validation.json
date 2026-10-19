@@ -1,0 +1,58 @@
+{
+  "status": "host_only_pure_guard_and_source_verifier_passed_unlinked",
+  "test_command": "sh public/ps1-result-guard-v1/run_tests.sh",
+  "source_tests": {
+    "python": {
+      "tests": 4,
+      "passed": true
+    },
+    "python_optimized": {
+      "tests": 4,
+      "passed": true
+    }
+  },
+  "host_tests": {
+    "O0": {
+      "assertions": 132239,
+      "passed": true
+    },
+    "O2": {
+      "assertions": 132239,
+      "passed": true
+    },
+    "NDEBUG": {
+      "assertions": 132239,
+      "passed": true
+    },
+    "UBSAN": {
+      "assertions": 132239,
+      "passed": true
+    },
+    "ASAN_UBSAN": {
+      "assertions": 132239,
+      "passed": true
+    }
+  },
+  "source_inputs_rehashed_unchanged": true,
+  "guest_execution": false,
+  "runtime_build": false,
+  "runtime_hooks_added": false,
+  "guest_logging_added": false,
+  "integration_ready": false,
+  "remaining": [
+    "Audit original-result execution/source dependency coverage before original_result_path may be true",
+    "Validate publication stability and same-SP constraint in authorized integration",
+    "Integrate cancellation/restore/context event ownership without weakening existing title policy",
+    "Separate semantic fast-path contract and guest validation remain outside this module"
+  ],
+  "output_sha256": {
+    "result_guard.h": "c9c59612adba2814f83d32224f9ba1298d15a9fd7d9c57784376e85a2bc12bb8",
+    "result_guard.cpp": "c111340b3fa1f87b9c81380273557433084dcf8601eb526a56abe9d300f61665",
+    "test_result_guard.cpp": "32b7ca86ff596028df6989f44d4d3b31a1267891bf61a8f1502cf45d42988259",
+    "verify_sources.py": "43c35f8022bd5d36eb324f1b18cadf494cd48090146b3856c14092fd52ca8e3f",
+    "test_sources.py": "25c9a7afbebcdf4c6de42a4d5ad7ced79bed6ad08c8e90c19c79c2e7d169073d",
+    "run_tests.sh": "f660a10ca198148ad01c0174c5c3ed96e8ac3e70525f7c2a2fe326a82c005d2b",
+    "README.md": "de18dd6c29981d3b25e6bb6127d67f32e16fd402dc910c45851eab79b942ec0c",
+    "source-evidence.json": "b9c689f6ea7b57775b90a1f45442c28afe9f5e9f01a3117b5c11cca8e3482967"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "srw-semantic-original-fragment-validation-recovery-v1",
+  "archive_sha256": "20a271a798875cf37bbd4b16632e6bd2f41c52c95aa5624c1d2b16b06333ca8f",
+  "assets": [
+    {
+      "asset_id": 154,
+      "asset_sha256": "8a011d725dac5a47be74b9f4803f0b0ec6c68a89a9415a4107c400e6cbeec2c3",
+      "original_main_sha256": "893f33c9d08a91ef445107ca5be1b578a4f8ca88ccd9aebb3ef0c151f05a4b25",
+      "fragment_bytes": 32,
+      "original_passes": 19,
+      "retimed_passes": 4,
+      "retiming_byte_changes": 2,
+      "ordered_calls_and_terminal_counter_equal": true
+    },
+    {
+      "asset_id": 57,
+      "asset_sha256": "0988d18067611ebb6cd6147091b558dac285511e8c8c3158a837ae6be511d546",
+      "original_main_sha256": "48bf3b463ff1180414407f905f4a8e6bfe03ef4f08bff0c4ac3acc1b685ecfde",
+      "fragment_bytes": 46,
+      "original_passes": 11,
+      "retimed_passes": 4,
+      "retiming_byte_changes": 2,
+      "ordered_calls_and_terminal_counter_equal": true
+    }
+  ],
+  "passed": true,
+  "runtime_qualified": false,
+  "game_bytes_emitted": false,
+  "game_or_runtime_executed": false
+}

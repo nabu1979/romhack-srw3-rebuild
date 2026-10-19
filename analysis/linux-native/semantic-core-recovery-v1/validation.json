@@ -1,0 +1,43 @@
+{
+  "schema": "srw-semantic-core-recovery-validation-v1",
+  "date": "2026-10-19",
+  "passed": true,
+  "owner_cases_per_configuration": 2481,
+  "owner_checks_per_configuration": 40619,
+  "configurations": [
+    "debug",
+    "O2",
+    "O2-NDEBUG",
+    "UBSan",
+    "ASan-UBSan"
+  ],
+  "warnings_as_errors": true,
+  "leak_sanitizer_enabled": false,
+  "python_test_methods": 9,
+  "actual_source_static_validation_passed": true,
+  "source_static_report": "source-validation.json",
+  "game_bytes_emitted": false,
+  "runtime_or_game_built": false,
+  "runtime_or_game_executed": false,
+  "github_writes": false,
+  "historical_owner_recovered": false,
+  "complete_tape_recovered": false,
+  "complete_saved_adapter_suite_run": false,
+  "new_apis": [
+    "Owner::finish_battle",
+    "Owner::rearm"
+  ],
+  "runtime_qualified": false,
+  "not_run": [
+    "full saved adapter link",
+    "live PS1 semantic admission",
+    "original result integration",
+    "repeated battle gameplay",
+    "audio listening or device equivalence"
+  ],
+  "commands": [
+    "sh run_host_tests.sh",
+    "python3 validate_original_inputs.py ../../input/disc/SRW3_UI_20261013.bin"
+  ],
+  "source_pins_sha256": "aebdb24383d0e88a41eb3a3d7c04a1a0b0255b41d51c30f45ce3319969672217"
+}

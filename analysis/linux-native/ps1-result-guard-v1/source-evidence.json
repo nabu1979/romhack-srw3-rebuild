@@ -1,0 +1,26 @@
+{
+  "status": "static_source_evidence_only_no_guest_execution",
+  "result_operand": "0x80011E50",
+  "opcode_dispatcher": "0x800934F4",
+  "subcommand_target": "0x8009426C",
+  "normal_return": "0x6001",
+  "return_value_assignment": "0x80094BF4",
+  "calculator_jr": "0x80094C68",
+  "calculator_caller_ra": "0x80093528",
+  "vm_caller_ra": "0x80069AF4",
+  "record_addresses": [
+    "0x8013C108",
+    "0x8013C110"
+  ],
+  "calculator_sha256": "a8f5fe1d44d57e0de4f5c58e8d95db40e3370b0c38155021e947520851a47cb8",
+  "wrapper_sha256": "108726c70a426d6cc851a99677610339cd996b7291b0a572f1b8bbf408f5aa27",
+  "helper_sha256": "ae87d6ad0091968677e17e14c3f44280a36fabb68b08db41fdfd61f4e9b456c8",
+  "source_pins": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/generated/SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "private/project/generated/SLPS_025.30_full_136.c": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+    "private/project/generated/SLPS_025.30_full_137.c": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "private/project/generated/SLPS_025.30_full_158.c": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+    "private/wait-recovery-v1-host-validation-02/game/srw_visual_title_decoder.cpp": "4ac8511e69a36868de986002bbcf88947fa6d9c15426824a0680d1e9c6e698c6"
+  }
+}

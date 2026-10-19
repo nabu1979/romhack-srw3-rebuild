@@ -1,0 +1,37 @@
+{
+  "status": "normal-play player attack fixture obtained; current skip does not admit player route",
+  "date_utc": "2026-10-19",
+  "binary_sha256": "315377575c772c70f3844391a52babee20fe6b8a526602f524e77c5e351364f7",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "fixture_save_status": {
+    "generation": 2,
+    "pending": 0,
+    "last_ok": 1
+  },
+  "normal_return_fixture_sha256": "ada9dde52f1593a18adfcef7db18eddc5b8a6262d1f0d5102cfa10e230ca221b",
+  "return_save_status": {
+    "generation": 3,
+    "pending": 0,
+    "last_ok": 1
+  },
+  "normal_play_path": "Continue new episode-one session from prior own checkpoint, finish enemy phase, select White Base attack and mega particle cannon against Dopp. No RAM editing or cheat used.",
+  "square_observation": "single press left player confirmation screen visible; no new skip scope begin",
+  "normal_observation": "Circle then displayed original battle animation and returned to map. Exact result readback is separate.",
+  "runtime_exit": 0,
+  "not_proven": [
+    "player skip acceptance",
+    "player skip result equivalence",
+    "semantic-shortened script execution",
+    "physical audio and controller output",
+    "ARM handheld performance"
+  ],
+  "prior_fixture_reused": false,
+  "static_fixture_readback": {
+    "player_prompt": "opcode52/00 group0x10, operand0x80011DCB, menu10, row0, depth1; snapshot is not confirm-call entry",
+    "current_adapter": "51/01 enemy prompt, menu11, depth6; cannot be generalized by menu flag alone",
+    "normal_result": "primary and secondary final flags/damage/display fields zero, consistent with miss/no-counter",
+    "resources": "WhiteBase HP3000 EN225 morale100 and target HP474 EN96 morale101 unchanged",
+    "unconfirmed": "WhiteBase ammo mapping not independently resolved; pre-confirm result records are stale and not this battle outcome",
+    "ammunition": "Known WhiteBase ammunition row changed only index3 from10 to9; selected-weapon mapping not independently reconstructed."
+  }
+}
