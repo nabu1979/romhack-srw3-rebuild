@@ -1,0 +1,34 @@
+{
+  "schema": "ordinary-attack-menu-source-pins-v1",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-move-effects-source/concrete_source.py": "329bd80849877ff0ebff20c7229f4a676d7e571025f228d728e4adb4bbbf3da1",
+    "public/sfc-normal-move-action-source/artifact-manifest.json": "fb6478ca1211420c8ac4b1e9e92ea40e042dbd43acf64569183db5be7fe7e36d"
+  },
+  "spans": [
+    {
+      "name": "second-menu setup",
+      "begin": "0x80011815",
+      "end_exclusive": "0x80011828",
+      "sha256": "7491e6b715ce478b8054c0b2e8b00c7b96a06cd877742e8f1638867f6b385314"
+    },
+    {
+      "name": "attack callback",
+      "begin": "0x80098430",
+      "end_exclusive": "0x8009857c",
+      "sha256": "c9894a5ad9f0557dc435ab995a47acd4c8922829fd960691d5cac74a8a43f986"
+    },
+    {
+      "name": "target filter",
+      "begin": "0x8008cc18",
+      "end_exclusive": "0x8008d91c",
+      "sha256": "41e1a9b4d967ba749f2bc3b49720b0c15b85a878e9c4211733ec8aa8a2fc0e0e"
+    },
+    {
+      "name": "menu callback table",
+      "begin": "0x801227a0",
+      "end_exclusive": "0x801227ec",
+      "sha256": "b2b137500e73c381e379e51138c618f5ecb9c88c0f966b35e04101dc192df5ba"
+    }
+  ]
+}

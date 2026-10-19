@@ -1,0 +1,14 @@
+{
+  "schema": "ordinary-attack-menu-source-validation-v1",
+  "source_checks": 27,
+  "tests_each": 3,
+  "modes": [
+    "Python",
+    "Python -O"
+  ],
+  "game_execution": false,
+  "save_inputs": false,
+  "helper_replacement": false,
+  "live_exclusion_cause_known": false,
+  "native_ready": false
+}
