@@ -1,0 +1,66 @@
+{
+  "date_utc": "2026-10-19",
+  "comparison": {
+    "button": 32767,
+    "poll_seconds": 1,
+    "diagnostic_audit": true,
+    "cpu_profile": true,
+    "binary_sha256": "0d29247804afc5e318baeb53d14606265a861d32554ffbc397bbb6dbb379f58f",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "display_regions": [
+      [
+        160,
+        0,
+        320,
+        120
+      ],
+      [
+        136,
+        128,
+        190,
+        220
+      ]
+    ],
+    "return_verified": true,
+    "elapsed_to_observed_return_seconds": 78.52817911900001,
+    "frame": "frame-069.png",
+    "phase_observation_seconds_after_press": {
+      "begin": 18.43451360400013,
+      "end": 71.12310075000005
+    },
+    "phase_poll_seconds": 0.05
+  },
+  "cpu_profile": {
+    "valid": 1,
+    "total_ns": 52148080597,
+    "unclassified_ns": 37368271493,
+    "gpu_ns": 7471108481,
+    "gpu_calls": 4813555,
+    "spu_ns": 1556604549,
+    "spu_calls": 10514,
+    "cd_ns": 5356626932,
+    "cd_calls": 6739208,
+    "audio_ns": 395469142,
+    "audio_calls": 3058,
+    "gpustat_reads": 723901,
+    "timer_reads": 1450516,
+    "clocks": 23132672,
+    "incomplete": 0,
+    "errors": 0
+  },
+  "scope": {
+    "begin": 1,
+    "normal_end": 1,
+    "cancel": 0,
+    "wait_applications": 130116
+  },
+  "exit_code": 0,
+  "new_guest_value_logging": false,
+  "limits": [
+    "Clock instrumentation changes timing; no production performance ratio inferred",
+    "Thread exclusive CPU is not total process time",
+    "Unclassified is not proven guest VM cost",
+    "Different fixture, recovered coordinator and environment from historical measurement; old seconds not reproduced",
+    "One nonlethal enemy hit/counter case only"
+  ]
+}

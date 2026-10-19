@@ -201,3 +201,13 @@ current primary normal-hit/nonlethal restriction is deliberate and retained;
 unsupported cases must remain normal rather than be silently called skipped.
 SFC battle integration remains paused. Complete the PS1-preserving skip first,
 then investigate all-map data correspondence and let the owner decide the rest.
+
+
+A separate diagnostic-ON phase observation (same binary and fixture) recorded
+begin at5.780s and normal end at42.851s after Square; next-menu observation was
+51.433s. Thus the measured quiet interval was37.071s, with5.780s before it and
+8.582s after it. Log polling is50ms and display polling1s. This is attribution
+of one instrumented observation, not a speed comparison with audit-OFF trials.
+The missing bundled overlay toolchain warning is not a proved cause: no additive
+overlay-capture file was produced in these runs. Do not install more toolchains
+or claim fallback cost without evidence.

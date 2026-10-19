@@ -1,0 +1,138 @@
+{
+  "schema": "srw-profile-recovery-inputs-v1",
+  "saved_repository": "nabu1979/romhack-srw3-rebuild",
+  "saved_commit": "46a4de17cc1400cca7d75da91dd0191d1cf69164",
+  "saved_files": [
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/.gitignore",
+      "git_blob_sha": "35efccbccbe809a8092c4ed1d96b405025f1e891",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/.gitignore",
+      "sha256": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/README.md",
+      "git_blob_sha": "00a1d718b502365448be63dc79c6a221e8e16cbe",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/README.md",
+      "sha256": "2bbc175e3c359038325e64b84cb9e8fe80478d259188bfe23e24a23f9b7ef4bf"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/bench_empty.cpp",
+      "git_blob_sha": "1c88b3c50008ddd9fbd6d93a9af625ff4dae362a",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/bench_empty.cpp",
+      "sha256": "37876b6257f6a61b5959eddb66eb84c6fc0c3c764ca4eeab13cfc066dcdf91d0"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/clock-overhead.log",
+      "git_blob_sha": "fccca3c8bf6c5ab667a4a40422e927a6aceaa88c",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/clock-overhead.log",
+      "sha256": "91fa822e12d8cf526ee90c1d6298edbb19417760f4b44151dddc66f91df76bf2"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/native-validation.json",
+      "git_blob_sha": "f8c9dd66d9de3cd46704f38dc4aff220083c43d5",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/native-validation.json",
+      "sha256": "9c3ad7cf1af9dae74731e524e57de2f00c561f8d911eef989fe9cae7201412ad"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/prepare_profile.py",
+      "git_blob_sha": "cbbeaf1ba6ab44fe51b76c47fb9d54f03e5cf273",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/prepare_profile.py",
+      "sha256": "c16d0336d962c924c0e7528248f536a63006b91e2e2a0ce7da6fbee0370001f5"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/profile_core.h",
+      "git_blob_sha": "2cf8349df06146bf39e1eac1d85b784537546f25",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/profile_core.h",
+      "sha256": "0bb86edee5112cf08c9af695b00a8a53284bdeda333da191fa98a8420b4d07ce"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/run_tests.sh",
+      "git_blob_sha": "327c65b395f6a558b610b18c0bbeaf9c170898d4",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/run_tests.sh",
+      "sha256": "659bc20cde3abb375bcf7f6e5c3042eec9e6374d99506b10d38a6330d5b178c0"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/test_core.cpp",
+      "git_blob_sha": "d17e0bb6142461864247f4c5d4bf8f3969a57450",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/test_core.cpp",
+      "sha256": "a776d6057fb4c18f31f21e90d2aa9035435b403ec047f40a1b18ea58f64a2d59"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/test_header.c",
+      "git_blob_sha": "c7a2832e292d394d31ddda1ee14ad39a7dd75256",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/test_header.c",
+      "sha256": "f746f30b3e0675d2d6690856df9b16f23c372cb6e1efe47abcc3b0b770cb86a5"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/test_prepare.py",
+      "git_blob_sha": "a4cbea039e26ef3e1753aea8296d26e14c6097ce",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/test_prepare.py",
+      "sha256": "a52f6887e4e475148cbc0738af82644fb33f6d0593ecfa564c11b49caf774046"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/test_runtime.cpp",
+      "git_blob_sha": "6cd0f3eaf15798c78e92117a06d7844caccfe047",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/test_runtime.cpp",
+      "sha256": "15c1c696d1c498ccf821f00739f17be49538fe377d9fde427109c733cb4c64fd"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/tests.log",
+      "git_blob_sha": "64b5eb5b4d5b3b16823b449072bf235c11bfdf3a",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/tests.log",
+      "sha256": "5136dadd5f7d97a75e0c66285b94eaba023a80def5e40b6f6c5c39669f3e7816"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/validation.json",
+      "git_blob_sha": "840dd913debf769b181d447a984dd8baa2a02671",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/validation.json",
+      "sha256": "60d60f0d67137beb3b1fe2e833754ff880c7d405c9d16bf9bdf145b868f4c592"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/visual_cpu_profile.cpp",
+      "git_blob_sha": "c7398ea9103ab1cfb1c7841b8a2e053d64b90608",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/visual_cpu_profile.cpp",
+      "sha256": "20239c59ad19c19840e140cb3574d4070cf8938bf9e54dc27fa8f006087e86b7"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-cpu-profile-v1/visual_cpu_profile.h",
+      "git_blob_sha": "c5b6747e258dae57702f8ea62c206b44abbc0618",
+      "relative_path": "saved/visual-skip-cpu-profile-v1/visual_cpu_profile.h",
+      "sha256": "ab367579de748ef6d04ee016c4ebfa013151e6073a19bd8328a193ff93a3cdb1"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-phase-profile-v1/README.md",
+      "git_blob_sha": "8a0c285440272401926616216372ff7f2c6a79cf",
+      "relative_path": "saved/visual-skip-phase-profile-v1/README.md",
+      "sha256": "b68bcf1347cdeb0b849be675db3bb18955fa0aa008f60bed25fc83fa5c028629"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-phase-profile-v1/native-validation.json",
+      "git_blob_sha": "5469b37a6ebccf5462a440a15e0e2f5e8f1c50c0",
+      "relative_path": "saved/visual-skip-phase-profile-v1/native-validation.json",
+      "sha256": "572c6c3831fcb1fe8cab2cafc41c5ac535e5366d8b633dc418fc19a5a5dd81b6"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-phase-profile-v1/next-measurement-proposal.md",
+      "git_blob_sha": "0194e3ec7fea5810f48df00e8e35076d9290c678",
+      "relative_path": "saved/visual-skip-phase-profile-v1/next-measurement-proposal.md",
+      "sha256": "f64698e2bb4f04fe7178b3916e3e3133e0f3f95aa1f63d2bc510aa3ea8a7988d"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-phase-profile-v1/validation.json",
+      "git_blob_sha": "d0b4ff20488a831dcca41ee1a9b2a21b5041104f",
+      "relative_path": "saved/visual-skip-phase-profile-v1/validation.json",
+      "sha256": "4ea7bd69cd84ca5494c2bf0187dcfcc9b241b61330bcb776b794c7589bed63f5"
+    },
+    {
+      "path": "analysis/linux-native/visual-skip-performance-next/phase-profile-review.md",
+      "relative_path": "saved/phase-profile-review.md",
+      "git_blob_sha": "81eceb2a7682dd3439d9b379f28ee69a4816335f",
+      "sha256": "22b23e9190e73e492a08063c14f4f4e0db2216ad9ae04157a632f405a9b91c18"
+    }
+  ],
+  "recovery_files": {
+    "public/visual-skip-wait-recovery-v1/prepare.py": "242670ee86605b0ffd5042b7344d9ebd9075e46996c3fdf6cf935f055660bd27",
+    "public/visual-skip-wait-recovery-v1/source-pins.json": "80ece9ebcd0a9b4ee132fd2f2e471f53c020bc9d77c82f5014fefb8c224493ba",
+    "private/wait-recovery-v1-host-validation-02/manifest.json": "e5d65dc8413c6128ddaf94b15b0d127473c7df2390b474e6ef93e8c734874682"
+  }
+}

@@ -100,5 +100,34 @@
     "archive_entries": 65,
     "permission_readback": "owner only",
     "separate_environment_launch_tested": false
+  },
+  "phase_observation_trial": {
+    "button": 32767,
+    "poll_seconds": 1,
+    "diagnostic_audit": true,
+    "binary_sha256": "315377575c772c70f3844391a52babee20fe6b8a526602f524e77c5e351364f7",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "display_regions": [
+      [
+        160,
+        0,
+        320,
+        120
+      ],
+      [
+        136,
+        128,
+        190,
+        220
+      ]
+    ],
+    "return_verified": true,
+    "elapsed_to_observed_return_seconds": 51.43324346300051,
+    "frame": "frame-046.png",
+    "phase_observation_seconds_after_press": {
+      "begin": 5.779679814000701,
+      "end": 42.8508048850008
+    },
+    "phase_poll_seconds": 0.05
   }
 }

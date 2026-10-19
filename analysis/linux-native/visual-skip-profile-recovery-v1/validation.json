@@ -1,0 +1,22 @@
+{
+  "schema": "srw-profile-recovery-delivery-v1",
+  "host_validation": "pass",
+  "source_contract_recheck": "pass",
+  "saved_commit": "46a4de17cc1400cca7d75da91dd0191d1cf69164",
+  "prepared_manifest_sha256": "8d7b4a05003849e2bc5cf1bb4253d5be219ec814e415c4d93fd0dc63ee11c2d5",
+  "host_validation_sha256": "56b40340ada01bcbc230077bd23f21064cac5945165c0d0f18c29bdd9af8901f",
+  "host_test_log_sha256": "b03ca621f3d59953679055cef14a694305750ac4f59120e34300344f04ea735d",
+  "runtime_built": false,
+  "guest_executed": false,
+  "github_written": false,
+  "historical_coordinator_reproduced": false,
+  "authored_recipe_files": {
+    "profile-target.cmake": "74fee2f44d3a8630cc0768b175622127ae2fc14f0b39c27685dd1f19c7cf058f",
+    "README.md": "986bbed90d204a50b301b5c95b274dc2e02fbb48b1f28edc51a61af2b86068ac",
+    "run_host_tests.sh": "3e6ec65ba8086df6c3a49538e38782d3f17f02f8924dd9d59d39327d0d2b394b",
+    "saved-source-list.json": "84d81f345d5d1aab0776b8f9c36bb54968c8d25d365cbffa807e7e62926ca96e",
+    "test_recovery.py": "b4ee742d2153f6506d3b30ffced1d8f982cd9c760346a952d06ad1a7acc4a879",
+    "source-pins.json": "3ad58c4d7969def4ab33eb37da6205e12d41a79a4ed2b51875f1e39c910a41ba",
+    "prepare.py": "10823618f93ee2d2210a0879d6ec7d7ee626c020db92bbf8673f2800197e7ba9"
+  }
+}
