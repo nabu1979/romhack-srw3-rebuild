@@ -1,0 +1,30 @@
+{
+  "schema": "private-ordinary-saber-turn-run-v4",
+  "binary_sha256": "09352102dc300804f45477b80c4bafd9ebaae6554898142c0f51e192bb45c4dd",
+  "expected_generation": 1,
+  "initial_restore_requests": 0,
+  "exit_code": 86,
+  "failure": "RuntimeError: runtime exited",
+  "source_inputs_unchanged": true,
+  "source_cards_unchanged": true,
+  "host_events": [
+    "SRW_SFC_CARD_RUNTIME outcome=boot boot=1 generation=1 entropy_requests=1 guest_entries=0 publication=0 completed=0",
+    "SRW_SFC_CARD_RUNTIME outcome=guest-entry boot=1 generation=1 entropy_requests=1 guest_entries=1 publication=0 completed=0",
+    "SRW_SFC_CARD_RUNTIME rejected site=selection reason=lineage; no fallback"
+  ],
+  "card_events": [
+    "SRW_SFC_CARD outcome=load_completed boot=1 publication=0 completed=0 save=0 load=1 cancel=0 ring_unchanged=1"
+  ],
+  "selection_events": [
+    "SRW_SFC_SABER_SELECTION outcome=selected selected=1 start_pending=0 producer_pending=0 discarded=0",
+    "SRW_SFC_SABER_SELECTION outcome=start_pending selected=1 start_pending=1 producer_pending=0 discarded=0"
+  ],
+  "expected_card_lifecycle": true,
+  "ordinary_owned_battle_completed": false,
+  "normal_exit_after_battle": false,
+  "new_native_builds": 1,
+  "new_native_game_attempts": 1,
+  "guest_values_logged": false,
+  "result_publication": 0,
+  "assessment_not_success": true
+}
