@@ -1,0 +1,98 @@
+{
+  "schema": "srw-postrestore-phase-cpu-native-v1",
+  "binary_sha256": "cc3ece868e6ed40d4c9594008cfdba4b129809bf56e0ef11b52ff33ce6fe9d76",
+  "private_run": "private/visual-postrestore-phase-cpu-square001",
+  "result_sha256": "7aa2cd90bda7c7648f4c6953b301fb681675e04df74a66f1ad0eebc93c95b141",
+  "runtime_log_sha256": "11f056fcceffc057b41f437c7a2247c80d72c0458fdcfd4b1fb837eac2fdc0c8",
+  "success": true,
+  "postrestore_phase_cpu": {
+    "shutdown_ns": 7496221,
+    "map_setup_ns": 1501994699,
+    "map_publish_ns": 5371037,
+    "post_map_cleanup_ns": 12603685,
+    "clocks": 5,
+    "valid": 1,
+    "incomplete": 0,
+    "error": 0
+  },
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "semantic_events": [
+    "installed",
+    "second-resource-ready",
+    "restored",
+    "audio-cleanup",
+    "normal-terminal"
+  ],
+  "existing_fixed_sfc_publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "original_commit_completions": 1,
+  "original_wait_applications": [
+    96730
+  ],
+  "present_pending_observed": true,
+  "present_sequences": [
+    1,
+    2,
+    3
+  ],
+  "images_against_voice_baseline": {
+    "before-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "after-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+    },
+    "completed-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+    }
+  },
+  "host_timing_diagnostic_only": {
+    "cpu_seconds": 5.09,
+    "wall_seconds_lower": 5.021594384,
+    "wall_seconds_upper": 5.021796629,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 67822,
+    "end_read_duration_ns": 134423,
+    "process_cpu_ticks_delta": 509,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "exit_code": 0,
+  "quit_response": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "source_state_binary_fixture_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "protected_input_count": 1158,
+  "new_guest_logging": false,
+  "new_guest_reads": false,
+  "audio_cleanup_event": true,
+  "listening_verified": false,
+  "audio_backend": "dummy",
+  "conclusion": "Most measured post-restoration owner-thread CPU is inside the nested map-setup region before80/0C. These inclusive route intervals do not identify a device/function CPU bottleneck.",
+  "performance_improvement_claim": false
+}

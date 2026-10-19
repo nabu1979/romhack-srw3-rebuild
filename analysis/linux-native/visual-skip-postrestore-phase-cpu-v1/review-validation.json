@@ -1,0 +1,14 @@
+{
+  "schema": "srw-postrestore-phase-cpu-independent-review-v1",
+  "read_only": true,
+  "source_protected_hashes_verified": 11,
+  "build_protected_hashes_verified": 1158,
+  "prepared_outputs_and_binary_plan_object_map_verified": true,
+  "exact_original_source_inverse": true,
+  "guest_access_sequence_unchanged": true,
+  "five_clock_bound_including_failures": true,
+  "owner_thread_errno_timespec_overflow_checks": true,
+  "no_blocking_issue_found": true,
+  "reviewer_executed_tests_or_guest": false,
+  "interpretation": "Four inclusive owner-thread CPU intervals only; not exclusive GPU/CD attribution or elapsed wall time."
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "srw-postrestore-phase-cpu-bridge-v1",
+  "runs": [
+    {
+      "setting": "1",
+      "stdout": "PASS 308 bridge checks",
+      "summary_lines": 2
+    },
+    {
+      "setting": "0",
+      "stdout": "PASS 301 bridge checks",
+      "summary_lines": 0
+    },
+    {
+      "setting": "01",
+      "stdout": "PASS 301 bridge checks",
+      "summary_lines": 0
+    },
+    {
+      "setting": "",
+      "stdout": "PASS 301 bridge checks",
+      "summary_lines": 0
+    }
+  ],
+  "new_guest_execution": false,
+  "errno_preserved": true,
+  "fixed_fields_only": true,
+  "other_thread_zero_clocks": true,
+  "five_clock_bound": true
+}

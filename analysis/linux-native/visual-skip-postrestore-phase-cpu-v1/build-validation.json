@@ -1,0 +1,16 @@
+{
+  "schema": "srw-postrestore-phase-cpu-build-validation-v1",
+  "binary_sha256": "cc3ece868e6ed40d4c9594008cfdba4b129809bf56e0ef11b52ff33ce6fe9d76",
+  "compiled": 2,
+  "replaced": 2,
+  "reused": 467,
+  "linked": 469,
+  "O2": true,
+  "protected_inputs": 1158,
+  "protected_inputs_unchanged": true,
+  "hermetic_build": false,
+  "new_guest_logging": false,
+  "original_voice_settings_preserved": true,
+  "build_plan_sha256": "26dcf58cc69cb3343add44880770f3a6229f4ef906e1e4659bf23b75f2dce36b",
+  "object_map_sha256": "7be29b4ce2412ef1a78a3a9fba24a61b4e421d323cfcda3f5e41766c737295ad"
+}
