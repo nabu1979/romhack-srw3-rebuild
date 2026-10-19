@@ -1,0 +1,18 @@
+{
+  "trial": "run015-native-v2-player-square",
+  "binary_sha256": "11401131d9cdc645e8c89e41c32dd2dc3454f7ab97ecfc50f97eba8b1d382278",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "input_accepted": true,
+  "confirmed": true,
+  "calculation_admitted": false,
+  "branch_accepted": false,
+  "token_failure": "return_stack",
+  "skip_completed": false,
+  "return_verified": false,
+  "harness_failure": "Initial image-only detector matched an intermediate map before battle. The 1.03-second candidate is invalid and is not skip elapsed time.",
+  "test_state_10": "Saved intermediate state, not a validated post-battle checkpoint.",
+  "fix": "Subsequent Square trial requires branch+commit audit and image review. First explicit token failure stops the trial.",
+  "exit": {
+    "returncode": 0
+  }
+}

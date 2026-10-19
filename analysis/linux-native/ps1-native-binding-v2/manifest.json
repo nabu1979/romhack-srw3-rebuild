@@ -1,0 +1,38 @@
+{
+  "schema": "srw-ps1-native-binding-v2",
+  "runtime_tested": false,
+  "v1_unchanged_verified": true,
+  "legacy_finish_called": false,
+  "input_adapter_version": 2,
+  "runtime_target": "player slot06; enemy slot07 external-prefix admission remains unsupported",
+  "test_modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "checks_per_mode": 2069,
+  "finite_openbios_windows": 3,
+  "lazy_first_prompt_pin": true,
+  "fixed_anchor_and_live_provenance_separate": true,
+  "finite_e8_operand": "0x80017010",
+  "rearm": "original commit receipt, outer script pop, pinned independently authenticated next prompt with fresh release/press",
+  "files": {
+    ".gitignore": "009cc4363443bb6c55e9696e6d639c4b82b6d4b5a96bf9e24dbfbf42897a25c6",
+    "OPENBIOS_VARIANTS.md": "3abee58382bcdf19a494280da5fc256cfb6d932a19ad41aed813d4d38cf6db40",
+    "README.md": "b65cc21d3884a481973ae949c502bcc39d6e9d90c8c73e42729dac6103360c5d",
+    "RUN014_FINDINGS.md": "159b93ccc2d90e8c0763a43062d13628fb8b71a859583f2d369ccccf6221634f",
+    "make_source_pins.py": "30338ee9bb4a8049f455ac81ca422f9ae37414ab217bcbc11542066a76cc8463",
+    "native_binding.cpp": "98cbc5ce26167a3ed2447ed56a1ace85dfcd53a654b3fe8592b6a58f23b7cb20",
+    "native_binding.h": "26b2b45468df25a185370e96cf7f57698ad9e4ac0b754d36f3f428dedbddff99",
+    "native_bridge.cpp": "12b5b5fa6a79117ee783c6bffc4e7c959a04940f47574cca73c820471cba81e8",
+    "native_source.cpp": "338e5383718db93bedd4eaf2a0176e90c998135470ea6c6d516d0421c000951c",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "run_tests.sh": "71d9ee6381e3c3caeaac69a97147aff338c21a69c4d9b4e5d376c5686bcad461",
+    "sha256.h": "bf82f795fa7d57ae5c16b2d57df2e3d3e4c811debd2a489e272cfff546d2dcac",
+    "source_pins.h": "f363f822af864714cbedb8c61e50e417530820c4a9dae24b944f47825988a7f5",
+    "source_pins.json": "a2c118eda1551d2b363f74bcb302282c9d822124d13532fa93ec37d6d4121d1b",
+    "test_binding.cpp": "dd04909eeb7cbd8f75df8c0637f2409a9d87f2fe8b1c0ad7c655f9bf65c2755f"
+  }
+}

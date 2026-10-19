@@ -1,0 +1,44 @@
+{
+  "schema": "srw-ps1-native-binding-v3",
+  "runtime_tested": false,
+  "v1_v2_unchanged_verified": true,
+  "input_adapter_version": 2,
+  "runtime_target": "player slot06; enemy slot07 external-prefix admission remains unsupported",
+  "test_modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "checks_per_mode": 2630,
+  "finite_e8_operand": "0x80017010",
+  "finite_e7_owner": "pending exact E8/FFF5-created top frame only",
+  "finite_e7_dispatcher": "0x800c1f00",
+  "finite_e7_subhandler": "0x800c21a4",
+  "added_table_pin": {
+    "address": "0x80122ca8",
+    "size": 4
+  },
+  "new_guest_logging": false,
+  "new_generated_sites": false,
+  "legacy_finish_called": false,
+  "files": {
+    ".gitignore": "009cc4363443bb6c55e9696e6d639c4b82b6d4b5a96bf9e24dbfbf42897a25c6",
+    "OPENBIOS_VARIANTS.md": "3abee58382bcdf19a494280da5fc256cfb6d932a19ad41aed813d4d38cf6db40",
+    "README.md": "311bd40c0758c64f6837dab32cf45fa17fc6ae1755b527f1db37c9c6515fc647",
+    "RUN014_FINDINGS.md": "159b93ccc2d90e8c0763a43062d13628fb8b71a859583f2d369ccccf6221634f",
+    "RUN015_FINDINGS.md": "37fc99d155d1be1d3fcb6c867001406ebf4e6719fd6b3096fca6a2ea8ae8fbc7",
+    "make_source_pins.py": "08fa17a0f3d0d6823e2992b583aee096d26e71f6c80a483ee47bb16704236530",
+    "native_binding.cpp": "2ec51b5e171be82d02cd5aff91e6ae5207067646db1b37366de2192034a725a4",
+    "native_binding.h": "d051fe59dc43dfa3f9c7d91d6d31d1c62f4486c7cf3c810c03296a9902873121",
+    "native_bridge.cpp": "12b5b5fa6a79117ee783c6bffc4e7c959a04940f47574cca73c820471cba81e8",
+    "native_source.cpp": "338e5383718db93bedd4eaf2a0176e90c998135470ea6c6d516d0421c000951c",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "run_tests.sh": "71d9ee6381e3c3caeaac69a97147aff338c21a69c4d9b4e5d376c5686bcad461",
+    "sha256.h": "bf82f795fa7d57ae5c16b2d57df2e3d3e4c811debd2a489e272cfff546d2dcac",
+    "source_pins.h": "7faab5b0e5be8709b7e09a6f8b9677b797ccaebbc3f0cce1bcc5985f1e21b943",
+    "source_pins.json": "a2c118eda1551d2b363f74bcb302282c9d822124d13532fa93ec37d6d4121d1b",
+    "test_binding.cpp": "be0e2b07068dfd3e23c1cada38dd843a2304eb40c1afbac8a9d35b0370fe80d4"
+  }
+}

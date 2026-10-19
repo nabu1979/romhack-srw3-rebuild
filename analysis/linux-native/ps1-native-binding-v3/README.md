@@ -1,0 +1,76 @@
+# PS1 native binding v3
+
+Runtime bridge for the original per-battle no-animation branch. This package is
+separate from the preserved v1 and v2. The current minimal stack correction is
+in [RUN015_FINDINGS.md](RUN015_FINDINGS.md). The earlier prelude proof boundary
+is retained and documented in [RUN014_FINDINGS.md](RUN014_FINDINGS.md).
+
+Build the same three translation units:
+
+- native_binding.cpp
+- native_source.cpp
+- native_bridge.cpp
+
+Use `../ps1-native-input-v2/native_input.cpp` and its include directory,
+`../ps1-native-no-animation-v1/no_animation.cpp`, the existing route-recipe
+notifications header, and the runtime include directory. No new external
+library is required. The four C ABI entry points and generated hook sites are
+unchanged. Do not link input v1 alongside input v2.
+
+The new source distinction retains fixed anchor authentication while explicitly
+marking unknown external prelude script provenance. Before changing any branch,
+the binding must reacquire the exact fixed calc/branch owner. All original
+prelude processing is retained. Unknown stack changes and unrelated interactive
+paths fail closed. The exact E8/FFF5 push now creates a host-only frame receipt. Only E7/03 popping
+that owned top frame is recognized as the original dynamic return; its complete
+pop/publication contract and a new four-byte subhandler table pin are required.
+
+The first token discard reason is a fixed enum only. Audit remains opt-in through
+`PSX_SRW_NATIVE_SKIP_AUDIT=1`. There are no added guest-value logs, game writes,
+new observation sites, or host output-skip scope.
+
+## Rearm
+
+The original 89/05 native entry, native tail and VM return must all complete.
+Only then does the binding pass the authenticated same-token commit receipt to
+input v2's `watch_exit`. Original 11E94/08 must then pop the shared battle script
+with its exact SP/RA, prefix, depth, return operand and F000 return contract.
+The binding consumes that receipt before applying the former base-depth floor,
+and increments `completed` (meaning shared battle-script exit, not map readiness).
+
+Input retains its lock after this exit. Only a later independently authenticated
+51/52 prompt with pinned live script and prefix provenance opens a new input floor; it still requires a new release and Square
+press. Unrelated original VM activity cannot unlock it. The legacy `finish`
+map/menu-ready proof is never called or weakened. Restore, root change and
+cancellation invalidate ownership rather than carrying a receipt across timelines.
+
+## Source and tests
+
+The original BOOT/code pins, three exact OpenBIOS 16-byte finite variants and
+lazy first-prompt code certification are retained. OPENBIOS_VARIANTS.md documents
+the original evidence. Dynamic scenario-script provenance is intentionally not
+asserted or reconstructed. The branch still requires exact known anchors and
+normal native result/commit ownership.
+
+Run `sh run_tests.sh` for O0, O2, NDEBUG, UBSan and ASan host tests. The script
+reads private BOOT bytes for static hash checks only, and compiles no guest game
+code. Test binaries stay under this package's build directory. No game execution
+or GitHub write was performed for this package.
+
+## Explicit runtime coverage limit
+
+The existing enemy slot07 has a non-BOOT outer prefix slot. Current first-prompt
+and fixed-calc admission require pinned live-prefix provenance, so that fixture
+is not supported by this v3 contract. Synthetic enemy-profile tests use a pinned
+prefix and must not be reported as successful qualification of slot07. The
+current runtime validation target is player slot06. Supporting the original
+external enemy scene prefix requires a separately justified owner contract.
+
+The `completed` counter advances at the authenticated outer script exit; audit
+prints it on the next existing audit trigger (for example, a later fresh input
+acceptance). Commit completion by itself never implies that counter advanced.
+
+Validation: O0, O2, NDEBUG, UBSan and ASan each passed 2630 checks. Static
+pin regeneration matched. A separate read-only review found no blocking defect
+in the finite frame ownership or marker lifecycle. Actual game qualification is
+not claimed by these host tests.

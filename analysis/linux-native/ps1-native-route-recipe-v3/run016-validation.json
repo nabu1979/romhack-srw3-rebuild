@@ -1,0 +1,33 @@
+{
+  "route": "player",
+  "button": "square",
+  "binary_sha256": "8ba0f874514f9de8d372c672d5c6ac4905b7d61dd84b403fb0f15c718618433d",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "poll_seconds": 1,
+  "timeout_seconds": 180,
+  "return_candidate": false,
+  "image_review_required": true,
+  "comparison_regions": [
+    [
+      0,
+      0,
+      100,
+      120
+    ]
+  ],
+  "diagnostic_audit": true,
+  "request_discarded": "source_dynamic_script",
+  "trial": "run016-native-v3-player-square",
+  "input_accepted": true,
+  "confirmed": true,
+  "calculation_admitted": true,
+  "branch_accepted": true,
+  "commit_completed": false,
+  "skip_completed": false,
+  "return_verified": false,
+  "token_failure": "source_dynamic_script",
+  "exit": {
+    "returncode": 0
+  },
+  "qualification": "Original no-animation branch was accepted; subsequent source guard discarded the request before commit. No completed skip or resource equivalence claim. Harness terminated on first explicit failure."
+}
