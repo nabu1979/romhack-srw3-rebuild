@@ -1,0 +1,104 @@
+{
+  "status": "bounded PS1-only first nonlethal battle result agreement; not skip completion",
+  "date_utc": "2026-10-19",
+  "same_binary_sequential_single_trials": true,
+  "normal": {
+    "button": 57343,
+    "poll_seconds": 1,
+    "diagnostic_audit": false,
+    "binary_sha256": "315377575c772c70f3844391a52babee20fe6b8a526602f524e77c5e351364f7",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "display_regions": [
+      [
+        160,
+        0,
+        320,
+        120
+      ],
+      [
+        136,
+        128,
+        190,
+        220
+      ]
+    ],
+    "return_verified": true,
+    "elapsed_to_observed_return_seconds": 67.00567954000053,
+    "frame": "frame-064.png"
+  },
+  "square": {
+    "button": 32767,
+    "poll_seconds": 1,
+    "diagnostic_audit": false,
+    "binary_sha256": "315377575c772c70f3844391a52babee20fe6b8a526602f524e77c5e351364f7",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "display_regions": [
+      [
+        160,
+        0,
+        320,
+        120
+      ],
+      [
+        136,
+        128,
+        190,
+        220
+      ]
+    ],
+    "return_verified": true,
+    "elapsed_to_observed_return_seconds": 54.832006427000124,
+    "frame": "frame-050.png"
+  },
+  "scope_audit_trial": {
+    "begin": 1,
+    "normal_end": 1,
+    "cancel": 0,
+    "wait_applications": 127223,
+    "next_battle_circle_animation_visible": true,
+    "next_battle_return": "map experience display"
+  },
+  "matching_existing_schema_metrics": {
+    "enemy": {
+      "hp": 474,
+      "en": 91,
+      "morale": 101,
+      "level": 4
+    },
+    "gm": {
+      "hp": 564,
+      "en": 80,
+      "morale": 101,
+      "level": 2,
+      "selected_ammo": 7
+    },
+    "damage": [
+      336,
+      326
+    ],
+    "result_flags": [
+      3,
+      2
+    ],
+    "known_actor_id_row_and_map_commit_bits_match": true
+  },
+  "metric_source": "analysis/linux-native/sfc-owned-trial/owned_trial.cpp at fb283c2a07e3f9ca41c77047aac7354097828558; only existing PS1 field layout used, no SFC implementation",
+  "limitations": [
+    "Polling overhead included, one trial each, not device performance",
+    "54.8-second dark wait remains, not finished skip",
+    "Only enemy normal hit/noncritical/nonlethal attack with counter; primary other outcomes still rejected",
+    "RAM has 1002 differing bytes, VRAM/audio/device states differ; unclassified differences not declared harmless",
+    "Experience, funds, RNG and future equivalence not established",
+    "Physical audio and portable controller not tested"
+  ],
+  "backup": {
+    "file": "SRW3_private_recovery_linux_x86_64_20261019_1104UTC.zip",
+    "bytes": 84976536,
+    "sha256": "3f7206b72605205fc31cccab4a2db1537350fbe22c61772c0f0f540abf840982",
+    "redownload_verified": true,
+    "crc_and_payloads_verified": 64,
+    "archive_entries": 65,
+    "permission_readback": "owner only",
+    "separate_environment_launch_tested": false
+  }
+}

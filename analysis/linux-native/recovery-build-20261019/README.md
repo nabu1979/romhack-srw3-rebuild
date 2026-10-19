@@ -158,3 +158,46 @@ manifest. Restore these files to the workspace's `dependencies/` directory.
 The authenticated index provenance and prerequisites are explained there. It is
 not a complete portable system image. Never execute package maintainer scripts
 or modify system configuration as part of this recipe.
+
+
+## Fresh PS1 battle and one-battle skip checkpoint (2026-10-19)
+
+The recovered baseline completed the first episode-one enemy attack against
+Hayato/GM. A new slot07 test checkpoint was made at its reaction menu; source
+media, old saves, and old validation results were not overwritten. With the
+wait-recovery candidate, press **Square once at the reaction menu instead of
+Circle**. Pressing Circle first starts an ordinary battle and is not this test.
+
+The corrected single-Square trial recorded accepted=1, begin=1, normal_end=1,
+cancel=0 and 127,223 guarded wait applications. It returned to the next reaction
+menu. Normal and skipped results agreed on the visible GM HP564/900, EN80,
+morale101. Existing-schema static comparison of the two generated test states
+additionally agrees on both damage records, both participants' HP/EN/morale/
+level, selected GM ammunition and known commit map flags. These are a bounded
+nonlethal, normal-hit enemy attack/counter case, not complete battle coverage.
+The following battle was started with Circle: animation was visible and it
+returned to the map experience display, without a second scope begin.
+
+The same candidate binary is now compared sequentially with audit disabled,
+identical fixture/settings and ordinary controls. See `battle-validation.json`
+for the measured display-return times and limitations. Screenshot polling is
+included in those times; no physical-device performance claim is made.
+`compare_battle_controls.py` is the reproducible bounded normal-control harness.
+
+A private recovery backup is saved under the existing approved SRW Drive folder:
+`SRW3_private_recovery_linux_x86_64_20261019_1104UTC.zip`.
+Its 84,976,536 bytes have SHA256
+`3f7206b72605205fc31cccab4a2db1537350fbe22c61772c0f0f540abf840982`.
+Full redownload, ZIP CRC and all 64 payload checksums passed (65 archive entries).
+It includes three executable builds, OpenBIOS/required notices, slots01/07/08,
+stopped test cards, reference images, approved Debian runtime dependencies and
+restoration instructions. Permission readback remains owner-only. Byte recovery
+and local dependency resolution were checked, not a separate-machine launch.
+No game media or generated game C/binaries/states are included in this repo.
+
+Remaining acceptance: player-initiated attacks, misses/critical/lethal branches,
+audio cleanup on real output, and portable-device controller behavior. The
+current primary normal-hit/nonlethal restriction is deliberate and retained;
+unsupported cases must remain normal rather than be silently called skipped.
+SFC battle integration remains paused. Complete the PS1-preserving skip first,
+then investigate all-map data correspondence and let the owner decide the rest.
