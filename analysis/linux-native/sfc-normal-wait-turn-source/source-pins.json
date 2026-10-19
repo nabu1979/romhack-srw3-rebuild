@@ -1,0 +1,60 @@
+{
+  "schema": "normal-wait-enemy-source-pins-v1",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-attack-token-v7/action_token.cpp": "28cb95bde312d8d5ba25f3eaa4aef94b8d70db7da3df5acb2014d30f7eaeeb3b",
+    "public/sfc-normal-attack-token-v7/action_token.hpp": "51de87059da56e50a8a93da7ec74ef45ab033769d56d791769742dc89ec81e4b",
+    "public/sfc-normal-attack-token-v7/test_action_token.cpp": "3830ac12311ee1e27d484ea8872b632a3c68e2d002b9bbcc3c8f22febbea7bfa",
+    "public/sfc-normal-attack-token-v7/feed_tests.py": "82868a1a29ee0c68c68261433bc72fd7af3909a01260bd4a1c84f192f49a5390",
+    "public/sfc-normal-dispatch-contract-v3/source_model.py": "1bca6f811cb91260a4dac07b0f55bd2c87ee0820ae9a375b02b4085fa213b924",
+    "public/sfc-normal-dispatch-contract-v3/evaluation.json": "5ca6ca83b36a3e8dba21d6faf1860c6d326ce6414e7e8d25770cae99aed6713c",
+    "public/sfc-normal-move-action-source/evaluation.json": "19b90d6e73271446557dfd0598ce4ca787d468b1d5460a50308fe81af848ccd7",
+    "public/sfc-normal-move-effects-source/concrete_source.py": "329bd80849877ff0ebff20c7229f4a676d7e571025f228d728e4adb4bbbf3da1",
+    "public/sfc-production-action-runtime-v7/runtime_bridge.cpp": "677f3120556cff96e272d395011fdbaf63290dac26f22b42ccda1aa1df6d0bdc",
+    "public/sfc-owned-trial/prepare_owned_source.py": "30ae0aeee6c09b35947c3c3c2da9e7db69e0cddaef0a50d8245f3a18ddd36059"
+  },
+  "spans": [
+    {
+      "name": "Wait logical branch",
+      "begin": "0x80011204",
+      "end_exclusive": "0x8001127b",
+      "sha256": "bbc559d443a0a0f318290e43b7a24c26a62f1c6a848b4a6f633771f20ce99e7e"
+    },
+    {
+      "name": "ordinary enemy call chain",
+      "begin": "0x80017350",
+      "end_exclusive": "0x80017429",
+      "sha256": "5f55af2841828e8c4eed1878f6e4a191baaa11fb484aae4ab319dd239aa3c0d6"
+    },
+    {
+      "name": "selection and common producer script",
+      "begin": "0x80011ba5",
+      "end_exclusive": "0x80011f51",
+      "sha256": "06d6ea1b11d0a1afd695b2e58b718947edda5230c1e4b4f8ffca20a023b8441b"
+    },
+    {
+      "name": "menu selection mapper",
+      "begin": "0x8006aec8",
+      "end_exclusive": "0x8006af08",
+      "sha256": "d000ba31d8d958a76340e8e976a898c9c40f00749f93e30d174245d00277a8f3"
+    },
+    {
+      "name": "D1 dispatcher helpers",
+      "begin": "0x800b2040",
+      "end_exclusive": "0x800b20b0",
+      "sha256": "161ada8ed9654fbebea10d6477b5df52863735784efc7e649d919bfadeb8784e"
+    },
+    {
+      "name": "manual selected weapon writer",
+      "begin": "0x80093bc4",
+      "end_exclusive": "0x80093c88",
+      "sha256": "d73bc5fd28ac4d8b9ff8ac75207e869852a071a4591ec2caf5511e8846a241fe"
+    },
+    {
+      "name": "ordinary subdispatch",
+      "begin": "0x80122760",
+      "end_exclusive": "0x8012279c",
+      "sha256": "3f79d02dcc107b5209dc676bbc1e571dc6ba377412f00e3d372a3c1663e8e57c"
+    }
+  ]
+}

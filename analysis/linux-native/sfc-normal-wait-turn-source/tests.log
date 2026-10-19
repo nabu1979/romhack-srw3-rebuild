@@ -1,0 +1,18 @@
+{"all_ai_routes_proven": false, "battle_authority": false, "guest_execution": false, "save_inputs": false, "source_checks": 27}
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.022s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.021s
+
+OK
+=== Wait revocation debug ===
+PASS 1316 synthetic Wait-revocation checks; unchanged frozen v7; no battle authority
+=== Wait revocation optimized ===
+PASS 1316 synthetic Wait-revocation checks; unchanged frozen v7; no battle authority
+=== Wait revocation sanitized ===
+PASS 1316 synthetic Wait-revocation checks; unchanged frozen v7; no battle authority
+{"all_ai_routes_proven": false, "battle_authority": false, "guest_execution": false, "save_inputs": false, "source_checks": 27}

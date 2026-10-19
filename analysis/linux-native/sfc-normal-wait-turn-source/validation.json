@@ -1,0 +1,20 @@
+{
+  "schema": "normal-wait-enemy-source-validation-v1",
+  "source_checks": 27,
+  "source_tests_per_mode": 4,
+  "python_modes": [
+    "normal",
+    "optimized"
+  ],
+  "host_checks_per_mode": 1316,
+  "host_modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan UBSan"
+  ],
+  "native_execution": false,
+  "runtime_changes": false,
+  "save_inputs": false,
+  "battle_authority": false,
+  "all_enemy_routes_proven": false
+}
