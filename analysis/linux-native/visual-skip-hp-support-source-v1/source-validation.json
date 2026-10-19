@@ -1,0 +1,114 @@
+{
+  "schema": "srw-hp-support-source-v1",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "linked_object_map_sha256": "a59b414e6caa01a06b3f0dd8229f8cfcd3ff1dbc14ae416098bbf669f9c32412",
+  "original_sources": {
+    "private/project/generated/SLPS_025.30_full_117.c": {
+      "sha256": "9b786efa6b2454ccb1ef070c602c98c9938bb196bc7b175b8638ba8455ff6efa",
+      "functions": {
+        "8005B130": {
+          "body_sha256": "73ccb70f8b89865a4ce6a82a19b435ff1431f245ee8c8efbaa8dde9c202b8da8",
+          "instruction_comments_matched": 8
+        },
+        "8005B154": {
+          "body_sha256": "7a813d46d61f74b02238528a6ba2da6c2e057106aa37de8513eda2e395591b7e",
+          "instruction_comments_matched": 11
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_122.c": {
+      "sha256": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+      "functions": {
+        "80069758": {
+          "body_sha256": "345aa460c54e05c862804fff659b06ec8fbdf143946a4636a052f3fb0f068d32",
+          "instruction_comments_matched": 5
+        },
+        "80069770": {
+          "body_sha256": "0526a48197c7d8d9e3618229c5eeed7a1917ff64c0f19f8ae8a717b982462e3b",
+          "instruction_comments_matched": 13
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_132.c": {
+      "sha256": "ae3af4e357b6c67f9f8e1960b97075831d3f4c22db03696bd180804079880fdb",
+      "functions": {
+        "800876B0": {
+          "body_sha256": "91a108dfdfae7c6a89fc23f6c2b609b36689fc2a2939b14bb63db5b16541d1cb",
+          "instruction_comments_matched": 22
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_155.c": {
+      "sha256": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+      "functions": {
+        "800CC274": {
+          "body_sha256": "63adbfd2e485e5c26b7f2311ba8bd5b4c10f07c4d6ef954e882c44eb87ebd428",
+          "instruction_comments_matched": 272
+        },
+        "800CC6F8": {
+          "body_sha256": "bb7dafbd99dd49c2aeb99d4f52178495b9c8e743e5edf9ea691445df0e29d7ba",
+          "instruction_comments_matched": 16
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_161.c": {
+      "sha256": "7430b0fa56d84ed112da4ca848ff05ef32ece19ad15bee10ac3321def4ebe43e",
+      "functions": {
+        "800DDC38": {
+          "body_sha256": "1c6e6188955c5a26546ea71fcdda2ce6c025662c18af748c2c94047f6bc5bb5d",
+          "instruction_comments_matched": 27
+        },
+        "800DDCB4": {
+          "body_sha256": "0dbe9b60c1593d2168aa1955d3aae532c4848dd9113179ff96ca7f951767f7ec",
+          "instruction_comments_matched": 9
+        }
+      }
+    }
+  },
+  "runtime_sources": {
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/visual-skip-semantic-prepared-v6/runtime/main.cpp": {
+      "sha256": "f7a74e571d64f7914a3e45ac0c6e756a035a63363a06d5fcf65f2dec26da643a",
+      "object_sha256": "6547114cf4de958789572eed3d42ec8332e27b723e65b6346530cdbd8e420f69"
+    },
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/private/psxrecomp-visual-wait-v2/runtime/src/memory.c": {
+      "sha256": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177",
+      "object_sha256": "06988e2e52600ee25e8512fd12ca0170db6b30ee8707194e678a3a874f9b522c"
+    },
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/psxrecomp/runtime/src/dirty_ram_interp.c": {
+      "sha256": "d3a10aa5e24106f2c3d6e28dc48e1c3d213492f5e653d68b9deff220f5fdcf5a",
+      "object_sha256": "b2519cf02cefad0d14d08706e9f99c5fddc05da01c14be074016cfd40036a4a5"
+    },
+    "/workspace/scratch/879b949cdddc/srw-linux-20261018/psxrecomp/runtime/src/overlay_loader.c": {
+      "sha256": "a8340b0b48e7706cfafe8c9561a5b8dfc276aa7525aaf6aac1f15b8530cad1aa",
+      "object_sha256": "3b012ffbb60306a1d5ff16eb4bd54bdf4c937c1c67cbca18d3df597b03d89bdc"
+    }
+  },
+  "exact_failed_support_member_not_established": true,
+  "new_guest_observation": false,
+  "instruction_comments_matched_total": 383,
+  "static_address_checks": {
+    "count": 6,
+    "aligned_4_and_allowed_range": true,
+    "outside_pinned_boot_text": true,
+    "distinct_page_count": 3,
+    "live_runtime_flags_not_inspected": true
+  },
+  "exact_store_anchors": {
+    "8005B144": {
+      "all_comment_occurrences_match_boot": true,
+      "source_occurrences": 1
+    },
+    "8005B170": {
+      "all_comment_occurrences_match_boot": true,
+      "source_occurrences": 1
+    },
+    "800CC534": {
+      "all_comment_occurrences_match_boot": true,
+      "source_occurrences": 2
+    },
+    "800CC71C": {
+      "all_comment_occurrences_match_boot": true,
+      "source_occurrences": 1
+    }
+  }
+}

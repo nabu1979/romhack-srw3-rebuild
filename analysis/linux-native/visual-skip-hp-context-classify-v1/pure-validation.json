@@ -1,0 +1,37 @@
+{
+  "schema": "srw-hp-context-pure-v1",
+  "original_predicate_erasure_identical": true,
+  "entire_guest_reader_selector_body_identical": true,
+  "no_additional_guest_reads_or_value_output": true,
+  "maximum_first_nonzero_classifications": 2,
+  "clock_reads_added": 0,
+  "real_devices_not_simulated": true,
+  "tests": [
+    {
+      "mode": "o0",
+      "core": "PASS identical original decisions/state and bounded category order, 13132 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "o2",
+      "core": "PASS identical original decisions/state and bounded category order, 13132 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "sanitized",
+      "core": "PASS identical original decisions/state and bounded category order, 13132 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    }
+  ],
+  "prepared_manifest_sha256": "5f54f15d51c692dfd7ef464d88947a3b503196057a150b1d45d688afeca9e7f1",
+  "authored": {
+    "collect_validation.py": "b4aa91bc2ab077f8ec93e128fca4d8d31a59e1b33270462099e6a29001d7f16e",
+    "archive_trials.py": "0343f12ad7aca0e6556b8366d43a02a2dbc5ae3f2eb2b1dcc7f7e9e72fdefdc0",
+    "prepare.py": "ffb88ee46a9ad14896f8adade1fcf1b7ae10263e5b3c0e4caf687210f41d0186",
+    "test_core.cpp": "718b46e9fb16e0cfb865b0430b5d0047e55a9b7a4990fdb92116a611a6fe4837",
+    "archive_build.py": "2d95ab8d117156265c83fca5833a14aaae83562eb8297dbab3365cfe347279d1",
+    "build_o2.py": "dcdd6d469d444e74c2cf953d685bf0766894c5c8950e08368e9699429df781e4",
+    "test_prepare.py": "ee996af190d5b07db7bbd50cbeab044017c468b948916c7a127e39320a0f5edb",
+    "run_trial.py": "b17b9c52ad5e62f0bd6d9b9bf3ad545314fbb87253dee3452984b8cffe6fa964"
+  }
+}

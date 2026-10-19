@@ -1,0 +1,19 @@
+{
+  "schema": "srw-hp-support-source-publication-v1",
+  "date_utc": "2026-10-19",
+  "files": {
+    "README.md": "6fafad371efef304d1e5980ff9e75b4ee7783b37ba4cd02ab5cb05ebff228aac",
+    "source-validation.json": "2a5a89c1a23b993e05a6fc13b71365171a8b43670aebac0757f6dd175d3efa82"
+  },
+  "frozen": true,
+  "source_only": true,
+  "exact_support_failure_not_established": true,
+  "partial_twenty_calls_one_side_retained": true,
+  "no_guard_changes_or_further_diagnostics": true,
+  "mode_zero_mode_one_documentation_correction_only": true,
+  "independent_read_only_review_no_must_fix": true,
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false
+}

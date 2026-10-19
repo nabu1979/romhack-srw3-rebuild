@@ -1,0 +1,111 @@
+{
+  "schema": "srw-hp-context-native-v1",
+  "date_utc": "2026-10-19",
+  "diagnostic_trial_count": 1,
+  "result_sha256": "0ba2b08777f4ea734c3051df64418b4507d60212a9db4014b8759bf29ecb74f3",
+  "runtime_log_sha256": "f544725c3c5dc594b2e3da6fe8c4dc845ba4cfaa956a278fd94f8bf7941606dc",
+  "binary_sha256": "ab8258537ba777da831b7b56b34d65331b73da6a88c0b79e0de129f5f34777fd",
+  "copied_profile_sha256": "fe0b359e36552018f651731e221893d8a4ce8f3c03c29e31dee59010899fea8d",
+  "prior_partial_trial_result_sha256": "5199e1ebe8360922112155d267e30d3c17ed85a32007566e176a14b5d50a5685",
+  "build_plan_sha256": "f491959a3525267748e7ded004a96ab467dde5939534809c3454b297816137c0",
+  "protected_input_count": 1685,
+  "all_protected_inputs_and_copied_resources_unchanged": true,
+  "original_harness_success": false,
+  "full_two_side_goal_met": false,
+  "functional_result_cleanup_presentation_checks_pass": true,
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "original_outcome_and_commit_identical": true,
+  "semantic_lifecycle_identical": true,
+  "added_original_calls": 20,
+  "completed_sides": 1,
+  "classification": {
+    "support": 1,
+    "task": 0,
+    "phase": 0,
+    "scene": 0,
+    "frame": 0
+  },
+  "maximum_classifications": 2,
+  "new_guest_reads": 0,
+  "new_guest_value_output": false,
+  "classification_clock_reads": 0,
+  "host_timing_diagnostic_only": {
+    "cpu_seconds": 3.64,
+    "wall_seconds_lower": 3.583839233,
+    "wall_seconds_upper": 3.583991302,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 80311,
+    "end_read_duration_ns": 71758,
+    "process_cpu_ticks_delta": 364,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "performance_comparison_claim": false,
+  "images_vs_frozen_partial_trial": {
+    "before-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": true,
+      "difference_bbox": null,
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "new_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "after-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": true,
+      "difference_bbox": null,
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+      "new_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+    },
+    "completed-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": false,
+      "difference_bbox": [
+        447,
+        265,
+        513,
+        341
+      ],
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018",
+      "new_sha256": "cf2c23769b5e2c934c2ce78d5b6993c975048a0555b9cbda8176c4b01e3e87d5"
+    }
+  },
+  "next_prompt_visually_verified": true,
+  "next_prompt_stats": "GM HP575/900 EN80/80",
+  "process_exit_code": 0,
+  "quit_acknowledgement_success": false,
+  "audio": {
+    "original_cleanup_event": true,
+    "voice_omission_count": [
+      4
+    ],
+    "settings_changed": false,
+    "dummy_sdl_audio": true,
+    "audible_validation": false
+  },
+  "limits": [
+    "Support combines the two original callback-slot checks and six existing plain-word queries. Its exact failing member and the side are not recorded.",
+    "Task/phase/scene/frame and later queue/publication/display were short-circuited for the rejected opportunity; zero counters do not prove those fields passed.",
+    "No gate or HP575 constant was changed. The original40/2 harness remains false.",
+    "The maximum two-opportunity classification is the final agreed context split; no automatic further subdivision.",
+    "This diagnostic trial is not a speed comparison or a whole guest/device/IRQ-state equality proof."
+  ]
+}
