@@ -1,0 +1,31 @@
+{
+  "schema": "srw-voice-omit-pure-v1",
+  "tests": [
+    {
+      "mode": "o0",
+      "result": "PASS 25 isolated gate/CPS cases, 50 parent checks; synthetic host only"
+    },
+    {
+      "mode": "o2",
+      "result": "PASS 25 isolated gate/CPS cases, 50 parent checks; synthetic host only"
+    },
+    {
+      "mode": "ndebug",
+      "result": "PASS 25 isolated gate/CPS cases, 50 parent checks; synthetic host only"
+    },
+    {
+      "mode": "ubsan",
+      "result": "PASS 25 isolated gate/CPS cases, 50 parent checks; synthetic host only"
+    },
+    {
+      "mode": "asan",
+      "result": "PASS 25 isolated gate/CPS cases, 50 parent checks; synthetic host only"
+    }
+  ],
+  "exact_source_inverse": true,
+  "actual_authored_gate_and_actual_prepared_edge_tested": true,
+  "owner_health_stubbed": true,
+  "full_admission_not_proved_by_synthetic_fixture": true,
+  "guest_execution": false,
+  "prepared_manifest_sha256": "b90cbf93e55eae385466a58569193e33a410635bb50ac6fa9c0221103913ec51"
+}

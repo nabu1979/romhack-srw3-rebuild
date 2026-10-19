@@ -1,0 +1,18 @@
+{
+  "schema": "srw-voice-omit-review-v1",
+  "method": "Independent read-only review of original generated source, actual authored implementation and prepared output.",
+  "must_fix": [],
+  "verified": [
+    "Original source inverse and pinned hashes",
+    "Only one producer edge changed",
+    "Original RA/delay slot/flush retained",
+    "Constant local target selected before IRQ and reused",
+    "Callee temporary liveness closed through renderer pre-use chain",
+    "60-selection bound and once-only terminal report",
+    "Installed-only lifetime justified by genuine final FF and original callback retirement",
+    "Unintercepted calls retain original playback; actual request draining remains mandatory"
+  ],
+  "pure_test_note": "The final test extracts the actual prepared edge, then checks it equals the intended replacement exactly once.",
+  "guest_execution_by_reviewer": false,
+  "prepared_manifest_sha256": "b90cbf93e55eae385466a58569193e33a410635bb50ac6fa9c0221103913ec51"
+}

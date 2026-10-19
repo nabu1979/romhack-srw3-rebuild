@@ -1,0 +1,73 @@
+{
+  "schema": "srw-voice-omit-source-proof-v1",
+  "static_original_source_only": true,
+  "guest_execution": false,
+  "new_guest_reads": false,
+  "pins": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "private/project/generated/SLPS_025.30_full_115.c": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985",
+    "private/project/generated/SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "private/project/generated/SLPS_025.30_full_124.c": "e6623e24ae61f04f65524c6c72a00aceb0a51c32e9104f61153f8546bde609df",
+    "private/project/generated/SLPS_025.30_full_126.c": "c517fabaf1a4abb469c32eed8d63cbc8fa06a5813816d50a95295749eef6e4ae",
+    "private/project/generated/SLPS_025.30_full_155.c": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+    "private/project/generated/SLPS_025.30_full_158.c": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+    "private/project/generated/SLPS_025.30_full_159.c": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1"
+  },
+  "reviewed_ranges": {
+    "115": [
+      [
+        "0x80055410",
+        "0x80055468"
+      ]
+    ],
+    "122": [
+      [
+        "0x80069824",
+        "0x80069850"
+      ]
+    ],
+    "124": [
+      [
+        "0x8006f9ec",
+        "0x8006fa24"
+      ]
+    ],
+    "126": [
+      [
+        "0x80074818",
+        "0x80074870"
+      ]
+    ],
+    "155": [
+      [
+        "0x800cc6f8",
+        "0x800cc7a0"
+      ]
+    ],
+    "158": [
+      [
+        "0x800d3dec",
+        "0x800d4100"
+      ]
+    ],
+    "159": [
+      [
+        "0x800d7038",
+        "0x800d70c8"
+      ]
+    ]
+  },
+  "instruction_comment_occurrences": {
+    "115": 18,
+    "122": 7,
+    "124": 12,
+    "126": 19,
+    "155": 35,
+    "158": 171,
+    "159": 26
+  },
+  "unique_instruction_words_matched": 287,
+  "mismatches": 0,
+  "original_bytes_published": false,
+  "scope": "Producer/callee clobbers, renderer-before-use chain, terminal pointer and original cleanup; control-flow/liveness reasoning is documented separately."
+}

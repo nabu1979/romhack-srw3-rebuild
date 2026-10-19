@@ -1,0 +1,99 @@
+{
+  "schema": "srw-battle-voice-stop-static-design-v1",
+  "guest_execution": false,
+  "saved_state_read": false,
+  "new_guest_observation": false,
+  "runtime_changes": false,
+  "original_source_changes": false,
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "generated_shard_sha256": {
+    "115": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985",
+    "116": "05c194bb0d171a409dafce1f4f5d8a5df906d682363c902b1992c0443af0b733",
+    "117": "9b786efa6b2454ccb1ef070c602c98c9938bb196bc7b175b8638ba8455ff6efa",
+    "155": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+    "158": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+    "159": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1",
+    "160": "1cefdcab0dda9033392a442b91d255a66c8b2e301c7082d93d490c0c47939e02",
+    "161": "7430b0fa56d84ed112da4ca848ff05ef32ece19ad15bee10ac3321def4ebe43e",
+    "173": "643ee2de054b19bec84e2b7bdba81bc30176fedf09faabab333d026146258a80",
+    "174": "bf145f63e418051b692e76ed04aad0dcb25a14a0f972def0ce0260bf1e922972"
+  },
+  "reviewed_ranges_hex": [
+    [
+      "0x800554fc",
+      "0x800555d4"
+    ],
+    [
+      "0x80056cc4",
+      "0x80056d20"
+    ],
+    [
+      "0x80058bc8",
+      "0x80058d8c"
+    ],
+    [
+      "0x80059274",
+      "0x8005931c"
+    ],
+    [
+      "0x8005ab54",
+      "0x8005ae78"
+    ],
+    [
+      "0x8005b130",
+      "0x8005b188"
+    ],
+    [
+      "0x800cc580",
+      "0x800cc830"
+    ],
+    [
+      "0x800d3dec",
+      "0x800d4100"
+    ],
+    [
+      "0x800d7038",
+      "0x800d70c8"
+    ],
+    [
+      "0x800d7a14",
+      "0x800d7b60"
+    ],
+    [
+      "0x800daba8",
+      "0x800dacdc"
+    ],
+    [
+      "0x800dcf70",
+      "0x800dd0b8"
+    ],
+    [
+      "0x800fddf4",
+      "0x800fde14"
+    ],
+    [
+      "0x800fde5c",
+      "0x800fdf98"
+    ],
+    [
+      "0x800fe440",
+      "0x800fe860"
+    ],
+    [
+      "0x800fe99c",
+      "0x800fec1c"
+    ],
+    [
+      "0x800feee4",
+      "0x800ff2f0"
+    ]
+  ],
+  "unique_generated_instruction_comment_words": 1584,
+  "comment_word_mismatches": 0,
+  "dispatch_checks": {
+    "sdk_completion_interrupt_2_target_is_FE79C": true,
+    "sdk_ack_interrupt_3_target_is_FE69C": true,
+    "sdk_pause_ack_classification_is_one": true
+  },
+  "conclusion": "Current admission has no live voice to cancel. Future voice omission and full dialogue cancellation are different proposed semantics; neither is implemented. Live original 0E is conditional on exact request ownership and normal SDK/device completion."
+}

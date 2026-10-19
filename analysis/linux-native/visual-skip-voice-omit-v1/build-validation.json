@@ -1,0 +1,30 @@
+{
+  "schema": "srw-voice-omit-build-validation-v1",
+  "binary_sha256": "a16caebbb4ebfc7b4a7e5307d91c020b4b3ea7af355ffcfbdf077be58ddcce7e",
+  "compiled": 2,
+  "replaced": 2,
+  "reused": 467,
+  "linked": 469,
+  "O2": true,
+  "headers_unchanged": true,
+  "protected_inputs": 1600,
+  "protected_inputs_unchanged": true,
+  "original_binary_unchanged": true,
+  "original_objects_unchanged": true,
+  "original_sources_unchanged": true,
+  "original_resources_unchanged": true,
+  "copied_resources_verified": true,
+  "runtime_executed": false,
+  "hermetic_build": false,
+  "dependency_limitations": [
+    "Requires the pinned private base and all 469 original objects; only two translation units are rebuilt.",
+    "Requires the existing private/project/build Ninja graph, generated headers, private runtime headers, and sysroot.",
+    "Direct compiler/Ninja programs and explicit link files are hash-checked before and after the build; compiler subprograms, implicit system headers, startup objects, and implicitly resolved libraries are not exhaustively pinned.",
+    "The inherited link command uses host shared libraries, -ldl, and the existing sysroot rpath; transitive runtime dependencies are not bundled or exhaustively validated.",
+    "Build validation establishes hashes and object replacement only; it does not execute the binary or establish behavioral correctness."
+  ],
+  "build_plan_sha256": "8efd080919351736155610cdb8994017a253ba97686fa2b3f622d15b43456f5e",
+  "object_map_sha256": "2de74077d389e89761fda31dcbc99ae7c929f2815b0d8a35dfe3c5c7144ddf1d",
+  "protected_validation_sha256": "752c13ca239111aacbb51dd03f3bc92c7af68c5192d5d9d1a5c3662fac71994c",
+  "shard_compile_template_sha256": "3b943667b089fd352c25a3da3a8dc8224470edd394a0abefcb0b017edef31a89"
+}
