@@ -1,0 +1,98 @@
+{
+  "schema": "srw-map-setup-phase-cpu-native-v1",
+  "binary_sha256": "b9770da08099eb9c2094e8d96df31df84237ddfe6c0ef90476208fe4a5573738",
+  "private_run": "private/visual-map-setup-phase-cpu-square001",
+  "result_sha256": "a1d8c1fee3376aad9407a10bc3e88771d4b177eb29175e28a876b8510aaeb710",
+  "runtime_log_sha256": "6db030184160ee40a142a0a18c115492e27b2f1634f446e43864b6d3bb90f0b6",
+  "success": true,
+  "map_setup_phase_cpu": {
+    "initial_map_ns": 218159261,
+    "layout_setup_ns": 692693453,
+    "resource_sequence_ns": 524441753,
+    "final_map_ns": 102093161,
+    "clocks": 5,
+    "valid": 1,
+    "incomplete": 0,
+    "error": 0
+  },
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "semantic_events": [
+    "installed",
+    "second-resource-ready",
+    "restored",
+    "audio-cleanup",
+    "normal-terminal"
+  ],
+  "existing_fixed_sfc_publications": [
+    [
+      0,
+      3,
+      325
+    ],
+    [
+      1,
+      2,
+      357
+    ]
+  ],
+  "original_commit_completions": 1,
+  "original_wait_applications": [
+    96730
+  ],
+  "present_pending_observed": true,
+  "present_sequences": [
+    1,
+    2,
+    3
+  ],
+  "images_against_voice_baseline": {
+    "before-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "after-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+    },
+    "completed-present.png": {
+      "same_rgb_pixels": true,
+      "difference_bbox": null,
+      "sha256": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+    }
+  },
+  "host_timing_diagnostic_only": {
+    "cpu_seconds": 5.5,
+    "wall_seconds_lower": 5.445337873,
+    "wall_seconds_upper": 5.445559217,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 88994,
+    "end_read_duration_ns": 132350,
+    "process_cpu_ticks_delta": 550,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "exit_code": 0,
+  "quit_response": {
+    "ok": false,
+    "err": "emu busy or frozen"
+  },
+  "source_state_binary_fixture_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "protected_input_count": 1158,
+  "new_guest_logging": false,
+  "new_guest_reads": false,
+  "audio_cleanup_event": true,
+  "listening_verified": false,
+  "audio_backend": "dummy",
+  "conclusion": "Inclusive owner-thread CPU is distributed across original map layout reconstruction and later resource request/decode/install sequence. No single device/function CPU attribution or removable-wait claim follows.",
+  "performance_improvement_claim": false
+}

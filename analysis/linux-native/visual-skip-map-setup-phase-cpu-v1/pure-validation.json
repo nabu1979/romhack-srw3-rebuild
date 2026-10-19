@@ -1,0 +1,109 @@
+{
+  "schema": "srw-map-setup-phase-cpu-pure-v1",
+  "exact_source_inverse": true,
+  "guest_read_lexical_sequence_preserved": true,
+  "tests": [
+    {
+      "mode": "o0",
+      "test": "counter",
+      "result": "PASS 28 bounded map phase CPU checks"
+    },
+    {
+      "mode": "o0",
+      "test": "integration",
+      "result": "PASS 701 actual decoder map phase checks; synthetic fixture only"
+    },
+    {
+      "mode": "o0",
+      "test": "regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "o0",
+      "test": "old_regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "o2",
+      "test": "counter",
+      "result": "PASS 28 bounded map phase CPU checks"
+    },
+    {
+      "mode": "o2",
+      "test": "integration",
+      "result": "PASS 701 actual decoder map phase checks; synthetic fixture only"
+    },
+    {
+      "mode": "o2",
+      "test": "regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "o2",
+      "test": "old_regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "ndebug",
+      "test": "counter",
+      "result": "PASS 28 bounded map phase CPU checks"
+    },
+    {
+      "mode": "ndebug",
+      "test": "integration",
+      "result": "PASS 701 actual decoder map phase checks; synthetic fixture only"
+    },
+    {
+      "mode": "ndebug",
+      "test": "regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "ndebug",
+      "test": "old_regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "ubsan",
+      "test": "counter",
+      "result": "PASS 28 bounded map phase CPU checks"
+    },
+    {
+      "mode": "ubsan",
+      "test": "integration",
+      "result": "PASS 701 actual decoder map phase checks; synthetic fixture only"
+    },
+    {
+      "mode": "ubsan",
+      "test": "regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "ubsan",
+      "test": "old_regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "asan",
+      "test": "counter",
+      "result": "PASS 28 bounded map phase CPU checks"
+    },
+    {
+      "mode": "asan",
+      "test": "integration",
+      "result": "PASS 701 actual decoder map phase checks; synthetic fixture only"
+    },
+    {
+      "mode": "asan",
+      "test": "regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    },
+    {
+      "mode": "asan",
+      "test": "old_regression",
+      "result": "PASS 1834 checks; synthetic CPU/RAM events, no guest execution"
+    }
+  ],
+  "guest_execution": false,
+  "prepared_manifest_sha256": "a4a833f5d0b297a6b8e12a86584497067fe2b1df593e8a130ac8e143b1df0ed7"
+}

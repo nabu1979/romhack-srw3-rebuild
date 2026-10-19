@@ -1,0 +1,19 @@
+{
+  "schema": "srw-map-setup-phase-cpu-build-validation-v1",
+  "binary_sha256": "b9770da08099eb9c2094e8d96df31df84237ddfe6c0ef90476208fe4a5573738",
+  "compiled": 2,
+  "replaced": 2,
+  "reused": 467,
+  "linked": 469,
+  "O2": true,
+  "protected_inputs": 1158,
+  "protected_inputs_unchanged": true,
+  "hermetic_build": false,
+  "new_guest_logging": false,
+  "original_voice_settings_preserved": true,
+  "build_plan_sha256": "d36847d3cf3647eff794928c169be374c4103ee23e5c6971d9b000d9e5db4dcd",
+  "object_map_sha256": "0c9b1a9c0371c68a7baccc60b6640e708e99edd1a5863976d487368b549dd779",
+  "reproduction_prepared_manifest_identical": true,
+  "reviewed_prepared_relative_path": "private/visual-skip-map-setup-phase-cpu-prepared-v2",
+  "unused_prereview_binary_preserved": true
+}

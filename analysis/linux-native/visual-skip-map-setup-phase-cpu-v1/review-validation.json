@@ -1,0 +1,16 @@
+{
+  "schema": "srw-map-setup-phase-cpu-independent-review-v1",
+  "read_only": true,
+  "source_boundaries_and_dispatch_tables_verified": true,
+  "original_inner_push_pop_and_F000_verified": true,
+  "eighth_stack_word_directly_read": false,
+  "eighth_stack_word_claim": "source-inferred only",
+  "exact_original_source_inverse": true,
+  "guest_access_sequence_unchanged": true,
+  "five_clock_bound_including_failures": true,
+  "owner_thread_errno_timespec_overflow_checks": true,
+  "malformed_then_valid_candidate_issue_fixed": true,
+  "prepared_decoder_sha256": "7b7aeb81328c9a33c73669d5ebe4036b20a4a1f26db52f16ebb82f8d606a4855",
+  "no_blocking_issue_found": true,
+  "reviewer_executed_tests_or_guest": false
+}

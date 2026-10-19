@@ -1,0 +1,26 @@
+{
+  "schema": "srw-map-setup-phase-cpu-publication-v1",
+  "files": {
+    ".gitignore": "cac9b2270f3acc7fdcff18fbd2416bf2360a4dfb1bb49b28c2b29a103a1fb75e",
+    "README.md": "d0f279501d3d0b31194c445b1b15eaa8c6f85a241bc4f0e177b9d2560d4bbdf5",
+    "bridge-validation.json": "00a114ab7ee9288d0f9b4a2fa9eca7e58dc150937e20bfdeff421f123c41a51c",
+    "build-validation.json": "bc66b5a13f1f89b1d64715dee325bfa404c474e86bbe5f71b77a0d4470800bd1",
+    "build_o2.py": "a3a4391c20d9b70571e12c5413420f5e1c1977ee7f9589ab374dfe3d80f8d389",
+    "map_phase_cpu.h": "f4b9d33eb999e7162c3e25e39ae2d46f98e40d67e6d039a2304ec2af994b3481",
+    "native-validation.json": "8f9465c22957664ded4e34e6dc38aa6f17b7cb847b9e14bad4650edb9701de3e",
+    "prepare.py": "0c7604f7b7b9fa80318ab3d21689850a3ac4d0ce89c007efd6052d0f364c1aba",
+    "pure-validation.json": "e5896098530b4498e419601c20d0610bba2c1cdd660fea28ecb7828577dfe6b9",
+    "review-validation.json": "9e5b7035bc2187eac402482d2acd852c80c41967ee08a974b22ac890d1f876f8",
+    "run_trial.py": "a826d13a81b02002aff5afbcfb3cf2c81cfc8417a8ea937fac5125a9f7de4207",
+    "test_bridge.inc": "3e41564e4d3abeb4e68e063a158b16dba1ac9f936c29c387d8d382fea633f1ce",
+    "test_bridge.py": "3f088f5027d52253d0c1ddf5ae7f9dfe696338e6e8a6ec1d0faa50bdec916913",
+    "test_integration.inc": "dbcdb7c67c311a149f1c47784ade900e7774d1486baa3513a8cda2c160306bf5",
+    "test_phase_cpu.cpp": "2387ee46c0805e64fc0a6fe6b32ac251eb4c92873f2f6e4e480783596465ccef",
+    "test_prepare.py": "75a876b1aa385fe904bb842e066e56f2dc4e4093382d9d9361262b81fbe313d8"
+  },
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false,
+  "diagnostic_only": true
+}

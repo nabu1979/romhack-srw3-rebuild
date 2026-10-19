@@ -1,0 +1,23 @@
+#include "map_phase_cpu.h"
+#include <cstdio>
+#include <cstdlib>
+using namespace srw3::visual_game;
+static unsigned checks;
+static void check(bool b){++checks;if(!b)std::abort();}
+int main(){
+ MapSetupPhaseCpu c;MapSetupPhaseSummary s;unsigned reads=0;std::uint64_t now=100;
+ auto clock=[&](std::uint64_t& t)noexcept{++reads;t=now;now+=100;return true;};
+ c.begin(false);c.boundary(MapSetupBoundary::initial_map,clock);check(!c.finish(true,s)&&!reads);
+ c.begin(true);for(unsigned i=0;i<5;++i)c.boundary(static_cast<MapSetupBoundary>(i),clock);
+ check(c.finish(true,s)&&s.valid&&s.clock_reads==5&&reads==5&&!s.error&&!s.incomplete);for(auto v:s.cpu_ns)check(v==100);check(!c.finish(true,s)&&reads==5);
+ for(unsigned missing=0;missing<5;++missing){c.begin(true);reads=0;for(unsigned i=0;i<5;++i)if(i!=missing)c.boundary(static_cast<MapSetupBoundary>(i),clock);check(c.finish(true,s)&&!s.valid&&s.incomplete&&reads<=4);}
+ for(unsigned dup=0;dup<5;++dup){c.begin(true);reads=0;for(unsigned i=0;i<5;++i){c.boundary(static_cast<MapSetupBoundary>(i),clock);if(i==dup)c.boundary(static_cast<MapSetupBoundary>(i),clock);}check(c.finish(true,s)&&s.error&&!s.valid&&reads==dup+1);}
+ c.begin(true);reads=0;c.boundary(static_cast<MapSetupBoundary>(99),clock);check(c.finish(true,s)&&s.error&&reads==0);
+ c.begin(true);reads=0;c.boundary(MapSetupBoundary::initial_map,clock);check(c.finish(false,s)&&s.incomplete&&!s.valid&&reads==1);
+ c.begin(true);reads=0;auto fail=[&](std::uint64_t&)noexcept{++reads;return false;};c.boundary(MapSetupBoundary::initial_map,fail);for(unsigned i=0;i<5;++i)c.boundary(static_cast<MapSetupBoundary>(i),clock);check(c.finish(true,s)&&s.error&&reads==1&&s.clock_reads==1);
+ c.begin(true);reads=0;now=1000;c.boundary(MapSetupBoundary::initial_map,clock);now=0;c.boundary(MapSetupBoundary::layout_setup,clock);check(c.finish(true,s)&&s.error&&reads==2);
+ c.begin(true);reads=0;now=UINT64_MAX-4;auto large=[&](std::uint64_t& t)noexcept{++reads;t=now++;return true;};for(unsigned i=0;i<5;++i)c.boundary(static_cast<MapSetupBoundary>(i),large);check(c.finish(true,s)&&s.valid&&reads==5);for(auto v:s.cpu_ns)check(v==1);
+ c.begin(true);reads=0;c.boundary(MapSetupBoundary::initial_map,clock);c.invalidate();c.boundary(MapSetupBoundary::layout_setup,clock);check(c.finish(true,s)&&s.error&&reads==1);
+ c.begin(true);c.boundary(MapSetupBoundary::initial_map,clock);c=MapSetupPhaseCpu{};check(!c.finish(true,s));
+ std::printf("PASS %u bounded map phase CPU checks\n",checks);
+}
