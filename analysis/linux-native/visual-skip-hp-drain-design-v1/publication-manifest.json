@@ -1,0 +1,20 @@
+{
+  "schema": "srw-hp-drain-design-publication-v1",
+  "date_utc": "2026-10-19",
+  "files": {
+    "README.md": "e9bf20a9605688d5436398bca67542237a93b50bc737adda08e3decc59a70d0b",
+    "admission-addendum.md": "3e33b19936290e4eb8fbe889a9fd11d086acb301709be6bd91f5762293a35d2d",
+    "audit.md": "2a0307f9aba84bac3af1c955e3b61c182e5f1957983dc717387b3021a98fd6a3",
+    "pure-validation.json": "b543cba26a7214d6c2d2c3d9edad23fddb72a763ecc6105cbe9e55727ace053b",
+    "review.md": "dfef9dbc1c393bbebf47fc8405c10268a50d45348177b2c8eb85e5d7920a9106",
+    "run_pure.py": "dd253ae3e5e09ad4cabcefa1defc897a815989cfee519b55dae1a3c053df3885",
+    "test_original.c": "d9aea023924d728c2a1c2329719aa6477a0175369d4afcfcf7474e7ad2b16e90"
+  },
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false,
+  "runtime_executed": false,
+  "synthetic_original_leaf_test": true,
+  "no_live_irq_device_equivalence_claim": true
+}

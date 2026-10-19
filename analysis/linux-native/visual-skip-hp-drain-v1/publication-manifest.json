@@ -1,0 +1,43 @@
+{
+  "schema": "srw-hp-drain-publication-v1",
+  "date_utc": "2026-10-19",
+  "files": {
+    ".gitignore": "cac9b2270f3acc7fdcff18fbd2416bf2360a4dfb1bb49b28c2b29a103a1fb75e",
+    "README.md": "ffa7b8bff7e176e0f77c93532c7addbbf555a8db046ae5a313f68789f153ab4a",
+    "archive-validation.json": "e0751b8eee5d94d22c995408e39b3d1fe3aad2d6c47deeea2504ad7aa1a581ba",
+    "archive_build.py": "c016994ae255975c19916ff7aa6c0dc7e5da651cc813dca845c75b21ae2e9ff4",
+    "archive_trials.py": "80956345a3eed70466b40e8df8d18faf7f6ca3a4e1c86e4bedb915f742979721",
+    "build-validation.json": "68415c9be517a7a943c5949884df2c427adca192b9b65c3210f16b223beb9ec1",
+    "build_o2.py": "01cb1c838e670d4b23809cddc46f38030392f0a4486203dfafd0f4d50029e128",
+    "collect_validation.py": "2896d240d0d019cc45a50a172de4675702edef56d196a576e78686d8f944d656",
+    "drain_core.hpp": "0c6e1d192181f7a9f9d3120e2762b87cb6c2f4cbfc1fb357cd50e3179ad4a1de",
+    "drain_runtime.inc": "658b7d103f9e4c0f661f60992414961ba0fc69e06d3966bef1554c2b0a40df94",
+    "native-validation.json": "d20b491ec9c19d6838950369792497be5f5761a3f1a1e915bc75d231d09f9a80",
+    "prepare.py": "24337e61d6352f6adda469283cec67579856964038fd71eec0e2ad8eda12631c",
+    "pure-validation.json": "10bb027d3aa12292bf0de2ed9b5c51c0e534019004b06c94be3fdb909470e5ca",
+    "run_trial.py": "ae40d28b84ff3c56578b43df7bc9cd91ec69bb538b1b7438030d5f83d4e1c039",
+    "test_adapter.cpp": "cfdbf09a71b8facab3b5b2d04383d61192ac08e804938b17c474dfdfffefaf0e",
+    "test_prepare.py": "bd22b8fb01e32832e9392eb91083f378f654ff78798d6ac60e488e9bdb4580b5",
+    "trial_checks.py": "2316fd82446bf98f60310a683668870f35f0bb71ea036004954b92a514c37394",
+    "trials-archive-validation.json": "ed7c98def44402c17ed717205f9d2400b15ab5aab7bacd58a81ded2777a8bfc6"
+  },
+  "runtime_executed": true,
+  "fixed_three_sequential_same_binary_trials": true,
+  "planned_two_side_feature_pass": false,
+  "partial_application": {
+    "added_original_calls": 20,
+    "completed_sides": 1,
+    "expected_added_original_calls": 40,
+    "expected_completed_sides": 2,
+    "original_on_result_success_false_preserved": true
+  },
+  "battle_results_cleanup_and_presentation_checks_pass": true,
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false,
+  "private_archives_actually_restored_and_rehashed": true,
+  "new_guest_logging": false,
+  "audible_dummy_audio_limit": true,
+  "no_exact_device_timing_or_whole_state_equality_claim": true
+}

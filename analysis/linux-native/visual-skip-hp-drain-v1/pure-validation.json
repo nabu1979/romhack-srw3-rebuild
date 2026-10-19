@@ -1,0 +1,36 @@
+{
+  "schema": "srw-hp-drain-adapter-pure-v1",
+  "original_inverse": true,
+  "actual_authored_adapter_core_and_prepared_return_tested": true,
+  "original_caller_jal_used": true,
+  "host_memory_events_stubbed": true,
+  "real_pending_irq_and_cycle_timing_not_proved": true,
+  "tests": [
+    {
+      "mode": "o0",
+      "result": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "o2",
+      "result": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "sanitized",
+      "result": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    }
+  ],
+  "prepared_manifest_sha256": "a22d669d8e9289e43e28bb691647a51fcb652e84e819b995a00fac4a77803473",
+  "authored": {
+    "collect_validation.py": "2896d240d0d019cc45a50a172de4675702edef56d196a576e78686d8f944d656",
+    "test_adapter.cpp": "cfdbf09a71b8facab3b5b2d04383d61192ac08e804938b17c474dfdfffefaf0e",
+    "archive_trials.py": "80956345a3eed70466b40e8df8d18faf7f6ca3a4e1c86e4bedb915f742979721",
+    "prepare.py": "24337e61d6352f6adda469283cec67579856964038fd71eec0e2ad8eda12631c",
+    "archive_build.py": "c016994ae255975c19916ff7aa6c0dc7e5da651cc813dca845c75b21ae2e9ff4",
+    "drain_core.hpp": "0c6e1d192181f7a9f9d3120e2762b87cb6c2f4cbfc1fb357cd50e3179ad4a1de",
+    "drain_runtime.inc": "658b7d103f9e4c0f661f60992414961ba0fc69e06d3966bef1554c2b0a40df94",
+    "trial_checks.py": "2316fd82446bf98f60310a683668870f35f0bb71ea036004954b92a514c37394",
+    "build_o2.py": "01cb1c838e670d4b23809cddc46f38030392f0a4486203dfafd0f4d50029e128",
+    "test_prepare.py": "bd22b8fb01e32832e9392eb91083f378f654ff78798d6ac60e488e9bdb4580b5",
+    "run_trial.py": "ae40d28b84ff3c56578b43df7bc9cd91ec69bb538b1b7438030d5f83d4e1c039"
+  }
+}

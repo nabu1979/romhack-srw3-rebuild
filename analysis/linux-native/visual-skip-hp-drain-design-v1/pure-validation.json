@@ -1,0 +1,77 @@
+{
+  "schema": "srw-hp-drain-source-pure-v1",
+  "original_source_sha256": "9ceb52d31f726d2eb72f96b6cf6d454dcdb23eebe9ed8a62ee53158de0f2e760",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "original_leaf_sha256": "e76fd50a275c51f4a1a4b67a00970eb56d52e831bc83c7a5b9c002f9083133c9",
+  "instruction_comments_matched": 104,
+  "synthetic_memory_only": true,
+  "runtime_modified": false,
+  "cycle_and_irq_hooks": "all original sites retained; fake counting only, not cycle/IRQ timing proof",
+  "sanitizer_limitation": "shift-base disabled for original generated signed LUI expression; no new shift exception",
+  "modes": [
+    {
+      "mode": "o0",
+      "result": {
+        "completed_calls": 76108,
+        "full_ram_differentials": 34,
+        "fixed_calls": [
+          21,
+          21
+        ],
+        "u16_max_calls": [
+          40,
+          79
+        ],
+        "source_store_calls": 441040,
+        "source_irq_check_calls": 1386675,
+        "source_cycle_step_calls": 5992817,
+        "interrupted_full_ram_and_gpr_differentials": 568,
+        "foreign_writer_counterexamples": 2
+      }
+    },
+    {
+      "mode": "o2",
+      "result": {
+        "completed_calls": 76108,
+        "full_ram_differentials": 34,
+        "fixed_calls": [
+          21,
+          21
+        ],
+        "u16_max_calls": [
+          40,
+          79
+        ],
+        "source_store_calls": 441040,
+        "source_irq_check_calls": 1386675,
+        "source_cycle_step_calls": 5992817,
+        "interrupted_full_ram_and_gpr_differentials": 568,
+        "foreign_writer_counterexamples": 2
+      }
+    },
+    {
+      "mode": "sanitized",
+      "result": {
+        "completed_calls": 76108,
+        "full_ram_differentials": 34,
+        "fixed_calls": [
+          21,
+          21
+        ],
+        "u16_max_calls": [
+          40,
+          79
+        ],
+        "source_store_calls": 441040,
+        "source_irq_check_calls": 1386675,
+        "source_cycle_step_calls": 5992817,
+        "interrupted_full_ram_and_gpr_differentials": 568,
+        "foreign_writer_counterexamples": 2
+      }
+    }
+  ],
+  "authored": {
+    "run_pure.py": "dd253ae3e5e09ad4cabcefa1defc897a815989cfee519b55dae1a3c053df3885",
+    "test_original.c": "d9aea023924d728c2a1c2329719aa6477a0175369d4afcfcf7474e7ad2b16e90"
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "schema": "srw-hp-drain-native-validation-v1",
+  "date_utc": "2026-10-19",
+  "same_binary_three_sequential_trials": true,
+  "all_harness_expectations_pass": false,
+  "observed_battle_result_cleanup_and_presentation_checks_pass": true,
+  "hp_drain_feature": {
+    "planned_added_calls": 40,
+    "planned_completed_sides": 2,
+    "observed_added_calls": 20,
+    "observed_completed_sides": 1,
+    "two_side_goal_met": false,
+    "which_side_applied_not_recorded": true,
+    "unsupported_initial_occurrences_keep_original_path": true,
+    "partial_trial_original_success_false_preserved": true,
+    "reason_for_missed_side_not_established_by_this_trial": true
+  },
+  "execution_order": [
+    "normal",
+    "square_off",
+    "square_on"
+  ],
+  "results": {
+    "normal": {
+      "binary_sha256": "744611118cce94fb39566704e2a1eadc7ec1c5db93725fd64ec6349d15faa702",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": false,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        0,
+        0,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "wait_applications": [],
+      "semantic_events": [],
+      "semantic_lifecycle_pass": true,
+      "hp_drain_opt_in": true,
+      "hp_drain_rows": [],
+      "hp_drain_expectation_pass": true,
+      "palette4_installations": 0,
+      "voice_omission_counts": [],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "overlay_cache_enabled": false,
+      "new_guest_logging": false,
+      "before_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 1,
+        "wrote": 1
+      },
+      "completion_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 4,
+        "wrote": 1
+      },
+      "validation": {
+        "battle_result_cleanup_and_presentation_checks_pass": true,
+        "original_harness_success": true,
+        "hp_drain_harness_expectation_pass": true,
+        "partial_application_preserved": false
+      },
+      "temporary_run": "srw-hp-drain-normal001",
+      "result_sha256": "f357a0e7340e5fbf3153a0daef681d90065d2ddf88ab413879a30e2f9b6c1a01",
+      "runtime_log_sha256": "cda5b00dff4659da2f9ca5eb0e606e7d090c26775826faaac7a6aa6960716f64",
+      "image_sha256": {
+        "after-present.png": "f005daeb94be4914c19395f87ea2702c9f9ff32fa2b730ddcc632e3c37df31ce",
+        "animation-present.png": "157009c46b36cec8135849d1baf55cebf3b748bfedf5f95a9e3a4827c0796c2a",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      },
+      "copied_profile_sha256": "fe0b359e36552018f651731e221893d8a4ce8f3c03c29e31dee59010899fea8d"
+    },
+    "square_on": {
+      "binary_sha256": "744611118cce94fb39566704e2a1eadc7ec1c5db93725fd64ec6349d15faa702",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": false,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "wait_applications": [
+        53863
+      ],
+      "semantic_events": [
+        "installed",
+        "second-resource-ready",
+        "restored",
+        "audio-cleanup",
+        "normal-terminal"
+      ],
+      "semantic_lifecycle_pass": true,
+      "hp_drain_opt_in": true,
+      "hp_drain_rows": [
+        [
+          20,
+          1
+        ]
+      ],
+      "hp_drain_expectation_pass": false,
+      "palette4_installations": 1,
+      "voice_omission_counts": [
+        4
+      ],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "overlay_cache_enabled": false,
+      "new_guest_logging": false,
+      "host_timing": {
+        "cpu_seconds": 3.48,
+        "wall_seconds_lower": 3.460690201,
+        "wall_seconds_upper": 3.460904324,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 132850,
+        "end_read_duration_ns": 81273,
+        "process_cpu_ticks_delta": 348,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "before_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 1,
+        "wrote": 1
+      },
+      "held_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 1,
+        "wrote": 1
+      },
+      "held_scope": [
+        1,
+        0,
+        0
+      ],
+      "resumed_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 2,
+        "wrote": 1
+      },
+      "completion_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 3,
+        "wrote": 1
+      },
+      "validation": {
+        "battle_result_cleanup_and_presentation_checks_pass": true,
+        "original_harness_success": false,
+        "hp_drain_harness_expectation_pass": false,
+        "partial_application_preserved": true
+      },
+      "temporary_run": "srw-hp-drain-square-on001",
+      "result_sha256": "5199e1ebe8360922112155d267e30d3c17ed85a32007566e176a14b5d50a5685",
+      "runtime_log_sha256": "debd08483745cb38ba534278f13c48c777eba84bd8206192cfdccfbba8d6ec4c",
+      "image_sha256": {
+        "after-present.png": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018"
+      },
+      "copied_profile_sha256": "fe0b359e36552018f651731e221893d8a4ce8f3c03c29e31dee59010899fea8d"
+    },
+    "square_off": {
+      "binary_sha256": "744611118cce94fb39566704e2a1eadc7ec1c5db93725fd64ec6349d15faa702",
+      "state_sha256": "e72ae7e3ab9b0c746ff791d1a32dc4546488262620af38ee3fd4c1a6fb632421",
+      "fixture_sha256": "79d2adc7a24d7d900a9062836bc03919103641075c2c17cf217ddbb9ad3553e7",
+      "square": true,
+      "success": true,
+      "exit_code": 0,
+      "scope": [
+        1,
+        1,
+        0
+      ],
+      "publications": [
+        [
+          0,
+          3,
+          325
+        ],
+        [
+          1,
+          2,
+          357
+        ]
+      ],
+      "commit_completions": 1,
+      "wait_applications": [
+        57770
+      ],
+      "semantic_events": [
+        "installed",
+        "second-resource-ready",
+        "restored",
+        "audio-cleanup",
+        "normal-terminal"
+      ],
+      "semantic_lifecycle_pass": true,
+      "hp_drain_opt_in": false,
+      "hp_drain_rows": [],
+      "hp_drain_expectation_pass": true,
+      "palette4_installations": 1,
+      "voice_omission_counts": [
+        4
+      ],
+      "source_state_unchanged": true,
+      "source_binary_unchanged": true,
+      "source_fixture_unchanged": true,
+      "sfc_finish_before_visual_end": true,
+      "overlay_cache_enabled": false,
+      "new_guest_logging": false,
+      "host_timing": {
+        "cpu_seconds": 3.72,
+        "wall_seconds_lower": 3.674775224,
+        "wall_seconds_upper": 3.674937087,
+        "cpu_tick_seconds": 0.01,
+        "begin_read_duration_ns": 75894,
+        "end_read_duration_ns": 85969,
+        "process_cpu_ticks_delta": 372,
+        "scope": "observed begin to normal end plus resumed presentation",
+        "all_process_threads": true,
+        "read_count": 2,
+        "begin_poll_seconds": 0.05,
+        "end_poll_seconds": 0.1
+      },
+      "before_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 1,
+        "wrote": 1
+      },
+      "held_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 1,
+        "wrote": 1
+      },
+      "held_scope": [
+        1,
+        0,
+        0
+      ],
+      "resumed_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 2,
+        "wrote": 1
+      },
+      "completion_present": {
+        "id": 1,
+        "ok": true,
+        "seq": 3,
+        "wrote": 1
+      },
+      "validation": {
+        "battle_result_cleanup_and_presentation_checks_pass": true,
+        "original_harness_success": true,
+        "hp_drain_harness_expectation_pass": true,
+        "partial_application_preserved": false
+      },
+      "temporary_run": "srw-hp-drain-square-off001",
+      "result_sha256": "7ce81ea42a55db64c1f850144c2403f2fe9de739e2939de054b0b4dedc2c5bb0",
+      "runtime_log_sha256": "4229794dc28a37a7314ea861eac285cd087a813a02a2f9056efbfbdcc2828f9a",
+      "image_sha256": {
+        "after-present.png": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+        "before-present.png": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+        "completed-present.png": "e134405cb5a3c3057da852e274fcfd543306fe9b08fb72ba34688a1893531757"
+      },
+      "copied_profile_sha256": "fe0b359e36552018f651731e221893d8a4ce8f3c03c29e31dee59010899fea8d"
+    }
+  },
+  "images": {
+    "normal_vs_square_on": {
+      "before-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": true,
+        "difference_bbox": null,
+        "stats_region_0_0_640_256_equal": true
+      },
+      "after-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": false,
+        "difference_bbox": [
+          447,
+          265,
+          513,
+          335
+        ],
+        "stats_region_0_0_640_256_equal": true
+      },
+      "completed-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": false,
+        "difference_bbox": [
+          447,
+          265,
+          515,
+          341
+        ],
+        "stats_region_0_0_640_256_equal": true
+      }
+    },
+    "square_off_vs_square_on": {
+      "before-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": true,
+        "difference_bbox": null,
+        "stats_region_0_0_640_256_equal": true
+      },
+      "after-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": true,
+        "difference_bbox": null,
+        "stats_region_0_0_640_256_equal": true
+      },
+      "completed-present.png": {
+        "size": [
+          640,
+          480
+        ],
+        "all_rgb_equal": false,
+        "difference_bbox": [
+          447,
+          265,
+          515,
+          341
+        ],
+        "stats_region_0_0_640_256_equal": true
+      }
+    }
+  },
+  "timing_comparison": {
+    "scope": "external observed begin through normal-end plus resumed presentation",
+    "on_wall_seconds": [
+      3.460690201,
+      3.460904324
+    ],
+    "off_wall_seconds": [
+      3.674775224,
+      3.674937087
+    ],
+    "observed_wall_reduction_seconds": [
+      0.21387089999999986,
+      0.2142468860000002
+    ],
+    "on_process_cpu_seconds": 3.48,
+    "off_process_cpu_seconds": 3.72,
+    "all_process_threads": true,
+    "trials_per_condition": 1,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1,
+    "cpu_tick_seconds": 0.01,
+    "endpoint_read_brackets_are_not_total_scope_error_bounds": true,
+    "no_per_call_clocks_or_component_profiler": true,
+    "general_speedup_claim": false
+  },
+  "normal_and_square_on_next_prompt_and_menu_visually_checked": true,
+  "next_prompt_stats": "GM HP575/900 EN80/80",
+  "final_full_images_identical": false,
+  "image_note": "All before images and the 640x256 stats region match. Square ON/OFF immediate resumed images match; completed images differ in a small enemy-sprite region. Full guest-state equality is not claimed.",
+  "preservation": {
+    "protected_inputs": 1660,
+    "all_unchanged_after_runs": true,
+    "old_binary_unchanged": true,
+    "original_save_unchanged": true,
+    "original_fixture_unchanged": true,
+    "new_binary_unchanged": true,
+    "new_copied_resources_unchanged": true
+  },
+  "audio_contract": {
+    "new_voice_omissions": {
+      "on": [
+        4
+      ],
+      "off": [
+        4
+      ]
+    },
+    "existing_requests_discarded": false,
+    "audio_settings_changed": false,
+    "real_text_FF_retained": true,
+    "original_61_09_and_70_0F_completed": true,
+    "original_audio_cleanup_event": true,
+    "dummy_sdl_audio": true,
+    "audible_listening_validation": false,
+    "no_fake_success_or_completion": true
+  },
+  "new_guest_logging": false,
+  "public_game_images_or_bytes": false,
+  "limits": [
+    "Fixed quiet-entry ordinary_hits battle only.",
+    "Only one side admitted HP drain replay:20 extra original calls/1 completed side. The planned40/2 harness expectation failed; the original success=false is preserved. The other side retained the original consumer schedule.",
+    "Whole architectural guest state and future random streams were not newly captured or compared.",
+    "One sequential pair does not establish stable performance across runs/hardware.",
+    "The same binary keeps voice omission and palette four-pass selection enabled in both Square trials; only the HP drain opt-in differs. Savings from different experiments must not be added.",
+    "Original device processing remains, but exact device event time and IRQ-state equality were not newly captured or compared."
+  ]
+}
