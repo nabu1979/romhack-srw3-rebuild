@@ -1,0 +1,24 @@
+{
+  "schema": "private-ordinary-saber-turn-run-v1",
+  "binary_sha256": "5da999d582f32ca96e89df2b7734ffb4b8ef1896a4fe934d205efbc542fd4922",
+  "initial_restore_requests": 0,
+  "exit_code": 86,
+  "source_inputs_unchanged": true,
+  "source_cards_unchanged": true,
+  "host_events": [
+    "SRW_SFC_CARD_RUNTIME outcome=boot boot=1 generation=1 entropy_requests=1 guest_entries=0 publication=0 completed=0",
+    "SRW_SFC_CARD_RUNTIME outcome=guest-entry boot=1 generation=1 entropy_requests=1 guest_entries=1 publication=0 completed=0",
+    "SRW_SFC_CARD_RUNTIME rejected site=selection reason=source; no fallback"
+  ],
+  "card_events": [
+    "SRW_SFC_CARD outcome=load_completed boot=1 publication=0 completed=0 save=0 load=1 cancel=0 ring_unchanged=1"
+  ],
+  "selection_events": [],
+  "expected_card_lifecycle": true,
+  "ordinary_owned_battle_completed": false,
+  "normal_exit_after_battle": false,
+  "native_acceptance": false,
+  "completed_screenshots": 21,
+  "source_commit": "d2a616da4dacf6980461534f679603f3be1b755c",
+  "performance_comparison_valid": false
+}
