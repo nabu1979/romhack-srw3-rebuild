@@ -1,0 +1,33 @@
+{
+  "route": "player",
+  "button": "square",
+  "binary_sha256": "6fc49167f1cb875f8920f5fec2c1f4ed96fc13701fa801f6f63eaf5a81de25f3",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "poll_seconds": 1,
+  "timeout_seconds": 180,
+  "return_candidate": false,
+  "image_review_required": true,
+  "comparison_regions": [
+    [
+      0,
+      0,
+      100,
+      120
+    ]
+  ],
+  "diagnostic_audit": true,
+  "request_discarded": "branch_decision",
+  "trial": "run017-native-v4-player-square",
+  "input_accepted": true,
+  "confirmed": true,
+  "calculation_admitted": true,
+  "branch_accepted": true,
+  "commit_completed": false,
+  "skip_completed": false,
+  "return_verified": false,
+  "token_failure": "branch_decision",
+  "exit": {
+    "returncode": 0
+  },
+  "qualification": "Original no-animation branch accepted once. A later branch callback rejected before commit; common-route source rejection did not increase. No completed skip or resource-equivalence claim."
+}

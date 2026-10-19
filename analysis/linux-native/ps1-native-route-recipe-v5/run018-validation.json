@@ -1,0 +1,27 @@
+{
+  "route": "player",
+  "button": "square",
+  "binary_sha256": "1100a49c5f8651835d7c09685fec3d9e2f6fab4d3fa19a6bdec1e45cc9091b0e",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "poll_seconds": 1,
+  "timeout_seconds": 180,
+  "return_candidate": true,
+  "image_review_required": true,
+  "comparison_regions": [
+    [
+      0,
+      0,
+      100,
+      120
+    ]
+  ],
+  "diagnostic_audit": true,
+  "elapsed_to_image_candidate_seconds": 1.0286279059946537,
+  "image": "frame-000.png",
+  "exit": {
+    "returncode": 0
+  },
+  "visual_review": "Map visible. Circle image contains a map destruction effect; screenshot timing is not stable controllable-return timing.",
+  "resource_equivalence_verified": false,
+  "stable_control_return_verified": false
+}

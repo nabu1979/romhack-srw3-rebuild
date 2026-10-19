@@ -1,0 +1,91 @@
+{
+  "scope": "Single player attack lethal case, same binary and unchanged fixture, ordinary pad route after successful load",
+  "square": {
+    "button": "square",
+    "binary_sha256": "8be4a8ba95c270516841be168bdacf674fbde1514a67995304800a7c18ecd20e",
+    "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+    "input_sequence": [
+      {
+        "buttons": 65535,
+        "frames": 120
+      },
+      {
+        "buttons": 32767,
+        "frames": 1
+      },
+      {
+        "buttons": 65535,
+        "frames": 3000
+      }
+    ],
+    "arm": "successful savestate load before ordinary frame sampling",
+    "return_candidate": true,
+    "settle_seconds": 5,
+    "guest_memory_modified_by_test": false,
+    "request_discarded": "source_dynamic_script",
+    "post_commit_guard_failure": true,
+    "image": "frame-004.png",
+    "seconds_since_load_request": 5.188762647994736
+  },
+  "circle": {
+    "button": "circle",
+    "binary_sha256": "8be4a8ba95c270516841be168bdacf674fbde1514a67995304800a7c18ecd20e",
+    "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+    "input_sequence": [
+      {
+        "buttons": 65535,
+        "frames": 120
+      },
+      {
+        "buttons": 57343,
+        "frames": 1
+      },
+      {
+        "buttons": 65535,
+        "frames": 3000
+      }
+    ],
+    "arm": "successful savestate load before ordinary frame sampling",
+    "return_candidate": true,
+    "settle_seconds": 5,
+    "guest_memory_modified_by_test": false,
+    "image": "frame-035.png",
+    "seconds_since_load_request": 36.86807633100398
+  },
+  "poststate_sha256": {
+    "square": "311dabb9d8d38e36c2723c86a34999153b8fcd6b66871e4e90c46258ecfcb290",
+    "circle": "c765f70695085382d2db01cc4e47732b01677d6374c4ac52e358d2777757a50f"
+  },
+  "known_results_match": true,
+  "player": {
+    "HP": 3000,
+    "EN": 225,
+    "morale": 104
+  },
+  "target_captured_row": {
+    "HP": 0,
+    "EN": 96,
+    "morale": 102,
+    "removed_ids_zero": true
+  },
+  "primary": {
+    "hit": true,
+    "lethal": true,
+    "damage": 474
+  },
+  "secondary": {
+    "flags": 0,
+    "damage": 0
+  },
+  "resources": "Both 18-byte actor resource rows match; player selected resource item 10 to 9. Weapon-name/index mapping not independently reconstructed.",
+  "map_return": "Both fixed map-side VM operand80010D03 depth0 opcode84; menu ID, participants and weapon selection match.",
+  "known_display_difference": "Display-only remaining damage at +4 is 474 for skip and 0 for normal; original commit consumes +2, which is 474 in both.",
+  "limitations": [
+    "Single case, not all battle outcomes",
+    "Input-lock post-commit guard still cancels; next-battle rearm unproven",
+    "No physical audio/controller or ARM device test",
+    "Future RNG and full-state equivalence not claimed",
+    "Times measured from load request, not exact button input; diagnostic audit enabled"
+  ],
+  "earlier_mismatch": "run018/019 had different guest input timing and unequal results; retained as unsuccessful comparison, not overwritten."
+}

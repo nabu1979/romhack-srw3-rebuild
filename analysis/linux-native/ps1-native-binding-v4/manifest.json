@@ -1,0 +1,53 @@
+{
+  "schema": "srw-ps1-native-binding-v4",
+  "runtime_tested": false,
+  "v1_v2_v3_unchanged_verified": true,
+  "input_adapter_version": 2,
+  "runtime_target": "player slot06; enemy slot07 external-prefix admission remains unsupported",
+  "test_modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "checks_per_mode": 3343,
+  "shared_scope": {
+    "opening_operand": "0x80011e6a",
+    "outer_return": "0x80011e6e",
+    "selector_operand": "0x80017029",
+    "selector": "0xff0c",
+    "push_operand": "0x8001702c",
+    "push_selector": "0xfff6",
+    "dynamic_return": "0x8001702e",
+    "fixed_exit_operand": "0x80017033",
+    "source_provenance": "external remains external; exact owned scope plus fixed rejoin required"
+  },
+  "added_table_pin": {
+    "address": "0x80122c20",
+    "size": 8
+  },
+  "result16_comparison_unchanged": "equality calculation through original join; original shared/commit values are not forced immutable",
+  "new_guest_logging": false,
+  "new_generated_sites": false,
+  "legacy_finish_called": false,
+  "files": {
+    ".gitignore": "009cc4363443bb6c55e9696e6d639c4b82b6d4b5a96bf9e24dbfbf42897a25c6",
+    "OPENBIOS_VARIANTS.md": "3abee58382bcdf19a494280da5fc256cfb6d932a19ad41aed813d4d38cf6db40",
+    "README.md": "89b4482be3ab25e64c4dba2afebac328361f33bacfd1a05f4e69aa1793057d03",
+    "RUN014_FINDINGS.md": "159b93ccc2d90e8c0763a43062d13628fb8b71a859583f2d369ccccf6221634f",
+    "RUN015_FINDINGS.md": "37fc99d155d1be1d3fcb6c867001406ebf4e6719fd6b3096fca6a2ea8ae8fbc7",
+    "RUN016_FINDINGS.md": "ea09300af2408fa77eede302b94180178445cc2b9cfca1209bee11650cdba3f2",
+    "make_source_pins.py": "b9f9a76892d36b3b80b43ebcc8a6053b3c9256d8ac6aad6e3be2fca3be2c0eb8",
+    "native_binding.cpp": "352baa423c1b2bca83823552f0361efa71ce85b66dcd05a59300857bb58933bf",
+    "native_binding.h": "d234a78f334d84786876c8e80ab3a81bf1232e61c50b40317eeb7d1f5c9b5f1e",
+    "native_bridge.cpp": "12b5b5fa6a79117ee783c6bffc4e7c959a04940f47574cca73c820471cba81e8",
+    "native_source.cpp": "338e5383718db93bedd4eaf2a0176e90c998135470ea6c6d516d0421c000951c",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "run_tests.sh": "71d9ee6381e3c3caeaac69a97147aff338c21a69c4d9b4e5d376c5686bcad461",
+    "sha256.h": "bf82f795fa7d57ae5c16b2d57df2e3d3e4c811debd2a489e272cfff546d2dcac",
+    "source_pins.h": "c8b8b057e595c4e9d7aa77ff2971762728ca7bbd8110688b09c111acfc3a33ce",
+    "source_pins.json": "a2c118eda1551d2b363f74bcb302282c9d822124d13532fa93ec37d6d4121d1b",
+    "test_binding.cpp": "6be06c6ff810a88c567c8a4416d1f90a72d28745f1f8cbabdc467b2ac815385f"
+  }
+}
