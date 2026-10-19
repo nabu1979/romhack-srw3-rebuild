@@ -1,0 +1,14 @@
+{
+  "schema": "ordinary-scene-index-validation-v1",
+  "python_modes": [
+    "normal",
+    "-O"
+  ],
+  "tests_per_mode": 3,
+  "synthetic_selectors_per_test": 4,
+  "original_instructions": true,
+  "saved_state_inputs": false,
+  "card_inputs": false,
+  "guest_execution": false,
+  "runtime_ready": false
+}
