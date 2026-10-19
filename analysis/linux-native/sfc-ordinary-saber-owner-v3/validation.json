@@ -1,0 +1,16 @@
+{
+  "schema": "sfc-ordinary-saber-owner-v3-validation",
+  "checks_per_mode": 12025,
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "native_ready": false,
+  "runtime_execution": false,
+  "new_license_grant": false,
+  "single_production_lifetime": true,
+  "p0_only_rng_publication": true,
+  "one_battle_limit_retained": true,
+  "source_recipe_verified_files": 6
+}

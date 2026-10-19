@@ -1,0 +1,19 @@
+{'exact_revision_files': 2, 'new_memory_reads': 0, 'fixed_discard_reasons': 8, 'finite_kind_only_guard_change': True}
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 68}
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.687s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.682s
+
+OK
+=== ordinary producer receipt debug ===
+PASS 62751 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary producer receipt optimized ===
+PASS 62751 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary producer receipt sanitized ===
+PASS 62751 synthetic selection checks; original instruction-derived outcomes; no battle authority
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 68}

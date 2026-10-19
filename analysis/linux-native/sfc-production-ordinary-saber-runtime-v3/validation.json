@@ -1,0 +1,38 @@
+{
+  "schema": "ordinary-saber-native-host-validation-v3",
+  "native_ready": false,
+  "native_game_execution": false,
+  "parent_assertions_per_mode": 345,
+  "child_assertions_additionally_executed": true,
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "source_fed_actual_c_abi": true,
+  "single_session": true,
+  "card_roundtrip_after_battle": true,
+  "between_preparation_change_rejected": true,
+  "post_store_readback_failure_stops": true,
+  "fixed_discard_reason_count": 8,
+  "first_discard_only_tested": true,
+  "new_guest_reads": 0,
+  "success_logs_unchanged": true,
+  "recipe_tests_per_mode": 4,
+  "recipe_python_modes": [
+    "normal",
+    "optimized"
+  ],
+  "source_revision_verified_files": 6,
+  "new_original_executable_spans": 0,
+  "new_license_grant": false,
+  "owner_requested_stop": true,
+  "native_compile_started": false,
+  "native_link_started": false,
+  "recipe_preflight_only": true,
+  "planned_compile_commands": 17,
+  "planned_link_objects": 472,
+  "planned_reused_objects": 455,
+  "headers_verified": 51,
+  "run004_cause_confirmed": false
+}
