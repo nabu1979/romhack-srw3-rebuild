@@ -113,3 +113,48 @@ hash was read back. It does not link or run a game.
 It is not yet built/validated at this checkpoint. The baseline is retained before
 relinking. Only the original main/debug-server and five hook shards are replaced;
 all SFC sources remain absent. Game runtime validation is still pending.
+
+## Native rebuild and fresh boot — 10:44–10:54 UTC
+
+The full O2 native link completed. Three separate binary copies are retained:
+
+- original PS1 baseline: `5becd8cebd36154ecb2d6ddd53ed372d4d48e83df6a045570fc333da38850db1`
+- recovered output-only skip: `348fc0b721005d1c8813c2e1156dbaa9e0c8a989f62d5681eaeadd23b1cfc27b`
+- recovered wait-v2 candidate: `315377575c772c70f3844391a52babee20fe6b8a526602f524e77c5e351364f7`
+
+Both incremental source selections were checked for uniqueness: 465 translation
+units for output-only, 467 for wait-v2. All intended replacements occur exactly
+once, and no SFC source is present. Both links completed; this is not yet battle
+acceptance of either candidate.
+
+Cold baseline startup exposed packaging/test-environment issues:
+
+1. The bundled OpenBIOS image must be next to the executable as
+   `bios/openbios.bin`, even when an explicit BIOS argument is supplied. Its
+   copied SHA256 is `fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57`.
+2. The unpatched baseline requires `SDL_RENDER_DRIVER=software` when using the
+   SDL dummy video driver. The restored software-only patch includes a software
+   renderer fallback, but this original baseline does not.
+3. Each executor invocation has a distinct process/network namespace. Sending
+   local control requests from another invocation fails to connect. The updated
+   launch helper accepts bounded normal-control JSON through its own stdin and
+   sends requests from the same process namespace. No network access rule was
+   changed.
+4. A first windowed/dummy attempt was terminated by the upstream wall-clock
+   watchdog after 4,265,179 us without a heartbeat. In a subsequent fresh run,
+   `PSX_STARVATION_TIMEOUT_US=30000000` used the upstream documented renderer
+   bring-up setting. That run reached the title, accepted Start/new game,
+   displayed the preserved introduction/conversation and episode-one title.
+   This does not prove the original timeout's cause or permanent correctness.
+
+The fresh run is non-headless, SDL dummy video/audio, software renderer, explicit
+30-second watchdog and isolated new saves. Physical output/audio/controllers
+remain untested. The old approximately 96-second title observation was headless,
+so it is not a timing deadline for this windowed/dummy run. Baseline battle and
+fresh-state candidate comparison remain pending.
+
+`dependencies/` contains the already-used local Debian recipe and exact package
+manifest. Restore these files to the workspace's `dependencies/` directory.
+The authenticated index provenance and prerequisites are explained there. It is
+not a complete portable system image. Never execute package maintainer scripts
+or modify system configuration as part of this recipe.

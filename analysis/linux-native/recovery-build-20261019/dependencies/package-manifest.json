@@ -1,0 +1,152 @@
+{
+  "cmake": {
+    "Version": "3.31.6-2",
+    "Filename": "pool/main/c/cmake/cmake_3.31.6-2_amd64.deb",
+    "SHA256": "dee2fc94973325240604ffbca677a3f16b462fb6520946bd81be1ecbac770a02",
+    "Size": "11969144"
+  },
+  "cmake-data": {
+    "Version": "3.31.6-2",
+    "Filename": "pool/main/c/cmake/cmake-data_3.31.6-2_all.deb",
+    "SHA256": "d9060145be892f43cd1888024114ceab019c81479d4b0a3383fe14cebe2295cb",
+    "Size": "2268208"
+  },
+  "ninja-build": {
+    "Version": "1.12.1-1",
+    "Filename": "pool/main/n/ninja-build/ninja-build_1.12.1-1_amd64.deb",
+    "SHA256": "bc172ce9270bd6fcd6d5335a83ff9d3c7ba0d13ec624cfdfa1b5aa06901dc453",
+    "Size": "142132"
+  },
+  "librhash1": {
+    "Version": "1.4.5-1",
+    "Filename": "pool/main/r/rhash/librhash1_1.4.5-1_amd64.deb",
+    "SHA256": "9bf56d7d8ce3e7680a0dd8e3cfe8acdf50e0aa3b98b0a907cf744a4d1711af72",
+    "Size": "132184"
+  },
+  "libuv1t64": {
+    "Version": "1.50.0-2",
+    "Filename": "pool/main/libu/libuv1/libuv1t64_1.50.0-2_amd64.deb",
+    "SHA256": "5fec8035002e0c745b64d1c5b3e1dc42790d1a77574315b976cf3e4aab9ddc0a",
+    "Size": "153752"
+  },
+  "libsdl2-dev": {
+    "Version": "2.32.4+dfsg-1",
+    "Filename": "pool/main/libs/libsdl2/libsdl2-dev_2.32.4+dfsg-1_amd64.deb",
+    "SHA256": "277dc6373473df2079ed44ac8661575b97b39fa263bfa424b0324c1501d21413",
+    "Size": "1099832"
+  },
+  "libsdl2-2.0-0": {
+    "Version": "2.32.4+dfsg-1",
+    "Filename": "pool/main/libs/libsdl2/libsdl2-2.0-0_2.32.4+dfsg-1_amd64.deb",
+    "SHA256": "c61af1033d79fa6a393c49fac987165876de8ff27ebbd6a36cf19f5fc84d7a7a",
+    "Size": "669048"
+  },
+  "libgl-dev": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libgl-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "2c5044a44bc7cd7a196d554ca6ff78ae0358fbb98b7d2cce49176bdc6a816fe4",
+    "Size": "100680"
+  },
+  "libglx-dev": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libglx-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "93d456321c07009491b942783db8c57065b616db713ef5f6a0c629ca078c4ea0",
+    "Size": "15804"
+  },
+  "libegl-dev": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libegl-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "97fcfff08a5de0a510066d55260a30fbd3ccbd87da6c2f317e6efe17566b9f5a",
+    "Size": "19520"
+  },
+  "libopengl-dev": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libopengl-dev_1.7.0-1+b2_amd64.deb",
+    "SHA256": "fe63853277e05a3b02f9339fff85ab68af1c7ef63c4663b716930b8c88b29d52",
+    "Size": "5388"
+  },
+  "libgl1": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libgl1_1.7.0-1+b2_amd64.deb",
+    "SHA256": "87fa2f6e5abaed4ed385fac879c8dd735af719ee2300222d901793c66e041678",
+    "Size": "89504"
+  },
+  "libglx0": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libglx0_1.7.0-1+b2_amd64.deb",
+    "SHA256": "2721fdca0fe3bd963cb39482eabc253af52b88f4a7f6dbb69e475549daf5af3b",
+    "Size": "34892"
+  },
+  "libegl1": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libegl1_1.7.0-1+b2_amd64.deb",
+    "SHA256": "62e7bc8ccd47a60e55aad17f83d8d474310d782eb8589bbce2ab714c31712406",
+    "Size": "34588"
+  },
+  "libopengl0": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libopengl0_1.7.0-1+b2_amd64.deb",
+    "SHA256": "50ea65a1141cbf6b02e41492963656ad0ba71d257cc4066ee9756bca7a6c1ac3",
+    "Size": "30940"
+  },
+  "libglvnd0": {
+    "Version": "1.7.0-1+b2",
+    "Filename": "pool/main/libg/libglvnd/libglvnd0_1.7.0-1+b2_amd64.deb",
+    "SHA256": "887f74008166549ce9e100c906aa937e95d6e5ce1c8d86efe8c95fd953359b9c",
+    "Size": "51960"
+  },
+  "libwebp-dev": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libwebp-dev_1.5.0-0.1_amd64.deb",
+    "SHA256": "cac680fe731eb850575dbb29ecfc8a5d30faaec5979df939fee5f314dbaa5130",
+    "Size": "449772"
+  },
+  "libwebp7": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libwebp7_1.5.0-0.1_amd64.deb",
+    "SHA256": "c749744b04abdd1426b0c7718e516362c03a557c5151662092d6d4f2cef6e7c1",
+    "Size": "317856"
+  },
+  "libwebpdemux2": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libwebpdemux2_1.5.0-0.1_amd64.deb",
+    "SHA256": "b6e4aba184b2c3f7ce88b3e49557fe0c38c909df54528ebe5e167ad651f0f593",
+    "Size": "113392"
+  },
+  "libwebpmux3": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libwebpmux3_1.5.0-0.1_amd64.deb",
+    "SHA256": "8bc86d509406ad496b6414c7068b3dadc0f8c502027973cbf1765c7bb54fabdf",
+    "Size": "126140"
+  },
+  "libwebpdecoder3": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libwebpdecoder3_1.5.0-0.1_amd64.deb",
+    "SHA256": "0f2fa9009be0856dc32297637b404b2733d209a13bf743c54a11c8b942f9fa0b",
+    "Size": "207560"
+  },
+  "libsharpyuv-dev": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libsharpyuv-dev_1.5.0-0.1_amd64.deb",
+    "SHA256": "4462f1e4e746e6117296d077c121d18977e719443e169f0547bb4bed203fe0d3",
+    "Size": "119744"
+  },
+  "libsharpyuv0": {
+    "Version": "1.5.0-0.1",
+    "Filename": "pool/main/libw/libwebp/libsharpyuv0_1.5.0-0.1_amd64.deb",
+    "SHA256": "51934833d909588f7761fd84362114e90d8d2d38af57edf5df5c4a705e037547",
+    "Size": "115612"
+  },
+  "mame-tools": {
+    "Version": "0.276+dfsg.1-1+deb13u1",
+    "Filename": "pool/main/m/mame/mame-tools_0.276+dfsg.1-1+deb13u1_amd64.deb",
+    "SHA256": "94df5413aaa598c973b914ef07541104006d14002d153ab8d3a3c18c70e9ac02",
+    "Size": "3067516"
+  },
+  "libutf8proc3": {
+    "Version": "2.9.0-1+b2",
+    "Filename": "pool/main/u/utf8proc/libutf8proc3_2.9.0-1+b2_amd64.deb",
+    "SHA256": "d26d6916c35a74bc6a0d51e6efef222c3c096405a8fb65a229fd33ebad3ad500",
+    "Size": "60960"
+  }
+}
