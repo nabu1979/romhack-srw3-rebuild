@@ -1,0 +1,114 @@
+{
+  "schema": "srw-hp-classify-native-v1",
+  "date_utc": "2026-10-19",
+  "diagnostic_trial_count": 1,
+  "result_sha256": "bc2852df4afbedf303ba8970df305e21eb88ee1e984ce278675f3a53dd717104",
+  "runtime_log_sha256": "5094ce853f882de1d4a576e023376ae05ce4ee0d2b95773188121212284dc45a",
+  "binary_sha256": "83e20ba58d07b85e4b63cb760c108386ad01c063f38fcb5ccb8b0a4788fc13dc",
+  "copied_profile_sha256": "fe0b359e36552018f651731e221893d8a4ce8f3c03c29e31dee59010899fea8d",
+  "prior_partial_trial_result_sha256": "5199e1ebe8360922112155d267e30d3c17ed85a32007566e176a14b5d50a5685",
+  "build_plan_sha256": "aa18fa9104aca0d1ab5cc6581b5442221b23360c3de85e70a7862248964efa72",
+  "protected_input_count": 1685,
+  "all_protected_inputs_and_copied_resources_unchanged": true,
+  "original_harness_success": false,
+  "full_two_side_goal_met": false,
+  "functional_result_cleanup_presentation_checks_pass": true,
+  "scope": [
+    1,
+    1,
+    0
+  ],
+  "original_outcome_and_commit_identical": true,
+  "semantic_lifecycle_identical": true,
+  "added_original_calls": 20,
+  "completed_sides": 1,
+  "classification": {
+    "context": 1,
+    "queue": 0,
+    "publication": 0,
+    "display": 0,
+    "accepted": 1,
+    "host_unavailable": 0
+  },
+  "maximum_classifications": 2,
+  "maximum_host_bit": 1,
+  "new_guest_reads": 0,
+  "new_guest_value_output": false,
+  "classification_clock_reads": 0,
+  "host_timing_diagnostic_only": {
+    "cpu_seconds": 3.61,
+    "wall_seconds_lower": 3.577613573,
+    "wall_seconds_upper": 3.577801447,
+    "cpu_tick_seconds": 0.01,
+    "begin_read_duration_ns": 81403,
+    "end_read_duration_ns": 106471,
+    "process_cpu_ticks_delta": 361,
+    "scope": "observed begin to normal end plus resumed presentation",
+    "all_process_threads": true,
+    "read_count": 2,
+    "begin_poll_seconds": 0.05,
+    "end_poll_seconds": 0.1
+  },
+  "performance_comparison_claim": false,
+  "images_vs_frozen_partial_trial": {
+    "before-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": true,
+      "difference_bbox": null,
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72",
+      "new_sha256": "da73d879da7c20595dfc5e6e98154162cd51891c965daa5d5c074135cd83fe72"
+    },
+    "after-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": true,
+      "difference_bbox": null,
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992",
+      "new_sha256": "bc9adbc2a78cfe9e248af558b42995d9f965f9e72b49775a7a82b8b1acd5a992"
+    },
+    "completed-present.png": {
+      "size": [
+        640,
+        480
+      ],
+      "all_rgb_equal": false,
+      "difference_bbox": [
+        447,
+        265,
+        517,
+        343
+      ],
+      "stats_0_0_640_256_equal": true,
+      "old_sha256": "5c448cf2ae95fc163b70d0b501df85834aa6bdc95468ed11f4250b051f1f1018",
+      "new_sha256": "5691c11b5f82c9c5f3078c50bed06c65f4df9b6eb82158ddd4aa62318718bc91"
+    }
+  },
+  "next_prompt_visually_verified": true,
+  "next_prompt_stats": "GM HP575/900 EN80/80",
+  "process_exit_code": 0,
+  "quit_acknowledgement_success": false,
+  "audio": {
+    "original_cleanup_event": true,
+    "voice_omission_count": [
+      4
+    ],
+    "settings_changed": false,
+    "dummy_sdl_audio": true,
+    "audible_validation": false
+  },
+  "limits": [
+    "Context combines existing callback/plain-memory support, task retirement, epoch/battle, phase/scene, caller registers and saved frame. Exact failed condition is not established.",
+    "host_unavailable=0 does not prove plain_word passed; its six existing results feed context.supported.",
+    "The rejected opportunity short-circuits before queue/publication/display. HP575 is not implicated or changed.",
+    "Classification has no per-side identity. One accepted and one rejected opportunity do not identify which side applied.",
+    "Two-side40/2 remains unmet; original success=false is preserved.",
+    "This single diagnostic trial is not a speed comparison or whole guest/device/IRQ-state equality proof."
+  ]
+}

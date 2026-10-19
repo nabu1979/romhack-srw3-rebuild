@@ -1,0 +1,38 @@
+{
+  "schema": "srw-hp-classify-pure-v1",
+  "original_predicate_erasure_identical": true,
+  "entire_guest_reader_selector_body_identical": true,
+  "no_additional_guest_reads_or_value_output": true,
+  "maximum_first_nonzero_classifications": 2,
+  "maximum_host_unavailable_bits": 1,
+  "clock_reads_added": 0,
+  "real_devices_not_simulated": true,
+  "tests": [
+    {
+      "mode": "o0",
+      "core": "PASS identical original decisions/state and bounded category order, 12114 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "o2",
+      "core": "PASS identical original decisions/state and bounded category order, 12114 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    },
+    {
+      "mode": "sanitized",
+      "core": "PASS identical original decisions/state and bounded category order, 12114 checks",
+      "adapter": "PASS 86 isolated adapter/core/CPS cases, 172 parent checks"
+    }
+  ],
+  "prepared_manifest_sha256": "08676ae1d5b7f80d1e2e6f5ef63f52c4ebdea0903cdb1c8584e02b6f77efafe8",
+  "authored": {
+    "collect_validation.py": "b1c98c74e182c9b2d2a83547d1e2a6e20bfb772b790f42d715a9d3378abe5223",
+    "archive_trials.py": "2151ff7e1e8d756424f19e6325f8cba42e5a2ff84a4b6120115be3eebefda9e5",
+    "prepare.py": "a61f55c5d7dc9eeef60cf04fca68c46c8690121c3ea800a3434a82f6087374d4",
+    "test_core.cpp": "fe3c69d63d91d10aa6d5e91c087772cfa1f8d88f089c0d5b2ead483ec002a4ae",
+    "archive_build.py": "189faf7fca77d9b4f302890ed951e483b22720bb8d8bfd0fae28f400cb35258b",
+    "build_o2.py": "4323d2f14490871a2d18077a3beed58ce8361d3b95ae35df3b2f525ced53d79b",
+    "test_prepare.py": "59c498310f32ce0ce13fea4f4ede38bb540b41b3ad126a304de85df5cc79ab58",
+    "run_trial.py": "0c54676927562f9c284ea675f624e225a134f4eae13f534257861d94a5323045"
+  }
+}
