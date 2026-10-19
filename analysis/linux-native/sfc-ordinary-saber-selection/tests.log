@@ -1,0 +1,18 @@
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 29}
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.719s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.718s
+
+OK
+=== ordinary manual selection debug ===
+PASS 5867 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary manual selection optimized ===
+PASS 5867 synthetic selection checks; original instruction-derived outcomes; no battle authority
+=== ordinary manual selection sanitized ===
+PASS 5867 synthetic selection checks; original instruction-derived outcomes; no battle authority
+{"battle_authority": false, "native_ready": false, "save_input": false, "source_checks": 29}

@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+# Private authored offline source tests; no new license grant.
+import sys,unittest,struct,subprocess
+from pathlib import Path
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
+sys.path.insert(0,str(ROOT/'public/sfc-normal-move-effects-source'))
+sys.path.insert(0,str(ROOT/'public/sfc-normal-dispatch-contract-v3'))
+from concrete_source import Machine,boot_source
+from source_model import Model
+# Expected graph is independently checked against original handlers, their
+# primary/subdispatch and the original main continuation. Helpers remain opaque.
+STEPS=((0x11d89,0x6002,0x11d8c),(0x11d8c,0xf000,0x11d80),
+ (0x11d80,0x6001,0x11d83),(0x11d83,0xd002,0x11d86),
+ (0x11d86,0xf000,0x11d45),(0x11d45,0x6001,0x11d48),
+ (0x11d48,0x6001,0x11d4b),(0x11d4b,0xd002,0x11d4e),
+ (0x11d4e,0x6003,0x11d52),(0x11d52,0xd002,0x11d55),
+ (0x11d52,0,0x11d52),(0x11d55,0,0x11d55),
+ (0x11d55,0x5002,0x11d5e),(0x11d5e,0x5001,0x11dfb))
+def cases():
+ m=Model(boot_source());out=[]
+ for low,raw,target in STEPS:
+  script=0x80000000+low;known={};follow=[]
+  if low==0x11d5e:known={(0x8013c12c,1):0,(0x80156168,1):0,(0x80152660,1):0}
+  if low==0x11d80:known={(0x8015c668,4):0x8009b248};follow=[0x8009b248]
+  if low==0x11d48:known={(0x8015c66c,4):0x8009b76c};follow=[0x8009b76c]
+  h=m.word(0x8011dc08+4*m.raw(script,1)[0])
+  r=m.evaluate(h,script,known=known,follow=follow)
+  if r['unknown_return'] or r['unresolved'] or hex(raw) not in r['returns']:raise ValueError(('handler',hex(script),r))
+  terminals=[t for t in r['terminals'] if hex(raw) in t['raw']]
+  offsets=set()
+  for term in terminals:
+   if term['operand'] is None:raise ValueError('unknown operand')
+   for word in term['operand']:
+    post=int(word,16);offsets.add(post-script-1)
+    q=m.evaluate(0x80069af4,script,known={(0x8013bf78,4):post},entry_regs={2:raw,16:0x80010490,17:0x8011dc08},stops=(0x80069ad4,0x80069d48))
+    expected=0x80000000+target+1
+    if q['unresolved'] or q['opaque_calls'] or {tuple(t['operand'] or []) for t in q['terminals']}!={(hex(expected),)}:raise ValueError(('continuation',hex(script),q))
+  if len(offsets)!=1:raise ValueError('ambiguous delta')
+  out.append((script,raw,next(iter(offsets))&0xffffffff))
+ return out
+class Source(unittest.TestCase):
+ def test_all_nodes_and_original_continuation(self):self.assertEqual(len(cases()),14)
+ def test_real_writer_and_start_mapper(self):
+  b=boot_source();m=Machine(b,((0x80093bc4,0x80093c88),(0x8006ae90,0x8006aec8)))
+  m.put(0x8013bf78,0x80011d8a);m.put(0x8013c0b8,0x80184000)
+  m.put(0x80184004,2,1);m.put(0x80184005,4,1);m.put(0x8013bd74,0x80183000)
+  m.put(0x8013c12c,2,1);m.put(0x801575a2,2,1);m.put(0x8015616a,3,1)
+  for slot in (0,1,17,255):
+   m.put(0x80183016,2*slot+1,2);m.put(0x8013c0ac,7,1);m.put(0x8013c0ad,254,1)
+   self.assertEqual(m.call(0x80093bc4),0x6002)
+   self.assertEqual(m.get(0x8013c0ac,1),7);self.assertEqual(m.get(0x8013c0ad,1),slot)
+  for choice in range(4):
+   m.put(0x80152663,choice,1)
+   self.assertEqual(m.call(0x8006ae90),0x5001+2*choice)
+ def test_callbacks_are_actual_constructor_targets(self):
+  m=Model(boot_source())
+  self.assertEqual(m.word(0x80087394)&65535,0xb248)
+  self.assertEqual(m.word(0x800873a0)&65535,0xb76c)
+if __name__=='__main__':
+ if len(sys.argv)>1 and sys.argv[1]=='--feed':
+  rows=cases();payload=struct.pack('<I',len(rows))+b''.join(struct.pack('<III',*row) for row in rows)
+  raise SystemExit(subprocess.run(sys.argv[2:],input=payload).returncode)
+ unittest.main()

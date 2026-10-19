@@ -1,0 +1,17 @@
+{
+  "schema": "ordinary-manual-selection-validation-v1",
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "checks_per_mode": 5867,
+  "source_tests_per_python_mode": 3,
+  "original_instruction_cases": 14,
+  "source_checks": 29,
+  "native_ready": false,
+  "battle_authority": false,
+  "guest_execution": false,
+  "save_inputs": false,
+  "session_rng_unchanged": true
+}

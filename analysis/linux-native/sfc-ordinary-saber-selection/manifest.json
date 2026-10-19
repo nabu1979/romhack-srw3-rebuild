@@ -1,0 +1,45 @@
+{
+  "schema": "authored-artifact-manifest-v1",
+  "files": {
+    "README.md": {
+      "sha256": "ea9a1c5a2218e0af705021719fc3c12e7785e50268f4db26f2a97c362d860576",
+      "bytes": 3702
+    },
+    "run_tests.sh": {
+      "sha256": "e996c33a1df504de61b5016237de7a384f34fdc2c931670593c2569592901249",
+      "bytes": 1191
+    },
+    "selection_receipt.cpp": {
+      "sha256": "a0378ed941d6da9e09429794302f7554dea7ec272db8cdcc8af00d3ff786798b",
+      "bytes": 11791
+    },
+    "selection_receipt.hpp": {
+      "sha256": "8389e3e10810d169362ad9f2cfc314174bf3711ed3f93f8edc40ea943b66b69a",
+      "bytes": 3042
+    },
+    "source-pins.json": {
+      "sha256": "de9ce093778ebdf12b659723aa28db99c4385c7e1a664deb0ec42633aea4adbd",
+      "bytes": 3407
+    },
+    "test_selection.cpp": {
+      "sha256": "70c4c088d835db1616a5e6361f2b57a87962b6db9d5f73681cb68bf43328c71a",
+      "bytes": 9259
+    },
+    "test_source.py": {
+      "sha256": "c279c93295f3114068a4d149ed2537d68cc2f1b9ae79a02aa3eb32c174a6c32a",
+      "bytes": 3467
+    },
+    "tests.log": {
+      "sha256": "5365d82ec37356f191469ba15e8dd4f6ddaadfc2625332f504b8405fb52a6c22",
+      "bytes": 807
+    },
+    "validation.json": {
+      "sha256": "0e161a3ad467ceaf248569949c8d6d8b905a5435c286e43d717858496df53294",
+      "bytes": 382
+    },
+    "verify_sources.py": {
+      "sha256": "97cec08c7e49f1c0583d94b55ed43a0bbb1ae1a8c84836eea06c37703dc9fad5",
+      "bytes": 1289
+    }
+  }
+}
