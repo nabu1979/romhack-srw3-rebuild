@@ -1,0 +1,146 @@
+{
+  "binary_sha256": "41537ee17aec91cf8b2e075ac1171b37b7fc7267e98256ee8326eac25343f364",
+  "runs": {
+    "run025-native-v7-replay-player-square": {
+      "route": "player",
+      "button": "square",
+      "binary_sha256": "41537ee17aec91cf8b2e075ac1171b37b7fc7267e98256ee8326eac25343f364",
+      "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+      "input_sequence": [
+        {
+          "buttons": 65535,
+          "frames": 120
+        },
+        {
+          "buttons": 32767,
+          "frames": 1
+        },
+        {
+          "buttons": 65535,
+          "frames": 3000
+        }
+      ],
+      "arm": "successful savestate load before ordinary frame sampling",
+      "return_candidate": true,
+      "settle_seconds": 5,
+      "guest_memory_modified_by_test": false,
+      "image": "frame-004.png",
+      "seconds_since_load_request": 5.109857875999296
+    },
+    "run026-native-v7-enemy-square-then-circle": {
+      "route": "enemy",
+      "button": "square",
+      "binary_sha256": "41537ee17aec91cf8b2e075ac1171b37b7fc7267e98256ee8326eac25343f364",
+      "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+      "input_sequence": [
+        {
+          "buttons": 65535,
+          "frames": 120
+        },
+        {
+          "buttons": 32767,
+          "frames": 1
+        },
+        {
+          "buttons": 65535,
+          "frames": 3000
+        }
+      ],
+      "arm": "successful savestate load before ordinary frame sampling",
+      "return_candidate": true,
+      "settle_seconds": 5,
+      "guest_memory_modified_by_test": false,
+      "image": "frame-011.png",
+      "seconds_since_load_request": 12.236723604997678,
+      "next_battle": {
+        "button": "circle",
+        "animation_seen": true,
+        "map_candidate": true,
+        "animation_image": "follow-004.png",
+        "image": "follow-047.png"
+      }
+    },
+    "run027-native-v7-enemy-square-twice": {
+      "route": "enemy",
+      "button": "square",
+      "binary_sha256": "41537ee17aec91cf8b2e075ac1171b37b7fc7267e98256ee8326eac25343f364",
+      "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+      "input_sequence": [
+        {
+          "buttons": 65535,
+          "frames": 120
+        },
+        {
+          "buttons": 32767,
+          "frames": 1
+        },
+        {
+          "buttons": 65535,
+          "frames": 3000
+        }
+      ],
+      "arm": "successful savestate load before ordinary frame sampling",
+      "return_candidate": true,
+      "settle_seconds": 5,
+      "guest_memory_modified_by_test": false,
+      "image": "frame-014.png",
+      "seconds_since_load_request": 15.450964174000546,
+      "next_battle": {
+        "button": "square",
+        "animation_seen": false,
+        "map_candidate": true,
+        "image": "follow-000.png"
+      }
+    }
+  },
+  "known_results": {
+    "player": "run025 matches run021/022: damage474 lethal, playerHP3000 EN225 morale104, targetHP0 EN96 morale102; known resources and map VM match.",
+    "enemy_first": "run026/run027 slot10 matches run023/024: damage336 plus critical489; enemyHP311, GMHP564, morale101, ammo7.",
+    "enemy_second": "run027 slot11 and continued normal run029 / continued skip run030 match damage335/330 flags3/2 and committed HP/morale/ammo. See continuation comparison.",
+    "scope": "Known fixed first-story fixtures only. Original PS1 calculations and commit execute unchanged; SFC replacement paused."
+  },
+  "next_battle": {
+    "normal_animation_after_skip": true,
+    "second_square_accepted": true,
+    "second_calculation_branch_commit_counts": 2,
+    "completed_receipt_before_second_square": 1,
+    "token_failure": "none"
+  },
+  "snapshot_limits": {
+    "run026_slot11": "Normal battle still in reconstruction at VM800138B5/depth8/opcode7A; not committed yet.",
+    "run027_slot11": "Second skip committed, enemy phase still progressing at VM80011AFB/depth6/opcode88; not stable prompt.",
+    "run028": "Continuation save rejected: slot12 outside supported0..11. No result-save success claimed; failed run preserved."
+  },
+  "unverified": [
+    "All campaign/weapon/event paths",
+    "Physical controller/audio",
+    "Current v7 ARM build/device performance",
+    "Exact input-to-map latency",
+    "Full future RNG state equivalence"
+  ],
+  "continuation_comparison": {
+    "normal": "run029-native-v7-normal-next-continue slot10",
+    "skip": "run030-native-v7-skip-next-continue slot10",
+    "enemy_first": {
+      "HP": 311,
+      "EN": 96,
+      "morale": 101
+    },
+    "enemy_second": {
+      "HP": 470,
+      "EN": 94,
+      "morale": 101
+    },
+    "GM": {
+      "HP": 229,
+      "EN": 80,
+      "morale": 102,
+      "ammo": 6
+    },
+    "known_resources_and_selections": "Three actor action-resource rows and current participants/weapons match",
+    "display_remainder_only": "normal0/0 versus skip335/330, committed damage and HP match",
+    "phase": "normal8001710D depth1 opcode70; skip80010D03 depth0 opcode84. Not same-phase full-state proof.",
+    "normal_sha256": "2c863172825c4c94a30be1a59c9dd687b154856f3cbdd17ac4c6da371f98ace5",
+    "skip_sha256": "bba41c9c13081fb7c50446a17ab3144526738ab090e2b4fb43d4e7edc37aa0a6"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "openbios_sha256": "fabe498fbf224e4721f12f31b6f5fe0659205e341dc4e5c5f91b9bd1a1011c57",
+  "openbios_generated_sha256": "13c2538e06cdc78303089736e247c12095651a289cedb7386e5217cc6c6069e6",
+  "finite_variants": [
+    {
+      "address": "0x8010a61c",
+      "size": 16,
+      "original_sha256": "60423e60a0fdb7c9371903782f723820a869415cc1960bead21e060b1e0b3320",
+      "patched_sha256": "828f68857a7dad22f5ec166df2d197ed1d8fc3c0ee6a2c8fe091b91fd94c9802",
+      "patch_hash": "0xc29df18f",
+      "handler": "0xbfc080d0"
+    },
+    {
+      "address": "0x8010be28",
+      "size": 16,
+      "original_sha256": "99be6df780af1a10def454a01ac77e570f98bcd6b5b724cdc72e2284cb1842e9",
+      "patched_sha256": "28708f920f86caa0dfba3973ed1ca1f5429cddbf727449093cd518151655de4e",
+      "patch_hash": "0xf803a6a6",
+      "handler": "0xbfc0810c"
+    },
+    {
+      "address": "0x8010bea0",
+      "size": 16,
+      "original_sha256": "507829cceec4535cdf30804975e987e6b87540d4ffefe0037566f2fa255d75aa",
+      "patched_sha256": "1aeb531575a04e2a505f52946a1af997771e7b3c3dcfa1706574c473eb6942ae",
+      "patch_hash": "0xcef165ba",
+      "handler": "0xbfc08220"
+    }
+  ],
+  "fixed_ranges": [
+    {
+      "address": "0x80054830",
+      "size": 744940,
+      "sha256": "7de5f747d90797525281c7b22fa324404095a14eabd884f091b80af69444b90f"
+    },
+    {
+      "address": "0x8010a62c",
+      "size": 6140,
+      "sha256": "0a07f494a877471e415bb99be87fb650c8fa682245b57871f45a441c30437b2b"
+    },
+    {
+      "address": "0x8010be38",
+      "size": 104,
+      "sha256": "b33a04fc9fd51dcc7b475f5912e4cb98238b149bf989466f1cc064911f2e7cff"
+    },
+    {
+      "address": "0x8010beb0",
+      "size": 73048,
+      "sha256": "1d47dcd2cd2bc2423c1e09da5b88c2fc39c683f498d899d5e3b5007dfc8d1ca3"
+    }
+  ],
+  "script_blocks": 1096,
+  "runtime_tested": false
+}

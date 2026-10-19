@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT/'public/ps1-native-route-recipe-v1'))
 from trial import audit_status
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('binary',type=Path);p.add_argument('run',type=Path);p.add_argument('--follow-circle',action='store_true');p.add_argument('--route',choices=['player','enemy'],default='player');p.add_argument('--button',choices=['square','circle'],required=True);p.add_argument('--port',type=int,default=4462);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('binary',type=Path);p.add_argument('run',type=Path);p.add_argument('--follow-circle',action='store_true');p.add_argument('--follow-square',action='store_true');p.add_argument('--route',choices=['player','enemy'],default='player');p.add_argument('--button',choices=['square','circle'],required=True);p.add_argument('--port',type=int,default=4462);a=p.parse_args()
  binary=a.binary.resolve();run=a.run.absolute();port=a.port
  if ROOT/'private' not in binary.parents or ROOT/'private' not in run.parents or run.exists():raise ValueError('private existing binary and fresh run required')
  fixture=ROOT/('private/run013-player-continue/saves/openbios/state_8013C000_slot06.pst' if a.route=='player' else 'private/run005-baseline/saves/openbios/state_8013C000_slot07.pst');slot=6 if a.route=='player' else 7
@@ -50,18 +50,19 @@ def main():
   receipts.append(query(port,'input_route_status',{}))
   if result['return_candidate']:
    time.sleep(result['settle_seconds']);receipts.append(query(port,'screenshot_file',{'path':str(run/'settled.png')}));receipts.append(query(port,'savestate',{'op':'save','slot':10}));time.sleep(1);receipts.append(query(port,'savestate_status',{}))
-   if a.follow_circle:
+   if a.follow_circle or a.follow_square:
+    if a.follow_circle and a.follow_square:raise ValueError('choose one follow-up button')
     if a.route!='enemy':raise ValueError('follow-circle requires existing enemy prompt')
     receipts.append(query(port,'input_route_stop',{}));time.sleep(0.1)
-    receipts.append(query(port,'press',{'buttons':57343,'frames':1}))
-    second={'button':'circle','animation_seen':False,'map_candidate':False}
+    receipts.append(query(port,'press',{'buttons':32767 if a.follow_square else 57343,'frames':1}))
+    second={'button':'square' if a.follow_square else 'circle','animation_seen':False,'map_candidate':False}
     for j in range(120):
      time.sleep(1);path=run/f'follow-{j:03}.png';r=query(port,'screenshot_file',{'path':str(path)});receipts.append(r)
      if not r.get('ok'):continue
      im=Image.open(path)
      if im.size!=expected.size:
       second['animation_seen']=True;second.setdefault('animation_image',path.name)
-     elif second['animation_seen']:
+     elif second['animation_seen'] or (a.follow_square and 'branch_accept=2 commit_complete=2' in (run/'runtime.log').read_text()):
       second.update(map_candidate=True,image=path.name);break
     time.sleep(3);receipts.append(query(port,'screenshot_file',{'path':str(run/'follow-settled.png')}));receipts.append(query(port,'savestate',{'op':'save','slot':11}));time.sleep(1);receipts.append(query(port,'savestate_status',{}))
     result['next_battle']=second

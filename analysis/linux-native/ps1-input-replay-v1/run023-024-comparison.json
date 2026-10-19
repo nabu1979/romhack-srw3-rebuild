@@ -1,0 +1,98 @@
+{
+  "scope": "Single enemy attack plus critical counterattack; fixed ordinary controller sequence, same binary and original fixture",
+  "square": {
+    "route": "enemy",
+    "button": "square",
+    "binary_sha256": "fb2507a7c33f5d18baeaf5913f43877808dbb08a080014988575e1c40ab551d5",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "input_sequence": [
+      {
+        "buttons": 65535,
+        "frames": 120
+      },
+      {
+        "buttons": 32767,
+        "frames": 1
+      },
+      {
+        "buttons": 65535,
+        "frames": 3000
+      }
+    ],
+    "arm": "successful savestate load before ordinary frame sampling",
+    "return_candidate": true,
+    "settle_seconds": 5,
+    "guest_memory_modified_by_test": false,
+    "image": "frame-013.png",
+    "seconds_since_load_request": 14.91064710199862
+  },
+  "circle": {
+    "route": "enemy",
+    "button": "circle",
+    "binary_sha256": "fb2507a7c33f5d18baeaf5913f43877808dbb08a080014988575e1c40ab551d5",
+    "fixture_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+    "input_sequence": [
+      {
+        "buttons": 65535,
+        "frames": 120
+      },
+      {
+        "buttons": 57343,
+        "frames": 1
+      },
+      {
+        "buttons": 65535,
+        "frames": 3000
+      }
+    ],
+    "arm": "successful savestate load before ordinary frame sampling",
+    "return_candidate": true,
+    "settle_seconds": 5,
+    "guest_memory_modified_by_test": false,
+    "image": "frame-063.png",
+    "seconds_since_load_request": 65.60589918200276
+  },
+  "known_results_match": true,
+  "enemy": {
+    "HP_before": 800,
+    "HP_after": 311,
+    "EN": 91,
+    "morale_before": 100,
+    "morale_after": 101
+  },
+  "GM": {
+    "HP_before": 900,
+    "HP_after": 564,
+    "EN": 80,
+    "morale_before": 100,
+    "morale_after": 101,
+    "ammo_before": 8,
+    "ammo_after": 7
+  },
+  "primary": {
+    "hit": true,
+    "critical": false,
+    "damage": 336,
+    "lethal": false
+  },
+  "secondary": {
+    "hit": true,
+    "critical": true,
+    "damage": 489,
+    "lethal": false
+  },
+  "resources": "Both captured actor rows/IDs and resource rows match. Current selection already names the next battle, not the previous enemy.",
+  "return": "Both next enemy reaction menu, operand80011D56 depth6 opcode51, known menu conditions and selections match.",
+  "display_only_difference": "Damage display remainder +4 is 336/489 for skip versus0/0 for normal; commit values +2 and HP match.",
+  "poststate_sha256": {
+    "square": "87c0c5cf6d79b67e6cf825af70a54ffbafe67d0e8c1f01c4df6db2df5d247418",
+    "circle": "89a4eb4084a2a8ff578399dcac7ced433015bb92c08e465c8dbac08e10369c27"
+  },
+  "limitations": [
+    "One nonlethal counterattack case",
+    "Next Square rearm not yet tested",
+    "Future RNG/full-state equivalence not claimed",
+    "Time is since load request and audit enabled, not exact input latency",
+    "Physical audio/controller and ARM performance untested"
+  ]
+}
