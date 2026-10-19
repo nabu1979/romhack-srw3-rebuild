@@ -1,0 +1,112 @@
+{
+  "schema": "srw-private-native-route-recipe-v1",
+  "input_pins": {
+    "115": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985",
+    "122": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "123": "15e36e2cf24eb88a4fe1092b91a3bf4df4205241373b42b82afb2c8452d3bb28",
+    "137": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683",
+    "148": "3d70fb835e6799a249493d3d22653ffbf78000db25c82ced04b8a86ac3df9db5"
+  },
+  "sites": [
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "8005499C",
+      "event": "INPUT_BEGIN"
+    },
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "800549E0",
+      "event": "INPUT_PORT_BEGIN"
+    },
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "800549FC",
+      "event": "INPUT_HEADER"
+    },
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "80054A14",
+      "event": "INPUT_VALID_BRANCH"
+    },
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "80054A38",
+      "event": "INPUT_WORD"
+    },
+    {
+      "shard": 115,
+      "owner": "func_8005499C",
+      "pc": "80054BB4",
+      "event": "INPUT_PUBLISH"
+    },
+    {
+      "shard": 122,
+      "owner": "func_80069850",
+      "pc": "80069850",
+      "event": "VM_ROOT_RESET"
+    },
+    {
+      "shard": 122,
+      "owner": "func_80069AAC",
+      "pc": "80069AEC",
+      "event": "VM_DISPATCH"
+    },
+    {
+      "shard": 122,
+      "owner": "psx_alias_body_80069AAC",
+      "pc": "80069AEC",
+      "event": "VM_DISPATCH"
+    },
+    {
+      "shard": 122,
+      "owner": "func_80069AAC",
+      "pc": "80069AF4",
+      "event": "VM_RETURN"
+    },
+    {
+      "shard": 122,
+      "owner": "psx_alias_body_80069AAC",
+      "pc": "80069AF4",
+      "event": "VM_RETURN"
+    },
+    {
+      "shard": 123,
+      "owner": "func_8006A72C",
+      "pc": "8006A72C",
+      "event": "CONFIRM_ENTER"
+    },
+    {
+      "shard": 123,
+      "owner": "func_8006A72C",
+      "pc": "8006A7A8",
+      "event": "CONFIRM_OR"
+    },
+    {
+      "shard": 137,
+      "owner": "func_800957A8",
+      "pc": "800957A8",
+      "event": "COMMIT_ENTER"
+    },
+    {
+      "shard": 137,
+      "owner": "func_800957A8",
+      "pc": "80095DA4",
+      "event": "COMMIT_TAIL"
+    }
+  ],
+  "outputs": {
+    "SLPS_025.30_full_115.c": "2d2efae05cecc9808584d3f9f2ed22302ee89e227dcd4509b42820e3fc815600",
+    "SLPS_025.30_full_122.c": "1e215bff81e9fd5e6bf9e3ba0bb78b8036cc0bfd798c9bbbc1517e40755833c0",
+    "SLPS_025.30_full_123.c": "0550a59d21553d8e247978cd60f4ec80db1029d32519d29613845d446bffc326",
+    "SLPS_025.30_full_137.c": "c9f962c6e95204d5a58e5bb31e3b9e8345bff640e5e9ebb2e4a534e59adf6f0d",
+    "SLPS_025.30_full_148.c": "a0200931e6c0a791db6f0ddb2dc94f7bc4831b80b28ebdd3da0c37c24ff996fc",
+    "native_notifications.h": "1ec1de1c9b012070aa8e3c156aa06549383094a97ef7c0a470b0275027adf5b4"
+  },
+  "original_bytes_recoverable": true,
+  "runtime_tested": false
+}

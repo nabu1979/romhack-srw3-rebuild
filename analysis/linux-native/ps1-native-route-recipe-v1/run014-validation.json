@@ -1,0 +1,40 @@
+{
+  "date_utc": "2026-10-19",
+  "trial": "run014-native-player-square",
+  "binary_sha256": "db633ca390d9e6601579ddcdc0d9f46dcc1e427c7431ed38b717331e04f508a3",
+  "fixture_sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+  "single_square_frames": 1,
+  "audit": {
+    "note": 9782,
+    "packet_valid": 593,
+    "packet_invalid": 0,
+    "source_reject": 2053,
+    "sequence_reject": 1,
+    "input_accept": 1,
+    "confirmed": 1,
+    "calculation": 0,
+    "branch_accept": 0,
+    "commit_complete": 0,
+    "completed": 0,
+    "cancelled": 2056,
+    "timeline_change": 2
+  },
+  "observations": [
+    "Player Square accepted by the original confirmation return",
+    "No native animation branch acceptance: request cancelled before calculation receipt",
+    "Ordinary animation route returned to a visible map",
+    "Test slot10 save succeeded and process exited0"
+  ],
+  "skip_completed": false,
+  "timing": "manual snapshots; no precision elapsed-time claim",
+  "not_verified": [
+    "normal/Square result equivalence",
+    "next-battle rearm",
+    "physical controller/audio",
+    "ARM performance"
+  ],
+  "return_save_sha256": "91a08431c283c70a105fb6c7f74d0037d38ef031b30773abdefd14a1ba01f476",
+  "exit": {
+    "returncode": 0
+  }
+}

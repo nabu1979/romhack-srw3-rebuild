@@ -1,0 +1,46 @@
+#ifndef SRW_PS1_NATIVE_BINDING_H
+#define SRW_PS1_NATIVE_BINDING_H
+#include "native_input.h"
+#include "no_animation.h"
+#include <array>
+#include <cstddef>
+#include <cstdint>
+namespace srw3::native_binding {
+using Memory=ps1_input::Memory;
+// Proofs supplied only by the fixed-source runtime owner. All default false.
+struct Proof { bool native{}, fixed_scripts{}, fixed_tables{}, serialized{}; };
+struct Frame { const std::uint32_t* g{}; Memory memory{}; std::uint64_t epoch{}; Proof proof{}; };
+enum Counter { note, packet_valid, packet_invalid, source_reject, sequence_reject,
+ input_accept, confirmed, calculation, branch_accept, commit_complete, completed,
+ cancelled, timeline_change, counter_count };
+using Counters=std::array<std::uint64_t,counter_count>;
+class Binding {
+public:
+ void note(const Frame&,std::uint32_t event,std::uint32_t a,std::uint32_t b) noexcept;
+ bool confirm(const Frame&,std::uint32_t synthetic,bool player) noexcept;
+ bool branch(const Frame&) noexcept;
+ void cancel() noexcept;
+ const Counters& counters() const noexcept { return counts_; }
+ ps1_input::Snapshot input_status() const noexcept { return input_.snapshot(); }
+ native_no_animation::Status branch_status() const noexcept { return branch_.status(); }
+private:
+ struct Decode { bool active{},open{},header{},valid{},word{}; std::uint32_t sp{},ra{},port{},next{},raw{},status{},id{}; } decode_;
+ struct Call { bool valid{}; std::uint64_t occurrence{}; std::uint32_t sp{},opcode{},operand{},sub{},target{},depth{}; std::array<std::uint32_t,32> stack{}; std::array<std::uint32_t,9> saved{}; } call_;
+ bool sync(const Frame&) noexcept;
+ void fail(Counter) noexcept;
+ void bump(Counter) noexcept;
+ bool increment(std::uint64_t&) noexcept;
+ ps1_input::View input_view(const Frame&,std::uint32_t) const noexcept;
+ native_no_animation::View branch_view(const Frame&,std::uint32_t,bool&) const noexcept;
+ bool stack_owned(const Frame&,unsigned floor,bool returning) const noexcept;
+ bool begin_branch(const Frame&) noexcept;
+ bool tracked() const noexcept;
+ ps1_input::Adapter input_;
+ native_no_animation::Machine branch_;
+ ps1_input::Token token_{};
+ std::uint64_t epoch_{},root_{1},generation_{},occurrence_{};
+ bool disabled_{},pending_{},started_{},committed_{};
+ Counters counts_{};
+};
+}
+#endif

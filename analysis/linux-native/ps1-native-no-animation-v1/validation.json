@@ -1,0 +1,64 @@
+{
+  "status": "pure_host_module_unlinked_synthetic_tests_passed",
+  "test_command": "sh public/ps1-native-no-animation-v1/run_tests.sh",
+  "host_variants": {
+    "O0": {
+      "passed": true,
+      "assertions": 2582
+    },
+    "O2": {
+      "passed": true,
+      "assertions": 2582
+    },
+    "NDEBUG": {
+      "passed": true,
+      "assertions": 2582
+    },
+    "UBSAN": {
+      "passed": true,
+      "assertions": 2582
+    },
+    "ASAN_UBSAN": {
+      "passed": true,
+      "assertions": 2582
+    }
+  },
+  "player_base_depth": 1,
+  "enemy_base_depth": 6,
+  "commit_depth": "base_depth+1",
+  "result_admission": "opaque publication equality through 89/0A; no flag-value eligibility filter",
+  "decision": "one original D0/02 true-arm permission per confirmed fresh Square battle",
+  "terminal_scope": "commit_completed, not outer battle/menu completion",
+  "known_return_contracts": {
+    "89/04": "0x6001",
+    "D0/02": "0x6003",
+    "F0": "0xF000 plus live operand 0x80011E64",
+    "89/0A": "0x6001",
+    "89/05": "0x6001"
+  },
+  "generic_continuation_return": "original native owner proof, no numerical return prediction",
+  "previous_result_guard_hashes_unchanged": true,
+  "source_proof_default": false,
+  "runtime_hook_added": false,
+  "runtime_or_game_built": false,
+  "guest_execution": false,
+  "game_data_saved": false,
+  "baseline_input_saved": false,
+  "guest_logging_added": false,
+  "github_write": false,
+  "new_license_grant": false,
+  "limitations": [
+    "Synthetic input/source proof fixtures are not live authenticity evidence",
+    "Runtime binding/source closure and input-owner integration are separate",
+    "No outer battle or menu completion proof in this module",
+    "Same native dispatch SP remains a conservative bound"
+  ],
+  "sha256": {
+    "no_animation.h": "b7f9d0d382e6f0dbeedc99805e1bdfcf132321f92731395bc280b4ea49caad67",
+    "no_animation.cpp": "21a607121164b5ecc1738fda651d9118d0252e7f8f1cd356824affb1c3bd4dc5",
+    "test_no_animation.cpp": "6dd71246db5efef47d2fe3899bfbd90f1d06857a5958b246be15aa37e6bcf7f4",
+    "run_tests.sh": "5c4123e90d270dc8637ca5c855f45e51968ddb5060f49b77bd93aef0c5e088ac",
+    "README.md": "67e9766dd7b50eb4c6059da409e86ef9d346d73341db2641ad685729eaaa63a2",
+    ".gitignore": "b25ae5f4eb729eb6b317f77712b0eca5fc2785c9a033073ccfb6bf017d8e2366"
+  }
+}

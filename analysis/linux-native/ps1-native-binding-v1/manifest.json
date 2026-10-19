@@ -1,0 +1,30 @@
+{
+  "schema": "srw-ps1-native-binding-v1",
+  "runtime_tested": false,
+  "first_version_finish_called": false,
+  "test_modes": [
+    "O0",
+    "O2",
+    "NDEBUG",
+    "UBSan",
+    "ASan"
+  ],
+  "checks_per_mode": 1276,
+  "finite_openbios_windows": 3,
+  "lazy_first_prompt_pin": true,
+  "files": {
+    "OPENBIOS_VARIANTS.md": "3abee58382bcdf19a494280da5fc256cfb6d932a19ad41aed813d4d38cf6db40",
+    "README.md": "756c056cf8a0fedf3834a9b9ed734c433247160bfd99115b887725001b030668",
+    "make_source_pins.py": "30338ee9bb4a8049f455ac81ca422f9ae37414ab217bcbc11542066a76cc8463",
+    "native_binding.cpp": "90d55ea984145c7e2feb8af2a592747a11f69d425c52960af846bbdda7b05b28",
+    "native_binding.h": "8b6fd78512470e236c86e36ecf921b5f072ed91e0e295b2c7026009e8aa453df",
+    "native_bridge.cpp": "563a1078b26e5799dde45365f803e021d7b3a5caebbb38d0f9583c9fef2500fc",
+    "native_source.cpp": "d07bb3d6147a8e0ad0b9ddeee1bb39e63508611f21a0bcf5e8c47618412fa3cb",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "run_tests.sh": "e6e4592d77eec3834fd5d2ee1539d8b516171a0c44dd71c15ce355ea84793dd2",
+    "sha256.h": "bf82f795fa7d57ae5c16b2d57df2e3d3e4c811debd2a489e272cfff546d2dcac",
+    "source_pins.h": "f363f822af864714cbedb8c61e50e417530820c4a9dae24b944f47825988a7f5",
+    "source_pins.json": "a2c118eda1551d2b363f74bcb302282c9d822124d13532fa93ec37d6d4121d1b",
+    "test_binding.cpp": "5c08749f434fcc1d375d521cf11c668f450aecdf1c40c324a5faa2d7caff8c46"
+  }
+}

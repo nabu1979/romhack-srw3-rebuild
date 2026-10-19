@@ -1,0 +1,216 @@
+#include "native_binding.h"
+#include "native_notifications.h"
+#include <limits>
+namespace srw3::native_binding {
+namespace {
+constexpr std::uint32_t gp=0x8013bcf0u, operand=0x8013bf78u, depth=0x8013bf98u, stack=0x80150d08u;
+constexpr auto maximum=std::numeric_limits<std::uint64_t>::max();
+struct Read {
+ Memory m; bool ok;
+ explicit Read(Memory x):m(x),ok(x.bytes&&x.size==0x200000u){}
+ bool range(std::uint32_t a,unsigned n) noexcept {
+  if(!ok||!n||n>0x200000u||a<0x80000000u||a>0x80200000u-n){ok=false;return false;}return true;
+ }
+ std::uint32_t u(std::uint32_t a,unsigned n=4) noexcept {
+  if((n!=1&&n!=2&&n!=4)||!range(a,n)){ok=false;return 0;}
+  std::uint32_t v=0;for(unsigned i=0;i<n;++i)v|=std::uint32_t(m.bytes[a-0x80000000u+i])<<(8*i);return v;
+ }
+};
+bool full(Proof p) noexcept{return p.native&&p.fixed_scripts&&p.fixed_tables&&p.serialized;}
+std::array<std::uint32_t,9> saved(const std::uint32_t* g) noexcept {
+ std::array<std::uint32_t,9> r{};if(g){for(unsigned i=0;i<8;++i)r[i]=g[16+i];r[8]=g[30];}return r;
+}
+bool interactive(std::uint32_t op,std::uint32_t sub) noexcept {
+ return op==0x52u||(op==0x51u&&sub!=0)||(op==0x70u&&sub==5);
+}
+}
+void Binding::bump(Counter c) noexcept {if(counts_[c]!=maximum)++counts_[c];}
+bool Binding::increment(std::uint64_t& n) noexcept {if(n>=maximum-1){disabled_=true;cancel();return false;}++n;return true;}
+void Binding::cancel() noexcept {
+ input_.invalidate();branch_.cancel();pending_=started_=committed_=false;token_={};call_={};decode_={};bump(cancelled);
+}
+void Binding::fail(Counter c) noexcept {bump(c);cancel();}
+bool Binding::sync(const Frame& f) noexcept {
+ if(disabled_)return false;
+ if(!f.epoch||f.epoch==maximum||f.epoch<epoch_){disabled_=true;fail(source_reject);return false;}
+ if(f.epoch!=epoch_){
+  cancel();epoch_=f.epoch;root_=1;generation_=occurrence_=0;
+  input_.reset({epoch_,root_});
+  if(!branch_.on_timeline(epoch_)){disabled_=true;return false;}bump(timeline_change);
+ }
+ if(!full(f.proof)||!f.g||f.g[0]||!f.memory.bytes||f.memory.size!=0x200000u){fail(source_reject);return false;}
+ return true;
+}
+ps1_input::View Binding::input_view(const Frame& f,std::uint32_t site) const noexcept {
+ return {f.g,f.memory,{epoch_,root_},{f.proof.native&&f.proof.fixed_tables,f.proof.fixed_scripts,f.proof.serialized},call_.occurrence,site};
+}
+bool Binding::tracked() const noexcept {return pending_||started_||committed_;}
+bool Binding::stack_owned(const Frame& f,unsigned floor,bool returning) const noexcept {
+ Read r(f.memory);auto d=r.u(depth);
+ if(!tracked()||floor!=token_.depth||!floor||floor>6||d>32||d<floor)return false;
+ for(unsigned i=0;i<floor;++i)if(r.u(stack+4*i)!=token_.prefix[i])return false;
+ if(returning){
+  // Original 05/06/07 push one return slot; 08 pops one. The handlers
+  // update VM depth themselves before the 69AF4 notification.
+  unsigned preserved=call_.depth;
+  if(call_.opcode==5||call_.opcode==6||call_.opcode==7){
+   const auto width=call_.opcode==5?2u:call_.opcode==6?4u:1u;
+   if(d!=call_.depth+1||r.u(stack+4*call_.depth)!=call_.operand+width||f.g[2]!=0xf000u)return false;
+  }else if(call_.opcode==8){
+   if(!call_.depth||d+1!=call_.depth||r.u(operand)!=call_.stack[call_.depth-1]||f.g[2]!=0xf000u)return false;
+   preserved=d;
+  }else if(d!=call_.depth)return false;
+  for(unsigned i=0;i<preserved;++i)if(r.u(stack+4*i)!=call_.stack[i])return false;
+ }
+ return r.ok;
+}
+native_no_animation::View Binding::branch_view(const Frame& f,std::uint32_t site,bool& ok) const noexcept {
+ using namespace native_no_animation;
+ Read r(f.memory);View v;
+ v.context={epoch_,token_.serial,token_.serial,root_};
+ v.source={epoch_,f.proof.native&&f.proof.fixed_tables,f.proof.native,f.proof.native&&f.proof.fixed_scripts&&f.proof.fixed_tables,f.proof.native};
+ v.occurrence=call_.occurrence;v.site=site;
+ if(!f.g){ok=false;return v;}
+ v.zero=f.g[0];v.gp=f.g[28];v.sp=f.g[29];v.ra=f.g[31];v.v0=f.g[2];v.saved=saved(f.g);
+ v.operand=r.u(operand);v.opcode=r.u(gp+0x28c);v.depth=r.u(depth);
+ for(unsigned i=0;i<token_.depth&&i<6;++i)v.prefix[i]=r.u(stack+4*i);
+ if(v.depth>token_.depth)v.return_slot=r.u(stack+4*token_.depth);
+ v.subcommand=call_.sub;v.dispatcher=call_.target;
+ if(v.opcode==0x89u&&v.subcommand<15)v.subhandler=r.u(0x80122760u+4*v.subcommand);
+ else if(v.opcode==0xd0u&&v.subcommand<4)v.subhandler=r.u(0x80122b60u+4*v.subcommand);
+ if(v.opcode==0xd0u&&v.subcommand==2)v.flag_id=r.u(call_.operand+1,2);
+ for(unsigned i=0;i<16;++i)v.publication[i]=static_cast<unsigned char>(r.u(0x8013c108u+i,1));
+ if(site==0x800b9efcu||site==0x800957a8u||site==0x80095da4u){
+  v.saved_ra_16=r.u(v.sp+16);if(site==0x800b9efcu)v.saved_ra_40=r.u(v.sp+40);
+ }
+ v.authenticated=full(f.proof)&&call_.valid&&stack_owned(f,token_.depth,false)&&r.ok;
+ v.original_return_verified=site==0x80069af4u&&v.authenticated&&
+  v.sp==call_.sp&&v.ra==0x80069af4u&&v.saved==call_.saved&&stack_owned(f,token_.depth,true);
+ ok=r.ok;return v;
+}
+bool Binding::begin_branch(const Frame& f) noexcept {
+ using namespace native_no_animation;
+ if(!pending_||!call_.valid||!stack_owned(f,token_.depth,false)||call_.depth!=token_.depth)return false;
+ ConfirmedSquare r;r.context={epoch_,token_.serial,token_.serial,root_};
+ r.source={epoch_,f.proof.native&&f.proof.fixed_tables,f.proof.native,f.proof.native&&f.proof.fixed_scripts&&f.proof.fixed_tables,f.proof.native};
+ r.base_depth=token_.depth;r.prefix=token_.prefix;
+ r.route=token_.profile==ps1_input::Profile::player52?InputRoute::player_52:InputRoute::enemy_51;
+#define COPY(field) r.field=token_.field
+ COPY(prompt_floor);COPY(release_generation);COPY(press_generation);COPY(raw_generation);COPY(mapped_generation);
+ COPY(confirmation_occurrence);COPY(choice_occurrence);COPY(release_raw);COPY(release_mapped);COPY(press_raw);COPY(press_mapped);
+ COPY(synthetic);COPY(confirmation_return);COPY(choice_return);COPY(packet_valid);COPY(identity_mapping);COPY(eligible);COPY(confirmed_owner);
+#undef COPY
+ if(!branch_.begin(r))return false;
+ pending_=false;started_=true;bump(calculation);return true;
+}
+void Binding::note(const Frame& f,std::uint32_t event,std::uint32_t a,std::uint32_t b) noexcept {
+ bump(Counter::note);if(!sync(f))return;
+ const auto* g=f.g;Read r(f.memory);
+ if(event>=SRW_VISUAL_INPUT_BEGIN&&event<=SRW_VISUAL_INPUT_PUBLISH){
+  if(event==SRW_VISUAL_INPUT_BEGIN){
+   if(decode_.active){fail(sequence_reject);input_.invalidate_packet();return;}
+   decode_={};decode_.active=true;decode_.sp=g[29];decode_.ra=g[31];return;
+  }
+  const auto port=g[15];
+  if(!decode_.active||decode_.sp<24||g[29]!=decode_.sp-24||g[31]!=decode_.ra||port>1){fail(sequence_reject);input_.invalidate_packet();return;}
+  if(event==SRW_VISUAL_INPUT_PORT_BEGIN){
+   if(decode_.open||port!=decode_.next||a!=port){fail(sequence_reject);return;}
+   decode_.port=port;decode_.open=true;decode_.header=decode_.valid=decode_.word=false;
+   decode_.raw=0;decode_.status=0xff;decode_.id=0;if(port==0)input_.begin_packet();
+  }
+  if(!decode_.open||decode_.port!=port||g[12]!=0x80156440u+port*0x22u||g[10]!=0x801557e0u+port*8u){fail(sequence_reject);return;}
+  switch(event){
+  case SRW_VISUAL_INPUT_PORT_BEGIN:break;
+  case SRW_VISUAL_INPUT_HEADER:
+   if(decode_.header){fail(sequence_reject);return;}decode_.header=true;decode_.status=a;decode_.id=b;break;
+  case SRW_VISUAL_INPUT_VALID_BRANCH:
+   if(!decode_.header||decode_.valid||decode_.word||a!=port){fail(sequence_reject);return;}decode_.valid=true;break;
+  case SRW_VISUAL_INPUT_WORD:
+   if(!decode_.valid||decode_.word||b!=port||a>0xffffu){fail(sequence_reject);return;}decode_.word=true;decode_.raw=a;break;
+  case SRW_VISUAL_INPUT_PUBLISH:
+   if(a!=port){fail(sequence_reject);return;}
+   if(port==0){
+    if(!increment(generation_))return;
+    ps1_input::Packet p;p.timeline={epoch_,root_};p.generation=generation_;p.raw_word=decode_.raw;
+    p.status=decode_.status;p.id=decode_.id;p.owner_checked=true;p.native_decode=f.proof.native;
+    p.completed=decode_.header;p.valid_branch=decode_.valid&&decode_.word;
+    for(unsigned i=0;i<3;++i){p.banks[i]=r.u(0x801557e2u+2*i,2);p.banks[i+3]=r.u(0x801557f2u+2*i,2);}
+    if(!r.ok){fail(sequence_reject);return;}
+    const bool valid=p.completed&&p.valid_branch&&p.status==0&&p.id==0x41&&p.banks[1]==std::uint16_t(~p.raw_word)&&p.banks[4]==p.banks[1];
+    input_.publish(p);bump(valid?packet_valid:packet_invalid);
+   }
+   decode_.open=false;++decode_.next;if(port==1)decode_.active=false;break;
+  default:fail(sequence_reject);return;
+  }
+  return;
+ }
+ if(g[28]!=gp){fail(sequence_reject);return;}
+ if(event==SRW_VISUAL_VM_ROOT_RESET){
+  cancel();if(!increment(root_))return;input_.reset({epoch_,root_});return;
+ }
+ if(event==SRW_VISUAL_VM_DISPATCH){
+  if(call_.valid){fail(sequence_reject);return;}
+  if(!increment(occurrence_))return;
+  Call c;c.occurrence=occurrence_;c.sp=g[29];c.opcode=r.u(gp+0x28c);c.operand=r.u(operand);
+  c.sub=r.u(c.operand,1);c.target=a;c.depth=r.u(depth);c.saved=saved(g);
+  if(c.depth<=32)for(unsigned i=0;i<c.depth;++i)c.stack[i]=r.u(stack+4*i);
+  c.valid=c.depth<=32&&c.opcode<=255&&g[31]==0x80069af4u&&g[2]==a&&
+   r.u(c.operand-1,1)==c.opcode&&r.u(0x8011dc08u+4*c.opcode)==a&&
+   !(c.sp&3u)&&r.range(c.sp,0x20)&&r.ok;
+  call_=c;if(!c.valid){fail(sequence_reject);return;}
+  input_.dispatch(input_view(f,0x80069aecu),a);
+  if(!tracked())return;
+  if(!stack_owned(f,token_.depth,false)||interactive(c.opcode,c.sub)){fail(sequence_reject);return;}
+  if(pending_&&c.opcode==0x89u&&c.sub==4){
+   if(c.operand!=0x80011e50u||!begin_branch(f)){fail(sequence_reject);return;}
+  }
+  if(started_&&!committed_){
+   bool ok=false;auto v=branch_view(f,0x80069aecu,ok);
+   native_no_animation::ContinuationProof p;
+   p.verified=ok&&v.authenticated&&stack_owned(f,token_.depth,false);
+   if(!ok||!branch_.dispatch(v,p)){fail(sequence_reject);return;}
+  }
+  return;
+ }
+ if(event==SRW_VISUAL_VM_RETURN){
+  const auto c=call_;
+  if(!c.valid||g[29]!=c.sp||g[31]!=0x80069af4u||a!=g[2]||saved(g)!=c.saved||r.u(gp+0x28c)!=c.opcode||!r.ok){fail(sequence_reject);return;}
+  input_.returned(input_view(f,0x80069af4u),a);
+  if(!tracked())if(const auto* token=input_.confirmed()){
+   token_=*token;pending_=true;bump(confirmed);
+  }
+  if(tracked()&&!stack_owned(f,token_.depth,true)){fail(sequence_reject);return;}
+  if(started_&&!committed_){
+   bool ok=false;auto v=branch_view(f,0x80069af4u,ok);
+   if(!ok||!branch_.returned(v)){fail(sequence_reject);return;}
+   if(branch_.status().phase==native_no_animation::Phase::commit_completed){committed_=true;bump(commit_complete);}
+  }
+  // Outer-return/menu completion is deliberately not inferred from commit.
+  // Until its source contract is separately supplied, retain input's one-shot lock.
+  call_={};return;
+ }
+ if(event==SRW_VISUAL_CONFIRM_ENTER){input_.enemy_enter(input_view(f,0x8006a72cu));return;}
+ if(event==SRW_VISUAL_COMMIT_ENTER||event==SRW_VISUAL_COMMIT_TAIL){
+  if(!started_||committed_)return;
+  bool ok=false;auto v=branch_view(f,event==SRW_VISUAL_COMMIT_ENTER?0x800957a8u:0x80095da4u,ok);
+  if(event==SRW_VISUAL_COMMIT_TAIL&&a!=g[31])ok=false;
+  if(!ok||!(event==SRW_VISUAL_COMMIT_ENTER?branch_.commit_enter(v):branch_.commit_tail(v)))fail(sequence_reject);
+  return;
+ }
+ fail(sequence_reject);
+}
+bool Binding::confirm(const Frame& f,std::uint32_t synthetic,bool player) noexcept {
+ if(!sync(f))return false;
+ const bool yes=player?input_.allow_player52(input_view(f,0x8006b6b4u)):
+  input_.allow_enemy51(input_view(f,0x8006a7a8u),synthetic);
+ if(yes)bump(input_accept);
+ return yes;
+}
+bool Binding::branch(const Frame& f) noexcept {
+ if(!sync(f)||!started_||committed_)return false;
+ bool ok=false;auto v=branch_view(f,0x800b9efcu,ok);
+ if(!ok){fail(sequence_reject);return false;}
+ const bool yes=branch_.choose_true_arm(v)==native_no_animation::Decision::true_arm_once;
+ if(yes)bump(branch_accept);else fail(sequence_reject);return yes;
+}
+}
