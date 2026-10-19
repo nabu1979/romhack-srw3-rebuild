@@ -1,0 +1,41 @@
+{
+  "schema": "ordinary-saber-start-original-source-v3",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-move-effects-source/concrete_source.py": "329bd80849877ff0ebff20c7229f4a676d7e571025f228d728e4adb4bbbf3da1",
+    "public/sfc-ordinary-saber-producer-receipt-v2/producer_receipt.cpp": "acef6ed2299cbd884dfae6bb46e8a62f9ca0a5c9b1068cb7ea1a9d3681c6aed8",
+    "public/sfc-ordinary-saber-producer-receipt-v2/test_source.py": "0cc1766c0e277d650e695eebd4b749f2e4b15e2eeb2e310e730d0bb32c9efd28"
+  },
+  "spans": [
+    {
+      "begin": "0x80089098",
+      "end_exclusive": "0x800890dc",
+      "sha256": "c801ab1c0473431468b00607af87432c35b2cba45384220fb6d8d58cd7ef6a4e"
+    },
+    {
+      "begin": "0x80089728",
+      "end_exclusive": "0x80089740",
+      "sha256": "02c32f6cff77bfe4615439a837ee2d7233a1efdbb2cb44794bf5113b8791c2c0"
+    },
+    {
+      "begin": "0x80069af4",
+      "end_exclusive": "0x80069b20",
+      "sha256": "faadc61d35aa44601650b9ddf835f66f94846d8c4eb9eefce0626c2bda505cc5"
+    },
+    {
+      "begin": "0x80069bfc",
+      "end_exclusive": "0x80069c48",
+      "sha256": "60f45f0af399ce1a3c87bb2f3986aec0c4aefdb568f06663fbf46e623311e011"
+    },
+    {
+      "begin": "0x80012779",
+      "end_exclusive": "0x80012791",
+      "sha256": "6d3fb68e41598da4d29539d2972ef016998e3c0aff3e6ada177b7d829b8ac60b"
+    },
+    {
+      "begin": "0x801225e8",
+      "end_exclusive": "0x801225ec",
+      "sha256": "d25fc0aa25fdd274a21f7ff756377323b0ae43b3977c65353b7f7a58b26431e0"
+    }
+  ]
+}
