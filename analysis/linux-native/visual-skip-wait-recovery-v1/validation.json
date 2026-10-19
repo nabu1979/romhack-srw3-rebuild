@@ -1,0 +1,282 @@
+{
+  "schema": "srw-ps1-wait-recovery-validation-v1",
+  "date_utc": "2026-10-19",
+  "prepared_output": "private/wait-recovery-v1-host-validation-02",
+  "prepared_manifest_sha256": "e5d65dc8413c6128ddaf94b15b0d127473c7df2390b474e6ef93e8c734874682",
+  "source_package_sha256": {
+    "README.md": "83ee58ef2c252092bf0fc0b857ad6a558d2ceda472c9a9563ba6db6bc3100a38",
+    "prepare.py": "242670ee86605b0ffd5042b7344d9ebd9075e46996c3fdf6cf935f055660bd27",
+    "recovery-source-manifest.json": "e5d65dc8413c6128ddaf94b15b0d127473c7df2390b474e6ef93e8c734874682",
+    "run_host_tests.sh": "9071435b24a9a4138504183dc6b81102e780a544f6c79a7a478e60e6608fa0a2",
+    "source-pins.json": "80ece9ebcd0a9b4ee132fd2f2e471f53c020bc9d77c82f5014fefb8c224493ba",
+    "test_recovery.py": "b0840bfe11434ebfce577cc13903516ceb05624206c3f58890c872f928f046e7",
+    "test_support.py": "9e4299a79fe36e55d06e41f909dfaead1794a571f898390e8066e1d3c8759b04",
+    "wait-target.cmake": "def022b6412f876f8e4f68240cab1c89b974b214f1f66d9a30b56f7a21ee7426"
+  },
+  "historical_coordinator_reproduced": false,
+  "coordinator_diagnostic_adaptation": {
+    "invalid_generation": "sample_invalid",
+    "sample_stale": "unused",
+    "acceptance_or_state_changes": false
+  },
+  "host_build_runs": 45,
+  "host_validation": {
+    "schema": "srw-ps1-wait-recovery-host-validation-v1",
+    "guest_executed": false,
+    "runtime_built": false,
+    "source_roundtrips": "pass",
+    "output_rejections": "pass",
+    "preserved_inputs": "pass",
+    "prepared_manifest_sha256": "e5d65dc8413c6128ddaf94b15b0d127473c7df2390b474e6ef93e8c734874682",
+    "tests": [
+      {
+        "suite": "wait",
+        "mode": "o0",
+        "result": "PASS 395 checks"
+      },
+      {
+        "suite": "irq",
+        "mode": "o0",
+        "result": "PASS 6 checks; nested and longjmp paths cannot inherit native authority"
+      },
+      {
+        "suite": "decoder",
+        "mode": "o0",
+        "result": "PASS 69209 checks; synthetic CPU/RAM events, no guest execution"
+      },
+      {
+        "suite": "bridge",
+        "mode": "o0",
+        "result": "PASS 70631 checks; actual runtime bridge linked to fake host, no guest execution"
+      },
+      {
+        "suite": "wait",
+        "mode": "o2",
+        "result": "PASS 395 checks"
+      },
+      {
+        "suite": "irq",
+        "mode": "o2",
+        "result": "PASS 6 checks; nested and longjmp paths cannot inherit native authority"
+      },
+      {
+        "suite": "decoder",
+        "mode": "o2",
+        "result": "PASS 69209 checks; synthetic CPU/RAM events, no guest execution"
+      },
+      {
+        "suite": "bridge",
+        "mode": "o2",
+        "result": "PASS 70631 checks; actual runtime bridge linked to fake host, no guest execution"
+      },
+      {
+        "suite": "wait",
+        "mode": "ndebug",
+        "result": "PASS 395 checks"
+      },
+      {
+        "suite": "irq",
+        "mode": "ndebug",
+        "result": "PASS 6 checks; nested and longjmp paths cannot inherit native authority"
+      },
+      {
+        "suite": "decoder",
+        "mode": "ndebug",
+        "result": "PASS 69209 checks; synthetic CPU/RAM events, no guest execution"
+      },
+      {
+        "suite": "bridge",
+        "mode": "ndebug",
+        "result": "PASS 70631 checks; actual runtime bridge linked to fake host, no guest execution"
+      },
+      {
+        "suite": "wait",
+        "mode": "ubsan",
+        "result": "PASS 395 checks"
+      },
+      {
+        "suite": "irq",
+        "mode": "ubsan",
+        "result": "PASS 6 checks; nested and longjmp paths cannot inherit native authority"
+      },
+      {
+        "suite": "decoder",
+        "mode": "ubsan",
+        "result": "PASS 69209 checks; synthetic CPU/RAM events, no guest execution"
+      },
+      {
+        "suite": "bridge",
+        "mode": "ubsan",
+        "result": "PASS 70631 checks; actual runtime bridge linked to fake host, no guest execution"
+      },
+      {
+        "suite": "wait",
+        "mode": "asan",
+        "result": "PASS 395 checks"
+      },
+      {
+        "suite": "irq",
+        "mode": "asan",
+        "result": "PASS 6 checks; nested and longjmp paths cannot inherit native authority"
+      },
+      {
+        "suite": "decoder",
+        "mode": "asan",
+        "result": "PASS 69209 checks; synthetic CPU/RAM events, no guest execution"
+      },
+      {
+        "suite": "bridge",
+        "mode": "asan",
+        "result": "PASS 70631 checks; actual runtime bridge linked to fake host, no guest execution"
+      }
+    ],
+    "audit": {
+      "wait-1": "pass",
+      "wait-0": "pass",
+      "wait-01": "pass",
+      "bridge-1": "pass",
+      "bridge-0": "pass",
+      "bridge-01": "pass"
+    }
+  },
+  "support_validation": {
+    "schema": "srw-ps1-wait-recovery-support-validation-v1",
+    "tests": [
+      {
+        "suite": "planner",
+        "mode": "o0",
+        "result": "PASS 3610279 checks"
+      },
+      {
+        "suite": "distance",
+        "mode": "o0",
+        "result": "PASS 11 checks"
+      },
+      {
+        "suite": "plain-word",
+        "mode": "o0",
+        "result": "PASS 15 checks"
+      },
+      {
+        "suite": "host-admission",
+        "mode": "o0",
+        "result": "PASS 29118 checks; fake SDL/guest host boundary with real pinned DRC"
+      },
+      {
+        "suite": "diagnostic",
+        "mode": "o0",
+        "result": "PASS stale, mismatched and zero generations reject; classification only"
+      },
+      {
+        "suite": "planner",
+        "mode": "o2",
+        "result": "PASS 3610279 checks"
+      },
+      {
+        "suite": "distance",
+        "mode": "o2",
+        "result": "PASS 11 checks"
+      },
+      {
+        "suite": "plain-word",
+        "mode": "o2",
+        "result": "PASS 15 checks"
+      },
+      {
+        "suite": "host-admission",
+        "mode": "o2",
+        "result": "PASS 29118 checks; fake SDL/guest host boundary with real pinned DRC"
+      },
+      {
+        "suite": "diagnostic",
+        "mode": "o2",
+        "result": "PASS stale, mismatched and zero generations reject; classification only"
+      },
+      {
+        "suite": "planner",
+        "mode": "ndebug",
+        "result": "PASS 3610279 checks"
+      },
+      {
+        "suite": "distance",
+        "mode": "ndebug",
+        "result": "PASS 11 checks"
+      },
+      {
+        "suite": "plain-word",
+        "mode": "ndebug",
+        "result": "PASS 15 checks"
+      },
+      {
+        "suite": "host-admission",
+        "mode": "ndebug",
+        "result": "PASS 29118 checks; fake SDL/guest host boundary with real pinned DRC"
+      },
+      {
+        "suite": "diagnostic",
+        "mode": "ndebug",
+        "result": "PASS stale, mismatched and zero generations reject; classification only"
+      },
+      {
+        "suite": "planner",
+        "mode": "ubsan",
+        "result": "PASS 3610279 checks"
+      },
+      {
+        "suite": "distance",
+        "mode": "ubsan",
+        "result": "PASS 11 checks"
+      },
+      {
+        "suite": "plain-word",
+        "mode": "ubsan",
+        "result": "PASS 15 checks"
+      },
+      {
+        "suite": "host-admission",
+        "mode": "ubsan",
+        "result": "PASS 29118 checks; fake SDL/guest host boundary with real pinned DRC"
+      },
+      {
+        "suite": "diagnostic",
+        "mode": "ubsan",
+        "result": "PASS stale, mismatched and zero generations reject; classification only"
+      },
+      {
+        "suite": "planner",
+        "mode": "asan",
+        "result": "PASS 3610279 checks"
+      },
+      {
+        "suite": "distance",
+        "mode": "asan",
+        "result": "PASS 11 checks"
+      },
+      {
+        "suite": "plain-word",
+        "mode": "asan",
+        "result": "PASS 15 checks"
+      },
+      {
+        "suite": "host-admission",
+        "mode": "asan",
+        "result": "PASS 29118 checks; fake SDL/guest host boundary with real pinned DRC"
+      },
+      {
+        "suite": "diagnostic",
+        "mode": "asan",
+        "result": "PASS stale, mismatched and zero generations reject; classification only"
+      }
+    ],
+    "cmake_configuration": "pass",
+    "cmake_duplicate_rejected": true,
+    "runtime_built": false,
+    "guest_executed": false
+  },
+  "old_packages_and_prepared_baseline_preserved": true,
+  "active_project_or_build_modified": false,
+  "runtime_built": false,
+  "guest_executed": false,
+  "sfc_dependencies": [],
+  "initial_failure": "The first private trial failed at title compilation because the new coordinator lacks historical Result::stale_sample. The final composition records only invalid_generation-to-sample_invalid diagnostic adaptation; old output is retained, not overwritten."
+}
