@@ -1,0 +1,30 @@
+Recovery v1: direct exit-status recheck of all completed compiled modes
+Build artifacts: public/visual-skip-scope-recovery-v1/.build-host-vt1EfpWy
+Mode: o0
+PASS 328393 checks; recovery-v1 pure host coordinator, exhaustive 16-bit button words
+PASS 1834 checks; synthetic CPU/RAM events, no guest execution
+PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS 26007 checks; fake SDL/guest host boundary with real pinned DRC
+Mode: o2
+PASS 328393 checks; recovery-v1 pure host coordinator, exhaustive 16-bit button words
+PASS 1834 checks; synthetic CPU/RAM events, no guest execution
+PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS 26007 checks; fake SDL/guest host boundary with real pinned DRC
+Mode: ndebug
+PASS 328393 checks; recovery-v1 pure host coordinator, exhaustive 16-bit button words
+PASS 1834 checks; synthetic CPU/RAM events, no guest execution
+PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS 26007 checks; fake SDL/guest host boundary with real pinned DRC
+Mode: ubsan
+PASS 328393 checks; recovery-v1 pure host coordinator, exhaustive 16-bit button words
+PASS 1834 checks; synthetic CPU/RAM events, no guest execution
+PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS 26007 checks; fake SDL/guest host boundary with real pinned DRC
+Mode: asan
+PASS 328393 checks; recovery-v1 pure host coordinator, exhaustive 16-bit button words
+PASS 1834 checks; synthetic CPU/RAM events, no guest execution
+PASS 856 checks; actual runtime bridge linked to fake host, no guest execution
+PASS 26007 checks; fake SDL/guest host boundary with real pinned DRC
+PASS 41984 checks; actual inserted non-consuming debug query
+PASS host audit opt-in: 20 transition lines, only begin/normal_end/cancel; explicit off and non-1 silent
+PASS all compiled tests exited successfully; unchanged retained audit source passed

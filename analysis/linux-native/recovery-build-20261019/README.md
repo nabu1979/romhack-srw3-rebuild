@@ -1,0 +1,115 @@
+# Clean private rebuild checkpoint — 2026-10-19
+
+The current executor does not contain the former `srw-linux-20261018` worktree.
+This is a recovery of verified inputs and saved source, not a claim that every
+private experiment or savestate was backed up. Current GitHub plan commit:
+`4dffe297aa62f746c4d52782787be43b6738f090`.
+
+## Scope
+
+Priority is the owner's latest decision: finish a PS1-result-preserving,
+Square-once battle skip first; investigate campaign data correspondence after
+that; leave SFC battle replacement/run005 repair paused. Existing UI improvements
+remain in the input. The earlier semantic experiment is fixed-fixture and tied
+to a single-use SFC owner; it cannot simply become the PS1 product by removing a
+guard.
+
+## Verified recovery
+
+- Four owner-specified `SRW3_UI_20261013.zip.001` through `.004` parts were checked
+  against their existing SHA256SUMS before concatenation and safe ZIP extraction.
+- CHD, reconstructed BIN and extracted boot EXE match the required SHA256 values
+  in `input-verification.json`. Original downloads remain unchanged.
+- Approved psxrecomp revision `53a057f548cd1f93f1b4d8300caaeded72f4160d` was
+  obtained from its official GitHub revision archive.
+- Debian 13 build tools/headers were extracted into a project-local sysroot.
+  Package SHA256 values were checked against a Packages index authenticated by
+  Debian-signed InRelease. No system package installation or settings changes.
+- CMake recompiler build and OpenBIOS regeneration succeeded. Codegen hash is
+  `1b6950cb`. Boot probe has 987 JAL seeds. Generation emitted 283 shards plus
+  dispatch. The five prior skip hook shards and dispatch exactly reproduce the
+  stored recipe input hashes.
+- `software-only-port/software-only.patch`, applied to a separate framework
+  copy, reproduces all six runtime-v4 input hashes exactly.
+- Native runtime configure succeeded using SDL2 and the Debian WebP decoder.
+  Runtime compilation is still in progress at this checkpoint; no restored
+  runtime boot, battle or skip acceptance is claimed here.
+
+## Missing earlier materials
+
+The saved recipes reference `public/visual-skip-scope/visual_skip_scope.h` and
+`.cpp`; neither file exists in the current complete GitHub tree or the queried
+history of those exact paths. The checked existing Drive project folder contains
+the UI input, earlier media/evidence and the ARM64 UI trial, but no such source
+backup. This search does not establish absence from every possible storage.
+
+The older trial ZIP is a delivered ARM64 UI boot/operation trial, not the later
+skip development tree. Earlier private states, generated data-derived headers,
+object maps and incremental build inputs have not been recovered. They cannot
+be silently substituted by guessed data.
+
+A separately named coordinator recovery revision is being implemented against
+retained interfaces and tests. It must receive its own source identities and
+validation; the earlier hash pins are not relaxed or represented as reproduced.
+
+## Reproduction layout and commands
+
+All paths below are relative to a fresh private project root. `public/` contains
+only authored recipes from GitHub. Game data/generated C/objects stay in `input/`,
+`private/` and `build/`; none are uploaded to GitHub.
+
+1. Restore and verify owner-provided CHD in `input/expanded/`; keep the four parts.
+2. Extract the approved framework archive into `upstream/psxrecomp-<revision>`.
+3. Source the verified local Debian dependency `dependencies/env.sh`.
+4. Configure `cmake -S upstream/psxrecomp-<revision>/recompiler -B build/recompiler
+   -G Ninja -DCMAKE_BUILD_TYPE=Release -DPSXRECOMP_ENABLE_CHD=OFF`; build targets
+   `psxrecomp-game psxrecomp-bios psxrecomp-toml`. CHD extraction uses Debian
+   chdman, so the recompiler media CLI is unnecessary.
+5. `chdman extractcd -i input/expanded/SRW3_UI_20261013.chd
+   -o input/disc/SRW3_UI_20261013.cue -ob input/disc/SRW3_UI_20261013.bin`.
+   Check BIN SHA before continuing; do not overwrite a mismatching existing file.
+6. Run the fixed upstream `tools/new_project_layout/probe_disc.py` on that CUE,
+   writing `private/project/game.toml`, `private/project/disc/SLPS_025.30`,
+   `private/project/seeds/ghidra_funcs.txt` and a private probe JSON. Players=1.
+7. Add relative `[recompiler] bios_config` pointing to fixed `bios/OpenBIOS.toml`;
+   set video renderer=software and runtime openbios=true. Place the upstream
+   license at `private/project/licenses/psxrecomp-LICENSE` for root identification.
+8. Set PSXRECOMP_BIOS_BUILD to the absolute local `build/recompiler`; run fixed
+   `tools/regen_bios.sh --config bios/OpenBIOS.toml`.
+9. From `private/project`, run `../../build/recompiler/psxrecomp-game --config
+   game.toml`. Recheck the saved dispatch and hook-shard hashes.
+10. Use the supplied `CMakeLists.txt` in `private/project`; configure
+    `cmake -S private/project -B build/runtime -G Ninja -DCMAKE_BUILD_TYPE=Release
+    -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPSX_SDL_BACKEND=SDL2
+    -DPSX_RECOMP_UI=OFF -DPSX_NETPLAY=OFF -DPSX_ENABLE_VULKAN=OFF
+    -DPSX_REWIND=OFF -DPSX_DEBUG_TOOLS=ON -DPSXRECOMP_BIOS_STEMS=OpenBIOS
+    -DPSX_DEPS_OFFLINE=ON '-DCMAKE_C_FLAGS_RELEASE=-O2 -DNDEBUG'
+    '-DCMAKE_CXX_FLAGS_RELEASE=-O2 -DNDEBUG'`; build with bounded parallelism.
+
+The project defines the upstream texture decoder target against the approved
+Debian WebP library before including runtime.cmake, using its existing target
+extension point. It does not fetch an unapproved WebP source revision. Config
+paths are relative; the dependency environment resolves its own root.
+
+## Acceptance still required
+
+Normal PS1 battle baseline, single press admission, correct result and map return,
+next-battle noncarry, attack/counter/kill coverage, audio cleanup and physical
+PortMaster controls remain separate acceptance gates. Source/hash reproduction
+and pure host tests are not game execution evidence.
+
+## Recovered host coordinator preparation
+
+The new coordinator's retained integration suites and own exhaustive input suite
+pass in host-only builds. The original coordinator is still not claimed recovered.
+`prepare_skip.py` seals the retained recipe inputs and new coordinator separately,
+checks original BOOT/dispatch/five shards, and emits20 files to a fresh private
+output. Removing its tagged insertions restores each original shard byte-for-byte.
+The first local preparation attempt caught a Python Path/string expression error
+before creating outputs; the corrected preparation succeeded and every output
+hash was read back. It does not link or run a game.
+
+`skip-target.cmake` is the planned incremental CMake integration of these sources.
+It is not yet built/validated at this checkpoint. The baseline is retained before
+relinking. Only the original main/debug-server and five hook shards are replaced;
+all SFC sources remain absent. Game runtime validation is still pending.

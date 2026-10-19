@@ -1,0 +1,44 @@
+{
+  "schema": "srw-recovery-input-verification-v1",
+  "source_revision": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "verified": {
+    "chd": {
+      "path": "input/expanded/SRW3_UI_20261013.chd",
+      "bytes": 347569213,
+      "sha256": "f5da2a09288cbc89bf639a59b478913179dea7581787d0f807bd85f739b93b97"
+    },
+    "bin": {
+      "path": "input/disc/SRW3_UI_20261013.bin",
+      "bytes": 579191760,
+      "sha256": "fba8015bf57cd41f214300d2f56976f1e8a811bc1ccc65d18516a883f49f097f"
+    },
+    "boot": {
+      "path": "private/project/disc/SLPS_025.30",
+      "bytes": 1232896,
+      "sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319"
+    },
+    "dispatch": {
+      "path": "private/project/generated/SLPS_025.30_dispatch.c",
+      "bytes": 3944807,
+      "sha256": "4d220cf5836f0ffdc60cfe56514ddf9dd8a15b00e588975ea5a54a04df4563a8"
+    },
+    "shard115": {
+      "sha256": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985"
+    },
+    "shard122": {
+      "sha256": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002"
+    },
+    "shard123": {
+      "sha256": "15e36e2cf24eb88a4fe1092b91a3bf4df4205241373b42b82afb2c8452d3bb28"
+    },
+    "shard137": {
+      "sha256": "25b851136b5eb18524ba1f626e5c00a25b1410014981474417b774c9d4f83683"
+    },
+    "shard158": {
+      "sha256": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b"
+    }
+  },
+  "generated_c_files": 284,
+  "boot_jal_seeds": 987,
+  "runtime_linked": false
+}

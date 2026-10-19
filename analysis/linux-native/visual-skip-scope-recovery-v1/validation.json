@@ -1,0 +1,135 @@
+{
+  "schema": "srw3-visual-skip-scope-recovery-v1-host-validation",
+  "date_utc": "2026-10-19",
+  "identity": "newly_authored_recovery_not_historical_source",
+  "scope": "pure_host_coordinator_and_retained_synthetic_decoder_bridge_runtime_tests",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "variants": {
+    "O0": "PASS",
+    "O2": "PASS",
+    "O2_NDEBUG": "PASS",
+    "UBSan": "PASS",
+    "ASan_UBSan": "PASS"
+  },
+  "checks_per_variant": {
+    "coordinator": 328393,
+    "decoder": 1834,
+    "bridge": 856,
+    "runtime_host": 26007
+  },
+  "exhaustive_native_button_words": 65536,
+  "debug_query_checks": 41984,
+  "audit": {
+    "retained_assertion_source_byte_identical": true,
+    "transition_lines": 20,
+    "final_counts": [
+      10,
+      3,
+      7
+    ],
+    "zero_and_non_one_optins_silent": true
+  },
+  "asan_detect_leaks": false,
+  "execution_exit_codes_checked_directly": true,
+  "build_directory": ".build-host-vt1EfpWy",
+  "original_preparation_scripts_executed": false,
+  "original_preparation_pins_changed": false,
+  "game_or_rom_read": false,
+  "game_executed": false,
+  "full_runtime_built": false,
+  "gameplay_result_parity_validated": false,
+  "real_input_timing_validated": false,
+  "performance_improvement_validated": false,
+  "scope_api_header_sha256": "4045a96fc14ee4742322b4e9c82c93cb3672b559320e2bc5ddafcd1882d24144",
+  "scope_api_source_sha256": "111c9c7629836697921243586b037f57df4a7c04c683d44179eb0f0b1b0d36f6",
+  "retained_inputs": {
+    "public/visual-skip-runtime-v4/prepare_runtime.py": {
+      "sha256": "a9845e82d1f75406487351d8169901631ebb19b7f0d11d70207627c2e6cff9c0",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/runtime_host.inc": {
+      "sha256": "45e7402359c592b0f5d8c2b492fa66d3628c4201ca013d7d74d8f4b91e6da681",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/host_output_scope.h": {
+      "sha256": "c8c83d0d7fd1f2fa9d7db927fa3a0a27d56f24a800a4bd02ccb3b184fa804a72",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/drc_output_reset.h": {
+      "sha256": "8ba30dd55ecb35c73ab9868d75cb8297cdd717f87002dc669f1195427d50c0ec",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/srw_visual_skip_host.h": {
+      "sha256": "24f988274f612ffcd299b771ffec9b50dba61c9bbc6fafe6458ac4aee398fa7c",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/test_runtime_host.cpp": {
+      "sha256": "b287fb210a525cf23fccb1cca345e9674c6246e6ac1e26ea5214107625e9535b",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/test_debug_input_pending.c": {
+      "sha256": "ab1dabcbc36d1085e8ddcf0cbbcb571931dc34fb94df671b7180a6f7bc4400a7",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/debug_input_pending.inc": {
+      "sha256": "7f2fec18842ea39b084410a4a6a6da01249ac25db2db6d636e3a0a2c3da056ce",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-runtime-v4/test_audit_output.py": {
+      "sha256": "de0878e706ae87af61d83c546eda34559d40dedc4b8e14162f89d1753ae56af4",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/prepare_game.py": {
+      "sha256": "89ad6ec9781f38e3db5e6d33cc7cb8da66206ea93dfd69a3cc2775ef803d4854",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/title_decoder.h": {
+      "sha256": "e9a9fa23ee52aa60966613318b354af1d7391b8068c93aba97ce1fdc4a4aaffb",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/title_decoder.cpp": {
+      "sha256": "8945d7ce446473343d20f136d55d4bdf45771157a6adadb27346a0e317e6bbe3",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/runtime_bridge.cpp": {
+      "sha256": "72e43f51dd7fdde611c7c5a646745f655482d0ce257bbe486b453e87d24159c7",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/game_notifications.h": {
+      "sha256": "666b6bd948807dadd78157f6093e467dd7b9e5286992c359fc6168efe216563c",
+      "retained_validation_pin_matches": true
+    },
+    "public/visual-skip-game-recipe-v6/test_title_decoder.cpp": {
+      "sha256": "b33944d49fc23fcf7dffc5ae6b8300a643572061b5cc31f1d2108bc36bcfc687",
+      "retained_validation_pin_matches": true
+    },
+    "upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/recomp_audio_drc.h": {
+      "sha256": "1f947669341eafab39f6a5a654924f0fdf98d67a73858947173262080eac95b2"
+    },
+    "upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/include/cpu_state.h": {
+      "sha256": "9b9f3b9406da827aacecb71ac01062dcc8d223b443c41ece1895ed11233b74fe"
+    }
+  },
+  "sources": {
+    "visual_skip_scope.h": "4045a96fc14ee4742322b4e9c82c93cb3672b559320e2bc5ddafcd1882d24144",
+    "visual_skip_scope.cpp": "111c9c7629836697921243586b037f57df4a7c04c683d44179eb0f0b1b0d36f6",
+    "test_visual_skip_scope.cpp": "cc91513152a1940498b392d7ab6cf3d19e763b471bec8eaabc6ec075c32e69c9",
+    "run_host_tests.sh": "4c8976138e2ef1f3e1be0233934a296f6c5a226b2517d773045862de2ea26cf5",
+    "README.md": "f94040067e71d9c02fb10acef31f2db4bd5e62454b34b4b625aec1aef6613766",
+    ".gitignore": "5d01b938a821206610392cc029e98667ebc02aa64606cc925c52c5beaf1acbb2",
+    "host-tests.log": "342c463fb9caeb7fb1c2483e1a0be53a676976a650a17023faebbeb15f4469cc"
+  },
+  "conservative_recovery_choices": [
+    "Duplicate/stale generation disarms; a duplicate release can decline a later press until another fresh release.",
+    "Release requires all buttons released.",
+    "Zero/non-advancing restore permanently disables this coordinator instance.",
+    "UINT64_MAX is an exhausted sentinel for every identity/generation; counters do not wrap.",
+    "Retained decoder must independently prove original normal-tail/battle lifecycle after cancellation."
+  ],
+  "limits": [
+    "No historical source identity claim.",
+    "No guest data, game run, battle parity, real input-timing, speed or end-to-end validation.",
+    "Leak detection disabled; not a leak-check pass.",
+    "Serial-overflow arithmetic checked at the helper boundary; no 2^64-request lifetime run."
+  ]
+}
