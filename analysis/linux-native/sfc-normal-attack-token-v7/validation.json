@@ -1,0 +1,18 @@
+{
+  "schema": "normal-attack-token-v7",
+  "checks_per_mode": 42108,
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "source_checks": 2586,
+  "stationary_nodes": 199,
+  "movement_nodes": 85,
+  "movement_return_cases": 135,
+  "exact_reverse_to_v6": true,
+  "post_move_mark_source_qualified": true,
+  "native_ready": false,
+  "battle_authority": false,
+  "guest_execution": false
+}

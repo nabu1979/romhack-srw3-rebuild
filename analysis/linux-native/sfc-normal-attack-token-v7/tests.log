@@ -1,0 +1,11 @@
+{"checks": 797, "guest_execution": false, "main_cases": 145, "native_ready": false, "new_nodes": 95, "opaque_helpers_proven": false, "save_inputs": false, "schema": "ordinary-move-source-verified-v1"}
+{"checks": 1377, "guest_execution": false, "native_ready": false, "response_selection_retained": true, "runtime_capture": false, "schema": "normal-target-response-source-v1"}
+{"checks": 2586, "guest_execution": false, "movement_cases": 135, "movement_nodes": 85, "native_ready": false, "schema": "normal-attack-token-source-v7", "stationary_nodes": 199}
+=== action-token debug ===
+PASS 42108 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+=== action-token optimized ===
+PASS 42108 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+=== action-token sanitized ===
+PASS 42108 normal-action candidate checks; synthetic source-derived menu path; no battle capability; native_ready=false
+{"checks": 1377, "guest_execution": false, "native_ready": false, "response_selection_retained": true, "runtime_capture": false, "schema": "normal-target-response-source-v1"}
+{"checks": 2586, "guest_execution": false, "movement_cases": 135, "movement_nodes": 85, "native_ready": false, "schema": "normal-attack-token-source-v7", "stationary_nodes": 199}

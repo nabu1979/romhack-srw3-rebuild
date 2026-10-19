@@ -1,0 +1,13 @@
+{
+  "schema": "normal-move-lease-v2",
+  "modes": [
+    "O0",
+    "O2-NDEBUG",
+    "ASan-UBSan"
+  ],
+  "checks_per_mode": 416424,
+  "native_ready": false,
+  "guest_execution": false,
+  "failure_preserves_full_view": true,
+  "original_lease_frozen": true
+}
