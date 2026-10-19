@@ -1,0 +1,27 @@
+{
+  "schema": "production-action-runtime-validation-v6",
+  "host_checks_each": 384,
+  "modes": [
+    "O0",
+    "O2 NDEBUG",
+    "ASan UBSan"
+  ],
+  "recipe_tests_each": 3,
+  "recipe_modes": [
+    "normal",
+    "Python -O"
+  ],
+  "native_ready": false,
+  "game_execution": false,
+  "inputs_unchanged": true,
+  "new_generated_callbacks": 0,
+  "production_test_export_absent": true,
+  "new_compile_tus": 4,
+  "linked_objects": 460,
+  "movement_is_original_ps1": true,
+  "battle_capability": false,
+  "diagnostic_classes": 24,
+  "guard_and_state_updates_unchanged": true,
+  "wrapper_exact_reverse": true,
+  "additional_record_components": 10
+}

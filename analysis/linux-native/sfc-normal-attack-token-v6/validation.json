@@ -1,0 +1,21 @@
+{
+  "schema": "normal-attack-token-validation-v6",
+  "native_ready": false,
+  "battle_capability": false,
+  "guest_execution": false,
+  "modes": [
+    "O0",
+    "O2_NDEBUG",
+    "ASan_UBSan"
+  ],
+  "checks_per_mode": 36991,
+  "source_checks": 2552,
+  "source_movement_nodes": 85,
+  "source_movement_cases": 135,
+  "movement_remains_original_ps1": true,
+  "diagnostic_classes": 24,
+  "guard_and_state_updates_unchanged": true,
+  "exact_reverse": true,
+  "additional_record_components": 10,
+  "synthetic_record_component_negatives": 9
+}
