@@ -1,0 +1,11 @@
+{
+  "schema": "ordinary-saber-cli-authored-input-identities-v3",
+  "driver_files_from_existing_manifest": {
+    "run.py": "ab5107bb26ef56ea38ae7cd39f1b70757a4f25161e83f6241d46fa1b9d89ad29",
+    "test_input.py": "8fe868b336e00f60843a8ab0eaeb06cfb55776afe5f8e4ff43fc1d717150b07f",
+    "validation.json": "fba7b12baadf8d76993d98349f13ac1f6bc1f49f4e9e5bc0d0c5023ea06d8ddc"
+  },
+  "original_v2_driver_sha256_from_validation": "f0391226dab75bb6da66afe06d305b26fe33b65e1158d8f9ecd4cf7f68090dc7",
+  "build_report_manifest_sha256": "8e73c7a8369d2bea341f12949a3cd7f3681f07679653894d80a9eeb0f4679512",
+  "binary_sha256_from_manifest_verified_build_validation": "96dcb054f08024e067f680b64b4e926f572ae9b6bc55bf5c3cf9cb6d1c2e7268"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ordinary-saber-cli-operation-validation-v3",
+  "driver": {
+    "tests_per_mode": 5,
+    "python_modes": [
+      "normal",
+      "-O"
+    ],
+    "actual_stdin_loop_tested": true,
+    "exact_reverse_to_v2": true,
+    "whitespace_only_lines_have_no_control_effect": true,
+    "invalid_json_still_rejected": true,
+    "runtime_guards_unchanged": true,
+    "game_launched_by_tests": false
+  },
+  "run002": {
+    "disposition": "operator-aborted-after-replay-started-before-title",
+    "acceptance": false,
+    "final_result_json_available": false,
+    "runtime_correctness_result": "not established"
+  },
+  "run003": {
+    "disposition": "driver-JSONDecodeError-on-empty-input-line",
+    "game_exit_code": 0,
+    "runtime_rejection_observed": false,
+    "owned_publications": 0,
+    "completed_battles": 0,
+    "source_inputs_unchanged": true,
+    "source_cards_unchanged": true,
+    "acceptance": false
+  },
+  "later_native_runs": "outside this report",
+  "seed_data_included": false,
+  "card_payload_included": false,
+  "screenshots_included": false,
+  "new_license_grant": false
+}
