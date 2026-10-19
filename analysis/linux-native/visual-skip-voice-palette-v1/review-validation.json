@@ -1,0 +1,24 @@
+{
+  "schema": "srw-voice-palette-review-v1",
+  "method": "Independent read-only source and actual prepared implementation review",
+  "must_fix": [],
+  "verified": [
+    "Four complete task walks settle every source-proven reachable intro continuation independently of dialogue duration",
+    "Voice omission does not itself change text pointer, stage, task signals, palette data or resource ownership",
+    "Only four replacement bytes differ from the frozen ordinary semantic images",
+    "Install and held-assets checks select the same immutable arrays",
+    "Owner copies selected bytes and restores its separate original backup",
+    "New marker occurs only after successful post-write-verified installation",
+    "New private constexpr arrays have distinct namespace and one production translation-unit consumer",
+    "Exact inverse recovers the frozen voice adapter"
+  ],
+  "required_build_invariant": "expected_asset_data.hpp must resolve to the original semantic-voice header, not the prior retimed palette header",
+  "remaining_premises": [
+    "Complete task walk and no recursive VM entry",
+    "Stable source and no span alias or foreign writer",
+    "Signal0/31 and task ownership",
+    "Real text and audio termination"
+  ],
+  "guest_execution_by_reviewer": false,
+  "performance_claim_from_source": false
+}

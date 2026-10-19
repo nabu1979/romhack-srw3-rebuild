@@ -1,0 +1,28 @@
+{
+  "schema": "srw-voice-palette-publication-v1",
+  "date_utc": "2026-10-19",
+  "files": {
+    ".gitignore": "03824949a66ab6db1429bd078d10d1bc2d75706aa1b756c547f9a7ff541c77cb",
+    "README.md": "8c14a63b91fc27164d79a08cc818bcd70eb6c02f28a916cff1c514db03773dd8",
+    "archive-validation.json": "1d89095b2719b8887528078b2e3dfa5e9c5b434005ef0cf70415e95c22782c02",
+    "archive_build.py": "d3f328c6b03e787cc982d68a1ceff0bc0f3bd3a6f44b0ed1413ea110ccfbf96d",
+    "build-validation.json": "d5575d777242fcb73ac008bec4d14be0326c14099c15177a4b746558e2c787ea",
+    "build_o2.py": "efb577083780c1ee1761c0bbf0c8f5332a375e9e44de457f7d35fbd3b1af4526",
+    "collect_validation.py": "3b7e64967eb20cfee1a937adf4716b1f7a3e7cc2a5cb21adcebadce7b00cd7a7",
+    "native-validation.json": "3c3001ef9dad852a304c9e854179b0e1626fd85a69ef811d31637a8d11e286a7",
+    "palette_choice.inc": "997a86df497db71a48c075591b008cc531da9216035bca0646250a345a1031a5",
+    "prepare.py": "a5ed3f17826f9cdb5df2f1ea5bc44c75b092f0c632c080e78c89f79d384fa88f",
+    "pure-validation.json": "e4bc336c808b129ea8ef6ebd0d308610352e38af3a380df51cfd8931795431f5",
+    "review-validation.json": "dfec4a5d3443528e9c382934ea4c95876b342e1bd6f478cb971398f976a4325e",
+    "run_trial.py": "f6ebdd3aba6f8c5a152c68f9dc4f8a332ea4722fa135b4f8dee697fff91bfda1",
+    "test_choice.cpp": "daa89a6b1c621b234229cf376dbf9fcbb5c20dcfc980ef5a5a9bc9243761dc2e",
+    "test_prepare.py": "792c155822d926d21592b604900ca36281889c483327a59d35cb9e7ea9624746"
+  },
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "contains_raw_state_or_guest_capture": false,
+  "new_license": false,
+  "native_trials_completed": true,
+  "experimental_fixed_fixture": true,
+  "private_build_archive_verified": true
+}

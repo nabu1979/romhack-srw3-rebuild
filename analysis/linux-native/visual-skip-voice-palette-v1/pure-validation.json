@@ -1,0 +1,95 @@
+{
+  "schema": "srw-voice-palette-pure-v1",
+  "prepared_manifest_sha256": "96ca726c8245a7209841372a12c07aabee47d3ef8d6d5b74c45b077a8537d9f8",
+  "exact_original_adapter_inverse": true,
+  "exact_frozen_four_byte_retiming": true,
+  "all_original_palette_effects_and_terminal_fields_retained": true,
+  "four_walk_barrier_both_record_orders": true,
+  "original_owner_used_for_install_restore_and_foreign_write_failstop": true,
+  "process_choice_immutable_after_first_use": true,
+  "cases": [
+    {
+      "mode": "o0",
+      "option": "fixture-v1",
+      "result": "PASS 17 selector/original-owner checks (on)"
+    },
+    {
+      "mode": "o0",
+      "option": "0",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "o0",
+      "option": "fixture-v10",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "o0",
+      "option": "",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "o2",
+      "option": "fixture-v1",
+      "result": "PASS 17 selector/original-owner checks (on)"
+    },
+    {
+      "mode": "o2",
+      "option": "0",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "o2",
+      "option": "fixture-v10",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "o2",
+      "option": "",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "ubsan",
+      "option": "fixture-v1",
+      "result": "PASS 17 selector/original-owner checks (on)"
+    },
+    {
+      "mode": "ubsan",
+      "option": "0",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "ubsan",
+      "option": "fixture-v10",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "ubsan",
+      "option": "",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "asan",
+      "option": "fixture-v1",
+      "result": "PASS 17 selector/original-owner checks (on)"
+    },
+    {
+      "mode": "asan",
+      "option": "0",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "asan",
+      "option": "fixture-v10",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    },
+    {
+      "mode": "asan",
+      "option": "",
+      "result": "PASS 17 selector/original-owner checks (off)"
+    }
+  ],
+  "synthetic_proof_booleans": true,
+  "no_live_admission_or_device_equivalence_claim": true,
+  "guest_execution": false
+}
