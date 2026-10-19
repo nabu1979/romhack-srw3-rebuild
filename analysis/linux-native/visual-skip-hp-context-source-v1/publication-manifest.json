@@ -1,0 +1,17 @@
+{
+  "schema": "srw-hp-context-source-publication-v1",
+  "date_utc": "2026-10-19",
+  "files": {
+    "README.md": "fe7fb23fb22e7093578abd95833a1c1ad39d78d385a903347d477680b9854233",
+    "source-validation.json": "1ed0bb9e2f1334fc827c242c5818e475463022543ab71ab226d2b7eb0f9b568b"
+  },
+  "frozen": true,
+  "source_only": true,
+  "exact_rejection_member_not_established": true,
+  "guard_changes": false,
+  "new_guest_reads_logging_or_execution": false,
+  "contains_game_bytes": false,
+  "contains_generated_game_c": false,
+  "new_license": false,
+  "independent_read_only_review_no_must_fix": true
+}

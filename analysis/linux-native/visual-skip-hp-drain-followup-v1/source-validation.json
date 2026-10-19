@@ -1,0 +1,117 @@
+{
+  "schema": "srw-hp-drain-static-followup-v1",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "sources": {
+    "private/project/generated/SLPS_025.30_full_118.c": {
+      "sha256": "0a89a92aabb60b480c461763334a4cc6bb424504840068529b6459a7e55cd7bf",
+      "functions": {
+        "8005C288": {
+          "body_sha256": "82f337693a912a8a66bdde829e79df44511341ff14eb607cc0b37877f718ded8",
+          "instruction_comments_matched": 79
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_119.c": {
+      "sha256": "84d44c5084a09970c3b4c5212fd7962efb75f3a57e549fcd242fbb8db523b879",
+      "functions": {
+        "8005FFC4": {
+          "body_sha256": "1a6830caa587fc4410c9c0958cf6f7724dcc82cc8e897bfbce97b310324128b0",
+          "instruction_comments_matched": 32
+        },
+        "8005F84C": {
+          "body_sha256": "e5061275ca7d501fda3f8fd4a3cf599b838e1b5aa2fbd8f8f7120a625cf0f6b3",
+          "instruction_comments_matched": 15
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_120.c": {
+      "sha256": "4de4b7b094c939e046337f38023ff6a423c914e724d01652ccaa6af97d99c0cb",
+      "functions": {
+        "800618A4": {
+          "body_sha256": "ea1167c56124d0661903e2e67389f276ba130a5f7fc2a81ea01239a811d1dd4c",
+          "instruction_comments_matched": 16
+        },
+        "80061A80": {
+          "body_sha256": "38d2da1b52bc75830fc3ba274da6c81575d0e9d6ab4de099d69e2ed00e88e3ac",
+          "instruction_comments_matched": 13
+        },
+        "80061C0C": {
+          "body_sha256": "e8333c84c1bb35ceb8728e01543b1738ac16a22d2452408361d5da8a1706e08a",
+          "instruction_comments_matched": 12
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_121.c": {
+      "sha256": "fd307b2829cf0e17cfc256f1957c6316dd8960e24c947179d5a0d362c67fe415",
+      "functions": {
+        "80064578": {
+          "body_sha256": "638258e4d0f5532fe2fb682926d3b0fc65d96ce8ede49bdba40971d66dfbeb90",
+          "instruction_comments_matched": 43
+        },
+        "8006468C": {
+          "body_sha256": "66a8e12db157760b0cb984912681d48da34cbec2dbd2a6fe4f24d21553f806cb",
+          "instruction_comments_matched": 1
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_122.c": {
+      "sha256": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+      "functions": {
+        "80068AF8": {
+          "body_sha256": "c35dfd081dab775b3363b3c710f8d402bd321b2dee6224fe355141638b921411",
+          "instruction_comments_matched": 31
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_155.c": {
+      "sha256": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+      "functions": {
+        "800CC748": {
+          "body_sha256": "247c791c7fca88afa41e0b3ab64eaade841f67c21cba12e9c7602a4eb18bc43f",
+          "instruction_comments_matched": 44
+        },
+        "800CD3AC": {
+          "body_sha256": "58449cb12b93090f578a14643e7a8b00da2469016b4f75d44f5ba3540101596f",
+          "instruction_comments_matched": 33
+        },
+        "800CD43C": {
+          "body_sha256": "9e1e17c489184e807662437dd58d4e56df5390c7996262617015c31a64482a7e",
+          "instruction_comments_matched": 277
+        },
+        "800CE858": {
+          "body_sha256": "1639c7f920ed7950212b54316c78eb04746c989f06b37b30d9432af413b7001c",
+          "instruction_comments_matched": 31
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_159.c": {
+      "sha256": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1",
+      "functions": {
+        "800D716C": {
+          "body_sha256": "7ec399c88421a1e3df526d47d09f0d816dd42be3f0a9321a72dfc59d9d5ef0f4",
+          "instruction_comments_matched": 26
+        },
+        "800D7B60": {
+          "body_sha256": "f0c181b65a044e0caef8e077fea5b99e29bd68efa5f6770ff5e13710563b0770",
+          "instruction_comments_matched": 117
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_160.c": {
+      "sha256": "1cefdcab0dda9033392a442b91d255a66c8b2e301c7082d93d490c0c47939e02",
+      "functions": {
+        "800D8D34": {
+          "body_sha256": "fd8acca9c15e7a1722b168238c1e3d795552ae410502ba9c994c83e66359ce6a",
+          "instruction_comments_matched": 33
+        }
+      }
+    }
+  },
+  "instruction_comments_matched": 803,
+  "not_all_original_words_have_generated_comments": true,
+  "runtime_or_game_executed": false,
+  "new_guest_capture_or_logging": false,
+  "cause_of_partial_application_established": false,
+  "gate_change_supported": false,
+  "frozen_trial_manifest_sha256": "cce2980c71a3b10fb7bab564f696dfd85386450c80fa3ed1e27313456bdaf405"
+}

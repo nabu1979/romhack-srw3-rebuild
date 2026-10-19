@@ -1,0 +1,206 @@
+{
+  "schema": "srw-hp-context-static-review-v1",
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "sources": {
+    "private/project/generated/SLPS_025.30_full_118.c": {
+      "sha256": "0a89a92aabb60b480c461763334a4cc6bb424504840068529b6459a7e55cd7bf",
+      "functions": {
+        "8005C288": {
+          "body_sha256": "82f337693a912a8a66bdde829e79df44511341ff14eb607cc0b37877f718ded8",
+          "instruction_comments_matched": 79
+        },
+        "8005C578": {
+          "body_sha256": "2fd63bd09b40945a4aba6949084061bb0cc6e91d499998a9946d4703a23a7bc2",
+          "instruction_comments_matched": 85
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_119.c": {
+      "sha256": "84d44c5084a09970c3b4c5212fd7962efb75f3a57e549fcd242fbb8db523b879",
+      "functions": {
+        "8005ECB0": {
+          "body_sha256": "a04c4943a262c342777021cffd20efce0e956edd05485432f30ca2119f1b8a18",
+          "instruction_comments_matched": 64
+        },
+        "8005EE90": {
+          "body_sha256": "eff1a1b138dfefb2beca8f94d64f6d0b8b2889d9efcdf4341f10895e2ccacf86",
+          "instruction_comments_matched": 44
+        },
+        "8005EF44": {
+          "body_sha256": "897c9a55d5e0d0a1dc1429bd9bd40daecba1dabd7ce70d4161f234646cf55ec2",
+          "instruction_comments_matched": 33
+        },
+        "8005FFC4": {
+          "body_sha256": "1a6830caa587fc4410c9c0958cf6f7724dcc82cc8e897bfbce97b310324128b0",
+          "instruction_comments_matched": 32
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_120.c": {
+      "sha256": "4de4b7b094c939e046337f38023ff6a423c914e724d01652ccaa6af97d99c0cb",
+      "functions": {
+        "800618A4": {
+          "body_sha256": "ea1167c56124d0661903e2e67389f276ba130a5f7fc2a81ea01239a811d1dd4c",
+          "instruction_comments_matched": 16
+        },
+        "80061A80": {
+          "body_sha256": "38d2da1b52bc75830fc3ba274da6c81575d0e9d6ab4de099d69e2ed00e88e3ac",
+          "instruction_comments_matched": 13
+        },
+        "80061C0C": {
+          "body_sha256": "e8333c84c1bb35ceb8728e01543b1738ac16a22d2452408361d5da8a1706e08a",
+          "instruction_comments_matched": 12
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_121.c": {
+      "sha256": "fd307b2829cf0e17cfc256f1957c6316dd8960e24c947179d5a0d362c67fe415",
+      "functions": {
+        "80064578": {
+          "body_sha256": "638258e4d0f5532fe2fb682926d3b0fc65d96ce8ede49bdba40971d66dfbeb90",
+          "instruction_comments_matched": 43
+        },
+        "8006464C": {
+          "body_sha256": "fe874e28165a20efd14726865322766c66d65e22ebee9271df5179edfceff92e",
+          "instruction_comments_matched": 2
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_122.c": {
+      "sha256": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+      "functions": {
+        "80068AF8": {
+          "body_sha256": "c35dfd081dab775b3363b3c710f8d402bd321b2dee6224fe355141638b921411",
+          "instruction_comments_matched": 31
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_155.c": {
+      "sha256": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+      "functions": {
+        "800CC6F8": {
+          "body_sha256": "bb7dafbd99dd49c2aeb99d4f52178495b9c8e743e5edf9ea691445df0e29d7ba",
+          "instruction_comments_matched": 16
+        },
+        "800CC748": {
+          "body_sha256": "247c791c7fca88afa41e0b3ab64eaade841f67c21cba12e9c7602a4eb18bc43f",
+          "instruction_comments_matched": 44
+        },
+        "800CD3AC": {
+          "body_sha256": "58449cb12b93090f578a14643e7a8b00da2469016b4f75d44f5ba3540101596f",
+          "instruction_comments_matched": 33
+        },
+        "800CD43C": {
+          "body_sha256": "9e1e17c489184e807662437dd58d4e56df5390c7996262617015c31a64482a7e",
+          "instruction_comments_matched": 277
+        },
+        "800CC274": {
+          "body_sha256": "63adbfd2e485e5c26b7f2311ba8bd5b4c10f07c4d6ef954e882c44eb87ebd428",
+          "instruction_comments_matched": 272
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_156.c": {
+      "sha256": "9ceb52d31f726d2eb72f96b6cf6d454dcdb23eebe9ed8a62ee53158de0f2e760",
+      "functions": {
+        "800D0B98": {
+          "body_sha256": "e76fd50a275c51f4a1a4b67a00970eb56d52e831bc83c7a5b9c002f9083133c9",
+          "instruction_comments_matched": 104
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_158.c": {
+      "sha256": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+      "functions": {
+        "800D4100": {
+          "body_sha256": "b4e7c20a1018a21d9ee1bc2e2c6f1c12af45374995a48ac27801591d2223290e",
+          "instruction_comments_matched": 107
+        },
+        "800D56C4": {
+          "body_sha256": "ffc2fe120982abcfeff213f2d193cac1076c12dd6b952c06353bd950fd54ee9c",
+          "instruction_comments_matched": 733
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_159.c": {
+      "sha256": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1",
+      "functions": {
+        "800D716C": {
+          "body_sha256": "7ec399c88421a1e3df526d47d09f0d816dd42be3f0a9321a72dfc59d9d5ef0f4",
+          "instruction_comments_matched": 26
+        },
+        "800D7B60": {
+          "body_sha256": "f0c181b65a044e0caef8e077fea5b99e29bd68efa5f6770ff5e13710563b0770",
+          "instruction_comments_matched": 117
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_160.c": {
+      "sha256": "1cefdcab0dda9033392a442b91d255a66c8b2e301c7082d93d490c0c47939e02",
+      "functions": {
+        "800D8D34": {
+          "body_sha256": "fd8acca9c15e7a1722b168238c1e3d795552ae410502ba9c994c83e66359ce6a",
+          "instruction_comments_matched": 33
+        },
+        "800D9818": {
+          "body_sha256": "b65ab506eae13d544bed54983e24b0cd7d0ff723881fbcdbc4d9e4bdc2ad4607",
+          "instruction_comments_matched": 65
+        },
+        "800D9D00": {
+          "body_sha256": "9c202fefd409a3cc3e323b7ff41ef5e7f4b66870d2851538cc030ee3b4a3d73f",
+          "instruction_comments_matched": 957
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_117.c": {
+      "sha256": "9b786efa6b2454ccb1ef070c602c98c9938bb196bc7b175b8638ba8455ff6efa",
+      "functions": {
+        "8005B130": {
+          "body_sha256": "73ccb70f8b89865a4ce6a82a19b435ff1431f245ee8c8efbaa8dde9c202b8da8",
+          "instruction_comments_matched": 8
+        },
+        "8005B154": {
+          "body_sha256": "7a813d46d61f74b02238528a6ba2da6c2e057106aa37de8513eda2e395591b7e",
+          "instruction_comments_matched": 11
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_136.c": {
+      "sha256": "b6dec2ba8b8eac8b180715ceed8a77aa0e7eeef006e7cbf65dc79bf727752c83",
+      "functions": {
+        "8009426C": {
+          "body_sha256": "1271e84b04a216dc45bf2e04c26c1d4037ab4943c489a53971f4b77c6cc2527c",
+          "instruction_comments_matched": 592
+        }
+      }
+    },
+    "private/project/generated/SLPS_025.30_full_163.c": {
+      "sha256": "aced0885bb817dccf67946261f3c7310176a28e702b5baac18122a117a474c36",
+      "functions": {
+        "800E1B60": {
+          "body_sha256": "7ac42bf4c878d1d37c85eb36546b61874803e669374343a8d8475e5ae4606024",
+          "instruction_comments_matched": 1029
+        }
+      }
+    }
+  },
+  "runtime_sources": {
+    "private/psxrecomp-visual-wait-v2/runtime/src/memory.c": {
+      "sha256": "e55ae9f7611c9b104121052fda61ba0f0732d0b92f1583ca59ba97e72e6b9177"
+    },
+    "private/psxrecomp-visual-wait-v2/runtime/src/dirty_ram_interp.c": {
+      "sha256": "d3a10aa5e24106f2c3d6e28dc48e1c3d213492f5e653d68b9deff220f5fdcf5a"
+    },
+    "private/psxrecomp-visual-wait-v2/runtime/src/overlay_loader.c": {
+      "sha256": "a8340b0b48e7706cfafe8c9561a5b8dfc276aa7525aaf6aac1f15b8530cad1aa"
+    }
+  },
+  "instruction_comments_matched_total": 4878,
+  "authored_source_inputs": {
+    "public/visual-skip-semantic-script-v1/tape.py": "9019f77ddf88ba3cb906054522902718ce24585b47b4c4447a9c880f0dc324d1",
+    "public/visual-skip-hp-drain-v1/drain_core.hpp": "0c6e1d192181f7a9f9d3120e2762b87cb6c2f4cbfc1fb357cd50e3179ad4a1de",
+    "public/visual-skip-hp-drain-v1/drain_runtime.inc": "658b7d103f9e4c0f661f60992414961ba0fc69e06d3966bef1554c2b0a40df94",
+    "public/visual-skip-semantic-runtime-v1/field_guard.cpp": "db32cbe990e7065672c68500a4037afd7d192ecb68e1880e7eab30522b03f819",
+    "private/visual-skip-hp-drain-classify-prepared-v1/runtime/semantic_runtime.cpp": "a891c1cf544a71150f373d83517e793c45c5da3320e96e2244f3afcd5b6ff646"
+  }
+}
