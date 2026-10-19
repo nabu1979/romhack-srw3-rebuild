@@ -23,3 +23,9 @@ The existing private backup SRW3_private_native_skip_checkpoints_20261019_2248UT
 The next deliverable is evidence-backed A/B/C comparison: A current original no-animation branch; B map-weapon-derived scene avoidance; C normal calculation/results with only map-effect/cleanup ideas reused. Assess counterattack/multi-target differences, result/event commit, RNG, resource updates and control return. Stop analysis if it expands beyond a bounded assessment and report the exact unknowns.
 
 Owner1792451352.168849 additionally asks for bounded SFC debug-battle-skip analysis. Its reported existence is unconfirmed. Check activation, omitted processing, result/RNG effects and normal-path differences from existing evidence; no implementation or broad reverse engineering is authorized by this comparison task.
+
+## Completed preservation and bounded analysis
+
+The2307UTC v7 backup was re-fetched:45,671,387 bytes, SHA2561d9a83b069d290b0dee98c3e22014c95bf3768047d16d031cc03060145fe88d5,84 entries/83 payload hashes and CRC match. Separate-machine restoration remains untested.
+
+The permitted PS1 MAP/SFC skip comparison is now bounded and recorded in skip-method-comparison-20261019/README.md. Implementation and testing remain stopped; no automatic resumption.
