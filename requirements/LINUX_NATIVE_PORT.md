@@ -96,6 +96,15 @@ PortMaster形式、ARM64、基本入力・表示と保存保持は引き続き�
 - [SFC反撃設定](../analysis/linux-native/counter-policy-decision/README.md)は全体4方針で、静的起動経路の初期値は1「積極的にいけ!」。その後、本人の明示決定によりPS1の毎戦闘手動選択を維持する例外が確定した（上記）。4方針への変更・切替案は採用しない。
 - [特殊効果とscenario入力](../analysis/linux-native/sfc-special-defense/README.md)、[SFC所有結果のnative接続設計](../analysis/linux-native/sfc-owned-result-plan.md)で、先行PS1特殊処理より前の両方向一括admission、結果公開、失敗時混在禁止を具体化した。設計成立と実ゲーム接続成功は別であり、現時点の実行成果は上記core限定試作まで。
 
+## 2026-10-19 01:12 UTC の進捗と次の接続範囲
+
+- 以下の2026-10-18時点の記述は、その時点の成立範囲として保持する。現行の実装・検証範囲はこの追記と各検証記録を参照する。全キャラ・全武器・全話のSFC統合は未完成。
+- [通常カード保存のproduction owner接続](../analysis/linux-native/sfc-production-card-native-v1/README.md): コピーした試験SYSカードでcold起動→CONTINUE→通常Save→タイトル終了を2プロセス連続で確認した。load/save各1回、SFC ringはカード操作で不変。任意の本人セーブ互換・全campaign・最終seed方式の完成とはしない。whole-machine snapshot/rewindの完全化を通常セーブ成立の前提にしない。
+- [通常移動・取消run007](../analysis/linux-native/sfc-production-action-native-v7/README.md): 元コードの移動後マーカーを正確に検査へ反映し、Move→移動後メニュー→取消→元メニューまで正常終了した。候補2作成/2失効、ring不変、戦闘公開0。メニューは待機のみで、攻撃・武器・確認pendingには未到達。原PS1の移動・消費処理を残す接続試験であり、最終SFC移動仕様の完成ではない。
+- [□固定戦闘の意味的短縮](../analysis/linux-native/visual-skip-voice-palette-v1/README.md): 既存の原結果commitとcleanupを保持する限定試作で、将来voice要求の生成省略とpalette有限処理を組み合わせた。同一binary・voice省略ONの単回対比較でpalette OFF 3.988秒、ON 3.774秒。両Squareの3画像はRGB一致し、325/357・commit1・正常復帰を確認。値は限定fixtureの経過時間で、一般的速度改善や省略完成を保証しない。実音声の聴取と携帯実機は未検証。
+- [text待ちの静的確認](../analysis/linux-native/visual-skip-text-wait-design-v1/README.md): 4つのvoice省略経路に追加の固定text待ちは確認できず、文字完了を捏造する短縮は採用しない。残時間の原因をtextと推定せず、原HP/EN表示consumerなど別の実処理を個別に検証する。
+- 次の主線は、元Attackメニュー条件と盤面から通常攻撃可能な経路を成立させ、通常操作でのSFC所有結果接続へ進めること。現在の未対応経路をguard緩和で通さない。□は原consumer・状態・結果・cleanupを保持した短縮候補を同一binaryで比較し、成立した変更をARM64/PortMaster試用版へ段階的に統合する。固定fixtureの成功を製品既定や全ゲーム対応と呼ばない。
+
 ## 既存研究の引継ぎと停止条件
 
 - [現行の戦闘範囲と研究履歴](../analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md)、[SFC/PS1ルール差分](../analysis/sfc-ps1-rules/REPORT.md)、[PS1 UI・演出索引](../analysis/ps1-ui/INDEX.md)、[既存PS1工具検証](../validation/ps1-tools/REPORT.md)を再利用する。
