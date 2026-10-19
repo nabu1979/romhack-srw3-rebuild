@@ -1,0 +1,116 @@
+{
+  "review_date_utc": "2026-10-19",
+  "review_kind": "source_only_no_guest_execution",
+  "result": "no_additional_ordinary_voice_text_display_dwell_identified",
+  "runtime_changes": false,
+  "new_guest_observation": false,
+  "saved_state_read": false,
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "source_shard_sha256": {
+    "SLPS_025.30_full_115.c": "6606ac758a3822cd453e68a44f041c35d972909858689b666c39d18d06daf985",
+    "SLPS_025.30_full_116.c": "05c194bb0d171a409dafce1f4f5d8a5df906d682363c902b1992c0443af0b733",
+    "SLPS_025.30_full_117.c": "9b786efa6b2454ccb1ef070c602c98c9938bb196bc7b175b8638ba8455ff6efa",
+    "SLPS_025.30_full_122.c": "864c863127580188b567a2af8e802f887bbc04ddced9f8423c84e864de443002",
+    "SLPS_025.30_full_124.c": "e6623e24ae61f04f65524c6c72a00aceb0a51c32e9104f61153f8546bde609df",
+    "SLPS_025.30_full_125.c": "62c2c6af08890af33d2b626f64e34d9e3186f2ba0f673bf691073468387b4d39",
+    "SLPS_025.30_full_126.c": "c517fabaf1a4abb469c32eed8d63cbc8fa06a5813816d50a95295749eef6e4ae",
+    "SLPS_025.30_full_155.c": "92b3bbd8b6f336c65af0d915e2833c1217d5de2624cddc3dcf36ab14aaa61502",
+    "SLPS_025.30_full_158.c": "d3712670f63dfeb887dc73a0397f0e9a079a06b12c65c08d9c614b9e8659fb7b",
+    "SLPS_025.30_full_159.c": "02bbaf37161cbbe1838ca0661655376f8e45417784266018efc22f5321c0d4d1",
+    "SLPS_025.30_full_160.c": "1cefdcab0dda9033392a442b91d255a66c8b2e301c7082d93d490c0c47939e02",
+    "SLPS_025.30_full_161.c": "7430b0fa56d84ed112da4ca848ff05ef32ece19ad15bee10ac3321def4ebe43e"
+  },
+  "instruction_comment_check": {
+    "ranges_half_open": [
+      [
+        "800D3CD0",
+        "800D4100"
+      ],
+      [
+        "800CC274",
+        "800CC834"
+      ],
+      [
+        "800D7988",
+        "800D7B60"
+      ],
+      [
+        "800DABC0",
+        "800DABF4"
+      ],
+      [
+        "800DB920",
+        "800DBBF0"
+      ],
+      [
+        "800D895C",
+        "800D898C"
+      ],
+      [
+        "800DCF70",
+        "800DCFC0"
+      ],
+      [
+        "800D7038",
+        "800D70D8"
+      ],
+      [
+        "8006E904",
+        "8006E96C"
+      ],
+      [
+        "8006F758",
+        "80071900"
+      ],
+      [
+        "80072ACC",
+        "80072F84"
+      ],
+      [
+        "80074818",
+        "80074B08"
+      ],
+      [
+        "80058404",
+        "80059300"
+      ],
+      [
+        "8005946C",
+        "8005AE68"
+      ],
+      [
+        "80068A94",
+        "80068ADC"
+      ]
+    ],
+    "distinct_addresses_checked": 5576,
+    "mismatch_count": 0,
+    "mismatch_addresses": [],
+    "limits": "Checks only existing instruction-word comments; branch behavior was additionally read in BOOT. This is not execution or whole-program equivalence."
+  },
+  "renderer_template_identity": {
+    "index": 28,
+    "pointer_cell": "80034044",
+    "source_table": "80034048",
+    "indexed_cell": "800340B8",
+    "resolved_target": "80035E32",
+    "exclusive_next_target": "80035E46",
+    "size_bytes": 20,
+    "sha256": "c12fbc5d067ed8faf949cd74d23834e4475c6048883ec6a435333c182f6a2ee8",
+    "raw_bytes_published": false
+  },
+  "local_timer_arithmetic": {
+    "input_duration_range": [
+      1,
+      512
+    ],
+    "equivalent_formula": "floor(256 * duration / 35)",
+    "all_512_cases_match_original_integer_expression": true,
+    "output_range": [
+      7,
+      3744
+    ],
+    "kind": "pure_scalar_arithmetic_not_guest_simulation"
+  },
+  "scope_limit": "Four reported voice omissions establish their branches only. No claim that all retained records selected voice, that entry-active timer was zero, or that residual elapsed time is dialogue dwell."
+}
