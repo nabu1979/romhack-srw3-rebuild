@@ -1,0 +1,28 @@
+{
+  "schema": "move-effects-source-pins-v1",
+  "files": {
+    "private/project/disc/SLPS_025.30": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+    "public/sfc-normal-move-lease/artifact-manifest.json": "31e974be87121c632824cb2429f0990a11ee4cda1f87da0b1672aee152fe2fc1",
+    "public/sfc-normal-move-action-source/artifact-manifest.json": "fb6478ca1211420c8ac4b1e9e92ea40e042dbd43acf64569183db5be7fe7e36d"
+  },
+  "instruction_spans": [
+    {
+      "label": "path planner",
+      "begin": "0x800813b8",
+      "end_exclusive": "0x80081758",
+      "sha256": "fa51de24a5e5f698baeee0995a39af091b4027622c777d3470a46300ad038db9"
+    },
+    {
+      "label": "move dispatcher and handlers",
+      "begin": "0x8008ff00",
+      "end_exclusive": "0x800934fc",
+      "sha256": "ebb136eaefb7ebff5cf8ea0c0cbc66e97096c93a16705da27b2a5df139afa400"
+    },
+    {
+      "label": "cancel renderer update",
+      "begin": "0x800799e0",
+      "end_exclusive": "0x80079b3c",
+      "sha256": "47f998f5b54761dd9a2ff3e219eab354d232fa69e732ea2acb95d44886ba2d59"
+    }
+  ]
+}

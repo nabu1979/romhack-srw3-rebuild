@@ -1,0 +1,22 @@
+{
+  "schema": "move-effects-source-validation-v1",
+  "native_ready": false,
+  "game_execution": false,
+  "save_input": false,
+  "synthetic_cases": 48,
+  "synthetic_frames": 960,
+  "checks_each_mode": 21267,
+  "modes": [
+    "O0",
+    "O2_NDEBUG",
+    "ASan_UBSan"
+  ],
+  "evaluator_tests_each": 11,
+  "source_effect_tests_each": 2,
+  "python_modes": [
+    "normal",
+    "-O"
+  ],
+  "opaque_helper_success_stubs": 0,
+  "origin_and_qualification_are_preconditions": true
+}
