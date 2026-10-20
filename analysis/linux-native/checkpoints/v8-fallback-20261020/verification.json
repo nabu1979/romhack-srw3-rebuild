@@ -1,0 +1,60 @@
+{
+  "checkpoint_commit": "0d221faafb6090090c5537805b66b1b655f84122",
+  "source_full_body_readback": [
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/native_binding.cpp",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/native_bridge.cpp",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/FALLBACK_PLAN.md",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/test_binding.cpp",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/native_binding.h",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-map-presentation-v1/trial.py",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-native-no-animation-v1/no_animation.h",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-native-no-animation-v1/test_no_animation.cpp",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/overlay/analysis/linux-native/ps1-native-no-animation-v1/no_animation.cpp",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/CHECKPOINT.md",
+      "full_body_match": true
+    },
+    {
+      "path": "analysis/linux-native/checkpoints/v8-fallback-20261020/manifest.json",
+      "full_body_match": true
+    }
+  ],
+  "drive_file_id": "1WFyvVE4YMr4OIxFn3HXEQI64YivpMUPr",
+  "drive_url": "https://drive.google.com/file/d/1WFyvVE4YMr4OIxFn3HXEQI64YivpMUPr/view?usp=drivesdk",
+  "drive_folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+  "archive_name": "SRW3_private_v8_fallback_checkpoint_20261020_0937UTC.zip",
+  "archive_sha256": "de2fb86d23f34ae8da9cde6f2d258ebb76ddff1fad83fdb53b425c14e8806265",
+  "archive_bytes": 59600560,
+  "payloads_verified": 1292,
+  "download_readback": "pass",
+  "fresh_machine_execution": "not_tested",
+  "implementation_changed_during_preservation": false,
+  "game_tests_rerun": false
+}
