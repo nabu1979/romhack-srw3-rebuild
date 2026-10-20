@@ -51,6 +51,7 @@ int main(int argc,char**argv){ck(argc==2,"source fixture required");
  {Fixture f(argv[1]);Display d;f.node(4,0x80020000);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"inactive foreign task not resumed");}
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit nonMAP owner test");f.node(4,0x80020000);ck(f.tick(d)==Step::fatal,"new foreign active task fails");}
  {Fixture f(argv[1]);Display d;f.s[0].damage=f.s[0].hp;f.s[1].damage=0;ck(d.start(f.r.data(),f.r.size(),1,f.s,1)==Step::wait,"single lethal admitted");f.side(d);ck(f.tick(d)==Step::done,"single lethal retires without phantom counter");for(auto x:f.s)ck(f.get(x.raw+0x16,2)==x.hp,"single lethal never commits HP");}
- {Fixture f(argv[1]);Display d;auto before=f.r;ck(d.start(f.r.data(),f.r.size(),1,f.s,1)==Step::reject&&f.r==before,"single nonlethal outside profile rejected");}
+ {Fixture f(argv[1]);Display d;auto before=f.r;ck(d.start(f.r.data(),f.r.size(),1,f.s,1)==Step::reject&&f.r==before,"single side with nonzero counter rejected");}
+ {Fixture f(argv[1]);Display d;f.s[1].damage=0;ck(d.start(f.r.data(),f.r.size(),1,f.s,1)==Step::wait,"single nonlethal no-counter admitted");f.side(d);ck(f.tick(d)==Step::done,"single nonlethal retires without phantom counter");for(auto x:f.s)ck(f.get(x.raw+0x16,2)==x.hp,"single nonlethal never commits HP");}
  std::puts("map presentation ownership tests OK");
 }

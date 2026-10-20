@@ -120,8 +120,9 @@ std::uint32_t pu(const unsigned char* p,std::uint32_t a,unsigned n=4){
 bool presentation_sides(const unsigned char* p,std::array<srw3::map_presentation::Side,2>& s,unsigned& count){
  const bool pair=pu(p,0x8013c0ac,1)==1&&pu(p,0x8013c0ad,1)==2&&pu(p,0x8013c110,2)==3&&(pu(p,0x8013c108,2)==6||pu(p,0x8013c108,2)==2);
  const bool lethal=pu(p,0x8013c0ac,1)==3&&pu(p,0x8013c0ad,1)==0xfb&&pu(p,0x8013c110,2)==0x0a&&pu(p,0x8013c108,2)==0&&pu(p,0x8013c10a,2)==0;
- if(!pair&&!lethal)return false;
- count=lethal?1:2;
+ const bool guard=pu(p,0x8013c0ac,1)==1&&pu(p,0x8013c0ad,1)==0xfc&&pu(p,0x8013c110,2)==0x23&&pu(p,0x8013c108,2)==0&&pu(p,0x8013c10a,2)==0;
+ if(!pair&&!lethal&&!guard)return false;
+ count=pair?2:1;
  const auto actors=pu(p,0x8013bd28),raw=pu(p,0x8013bd34);
  if(actors<0x80000000||actors>0x801ff000||raw<0x80000000||raw>0x801fe200)return false;
  for(unsigned i=0;i<2;++i){
@@ -130,6 +131,8 @@ bool presentation_sides(const unsigned char* p,std::array<srw3::map_presentation
   const auto robot=pu(p,row+2,1),r=raw+30*robot;
   s[i]={static_cast<std::uint16_t>(actor),static_cast<std::uint16_t>(pu(p,i?0x8013c10a:0x8013c112,2)),static_cast<std::uint16_t>(pu(p,r+0x16,2)),r};
  }
+ if(lethal&&s[0].damage!=s[0].hp)return false;
+ if(guard&&(!s[0].damage||s[0].damage>=s[0].hp))return false;
  return s[0].actor!=s[1].actor&&s[0].raw!=s[1].raw;
 }
 void wait_frame(CPUState* cpu){presentation_return=1;cpu->gpr[2]=0;cpu->pc=0x80069af4;}
@@ -166,7 +169,7 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
   action=display.start(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,s,side_count);
   if(action==Step::reject){if(!metadata.restore())presentation_fatal("metadata_admission_restore");completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
   shown_side=~0u;presentation_epoch=epoch;presentation_serial=serial;presentation_started=std::chrono::steady_clock::now();
-  std::fprintf(stderr,"[srw-map-presentation] begin profile=%s monotonic_seconds=%.9f\n",side_count==1?"single_lethal_no_counter":"two_nonlethal_hits",std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
+  std::fprintf(stderr,"[srw-map-presentation] begin profile=%s monotonic_seconds=%.9f\n",side_count==2?"two_nonlethal_hits":(s[0].damage==s[0].hp?"single_lethal_no_counter":"single_guard_no_counter"),std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
  }else{
   if(!metadata.unchanged())presentation_fatal("metadata_changed");
   if(!binding.presentation_ready(frame(cpu,0x80069aec,false)))presentation_fatal("canonical_boundary_changed");

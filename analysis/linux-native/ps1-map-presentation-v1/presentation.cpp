@@ -91,7 +91,7 @@ Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,co
   if(s.actor>=0xff||!range(s.raw,0x1e)||read(s.raw+0x16,2)!=s.hp)return Step::reject;
   if(i<side_count&&(!s.damage||s.damage>s.hp||(side_count==2&&s.damage==s.hp)))return Step::reject;
  }
- if(side_count==1&&(sides[0].damage!=sides[0].hp||sides[1].damage!=0))return Step::reject;
+ if(side_count==1&&sides[1].damage!=0)return Step::reject;
  if(sides[0].actor==sides[1].actor||sides[0].raw==sides[1].raw)return Step::reject;
  sides_=sides;side_count_=side_count;side_=ticks_=0;
  for(unsigned i=0;i<2;++i){selected_[i]=read(0x8013bffc+i,1);selected_[2+i]=read(0x8013c0ac+i,1);}
