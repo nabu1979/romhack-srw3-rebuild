@@ -1,0 +1,14 @@
+{
+  "date_utc": "2026-10-20",
+  "scope": "Synthetic host-state transitions and static source conversion only",
+  "compiler": "g++ C++17, -Wall -Wextra -Werror",
+  "modes": ["-O2", "-O1 -fsanitize=undefined -fno-sanitize-recover=all", "-O1 -fsanitize=address,undefined -fno-sanitize-recover=all"],
+  "hit_metadata_lease_all_modes_passed": true,
+  "display_existing_and_zero_cases_all_modes_passed": true,
+  "checks": ["original four source pixel rectangles", "56 descriptor bytes", "corruption refusal before mutation", "whole-RAM metadata restoration", "signal not retirement", "pending/owned task retirement", "zero then positive side", "foreign renderer type refusal", "unchanged result and HP invariants"],
+  "runtime_integration": false,
+  "natural_zero_hit_fixture": false,
+  "audio_request_implemented": false,
+  "game_data_published": false,
+  "initial_compile_fixes": ["add whitespace after hexadecimal token ending E", "split one misleadingly indented return"]
+}

@@ -1,0 +1,99 @@
+{
+  "result": "PASS",
+  "scope": "static source conversion vs existing slot07; no runtime or audio claim",
+  "effect_sha256": "d67c30b389dbc973228695671b8bcd1cdbd17c12327a9866458bfa75236affeb",
+  "b3_offsets": [
+    "0x228937",
+    "0x22e942"
+  ],
+  "b3_packed_sha256": "e58ecf5ff19796529eba3fcee995d38c9b7931d404e5e46cb768995e9b8b1088",
+  "decoder_consumed_bytes": 24587,
+  "decoder_produced_bytes": 81106,
+  "unused_prefix_bytes": 2,
+  "descriptor_count": 199,
+  "hit_descriptors_sha256": "01187c928ba3ef1731f32db2459b4ae8efe70ec24c5f440210130c13898118fa",
+  "palette_sha256": "5dcb6442c4b6c803a9476edd123fb495f4c13bd0969d9c8c00a1f44712a48a80",
+  "slot07_sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+  "frames": [
+    {
+      "descriptor": 1,
+      "decoded_pixel_offset": "0x1098",
+      "uv_size": [
+        34,
+        0,
+        12,
+        20
+      ],
+      "upload_word_rectangle": [
+        328,
+        0,
+        4,
+        20
+      ],
+      "pixel_bytes": 160,
+      "source_converted_sha256": "f255a16397cfd42929d509dcff10206382a5bc25e4602953b9c86b348c3cb840",
+      "slot07_vram_sha256": "f255a16397cfd42929d509dcff10206382a5bc25e4602953b9c86b348c3cb840",
+      "equal": true
+    },
+    {
+      "descriptor": 2,
+      "decoded_pixel_offset": "0x1138",
+      "uv_size": [
+        48,
+        0,
+        32,
+        32
+      ],
+      "upload_word_rectangle": [
+        332,
+        0,
+        8,
+        32
+      ],
+      "pixel_bytes": 512,
+      "source_converted_sha256": "4c320298c1fc28cc790913f9f710f854ed6a2f05101f4bc35d8001b4bac647fc",
+      "slot07_vram_sha256": "4c320298c1fc28cc790913f9f710f854ed6a2f05101f4bc35d8001b4bac647fc",
+      "equal": true
+    },
+    {
+      "descriptor": 3,
+      "decoded_pixel_offset": "0x1338",
+      "uv_size": [
+        80,
+        0,
+        32,
+        32
+      ],
+      "upload_word_rectangle": [
+        340,
+        0,
+        8,
+        32
+      ],
+      "pixel_bytes": 512,
+      "source_converted_sha256": "afcf3a617d41ba4b99358fa95777ac2819594a3d611274f3e79823e5c5ce11b3",
+      "slot07_vram_sha256": "afcf3a617d41ba4b99358fa95777ac2819594a3d611274f3e79823e5c5ce11b3",
+      "equal": true
+    },
+    {
+      "descriptor": 4,
+      "decoded_pixel_offset": "0x1538",
+      "uv_size": [
+        112,
+        0,
+        32,
+        32
+      ],
+      "upload_word_rectangle": [
+        348,
+        0,
+        8,
+        32
+      ],
+      "pixel_bytes": 512,
+      "source_converted_sha256": "45679081c8faac19d33167bf738a7d22b45d57daf418ac82b20b7a1a58b1d109",
+      "slot07_vram_sha256": "45679081c8faac19d33167bf738a7d22b45d57daf418ac82b20b7a1a58b1d109",
+      "equal": true
+    }
+  ]
+}
