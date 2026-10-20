@@ -91,14 +91,20 @@ extern "C" int srw_native_skip_branch(const CPUState* cpu){
 // Fixed pre-commit presentation adapter. Original canonical 89/05 remains sole
 // game-state commit. No renderer wait opens a canonical VM dispatch receipt.
 #include "presentation.h"
+#include "metadata_lease.h"
 #include <chrono>
 namespace {
 srw3::map_presentation::Display display;
+srw3::map_presentation::MetadataLease metadata;
+extern "C" void gr_vram_transfer_out(int,int,int,int,std::uint16_t*);
+std::array<std::uint16_t,86*256> metadata_cache{};
+std::array<std::uint16_t,24*16> glyph_pixels{};
+bool metadata_restoring{};
 std::array<std::uint32_t,32> presentation_regs{};
 std::uint32_t presentation_hi{},presentation_lo{};
 std::uint64_t presentation_epoch{},presentation_serial{},completed_serial{},completed_epoch{};
 unsigned shown_side=~0u;
-unsigned presentation_return{}; // 1=wait; 2=palette resolve; 3=palette upload
+unsigned presentation_return{}; // 1=wait; 2=palette resolve; 3=palette shadow copy
 bool restore_palette{};
 auto presentation_started=std::chrono::steady_clock::time_point{};
 [[noreturn]] void presentation_fatal(const char* why){
@@ -134,6 +140,11 @@ void call_palette(CPUState* cpu,bool restore){
 extern "C" int srw_map_before_dispatch(CPUState* cpu){
  if(!cpu)return 0;
  const auto serial=binding.counters()[confirmed],epoch=srw_visual_skip_host_timeline_serial();
+ if(metadata_restoring){
+  if(epoch!=presentation_epoch||serial!=presentation_serial)presentation_fatal("metadata_restore_identity");
+  metadata_restoring=false;completed_serial=serial;completed_epoch=epoch;
+  std::fprintf(stderr,"[srw-map-presentation] metadata_restored frame_boundary=1 normal_commit_next=1\n");return 0;
+ }
  if(!display.active()&&!binding.presentation_ready(frame(cpu,0x80069aec,false)))return 0;
  if(!display.active()&&completed_serial==serial&&completed_epoch==epoch)return 0;
  if(display.active()&&(epoch!=presentation_epoch||serial!=presentation_serial))presentation_fatal("identity_changed");
@@ -145,11 +156,17 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
    completed_serial=serial;completed_epoch=epoch;
    std::fprintf(stderr,"[srw-map-presentation] unsupported_narrow_profile\n");return 0;
   }
+  gr_vram_transfer_out(832,0,86,256,metadata_cache.data());
+  gr_vram_transfer_out(340,224,24,16,glyph_pixels.data());
+  if(!metadata.begin(memory_get_ram_ptr(),memory_get_ram_bytes(),reinterpret_cast<const unsigned char*>(metadata_cache.data()),sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(glyph_pixels.data()),sizeof(glyph_pixels))){
+   completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] metadata_rejected\n");return 0;
+  }
   action=display.start(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,s);
-  if(action==Step::reject){completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
+  if(action==Step::reject){if(!metadata.restore())presentation_fatal("metadata_admission_restore");completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
   shown_side=~0u;presentation_epoch=epoch;presentation_serial=serial;presentation_started=std::chrono::steady_clock::now();
   std::fprintf(stderr,"[srw-map-presentation] begin profile=two_nonlethal_hits_counter_critical monotonic_seconds=%.9f\n",std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
  }else{
+  if(!metadata.unchanged())presentation_fatal("metadata_changed");
   if(!binding.presentation_ready(frame(cpu,0x80069aec,false)))presentation_fatal("canonical_boundary_changed");
   action=display.tick(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch);
  }
@@ -158,9 +175,10 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
   shown_side=display.side();std::fprintf(stderr,"[srw-map-presentation] number_root_seen side=%u monotonic_seconds=%.9f\n",shown_side,std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());
  }
  if(action==Step::done){
-  completed_serial=serial;completed_epoch=epoch;
+  if(!metadata.restore())presentation_fatal("metadata_retired_restore");
+  metadata_restoring=true;
   auto seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-presentation_started).count();
-  std::fprintf(stderr,"[srw-map-presentation] retired ticks=%u display_seconds=%.6f normal_commit_next=1\n",display.ticks(),seconds);return 0;
+  std::fprintf(stderr,"[srw-map-presentation] retired ticks=%u display_seconds=%.6f normal_commit_next=0\n",display.ticks(),seconds);wait_frame(cpu);return 1;
  }
  if(action==Step::palette_prepare||action==Step::palette_restore)call_palette(cpu,action==Step::palette_restore);
  else wait_frame(cpu);

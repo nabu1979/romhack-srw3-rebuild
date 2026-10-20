@@ -12,6 +12,8 @@ for mode in o2 ubsan asan; do
  esac
  c++ -std=c++17 -Wall -Wextra -Werror "${flags[@]}" public/ps1-map-presentation-v1/{presentation,test_presentation}.cpp -o "$out/$mode"
  ASAN_OPTIONS=detect_leaks=0 "$out/$mode" "$fixture"
+ c++ -std=c++17 -Wall -Wextra -Werror "${flags[@]}" public/ps1-map-presentation-v1/test_metadata.cpp -o "$out/metadata-$mode"
+ ASAN_OPTIONS=detect_leaks=0 "$out/metadata-$mode" "$out/metadata-ram.bin" "$out/metadata-cache.bin" "$out/metadata-pixels.bin"
 done
 c++ -std=c++17 -O2 -Wall -Wextra -Werror -pedantic \
  -Ipublic/ps1-map-presentation-v1 -Ipublic/ps1-native-input-v2 \

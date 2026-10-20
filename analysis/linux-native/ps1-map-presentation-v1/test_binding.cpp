@@ -391,6 +391,7 @@ void source_tests(const char* boot){
 }
 }
 extern "C" {
+ void gr_vram_transfer_out(int,int,int,int,std::uint16_t*){}
  int g_psx_precise_slice=0;
  unsigned char* memory_get_ram_ptr(){return runtime_ram.data();}
  unsigned memory_get_ram_bytes(){return static_cast<unsigned>(runtime_ram.size());}

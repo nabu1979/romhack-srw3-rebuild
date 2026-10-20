@@ -47,3 +47,26 @@ The new host owner tests passed O2, UBSan and ASan before runtime testing. The i
 - The subsequent source narrows admission to all renderer tasks inactive and rejects any new foreign active task. Unit verification covers this guard; run035/036 used the preceding registration binary with a saved fixture independently verified to have all tasks inactive.
 
 The test runner separates accepted Square's host monotonic timestamp from load time; screenshot return is sampled at250ms. Broader miss/no-counter/first-hit defeat/guard/zero/special cases remain unverified. No ARM or SFC combat integration was resumed. Next: identify only the missing digit/gauge initialization, repeat the bounded pair, then verify a real next input and other bounded cases.
+
+## Limited metadata recovery and readable display (v3)
+
+The run035 visual failure was traced to omitted original `81/1D/00` metadata-cache restore. That original command copies VRAM `(832,0,86,256)` to RAM `8018701C..80191C1C`, overlapping palette/descriptors and unrelated renderer scratch. The prototype does **not** replay that full copy.
+
+A read-only comparison against decoded original EFFECT.BIN entry B3 confirmed the following in both original slot07 and diagnostic slot11:
+- 17 descriptors B5..C5: cache `[7DE6,7ED4)` matches the original converted records,238 bytes, SHA256 `c18461800529b782d06aababafc85430a915cafb8ed20bb663bdc1872cf91570`.
+- Bank3 palette source: cache `[64C0,66E0)`,544 bytes, SHA256 `5dcb6442c4b6c803a9476edd123fb495f4c13bd0969d9c8c00a1f44712a48a80`. Bank3 starts at colour60, not the palette-pool base.
+- Existing glyph pixels at VRAM `(340,224,24,16)`,768 bytes row-major, SHA256 `4a5bd2664af23511addd29d82b95bb4345884220f76885a01258dfc8898d900f`. Pixels already match and are never rewritten by this prototype.
+
+`MetadataLease` authenticates those cache/pixel hashes and original bank bases before touching RAM. It backs up/restores only RAM `8018EE02..8018EEF0` descriptors, `8018D4DC..8018D6FC` palette source and `8019E000..8019E220` palette shadow. It stages the original 7C/00 palette subset; the game's existing frame uploader transfers the shadow. Existing FD10/F84C helpers copy palette RAM, not directly GPU VRAM. Descriptor/palette-source bytes are checked unchanged throughout the display. After both trees retire, all leased bytes are restored and a normal frame boundary is passed before the single normal commit.
+
+- run038 v3: damage digits and HP gauge render recognizably on the map. `frame-021.png` shows the counter's489 digits at staggered heights and an HP gauge; `frame-014.png` captures the primary336 animation in progress. This retains original jumping digits rather than adding a summary window.
+- run039: same v3 binary, same slot07 and release120/Circle1 input. The complete bounded result comparison again matches all six categories in `metadata-battle-comparison.json`: actor/robot/pilot/ammo rows, funds, funds/experience aggregates, action-resource byte, immutable result flags/damage. Final HP311/564; no defeat.
+- v3 binary SHA256 `d6f6ff2881def1d30b496cddc459fcff4d3afe5ee041dedaa96d372e49b82f59`.
+- Single run038 display interval3.472s/176 ticks; Square-to-next-prompt candidate8.682s; load-request-to-candidate12.037s. Normal run039 load-request-to-candidate49.475s. These are distinct timing boundaries and single trial observations, not a guaranteed speed.
+- Metadata admission/corruption refusal/exact whole-RAM restoration tests passed O2, UBSan and ASan using private fixtures. Existing renderer owner tests and5732 binding checks also pass. Runtime v3 includes the all-pool-inactive/foreign-task guards added after v2.
+
+For reproducible private unit inputs, run `metadata_fixture.py` with the existing private slot07 path and `private/map-presentation-20261020/unit` as output, then `run_tests.sh`. The fixture script refuses non-private paths and different existing fixture bytes. No fixture bytes are committed.
+
+run040 repeated the same first display and then accepted Circle at the next prompt, entered the next normal battle animation, and returned to the map. Thus a subsequent input works after this metadata restore. Its first display took4.371s and Square-to-prompt candidate10.615s, showing host timing variability.
+
+Remaining: extend bounded supported cases. Current admission still only accepts the first nonlethal two-hit profile; miss/no-counter/defeat/guard/zero/special cases and physical audio remain unverified. This is not yet a completed or broadly usable skip release.
