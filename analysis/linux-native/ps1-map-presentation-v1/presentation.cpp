@@ -78,8 +78,8 @@ bool Display::scan(bool& live)noexcept {
  for(unsigned i=0;i<32;++i)if(read(queue+16*i+1,1)!=0xff){if(!stream(read(queue+16*i+4)))return false;live=true;}
  return true;
 }
-Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,const std::array<Side,2>& sides)noexcept {
- if(active()||!bytes||size!=0x200000||!epoch)return Step::reject;
+Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,const std::array<Side,2>& sides,unsigned side_count)noexcept {
+ if((side_count!=1&&side_count!=2)||active()||!bytes||size!=0x200000||!epoch)return Step::reject;
  m_=bytes;epoch_=epoch;pool_=read(0x80153360);pool_count_=read(0x80153352,2);
  if(!pool_count_||pool_count_>64||!range(pool_,pool_count_*40)||!renderer_ready()||read(0x8015bd3c)||(read(0x80153350)&1)||!empty())return Step::reject;
  if(pool_count_<8)return Step::reject;
@@ -87,9 +87,13 @@ Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,co
  using srw3::native_binding::hash_equal;
  if(!hash_equal(m_+0x1c133a,0xb6,"de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913")||
     !hash_equal(m_+0x1c15b1,0xa2,"8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"))return Step::reject;
- for(auto s:sides)if(s.actor>=0xff||!s.damage||s.damage>=s.hp||!range(s.raw,0x1e)||read(s.raw+0x16,2)!=s.hp)return Step::reject;
+ for(unsigned i=0;i<2;++i){const auto s=sides[i];
+  if(s.actor>=0xff||!range(s.raw,0x1e)||read(s.raw+0x16,2)!=s.hp)return Step::reject;
+  if(i<side_count&&(!s.damage||s.damage>s.hp||(side_count==2&&s.damage==s.hp)))return Step::reject;
+ }
+ if(side_count==1&&(sides[0].damage!=sides[0].hp||sides[1].damage!=0))return Step::reject;
  if(sides[0].actor==sides[1].actor||sides[0].raw==sides[1].raw)return Step::reject;
- sides_=sides;side_=ticks_=0;
+ sides_=sides;side_count_=side_count;side_=ticks_=0;
  for(unsigned i=0;i<2;++i){selected_[i]=read(0x8013bffc+i,1);selected_[2+i]=read(0x8013c0ac+i,1);}
  invariant_addresses_={0x8013bd28,0x8013bd34,read(0x8013bd28)+16*sides[0].actor,read(0x8013bd28)+16*sides[1].actor,sides[0].raw,sides[1].raw};
  constexpr unsigned widths[]={12,4,16,16,30,30};unsigned at=0;
@@ -112,7 +116,7 @@ Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noe
  case Phase::number:if(number_seen_&&(read(signals)&1)){write(signals,read(signals)&~1u);phase_=Phase::restore;return Step::palette_restore;}break;
  case Phase::retire:
   if(++delay_>=10&&!live&&empty()&&gauge_seen_&&number_seen_){
-   if(++side_<2){setup_side();if(!enqueue(0x801c15b1))return fail("next_gauge_enqueue");phase_=Phase::gauge;}
+   if(++side_<side_count_){setup_side();if(!enqueue(0x801c15b1))return fail("next_gauge_enqueue");phase_=Phase::gauge;}
    else{lease(true);phase_=Phase::done;return Step::done;}
   }break;
  default:break;
