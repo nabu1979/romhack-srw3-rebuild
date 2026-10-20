@@ -1,0 +1,185 @@
+#include "native_binding.h"
+#include "native_source.h"
+#include "native_notifications.h"
+#include "cpu_state.h"
+#include <cstdio>
+#include <chrono>
+#include <cstdlib>
+#include <cstring>
+#if defined(PSX_OVERLAY_DLL_BUILD) || defined(PSX_COSIM) || (defined(PSX_PGXP) && PSX_PGXP)
+#error Native branch binding requires static native without COSIM/PGXP
+#endif
+extern "C" {
+ unsigned char* memory_get_ram_ptr(void);
+ unsigned memory_get_ram_bytes(void);
+ std::uint64_t srw_visual_skip_host_timeline_serial(void);
+}
+namespace {
+using namespace srw3::native_binding;
+Binding binding;Sources sources;
+bool busy=false,reentered=false;
+constexpr const char* labels[]={"note","packet_valid","packet_invalid","source_reject","sequence_reject",
+ "input_accept","confirmed","calculation","branch_accept","commit_complete","completed","cancelled","timeline_change"};
+static_assert(sizeof(labels)/sizeof(*labels)==counter_count);
+void audit() noexcept {
+ static const bool enabled=[](){const auto* p=std::getenv("PSX_SRW_NATIVE_SKIP_AUDIT");return p&&std::strcmp(p,"1")==0;}();
+ if(!enabled)return;
+ std::fprintf(stderr,"[srw-native-skip] monotonic_seconds=%.9f",std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());const auto& c=binding.counters();
+ for(unsigned i=0;i<counter_count;++i)std::fprintf(stderr," %s=%llu",labels[i],static_cast<unsigned long long>(c[i]));
+ std::fprintf(stderr," token_failure=%s",failure_name(binding.token_failure()));
+ std::fputc('\n',stderr);std::fflush(stderr);
+}
+Frame frame(const CPUState* cpu,std::uint32_t site,bool strong) noexcept {
+ Memory m{memory_get_ram_ptr(),memory_get_ram_bytes()};const auto epoch=srw_visual_skip_host_timeline_serial();
+ return {cpu?cpu->gpr:nullptr,m,epoch,sources.check(m,epoch,site,strong)};
+}
+bool square_candidate() noexcept {
+ if(!binding.input_status().armed)return false;
+ const auto* p=memory_get_ram_ptr();if(!p||memory_get_ram_bytes()!=0x200000u)return false;
+ return p[0x1557e4]==0x80&&p[0x1557e5]==0&&p[0x1557f4]==0x80&&p[0x1557f5]==0;
+}
+bool leave(bool result,const Counters& before) noexcept {
+ busy=false;
+ if(reentered){reentered=false;sources.invalidate();binding.cancel(Failure::reentrant);result=false;}
+ const auto& now=binding.counters();
+ static Failure reported_token_failure=Failure::none;
+ const bool new_failure=binding.token_failure()!=Failure::none&&binding.token_failure()!=reported_token_failure;
+ reported_token_failure=binding.token_failure();
+ if(now[input_accept]!=before[input_accept]||now[branch_accept]!=before[branch_accept]||
+    now[commit_complete]!=before[commit_complete]||
+    new_failure||
+    (before[sequence_reject]==0&&now[sequence_reject]!=0))audit();
+ return result;
+}
+std::uint32_t site(std::uint32_t event) noexcept {
+ switch(event){
+ case SRW_VISUAL_INPUT_BEGIN:return 0x8005499cu;
+ case SRW_VISUAL_INPUT_PORT_BEGIN:return 0x800549e0u;
+ case SRW_VISUAL_INPUT_HEADER:return 0x800549fcu;
+ case SRW_VISUAL_INPUT_VALID_BRANCH:return 0x80054a14u;
+ case SRW_VISUAL_INPUT_WORD:return 0x80054a38u;
+ case SRW_VISUAL_INPUT_PUBLISH:return 0x80054bb4u;
+ case SRW_VISUAL_VM_ROOT_RESET:return 0x80069850u;
+ case SRW_VISUAL_VM_DISPATCH:return 0x80069aecu;
+ case SRW_VISUAL_VM_RETURN:return 0x80069af4u;
+ case SRW_VISUAL_CONFIRM_ENTER:return 0x8006a72cu;
+ case SRW_VISUAL_COMMIT_ENTER:return 0x800957a8u;
+ case SRW_VISUAL_COMMIT_TAIL:return 0x80095da4u;
+ default:return 0;
+ }
+}
+}
+extern "C" void srw_native_skip_note(const CPUState* cpu,std::uint32_t event,std::uint32_t a,std::uint32_t b){
+ if(busy){reentered=true;return;}busy=true;const auto before=binding.counters();
+ binding.note(frame(cpu,site(event),false),event,a,b);(void)leave(false,before);
+}
+extern "C" int srw_native_skip_confirm(const CPUState* cpu,std::uint32_t synthetic){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ const auto f=frame(cpu,0x8006a7a8u,square_candidate());
+ return leave(binding.confirm(f,synthetic,false),before)?1:0;
+}
+extern "C" int srw_native_skip_player_confirm(const CPUState* cpu){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ const auto f=frame(cpu,0x8006b6b4u,square_candidate());
+ return leave(binding.confirm(f,0,true),before)?1:0;
+}
+extern "C" int srw_native_skip_branch(const CPUState* cpu){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ return leave(binding.branch(frame(cpu,0x800b9efcu,binding.branch_status().phase==srw3::native_no_animation::Phase::testing)),before)?1:0;
+}
+
+// Fixed pre-commit presentation adapter. Original canonical 89/05 remains sole
+// game-state commit. No renderer wait opens a canonical VM dispatch receipt.
+#include "presentation.h"
+#include <chrono>
+namespace {
+srw3::map_presentation::Display display;
+std::array<std::uint32_t,32> presentation_regs{};
+std::uint32_t presentation_hi{},presentation_lo{};
+std::uint64_t presentation_epoch{},presentation_serial{},completed_serial{},completed_epoch{};
+unsigned shown_side=~0u;
+unsigned presentation_return{}; // 1=wait; 2=palette resolve; 3=palette upload
+bool restore_palette{};
+auto presentation_started=std::chrono::steady_clock::time_point{};
+[[noreturn]] void presentation_fatal(const char* why){
+ std::fprintf(stderr,"[srw-map-presentation] fatal=%s ticks=%u\n",why,display.ticks());std::fflush(stderr);
+ std::_Exit(70); // trial process only; never fall through with live renderer owners
+}
+std::uint32_t pu(const unsigned char* p,std::uint32_t a,unsigned n=4){
+ if(!p||a<0x80000000u||a>0x80200000u-n)return 0;
+ std::uint32_t v=0;
+ for(unsigned i=0;i<n;++i)v|=std::uint32_t(p[a-0x80000000u+i])<<(8*i);
+ return v;
+}
+bool presentation_sides(const unsigned char* p,std::array<srw3::map_presentation::Side,2>& s){
+ if(pu(p,0x8013c0ac,1)!=1||pu(p,0x8013c0ad,1)!=2)return false; // first saved nonlethal fixture only
+ if(pu(p,0x8013c110,2)!=3||pu(p,0x8013c108,2)!=6)return false;
+ const auto actors=pu(p,0x8013bd28),raw=pu(p,0x8013bd34);
+ if(actors<0x80000000||actors>0x801ff000||raw<0x80000000||raw>0x801fe200)return false;
+ for(unsigned i=0;i<2;++i){
+  const auto actor=pu(p,0x8013bffc+(1-i),1),row=actors+16*actor;
+  if(actor==0xff||pu(p,row+8,1)!=0xff||(pu(p,row+4)&4))return false;
+  const auto robot=pu(p,row+2,1),r=raw+30*robot;
+  s[i]={static_cast<std::uint16_t>(actor),static_cast<std::uint16_t>(pu(p,i?0x8013c10a:0x8013c112,2)),static_cast<std::uint16_t>(pu(p,r+0x16,2)),r};
+ }
+ return s[0].actor!=s[1].actor&&s[0].raw!=s[1].raw;
+}
+void wait_frame(CPUState* cpu){presentation_return=1;cpu->gpr[2]=0;cpu->pc=0x80069af4;}
+void call_palette(CPUState* cpu,bool restore){
+ std::copy(cpu->gpr,cpu->gpr+32,presentation_regs.begin());presentation_hi=cpu->hi;presentation_lo=cpu->lo;
+ restore_palette=restore;presentation_return=2;
+ cpu->gpr[4]=restore?0x30:0x31;cpu->gpr[5]=restore?0xe2:0;cpu->gpr[31]=0x80069af4;cpu->pc=0x8005fd10;
+}
+}
+extern "C" int srw_map_before_dispatch(CPUState* cpu){
+ if(!cpu)return 0;
+ const auto serial=binding.counters()[confirmed],epoch=srw_visual_skip_host_timeline_serial();
+ if(!display.active()&&!binding.presentation_ready(frame(cpu,0x80069aec,false)))return 0;
+ if(!display.active()&&completed_serial==serial&&completed_epoch==epoch)return 0;
+ if(display.active()&&(epoch!=presentation_epoch||serial!=presentation_serial))presentation_fatal("identity_changed");
+ using srw3::map_presentation::Step;
+ Step action;
+ if(!display.active()){
+  std::array<srw3::map_presentation::Side,2>s{};
+  if(!presentation_sides(memory_get_ram_ptr(),s)){
+   completed_serial=serial;completed_epoch=epoch;
+   std::fprintf(stderr,"[srw-map-presentation] unsupported_narrow_profile\n");return 0;
+  }
+  action=display.start(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,s);
+  if(action==Step::reject){completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
+  shown_side=~0u;presentation_epoch=epoch;presentation_serial=serial;presentation_started=std::chrono::steady_clock::now();
+  std::fprintf(stderr,"[srw-map-presentation] begin profile=two_nonlethal_hits_counter_critical monotonic_seconds=%.9f\n",std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
+ }else{
+  if(!binding.presentation_ready(frame(cpu,0x80069aec,false)))presentation_fatal("canonical_boundary_changed");
+  action=display.tick(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch);
+ }
+ if(action==Step::fatal)presentation_fatal(display.reason());
+ if(display.number_seen()&&display.side()<2&&shown_side!=display.side()){
+  shown_side=display.side();std::fprintf(stderr,"[srw-map-presentation] number_root_seen side=%u monotonic_seconds=%.9f\n",shown_side,std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());
+ }
+ if(action==Step::done){
+  completed_serial=serial;completed_epoch=epoch;
+  auto seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-presentation_started).count();
+  std::fprintf(stderr,"[srw-map-presentation] retired ticks=%u display_seconds=%.6f normal_commit_next=1\n",display.ticks(),seconds);return 0;
+ }
+ if(action==Step::palette_prepare||action==Step::palette_restore)call_palette(cpu,action==Step::palette_restore);
+ else wait_frame(cpu);
+ return 1;
+}
+// 0 normal receipt; 1 bypass receipt and execute original zero-result unwind;
+// 2 continue the fixed palette helper CPS call before unwinding.
+extern "C" int srw_map_after_return(CPUState* cpu){
+ if(!presentation_return)return 0;
+ if(srw_visual_skip_host_timeline_serial()!=presentation_epoch)presentation_fatal("palette_epoch_changed");
+ if(presentation_return==1){presentation_return=0;return 1;}
+ if(presentation_return==2){
+  const auto resolved=cpu->gpr[2];if(resolved<0x80000000||resolved>0x80200000u-(restore_palette?2u:32u))presentation_fatal("palette_pointer");
+  cpu->gpr[4]=restore_palette?0x1102:0x1100;cpu->gpr[5]=resolved;cpu->gpr[6]=restore_palette?1:0x10;
+  cpu->gpr[31]=0x80069af4;cpu->pc=0x8005f84c;presentation_return=3;return 2;
+ }
+ if(cpu->gpr[29]!=presentation_regs[29])presentation_fatal("palette_stack_return");
+ std::copy(presentation_regs.begin(),presentation_regs.end(),cpu->gpr);cpu->hi=presentation_hi;cpu->lo=presentation_lo;
+ cpu->gpr[2]=0;presentation_return=0;
+ if(!display.palette_done(restore_palette))presentation_fatal(display.reason());
+ return 1;
+}

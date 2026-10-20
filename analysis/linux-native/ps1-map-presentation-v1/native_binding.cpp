@@ -1,0 +1,445 @@
+#include "native_binding.h"
+#include "native_notifications.h"
+#include <limits>
+namespace srw3::native_binding {
+namespace {
+constexpr std::uint32_t gp=0x8013bcf0u, operand=0x8013bf78u, depth=0x8013bf98u, stack=0x80150d08u;
+constexpr auto maximum=std::numeric_limits<std::uint64_t>::max();
+struct Read {
+ Memory m; bool ok;
+ explicit Read(Memory x):m(x),ok(x.bytes&&x.size==0x200000u){}
+ bool range(std::uint32_t a,unsigned n) noexcept {
+  if(!ok||!n||n>0x200000u||a<0x80000000u||a>0x80200000u-n){ok=false;return false;}return true;
+ }
+ std::uint32_t u(std::uint32_t a,unsigned n=4) noexcept {
+  if((n!=1&&n!=2&&n!=4)||!range(a,n)){ok=false;return 0;}
+  std::uint32_t v=0;for(unsigned i=0;i<n;++i)v|=std::uint32_t(m.bytes[a-0x80000000u+i])<<(8*i);return v;
+ }
+};
+bool full(const Proof& p) noexcept{return p.native&&p.fixed_scripts&&p.fixed_tables&&p.serialized;}
+std::array<std::uint32_t,9> saved(const std::uint32_t* g) noexcept {
+ std::array<std::uint32_t,9> r{};if(g){for(unsigned i=0;i<8;++i)r[i]=g[16+i];r[8]=g[30];}return r;
+}
+bool interactive(std::uint32_t op,std::uint32_t sub) noexcept {
+ return op==0x52u||(op==0x51u&&sub!=0)||(op==0x70u&&sub==5);
+}
+}
+const char* failure_name(Failure f) noexcept {
+ switch(f){
+#define F(x) case Failure::x:return #x
+ F(none);F(source_wait);F(source_epoch);F(source_environment);F(source_fixed_code);
+ F(source_sticky);F(source_dirty_range);F(source_native_range);F(source_bios_variant);
+ F(source_small_script);F(source_small_table);F(source_current_script);F(source_stack_script);
+ F(source_dynamic_script);F(source_unspecified);F(frame_invalid);F(epoch_invalid);F(counter_exhausted);
+ F(packet_sequence);F(vm_gp);F(dispatch_unpaired);F(dispatch_frame);F(dispatch_stack);
+ F(dispatch_interactive);F(calc_admission);F(machine_dispatch);F(return_frame);
+ F(return_stack);F(return_base_depth);F(return_base_prefix);F(return_push_depth);
+ F(return_push_slot);F(return_value);F(return_e8_target);F(return_pop_depth);
+ F(return_pop_operand);F(return_pop_clear);F(return_e7_resume);F(return_preserved_prefix);
+ F(return_depth);F(shared_scope_dispatch);F(shared_scope_return);F(machine_return);F(commit_frame);F(event_unknown);F(branch_view);
+ F(branch_decision);F(exit_receipt);F(exit_watch_context);F(reentrant);F(root_reset);F(timeline_change);
+#undef F
+ }return "invalid_enum";
+}
+void Binding::record_failure(Failure f) noexcept {
+ if(failure_armed_&&token_failure_==Failure::none&&f!=Failure::none&&f!=Failure::source_wait)token_failure_=f;
+}
+void Binding::bump(Counter c) noexcept {if(counts_[c]!=maximum)++counts_[c];}
+bool Binding::increment(std::uint64_t& n) noexcept {if(n>=maximum-1){disabled_=true;record_failure(Failure::counter_exhausted);cancel();return false;}++n;return true;}
+void Binding::cancel(Failure reason) noexcept {
+ record_failure(reason);
+ input_.invalidate();branch_.cancel();pending_=started_=exit_watch_=false;token_={};call_={};decode_={};e8_frames_={};shared_=Shared::none;bump(cancelled);
+}
+void Binding::fail(Counter c,Failure f) noexcept {record_failure(f);bump(c);cancel();}
+LiveScript Binding::active_scripts(const Frame& f) const noexcept {
+ const auto& p=f.proof;
+ if(!p.components)return p.live; // Legacy synthetic facts cannot claim opaque qualification.
+ Read r(f.memory);const auto d=r.u(depth),a=r.u(operand);
+ if(p.return_count!=d||d>32)return LiveScript::invalid;
+ bool enemy=false;
+ auto valid_address=[](std::uint32_t v){return v>0x80000000u&&v<0x80200000u;};
+ auto equal_prefix=[&](const std::array<std::uint32_t,6>& prefix,unsigned n){
+  for(unsigned i=0;i<n;++i)if(!valid_address(prefix[i])||r.u(stack+4*i)!=prefix[i])return false;
+  return r.ok;
+ };
+ if(has_token()&&token_.profile==ps1_input::Profile::enemy51&&token_.depth==6&&token_.prefix[5]==0x800173b1u){
+  enemy=d>=6&&equal_prefix(token_.prefix,6);
+  // Source validation precedes Adapter's exact outer-pop receipt. Carry only
+  // the already owned return pair across depth6->5, then end this battle.
+  if(!enemy&&exit_watch_&&d==5&&a==0x800173b1u&&call_.valid&&call_.opcode==8&&
+     call_.operand==0x80011e95u&&call_.depth==6&&f.g&&f.g[2]==0xf000u&&
+     f.g[29]==call_.sp&&f.g[31]==0x80069af4u)enemy=equal_prefix(token_.prefix,5);
+ }else{
+  const auto in=input_.snapshot();
+  if(in.profile==ps1_input::Profile::enemy51&&d==6){
+   if(in.locked&&in.token.profile==ps1_input::Profile::enemy51&&in.token.depth==6&&
+      in.token.timeline.epoch==epoch_&&in.token.timeline.root==root_&&in.token.prefix[5]==0x800173b1u)
+    enemy=equal_prefix(in.token.prefix,6);
+   if(!enemy&&in.phase==ps1_input::Phase::prompt&&call_.valid&&call_.depth==6&&call_.stack[5]==0x800173b1u){
+    enemy=true;for(unsigned i=0;i<6;++i)if(!valid_address(call_.stack[i])||r.u(stack+4*i)!=call_.stack[i])enemy=false;
+   }
+  }
+  // Only a known fresh prompt candidate can introduce a new opaque prefix.
+  // Adapter still independently proves menu/script/frame and captures all6.
+  if(!enemy&&!has_token()&&d==6&&a==0x80011d56u&&r.u(gp+0x28c)==0x51u&&
+     r.u(a,1)==1&&r.u(stack+20)==0x800173b1u&&r.u(gp+0x43c,1)==11&&
+     f.g&&f.g[28]==gp&&f.g[31]==0x80069af4u&&f.g[2]==0x8006a5ccu){
+   enemy=true;for(unsigned i=0;i<6;++i)if(!valid_address(r.u(stack+4*i)))enemy=false;
+  }
+ }
+ if(!enemy||!r.ok)return p.live;
+ // These five addresses are retained identity, not executable-source claims.
+ // Current and every actually active return body retain their own provenance.
+ auto result=p.current;
+ if(result==LiveScript::not_checked)return LiveScript::invalid;
+ for(unsigned i=5;i<d;++i){
+  const auto x=p.returns[i];
+  if(x==LiveScript::invalid||x==LiveScript::not_checked)return LiveScript::invalid;
+  if(x==LiveScript::external&&result!=LiveScript::invalid)result=LiveScript::external;
+ }
+ return result;
+}
+bool Binding::sync(const Frame& f) noexcept {
+ if(disabled_)return false;
+ if(!f.epoch||f.epoch==maximum||f.epoch<epoch_){disabled_=true;fail(source_reject,Failure::epoch_invalid);return false;}
+ if(f.epoch!=epoch_){
+  record_failure(Failure::timeline_change);failure_armed_=false;cancel();epoch_=f.epoch;root_=1;generation_=occurrence_=0;
+  input_.reset({epoch_,root_});
+  if(!branch_.on_timeline(epoch_)){disabled_=true;return false;}bump(timeline_change);
+ }
+ if(!full(f.proof)){fail(source_reject,f.proof.failure==Failure::none?Failure::source_unspecified:f.proof.failure);return false;}
+ const auto active=active_scripts(f);
+ if(active==LiveScript::invalid||
+    (active==LiveScript::external&&!pending_&&!shared_external(f)&&!exit_watch_&&input_.snapshot().phase!=ps1_input::Phase::await_next_prompt)){
+  fail(source_reject,f.proof.failure==Failure::none?Failure::source_unspecified:f.proof.failure);return false;
+ }
+ if(!f.g||f.g[0]||!f.memory.bytes||f.memory.size!=0x200000u){fail(source_reject,Failure::frame_invalid);return false;}
+ return true;
+}
+ps1_input::View Binding::input_view(const Frame& f,std::uint32_t site) const noexcept {
+ return {f.g,f.memory,{epoch_,root_},{f.proof.native&&f.proof.fixed_tables,f.proof.fixed_scripts,f.proof.serialized,full(f.proof)},call_.occurrence,site};
+}
+bool Binding::tracked() const noexcept {return pending_||started_;}
+bool Binding::has_token() const noexcept {return tracked()||exit_watch_;}
+bool Binding::exit_owned(const Frame& f) const noexcept {
+ if(!exit_watch_||!token_.confirmed_owner||(token_.depth!=1&&token_.depth!=6))return false;
+ const auto in=input_.snapshot();
+ if(!in.locked||in.phase!=ps1_input::Phase::confirmed||in.token.serial!=token_.serial||
+    in.token.timeline.epoch!=epoch_||in.token.timeline.root!=root_)return false;
+ Read r(f.memory);const auto d=r.u(depth);
+ if(d<token_.depth||d>32)return false;
+ for(unsigned i=0;i<token_.depth;++i)if(r.u(stack+4*i)!=token_.prefix[i])return false;
+ return r.ok;
+}
+bool Binding::battle_e8() const noexcept {
+ return ((pending_&&call_.operand==0x80017010u&&call_.wide_sub==0xfff5u)||shared_e8())&&
+  call_.opcode==0xe8u&&call_.target==0x800c02a8u&&
+  call_.indirect_target>=0x80000000u&&call_.indirect_target<0x80200000u;
+}
+bool Binding::battle_e7() const noexcept {
+ return (pending_||(started_&&!exit_watch_&&shared_==Shared::dynamic))&&call_.opcode==0xe7u&&call_.sub==3u&&
+  call_.target==0x800c1f00u&&call_.subhandler==0x800c21a4u&&
+  call_.depth>token_.depth&&call_.depth<=32&&e8_frames_[call_.depth-1]&&
+  call_.stack[call_.depth-1]==(pending_?0x80017012u:0x8001702eu);
+}
+bool Binding::shared_e8() const noexcept {
+ return started_&&!exit_watch_&&shared_==Shared::push&&
+  branch_.status().phase==native_no_animation::Phase::shared_continuation&&
+  call_.opcode==0xe8u&&call_.operand==0x8001702cu&&call_.wide_sub==0xfff6u&&
+  call_.depth==token_.depth+1&&call_.stack[token_.depth]==0x80011e6eu;
+}
+bool Binding::shared_external(const Frame& f) const noexcept {
+ if(!started_||exit_watch_||branch_.status().phase!=native_no_animation::Phase::shared_continuation)return false;
+ if(shared_!=Shared::dynamic&&!(shared_==Shared::push&&call_.valid&&shared_e8()))return false;
+ Read r(f.memory);const auto d=r.u(depth);
+ return d>=token_.depth+2&&d<=32&&r.u(stack+4*token_.depth)==0x80011e6eu&&
+  r.u(stack+4*(token_.depth+1))==0x8001702eu&&r.ok;
+}
+bool Binding::shared_dispatch(const Frame& f) noexcept {
+ const auto& c=call_;
+ if(c.operand==0x80011eefu&&shared_!=Shared::done)return false;
+ if(shared_==Shared::none||shared_==Shared::done){
+  if(c.operand!=0x80011e6au)return true;
+  if(shared_!=Shared::none||!started_||exit_watch_||branch_.status().phase!=native_no_animation::Phase::shared_continuation||
+     active_scripts(f)!=LiveScript::pinned||c.opcode!=6||c.target!=0x80069e40u||c.depth!=token_.depth)return false;
+  shared_=Shared::opening;return true;
+ }
+ if(shared_==Shared::dynamic){
+  return c.depth>=token_.depth+2&&c.stack[token_.depth]==0x80011e6eu&&c.stack[token_.depth+1]==0x8001702eu&&
+   !(c.opcode==0x89u&&(c.sub==4||c.sub==5));
+ }
+ if(active_scripts(f)!=LiveScript::pinned||c.depth!=token_.depth+1||c.stack[token_.depth]!=0x80011e6eu)return false;
+ switch(shared_){
+ case Shared::enter:return c.operand==0x80017027u&&c.opcode==0xeeu&&c.sub==0x17u&&c.target==0x800be3e8u;
+ case Shared::select:return c.operand==0x80017029u&&c.opcode==0xe8u&&c.wide_sub==0xff0cu&&c.target==0x800c02a8u;
+ case Shared::push:return shared_e8()&&c.target==0x800c02a8u;
+ case Shared::restore:return c.operand==0x8001702fu&&c.opcode==0xeeu&&c.sub==0x18u&&c.target==0x800be3e8u;
+ case Shared::flag:return c.operand==0x80017031u&&c.opcode==0x11u&&c.sub==0&&c.target==0x8006a21cu;
+ case Shared::pop:return c.operand==0x80017033u&&c.opcode==8&&c.target==0x80069f18u;
+ default:return false;
+ }
+}
+bool Binding::shared_return(const Frame& f) const noexcept {
+ if(shared_==Shared::none||shared_==Shared::done)return true;
+ Read r(f.memory);const auto d=r.u(depth),a=r.u(operand),v=f.g[2];
+ const bool pinned=active_scripts(f)==LiveScript::pinned;
+ if(shared_==Shared::opening)return pinned&&d==token_.depth+1&&a==0x80017026u&&v==0xf000u&&r.u(stack+4*token_.depth)==0x80011e6eu&&r.ok;
+ if(shared_==Shared::push)return shared_e8()&&d==token_.depth+2&&a==call_.indirect_target&&v==0xf000u&&r.ok;
+ if(shared_==Shared::dynamic){
+  if(battle_e7())return pinned&&d==token_.depth+1&&a==0x8001702eu&&r.u(stack+4*token_.depth)==0x80011e6eu&&r.ok;
+  return d>=token_.depth+2&&d<=32&&r.u(stack+4*token_.depth)==0x80011e6eu&&r.u(stack+4*(token_.depth+1))==0x8001702eu&&r.ok;
+ }
+ if(shared_==Shared::pop)return pinned&&d==token_.depth&&a==0x80011e6eu&&v==0xf000u&&r.ok;
+ return pinned&&d==token_.depth+1&&r.u(stack+4*token_.depth)==0x80011e6eu&&
+  a==call_.operand&&v==(shared_==Shared::select?0x6002u:0x6001u)&&r.ok;
+}
+void Binding::shared_returned() noexcept {
+ switch(shared_){
+ case Shared::opening:shared_=Shared::enter;break;
+ case Shared::enter:shared_=Shared::select;break;
+ case Shared::select:shared_=Shared::push;break;
+ case Shared::push:shared_=Shared::dynamic;break;
+ case Shared::dynamic:if(battle_e7())shared_=Shared::restore;break;
+ case Shared::restore:shared_=Shared::flag;break;
+ case Shared::flag:shared_=Shared::pop;break;
+ case Shared::pop:shared_=Shared::done;break;
+ default:break;
+ }
+}
+Failure Binding::stack_failure(const Frame& f,unsigned floor,bool returning) const noexcept {
+ Read r(f.memory);auto d=r.u(depth);
+ if(!tracked()||floor!=token_.depth||!floor||floor>6||d>32||d<floor)return Failure::return_base_depth;
+ for(unsigned i=0;i<floor;++i)if(r.u(stack+4*i)!=token_.prefix[i])return Failure::return_base_prefix;
+ if(returning){
+  unsigned preserved=call_.depth;
+  const bool e8=battle_e8(),e7=battle_e7();
+  if(call_.opcode==5||call_.opcode==6||call_.opcode==7||e8){
+   const auto width=e8?2u:call_.opcode==5?2u:call_.opcode==6?4u:1u;
+   if(d!=call_.depth+1)return Failure::return_push_depth;
+   if(r.u(stack+4*call_.depth)!=call_.operand+width)return Failure::return_push_slot;
+   if(f.g[2]!=0xf000u)return Failure::return_value;
+   if(e8&&r.u(operand)!=call_.indirect_target)return Failure::return_e8_target;
+  }else if(call_.opcode==8||e7){
+   if(!call_.depth||d+1!=call_.depth)return Failure::return_pop_depth;
+   if(r.u(operand)!=call_.stack[call_.depth-1])return Failure::return_pop_operand;
+   if(f.g[2]!=0xf000u)return Failure::return_value;
+   if(e7&&r.u(stack+4*d)!=0)return Failure::return_pop_clear;
+   if(e7&&r.u(0x80156488u)!=call_.operand)return Failure::return_e7_resume;
+   preserved=d;
+  }else if(d!=call_.depth)return Failure::return_depth;
+  for(unsigned i=0;i<preserved;++i)if(r.u(stack+4*i)!=call_.stack[i])return Failure::return_preserved_prefix;
+ }
+ return r.ok?Failure::none:Failure::return_stack;
+}
+void Binding::returned_stack() noexcept {
+ // Called only after the full native return/frame and stack checks pass.
+ if(battle_e8()&&call_.depth<32)e8_frames_[call_.depth]=true;
+ else if((call_.opcode==8||battle_e7())&&call_.depth&&call_.depth<=32)e8_frames_[call_.depth-1]=false;
+}
+native_no_animation::View Binding::branch_view(const Frame& f,std::uint32_t site,bool& ok) const noexcept {
+ using namespace native_no_animation;
+ Read r(f.memory);View v;
+ v.context={epoch_,token_.serial,token_.serial,root_};
+ v.source={epoch_,f.proof.native&&f.proof.fixed_tables,f.proof.native,f.proof.native&&f.proof.fixed_scripts&&f.proof.fixed_tables,f.proof.native};
+ v.occurrence=call_.occurrence;v.site=site;
+ if(!f.g){ok=false;return v;}
+ v.zero=f.g[0];v.gp=f.g[28];v.sp=f.g[29];v.ra=f.g[31];v.v0=f.g[2];v.saved=saved(f.g);
+ v.operand=r.u(operand);v.opcode=r.u(gp+0x28c);v.depth=r.u(depth);
+ for(unsigned i=0;i<token_.depth&&i<6;++i)v.prefix[i]=r.u(stack+4*i);
+ if(v.depth>token_.depth)v.return_slot=r.u(stack+4*token_.depth);
+ v.subcommand=call_.sub;v.dispatcher=call_.target;
+ if(v.opcode==0x89u&&v.subcommand<15)v.subhandler=r.u(0x80122760u+4*v.subcommand);
+ else if(v.opcode==0xd0u&&v.subcommand<4)v.subhandler=r.u(0x80122b60u+4*v.subcommand);
+ if(v.opcode==0xd0u&&v.subcommand==2)v.flag_id=r.u(call_.operand+1,2);
+ for(unsigned i=0;i<16;++i)v.publication[i]=static_cast<unsigned char>(r.u(0x8013c108u+i,1));
+ if(site==0x800b9efcu||site==0x800957a8u||site==0x80095da4u){
+  v.saved_ra_16=r.u(v.sp+16);if(site==0x800b9efcu)v.saved_ra_40=r.u(v.sp+40);
+ }
+ v.authenticated=full(f.proof)&&call_.valid&&stack_owned(f,token_.depth,false)&&r.ok;
+ v.original_return_verified=site==0x80069af4u&&v.authenticated&&
+  v.sp==call_.sp&&v.ra==0x80069af4u&&v.saved==call_.saved&&stack_owned(f,token_.depth,true);
+ ok=r.ok;return v;
+}
+bool Binding::begin_branch(const Frame& f) noexcept {
+ using namespace native_no_animation;
+ if(!pending_||active_scripts(f)!=LiveScript::pinned||!call_.valid||!stack_owned(f,token_.depth,false)||call_.depth!=token_.depth)return false;
+ ConfirmedSquare r;r.context={epoch_,token_.serial,token_.serial,root_};
+ r.source={epoch_,f.proof.native&&f.proof.fixed_tables,f.proof.native,f.proof.native&&f.proof.fixed_scripts&&f.proof.fixed_tables,f.proof.native};
+ r.base_depth=token_.depth;r.prefix=token_.prefix;
+ r.route=token_.profile==ps1_input::Profile::player52?InputRoute::player_52:InputRoute::enemy_51;
+#define COPY(field) r.field=token_.field
+ COPY(prompt_floor);COPY(release_generation);COPY(press_generation);COPY(raw_generation);COPY(mapped_generation);
+ COPY(confirmation_occurrence);COPY(choice_occurrence);COPY(release_raw);COPY(release_mapped);COPY(press_raw);COPY(press_mapped);
+ COPY(synthetic);COPY(confirmation_return);COPY(choice_return);COPY(packet_valid);COPY(identity_mapping);COPY(eligible);COPY(confirmed_owner);
+#undef COPY
+ if(!branch_.begin(r))return false;
+ pending_=false;started_=true;bump(calculation);return true;
+}
+void Binding::note(const Frame& f,std::uint32_t event,std::uint32_t a,std::uint32_t b) noexcept {
+ bump(Counter::note);if(!sync(f))return;
+ const auto* g=f.g;Read r(f.memory);
+ if(event>=SRW_VISUAL_INPUT_BEGIN&&event<=SRW_VISUAL_INPUT_PUBLISH){
+  if(event==SRW_VISUAL_INPUT_BEGIN){
+   if(decode_.active){fail(sequence_reject,Failure::packet_sequence);input_.invalidate_packet();return;}
+   decode_={};decode_.active=true;decode_.sp=g[29];decode_.ra=g[31];return;
+  }
+  const auto port=g[15];
+  if(!decode_.active||decode_.sp<24||g[29]!=decode_.sp-24||g[31]!=decode_.ra||port>1){fail(sequence_reject,Failure::packet_sequence);input_.invalidate_packet();return;}
+  if(event==SRW_VISUAL_INPUT_PORT_BEGIN){
+   if(decode_.open||port!=decode_.next||a!=port){fail(sequence_reject,Failure::packet_sequence);return;}
+   decode_.port=port;decode_.open=true;decode_.header=decode_.valid=decode_.word=false;
+   decode_.raw=0;decode_.status=0xff;decode_.id=0;if(port==0)input_.begin_packet();
+  }
+  if(!decode_.open||decode_.port!=port||g[12]!=0x80156440u+port*0x22u||g[10]!=0x801557e0u+port*8u){fail(sequence_reject,Failure::packet_sequence);return;}
+  switch(event){
+  case SRW_VISUAL_INPUT_PORT_BEGIN:break;
+  case SRW_VISUAL_INPUT_HEADER:
+   if(decode_.header){fail(sequence_reject,Failure::packet_sequence);return;}decode_.header=true;decode_.status=a;decode_.id=b;break;
+  case SRW_VISUAL_INPUT_VALID_BRANCH:
+   if(!decode_.header||decode_.valid||decode_.word||a!=port){fail(sequence_reject,Failure::packet_sequence);return;}decode_.valid=true;break;
+  case SRW_VISUAL_INPUT_WORD:
+   if(!decode_.valid||decode_.word||b!=port||a>0xffffu){fail(sequence_reject,Failure::packet_sequence);return;}decode_.word=true;decode_.raw=a;break;
+  case SRW_VISUAL_INPUT_PUBLISH:
+   if(a!=port){fail(sequence_reject,Failure::packet_sequence);return;}
+   if(port==0){
+    if(!increment(generation_))return;
+    ps1_input::Packet p;p.timeline={epoch_,root_};p.generation=generation_;p.raw_word=decode_.raw;
+    p.status=decode_.status;p.id=decode_.id;p.owner_checked=true;p.native_decode=f.proof.native;
+    p.completed=decode_.header;p.valid_branch=decode_.valid&&decode_.word;
+    for(unsigned i=0;i<3;++i){p.banks[i]=r.u(0x801557e2u+2*i,2);p.banks[i+3]=r.u(0x801557f2u+2*i,2);}
+    if(!r.ok){fail(sequence_reject,Failure::packet_sequence);return;}
+    const bool valid=p.completed&&p.valid_branch&&p.status==0&&p.id==0x41&&p.banks[1]==std::uint16_t(~p.raw_word)&&p.banks[4]==p.banks[1];
+    input_.publish(p);bump(valid?packet_valid:packet_invalid);
+   }
+   decode_.open=false;++decode_.next;if(port==1)decode_.active=false;break;
+  default:fail(sequence_reject,Failure::packet_sequence);return;
+  }
+  return;
+ }
+ if(g[28]!=gp){fail(sequence_reject,Failure::vm_gp);return;}
+ if(event==SRW_VISUAL_VM_ROOT_RESET){
+  record_failure(Failure::root_reset);failure_armed_=false;cancel();if(!increment(root_))return;input_.reset({epoch_,root_});return;
+ }
+ if(event==SRW_VISUAL_VM_DISPATCH){
+  if(call_.valid){fail(sequence_reject,Failure::dispatch_unpaired);return;}
+  if(!increment(occurrence_))return;
+  Call c;c.occurrence=occurrence_;c.sp=g[29];c.opcode=r.u(gp+0x28c);c.operand=r.u(operand);
+  c.sub=r.u(c.operand,1);if(c.opcode==0xe7u&&c.sub==3)c.subhandler=r.u(0x80122ca8u);if(c.opcode==0xe8u){c.wide_sub=r.u(c.operand,2);c.indirect_target=r.u(0x80156488u);}c.target=a;c.depth=r.u(depth);c.saved=saved(g);
+  if(c.depth<=32)for(unsigned i=0;i<c.depth;++i)c.stack[i]=r.u(stack+4*i);
+  c.valid=c.depth<=32&&c.opcode<=255&&g[31]==0x80069af4u&&g[2]==a&&
+   r.u(c.operand-1,1)==c.opcode&&r.u(0x8011dc08u+4*c.opcode)==a&&
+   !(c.sp&3u)&&r.range(c.sp,0x20)&&r.ok;
+  call_=c;if(!c.valid){fail(sequence_reject,Failure::dispatch_frame);return;}
+  // Fixed exit identity is distinct from current postlude provenance. Only
+  // the terminal candidate needs live script/return-body reacquisition.
+  if(exit_watch_&&c.operand==0x80011e95u&&active_scripts(f)!=LiveScript::pinned){fail(source_reject,Failure::exit_watch_context);return;}
+  // External post-exit activity may be observed, but cannot consume the exit
+  // receipt or open another input prompt before fixed live provenance returns.
+  if(input_.snapshot().phase!=ps1_input::Phase::await_next_prompt||active_scripts(f)==LiveScript::pinned)
+   input_.dispatch(input_view(f,0x80069aecu),a);
+  // Original postlude is no longer an action scope. Keep only the immutable
+  // base identity and native VM pair until Adapter proves the fixed outer exit.
+  if(exit_watch_){if(!exit_owned(f))fail(sequence_reject,Failure::exit_watch_context);return;}
+  if(!tracked())return;
+  if(!stack_owned(f,token_.depth,false)){fail(sequence_reject,Failure::dispatch_stack);return;}
+  if(!shared_dispatch(f)){fail(sequence_reject,Failure::shared_scope_dispatch);return;}
+  if(interactive(c.opcode,c.sub)){fail(sequence_reject,Failure::dispatch_interactive);return;}
+  if(pending_&&c.opcode==0x89u&&c.sub==4){
+   if(c.operand!=0x80011e50u||!begin_branch(f)){fail(sequence_reject,Failure::calc_admission);return;}
+  }
+  if(started_&&!exit_watch_){
+   bool ok=false;auto v=branch_view(f,0x80069aecu,ok);
+   native_no_animation::ContinuationProof p;
+   p.verified=ok&&v.authenticated&&stack_owned(f,token_.depth,false);
+   if(!ok||!branch_.dispatch(v,p)){fail(sequence_reject,Failure::machine_dispatch);return;}
+  }
+  return;
+ }
+ if(event==SRW_VISUAL_VM_RETURN){
+  const auto c=call_;
+  if(!c.valid||g[29]!=c.sp||g[31]!=0x80069af4u||a!=g[2]||saved(g)!=c.saved||r.u(gp+0x28c)!=c.opcode||!r.ok){fail(sequence_reject,Failure::return_frame);return;}
+  if(exit_watch_&&c.operand==0x80011e95u&&active_scripts(f)!=LiveScript::pinned){fail(source_reject,Failure::exit_watch_context);return;}
+  input_.returned(input_view(f,0x80069af4u),a);
+  if(exit_watch_)if(const auto* exit=input_.exited()){
+   if(exit->token.timeline.epoch!=epoch_||exit->token.timeline.root!=root_||
+      exit->token.serial!=token_.serial||exit->exit_occurrence!=c.occurrence||
+      exit->commit_occurrence!=branch_.status().commit_occurrence){fail(sequence_reject,Failure::exit_receipt);return;}
+   // Adapter has proved the source-pinned outer 08 pop. Retain its lock and
+   // exit receipt until a later independently authenticated prompt; do not
+   // assert map readiness and do not call legacy finish().
+   pending_=started_=exit_watch_=false;token_={};call_={};e8_frames_={};shared_=Shared::none;failure_armed_=false;bump(completed);return;
+  }
+  if(exit_watch_){
+   if(!exit_owned(f)){fail(sequence_reject,Failure::exit_watch_context);return;}
+   call_={};return; // Never re-import the already committed confirmed token.
+  }
+  if(!tracked())if(const auto* token=input_.confirmed()){
+   token_=*token;pending_=true;bump(confirmed);
+  }
+  if(tracked()){const auto failure=stack_failure(f,token_.depth,true);if(failure!=Failure::none){fail(sequence_reject,failure);return;}if(!shared_return(f)){fail(sequence_reject,Failure::shared_scope_return);return;}}
+  if(started_&&!exit_watch_){
+   bool ok=false;auto v=branch_view(f,0x80069af4u,ok);
+   if(!ok||!branch_.returned(v)){fail(sequence_reject,Failure::machine_return);return;}
+   if(branch_.status().phase==native_no_animation::Phase::commit_completed){
+    exit_watch_=true;started_=false;pending_=false;bump(commit_complete);
+    if(!input_.watch_exit(token_,{branch_.status().commit_occurrence,a,true})){fail(sequence_reject,Failure::exit_receipt);return;}
+    e8_frames_={};shared_=Shared::none;
+   }
+  }
+  // Preserve the original return evidence until the branch owner has consumed it.
+  if(tracked()){
+   const bool e7=battle_e7();
+   returned_stack();
+   // Marker consumption must not change the already validated E7 stage decision.
+   if(e7&&shared_==Shared::dynamic)shared_=Shared::restore;else shared_returned();
+  }
+  // Commit alone retains the one-shot lock; the separate original outer
+  // return receipt and a future independently authenticated prompt release it.
+  call_={};return;
+ }
+ if(event==SRW_VISUAL_CONFIRM_ENTER){input_.enemy_enter(input_view(f,0x8006a72cu));return;}
+ if(event==SRW_VISUAL_COMMIT_ENTER||event==SRW_VISUAL_COMMIT_TAIL){
+  if(!started_||exit_watch_)return;
+  bool ok=false;auto v=branch_view(f,event==SRW_VISUAL_COMMIT_ENTER?0x800957a8u:0x80095da4u,ok);
+  if(event==SRW_VISUAL_COMMIT_TAIL&&a!=g[31])ok=false;
+  if(!ok||!(event==SRW_VISUAL_COMMIT_ENTER?branch_.commit_enter(v):branch_.commit_tail(v)))fail(sequence_reject,Failure::commit_frame);
+  return;
+ }
+ fail(sequence_reject,Failure::event_unknown);
+}
+// Explicit bounded presentation admission, before the canonical commit receipt.
+bool Binding::presentation_ready(const Frame& f) noexcept {
+ Read r(f.memory);
+ if(!full(f.proof)||!f.g || r.u(operand)!=0x80011eefu || r.u(gp+0x28c)!=0x89u || r.u(0x80011eefu,1)!=5u) return false;
+ if(!sync(f)||call_.valid||!started_||exit_watch_||shared_!=Shared::done||
+    branch_.status().phase!=native_no_animation::Phase::shared_continuation||
+    !branch_.status().branch_consumed||active_scripts(f)!=LiveScript::pinned||
+    !stack_owned(f,token_.depth,false)||r.u(depth)!=token_.depth+1||
+    r.u(stack+4*token_.depth)!=0x80011e8au||
+    f.g[28]!=gp||f.g[31]!=0x80069af4u||f.g[2]!=r.u(0x8011dc08u+4*0x89u))return false;
+ return r.ok;
+}
+bool Binding::confirm(const Frame& f,std::uint32_t synthetic,bool player) noexcept {
+ if(!sync(f))return false;
+ const bool yes=player?input_.allow_player52(input_view(f,0x8006b6b4u)):
+  input_.allow_enemy51(input_view(f,0x8006a7a8u),synthetic);
+ if(yes){bump(input_accept);failure_armed_=true;token_failure_=Failure::none;}
+ return yes;
+}
+bool Binding::branch(const Frame& f) noexcept {
+ if(!sync(f)||!started_||exit_watch_)return false;
+ const auto status=branch_.status();
+ if(status.phase!=native_no_animation::Phase::testing){
+  // This generated predicate hook is shared by every original D0/02 call.
+  // Non-target calls keep their original predicate. A repeat of the already
+  // consumed owned test is still an invalid duplicate, not another branch.
+  if(status.phase==native_no_animation::Phase::selected&&call_.valid&&
+     call_.occurrence==status.branch_occurrence)fail(sequence_reject,Failure::branch_decision);
+  return false;
+ }
+ bool ok=false;auto v=branch_view(f,0x800b9efcu,ok);
+ if(!ok){fail(sequence_reject,Failure::branch_view);return false;}
+ const bool yes=branch_.choose_true_arm(v)==native_no_animation::Decision::true_arm_once;
+ if(yes)bump(branch_accept);else fail(sequence_reject,Failure::branch_decision);return yes;
+}
+}

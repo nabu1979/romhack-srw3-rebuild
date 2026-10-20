@@ -1,0 +1,46 @@
+// Private authored tests; no original asset bytes embedded.
+#include "presentation.h"
+#include <vector>
+#include <fstream>
+#include <iterator>
+#include <cstdio>
+#include <cstdlib>
+using namespace srw3::map_presentation;
+void ck(bool b,const char*s){if(!b){std::fprintf(stderr,"FAIL %s\n",s);std::exit(1);}}
+struct Fixture{
+ std::vector<unsigned char> r;
+ std::array<Side,2>s{{{1,100,1000,0x80181000},{2,200,2000,0x80181100}}};
+ explicit Fixture(const char*path){std::ifstream f(path,std::ios::binary);r.assign(std::istreambuf_iterator<char>(f),{});ck(r.size()==0x200000,"fixture size");
+ put(0x80153360,0x80180000);put(0x80153352,64,2);put(0x80155800,0);put(0x80153758,0,1);
+ for(unsigned i=0;i<32;++i)put(0x80153558+16*i+1,0xff,1);
+ for(unsigned i=0;i<64*40;++i)put(0x80180000+i,0,1);
+ put(0x8013bd28,0x80182000);put(0x8013bd34,0x80181000);
+ for(auto x:s)put(x.raw+0x16,x.hp,2);
+ put(0x80153554,6);
+ }
+ void put(unsigned a,unsigned v,unsigned n=4){for(unsigned i=0;i<n;++i)r.at(a-0x80000000+i)=v>>(8*i);}
+ unsigned get(unsigned a,unsigned n=4){unsigned v=0;for(unsigned i=0;i<n;++i)v|=unsigned(r.at(a-0x80000000+i))<<(8*i);return v;}
+ Step start(Display&d){return d.start(r.data(),r.size(),1,s);}Step tick(Display&d){return d.tick(r.data(),r.size(),1);}
+ void consume(){put(0x80153558+1,0xff,1);put(0x80153758,0,1);}
+ void node(unsigned i,unsigned pc){auto a=0x80180000+40*i;put(a,pc?1:0);put(a+16,pc);put(a+20,0);}
+ void side(Display&d){
+  consume();node(0,0x801c160e);put(0x80153554,2);ck(tick(d)==Step::palette_prepare,"gauge readiness");
+  ck(d.palette_done(false),"pre palette");ck(tick(d)==Step::wait,"number enqueued");
+  consume();node(1,0x801c133d);put(0x80153554,5);ck(tick(d)==Step::palette_restore,"number signal");
+  ck(d.palette_done(true),"post palette");
+  for(unsigned i=0;i<12;++i)ck(tick(d)==Step::wait,"signal not completion while children live");
+  node(0,0);node(1,0);
+ }
+};
+int main(int argc,char**argv){ck(argc==2,"source fixture required");
+ {Fixture f(argv[1]);Display d;auto before=f.r;ck(f.start(d)==Step::wait,"admit");f.side(d);ck(f.tick(d)==Step::wait,"second side");f.side(d);ck(f.tick(d)==Step::done,"retired both");ck(f.get(0x80153554)==6,"restore prior signal lease");for(auto x:f.s)ck(f.get(x.raw+0x16,2)==x.hp,"HP unchanged");ck(f.r[0x156a68]==before[0x156a68],"entry restored");}
+ {Fixture f(argv[1]);Display d;f.put(0x80155800,4);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"unsafe allocator rejected no writes");}
+ {Fixture f(argv[1]);Display d;f.put(0x801c133a,f.get(0x801c133a,1)^1,1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"changed closure rejected");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit changed HP test");f.put(f.s[0].raw+0x16,999,2);ck(f.tick(d)==Step::fatal,"HP mutation fail closed");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit epoch test");auto before=f.r;ck(d.tick(f.r.data(),f.r.size(),2)==Step::fatal&&f.r==before,"new epoch no old restore");}
+ {Fixture f(argv[1]);Display d;f.node(3,0x801c070c);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"other MAP owner admission rejected");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit source change");f.put(0x801c1652,f.get(0x801c1652,1)^1,1);ck(f.tick(d)==Step::fatal,"last operand change rejected");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit foreign owner test");f.node(3,0x801c070c);ck(f.tick(d)==Step::fatal,"foreign MAP owner rejected");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit allocator change");f.put(0x80155800,4);ck(f.tick(d)==Step::fatal,"allocator mode change rejected");}
+ std::puts("map presentation ownership tests OK");
+}
