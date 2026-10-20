@@ -1,0 +1,13 @@
+{
+  "drive_id": "1Lge1GgRGeOLWyhbfWpNGMV0p8I9QX7LC",
+  "folder": "agent-work",
+  "archive": "SRW3_private_v8_rebuilt_20261020_2326UTC.zip",
+  "sha256": "5584f7c84ad2b28cfca83684d486ac02efd0ccb90a207ad7b71e2f36de73b75b",
+  "size": 35864995,
+  "payloads_verified": 194,
+  "readback_verified": true,
+  "standalone_complete": false,
+  "binary_sha256": "778f332acc0f255d6d3430744610328a406463b9d50e676c39209441525528bf",
+  "host_tests": "O2/UBSan/ASan presentation+metadata passed; 6412 binding checks",
+  "runtime_tests": "run067 defensive MAP; run068 next Square and second commit; run069 same-binary normal defense"
+}
