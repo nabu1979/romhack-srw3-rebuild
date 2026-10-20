@@ -1,0 +1,654 @@
+[0/2] Re-checking globbed directories...
+[1/760] Hashing recompiler codegen -> overlay_codegen_hash.h
+-- overlay codegen hash: 0x1b6950cb
+[2/760] Verifying recompiled game C exists for SRW3_UI_Native_Prototype
+[3/760] Staging mod catalog for SRW3_UI_Native_Prototype (6 package(s) -> mods/bundled)
+[4/760] Verifying staged mod catalog for SRW3_UI_Native_Prototype
+-- [SRW3_UI_Native_Prototype] staged mod catalog OK: 6 package(s) = 0 game-owned + 6 framework-owned, all under mods/bundled, no mods/packages
+[5/760] Building C object _deps/psx_libchdr-build/deps/lzma-25.01/CMakeFiles/chdr-lzma.dir/src/LzmaDec.c.o
+[6/760] Building C object _deps/psx_libchdr-build/deps/miniz-3.1.1/CMakeFiles/miniz.dir/miniz.c.o
+[7/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_bitstream.c.o
+[8/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_cdrom.c.o
+[9/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_chd.c.o
+[10/760] Building CXX object CMakeFiles/psx_texture_image_decode.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/texture_image_decode.cpp.o
+[11/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_cdfl.c.o
+[12/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_cdlz.c.o
+[13/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_cdzl.c.o
+[14/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_flac.c.o
+[15/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_cdzs.c.o
+[16/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_huff.c.o
+[17/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_lzma.c.o
+[18/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_zlib.c.o
+[19/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_codec_zstd.c.o
+[20/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_huffman.c.o
+[21/760] Linking C static library _deps/psx_libchdr-build/deps/lzma-25.01/libchdr-lzma.a
+[22/760] Linking C static library _deps/psx_libchdr-build/deps/miniz-3.1.1/libminiz.a
+[23/760] 
+[24/760] 
+[25/760] 
+[26/760] 
+[27/760] 
+[28/760] 
+[29/760] 
+[30/760] 
+[31/760] 
+[32/760] 
+[33/760] 
+[34/760] 
+[35/760] 
+[36/760] 
+[37/760] 
+[38/760] 
+[39/760] 
+[40/760] 
+[41/760] 
+[42/760] 
+[43/760] 
+[44/760] 
+[45/760] 
+[46/760] 
+[47/760] 
+[48/760] 
+[49/760] 
+[50/760] 
+[51/760] 
+[52/760] 
+[53/760] 
+[54/760] 
+[55/760] 
+[56/760] 
+[57/760] 
+[58/760] 
+[59/760] 
+[60/760] 
+[61/760] 
+[62/760] 
+[63/760] 
+[64/760] 
+[65/760] 
+[66/760] 
+[67/760] 
+[68/760] 
+[69/760] 
+[70/760] 
+[71/760] 
+[72/760] 
+[73/760] 
+[74/760] 
+[75/760] 
+[76/760] 
+[77/760] 
+[78/760] 
+[79/760] 
+[80/760] 
+[81/760] 
+[82/760] 
+[83/760] 
+[84/760] 
+[85/760] 
+[86/760] 
+[87/760] 
+[88/760] 
+[89/760] 
+[90/760] 
+[91/760] 
+[92/760] 
+[93/760] 
+[94/760] 
+[95/760] 
+[96/760] 
+[97/760] 
+[98/760] 
+[99/760] 
+[100/760] 
+[101/760] 
+[102/760] 
+[103/760] 
+[104/760] 
+[105/760] 
+[106/760] 
+[107/760] 
+[108/760] 
+[109/760] 
+[110/760] 
+[111/760] 
+[112/760] 
+[113/760] 
+[114/760] 
+[115/760] 
+[116/760] 
+[117/760] 
+[118/760] 
+[119/760] 
+[120/760] 
+[121/760] 
+[122/760] 
+[123/760] 
+[124/760] 
+[125/760] 
+[126/760] 
+[127/760] 
+[128/760] 
+[129/760] 
+[130/760] 
+[131/760] 
+[132/760] 
+[133/760] 
+[134/760] 
+[135/760] 
+[136/760] 
+[137/760] 
+[138/760] 
+[139/760] 
+[140/760] 
+[141/760] 
+[142/760] 
+[143/760] 
+[144/760] 
+[145/760] 
+[146/760] 
+[147/760] 
+[148/760] 
+[149/760] 
+[150/760] 
+[151/760] 
+[152/760] 
+[153/760] 
+[154/760] 
+[155/760] 
+[156/760] 
+[157/760] 
+[158/760] 
+[159/760] 
+[160/760] 
+[161/760] 
+[162/760] 
+[163/760] 
+[164/760] 
+[165/760] 
+[166/760] 
+[167/760] 
+[168/760] 
+[169/760] 
+[170/760] 
+[171/760] 
+[172/760] 
+[173/760] 
+[174/760] 
+[175/760] 
+[176/760] 
+[177/760] 
+[178/760] 
+[179/760] 
+[180/760] 
+[181/760] 
+[182/760] 
+[183/760] 
+[184/760] 
+[185/760] 
+[186/760] 
+[187/760] 
+[188/760] 
+[189/760] 
+[190/760] 
+[191/760] 
+[192/760] 
+[193/760] 
+[194/760] 
+[195/760] 
+[196/760] 
+[197/760] 
+[198/760] 
+[199/760] 
+[200/760] 
+[201/760] 
+[202/760] 
+[203/760] 
+[204/760] 
+[205/760] 
+[206/760] 
+[207/760] 
+[208/760] 
+[209/760] 
+[210/760] 
+[211/760] 
+[212/760] 
+[213/760] 
+[214/760] 
+[215/760] 
+[216/760] 
+[217/760] 
+[218/760] 
+[219/760] 
+[220/760] 
+[221/760] 
+[222/760] 
+[223/760] 
+[224/760] 
+[225/760] 
+[226/760] 
+[227/760] 
+[228/760] 
+[229/760] 
+[230/760] 
+[231/760] 
+[232/760] 
+[233/760] 
+[234/760] 
+[235/760] 
+[236/760] 
+[237/760] 
+[238/760] 
+[239/760] 
+[240/760] 
+[241/760] 
+[242/760] 
+[243/760] 
+[244/760] 
+[245/760] 
+[246/760] 
+[247/760] 
+[248/760] 
+[249/760] 
+[250/760] 
+[251/760] 
+[252/760] 
+[253/760] 
+[254/760] 
+[255/760] 
+[256/760] 
+[257/760] 
+[258/760] 
+[259/760] 
+[260/760] 
+[261/760] 
+[262/760] 
+[263/760] 
+[264/760] 
+[265/760] 
+[266/760] 
+[267/760] 
+[268/760] 
+[269/760] 
+[270/760] 
+[271/760] 
+[272/760] 
+[273/760] 
+[274/760] 
+[275/760] 
+[276/760] 
+[277/760] 
+[278/760] 
+[279/760] 
+[280/760] 
+[281/760] 
+[282/760] 
+[283/760] 
+[284/760] 
+[285/760] 
+[286/760] 
+[287/760] 
+[288/760] 
+[289/760] 
+[290/760] 
+[291/760] 
+[292/760] 
+[293/760] 
+[294/760] 
+[295/760] 
+[296/760] 
+[297/760] 
+[298/760] 
+[299/760] 
+[300/760] 
+[301/760] 
+[302/760] Linking CXX static library libpsx_texture_image_decode.a
+[303/760] Building C object _deps/psx_libchdr-build/CMakeFiles/chdr-static.dir/src/libchdr_flac.c.o
+[304/760] Building C object _deps/psx_libchdr-build/deps/zstd-1.5.7/CMakeFiles/zstd.dir/zstddeclib.c.o
+[305/760] Linking C static library _deps/psx_libchdr-build/deps/zstd-1.5.7/libzstd.a
+[306/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_stick.c.o
+[307/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_sdl_audio.cpp.o
+[308/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/local_mouse_policy.cpp.o
+[309/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_jogcon_ffb_sdl.cpp.o
+[310/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_window_icon.cpp.o
+[311/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_ram_geometry.c.o
+[312/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/kernel_patch_ranges.c.o
+[313/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/guest_tty.c.o
+[314/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/memory.c.o
+[315/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/ws_ui_group.c.o
+[316/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/ws_aspect_cone_math.c.o
+[317/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/local_mouse_sdl.cpp.o
+[318/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_vram_dirty.c.o
+[319/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_render.c.o
+[320/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_thread.c.o
+[321/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_sw_renderer.c.o
+[322/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/present_thread.c.o
+[323/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/frame_gen.c.o
+[324/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gl_batch_policy_lle.c.o
+[325/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gl_batch_policy_hle.c.o
+[326/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gl_batch_policy_select.c.o
+[327/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu.c.o
+[328/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_hd_textures.cpp.o
+[329/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/hd_texture_pack.cpp.o
+[330/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_openxr.c.o
+[331/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_controller_source.c.o
+[332/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/pad_external_input.c.o
+[333/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/host_overlay.c.o
+[334/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_menu_host.c.o
+[335/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_pad_transform.c.o
+[336/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/vr_pose_math.c.o
+[337/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_vk_renderer.c.o
+[338/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/dma_gpu_ll.c.o
+[339/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/dma.c.o
+[340/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_gl_renderer.c.o
+[341/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mdec.c.o
+[342/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/timers.c.o
+[343/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_video_timing.c.o
+[344/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/interrupts.c.o
+[345/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/frame_pacing.c.o
+[346/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_pass.c.o
+[347/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/frame_interpolation.c.o
+[348/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_pass_plan.c.o
+[349/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_pass_motion.c.o
+[350/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_pass_frame.c.o
+[351/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/dynamic_resolution.c.o
+[352/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/render_pass_projection.cpp.o
+[353/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/host_time.c.o
+[354/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/quality_tier.c.o
+[355/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/quality_probe.c.o
+[356/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/game_mode.c.o
+[357/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_fiber.c.o
+[358/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/quality_presets.cpp.o
+[359/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/memcard.c.o
+[360/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/host_sampler.c.o
+[361/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/debug_trace_ranges.c.o
+[362/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/sio.c.o
+[363/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/draw_distance.c.o
+[364/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/game_dispatch_compat.c.o
+[365/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_segment_miss.c.o
+[366/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/fntrace.c.o
+[367/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/dirty_ram_interp.c.o
+[368/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/parity_trace.c.o
+[369/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/device_trace.c.o
+[370/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/boot_state.c.o
+[371/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_snap_ring.c.o
+[372/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_state_digest.c.o
+[373/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_input_hist.c.o
+[374/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_netplay_rb.c.o
+[375/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_netplay_sched.c.o
+[376/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_selfcheck.c.o
+[377/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/bios_hle.c.o
+[378/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/bios_hle_plan.c.o
+[379/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/savestate.c.o
+[380/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/video_texture_filter.c.o
+[381/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_savestate_menu.c.o
+[382/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_rewind.c.o
+[383/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/duckstation_texture_pack.cpp.o
+[384/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/host_osd.c.o
+[385/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/cosim_state.c.o
+[386/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/cosim.c.o
+[387/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/traps.c.o
+[388/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/crash_trace.c.o
+[389/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/freeze_dump_policy.c.o
+[390/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/freeze_heartbeat.c.o
+[391/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/host_keymap.c.o
+[392/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gte.cpp.o
+[393/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/pgxp.cpp.o
+[394/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/pgxp_session.cpp.o
+[395/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/nd_intro_ot.c.o
+[396/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/crc32.c.o
+[397/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_sha256.c.o
+[398/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/disc_identity.cpp.o
+[399/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/cue_sheet.cpp.o
+[400/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/disc_path.cpp.o
+[401/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/cdrom.c.o
+[402/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/spu.c.o
+[403/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/spu_shadow.c.o
+[404/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/audio_shadow.c.o
+[405/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/audio_trace.c.o
+[406/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/color_lut.c.o
+[407/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/projection_scale_config.cpp.o
+[408/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/iso_reader.cpp.o
+[409/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_cycles.c.o
+[410/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/text_xlate.cpp.o
+[411/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_icache.c.o
+[412/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/guest_cycle_profile.c.o
+[413/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/starvation_ring.c.o
+[414/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/present_image_ring.c.o
+[415/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/gpu_timeline.c.o
+[416/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/data_shards.c.o
+[417/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/load_accel.c.o
+[418/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/card_read_summary.c.o
+[419/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/card_data_writes.c.o
+[420/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/iso_reader_c.cpp.o
+[421/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/latency_ring.c.o
+[422/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/overlay_path_canon.c.o
+[423/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/overlay_posix.c.o
+[424/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/overlay_backend.c.o
+[425/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/overlay_capture.c.o
+[426/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/code_provider.c.o
+[427/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/event_ring.c.o
+[428/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/game_options.c.o
+[429/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_builtin_speed.c.o
+[430/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_builtin_pgxp.c.o
+[431/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_internal_resolution.c.o
+[432/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_builtin_bezel.c.o
+[433/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_builtin_ram.c.o
+[434/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/autocompile.c.o
+[435/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_builtin_hd_textures.c.o
+[436/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/overlay_loader.c.o
+[437/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_media.cpp.o
+[438/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_netplay.c.o
+[439/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_resident.cpp.o
+[440/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_guest_services.c.o
+[441/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_texture_banks.c.o
+[442/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_keybinds.c.o
+[443/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_bios_backend.c.o
+[444/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_bios_module.c.o
+[445/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_netplay.c.o
+[446/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_net_pad.c.o
+[447/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_pad_apply.c.o
+[448/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/psx_lobby_client.c.o
+[449/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_bios_settle.c.o
+[450/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_exit_reason.c.o
+[451/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/netplay_ice_hub.c.o
+[452/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_runtime.cpp.o
+[453/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/recompiler/src/ps1_exe_parser.cpp.o
+[454/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/recompiler/src/mips_decoder.cpp.o
+[455/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/disasm_shim.cpp.o
+[456/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/stub_interpreter.c.o
+[457/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/runtime/src/mod_packages.cpp.o
+[458/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/generated/OpenBIOS_dispatch.c.o
+[459/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/psx_bios_registry.c.o
+[460/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_00.c.o
+[461/760] Building CXX object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/recompiler/src/config_loader.cpp.o
+[462/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_02.c.o
+[463/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_01.c.o
+[464/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_04.c.o
+[465/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/generated/OpenBIOS_full.c.o
+[466/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_06.c.o
+[467/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_05.c.o
+[468/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_03.c.o
+[469/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_09.c.o
+[470/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_07.c.o
+[471/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_100.c.o
+[472/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_08.c.o
+[473/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_101.c.o
+[474/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_10.c.o
+[475/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_102.c.o
+[476/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_103.c.o
+[477/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_105.c.o
+[478/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_104.c.o
+[479/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_108.c.o
+[480/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_107.c.o
+[481/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_106.c.o
+[482/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_110.c.o
+[483/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_111.c.o
+[484/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_109.c.o
+[485/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_112.c.o
+[486/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_113.c.o
+[487/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_11.c.o
+[488/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_116.c.o
+[489/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_117.c.o
+[490/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_114.c.o
+[491/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_118.c.o
+[492/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_120.c.o
+[493/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_119.c.o
+[494/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_121.c.o
+[495/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_124.c.o
+[496/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_125.c.o
+[497/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_126.c.o
+[498/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_12.c.o
+[499/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_127.c.o
+[500/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_13.c.o
+[501/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_128.c.o
+[502/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_129.c.o
+[503/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_130.c.o
+[504/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_131.c.o
+[505/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_132.c.o
+[506/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_133.c.o
+[507/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_134.c.o
+[508/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_135.c.o
+[509/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_138.c.o
+[510/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_136.c.o
+[511/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_139.c.o
+[512/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_140.c.o
+[513/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_142.c.o
+[514/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_141.c.o
+[515/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_14.c.o
+[516/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_144.c.o
+[517/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_143.c.o
+[518/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_145.c.o
+[519/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_146.c.o
+[520/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_147.c.o
+[521/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_149.c.o
+[522/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_150.c.o
+[523/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_151.c.o
+[524/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_153.c.o
+[525/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_152.c.o
+[526/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_15.c.o
+[527/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_154.c.o
+[528/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_155.c.o
+[529/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_156.c.o
+[530/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_157.c.o
+[531/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_16.c.o
+[532/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_158.c.o
+[533/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_159.c.o
+[534/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_160.c.o
+[535/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_161.c.o
+[536/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_162.c.o
+[537/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_163.c.o
+[538/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_164.c.o
+[539/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_165.c.o
+[540/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_166.c.o
+[541/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_169.c.o
+[542/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_167.c.o
+[543/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_168.c.o
+[544/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_170.c.o
+[545/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_171.c.o
+[546/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_172.c.o
+[547/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_17.c.o
+[548/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_173.c.o
+[549/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_174.c.o
+[550/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_175.c.o
+[551/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_178.c.o
+[552/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_176.c.o
+[553/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_177.c.o
+[554/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_180.c.o
+[555/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_18.c.o
+[556/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_182.c.o
+[557/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_179.c.o
+[558/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_184.c.o
+[559/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_181.c.o
+[560/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_186.c.o
+[561/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_183.c.o
+[562/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_188.c.o
+[563/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_185.c.o
+[564/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_187.c.o
+[565/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_190.c.o
+[566/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_19.c.o
+[567/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_192.c.o
+[568/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_189.c.o
+[569/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_194.c.o
+[570/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_191.c.o
+[571/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_196.c.o
+[572/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_193.c.o
+[573/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_198.c.o
+[574/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_195.c.o
+[575/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_20.c.o
+[576/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_200.c.o
+[577/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_199.c.o
+[578/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_202.c.o
+[579/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_197.c.o
+[580/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_204.c.o
+[581/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_201.c.o
+[582/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_206.c.o
+[583/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_203.c.o
+[584/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_208.c.o
+[585/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_205.c.o
+[586/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_207.c.o
+[587/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_210.c.o
+[588/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_209.c.o
+[589/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_21.c.o
+[590/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_212.c.o
+[591/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_214.c.o
+[592/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_211.c.o
+[593/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_216.c.o
+[594/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_215.c.o
+[595/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_218.c.o
+[596/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_213.c.o
+[597/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_217.c.o
+[598/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_22.c.o
+[599/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_219.c.o
+[600/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_222.c.o
+[601/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_220.c.o
+[602/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_221.c.o
+[603/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_224.c.o
+[604/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_226.c.o
+[605/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_223.c.o
+[606/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_228.c.o
+[607/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_225.c.o
+[608/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_227.c.o
+[609/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_229.c.o
+[610/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_231.c.o
+[611/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_230.c.o
+[612/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_23.c.o
+[613/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_232.c.o
+[614/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_234.c.o
+[615/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_236.c.o
+[616/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_235.c.o
+[617/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_237.c.o
+[618/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_239.c.o
+[619/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_233.c.o
+[620/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_238.c.o
+[621/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_240.c.o
+[622/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_242.c.o
+[623/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_24.c.o
+[624/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_244.c.o
+[625/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_241.c.o
+[626/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_246.c.o
+[627/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_243.c.o
+[628/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_248.c.o
+[629/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_245.c.o
+[630/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_247.c.o
+[631/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_250.c.o
+[632/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_249.c.o
+[633/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_252.c.o
+[634/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_251.c.o
+[635/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_254.c.o
+[636/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_25.c.o
+[637/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_253.c.o
+[638/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_257.c.o
+[639/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_256.c.o
+[640/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_255.c.o
+[641/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_259.c.o
+[642/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_258.c.o
+[643/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_26.c.o
+[644/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_261.c.o
+[645/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_260.c.o
+[646/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_262.c.o
+[647/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_263.c.o
+[648/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_264.c.o
+[649/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_266.c.o
+[650/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_265.c.o
+[651/760] Building C object CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_267.c.o
