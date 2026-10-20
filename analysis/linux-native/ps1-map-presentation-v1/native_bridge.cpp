@@ -173,7 +173,7 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
   action=display.tick(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch);
  }
  if(action==Step::fatal)presentation_fatal(display.reason());
- if(display.number_seen()&&display.side()<2&&shown_side!=display.side()){
+ if(display.active()&&display.number_seen()&&display.side()<2&&shown_side!=display.side()){
   shown_side=display.side();std::fprintf(stderr,"[srw-map-presentation] number_root_seen side=%u monotonic_seconds=%.9f\n",shown_side,std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());
  }
  if(action==Step::done){
