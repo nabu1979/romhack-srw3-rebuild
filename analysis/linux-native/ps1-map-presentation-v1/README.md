@@ -67,6 +67,6 @@ A read-only comparison against decoded original EFFECT.BIN entry B3 confirmed th
 
 For reproducible private unit inputs, run `metadata_fixture.py` with the existing private slot07 path and `private/map-presentation-20261020/unit` as output, then `run_tests.sh`. The fixture script refuses non-private paths and different existing fixture bytes. No fixture bytes are committed.
 
-run040 repeated the same first display and then accepted Circle at the next prompt, entered the next normal battle animation, and returned to the map. Thus a subsequent input works after this metadata restore. Its first display took4.371s and Square-to-prompt candidate10.615s, showing host timing variability.
+run040 repeated the same first display and accepted Circle at the next prompt, entering the next normal battle animation. Subsequent map return is NOT established: its dimensions-only candidate and settled images were black transition frames. The return predicate has been corrected to require visible map content; revalidation is pending. Its first display took4.371s and Square-to-prompt candidate10.615s, showing host timing variability.
 
 Remaining: extend bounded supported cases. Current admission still only accepts the first nonlethal two-hit profile; miss/no-counter/defeat/guard/zero/special cases and physical audio remain unverified. This is not yet a completed or broadly usable skip release.
