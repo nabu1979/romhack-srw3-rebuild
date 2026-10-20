@@ -33,7 +33,7 @@ struct Fixture{
  }
 };
 int main(int argc,char**argv){ck(argc==2,"source fixture required");
- {Fixture f(argv[1]);Display d;auto before=f.r;ck(f.start(d)==Step::wait,"admit");f.side(d);ck(f.tick(d)==Step::wait,"second side");f.side(d);ck(f.tick(d)==Step::done,"retired both");ck(f.get(0x80153554)==6,"restore prior signal lease");for(auto x:f.s)ck(f.get(x.raw+0x16,2)==x.hp,"HP unchanged");ck(f.r[0x156a68]==before[0x156a68],"entry restored");}
+ {Fixture f(argv[1]);Display d;auto before=f.r;ck(f.start(d)==Step::wait,"admit");f.side(d);ck(f.tick(d)==Step::wait,"second side");f.side(d);ck(f.tick(d)==Step::done,"retired both");ck(f.get(0x80153554)==6,"restore prior signal lease");for(auto x:f.s)ck(f.get(x.raw+0x16,2)==x.hp,"HP unchanged");ck(f.r[0x156a68]==before[0x156a68],"entry restored");ck(!f.get(0x8015bd3c)&&!(f.get(0x80153350)&1),"renderer registration released");}
  {Fixture f(argv[1]);Display d;f.put(0x80155800,4);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"unsafe allocator rejected no writes");}
  {Fixture f(argv[1]);Display d;f.put(0x801c133a,f.get(0x801c133a,1)^1,1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"changed closure rejected");}
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit changed HP test");f.put(f.s[0].raw+0x16,999,2);ck(f.tick(d)==Step::fatal,"HP mutation fail closed");}
@@ -42,5 +42,13 @@ int main(int argc,char**argv){ck(argc==2,"source fixture required");
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit source change");f.put(0x801c1652,f.get(0x801c1652,1)^1,1);ck(f.tick(d)==Step::fatal,"last operand change rejected");}
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit foreign owner test");f.node(3,0x801c070c);ck(f.tick(d)==Step::fatal,"foreign MAP owner rejected");}
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit allocator change");f.put(0x80155800,4);ck(f.tick(d)==Step::fatal,"allocator mode change rejected");}
+ {Fixture f(argv[1]);Display d;f.put(0x8015bd3c,0x80054e30);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"existing renderer not replaced");}
+ {Fixture f(argv[1]);Display d;f.put(0x80153350,f.get(0x80153350)|1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"existing enable lease not replaced");}
+ {Fixture f(argv[1]);Display d;f.put(0x80155800,0x20);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"paused renderer not unpaused");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"renderer registration admitted");ck(f.get(0x8015bd3c)==0x8005be78&&(f.get(0x80153350)&1),"original renderer registered");f.put(0x8015bd3c,0);ck(f.tick(d)==Step::fatal,"renderer ownership loss fails");}
+ {Fixture f(argv[1]);Display d;f.put(f.get(0x8013bd3c)+0xa0,4,1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"debug renderer mode rejected");}
+ {Fixture f(argv[1]);Display d;f.put(0x80156cb8,0);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"disabled drawing rejected");}
+ {Fixture f(argv[1]);Display d;f.node(4,0x80020000);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"inactive foreign task not resumed");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"admit nonMAP owner test");f.node(4,0x80020000);ck(f.tick(d)==Step::fatal,"new foreign active task fails");}
  std::puts("map presentation ownership tests OK");
 }

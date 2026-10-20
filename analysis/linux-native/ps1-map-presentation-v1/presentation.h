@@ -31,7 +31,7 @@ private:
  bool range(std::uint32_t,unsigned)const noexcept;
  std::uint32_t read(std::uint32_t,unsigned=4)const noexcept;
  void write(std::uint32_t,std::uint32_t,unsigned=4) noexcept;
- bool empty()const noexcept;bool enqueue(std::uint32_t)noexcept;
+ bool renderer_ready()const noexcept;bool empty()const noexcept;bool enqueue(std::uint32_t)noexcept;
  bool scan(bool&)noexcept;bool unchanged()const noexcept;
  void lease(bool) noexcept;void setup_side()noexcept;
  Step fail(const char*)noexcept;

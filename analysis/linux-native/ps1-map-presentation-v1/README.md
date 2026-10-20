@@ -19,7 +19,8 @@ Admission snapshots both result records, actors/action slots, table pointers, ac
 - Number script closure: MAP_EFF `[133A,13F0)`.
 - Gauge closure: `[15B1,1653)`, including the last branch operand.
 - Existing native source authentication still covers renderer/palette helpers. Both script closures are authenticated at admission and each presentation tick.
-- No pending renderer tasks, no active MAP_EFF stream anywhere in `[801C0000,801D0000)`, safe dynamic-allocation mode, and at least eight free task records are required initially.
+- Admission now requires every renderer pool task to be inactive, at least eight records, no pending tasks, an empty update callback slot and its enable bit clear. Debug task mutation, renderer pause and disabled drawing are rejected.
+- The original `8005B130` lifecycle is reproduced: install `8005BE78` only in empty slot `8015BD3C`, and set only `80153350 & 1`. After all owned tasks retire, reproduce `8005B154` by clearing that owned slot/bit, preserving unrelated flags. Foreign active tasks during this lease fail closed.
 - Owned roots/descendants are tracked through the native 40-byte task records. A queue count of zero, signal readiness, or a root disappearance alone is not completion.
 - Gauge readiness precedes number palette preparation and number enqueue. Original palette restore occurs after number signal0. Both trees must retire, with their active bits and both stream pointers cleared, before entry reuse or lease release. The original ten-tick post-number delay is retained initially.
 - Reproduce only the verified display configuration from `81/0B/01/D2/30/02/11` and `81/0F`: digit mode, number palette source/destination and gauge style. Do not replay the enclosing hit/critical effect.
@@ -34,4 +35,15 @@ Use the existing approved framework revision53a057f and project-local Debian dep
 
 The new host owner tests passed O2, UBSan and ASan before runtime testing. The inherited binding tests plus the exact nested precommit-boundary tests passed5732 checks. These are host/static-source checks, not game execution.
 
-Runtime build and the first same-binary normal/Square paired test are pending at this checkpoint. The test runner separates the accepted Square sample's host monotonic timestamp from load time; screenshot-based control return remains sampled at250ms. Actual visible digits/gauge, state equality, one commit, next input, sound and subsequent battle still require verification. Broader miss/no-counter/first-hit defeat/guard/zero/special cases are not claimed supported.
+## Runtime evidence, 2026-10-20
+
+- run032: the first adapter reached its precommit boundary but timed out after3601 ticks. MAP renderer update slot was absent; queueing alone did not start rendering. No commit or successful return was claimed.
+- run033: diagnostic save incorrectly requested slot12, outside supported0..11; no state was saved. This was corrected without changing game memory.
+- run034: ordinary test-created slot11 showed queue count1, no active tasks and callback slot0. The saved mode49 had no pause20 bit, excluding that alternative explanation.
+- run035: original renderer registration lifecycle added. Two side display trees retired in176 ticks/3.469 seconds, then the original canonical commit ran once. Square sample to screenshot return candidate was9.899 seconds, separately from13.255 seconds since load request. The candidate was the subsequent prompt matching known menu/status regions, not a demonstrated manual cursor response.
+- run036: same binary, same initial state, identical120 released frames followed by one Circle press. Comparison matched both complete actor/robot/pilot/ammunition-resource rows, HP/EN/level/experience stored value/kills/morale, funds and aggregates, opaque action-resource byte, immutable result flags/damage. Mutable presentation remainder+4 differed as expected and is not part of semantic equality.
+- This fixture's final HP was311/564 and immutable damage336/489. There was no defeat. It establishes neither additional recipients/events nor whole-save, subsequent RNG or physical audio equivalence.
+- Important failure: screenshots from run035 contain unreadable multi-colour digit/gauge sprites. Required display texture/initialization is still incomplete. This is not a usable result display or completed skip release.
+- The subsequent source narrows admission to all renderer tasks inactive and rejects any new foreign active task. Unit verification covers this guard; run035/036 used the preceding registration binary with a saved fixture independently verified to have all tasks inactive.
+
+The test runner separates accepted Square's host monotonic timestamp from load time; screenshot return is sampled at250ms. Broader miss/no-counter/first-hit defeat/guard/zero/special cases remain unverified. No ARM or SFC combat integration was resumed. Next: identify only the missing digit/gauge initialization, repeat the bounded pair, then verify a real next input and other bounded cases.

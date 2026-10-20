@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT/'public/ps1-native-route-recipe-v1'))
 from trial import audit_status
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('binary',type=Path);p.add_argument('run',type=Path);p.add_argument('--follow-circle',action='store_true');p.add_argument('--follow-square',action='store_true');p.add_argument('--route',choices=['player','enemy'],default='player');p.add_argument('--button',choices=['square','circle'],required=True);p.add_argument('--port',type=int,default=4462);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--diagnostic-after-presentation',type=float);p.add_argument('binary',type=Path);p.add_argument('run',type=Path);p.add_argument('--follow-circle',action='store_true');p.add_argument('--follow-square',action='store_true');p.add_argument('--route',choices=['player','enemy'],default='player');p.add_argument('--button',choices=['square','circle'],required=True);p.add_argument('--port',type=int,default=4462);a=p.parse_args()
  binary=a.binary.resolve();run=a.run.absolute();port=a.port
  if ROOT/'private' not in binary.parents or ROOT/'private' not in run.parents or run.exists():raise ValueError('private existing binary and fresh run required')
  fixture=ROOT/('private/run013-player-continue/saves/openbios/state_8013C000_slot06.pst' if a.route=='player' else 'private/run005-baseline/saves/openbios/state_8013C000_slot07.pst');slot=6 if a.route=='player' else 7
@@ -32,12 +32,18 @@ def main():
    r=query(port,'input_route_append',step);receipts.append(r);assert r.get('ok')
   r=query(port,'input_route_start',{'on_load':1});receipts.append(r);assert r.get('ok')
   start=time.monotonic();r=query(port,'savestate',{'op':'load','slot':slot});receipts.append(r);assert r.get('ok')
-  animation_seen=False
+  animation_seen=False;presentation_observed=None
   for i in range(360):
    time.sleep(0.25)
    log=(run/"runtime.log").read_text()
    if "[srw-map-presentation] fatal=" in log:
     result["presentation_fatal"]=log.split("[srw-map-presentation] fatal=")[-1].splitlines()[0];break
+   if a.diagnostic_after_presentation is not None and '[srw-map-presentation] begin ' in log:
+    if presentation_observed is None:presentation_observed=time.monotonic()
+    if time.monotonic()-presentation_observed>=a.diagnostic_after_presentation:
+     receipts.append(query(port,'savestate',{'op':'save','slot':11}));time.sleep(1)
+     receipts.append(query(port,'savestate_status',{}));receipts.append(query(port,'screenshot_file',{'path':str(run/'diagnostic.png')}))
+     result['diagnostic_checkpoint_only']=True;break
    status=query(port,'savestate_status',{});receipts.append(status)
    if not(status.get('last_ok') and status.get('last_op')=='load' and not status.get('pending')):continue
    failure,committed=audit_status((run/'runtime.log').read_text())
@@ -50,7 +56,7 @@ def main():
    im=Image.open(path).convert('RGB');animation_seen=animation_seen or im.size!=expected.size
    if (committed if a.button=='square' else animation_seen) and im.size==expected.size and all(ImageChops.difference(im.crop(b),expected.crop(b)).getbbox() is None for b in boxes):
     result.update(return_candidate=True,image=path.name,seconds_since_load_request=time.monotonic()-start,return_observed_monotonic=time.monotonic());break
-  receipts.append(query(port,'input_route_status',{}))
+  if not result.get('presentation_fatal'):receipts.append(query(port,'input_route_status',{}))
   log=(run/'runtime.log').read_text()
   result['presentation_events']=[line for line in log.splitlines() if '[srw-map-presentation]' in line]
   for line in log.splitlines():

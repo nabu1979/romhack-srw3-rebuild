@@ -14,6 +14,11 @@ bool Display::range(std::uint32_t a,unsigned n)const noexcept{return m_&&n&&a>=0
 std::uint32_t Display::read(std::uint32_t a,unsigned n)const noexcept {if(!range(a,n))return 0;std::uint32_t v=0;for(unsigned i=0;i<n;++i)v|=std::uint32_t(m_[a-0x80000000+i])<<(i*8);return v;}
 void Display::write(std::uint32_t a,std::uint32_t v,unsigned n)noexcept {for(unsigned i=0;i<n;++i)m_[a-0x80000000+i]=static_cast<unsigned char>(v>>(i*8));}
 Step Display::fail(const char* why)noexcept {reason_=why;phase_=Phase::failed;return Step::fatal;}
+bool Display::renderer_ready()const noexcept {
+ const auto descriptor=read(0x8013bd3c);
+ return range(descriptor,0xa1)&&!(read(descriptor+0xa0,1)&4)&&
+        (read(0x80156cb8)&0x200)&&!(read(0x80155800)&0x34);
+}
 bool Display::empty()const noexcept {
  if(read(count,1))return false;
  for(unsigned i=0;i<32;++i)if(read(queue+16*i+1,1)!=0xff)return false;
@@ -22,7 +27,15 @@ bool Display::empty()const noexcept {
 }
 void Display::lease(bool restore)noexcept {
  unsigned pos=0;for(auto s:leased)for(unsigned i=0;i<s.n;++i){auto& b=m_[s.a-0x80000000+i];if(restore)b=saved_[pos];else saved_[pos]=b;++pos;}
- if(restore)write(signals,(read(signals)&~7u)|saved_[pos]);else{saved_[pos]=read(signals)&7;write(signals,read(signals)&~7u);}
+ if(restore){
+  write(signals,(read(signals)&~7u)|saved_[pos]);
+  // Original 8005B154 lifecycle: release only our renderer and enable bit.
+  write(0x8015bd3c,0);write(0x80153350,read(0x80153350)&~1u);
+ }else{
+  saved_[pos]=read(signals)&7;write(signals,read(signals)&~7u);
+  // Original 8005B130 lifecycle, admitted only when both are unowned.
+  write(0x8015bd3c,0x8005be78);write(0x80153350,read(0x80153350)|1u);
+ }
 }
 bool Display::enqueue(std::uint32_t root)noexcept {
  if(read(0x80155800)&4)return false;
@@ -41,6 +54,7 @@ void Display::setup_side()noexcept {
  write(signals,read(signals)&~7u);
 }
 bool Display::unchanged()const noexcept {
+ if(read(0x8015bd3c)!=0x8005be78||!(read(0x80153350)&1))return false;
  if(read(0x8013bfac,1)!=1||read(0x8013c030,2)!=0x30d2||read(0x8013c032,2)!=0x1102||read(0x8013bfd0,1)!=0x38||read(0x8013c068,2)!=0x30d7||read(0x8013c06a,2)!=0x10d8)return false;
  if(std::memcmp(m_+0x13c108,results_.data(),16))return false;
  constexpr unsigned widths[]={12,4,16,16,30,30};unsigned at=0;
@@ -54,6 +68,7 @@ bool Display::scan(bool& live)noexcept {
  for(unsigned i=0;i<pool_count_;++i){auto r=pool_+40*i;const auto flags=read(r),a=read(r+16),b=read(r+20);
   if((map_stream(a)&&!stream(a))||(map_stream(b)&&!stream(b)))return false;
   const bool relevant=stream(a)||stream(b);
+  if((flags&1)&&!relevant)return false;
   if(relevant){if(!(flags&1))return false;owned_[i]=true;live=true;
    if(a==0x801c15b1|| (a>=0x801c15b1&&a<0x801c15d2)||(a>=0x801c160e&&a<0x801c1627))gauge_seen_=true;
    if(a==0x801c133a|| (a>=0x801c133a&&a<0x801c136f))number_seen_=true;
@@ -66,8 +81,9 @@ bool Display::scan(bool& live)noexcept {
 Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,const std::array<Side,2>& sides)noexcept {
  if(active()||!bytes||size!=0x200000||!epoch)return Step::reject;
  m_=bytes;epoch_=epoch;pool_=read(0x80153360);pool_count_=read(0x80153352,2);
- if(!pool_count_||pool_count_>64||!range(pool_,pool_count_*40)||read(0x80155800)&4||!empty())return Step::reject;
- unsigned free=0;for(unsigned i=0;i<pool_count_;++i)if(!(read(pool_+40*i)&1))++free;if(free<8)return Step::reject;
+ if(!pool_count_||pool_count_>64||!range(pool_,pool_count_*40)||!renderer_ready()||read(0x8015bd3c)||(read(0x80153350)&1)||!empty())return Step::reject;
+ if(pool_count_<8)return Step::reject;
+ for(unsigned i=0;i<pool_count_;++i)if(read(pool_+40*i)&1)return Step::reject;
  using srw3::native_binding::hash_equal;
  if(!hash_equal(m_+0x1c133a,0xb6,"de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913")||
     !hash_equal(m_+0x1c15b1,0xa2,"8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"))return Step::reject;
@@ -88,7 +104,7 @@ Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noe
  if(++ticks_>3600)return fail("presentation_timeout");
  using srw3::native_binding::hash_equal;
  if(!hash_equal(m_+0x1c133a,0xb6,"de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913")||!hash_equal(m_+0x1c15b1,0xa2,"8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"))return fail("renderer_source_changed");
- if((read(0x80155800)&4)||read(0x80153360)!=pool_||read(0x80153352,2)!=pool_count_||!unchanged())return fail("lease_or_result_changed");
+ if(!renderer_ready()||read(0x80153360)!=pool_||read(0x80153352,2)!=pool_count_||!unchanged())return fail("lease_or_result_changed");
  bool live=false;if(!scan(live))return fail("renderer_ownership");
  switch(phase_){
  case Phase::gauge:if(gauge_seen_&&(read(signals)&2)){write(signals,read(signals)&~2u);phase_=Phase::prepare;return Step::palette_prepare;}break;
