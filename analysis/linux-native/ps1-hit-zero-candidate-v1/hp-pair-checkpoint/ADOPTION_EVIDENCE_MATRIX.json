@@ -1,6 +1,6 @@
 {
   "scope": "Candidate adoption evidence matrix, not full project completion",
-  "as_of_utc": "2026-10-21T13:09:00Z",
+  "as_of_utc": "2026-10-21T13:30:00Z",
   "candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
   "items": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "condition": "Zero battle to whole enemy phase and next player MAP operation",
-      "status": "v4_second_site_repaired_full_phase_running",
-      "evidence": "v4 run143 observed Getter lethalcallback tocommit after v3 run139 stop; run141 mismatchedmiss retained; run144 initialzero-to-fullphase ongoing, notcomplete"
+      "status": "passed_observed_phase_path",
+      "evidence": "run144 initialzero\u219211originalcommits sameepoch\u2192bothwithdrawals\u2192turn7playerMAP withnormalcursor/unitmenu/phasemenu/cancel; exit0; fourpool+metadatarestores; no wholephaseCircle/RNG equivalence"
     },
     {
       "condition": "Second exact zero display in same epoch after natural progression",
-      "status": "not_yet_verified",
-      "requirement": "Must naturally retain valid exact source pair, flags3/3, nonfatal counter and allowed input boundary"
+      "status": "not_verified_current_branch_actor_withdrawn",
+      "requirement": "run144 originalcombat withdraws Getter atHP0; cannot test samepair again on thisbranch without separatelegitimate setup; no resurrection/HP/result edits"
     },
     {
       "condition": "Latest candidate in-game save and cold-load continuation",
