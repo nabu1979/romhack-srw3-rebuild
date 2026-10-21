@@ -1,0 +1,279 @@
+{
+  "scope": "Naturally reached second battle, independent same-input normal/Square comparison",
+  "source_sha256": "0f11b425549d04970230865c50af516a963eb98ccd0536c94a9758acda3021aa",
+  "runs": [
+    {
+      "metrics": {
+        "actors": {
+          "58": {
+            "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+            "raw_index": 26,
+            "pilot_index": 26,
+            "HP": 10,
+            "EN": 150,
+            "level": 7,
+            "EXP_debt_raw": 500,
+            "kills": 12,
+            "morale": 103,
+            "actor_row_sha256": "9aa9f245b1bb42323d47fb814a7b6943e63510c03f75aa10f17af2e46e3378e7",
+            "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+            "raw_pilot_row_sha256": "aab8a92732b2835a06b1e6e43410d4fe7601ec656ff268c4d1c090c796108f20"
+          },
+          "8": {
+            "ammo_resource_row_sha256": "a189d8fed26ac439387d5ee3e472a9c06d979bcdda16d223624084b05392e690",
+            "raw_index": 10,
+            "pilot_index": 10,
+            "HP": 361,
+            "EN": 80,
+            "level": 1,
+            "EXP_debt_raw": 500,
+            "kills": 0,
+            "morale": 104,
+            "actor_row_sha256": "cccdf23cc324208e2dc7dd581cf091de614310ab9075d06a258647ea247022f5",
+            "raw_robot_row_sha256": "9a3efb5d83a453ba871a853d1fa5422505a13c93a16c8d71df6461989c512d85",
+            "raw_pilot_row_sha256": "6da9c018af9ebee800ebff9e91a3c911153e5f98a8be99415daca0c28387782f"
+          }
+        },
+        "action_resource_byte": 0,
+        "money": 1000,
+        "money_aggregate": 0,
+        "experience_aggregate": 48,
+        "current_participants": [
+          59,
+          8
+        ],
+        "selected_actions": [
+          2,
+          2
+        ],
+        "result_records": [
+          [
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "vm": {
+          "operand": 2147556694,
+          "depth": 6,
+          "opcode": 81
+        }
+      },
+      "source_sha256": "0f11b425549d04970230865c50af516a963eb98ccd0536c94a9758acda3021aa",
+      "original_branch_fallback_events": 0,
+      "pool_restore_events": 0,
+      "metadata_restore_events": 0,
+      "binding_lines": [
+        "[srw-native-skip] monotonic_seconds=89983.251522211 note=7170 packet_valid=532 packet_invalid=0 source_reject=2089 sequence_reject=1 input_accept=0 confirmed=0 calculation=0 branch_accept=0 commit_complete=0 completed=0 cancelled=2091 timeline_change=1 token_failure=none"
+      ],
+      "run": 119,
+      "mode": "normal",
+      "exit": {
+        "returncode": 0
+      },
+      "state_sha256": "9f7f756fcef5ca6c855819271d55fb774f04e8804f646943d6ec21984f1ef895",
+      "runtime_log_sha256": "01c8ab2ec345d4417fc0386a103666e7b62b2a2dcc22f641c68ea38bf3688cb6"
+    },
+    {
+      "metrics": {
+        "actors": {
+          "58": {
+            "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+            "raw_index": 26,
+            "pilot_index": 26,
+            "HP": 10,
+            "EN": 150,
+            "level": 7,
+            "EXP_debt_raw": 500,
+            "kills": 12,
+            "morale": 103,
+            "actor_row_sha256": "9aa9f245b1bb42323d47fb814a7b6943e63510c03f75aa10f17af2e46e3378e7",
+            "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+            "raw_pilot_row_sha256": "aab8a92732b2835a06b1e6e43410d4fe7601ec656ff268c4d1c090c796108f20"
+          },
+          "8": {
+            "ammo_resource_row_sha256": "a189d8fed26ac439387d5ee3e472a9c06d979bcdda16d223624084b05392e690",
+            "raw_index": 10,
+            "pilot_index": 10,
+            "HP": 361,
+            "EN": 80,
+            "level": 1,
+            "EXP_debt_raw": 500,
+            "kills": 0,
+            "morale": 104,
+            "actor_row_sha256": "cccdf23cc324208e2dc7dd581cf091de614310ab9075d06a258647ea247022f5",
+            "raw_robot_row_sha256": "9a3efb5d83a453ba871a853d1fa5422505a13c93a16c8d71df6461989c512d85",
+            "raw_pilot_row_sha256": "6da9c018af9ebee800ebff9e91a3c911153e5f98a8be99415daca0c28387782f"
+          }
+        },
+        "action_resource_byte": 0,
+        "money": 1000,
+        "money_aggregate": 0,
+        "experience_aggregate": 48,
+        "current_participants": [
+          59,
+          8
+        ],
+        "selected_actions": [
+          2,
+          2
+        ],
+        "result_records": [
+          [
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "vm": {
+          "operand": 2147556694,
+          "depth": 6,
+          "opcode": 81
+        }
+      },
+      "source_sha256": "0f11b425549d04970230865c50af516a963eb98ccd0536c94a9758acda3021aa",
+      "original_branch_fallback_events": 1,
+      "pool_restore_events": 0,
+      "metadata_restore_events": 0,
+      "binding_lines": [
+        "[srw-native-skip] monotonic_seconds=89994.877613332 note=1271 packet_valid=105 packet_invalid=0 source_reject=9 sequence_reject=0 input_accept=1 confirmed=0 calculation=0 branch_accept=0 commit_complete=0 completed=0 cancelled=10 timeline_change=1 token_failure=none",
+        "[srw-native-skip] monotonic_seconds=89994.961311724 note=1351 packet_valid=107 packet_invalid=0 source_reject=9 sequence_reject=0 input_accept=1 confirmed=1 calculation=1 branch_accept=1 commit_complete=0 completed=0 cancelled=10 timeline_change=1 token_failure=none",
+        "[srw-native-skip] monotonic_seconds=90019.057461359 note=7215 packet_valid=542 packet_invalid=0 source_reject=9 sequence_reject=0 input_accept=1 confirmed=1 calculation=1 branch_accept=1 commit_complete=1 completed=0 cancelled=10 timeline_change=1 token_failure=none"
+      ],
+      "run": 120,
+      "mode": "square",
+      "exit": {
+        "returncode": 0
+      },
+      "state_sha256": "e071b9b1b270b60df8e0deb8e18c5f1e2e4c3344b887b8bfb8e934efd862b083",
+      "runtime_log_sha256": "c2e215e804840813d6ffd75ca4dfd9b518b26606141d98573cd2a6dcb73d628d"
+    }
+  ],
+  "equal": {
+    "actors": true,
+    "action_resource_byte": true,
+    "money": true,
+    "money_aggregate": true,
+    "experience_aggregate": true,
+    "current_participants": true,
+    "selected_actions": true,
+    "result_records": true,
+    "vm": true
+  },
+  "limits": [
+    "Natural run118 proves no reload continuation separately",
+    "Miss fallback, not expanded zero profile",
+    "Next reaction reached; whole enemy phase/player MAP not exercised",
+    "No audio verification"
+  ],
+  "natural_continuation": {
+    "run": 118,
+    "exit": {
+      "returncode": 0
+    },
+    "load_count": 1,
+    "final_metrics": {
+      "actors": {
+        "1": {
+          "ammo_resource_row_sha256": "5ae049206e879280d8d68e7fb31ea66a15294f513326aa42f1d7b375f5537dbd",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 551,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 108,
+          "actor_row_sha256": "3e765ba1f7d7c1abe550e6d7bf82b9da51816eb73d5f39777bdf11e012f9a7ce",
+          "raw_robot_row_sha256": "954b278a1f133981714d49c082a58711bda768895d6e9b4d3f18f71cb78536bd",
+          "raw_pilot_row_sha256": "348bca5bbc8a2e597d01a122536538b6a4e2707bc5507782f2609cbe7e3c0f63"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 103,
+          "actor_row_sha256": "9aa9f245b1bb42323d47fb814a7b6943e63510c03f75aa10f17af2e46e3378e7",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "aab8a92732b2835a06b1e6e43410d4fe7601ec656ff268c4d1c090c796108f20"
+        },
+        "8": {
+          "ammo_resource_row_sha256": "a189d8fed26ac439387d5ee3e472a9c06d979bcdda16d223624084b05392e690",
+          "raw_index": 10,
+          "pilot_index": 10,
+          "HP": 361,
+          "EN": 80,
+          "level": 1,
+          "EXP_debt_raw": 500,
+          "kills": 0,
+          "morale": 104,
+          "actor_row_sha256": "cccdf23cc324208e2dc7dd581cf091de614310ab9075d06a258647ea247022f5",
+          "raw_robot_row_sha256": "9a3efb5d83a453ba871a853d1fa5422505a13c93a16c8d71df6461989c512d85",
+          "raw_pilot_row_sha256": "6da9c018af9ebee800ebff9e91a3c911153e5f98a8be99415daca0c28387782f"
+        },
+        "59": {
+          "ammo_resource_row_sha256": "20fd7ee2e16356ca71b0887a2de8b1f7e31061cc9bc4010c7730d83f4bb6049a",
+          "raw_index": 25,
+          "pilot_index": 25,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 102,
+          "actor_row_sha256": "fd86ca33199de85c0dee9d415e7f4847a62648c7e1b02fe26d23b8d895f43afd",
+          "raw_robot_row_sha256": "1934e913c6331e627e7e1c51c91e94cb9300d576588d7dc01b40faeb55be80e6",
+          "raw_pilot_row_sha256": "d0b57a24807df71145259b6e98431ada748118db8b0cde2197eeca130a3b8c80"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        59,
+        8
+      ],
+      "selected_actions": [
+        2,
+        2
+      ],
+      "result_records": [
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147556694,
+        "depth": 6,
+        "opcode": 81
+      }
+    },
+    "original_branch_fallback_events": 1,
+    "final_binding_line": "[srw-native-skip] monotonic_seconds=89906.965245494 note=55320 packet_valid=3913 packet_invalid=0 source_reject=695 sequence_reject=0 input_accept=2 confirmed=2 calculation=2 branch_accept=2 commit_complete=2 completed=1 cancelled=696 timeline_change=1 token_failure=none",
+    "runtime_log_sha256": "9154acdf4f69818e708838944348420b5a5ed44175f0bff360f5c30d65c2fb0a",
+    "harness_cleanup_caveat": "Interactive quit followed by launcher quit caused ConnectionRefused after runtime exit0; not hidden or called clean harness exit."
+  }
+}

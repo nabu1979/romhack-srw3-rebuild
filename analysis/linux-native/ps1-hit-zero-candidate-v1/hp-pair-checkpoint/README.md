@@ -11,3 +11,6 @@
 
 ## 音声出力の限定確認
 既存SDL disk backendで同じ候補/HP10・HP11を各1回実行し、ホストPCMの非無音出力を確認した。実SE要求だけより一段先の証拠だが、BGM/確認音が混ざるためSE15単独の可聴確認・物理再生とは区別する。[音声観測報告](HOST_AUDIO_CAPTURE_20261021.md)、[限定metrics](HOST_AUDIO_CAPTURE_RESULT.json)。音声ファイルはlocalのみ、repo/Driveへ未掲載。
+
+## 再利用・自然継続（音は後回し）
+[回帰報告](REPEATED_AND_NATURAL_FOLLOWTHROUGH_20261021.md)、[epoch跨ぎ6戦比較](REPEATED_EPOCH_RESULT.json)、[自然次戦fallback比較](NATURAL_FALLBACK_RESULT.json)。現candidate binary/admissionは変更なし。HP11 final一時actor差・過去actors:falseを保持。同process reloadとreloadなし自然次戦は区別し、後者は次反応メニューまでの限定確認。repeated_epoch_trials.py / natural_followthrough.py / natural_fallback_pair.pyは既存private recovery環境用自作scriptで、通常control allowlistのみ。自然followthroughは対話操作、二重quitの終了処理問題は報告に明記。
