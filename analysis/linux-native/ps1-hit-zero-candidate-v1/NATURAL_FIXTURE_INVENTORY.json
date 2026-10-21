@@ -1,0 +1,388 @@
+{
+  "scope": "finite read-only inventory of present private checkpoint states; duplicate hashes collapsed; no gameplay search or guest mutation",
+  "distinct_states": 20,
+  "candidates": [],
+  "states": [
+    {
+      "path": "private/run054-map-fallback-evade-square/saves/openbios/state_8013C000_slot07.pst",
+      "sha256": "7c1f86596c903540397f0a3954b4ad2a0365d3b548fd3be770a01917a6e8c6f2",
+      "results": [
+        {
+          "flags": 0,
+          "damage": 0
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run055-map-fallback-evade-square/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "35bf3a0fa39e614b5c3945951ee82dddff7c9d1345fb9c0db4e7cbc3eff76c3a",
+      "results": [
+        {
+          "flags": 49,
+          "damage": 0
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        253
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run055-map-fallback-evade-square/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "ca8112fafd7a21e7ba5f966ef8e1279db8a1530ff1f4e97631e7d23e7c0f8dfd",
+      "results": [
+        {
+          "flags": 49,
+          "damage": 0
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run056-map-fallback-evade-normal/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "7df3531ac870f604498df463abac3cb309973835b31da8aa2d28278209bc6ce0",
+      "results": [
+        {
+          "flags": 49,
+          "damage": 0
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run057-map-fallback-evade-rearm/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "9a0337b2824c3dad42607cf4ce6b5971ec423bb9b0b148dad7ee9df3280a296d",
+      "results": [
+        {
+          "flags": 49,
+          "damage": 0
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        253
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run057-map-fallback-evade-rearm/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "e7307c49f45f5160cbeeae490b9edecc61755f8f93ad12d4a0f4cf3ff8f694e9",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 2,
+          "damage": 326
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run058-map-fallback-pair/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "f56ebe2505799ad566894ab04d8011f05c7092bed5a9cf485fb6b4cc1b283be5",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 6,
+          "damage": 489
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run059-map-fallback-lethal/saves/openbios/state_8013C000_slot06.pst",
+      "sha256": "dac426746dd75505e2ac981c865fb11ca563b8bbab7a1e489bf18e3ddcac355d",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 335
+        },
+        {
+          "flags": 386,
+          "damage": 165
+        }
+      ],
+      "selected_actions": [
+        3,
+        251
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run059-map-fallback-lethal/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "90d8910be7195091ae79069913d42f8e6c9378729527c72b04fbc0c2835f9e7a",
+      "results": [
+        {
+          "flags": 10,
+          "damage": 474
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        3,
+        251
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run060-map-fallback-guard/saves/openbios/state_8013C000_slot10.pst",
+      "sha256": "1b217d42d0783f95ffa74c6037985dd11a3aa7c02748f55b19d88b2b5da8a3a6",
+      "results": [
+        {
+          "flags": 35,
+          "damage": 168
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        252
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run061-v8-second-return-restored/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "ca1c73ea139bdf9d8b508c7f32a57fdae0afde66d85c4c3ef47b8a1d530920fd",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 2,
+          "damage": 326
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run062-v8-lethal-settle-restored/saves/openbios/state_8013C000_slot09.pst",
+      "sha256": "ffe7c560593b1b732568c0934ebfd0c1d9971d70c00b31dd9dbd6686669a7a9a",
+      "results": [
+        {
+          "flags": 10,
+          "damage": 474
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        3,
+        251
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run062-v8-lethal-settle-restored/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "c3ffb025cadf675cd1a0d16c20ffdc27ca93f024b566bb7676d63696be2e898f",
+      "results": [
+        {
+          "flags": 10,
+          "damage": 474
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        3,
+        251
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run063-v8-next-phase-input-restored/saves/openbios/state_8013C000_slot09.pst",
+      "sha256": "523df805011cc9a948d2aec084f674fe143f3b04e37a53ced95cdf049efb4de2",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 2,
+          "damage": 326
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run063-v8-next-phase-input-restored/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "c99ecc5de5cf1dad156c7bc808f09a5b2bf794630367ee9074eb50732ff8a4f6",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 2,
+          "damage": 326
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run064-v8-full-rearm-restored/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "bd1f753d160346d7867ae8466bddf25e730f86d6c8a355ace286a6ba0321ff46",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 2,
+          "damage": 326
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run065-v8-rearm-input-restored/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "d8db7d339f8e703276a4ee2799e503654661ae3ecc569595b54bcd8865e2ae98",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 336
+        },
+        {
+          "flags": 6,
+          "damage": 489
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run067-v8-rebuilt-guard/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "00775a07916fa3d7f01db97961dbfb3bb6fcc89f01d11bbab82cd7f6c254b997",
+      "results": [
+        {
+          "flags": 35,
+          "damage": 168
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run068-v8-rebuilt-guard-rearm/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "c80c61bd77857f352ddf55a46e6021a1b45a52af6882f574b201dd3546ef9f13",
+      "results": [
+        {
+          "flags": 3,
+          "damage": 335
+        },
+        {
+          "flags": 2,
+          "damage": 330
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    },
+    {
+      "path": "private/run069-v8-rebuilt-guard-normal/saves/openbios/state_8013C000_slot11.pst",
+      "sha256": "3f8c95c38b086444509a2d18bdcdb40aafe8bb6181a276869c6553c848783ee1",
+      "results": [
+        {
+          "flags": 35,
+          "damage": 168
+        },
+        {
+          "flags": 0,
+          "damage": 0
+        }
+      ],
+      "selected_actions": [
+        1,
+        2
+      ],
+      "potential_hit_zero_sides": []
+    }
+  ],
+  "warning": "a result-looking record alone is not proof of a computed live hit-zero fixture"
+}

@@ -1,0 +1,18 @@
+PASS 716800 bounded old-profile parity cases
+PASS pure profile admission: hit-zero needs explicit readiness; miss/absent/special remain unsupported
+PASS sound request gate: pinned free slot0 only, one-shot, no state writes or stealing
+PASS combined palette/digit/hit lease: rollback, atomic corruption refusal, exact RAM restoration
+PASS hit metadata lease; exact 4 rectangles, refusal and whole-RAM restoration
+map presentation and hit-zero ownership tests OK
+PASS 716800 bounded old-profile parity cases
+PASS pure profile admission: hit-zero needs explicit readiness; miss/absent/special remain unsupported
+PASS sound request gate: pinned free slot0 only, one-shot, no state writes or stealing
+PASS combined palette/digit/hit lease: rollback, atomic corruption refusal, exact RAM restoration
+PASS hit metadata lease; exact 4 rectangles, refusal and whole-RAM restoration
+map presentation and hit-zero ownership tests OK
+PASS 716800 bounded old-profile parity cases
+PASS pure profile admission: hit-zero needs explicit readiness; miss/absent/special remain unsupported
+PASS sound request gate: pinned free slot0 only, one-shot, no state writes or stealing
+PASS combined palette/digit/hit lease: rollback, atomic corruption refusal, exact RAM restoration
+PASS hit metadata lease; exact 4 rectangles, refusal and whole-RAM restoration
+map presentation and hit-zero ownership tests OK
