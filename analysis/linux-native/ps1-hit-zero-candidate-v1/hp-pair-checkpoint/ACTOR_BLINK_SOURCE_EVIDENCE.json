@@ -1,0 +1,92 @@
+{
+  "bit": "actor byte+3 mask0x02 / word bit25",
+  "classification": "Selected-actor rendering blink phase; static writer/consumer and snapshots, not dynamic last-writer trace or exhaustive consumers",
+  "ranges": [
+    {
+      "start": "0x800762b8",
+      "end_exclusive": "0x800762ec",
+      "role": "toggle bit25",
+      "sha256": "56251fd19412db5ff5cdd3393c77702b5118f336f11ce5e4214a142225c0d5e9"
+    },
+    {
+      "start": "0x800762ec",
+      "end_exclusive": "0x80076300",
+      "role": "advance blink counter",
+      "sha256": "9e9e27359f48ae3f9641b54829ac4d9ae3f6a6fbfc5f00531c1088bce6d157d9"
+    },
+    {
+      "start": "0x80078e38",
+      "end_exclusive": "0x80078e48",
+      "role": "render gate",
+      "sha256": "860d9dc74469a88f87c8b52152402f5c0b7b0bcd7c283afb07e97bf5ad62cbc4"
+    },
+    {
+      "start": "0x80078fc8",
+      "end_exclusive": "0x80078fd8",
+      "role": "render gate",
+      "sha256": "6aa247ce5675f777351656b648270587507c1f3f775680d32c0155b279dae3c9"
+    },
+    {
+      "start": "0x8008c5e8",
+      "end_exclusive": "0x8008c634",
+      "role": "restore selected actor bit when blink disabled",
+      "sha256": "09bf5117a2ce738f83cd8dc5b270145cbaa0a5bae7882bfe12c3cca509c82745"
+    }
+  ],
+  "snapshots": [
+    {
+      "cycle": 1,
+      "phase": "final",
+      "snapshot_sha256": "374efc1bd8e26cd3b1d9f56b176486ab2d1b0f3299377c35e4a03e7369f29b38",
+      "blink_config_low_byte": 39,
+      "blink_counter": 40,
+      "selected_actor": 1,
+      "actor1_byte3": 11
+    },
+    {
+      "cycle": 1,
+      "phase": "continued",
+      "snapshot_sha256": "b72d55ce72dda042e72fd50c2fc11a22bde9d598202805afd21d4e0ebccddc7e",
+      "blink_config_low_byte": 39,
+      "blink_counter": 7,
+      "selected_actor": 1,
+      "actor1_byte3": 9
+    },
+    {
+      "cycle": 2,
+      "phase": "final",
+      "snapshot_sha256": "96dbece1ba25e18919994ca7b8e488b91fc19980afb5c0fbea713a3bb1aa1b5e",
+      "blink_config_low_byte": 39,
+      "blink_counter": 10,
+      "selected_actor": 1,
+      "actor1_byte3": 9
+    },
+    {
+      "cycle": 2,
+      "phase": "continued",
+      "snapshot_sha256": "a6f5e02a6fdbad5e35fc451c4792718b31ad152d4c1849da7759df26008dd9c7",
+      "blink_config_low_byte": 39,
+      "blink_counter": 12,
+      "selected_actor": 1,
+      "actor1_byte3": 9
+    },
+    {
+      "cycle": 3,
+      "phase": "final",
+      "snapshot_sha256": "cd6d8f7db53a6fe5d7008f6a5d18e9bc12c939b1728e6e421917aea53e2ceac2",
+      "blink_config_low_byte": 39,
+      "blink_counter": 45,
+      "selected_actor": 1,
+      "actor1_byte3": 9
+    },
+    {
+      "cycle": 3,
+      "phase": "continued",
+      "snapshot_sha256": "316012a82d06510c62e62e060e252985c7220a94605671236d26b529b83f895c",
+      "blink_config_low_byte": 39,
+      "blink_counter": 9,
+      "selected_actor": 1,
+      "actor1_byte3": 9
+    }
+  ]
+}

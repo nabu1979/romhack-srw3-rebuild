@@ -1,0 +1,14 @@
+{
+  "modes": [
+    "o2",
+    "ubsan",
+    "asan"
+  ],
+  "binding_checks_each": 10470,
+  "machine_checks_each": 69830,
+  "wrapper_exit": 0,
+  "log_sha256": "3c0c5a6e576087a39576141fc855a566b26aa26cc5b98b5b1b67e1e4af613902",
+  "public_sources_unchanged": true,
+  "exhaustive_selector_input_halfwords": 65536,
+  "total_source_pin_count": 16
+}

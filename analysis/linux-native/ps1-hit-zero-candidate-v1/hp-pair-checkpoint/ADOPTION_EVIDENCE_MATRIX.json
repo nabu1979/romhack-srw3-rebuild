@@ -1,0 +1,58 @@
+{
+  "scope": "Candidate adoption evidence matrix, not full project completion",
+  "as_of_utc": "2026-10-21T12:40:00Z",
+  "candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
+  "items": [
+    {
+      "condition": "Exact pair zero hit and positive counter display, pool/metadata restoration",
+      "status": "passed_bounded",
+      "evidence": "runs108-111,116-117"
+    },
+    {
+      "condition": "Same-process reload epoch rearming",
+      "status": "passed_bounded",
+      "evidence": "runs116-117"
+    },
+    {
+      "condition": "Same-epoch next unsupported battle fallback and commit",
+      "status": "passed_bounded",
+      "evidence": "run118"
+    },
+    {
+      "condition": "Selected actor byte3 bit1 difference source attribution",
+      "status": "supported_by_static_source_and_snapshots",
+      "evidence": "writer800762B8..E8, renderer80078E38..44/80078FC8..D4; run117 selectedactor1 and blinkcounter"
+    },
+    {
+      "condition": "Zero battle to whole enemy phase and next player MAP operation",
+      "status": "blocked_by_second_natural_withdrawal_contract",
+      "evidence": "run139 initialzero + GMwithdrawal +9 commits sameepoch; tenth lethal Getter postlude return_depth; exactcall pendingdiagnosis. run137/138 boundeddeathcontrol equality and nextSquare pass remain valid"
+    },
+    {
+      "condition": "Second exact zero display in same epoch after natural progression",
+      "status": "not_yet_verified",
+      "requirement": "Must naturally retain valid exact source pair, flags3/3, nonfatal counter and allowed input boundary"
+    },
+    {
+      "condition": "Latest candidate in-game save and cold-load continuation",
+      "status": "not_yet_verified",
+      "limits": "PST readback/reload is not in-game save compatibility"
+    },
+    {
+      "condition": "All combat types, all future RNG/campaign states",
+      "status": "not_verified",
+      "limits": "Unsupported profile falls back, not all-skips completion"
+    },
+    {
+      "condition": "ARM64 PortMaster final-user trial of this latest candidate",
+      "status": "not_verified",
+      "limits": "Current validation x86-64 only"
+    },
+    {
+      "condition": "Isolated SE audibility and physical audio",
+      "status": "deferred_by_user"
+    }
+  ],
+  "decision": "Do not equate checkpoint, bounded candidate validation, or no crash with full project completion; no unconditional profile relaxation.",
+  "latest_continuation_candidate_sha256": "db34ab1f59a703b9f9a36b70871b64306bbceff038d333817f43f01a725dc298"
+}

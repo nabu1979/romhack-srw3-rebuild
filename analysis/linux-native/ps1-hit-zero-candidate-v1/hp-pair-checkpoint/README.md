@@ -1,6 +1,8 @@
 # Bounded pair candidate checkpoint
 
-最新の検証結果は [TASK_POOL_FIX_RESULT_20261021.md](TASK_POOL_FIX_RESULT_20261021.md)。
+継続試験で判明した撤退後の入力復帰不具合を扱う最新の隔離差分は [b9-continuation](b9-continuation/README.md)。元commit1→次reaction到達、次□/全phaseは検証中。音は本人指示で後回し。
+
+以下はその基点の描画修正版：[TASK_POOL_FIX_RESULT_20261021.md](TASK_POOL_FIX_RESULT_20261021.md)。
 
 - 現sourceはtask-pool初期化/復元と正規FF終端形を検証する修正版。build_pool_candidate.pyで別候補を構築。POOL_BUILD.json / POOL_RUN_MANIFEST.json / POOL_HOST_TEST_STATUS.jsonが現在の対応記録。
 - 以前のBUILD.json、FINAL_CONTROLLED_PAIR_20261021.md、FINAL_RUN_MANIFEST.jsonは61cc5545…候補（縦柱残存）の過去checkpoint。現在のsourceのbinary情報として使わない。
@@ -14,3 +16,7 @@
 
 ## 再利用・自然継続（音は後回し）
 [回帰報告](REPEATED_AND_NATURAL_FOLLOWTHROUGH_20261021.md)、[epoch跨ぎ6戦比較](REPEATED_EPOCH_RESULT.json)、[自然次戦fallback比較](NATURAL_FALLBACK_RESULT.json)。現candidate binary/admissionは変更なし。HP11 final一時actor差・過去actors:falseを保持。同process reloadとreloadなし自然次戦は区別し、後者は次反応メニューまでの限定確認。repeated_epoch_trials.py / natural_followthrough.py / natural_fallback_pair.pyは既存private recovery環境用自作scriptで、通常control allowlistのみ。自然followthroughは対話操作、二重quitの終了処理問題は報告に明記。
+
+### 2026-10-21 v3 継続検証の現在地
+
+撤退台詞の限定 callback/input 待ち契約を修正した隔離 v3（SHA256 `db34ab1f59a703b9f9a36b70871b64306bbceff038d333817f43f01a725dc298`）で、同入力の通常○/候補□の台詞後状態が選定した全 actor/raw/ammo/資源/結果で一致し、同 epoch の次□で commit 2 まで確認しました（run137/138、両 exit0）。一方、最初の zero から reload なしの run139 は GM 撤退を越えて commit 9 まで進んだものの、別の Getter 撃墜後処理で `return_depth` を安全側に拒否しました。敵 phase 全体・次 player MAP 完了は未達です。広域 guard 緩和は行わず exact call を次に診断します。詳しい source/テスト/比較/残境界は hp-pair-checkpoint/b9-continuation 配下（当該 README からの相対階層に従う）を参照。音は本人指定で後回し、最新 binary はローカルのみ、既存 Drive ZIP は旧版です。

@@ -1,10 +1,14 @@
 # romhack-srw3-rebuild
 
-## 最新保存：命中0ダメージ候補を分離保全（2026-10-21）
+## 現在地：限定zero表示の継続検証と撤退後の入力復帰修正（2026-10-21）
 
-[候補ソース・試験・未検証事項](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md)を本人承認で保存した。限定的な候補結合とpositive回帰は確認したが、自然な命中0ダメージの実表示・音声は未検証。既定の評価済みv6と復元v8・そのバックアップは変更していない。次の検証は自然な固定場面と通常対照の特定であり、候補の全面採用や完成の宣言ではない。
+本人の「音はあとででもいいよ」「続けてね」に従い、音を後回しにして既存PS1計算を保つ□候補の検証を継続している。制御入力のHP10/11では命中0/1＋正反撃446、MAP表示、描画pool/metadata復元を確認し、縦柱の描画崩れを修正済み。同process再load再利用と、reloadなしの自然次戦fallbackも限定確認した。自然campaign由来のセーブ全般や全戦闘の証明ではない。
 
-## 最新状態：再ビルドと防御経路の限定回帰を確認（2026-10-20 23:26 UTC）
+敵phase継続試験で、元の撃墜撤退callback/台詞入力をhost側が誤拒否し次□を再armできない不具合を発見。元ゲームには触れず、sourceで裏付けた有限callbackと特定台詞callだけを二層認証する[隔離修正候補](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation/README.md)を保全した。Binding10470件＋Machine69830件がO2/UBSan/ASanで成功。修正候補は撤退台詞後の元commit1と次reactionまで到達したが、次□の実受理・敵phase末尾・次playerMAPまでの検証は継続中。checkpointを完成やproduction採用としない。
+
+[候補全体の検証索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md)。既定v6・旧候補・原入力/既存saveは保持。最新binaryはlocalのみ、Drive ZIPは過去checkpointのまま。最新候補のゲーム内save/cold load・ARM64携帯実機・全戦闘/RNG同等性は未確認。SFC戦闘式移植やmiss追加探索は再開しない。以下の停止/再開節は過去の経緯であり、現在は本人の最新継続指示と本節を優先する。
+
+## 以前の保存地点：再ビルドと防御経路の限定回帰を確認（2026-10-20 23:26 UTC）
 
 本人 message1792537110.063129 に従って中断ビルドを再開し、23:18 UTC に最終実行ファイルの生成を確認した。同じ新ビルドの通常防御と□省略は6分類の結果が一致し、防御後の次の□受付・次戦の両側MAP表示・元結果確定2回まで同一プロセスで確認した。O2/UBSan/ASanの表示・metadata試験と6412 binding checksも通過。この試行では利用上限エラーは再発していないが、利用枠全体のリセットを証明したものではない。
 
@@ -159,3 +163,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲー
 ### 2026-10-18: 本人専用の私的利用
 
 本人は「私が遊ぶだけ」「公開するつもりも無い」と明示した。現在の目標は本人が使うPortMaster形式の私的試作で、公開リリース・PortMaster公式収録・新規の第三者利用許諾は対象にしない。新規の起動・初回設定コードには第三者へのライセンスを付与しない。既存の第三者ソフトのライセンス・権利表示は保全する。正本リポジトリはprivateであることを確認済みで、公開設定は変更していない。
+
+### 2026-10-21 v3 継続検証の現在地
+
+撤退台詞の限定 callback/input 待ち契約を修正した隔離 v3（SHA256 `db34ab1f59a703b9f9a36b70871b64306bbceff038d333817f43f01a725dc298`）で、同入力の通常○/候補□の台詞後状態が選定した全 actor/raw/ammo/資源/結果で一致し、同 epoch の次□で commit 2 まで確認しました（run137/138、両 exit0）。一方、最初の zero から reload なしの run139 は GM 撤退を越えて commit 9 まで進んだものの、別の Getter 撃墜後処理で `return_depth` を安全側に拒否しました。敵 phase 全体・次 player MAP 完了は未達です。広域 guard 緩和は行わず exact call を次に診断します。詳しい source/テスト/比較/残境界は hp-pair-checkpoint/b9-continuation 配下（当該 README からの相対階層に従う）を参照。音は本人指定で後回し、最新 binary はローカルのみ、既存 Drive ZIP は旧版です。

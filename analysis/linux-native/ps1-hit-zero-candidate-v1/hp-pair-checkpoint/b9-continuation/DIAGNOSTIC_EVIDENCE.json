@@ -1,0 +1,65 @@
+{
+  "diagnostic_runs": [
+    {
+      "run": 126,
+      "log_sha256": "e94b87f7c154474d9ff067633d8c81df3dc9783036ace9bbd84cc334f9e9e0b9",
+      "diagnostic": [
+        "[srw-depth-diagnostic] epoch=3 root=1 receipt=1 shared=5 branch=12 opcode=000000b9 operand_before=80192a36 sub=00000002 target=800cacdc before_depth=8 after_depth=9 operand_after=8001637c v0=00006000",
+        "[srw-depth-diagnostic] stack=0 before=80010e06 after=80010e06",
+        "[srw-depth-diagnostic] stack=1 before=800170a9 after=800170a9",
+        "[srw-depth-diagnostic] stack=2 before=8001716e after=8001716e",
+        "[srw-depth-diagnostic] stack=3 before=80191638 after=80191638",
+        "[srw-depth-diagnostic] stack=4 before=80017276 after=80017276",
+        "[srw-depth-diagnostic] stack=5 before=800173b1 after=800173b1",
+        "[srw-depth-diagnostic] stack=6 before=80011e6e after=80011e6e",
+        "[srw-depth-diagnostic] stack=7 before=8001702e after=8001702e",
+        "[srw-depth-diagnostic] stack=8 before=00000000 after=80192a35"
+      ],
+      "runtime_exit": {
+        "returncode": 0
+      }
+    },
+    {
+      "run": 129,
+      "log_sha256": "62c38dbb4889c98d47d9db5b3850d12912b27dd673f67aa2c6261e795eed3b9c",
+      "diagnostic": [
+        "[srw-b9-diagnostic] failure=return_depth opcode=000000b9 operand_before=80192a36 sub=00000002 target=800cacdc before_depth=8 after_depth=9 operand_after=800163b3 v0=00006000 active=0 seen=1 replay=1 shared=5",
+        "[srw-b9-stack] i=0 before=80010e06 after=80010e06",
+        "[srw-b9-stack] i=1 before=800170a9 after=800170a9",
+        "[srw-b9-stack] i=2 before=8001716e after=8001716e",
+        "[srw-b9-stack] i=3 before=80191638 after=80191638",
+        "[srw-b9-stack] i=4 before=80017276 after=80017276",
+        "[srw-b9-stack] i=5 before=800173b1 after=800173b1",
+        "[srw-b9-stack] i=6 before=80011e6e after=80011e6e",
+        "[srw-b9-stack] i=7 before=8001702e after=8001702e",
+        "[srw-b9-stack] i=8 before=00000000 after=80192a3d",
+        "[srw-b9-stack] i=9 before=00000000 after=80160970",
+        "[srw-b9-stack] i=10 before=00000000 after=801c069d",
+        "[srw-b9-stack] i=11 before=00000000 after=00000000"
+      ],
+      "runtime_exit": {
+        "returncode": 0
+      }
+    },
+    {
+      "run": 134,
+      "log_sha256": "e7924b8ce160a5cf665e0e7767ffcab54afe4c60853897d77651a0f7a9df08ae",
+      "diagnostic": [
+        "[srw-interactive-diagnostic] opcode=00000052 operand=80016519 sub=00000000 target=8006b608 depth=10 active=1 seen=1 second=1 replay=0 join=0 shared=5",
+        "[srw-interactive-stack] i=0 value=80010e06",
+        "[srw-interactive-stack] i=1 value=800170a9",
+        "[srw-interactive-stack] i=2 value=8001716e",
+        "[srw-interactive-stack] i=3 value=80191638",
+        "[srw-interactive-stack] i=4 value=80017276",
+        "[srw-interactive-stack] i=5 value=800173b1",
+        "[srw-interactive-stack] i=6 value=80011e6e",
+        "[srw-interactive-stack] i=7 value=8001702e",
+        "[srw-interactive-stack] i=8 value=80192a3d",
+        "[srw-interactive-stack] i=9 value=800163c5"
+      ],
+      "runtime_exit": {
+        "returncode": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "candidate_sha256": "db34ab1f59a703b9f9a36b70871b64306bbceff038d333817f43f01a725dc298",
+  "unchanged": {
+    "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_hit_zero_pool_candidate": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
+    "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_private_recovery": "778f332acc0f255d6d3430744610328a406463b9d50e676c39209441525528bf",
+    "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_b9_continuation_candidate": "9a2ee1bbec8a21fc16fc0f82706f5fa3483d26b356f6bc729b2dee5d24fb918b",
+    "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_b9_continuation_v2_candidate": "7099687a73fea495d65a7a580fd2110a7c63365d233f19f0cbc102843a80dfc3"
+  },
+  "semantic_change": "Host continuation contract only; original game unchanged",
+  "purpose": "Exact B9 callback/pop/replay lease; all other depth contracts preserved"
+}
