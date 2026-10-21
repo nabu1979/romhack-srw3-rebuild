@@ -57,3 +57,7 @@ HP維持の元計算により、独立したHP10/HP11入力で実際の0/446と1
 ### 2026-10-21 v3 継続検証の現在地
 
 撤退台詞の限定 callback/input 待ち契約を修正した隔離 v3（SHA256 `db34ab1f59a703b9f9a36b70871b64306bbceff038d333817f43f01a725dc298`）で、同入力の通常○/候補□の台詞後状態が選定した全 actor/raw/ammo/資源/結果で一致し、同 epoch の次□で commit 2 まで確認しました（run137/138、両 exit0）。一方、最初の zero から reload なしの run139 は GM 撤退を越えて commit 9 まで進んだものの、別の Getter 撃墜後処理で `return_depth` を安全側に拒否しました。敵 phase 全体・次 player MAP 完了は未達です。広域 guard 緩和は行わず exact call を次に診断します。詳しい source/テスト/比較/残境界は hp-pair-checkpoint/b9-continuation 配下（当該 README からの相対階層に従う）を参照。音は本人指定で後回し、最新 binary はローカルのみ、既存 Drive ZIP は旧版です。
+
+### v4 第二撤退siteの限定修正
+
+上記 v3 の Getter 撤退後 `return_depth` は、原 B9 呼出しの第二の固定siteに認証範囲が不足していたためでした。v4 は GM/Getter の2siteを初回認証で固定する有限leaseを追加し、相互差替えを拒否します。全 O2/UBSan/ASanで Binding15,974＋Machine69,830試験通過。run143 は元計算 lethal42/134→Getter台詞→元commit→次反応まで通過、exit0。ただし run141 の□はミス、run142 の○は撃墜という不一致を保持しています。同結果となった143/142の比較は後選択された条件付き結果であり、一般○□同等性やRNG無影響を意味しません。`hp-pair-checkpoint/b9-continuation-v4` に source・全試行・制約を保存。初期zeroから敵phase完了は run144 で検証中、未完です。最新 binary はローカル、旧 Drive ZIP は変更していません。

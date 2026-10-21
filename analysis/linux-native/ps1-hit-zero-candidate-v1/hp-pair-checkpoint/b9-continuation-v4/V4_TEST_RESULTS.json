@@ -1,0 +1,14 @@
+{
+  "modes": [
+    "o2",
+    "ubsan",
+    "asan"
+  ],
+  "binding_checks_each": 15974,
+  "machine_checks_each": 69830,
+  "wrapper_exit": 0,
+  "log_sha256": "cd523e8fc0ef5a5819ad8fb4a157b34450f2fa810d2bd29b1cedf6fb9230510e",
+  "initial_failure": "Next-token synthetic fixture omitted return to original enemy prompt base depth; test corrected, production guard unchanged",
+  "runtime_status": "pending",
+  "source_pin_count": 17
+}

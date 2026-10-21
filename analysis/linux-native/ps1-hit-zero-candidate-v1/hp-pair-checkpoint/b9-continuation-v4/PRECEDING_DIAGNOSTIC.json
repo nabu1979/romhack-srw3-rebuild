@@ -1,0 +1,32 @@
+{
+  "scope": "read-only failure diagnostic, unchanged rejection",
+  "result": {
+    "kind": "square",
+    "source_sha256": "e15f090e2ec439e5f245d161e3e4a41f17a8469ab063ed65f61aa543c9cd8d8a",
+    "candidate_sha256": "27a179c999530d0247b336765b368fde1d00800aefbb7368540bca3609ec0744",
+    "status": "failed",
+    "error": "RuntimeError('candidate rejection: return_depth')"
+  },
+  "exit": {
+    "returncode": 0
+  },
+  "lines": [
+    "[srw-v3-depth-diagnostic] failure=return_depth opcode=000000b9 operand_before=801929e2 sub=00000002 target=800cacdc before_depth=8 after_depth=9 operand_after=8001637c v0=00006000 active=0 seen=0 replay=0 second=0 join=0 shared=5 pins=1",
+    "[srw-v3-depth-stack] i=0 before=80010e06 after=80010e06",
+    "[srw-v3-depth-stack] i=1 before=800170a9 after=800170a9",
+    "[srw-v3-depth-stack] i=2 before=8001716e after=8001716e",
+    "[srw-v3-depth-stack] i=3 before=80191638 after=80191638",
+    "[srw-v3-depth-stack] i=4 before=80017248 after=80017248",
+    "[srw-v3-depth-stack] i=5 before=800173b1 after=800173b1",
+    "[srw-v3-depth-stack] i=6 before=80011e6e after=80011e6e",
+    "[srw-v3-depth-stack] i=7 before=8001702e after=8001702e",
+    "[srw-v3-depth-stack] i=8 before=00000000 after=801929e1",
+    "[srw-v3-depth-stack] i=9 before=00000000 after=801c02ce",
+    "[srw-v3-depth-stack] i=10 before=00000000 after=801c069d",
+    "[srw-v3-depth-stack] i=11 before=00000000 after=00000000"
+  ],
+  "log_sha256": "a1e40363ab1eb065952c3c2ae8a72d965022738a813b7580d9af7b551194471e",
+  "source_change": "one fprintf observation block before existing fail; no game or guard mutation",
+  "build_note": "first link failed because LIBRARY_PATH omitted; retried using pre-existing dependency sysroot; no software installed",
+  "next_step": "independent review of second exact B9 caller-site finite lease; no general opcode relaxation"
+}

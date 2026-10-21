@@ -1,0 +1,25 @@
+{
+  "source_hashes": {
+    "run_tests.sh": "03caa5af7bcaa497318bb9311bbd68e24770cf1e8d0bcea9357bc6337e0b882e",
+    "prepare_test_fixture.py": "e8edbbd6838f0d153c361a10f4b56ba020c11fff383840fd50ac8c8cbb3712a7",
+    "native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "test_binding.cpp": "da26bf289fb9e4fa7c0cad2f9d9ea0614a471960d19c9179c5235ecdc2ad6c11",
+    "build.py": "74a6331b0eed29d17ff5a392e9a3ff381506af1af95575ba0d07e8155eaa719b",
+    "b9_source_pins.h": "56773e0c3a12b180e88028d35eb1adb8948a26c5fcb457f4ff5c79ea271cda4b",
+    "no_animation.h": "6b253d44b45afcf2b63c47a8f1036da9302c2beac274cd0cb03bd5204526f151",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "native_bridge.cpp": "0e175a9c466e3c6bc40dd55e0363625c3691fd59b989e66cb0259b70571c145a",
+    "native_binding.h": "5db382608ee95260142756bde842f2beb79b5c4e54a18e892c5fe805b678c7b3",
+    "test_no_animation.cpp": "b5eacdb417ece56273596fd298d487e0fff6ebcc5e9f6329b963f6c4895bbad2",
+    "no_animation.cpp": "7b22c7b6dd8c4b4eba9a81043f8161e42e29c609ce2721c0a63a0af6c2247ae3",
+    "native_binding.cpp": "1da28503247b9585c5113d2a410336f30cd3fdf327cd02f890621b57fdeed555"
+  },
+  "unchanged_from_v3": [
+    "native_bridge.cpp",
+    "native_source.cpp",
+    "native_source.h",
+    "no_animation.cpp",
+    "no_animation.h",
+    "test_no_animation.cpp"
+  ]
+}
