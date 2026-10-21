@@ -1,0 +1,2022 @@
+{
+  "schema": "bounded-ingame-suspend-cold-continue-v1",
+  "status": "cold_continue_and_map_controls_pass_with_withdrawn_ammo_difference",
+  "classification": "MAP Save creates suspend data in system file; title Continue restores it. Normal Load slots were empty; ordinary numbered scenario save not tested.",
+  "state_sha256": {
+    "saved": "bf8407f6881087e91b0c73e7c099ec69f300c902b728efca03a43d5302e76b2c",
+    "cold": "39b0a6fe566899055ac4b037bcc8b5f35e1cf622c6d93a6dd73831cae7f10885",
+    "continued": "a3e5cb5fcef429c00de9c6afb927d672534f323b49c5281afca4f5bcb1c4dc2c"
+  },
+  "metrics": {
+    "saved": {
+      "actors": {
+        "0": {
+          "ammo_resource_row_sha256": "407cd56907916e620bcd97bcb0191ed322890a5fd1f9169fe4223c4c7b3e11ac",
+          "raw_index": 1,
+          "pilot_index": 1,
+          "HP": 3000,
+          "EN": 225,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 100,
+          "actor_row_sha256": "75564d130c1ab06e4d5f6291e5d806eb38712e5aeb04e638ed2df5b754f707fe",
+          "raw_robot_row_sha256": "bb24b4fb17a452f98a0d758ca8ec3428d734155dfea8febf13ab1a969db6a24e",
+          "raw_pilot_row_sha256": "bbee43ba0b9468dc5fc067aa72502f3a44096b42ac785a39dafc7ba2cb8f4908"
+        },
+        "1": {
+          "ammo_resource_row_sha256": "5ae049206e879280d8d68e7fb31ea66a15294f513326aa42f1d7b375f5537dbd",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 0,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 113,
+          "actor_row_sha256": "39054bdd0a61f41c5042064c82dbbd42723dffbb749dd5996bdfbe9a502e6ab5",
+          "raw_robot_row_sha256": "c747c0e5d5b4ede52e117637d0910a7ac237c42c0d5be2e9e59f9da959d62bdc",
+          "raw_pilot_row_sha256": "7ed334ecdbe057fa261c2b4a398629ed3bd854c710768d7a06f1c7ae7e6fd465"
+        },
+        "6": {
+          "ammo_resource_row_sha256": "ee997f338ef4f418bc5b71eb96431694edd461b15387a58b2f17b3459276b957",
+          "raw_index": 7,
+          "pilot_index": 7,
+          "HP": 1522,
+          "EN": 120,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 102,
+          "actor_row_sha256": "ace93be702432929cccabb8e01dc80d2691afcd61ff1bbc89f48eb2154b11272",
+          "raw_robot_row_sha256": "52ace0da01d74f437ed39e496e19508a04149a4ae42f700a2d56ef8f7a368817",
+          "raw_pilot_row_sha256": "baeee0772213f97cc8c3a5fca1cea162a48c5c5ec9cbdb79d376a889560d98cf"
+        },
+        "8": {
+          "ammo_resource_row_sha256": "a189d8fed26ac439387d5ee3e472a9c06d979bcdda16d223624084b05392e690",
+          "raw_index": 10,
+          "pilot_index": 10,
+          "HP": 0,
+          "EN": 80,
+          "level": 1,
+          "EXP_debt_raw": 500,
+          "kills": 0,
+          "morale": 106,
+          "actor_row_sha256": "7436debe7f69da271368f9dda71dd4360aa1747dbebfa2348d02c0476023c71b",
+          "raw_robot_row_sha256": "2fb87c7c9b6142503386f5b2cf3cf5f4ea0bbed24af48c912ea418530089020c",
+          "raw_pilot_row_sha256": "a3e30c5acbfce5856d9579d83884fda0946a72b7da13d7290d90beb448069080"
+        },
+        "9": {
+          "ammo_resource_row_sha256": "a189d8fed26ac439387d5ee3e472a9c06d979bcdda16d223624084b05392e690",
+          "raw_index": 8,
+          "pilot_index": 8,
+          "HP": 0,
+          "EN": 80,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 106,
+          "actor_row_sha256": "3e5cc4e3787f6f02e1b18a53a8e1becdc423081408d5889993ce9f312d3f9e9d",
+          "raw_robot_row_sha256": "fb5ab97e645b34f4d7515f2121d4ff41b8b8a7e2560d690da48c06c2e4238cd5",
+          "raw_pilot_row_sha256": "3778f0ab8dca192ed462fc29d284a79d739771257f4ae6236634bb157d87f7dc"
+        },
+        "10": {
+          "ammo_resource_row_sha256": "8cacadb24eb0846c47c47c7c6215b1b5e76762a3a06c00f59ff935f3b48bc3f5",
+          "raw_index": 0,
+          "pilot_index": 0,
+          "HP": 1500,
+          "EN": 100,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 100,
+          "actor_row_sha256": "084a8df08de96698af6d559e30b82b64815982205c65bfb7da22539ce7426e4d",
+          "raw_robot_row_sha256": "f5f61f540436016b88e458913964420a4c2906098470eec0dd870b1d09cfde20",
+          "raw_pilot_row_sha256": "d8f0a6f60d7d2104ae9e1ab804a126c0b46584ca95424812921e9a599d17c80c"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 105,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "00a12b91d015f07ed5542ddcef47e6771b429bc4a56d91ba9f0eeea30ff9296d"
+        },
+        "59": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 25,
+          "pilot_index": 25,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "fd86ca33199de85c0dee9d415e7f4847a62648c7e1b02fe26d23b8d895f43afd",
+          "raw_robot_row_sha256": "1934e913c6331e627e7e1c51c91e94cb9300d576588d7dc01b40faeb55be80e6",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "60": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 24,
+          "pilot_index": 24,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 13,
+          "morale": 107,
+          "actor_row_sha256": "89c908a4f1c7df7e46c6e3c88ade7ce7d09161314c73b22c74cd934579008bc1",
+          "raw_robot_row_sha256": "f767352ebd76237bea984d00fc70cae97e0647103a4c37846813a370a3cf7a70",
+          "raw_pilot_row_sha256": "a42590e57133962c42be14d971be1b1e36a2079009e9e7ba4540fe46efc2792d"
+        },
+        "61": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 23,
+          "pilot_index": 23,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "463fb8f8b404a4e1728562f6d0fe327fa5268d3fe2fcd330ee068bc564007736",
+          "raw_robot_row_sha256": "a86b06bfb0055e8adeb5bad703bfc7bed8ae09f3ec5c3ab9b25ed44386ad4594",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "62": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 22,
+          "pilot_index": 22,
+          "HP": 470,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "2570126e0b66c748ff21b8bf4e082ca8b0503782d6db6b9a86ba85df5eac6ea0",
+          "raw_robot_row_sha256": "463c3c6534aa4a5f6c948928162d5a5bad627935ffaf78d6e1faf194920c7a71",
+          "raw_pilot_row_sha256": "45673c0aea9b2b9aa60ecd7de24a4ebb004f7c4f6caff4396d67e73be7b8ace4"
+        },
+        "63": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 21,
+          "pilot_index": 21,
+          "HP": 474,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "4ae39086144dc1009f2521b7966726f739a9f7cb8cf1fc73f61b883233ab4c09",
+          "raw_robot_row_sha256": "ea77b01807dc1f85eae6d75a89ea228e67f9fb1d0909532c5f85bb233a852f90",
+          "raw_pilot_row_sha256": "27878d2a988cf25e63acb5fa090f15c2c694231e2511337a69b728cc774b79d2"
+        },
+        "64": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 20,
+          "pilot_index": 20,
+          "HP": 800,
+          "EN": 93,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "bcd17d6b724a610a5a47b2453bd187799af659b9346d4b25546eaacb39f72ac5",
+          "raw_robot_row_sha256": "2a6426d3d3364328bdaf10bd8fcbbdf3e8aa28837754dee8eda6e41daf05a536",
+          "raw_pilot_row_sha256": "321446dd6676072c736668bdcb45e09c36da720bddf473b6bedfb1067622beb4"
+        },
+        "65": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 19,
+          "pilot_index": 19,
+          "HP": 800,
+          "EN": 94,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "31c2420458cc7d06f975c27fc41d337f0c7257b4f70b7619527535bc9f6502bb",
+          "raw_robot_row_sha256": "2d0ddb654bf6e04c1b3bcd5b05c61b7c75d51c04f74825a068db4fde7f23caa8",
+          "raw_pilot_row_sha256": "818f34a594b8fb247ec17486fd404550d74138a2a1a71ae67d6eaf25e550b1e4"
+        },
+        "66": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 18,
+          "pilot_index": 18,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 8,
+          "morale": 104,
+          "actor_row_sha256": "e9e66d9f0eee1ccd5dff6f236166057f8a2b43a5603708699a801648c27797fc",
+          "raw_robot_row_sha256": "651603cd17fd2bfceecc33c5cb8e9ee76f2e480976965b9df2b4f72484b813e8",
+          "raw_pilot_row_sha256": "46a697848797d07a692584a61069d6bb19264b64479da949353e4ee91745cfda"
+        },
+        "67": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 17,
+          "pilot_index": 17,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 9,
+          "morale": 107,
+          "actor_row_sha256": "74f69ca8e705c083b095ccfd8026fa292c61b65bde2ccf1b0963f8a16623ff8f",
+          "raw_robot_row_sha256": "220b93aae15e6a2177deade05d9df16f2f3e5aa3780ae5094ad64ee19651b083",
+          "raw_pilot_row_sha256": "faba3d297bb195fc4a7282ec46f6b85d1f22f96de29ebf800b525258b617be46"
+        },
+        "68": {
+          "ammo_resource_row_sha256": "16e5e46a8aa9d7eb8abd9b6bd0f6068930c71ade806a50df68625e26d71b30b3",
+          "raw_index": 16,
+          "pilot_index": 16,
+          "HP": 1100,
+          "EN": 68,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 104,
+          "actor_row_sha256": "fcb99f29576c0eb7e93d25054c0c04e62268df4bc62c0a2b9863abb862b9a15f",
+          "raw_robot_row_sha256": "3c0c78ec895cd22bc84da72d3d187e0f8a258be93d590561fa2d08ddbcc35dcb",
+          "raw_pilot_row_sha256": "efa901fe52a531668c189f081bb51d683d8ee56c7d60e5433808ea69665b2644"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        0,
+        255
+      ],
+      "selected_actions": [
+        1,
+        252
+      ],
+      "result_records": [
+        [
+          35,
+          140,
+          140
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147552515,
+        "depth": 0,
+        "opcode": 132
+      }
+    },
+    "cold": {
+      "actors": {
+        "0": {
+          "ammo_resource_row_sha256": "407cd56907916e620bcd97bcb0191ed322890a5fd1f9169fe4223c4c7b3e11ac",
+          "raw_index": 1,
+          "pilot_index": 1,
+          "HP": 3000,
+          "EN": 225,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 100,
+          "actor_row_sha256": "75564d130c1ab06e4d5f6291e5d806eb38712e5aeb04e638ed2df5b754f707fe",
+          "raw_robot_row_sha256": "bb24b4fb17a452f98a0d758ca8ec3428d734155dfea8febf13ab1a969db6a24e",
+          "raw_pilot_row_sha256": "bbee43ba0b9468dc5fc067aa72502f3a44096b42ac785a39dafc7ba2cb8f4908"
+        },
+        "1": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 0,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 113,
+          "actor_row_sha256": "39054bdd0a61f41c5042064c82dbbd42723dffbb749dd5996bdfbe9a502e6ab5",
+          "raw_robot_row_sha256": "c747c0e5d5b4ede52e117637d0910a7ac237c42c0d5be2e9e59f9da959d62bdc",
+          "raw_pilot_row_sha256": "7ed334ecdbe057fa261c2b4a398629ed3bd854c710768d7a06f1c7ae7e6fd465"
+        },
+        "6": {
+          "ammo_resource_row_sha256": "ee997f338ef4f418bc5b71eb96431694edd461b15387a58b2f17b3459276b957",
+          "raw_index": 7,
+          "pilot_index": 7,
+          "HP": 1522,
+          "EN": 120,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 102,
+          "actor_row_sha256": "ace93be702432929cccabb8e01dc80d2691afcd61ff1bbc89f48eb2154b11272",
+          "raw_robot_row_sha256": "52ace0da01d74f437ed39e496e19508a04149a4ae42f700a2d56ef8f7a368817",
+          "raw_pilot_row_sha256": "baeee0772213f97cc8c3a5fca1cea162a48c5c5ec9cbdb79d376a889560d98cf"
+        },
+        "8": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 10,
+          "pilot_index": 10,
+          "HP": 0,
+          "EN": 80,
+          "level": 1,
+          "EXP_debt_raw": 500,
+          "kills": 0,
+          "morale": 106,
+          "actor_row_sha256": "7436debe7f69da271368f9dda71dd4360aa1747dbebfa2348d02c0476023c71b",
+          "raw_robot_row_sha256": "2fb87c7c9b6142503386f5b2cf3cf5f4ea0bbed24af48c912ea418530089020c",
+          "raw_pilot_row_sha256": "a3e30c5acbfce5856d9579d83884fda0946a72b7da13d7290d90beb448069080"
+        },
+        "9": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 8,
+          "pilot_index": 8,
+          "HP": 0,
+          "EN": 80,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 106,
+          "actor_row_sha256": "3e5cc4e3787f6f02e1b18a53a8e1becdc423081408d5889993ce9f312d3f9e9d",
+          "raw_robot_row_sha256": "fb5ab97e645b34f4d7515f2121d4ff41b8b8a7e2560d690da48c06c2e4238cd5",
+          "raw_pilot_row_sha256": "3778f0ab8dca192ed462fc29d284a79d739771257f4ae6236634bb157d87f7dc"
+        },
+        "10": {
+          "ammo_resource_row_sha256": "8cacadb24eb0846c47c47c7c6215b1b5e76762a3a06c00f59ff935f3b48bc3f5",
+          "raw_index": 0,
+          "pilot_index": 0,
+          "HP": 1500,
+          "EN": 100,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 100,
+          "actor_row_sha256": "084a8df08de96698af6d559e30b82b64815982205c65bfb7da22539ce7426e4d",
+          "raw_robot_row_sha256": "f5f61f540436016b88e458913964420a4c2906098470eec0dd870b1d09cfde20",
+          "raw_pilot_row_sha256": "d8f0a6f60d7d2104ae9e1ab804a126c0b46584ca95424812921e9a599d17c80c"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 105,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "00a12b91d015f07ed5542ddcef47e6771b429bc4a56d91ba9f0eeea30ff9296d"
+        },
+        "59": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 25,
+          "pilot_index": 25,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "fd86ca33199de85c0dee9d415e7f4847a62648c7e1b02fe26d23b8d895f43afd",
+          "raw_robot_row_sha256": "1934e913c6331e627e7e1c51c91e94cb9300d576588d7dc01b40faeb55be80e6",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "60": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 24,
+          "pilot_index": 24,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 13,
+          "morale": 107,
+          "actor_row_sha256": "89c908a4f1c7df7e46c6e3c88ade7ce7d09161314c73b22c74cd934579008bc1",
+          "raw_robot_row_sha256": "f767352ebd76237bea984d00fc70cae97e0647103a4c37846813a370a3cf7a70",
+          "raw_pilot_row_sha256": "a42590e57133962c42be14d971be1b1e36a2079009e9e7ba4540fe46efc2792d"
+        },
+        "61": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 23,
+          "pilot_index": 23,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "463fb8f8b404a4e1728562f6d0fe327fa5268d3fe2fcd330ee068bc564007736",
+          "raw_robot_row_sha256": "a86b06bfb0055e8adeb5bad703bfc7bed8ae09f3ec5c3ab9b25ed44386ad4594",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "62": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 22,
+          "pilot_index": 22,
+          "HP": 470,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "2570126e0b66c748ff21b8bf4e082ca8b0503782d6db6b9a86ba85df5eac6ea0",
+          "raw_robot_row_sha256": "463c3c6534aa4a5f6c948928162d5a5bad627935ffaf78d6e1faf194920c7a71",
+          "raw_pilot_row_sha256": "45673c0aea9b2b9aa60ecd7de24a4ebb004f7c4f6caff4396d67e73be7b8ace4"
+        },
+        "63": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 21,
+          "pilot_index": 21,
+          "HP": 474,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "4ae39086144dc1009f2521b7966726f739a9f7cb8cf1fc73f61b883233ab4c09",
+          "raw_robot_row_sha256": "ea77b01807dc1f85eae6d75a89ea228e67f9fb1d0909532c5f85bb233a852f90",
+          "raw_pilot_row_sha256": "27878d2a988cf25e63acb5fa090f15c2c694231e2511337a69b728cc774b79d2"
+        },
+        "64": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 20,
+          "pilot_index": 20,
+          "HP": 800,
+          "EN": 93,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "bcd17d6b724a610a5a47b2453bd187799af659b9346d4b25546eaacb39f72ac5",
+          "raw_robot_row_sha256": "2a6426d3d3364328bdaf10bd8fcbbdf3e8aa28837754dee8eda6e41daf05a536",
+          "raw_pilot_row_sha256": "321446dd6676072c736668bdcb45e09c36da720bddf473b6bedfb1067622beb4"
+        },
+        "65": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 19,
+          "pilot_index": 19,
+          "HP": 800,
+          "EN": 94,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "31c2420458cc7d06f975c27fc41d337f0c7257b4f70b7619527535bc9f6502bb",
+          "raw_robot_row_sha256": "2d0ddb654bf6e04c1b3bcd5b05c61b7c75d51c04f74825a068db4fde7f23caa8",
+          "raw_pilot_row_sha256": "818f34a594b8fb247ec17486fd404550d74138a2a1a71ae67d6eaf25e550b1e4"
+        },
+        "66": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 18,
+          "pilot_index": 18,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 8,
+          "morale": 104,
+          "actor_row_sha256": "e9e66d9f0eee1ccd5dff6f236166057f8a2b43a5603708699a801648c27797fc",
+          "raw_robot_row_sha256": "651603cd17fd2bfceecc33c5cb8e9ee76f2e480976965b9df2b4f72484b813e8",
+          "raw_pilot_row_sha256": "46a697848797d07a692584a61069d6bb19264b64479da949353e4ee91745cfda"
+        },
+        "67": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 17,
+          "pilot_index": 17,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 9,
+          "morale": 107,
+          "actor_row_sha256": "74f69ca8e705c083b095ccfd8026fa292c61b65bde2ccf1b0963f8a16623ff8f",
+          "raw_robot_row_sha256": "220b93aae15e6a2177deade05d9df16f2f3e5aa3780ae5094ad64ee19651b083",
+          "raw_pilot_row_sha256": "faba3d297bb195fc4a7282ec46f6b85d1f22f96de29ebf800b525258b617be46"
+        },
+        "68": {
+          "ammo_resource_row_sha256": "16e5e46a8aa9d7eb8abd9b6bd0f6068930c71ade806a50df68625e26d71b30b3",
+          "raw_index": 16,
+          "pilot_index": 16,
+          "HP": 1100,
+          "EN": 68,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 104,
+          "actor_row_sha256": "fcb99f29576c0eb7e93d25054c0c04e62268df4bc62c0a2b9863abb862b9a15f",
+          "raw_robot_row_sha256": "3c0c78ec895cd22bc84da72d3d187e0f8a258be93d590561fa2d08ddbcc35dcb",
+          "raw_pilot_row_sha256": "efa901fe52a531668c189f081bb51d683d8ee56c7d60e5433808ea69665b2644"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        0,
+        0
+      ],
+      "selected_actions": [
+        0,
+        0
+      ],
+      "result_records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147552515,
+        "depth": 0,
+        "opcode": 132
+      }
+    },
+    "continued": {
+      "actors": {
+        "0": {
+          "ammo_resource_row_sha256": "407cd56907916e620bcd97bcb0191ed322890a5fd1f9169fe4223c4c7b3e11ac",
+          "raw_index": 1,
+          "pilot_index": 1,
+          "HP": 3000,
+          "EN": 225,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 100,
+          "actor_row_sha256": "75564d130c1ab06e4d5f6291e5d806eb38712e5aeb04e638ed2df5b754f707fe",
+          "raw_robot_row_sha256": "bb24b4fb17a452f98a0d758ca8ec3428d734155dfea8febf13ab1a969db6a24e",
+          "raw_pilot_row_sha256": "bbee43ba0b9468dc5fc067aa72502f3a44096b42ac785a39dafc7ba2cb8f4908"
+        },
+        "1": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 0,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 113,
+          "actor_row_sha256": "39054bdd0a61f41c5042064c82dbbd42723dffbb749dd5996bdfbe9a502e6ab5",
+          "raw_robot_row_sha256": "c747c0e5d5b4ede52e117637d0910a7ac237c42c0d5be2e9e59f9da959d62bdc",
+          "raw_pilot_row_sha256": "7ed334ecdbe057fa261c2b4a398629ed3bd854c710768d7a06f1c7ae7e6fd465"
+        },
+        "6": {
+          "ammo_resource_row_sha256": "ee997f338ef4f418bc5b71eb96431694edd461b15387a58b2f17b3459276b957",
+          "raw_index": 7,
+          "pilot_index": 7,
+          "HP": 1522,
+          "EN": 120,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 102,
+          "actor_row_sha256": "ace93be702432929cccabb8e01dc80d2691afcd61ff1bbc89f48eb2154b11272",
+          "raw_robot_row_sha256": "52ace0da01d74f437ed39e496e19508a04149a4ae42f700a2d56ef8f7a368817",
+          "raw_pilot_row_sha256": "baeee0772213f97cc8c3a5fca1cea162a48c5c5ec9cbdb79d376a889560d98cf"
+        },
+        "8": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 10,
+          "pilot_index": 10,
+          "HP": 0,
+          "EN": 80,
+          "level": 1,
+          "EXP_debt_raw": 500,
+          "kills": 0,
+          "morale": 106,
+          "actor_row_sha256": "7436debe7f69da271368f9dda71dd4360aa1747dbebfa2348d02c0476023c71b",
+          "raw_robot_row_sha256": "2fb87c7c9b6142503386f5b2cf3cf5f4ea0bbed24af48c912ea418530089020c",
+          "raw_pilot_row_sha256": "a3e30c5acbfce5856d9579d83884fda0946a72b7da13d7290d90beb448069080"
+        },
+        "9": {
+          "ammo_resource_row_sha256": "60daa3a5f7dbfa200f8c82840ecf5b42640b70f3b7218a4c6bbd67db542e75a4",
+          "raw_index": 8,
+          "pilot_index": 8,
+          "HP": 0,
+          "EN": 80,
+          "level": 2,
+          "EXP_debt_raw": 500,
+          "kills": 2,
+          "morale": 106,
+          "actor_row_sha256": "3e5cc4e3787f6f02e1b18a53a8e1becdc423081408d5889993ce9f312d3f9e9d",
+          "raw_robot_row_sha256": "fb5ab97e645b34f4d7515f2121d4ff41b8b8a7e2560d690da48c06c2e4238cd5",
+          "raw_pilot_row_sha256": "3778f0ab8dca192ed462fc29d284a79d739771257f4ae6236634bb157d87f7dc"
+        },
+        "10": {
+          "ammo_resource_row_sha256": "8cacadb24eb0846c47c47c7c6215b1b5e76762a3a06c00f59ff935f3b48bc3f5",
+          "raw_index": 0,
+          "pilot_index": 0,
+          "HP": 1500,
+          "EN": 100,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 100,
+          "actor_row_sha256": "084a8df08de96698af6d559e30b82b64815982205c65bfb7da22539ce7426e4d",
+          "raw_robot_row_sha256": "f5f61f540436016b88e458913964420a4c2906098470eec0dd870b1d09cfde20",
+          "raw_pilot_row_sha256": "d8f0a6f60d7d2104ae9e1ab804a126c0b46584ca95424812921e9a599d17c80c"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 105,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "00a12b91d015f07ed5542ddcef47e6771b429bc4a56d91ba9f0eeea30ff9296d"
+        },
+        "59": {
+          "ammo_resource_row_sha256": "7ef175d8132d8b6c69ae9c8058b90c3385e55cf70ad463f5b209c87764f32598",
+          "raw_index": 25,
+          "pilot_index": 25,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "fd86ca33199de85c0dee9d415e7f4847a62648c7e1b02fe26d23b8d895f43afd",
+          "raw_robot_row_sha256": "1934e913c6331e627e7e1c51c91e94cb9300d576588d7dc01b40faeb55be80e6",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "60": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 24,
+          "pilot_index": 24,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 13,
+          "morale": 107,
+          "actor_row_sha256": "89c908a4f1c7df7e46c6e3c88ade7ce7d09161314c73b22c74cd934579008bc1",
+          "raw_robot_row_sha256": "f767352ebd76237bea984d00fc70cae97e0647103a4c37846813a370a3cf7a70",
+          "raw_pilot_row_sha256": "a42590e57133962c42be14d971be1b1e36a2079009e9e7ba4540fe46efc2792d"
+        },
+        "61": {
+          "ammo_resource_row_sha256": "ba2ff2cbe4067a30b19b66a90e13b139f77af1e3c62c430b7f5a50640d62aed8",
+          "raw_index": 23,
+          "pilot_index": 23,
+          "HP": 1800,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 104,
+          "actor_row_sha256": "463fb8f8b404a4e1728562f6d0fe327fa5268d3fe2fcd330ee068bc564007736",
+          "raw_robot_row_sha256": "a86b06bfb0055e8adeb5bad703bfc7bed8ae09f3ec5c3ab9b25ed44386ad4594",
+          "raw_pilot_row_sha256": "77107d7cef31f08176692f41381c8da07fc07b2a117390efa71c51280fd3cb59"
+        },
+        "62": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 22,
+          "pilot_index": 22,
+          "HP": 470,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "2570126e0b66c748ff21b8bf4e082ca8b0503782d6db6b9a86ba85df5eac6ea0",
+          "raw_robot_row_sha256": "463c3c6534aa4a5f6c948928162d5a5bad627935ffaf78d6e1faf194920c7a71",
+          "raw_pilot_row_sha256": "45673c0aea9b2b9aa60ecd7de24a4ebb004f7c4f6caff4396d67e73be7b8ace4"
+        },
+        "63": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 21,
+          "pilot_index": 21,
+          "HP": 474,
+          "EN": 100,
+          "level": 4,
+          "EXP_debt_raw": 500,
+          "kills": 7,
+          "morale": 108,
+          "actor_row_sha256": "4ae39086144dc1009f2521b7966726f739a9f7cb8cf1fc73f61b883233ab4c09",
+          "raw_robot_row_sha256": "ea77b01807dc1f85eae6d75a89ea228e67f9fb1d0909532c5f85bb233a852f90",
+          "raw_pilot_row_sha256": "27878d2a988cf25e63acb5fa090f15c2c694231e2511337a69b728cc774b79d2"
+        },
+        "64": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 20,
+          "pilot_index": 20,
+          "HP": 800,
+          "EN": 93,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "bcd17d6b724a610a5a47b2453bd187799af659b9346d4b25546eaacb39f72ac5",
+          "raw_robot_row_sha256": "2a6426d3d3364328bdaf10bd8fcbbdf3e8aa28837754dee8eda6e41daf05a536",
+          "raw_pilot_row_sha256": "321446dd6676072c736668bdcb45e09c36da720bddf473b6bedfb1067622beb4"
+        },
+        "65": {
+          "ammo_resource_row_sha256": "7713eb09e2ddbb4097ccf117281f7ac3bd50f0237cfb2aecb3d313d5a1dd1421",
+          "raw_index": 19,
+          "pilot_index": 19,
+          "HP": 800,
+          "EN": 94,
+          "level": 6,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 104,
+          "actor_row_sha256": "31c2420458cc7d06f975c27fc41d337f0c7257b4f70b7619527535bc9f6502bb",
+          "raw_robot_row_sha256": "2d0ddb654bf6e04c1b3bcd5b05c61b7c75d51c04f74825a068db4fde7f23caa8",
+          "raw_pilot_row_sha256": "818f34a594b8fb247ec17486fd404550d74138a2a1a71ae67d6eaf25e550b1e4"
+        },
+        "66": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 18,
+          "pilot_index": 18,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 8,
+          "morale": 104,
+          "actor_row_sha256": "e9e66d9f0eee1ccd5dff6f236166057f8a2b43a5603708699a801648c27797fc",
+          "raw_robot_row_sha256": "651603cd17fd2bfceecc33c5cb8e9ee76f2e480976965b9df2b4f72484b813e8",
+          "raw_pilot_row_sha256": "46a697848797d07a692584a61069d6bb19264b64479da949353e4ee91745cfda"
+        },
+        "67": {
+          "ammo_resource_row_sha256": "c4397568afbb8d210375538deee067449e1f09f55c52349d757cc97c86eef459",
+          "raw_index": 17,
+          "pilot_index": 17,
+          "HP": 1100,
+          "EN": 70,
+          "level": 5,
+          "EXP_debt_raw": 500,
+          "kills": 9,
+          "morale": 107,
+          "actor_row_sha256": "74f69ca8e705c083b095ccfd8026fa292c61b65bde2ccf1b0963f8a16623ff8f",
+          "raw_robot_row_sha256": "220b93aae15e6a2177deade05d9df16f2f3e5aa3780ae5094ad64ee19651b083",
+          "raw_pilot_row_sha256": "faba3d297bb195fc4a7282ec46f6b85d1f22f96de29ebf800b525258b617be46"
+        },
+        "68": {
+          "ammo_resource_row_sha256": "16e5e46a8aa9d7eb8abd9b6bd0f6068930c71ade806a50df68625e26d71b30b3",
+          "raw_index": 16,
+          "pilot_index": 16,
+          "HP": 1100,
+          "EN": 68,
+          "level": 8,
+          "EXP_debt_raw": 500,
+          "kills": 14,
+          "morale": 104,
+          "actor_row_sha256": "fcb99f29576c0eb7e93d25054c0c04e62268df4bc62c0a2b9863abb862b9a15f",
+          "raw_robot_row_sha256": "3c0c78ec895cd22bc84da72d3d187e0f8a258be93d590561fa2d08ddbcc35dcb",
+          "raw_pilot_row_sha256": "efa901fe52a531668c189f081bb51d683d8ee56c7d60e5433808ea69665b2644"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        0,
+        0
+      ],
+      "selected_actions": [
+        0,
+        0
+      ],
+      "result_records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147552515,
+        "depth": 0,
+        "opcode": 132
+      }
+    }
+  },
+  "equal": {
+    "action_resource_byte": true,
+    "money": true,
+    "money_aggregate": true,
+    "experience_aggregate": true,
+    "actor_persistent_fields_except_ammo": {
+      "0": true,
+      "1": true,
+      "6": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "58": true,
+      "59": true,
+      "60": true,
+      "61": true,
+      "62": true,
+      "63": true,
+      "64": true,
+      "65": true,
+      "66": true,
+      "67": true,
+      "68": true
+    },
+    "ammo_rows": {
+      "0": true,
+      "1": false,
+      "6": true,
+      "8": false,
+      "9": false,
+      "10": true,
+      "58": true,
+      "59": true,
+      "60": true,
+      "61": true,
+      "62": true,
+      "63": true,
+      "64": true,
+      "65": true,
+      "66": true,
+      "67": true,
+      "68": true
+    }
+  },
+  "runs": {
+    "save": {
+      "runtime_exit": 0,
+      "harness_exit": 0,
+      "load_requests": [
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "load",
+            "slot": 6
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "load",
+            "slot": 6
+          }
+        }
+      ],
+      "control_receipts": [
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 0,
+            "pending": 0,
+            "last_ok": 0,
+            "last_op": "save",
+            "last_slot": -1
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "load",
+            "slot": 6
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "load",
+            "slot": 6
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 2,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/before-menu.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/before-menu.png",
+            "staged": true,
+            "seq": 0
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/phase-menu.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/phase-menu.png",
+            "staged": true,
+            "seq": 1
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65471,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-selected.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-selected.png",
+            "staged": true,
+            "seq": 2
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-ui.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-ui.png",
+            "staged": true,
+            "seq": 3
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-confirmed.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-confirmed.png",
+            "staged": true,
+            "seq": 4
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/system-created.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/system-created.png",
+            "staged": true,
+            "seq": 5
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-progress.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/save-progress.png",
+            "staged": true,
+            "seq": 6
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 3,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        }
+      ],
+      "launch_command": [
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_b9_continuation_v4_candidate",
+        "--renderer",
+        "software",
+        "--game",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/project/game.toml",
+        "--bios",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/bios/openbios.bin",
+        "--disc",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/input/disc/SRW3_UI_20261013.cue",
+        "--memcard-dir",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run145-v4-ingame-save/saves",
+        "--debug-port",
+        "4545"
+      ],
+      "runtime_log_sha256": "c8d56973304cc9a5fd0a0c1f1ce89a8f2f587234754129de687d1746516a1b93",
+      "card1_sha256": "a0d21884b1998f2ee2dcf295bc7c1671ab4a1a4b3fd4c73b300a364f5ede1c16"
+    },
+    "cold": {
+      "runtime_exit": 0,
+      "harness_exit": 0,
+      "load_requests": [],
+      "control_receipts": [
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 0,
+            "pending": 0,
+            "last_ok": 0,
+            "last_op": "save",
+            "last_slot": -1
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-boot.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-boot.png",
+            "staged": true,
+            "seq": 0
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title.png",
+            "staged": true,
+            "seq": 1
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-after-circle.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-after-circle.png",
+            "staged": true,
+            "seq": 2
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-ready.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-ready.png",
+            "staged": true,
+            "seq": 3
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-final.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-final.png",
+            "staged": true,
+            "seq": 4
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65527,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/after-start.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/after-start.png",
+            "staged": true,
+            "seq": 5
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65527,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 1
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-menu.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-menu.png",
+            "staged": true,
+            "seq": 6
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65527,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-menu2.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/title-menu2.png",
+            "staged": true,
+            "seq": 7
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65503,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-selected.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-selected.png",
+            "staged": true,
+            "seq": 8
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-menu.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-menu.png",
+            "staged": true,
+            "seq": 9
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-menu-ready.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/load-menu-ready.png",
+            "staged": true,
+            "seq": 10
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 49151,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/back-title.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/back-title.png",
+            "staged": true,
+            "seq": 11
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65503,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65503,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continue-selected.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continue-selected.png",
+            "staged": true,
+            "seq": 12
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continue-load.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continue-load.png",
+            "staged": true,
+            "seq": 13
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continued-map.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/continued-map.png",
+            "staged": true,
+            "seq": 14
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 1,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65503,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 2,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-right.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-right.png",
+            "staged": true,
+            "seq": 15
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 57343,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "present_shot",
+          "arguments": {
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-menu.png"
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/cold-menu.png",
+            "staged": true,
+            "seq": 16
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 3,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 49151,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "press",
+          "arguments": {
+            "buttons": 65535,
+            "frames": 8
+          },
+          "response": {
+            "id": 1,
+            "ok": true
+          }
+        },
+        {
+          "command": "savestate",
+          "arguments": {
+            "op": "save",
+            "slot": 10
+          },
+          "response": {
+            "id": 1,
+            "ok": true,
+            "op": "save",
+            "slot": 10
+          }
+        },
+        {
+          "command": "savestate_status",
+          "arguments": {},
+          "response": {
+            "id": 1,
+            "ok": true,
+            "generation": 4,
+            "pending": 0,
+            "last_ok": 1,
+            "last_op": "save",
+            "last_slot": 10
+          }
+        }
+      ],
+      "launch_command": [
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/runtime-v8-restored/SRW3_UI_b9_continuation_v4_candidate",
+        "--renderer",
+        "software",
+        "--game",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/project/game.toml",
+        "--bios",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/upstream/psxrecomp-53a057f548cd1f93f1b4d8300caaeded72f4160d/bios/openbios.bin",
+        "--disc",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/input/disc/SRW3_UI_20261013.cue",
+        "--memcard-dir",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/run146-v4-ingame-cold/saves",
+        "--debug-port",
+        "4546"
+      ],
+      "runtime_log_sha256": "a7a57a93bbbb92838e50e655b61de1b7d399a8ec5dae002e16b2e3395ec01cac",
+      "card1_sha256": "a0d21884b1998f2ee2dcf295bc7c1671ab4a1a4b3fd4c73b300a364f5ede1c16"
+    }
+  },
+  "original_hashes": {
+    "private/run144-zero-full-phase-v4/player-map-continued.pst": "4d816738dc3001762ddc64204cfc74d6a7a93b874530482fc74fe54f3a3371f1",
+    "private/run144-zero-full-phase-v4/saves/card1.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8",
+    "private/run144-zero-full-phase-v4/saves/card2.mcd": "7706c7d43edaf8cb7618e574f03457105153e3bdc196db803a600ad96a8f58e8",
+    "build/runtime-v8-restored/SRW3_UI_b9_continuation_v4_candidate": "7b34ae0cb8df86cc007b91279670af626aa0814daad6f07561e114f46fa2401d",
+    "public/recovery-build-20261019/control.py": "5dd661bc757e417bd34f896f76274b840b48527600127361ce1d94675fd054b0"
+  },
+  "turn_ui_before_after": 7,
+  "ui": [
+    "Save confirmation",
+    "Create system data",
+    "Save completed; continue game?",
+    "coldboot title Load slots empty",
+    "title Continue",
+    "same MAP",
+    "cursor right",
+    "phase menu turn7 funds1000",
+    "cancel to MAP"
+  ],
+  "limits": [
+    "Withdrawn actors1/8/9 ammo row hashes differ; no blanket resource/fullRAM equality",
+    "Battle participants/actions/result scratch differ and are not claimed persistent",
+    "Single normal quit response emu busy or frozen, but runtime and harness both exit0; no duplicate quit",
+    "No candidate source change or new full host suite; existing v4 binary tested",
+    "No whole campaign, physical audio, ARM64, ordinary numbered save or secondzero claim"
+  ],
+  "withdrawn_ammo_explanation": {
+    "status": "source_consistent_not_dynamic_last_writer_proof",
+    "actors": [
+      1,
+      8,
+      9
+    ],
+    "saved_and_cold_word4": "30FFFF10",
+    "save": "8006CD3C..CDE8 skips actor byte0==FF or word+4 bit10000000, emits FF terminator instead of ammo row",
+    "load": "8006C888..C89C clears data+10A length534 hex; C8B4..C8F8 FF skips destination18 leaving zero",
+    "differences": {
+      "1": "04 04 04 -> zero",
+      "8": "05 08 -> zero",
+      "9": "05 08 -> zero"
+    },
+    "raw_ammo_equal": false
+  }
+}

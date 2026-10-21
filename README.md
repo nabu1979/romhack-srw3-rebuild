@@ -170,8 +170,12 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲー
 
 ### v4 第二撤退siteの限定修正
 
-上記 v3 の Getter 撤退後 `return_depth` は、原 B9 呼出しの第二の固定siteに認証範囲が不足していたためでした。v4 は GM/Getter の2siteを初回認証で固定する有限leaseを追加し、相互差替えを拒否します。全 O2/UBSan/ASanで Binding15,974＋Machine69,830試験通過。run143 は元計算 lethal42/134→Getter台詞→元commit→次反応まで通過、exit0。ただし run141 の□はミス、run142 の○は撃墜という不一致を保持しています。同結果となった143/142の比較は後選択された条件付き結果であり、一般○□同等性やRNG無影響を意味しません。`hp-pair-checkpoint/b9-continuation-v4` に source・全試行・制約を保存。初期zeroから敵phase完了は run144 で検証中、未完です。最新 binary はローカル、旧 Drive ZIP は変更していません。
+上記 v3 の Getter 撤退後 `return_depth` は、原 B9 呼出しの第二の固定siteに認証範囲が不足していたためでした。v4 は GM/Getter の2siteを初回認証で固定する有限leaseを追加し、相互差替えを拒否します。全 O2/UBSan/ASanで Binding15,974＋Machine69,830試験通過。run143 は元計算 lethal42/134→Getter台詞→元commit→次反応まで通過、exit0。ただし run141 の□はミス、run142 の○は撃墜という不一致を保持しています。同結果となった143/142の比較は後選択された条件付き結果であり、一般○□同等性やRNG無影響を意味しません。`hp-pair-checkpoint/b9-continuation-v4` に source・全試行・制約を保存。初期zeroから敵phase完了は下記run144で検証済みです。最新 binary はローカル、旧 Drive ZIP は変更していません。
 
 ### 観測した敵phaseを完走（run144）
 
-v4で初期zeroからreloadなしに元commit11回、GM/Getterの撤退台詞と次□の受付を通過し、次player MAPへ帰還しました。画面ターン7、カーソル左右・機体コマンド・phaseメニュー・キャンセル後VM80010D03/depth0を確認。pool/metadata復元各4回、runtime/harness exit0、token_failure none。独立読取検証済み。最後の監査completed10を11と読み替えず、全phaseの通常○対照・全RNG・全campaign成功は未主張です。Getterは原計算でHP0となったため、このbranchから同じpairの2回目zeroは未検証。詳細は `V4_FULL_PHASE.json` とv4 README。次の採用前確認はゲーム内save/cold-load・実機ARM64等で、音は本人指定により後回しです。
+v4で初期zeroからreloadなしに元commit11回、GM/Getterの撤退台詞と次□の受付を通過し、次player MAPへ帰還しました。画面ターン7、カーソル左右・機体コマンド・phaseメニュー・キャンセル後VM80010D03/depth0を確認。pool/metadata復元各4回、runtime/harness exit0、token_failure none。独立読取検証済み。最後の監査completed10を11と読み替えず、全phaseの通常○対照・全RNG・全campaign成功は未主張です。Getterは原計算でHP0となったため、このbranchから同じpairの2回目zeroは未検証。詳細は `V4_FULL_PHASE.json` とv4 README。ゲーム内中断保存/cold-Continueは下記で検証し、実機ARM64等は未検証、音は本人指定により後回しです。
+
+### ゲーム内中断保存からcoldboot再開（run145/146）
+
+専用空カードへ通常MAP「セーブ」を実行し、保存完了と正常終了後、そのカードだけを新processへ複製しました。PST読込みなしでタイトル「コンティニュー」からturn7のMAPへ復帰し、通常カーソル・phaseメニュー・取消を確認。資金/EXP/17機HP・EN・pilot/robot状態は一致。撤退済3機の弾数行は不一致を保持し、原saveの撤退行省略とload時zero初期化に整合すると源コードで確認しました。通常「ロード」の番号付き枠は空であり、今回の証拠は中断保存/Continueに限定します。両runtime/harness exit0、単一quit応答のbusyは別記。詳細はv4のV4_SAVE_COLD.json。最新binaryはlocal、旧Drive ZIP不変、ARM64/全campaign/第二zero/可聴音は未検証です。

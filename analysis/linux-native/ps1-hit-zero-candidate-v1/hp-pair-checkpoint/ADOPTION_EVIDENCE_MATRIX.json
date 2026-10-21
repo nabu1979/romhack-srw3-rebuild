@@ -1,6 +1,6 @@
 {
   "scope": "Candidate adoption evidence matrix, not full project completion",
-  "as_of_utc": "2026-10-21T13:30:00Z",
+  "as_of_utc": "2026-10-21T13:51:00Z",
   "candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
   "items": [
     {
@@ -35,8 +35,9 @@
     },
     {
       "condition": "Latest candidate in-game save and cold-load continuation",
-      "status": "not_yet_verified",
-      "limits": "PST readback/reload is not in-game save compatibility"
+      "status": "passed_bounded_suspend_save_cold_continue",
+      "limits": "Not numbered scenario-save; no allRAM equality",
+      "evidence": "runs145-146; noPST coldboot Continue, turn7/17actor persistentfields/resources and MAPcontrols; withdrawn ammo false source-consistent omission"
     },
     {
       "condition": "All combat types, all future RNG/campaign states",
