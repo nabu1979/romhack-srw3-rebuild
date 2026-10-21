@@ -17,4 +17,4 @@
 実際の再現では同じ private recovery root の private/zero-hit-candidate にこの overlay を置く。build_candidate.py と run_contract_tests.sh はその配置および既存の pinned dependencies、build metadata、非公開 fixture を前提とする。GitHub のこのディレクトリだけで実行できるとは主張しない。INTEGRATION_STATUS.md は23:37 UTC時点の観測記録で、当時の未公開記述を含む。現在の保存状態は本 README が優先する。
 
 ## 次に必要な検証
-現候補のactions `[1,2]`・primary flags3・renderer条件を満たす入力が到達可能か、flag bit0生成とビーム効果の整合を先に確認する。今回のactions `[1,251]`・flags `[2,0]`は適用外であり、admissionを広げて成功扱いしない。適合場面が得られたら通常経路との結果・資源・表示終了・入力復帰・音声を比較する。原本と区別した入力だけの制御fixtureは自然進行の証拠とせず、結果・フラグ・RNGの直接改変で成功を作らない。有限な静的条件調査は NATURAL_ZERO_CONDITIONS.md を参照。SFC仕様移植やmissの追加探索、全機体・全話の無制限な探索へ拡張しない。
+有限静的照合では既存武器tableの1331構造entriesにbeamとbit0を同時に持つ武器がなく、確認した構築経路でbeamバリア0と候補primary flags3は不整合だった（上記制御入力試験の追記参照）。次は別の実計算0経路の適合性を確認するか、beam effect対応を別設計として検証する判断が必要で、後半セーブ待ちだけでは解決しない。今回のactions `[1,251]`・flags `[2,0]`は適用外であり、admissionを広げて成功扱いしない。適合場面が得られたら通常経路との結果・資源・表示終了・入力復帰・音声を比較する。原本と区別した入力だけの制御fixtureは自然進行の証拠とせず、結果・フラグ・RNGの直接改変で成功を作らない。有限な静的条件調査は NATURAL_ZERO_CONDITIONS.md を参照。SFC仕様移植やmissの追加探索、全機体・全話の無制限な探索へ拡張しない。

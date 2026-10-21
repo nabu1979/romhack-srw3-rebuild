@@ -19,3 +19,10 @@
 flag bit0生成とbeam効果の整合を静的確認し、適合入力の実在を確かめる。admissionや結果を変えてこの入力を成功扱いしない。今回の0生成とfallback試験に本人の後半セーブ準備は不要だったが、自然進行の場面・候補0表示/SEは未検証。
 
 限定hash・数値比較のみを同梱。PST/RAM/ゲーム画像/実行ファイルは含めない。既存Drive ZIPはこの報告より前のcheckpointのままで更新していない。
+
+## flag bit0とbeamの有限静的照合
+結果bit0は800972FC..80097310で選択武器effective+32 bit0からコピーされる。構築800B85B4..C8でmaster byte0 bit6からbit0、800B85FC..8610でmaster byte1 bit7からbeam bit9を独立生成する。hit bit1設定やバリア0経路はbit0を補わない。
+
+既存武器pointer array8002BD5Cから最初record8002D228までの構造境界は1331個の4byte entries。全pointerが非減少・先頭record以降・既存実行ファイル内であることを検証した。この構造境界内でbeamは207件、bit0=1は212件、両方は0件。1331は明示宣言された件数ではなく構造推論であり、追加武器や動的改変を含めた全可能性の証明ではない。元実行ファイルSHA256は2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319。
+
+実際の最終入力actor10はunit1（Gundam）。beam rifle slot1/weapon2はbit0=0で、候補のprimary flags3を満たさない。既存tableと確認した構築経路ではbeamバリア0と現候補分類は構造的に不整合であり、単に後半セーブを待つことは適切な解決ではない。ゼロ全体が不可能という意味ではなく、HP10維持等の別経路は残る。次の開発判断は、別の実計算0経路が現候補へ適合するかを先に確認するか、beam専用の分類・effect・renderer境界を別設計として検証すること。今回はcode/admission変更も追加gameplayも行っていない。
