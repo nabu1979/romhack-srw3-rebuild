@@ -1,3 +1,5 @@
+Current verified result: see FINAL_CONTROLLED_PAIR_20261021.md. The observations below are the preceding fallback/positive-only checkpoint, not the final sound-attested outcome.
+
 # Stationary controlled-input paired results (2026-10-21)
 
 Not natural campaign progression. Pilot level was independently controlled earlier; normal UI then moved, healed, waited and reactivated てかげん. Final independent HP10/HP11 copies alter only target raw HP from the same stationary confirmation state. Original states and game calculation are unchanged. See STATIONARY_INPUT_MANIFEST.json for exhaustive input differences and hashes.

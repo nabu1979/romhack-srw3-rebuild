@@ -1,4 +1,6 @@
-# Limited sound block-attestation design (not implemented)
+Implemented and independently reviewed; final controlled runtime evidence is in FINAL_CONTROLLED_PAIR_20261021.md. Earlier proposal wording below records the design boundary, not a claim that the current implementation is absent.
+
+# Limited sound block-attestation design and implementation contract
 
 Goal: permit the already-authenticated controlled zero pair to make exactly one original SE15 request while normal confirmation SE1 is still active, without forcibly stopping active sound. Keep the old free-slot0 gate unchanged. No VM branch wait, new input profile, result modification or generic callback framework.
 
@@ -35,5 +37,3 @@ Estimated authored diff: generator/build/test plumbing ~100–160 lines; scoped 
 
 ## Independent review conditions (2026-10-21 04:44 UTC)
 All9 block leaders and after-yield/before-instruction placement were independently verified. Conditional implementation approval requires per-call SP(saved entry SP−0x40) and appropriate RA/callee-saved-register verification, not epoch alone. Nested helper calls must reject before effects. Cleanup blocks must validate s0=801564B0+2*slot and s6=FFFF plus the actual load/store operands. EC8/F0C must validate v1/s1/s0 selected indices, s3 base, s5 encodedSE15, s7 offset and bank index; correct event order with wrong target/SE must fail. E98 query-intent and EA4 actual-return are separate phases. Active SP/RA/RAM-owner/epoch/receipt mismatch is fatal, never silently inactive. This is a reviewed design, not implemented sound support.
-
-Further review: recheck same handle/pointer and state0 at E40 before volume0 and E50 before stop; reject restart after query0. After close, E68 must not dereference the old pointee. Tests include wrong SP/nested free-slot path/registers/query0 then state1/yield reentry. Ownership snapshot comparison excludes natural state bytes and legitimate open/close internals.

@@ -101,11 +101,13 @@ extern "C" int srw_native_skip_branch(const CPUState* cpu){
 #include "profile_admission.h"
 #include "pair_source_context.h"
 #include "hit_sound_gate.h"
+#include "sound_path_proof.h"
 #include <chrono>
 namespace {
 srw3::map_presentation::Display display;
 srw3::map_presentation::CombinedMetadataLease metadata;
 srw3::map_presentation::HitSoundGate hit_sound;
+srw3::map_presentation::SoundPathProof sound_path;
 bool zero_sound_pending{};
 bool shown_zero{};
 srw3::map_presentation::PairSourceContext pair_context;
@@ -141,22 +143,13 @@ void read_metadata_pixels(){
 }
 bool zero_renderer_ready(const unsigned char* p){
  using namespace srw3::map_presentation;
- const bool sound=HitSoundGate::ready(p,memory_get_ram_bytes());
- const bool root=srw3::native_binding::hash_equal(p+0x1c16bf,0x12,"8ad9308298277beec758ae5c310a3198821c085d6da93747ccc563403fd9a98b");
+ const bool sound=HitSoundGate::ready(p,memory_get_ram_bytes())||
+  (pair_context.active()&&SoundPathProof::ready(p,memory_get_ram_bytes()));
+ if(!sound||!srw3::native_binding::hash_equal(p+0x1c16bf,0x12,"8ad9308298277beec758ae5c310a3198821c085d6da93747ccc563403fd9a98b"))return false;
  read_metadata_pixels();
  const auto* cache=reinterpret_cast<const unsigned char*>(metadata_cache.data());
- const bool number=MetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(glyph_pixels.data()),sizeof(glyph_pixels));
- const bool hit=HitMetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(hit_pixels.data()),sizeof(hit_pixels));
- if(!(sound&&root&&number&&hit))std::fprintf(stderr,"[srw-map-presentation] zero_readiness sound=%u root=%u number=%u hit=%u\n",sound,root,number,hit);
- if(!sound)std::fprintf(stderr,"[srw-map-presentation] zero_sound_state a14=%x a10=%x ptr=%x a2c=%x a1c=%x\n",pu(p,0x80156a14,2),pu(p,0x80156a10,1),pu(p,0x8015664c),pu(p,0x80156a2c,2),pu(p,0x80156a1c,2));
- if(!sound){
-  const auto handle=static_cast<std::int16_t>(pu(p,0x80156a24,2));
-  const auto entry=static_cast<std::int64_t>(0x8015ce58u)+4*handle;
-  const auto ptr=(entry>=0x80000000LL&&entry<=0x801ffffcLL)?pu(p,static_cast<std::uint32_t>(entry)):0;
-  const bool valid=ptr>=0x80000000u&&ptr<=0x801fffebu;
-  std::fprintf(stderr,"[srw-map-presentation] zero_sound_playstate handle=%d table_entry=%llx ptr=%x valid=%u state=%x\n",handle,static_cast<unsigned long long>(entry),ptr,valid,valid?pu(p,ptr+0x14,1):0xffffffffu);
- }
- return sound&&root&&number&&hit;
+ return MetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(glyph_pixels.data()),sizeof(glyph_pixels))&&
+  HitMetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(hit_pixels.data()),sizeof(hit_pixels));
 }
 bool presentation_sides(const unsigned char* p,std::array<srw3::map_presentation::Side,2>& s,unsigned& count,bool branch_probe=false){
  if(branch_probe)pair_context.reset();
@@ -203,7 +196,10 @@ bool presentation_profile_supported(){
 }
 void wait_frame(CPUState* cpu){presentation_return=1;cpu->gpr[2]=0;cpu->pc=0x80069af4;}
 void call_hit_sound(CPUState* cpu){
- if(!hit_sound.begin(memory_get_ram_ptr(),memory_get_ram_bytes()))presentation_fatal("hit_sound_slot_not_free");
+ const auto* p=memory_get_ram_ptr();const auto n=memory_get_ram_bytes();
+ if(srw3::map_presentation::HitSoundGate::ready(p,n)){
+  if(!hit_sound.begin(p,n))presentation_fatal("hit_sound_slot_not_free");
+ }else if(!pair_context.active()||!sound_path.begin(p,n,srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],cpu->gpr[29]))presentation_fatal("hit_sound_path_not_owned");
  std::copy(cpu->gpr,cpu->gpr+32,presentation_regs.begin());presentation_hi=cpu->hi;presentation_lo=cpu->lo;
  presentation_return=4;cpu->gpr[4]=0;cpu->gpr[5]=15;cpu->gpr[6]=124;cpu->gpr[7]=124;
  cpu->gpr[31]=0x80069af4;cpu->pc=0x80056db8;
@@ -213,6 +209,12 @@ void call_palette(CPUState* cpu,bool restore){
  restore_palette=restore;presentation_return=2;
  cpu->gpr[4]=restore?0x30:0x31;cpu->gpr[5]=restore?0xe2:0;cpu->gpr[31]=0x80069af4;cpu->pc=0x8005fd10;
 }
+}
+extern "C" void srw_map_sound_block(const CPUState* cpu,std::uint32_t pc){
+ if(!sound_path.active())return;
+ const auto* p=memory_get_ram_ptr();const auto n=memory_get_ram_bytes();
+ const auto e=srw_visual_skip_host_timeline_serial(),r=binding.counters()[confirmed],c=binding.counters()[calculation];
+ if(!cpu||presentation_return!=4||!pair_context.matches(p,n,e,r,c)||!sound_path.observe(p,n,e,r,c,cpu->gpr,pc))presentation_fatal("sound_allocator_path_changed");
 }
 extern "C" int srw_map_before_dispatch(CPUState* cpu){
  if(!cpu)return 0;
@@ -242,7 +244,7 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
   }
   action=display.start(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,s,side_count);
   if(action==Step::reject){if(!metadata.restore())presentation_fatal("metadata_admission_restore");completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
-  hit_sound=srw3::map_presentation::HitSoundGate{};zero_sound_pending=s[0].damage==0;
+  hit_sound=srw3::map_presentation::HitSoundGate{};sound_path=srw3::map_presentation::SoundPathProof{};zero_sound_pending=s[0].damage==0;
   if(pair_context.active())std::fprintf(stderr,"[srw-map-presentation] bounded_pair_source_identity profile=getter_tomahawk_graf_melee_v1 epoch=%llu receipt=%llu calculation=%llu\n",static_cast<unsigned long long>(epoch),static_cast<unsigned long long>(serial),static_cast<unsigned long long>(binding.counters()[calculation]));
   shown_zero=false;shown_side=~0u;presentation_epoch=epoch;presentation_serial=serial;presentation_started=std::chrono::steady_clock::now();
   std::fprintf(stderr,"[srw-map-presentation] begin profile=%s monotonic_seconds=%.9f\n",side_count==2?"two_nonlethal_hits":(s[0].damage==s[0].hp?"single_lethal_no_counter":"single_guard_no_counter"),std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
@@ -276,7 +278,11 @@ extern "C" int srw_map_after_return(CPUState* cpu){
  if(srw_visual_skip_host_timeline_serial()!=presentation_epoch)presentation_fatal("palette_epoch_changed");
  if(presentation_return==1){presentation_return=0;return 1;}
  if(presentation_return==4){
-  if(cpu->gpr[29]!=presentation_regs[29]||!hit_sound.complete(memory_get_ram_ptr(),memory_get_ram_bytes(),cpu->gpr[2]))presentation_fatal("hit_sound_request_return");
+  const bool path=sound_path.active();
+  if(path&&(cpu->gpr[31]!=0x80069af4||!pair_context.matches(memory_get_ram_ptr(),memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation])))presentation_fatal("sound_allocator_return_identity");
+  const bool accepted=path?sound_path.complete(memory_get_ram_ptr(),memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],cpu->gpr[29],cpu->gpr[2]):hit_sound.complete(memory_get_ram_ptr(),memory_get_ram_bytes(),cpu->gpr[2]);
+  if(cpu->gpr[29]!=presentation_regs[29]||!accepted)presentation_fatal("hit_sound_request_return");
+  if(path)std::fprintf(stderr,"[srw-map-presentation] sound_allocator_attested slot=%u one_original_request=1\n",sound_path.selected());
   std::copy(presentation_regs.begin(),presentation_regs.end(),cpu->gpr);cpu->hi=presentation_hi;cpu->lo=presentation_lo;
   cpu->gpr[2]=0;presentation_return=0;
   std::fprintf(stderr,"[srw-map-presentation] hit_sound_request_returned accepted_path=1 audible_unverified=1\n");return 1;

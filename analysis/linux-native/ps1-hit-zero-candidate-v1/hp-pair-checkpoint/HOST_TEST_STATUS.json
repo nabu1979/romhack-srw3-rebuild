@@ -1,0 +1,17 @@
+{
+  "modes": [
+    "O2",
+    "UBSan",
+    "ASan"
+  ],
+  "exit_code": 0,
+  "old_profile_cases_each": 716800,
+  "pair_capture_rejections_each": 1746,
+  "sound_rejection_groups_each": 708,
+  "generator_inverse_exact": true,
+  "independent_postpatch_review": "passed before isolated build",
+  "logs_sha256": {
+    "sound-final-contract-tests.log": "f65b7df970700dad5e704040787f5a28cc9c3d60c78688c465565e3c8df49074"
+  },
+  "runtime_is_not_substituted_by_host_tests": true
+}

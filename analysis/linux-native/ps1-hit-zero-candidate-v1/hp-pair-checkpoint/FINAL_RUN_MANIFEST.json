@@ -1,0 +1,54 @@
+[
+  {
+    "run": "run098-hp10-pair-normal",
+    "binary_sha256": "61cc5545a264fc55f63c2308cdfdd3cdc9505c0952a462501b970933729b5394",
+    "exit": {
+      "returncode": 0
+    },
+    "runtime_log_sha256": "913110e3cd798e377397fa6c11b6338629b3c81017adbf5d38bec43f229e88ad",
+    "zero_root_count": 0,
+    "sound_path_count": 0,
+    "sound_request_accepted_count": 0,
+    "metadata_restore_count": 0,
+    "fatal": false
+  },
+  {
+    "run": "run099-hp10-pair-square",
+    "binary_sha256": "61cc5545a264fc55f63c2308cdfdd3cdc9505c0952a462501b970933729b5394",
+    "exit": {
+      "returncode": 0
+    },
+    "runtime_log_sha256": "b7baaa89ee045a16fdeaf1318e4627e9317c449467fac0e274de2ff986125598",
+    "zero_root_count": 1,
+    "sound_path_count": 1,
+    "sound_request_accepted_count": 1,
+    "metadata_restore_count": 1,
+    "fatal": false
+  },
+  {
+    "run": "run100-hp11-pair-normal",
+    "binary_sha256": "61cc5545a264fc55f63c2308cdfdd3cdc9505c0952a462501b970933729b5394",
+    "exit": {
+      "returncode": 0
+    },
+    "runtime_log_sha256": "f8ea4dc78f40fdc27cb81f946429cf34527d47d5153c9fd0d471d28ef07084c6",
+    "zero_root_count": 0,
+    "sound_path_count": 0,
+    "sound_request_accepted_count": 0,
+    "metadata_restore_count": 0,
+    "fatal": false
+  },
+  {
+    "run": "run101-hp11-pair-square",
+    "binary_sha256": "61cc5545a264fc55f63c2308cdfdd3cdc9505c0952a462501b970933729b5394",
+    "exit": {
+      "returncode": 0
+    },
+    "runtime_log_sha256": "deeea4ce3c9c0cfb4074683e340318939cc39c53e8b5db2911648ac1b2bc6883",
+    "zero_root_count": 0,
+    "sound_path_count": 0,
+    "sound_request_accepted_count": 0,
+    "metadata_restore_count": 1,
+    "fatal": false
+  }
+]
