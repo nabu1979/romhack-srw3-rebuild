@@ -5,15 +5,16 @@
 #include <iterator>
 #include <cstdio>
 #include <cstdlib>
+#include <algorithm>
 using namespace srw3::map_presentation;
 void ck(bool b,const char*s){if(!b){std::fprintf(stderr,"FAIL %s\n",s);std::exit(1);}}
 struct Fixture{
  std::vector<unsigned char> r;
  std::array<Side,2>s{{{1,100,1000,0x80181000},{2,200,2000,0x80181100}}};
  explicit Fixture(const char*path){std::ifstream f(path,std::ios::binary);r.assign(std::istreambuf_iterator<char>(f),{});ck(r.size()==0x200000,"fixture size");
- put(0x80153360,0x80180000);put(0x80153352,64,2);put(0x80155800,0);put(0x80153758,0,1);
+ put(0x80153360,0x8018661c);put(0x80153352,64,2);put(0x80155800,0);put(0x80153758,0,1);
  for(unsigned i=0;i<32;++i)put(0x80153558+16*i+1,0xff,1);
- for(unsigned i=0;i<64*40;++i)put(0x80180000+i,0,1);
+ for(unsigned i=0;i<64*40;++i)put(0x8018661c+i,0,1);
  put(0x8013bd28,0x80182000);put(0x8013bd34,0x80181000);
  for(auto x:s)put(x.raw+0x16,x.hp,2);
  put(0x80153554,6);
@@ -22,7 +23,7 @@ struct Fixture{
  unsigned get(unsigned a,unsigned n=4){unsigned v=0;for(unsigned i=0;i<n;++i)v|=unsigned(r.at(a-0x80000000+i))<<(8*i);return v;}
  Step start(Display&d){return d.start(r.data(),r.size(),1,s);}Step tick(Display&d){return d.tick(r.data(),r.size(),1);}
  void consume(){put(0x80153558+1,0xff,1);put(0x80153758,0,1);}
- void node(unsigned i,unsigned pc){auto a=0x80180000+40*i;put(a,pc?1:0);put(a+16,pc);put(a+20,0);}
+ void node(unsigned i,unsigned pc){auto a=0x8018661c+40*i;put(a,pc?1:0);put(a+16,pc);put(a+20,0);if(!pc){TaskPoolLease::Row row;std::copy_n(r.data()+a-0x80000000,40,row.data());row=TaskPoolLease::reset(row);row[25]=1;std::copy(row.begin(),row.end(),r.data()+a-0x80000000);}}
  void side(Display&d){
   consume();node(0,0x801c160e);put(0x80153554,2);ck(tick(d)==Step::palette_prepare,"gauge readiness");
   ck(d.palette_done(false),"pre palette");ck(tick(d)==Step::wait,"number enqueued");
@@ -59,5 +60,13 @@ int main(int argc,char**argv){ck(argc==2,"source fixture required");
  {Fixture f(argv[1]);Display d;f.s[0].damage=0;f.put(0x801c16bf,f.get(0x801c16bf,1)^1,1);auto before=f.r;ck(f.start(d)==Step::reject&&before==f.r,"zero source mismatch no writes");}
  {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"positive owner");f.consume();f.node(0,0x801c16c2);ck(f.tick(d)==Step::fatal,"zero root foreign to positive side");}
  {Fixture f(argv[1]);Display d;f.s[0].damage=0;ck(f.start(d)==Step::wait,"zero owner");f.consume();f.node(0,0x801c160e);ck(f.tick(d)==Step::fatal,"gauge foreign to zero side");}
+ {Fixture f(argv[1]);Display d;f.put(0x80153360,0x80180000);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"different pool rejected no writes");}
+ {Fixture f(argv[1]);Display d;f.put(0x80153352,63,2);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"different count rejected no writes");}
+ {Fixture f(argv[1]);Display d;f.s[0].raw=TaskPoolLease::address;f.put(f.s[0].raw+0x16,f.s[0].hp,2);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"raw alias rejected no writes");}
+ {Fixture f(argv[1]);Display d;f.put(0x8005ee90,f.get(0x8005ee90,1)^1,1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"reset source rejected no writes");}
+ {Fixture f(argv[1]);Display d;f.put(TaskPoolLease::address+31,117,1);auto before=f.r;ck(f.start(d)==Step::wait&&f.get(TaskPoolLease::address+31,1)==0,"residual clip117 reset");f.side(d);ck(f.tick(d)==Step::wait,"clip secondside");f.side(d);ck(f.tick(d)==Step::done,"clip done");ck(std::equal(before.begin()+0x18661c,before.begin()+0x18701c,f.r.begin()+0x18661c),"full original pool restored including residualclip");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"inactive mutation start");f.put(TaskPoolLease::address+40*63+31,8,1);auto before=f.r;ck(f.tick(d)==Step::fatal&&f.r==before,"inactive foreign mutation no overwrite");}
+ {Fixture f(argv[1]);Display d;ck(f.start(d)==Step::wait,"movedpool start");f.put(0x80153360,0x80180000);auto before=f.r;ck(f.tick(d)==Step::fatal&&f.r==before,"pool pointer mutation no restore");}
+ for(unsigned pin: {0x80061c0cu,0x8011d358u}){Fixture f(argv[1]);Display d;f.put(pin,f.get(pin,1)^1,1);auto before=f.r;ck(f.start(d)==Step::reject&&f.r==before,"FF source/table mismatch no writes");}
  std::puts("map presentation and hit-zero ownership tests OK");
 }

@@ -261,6 +261,7 @@ extern "C" int srw_map_before_dispatch(CPUState* cpu){
   shown_side=display.side();std::fprintf(stderr,"[srw-map-presentation] number_root_seen side=%u monotonic_seconds=%.9f\n",shown_side,std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());
  }
  if(action==Step::done){
+  std::fprintf(stderr,"[srw-map-presentation] task_pool_snapshot_restored bytes=2560 exact_entry_snapshot=1\n");
   if(!metadata.restore())presentation_fatal("metadata_retired_restore");
   metadata_restoring=true;
   auto seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-presentation_started).count();

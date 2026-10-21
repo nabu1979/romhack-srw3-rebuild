@@ -3,6 +3,7 @@
 #include <array>
 #include <cstdint>
 #include <cstddef>
+#include "task_pool_lease.h"
 namespace srw3::map_presentation {
 enum class Step { reject, wait, palette_prepare, palette_restore, done, fatal };
 struct Side { std::uint16_t actor{},damage{},hp{}; std::uint32_t raw{}; };
@@ -28,6 +29,7 @@ private:
  std::array<unsigned char,108> invariant_bytes_{};
  std::array<unsigned char,4> selected_{};
  std::array<bool,64> owned_{};std::array<unsigned char,64> saved_{};
+ TaskPoolLease task_pool_;
  const char* reason_{"none"};
  bool range(std::uint32_t,unsigned)const noexcept;
  std::uint32_t read(std::uint32_t,unsigned=4)const noexcept;

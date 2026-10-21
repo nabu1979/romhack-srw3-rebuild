@@ -1,0 +1,20 @@
+{
+  "candidate": "build/runtime-v8-restored/SRW3_UI_hit_zero_pool_candidate",
+  "sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
+  "baseline_unchanged_sha256": "778f332acc0f255d6d3430744610328a406463b9d50e676c39209441525528bf",
+  "recompiled_sources": [
+    "CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/public/ps1-map-presentation-v1/native_bridge.cpp.o",
+    "CMakeFiles/SRW3_UI_Native_Prototype.dir/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/public/ps1-map-presentation-v1/presentation.cpp.o",
+    "CMakeFiles/SRW3_UI_Native_Prototype.dir/generated/SLPS_025.30_full_116.c.o"
+  ],
+  "unchanged_runtime_game_objects_reused": true,
+  "runtime_zero_validation": true,
+  "audio_output_validation": false,
+  "paired_run_ids": [
+    108,
+    109,
+    110,
+    111
+  ],
+  "validation_scope": "Exact controlled pair/inputs only; not production or broad support"
+}

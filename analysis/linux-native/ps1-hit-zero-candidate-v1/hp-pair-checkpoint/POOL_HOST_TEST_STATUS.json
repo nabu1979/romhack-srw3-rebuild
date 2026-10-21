@@ -1,0 +1,24 @@
+{
+  "modes": [
+    "O2",
+    "ASan+UBSan",
+    "UBSan"
+  ],
+  "all_exit_0": true,
+  "reset_flags_cases_per_mode": 65536,
+  "reset_byte_patterns_per_mode": 256,
+  "old_profile_parity_per_mode": 716800,
+  "pair_capture_rejections_per_mode": 1746,
+  "sound_rejection_groups_per_mode": 708,
+  "independent_postpatch_review": "both initial pool lease and exact FF terminal correction reviewed",
+  "log_sha256": "d6433ad096b4ffc5d37f4d8874f801d9df1ba02ce48bbde4ebd147116666ba91",
+  "files": {
+    "task_pool_lease.h": "0c1385a8b6ff75f4b5e225cacfad81674a7f7c0333b5294319e683424fa97bdd",
+    "presentation.h": "da125de9c046b4cde54de1268ca20fadf6018f48264594de2d884b7f109ec767",
+    "presentation.cpp": "4393a716522e1e765ee42e747a908c11eedfe649a4d83739871de6246ef8a13d",
+    "test_task_pool_lease.cpp": "4dce04685f987cd1eef21a5a53721ec0af8315740197a277b297d8dce7089fc7",
+    "test_presentation.cpp": "9c0f4156cc1fd9a72c3fe0268bfded56819eb2115d1604c7ab8e2b70d644c76f"
+  },
+  "ff_retirement_byte_domain_cases": 256,
+  "frozen25_tests_all_modes_exit0": true
+}

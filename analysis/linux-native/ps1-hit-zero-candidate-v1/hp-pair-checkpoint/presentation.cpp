@@ -76,6 +76,7 @@ bool Display::scan(bool& live)noexcept {
    if(a==0x801c133a|| (a>=0x801c133a&&a<0x801c136f))number_seen_=true;
   }
   if(owned_[i]&&!relevant&&((flags&1)||a||b))return false;
+  if(!task_pool_.observe(i,relevant))return false;
  }
  for(unsigned i=0;i<32;++i)if(read(queue+16*i+1,1)!=0xff){if(!permitted(read(queue+16*i+4)))return false;live=true;}
  return true;
@@ -84,9 +85,10 @@ Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,co
  if((side_count!=1&&side_count!=2)||active()||!bytes||size!=0x200000||!epoch)return Step::reject;
  m_=bytes;epoch_=epoch;pool_=read(0x80153360);pool_count_=read(0x80153352,2);
  if(!pool_count_||pool_count_>64||!range(pool_,pool_count_*40)||!renderer_ready()||read(0x8015bd3c)||(read(0x80153350)&1)||!empty())return Step::reject;
- if(pool_count_<8)return Step::reject;
+ if(pool_!=TaskPoolLease::address||pool_count_!=TaskPoolLease::count)return Step::reject;
  for(unsigned i=0;i<pool_count_;++i)if(read(pool_+40*i)&1)return Step::reject;
  using srw3::native_binding::hash_equal;
+ if(!(hash_equal(m_+0x5ee90,0xb4,"f6729deccd0b26f9cbd6d7cda43c1fb111821de09974bb5c0dd745bee46d5885")&&hash_equal(m_+0x61c0c,0x3c,"88562ebbeadba2c0f8d1ebd7b31fda6a386d7c69319ebcded520c8229b190df4")&&hash_equal(m_+0x11d358,4,"6ae783a8d196dbe60ad5e7e720514cee010a4809ad16548189ff7b003c602f06")))return Step::reject;
  if(!hash_equal(m_+0x1c133a,0xb6,"de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913")||
     !hash_equal(m_+0x1c15b1,0xa2,"8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"))return Step::reject;
  for(unsigned i=0;i<2;++i){const auto s=sides[i];
@@ -100,9 +102,17 @@ Step Display::start(unsigned char* bytes,std::size_t size,std::uint64_t epoch,co
  for(unsigned i=0;i<2;++i){selected_[i]=read(0x8013bffc+i,1);selected_[2+i]=read(0x8013c0ac+i,1);}
  invariant_addresses_={0x8013bd28,0x8013bd34,read(0x8013bd28)+16*sides[0].actor,read(0x8013bd28)+16*sides[1].actor,sides[0].raw,sides[1].raw};
  constexpr unsigned widths[]={12,4,16,16,30,30};unsigned at=0;
- for(unsigned j=0;j<6;++j){if(!range(invariant_addresses_[j],widths[j]))return Step::reject;std::memcpy(invariant_bytes_.data()+at,m_+invariant_addresses_[j]-0x80000000,widths[j]);at+=widths[j];}std::memcpy(results_.data(),m_+0x13c108,16);lease(false);setup_side();
- if(!source_ok())return fail("zero_source_changed");
- if(!begin_side())return fail("side_enqueue");
+ for(unsigned j=0;j<6;++j){if(!range(invariant_addresses_[j],widths[j]))return Step::reject;std::memcpy(invariant_bytes_.data()+at,m_+invariant_addresses_[j]-0x80000000,widths[j]);at+=widths[j];}std::memcpy(results_.data(),m_+0x13c108,16);
+ // Fixed arena must not alias any dynamic invariant or renderer descriptor.
+ for(unsigned j=0;j<6;++j)if(TaskPoolLease::overlaps(invariant_addresses_[j],widths[j]))return Step::reject;
+ if(TaskPoolLease::overlaps(read(0x8013bd3c),0xa1)||!source_ok())return Step::reject;
+ // Fixed queue/globals/metadata/source spans are outside this exact arena.
+ if(!task_pool_.begin(bytes,size,epoch))return Step::reject;
+ lease(false);setup_side();
+ if(!begin_side()){
+  if(!task_pool_.restore(bytes,size,epoch))return fail("pool_start_rollback");
+  lease(true);phase_=Phase::idle;return Step::reject;
+ }
  return Step::wait;
 }
 Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noexcept {
@@ -114,6 +124,7 @@ Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noe
  using srw3::native_binding::hash_equal;
  if(!hash_equal(m_+0x1c133a,0xb6,"de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913")||!hash_equal(m_+0x1c15b1,0xa2,"8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"))return fail("renderer_source_changed");
  if(!source_ok())return fail("zero_source_changed");
+ if(!task_pool_.identity(bytes,size,epoch)||!(hash_equal(m_+0x5ee90,0xb4,"f6729deccd0b26f9cbd6d7cda43c1fb111821de09974bb5c0dd745bee46d5885")&&hash_equal(m_+0x61c0c,0x3c,"88562ebbeadba2c0f8d1ebd7b31fda6a386d7c69319ebcded520c8229b190df4")&&hash_equal(m_+0x11d358,4,"6ae783a8d196dbe60ad5e7e720514cee010a4809ad16548189ff7b003c602f06")))return fail("pool_source_or_owner_changed");
  if(!renderer_ready()||read(0x80153360)!=pool_||read(0x80153352,2)!=pool_count_||!unchanged())return fail("lease_or_result_changed");
  bool live=false;if(!scan(live))return fail("renderer_ownership");
  switch(phase_){
@@ -121,7 +132,7 @@ Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noe
  case Phase::zero_retire:
   if(++delay_>=1&&!live&&empty()&&zero_seen_){
    if(++side_<side_count_){setup_side();if(!begin_side())return fail("next_side_enqueue");}
-   else{lease(true);phase_=Phase::done;return Step::done;}
+   else{if(!task_pool_.restore(bytes,size,epoch))return fail("pool_restore_guard");lease(true);phase_=Phase::done;return Step::done;}
   }break;
  case Phase::gauge:if(gauge_seen_&&(read(signals)&2)){write(signals,read(signals)&~2u);phase_=Phase::prepare;return Step::palette_prepare;}break;
  case Phase::number_start:if(!enqueue(0x801c133a))return fail("number_enqueue");phase_=Phase::number;break;
@@ -129,7 +140,7 @@ Step Display::tick(unsigned char* bytes,std::size_t size,std::uint64_t epoch)noe
  case Phase::retire:
   if(++delay_>=10&&!live&&empty()&&gauge_seen_&&number_seen_){
    if(++side_<side_count_){setup_side();if(!begin_side())return fail("next_side_enqueue");}
-   else{lease(true);phase_=Phase::done;return Step::done;}
+   else{if(!task_pool_.restore(bytes,size,epoch))return fail("pool_restore_guard");lease(true);phase_=Phase::done;return Step::done;}
   }break;
  default:break;
  }return Step::wait;

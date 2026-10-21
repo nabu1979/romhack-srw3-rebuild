@@ -1,0 +1,30 @@
+{
+  "status": "superseded_prototype_validation_failures_not_success",
+  "runs": [
+    {
+      "run": 103,
+      "mode": "normal",
+      "returncode": 0
+    },
+    {
+      "run": 104,
+      "mode": "square",
+      "candidate_sha256": "a9e46006e524634464462ebf1ec8ebff7ce8feca7297f455047c609f40744f0c",
+      "returncode": 70,
+      "reason": "renderer_ownership",
+      "ticks": 13
+    },
+    {
+      "run": 107,
+      "mode": "square_diagnostic",
+      "candidate_sha256": "9777812d9537f072f14c9666664b3539456d962e120ee49884ffdf969d4b06f5",
+      "returncode": 70,
+      "reason": "owned_retirement_shape",
+      "row": 0,
+      "offset": 25,
+      "actual": 1,
+      "overstrict_expected": 0
+    }
+  ],
+  "source_explanation": "Original FF handler80061C0C calls EE90 then writes task+25=1 at80061C2C. Exact terminal shape correction reviewed; no guest result mutations."
+}

@@ -1,8 +1,19 @@
-# 命中0ダメージ候補 v1：分離保存、実際の0表示・音声は未検証
+# 命中0ダメージ候補 v1：限定入力で表示検証済み・隔離候補
+
+## 現在地（2026-10-21 05:36 UTC）
+
+HP10/HP11の独立した制御入力を同一修正版で通常○/候補□各比較し、全4実行exit0。元計算の主0/反撃446と主1/反撃446を維持し、命中エフェクト・正ダメージ数字・HPゲージ・MAP復帰を確認。**以前の縦の描画柱は、inactive描画タスクのクリップ値117残存が原因と特定し、元初期化を再現する限定pool lease修正で当該画像から解消した。**
+
+- 現候補SHA256 `7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1`。元binary・従来候補・control.pyは不変。production昇格なし。
+- 全2560bytesの保存/復元、foreign mutation拒否、正規FF退役形、source pinを独立レビュー・O2/ASan/UBSanで検証。未知の状態を成功扱いしない。
+- HP10は全比較項目一致。HP11は点滅byte8019A22B差による`actors:false`をそのまま保持し、それ以外の記録した結果・資源は一致。全campaign/RNG同等性の証明ではない。
+- zero側の元SE要求1回を確認したが、実際に聞こえる音は未確認。全シナリオ・全描画の完成を意味しない。
+- 詳細：[限定修正結果](hp-pair-checkpoint/TASK_POOL_FIX_RESULT_20261021.md)、[現在のsource/記録の索引](hp-pair-checkpoint/README.md)。既存Drive ZIPは過去checkpointのまま。依頼された修正後画像3枚だけを既存比較フォルダへ追加し、バイト一致を検証した。
+
 
 2026-10-21 00:29 UTC の本人承認により、作成済みの候補ソース・検証記録・未検証事項を保存した。既定の評価済み v6 と復元 v8 は変更しない。候補を完成版・採用済みとして扱わない。
 
-## 現在地
+## 初期保存時の状態（履歴）
 - 一撃目の命中0ダメージ＋正ダメージ反撃のみを限定的に受け入れる classifier、palette/digit と hit descriptor の認証・一括 rollback、空き slot 0 に限る既存 SE 15 の一回要求を候補に結合した。
 - miss、反撃なし、反撃側0、両側0、未認証の特殊分類は追加対応せず通常アニメへ戻す。
 - 6,412 binding checks、O2/UBSan/ASan の helper 試験、旧 positive 分類 716,800 条件の同値性を確認した。
@@ -16,7 +27,7 @@
 
 実際の再現では同じ private recovery root の private/zero-hit-candidate にこの overlay を置く。build_candidate.py と run_contract_tests.sh はその配置および既存の pinned dependencies、build metadata、非公開 fixture を前提とする。GitHub のこのディレクトリだけで実行できるとは主張しない。INTEGRATION_STATUS.md は23:37 UTC時点の観測記録で、当時の未公開記述を含む。現在の保存状態は本 README が優先する。
 
-## 現在地の更新（2026-10-21 04:57 UTC）
+## 前段階の検証（2026-10-21 04:57 UTC）
 HP維持の元計算により、独立したHP10/HP11入力で実際の0/446と1/446を再現。同じ最終binaryの通常○/候補□を各比較し、全4run exit0。限定pairはunit234 slot1 weapon867→unit138 slot0 weapon530、actions1/0・flags3/3をsource identity・epoch/receiptで認証する。
 
 **HP10の□でzero-hit rootと命中spark、正の反撃number/gauge root、metadata復元、元commit1回、MAP・通常入力復帰を確認。** 元sound allocatorの実経路を候補専用9block hooksで認証し、active slot0を停止せずslot1でSE15要求経路を1回通過した。可聴音・lower open成功は未確認。HP11の□は両側number root、zero専用SE要求0回。
