@@ -16,5 +16,13 @@
 
 実際の再現では同じ private recovery root の private/zero-hit-candidate にこの overlay を置く。build_candidate.py と run_contract_tests.sh はその配置および既存の pinned dependencies、build metadata、非公開 fixture を前提とする。GitHub のこのディレクトリだけで実行できるとは主張しない。INTEGRATION_STATUS.md は23:37 UTC時点の観測記録で、当時の未公開記述を含む。現在の保存状態は本 README が優先する。
 
+## 追加の現在地（2026-10-21 04:44 UTC）
+HP10維持の元計算を使い、同一stationary入力の独立コピーで実際の0/446と対照1/446を再現した。新しい限定pairはunit234 slot1 weapon867→unit138 slot0 weapon530、actions1/0・flags3/3をsource identity・epoch/receiptで認証する。1ダメージ側は候補MAP表示・両側number root・metadata復元・MAP復帰を確認。0側は確認SE1がslot0で再生中のため通常アニメへ安全にfallbackし、0専用MAP表示/SE成功とは扱わない。HP10とHP11それぞれの通常○/候補□比較はactors・資源・金銭・EXP・immutable結果が一致し全4run exit0。自然進行の証明でも実音声確認でもない。
+
+自作overlayと限定比較は [hp-pair-checkpoint](hp-pair-checkpoint/STATIONARY_RUNTIME_RESULTS.md) に分離保存。既存候補・評価済みv6/v8は上書きしない。新しいsound block attestationは設計のみで未実装。この保存物は既存private recovery環境・非公開fixture・元候補のbuild metadataを前提とし、単独build可能な配布物ではない。Drive ZIPは更新していない。
+
 ## 次に必要な検証
+現在は後半セーブ待ちではなく、元sound allocatorの安全な経路認証が課題。限定的なshard116 block hook設計を独立レビューした段階であり、実装・host試験・再レビュー後に同一最終binaryの4比較と表示/SE検証を行う。詳細は [設計](hp-pair-checkpoint/SOUND_BLOCK_ATTESTATION_DESIGN.md)。
+
+### 前段のbeam調査からの境界
 有限静的照合では既存武器tableの1331構造entriesにbeamとbit0を同時に持つ武器がなく、確認した構築経路でbeamバリア0と候補primary flags3は不整合だった（上記制御入力試験の追記参照）。次は別の実計算0経路の適合性を確認するか、beam effect対応を別設計として検証する判断が必要で、後半セーブ待ちだけでは解決しない。今回のactions `[1,251]`・flags `[2,0]`は適用外であり、admissionを広げて成功扱いしない。適合場面が得られたら通常経路との結果・資源・表示終了・入力復帰・音声を比較する。原本と区別した入力だけの制御fixtureは自然進行の証拠とせず、結果・フラグ・RNGの直接改変で成功を作らない。有限な静的条件調査は NATURAL_ZERO_CONDITIONS.md を参照。SFC仕様移植やmissの追加探索、全機体・全話の無制限な探索へ拡張しない。

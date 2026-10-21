@@ -1,0 +1,206 @@
+{
+  "schema": "bounded-test-state-comparison-v1",
+  "state_sha256": {
+    "before": "6f51b912774bff68962e597946584f98f0fa72ed79d9ce0aaccac7e39856b168",
+    "normal": "a1048e1e5821df48a58afa6c33ac517f0eefb156173f9ab40ba215fbd71ce6aa",
+    "skip": "3cce7c73d1dcfd31d668c9d4d978096d714677a42389f7f6f62a24e443da411d"
+  },
+  "metrics": {
+    "before": {
+      "actors": {
+        "1": {
+          "ammo_resource_row_sha256": "5ae049206e879280d8d68e7fb31ea66a15294f513326aa42f1d7b375f5537dbd",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 997,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 107,
+          "actor_row_sha256": "5bb88837b8c5fda89984bf31f2d761c5dc357a49f5d03808d92f7c0c607f9870",
+          "raw_robot_row_sha256": "d2b8f8137eaf90050dea3150cb39ac35440315a11a6e8856ac025916581edeae",
+          "raw_pilot_row_sha256": "42b435ade638fccc9aae91f973b6098eb3d8b5063cd528e2774279ea08482c4f"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "20fd7ee2e16356ca71b0887a2de8b1f7e31061cc9bc4010c7730d83f4bb6049a",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 102,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "d0b57a24807df71145259b6e98431ada748118db8b0cde2197eeca130a3b8c80"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        1,
+        58
+      ],
+      "selected_actions": [
+        1,
+        0
+      ],
+      "result_records": [
+        [
+          35,
+          176,
+          176
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147556811,
+        "depth": 1,
+        "opcode": 82
+      }
+    },
+    "normal": {
+      "actors": {
+        "1": {
+          "ammo_resource_row_sha256": "5ae049206e879280d8d68e7fb31ea66a15294f513326aa42f1d7b375f5537dbd",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 551,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 108,
+          "actor_row_sha256": "1da1b1ab1eb2ddc28580e9401432c2f4c19bc20fdad026bfe72436b32f3c39d3",
+          "raw_robot_row_sha256": "954b278a1f133981714d49c082a58711bda768895d6e9b4d3f18f71cb78536bd",
+          "raw_pilot_row_sha256": "348bca5bbc8a2e597d01a122536538b6a4e2707bc5507782f2609cbe7e3c0f63"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "20fd7ee2e16356ca71b0887a2de8b1f7e31061cc9bc4010c7730d83f4bb6049a",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 103,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "aab8a92732b2835a06b1e6e43410d4fe7601ec656ff268c4d1c090c796108f20"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        1,
+        58
+      ],
+      "selected_actions": [
+        1,
+        0
+      ],
+      "result_records": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          446,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147552515,
+        "depth": 0,
+        "opcode": 132
+      }
+    },
+    "skip": {
+      "actors": {
+        "1": {
+          "ammo_resource_row_sha256": "5ae049206e879280d8d68e7fb31ea66a15294f513326aa42f1d7b375f5537dbd",
+          "raw_index": 3,
+          "pilot_index": 3,
+          "HP": 551,
+          "EN": 100,
+          "level": 10,
+          "EXP_debt_raw": 500,
+          "kills": 10,
+          "morale": 108,
+          "actor_row_sha256": "1da1b1ab1eb2ddc28580e9401432c2f4c19bc20fdad026bfe72436b32f3c39d3",
+          "raw_robot_row_sha256": "954b278a1f133981714d49c082a58711bda768895d6e9b4d3f18f71cb78536bd",
+          "raw_pilot_row_sha256": "348bca5bbc8a2e597d01a122536538b6a4e2707bc5507782f2609cbe7e3c0f63"
+        },
+        "58": {
+          "ammo_resource_row_sha256": "20fd7ee2e16356ca71b0887a2de8b1f7e31061cc9bc4010c7730d83f4bb6049a",
+          "raw_index": 26,
+          "pilot_index": 26,
+          "HP": 10,
+          "EN": 150,
+          "level": 7,
+          "EXP_debt_raw": 500,
+          "kills": 12,
+          "morale": 103,
+          "actor_row_sha256": "b5e3ad191e2d6883c7b3a22abe578d6ecf6870ec56b2b272bbf2b4a8ca5584b5",
+          "raw_robot_row_sha256": "ab8682b53532a5c89f5f42cecfa9637d9a007c20c71029b8e0cc9c032e1c627c",
+          "raw_pilot_row_sha256": "aab8a92732b2835a06b1e6e43410d4fe7601ec656ff268c4d1c090c796108f20"
+        }
+      },
+      "action_resource_byte": 0,
+      "money": 1000,
+      "money_aggregate": 0,
+      "experience_aggregate": 48,
+      "current_participants": [
+        1,
+        58
+      ],
+      "selected_actions": [
+        1,
+        0
+      ],
+      "result_records": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          446,
+          0
+        ]
+      ],
+      "vm": {
+        "operand": 2147552515,
+        "depth": 0,
+        "opcode": 132
+      }
+    }
+  },
+  "equal": {
+    "actors": true,
+    "money": true,
+    "money_aggregate": true,
+    "experience_aggregate": true,
+    "action_resource_byte": true,
+    "immutable_results": true
+  },
+  "limits": [
+    "Read only test-created states; not all campaign state",
+    "Presentation +4 and VM/frame need not match; same-phase equivalence must be judged separately",
+    "Physical audio and future RNG equivalence not established"
+  ]
+}

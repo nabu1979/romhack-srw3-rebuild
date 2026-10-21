@@ -1,0 +1,51 @@
+{
+  "source": "private/run090-stationary-phase-dialogue/saves/openbios/state_8013C000_slot11.pst",
+  "source_sha256": "d621f9efd8b2cad18d9281e02e0243b2ba34fd3c02c17767ba4e60e6298f58eb",
+  "source_exit": {
+    "returncode": 0
+  },
+  "controlled_not_natural_progression": true,
+  "prior_controlled_input": "pilot98 level6->10; thereafter ordinary UI gameplay, normal healing and spirit SP consumption",
+  "stationary_prefix": "0x80011375",
+  "active_command_word": "0x40ffff",
+  "attacker_HP": 997,
+  "source_target_HP": 1800,
+  "copies": [
+    {
+      "HP": 10,
+      "path": "private/hp-pair-candidate/stationary-input10.pst",
+      "sha256": "6f51b912774bff68962e597946584f98f0fa72ed79d9ce0aaccac7e39856b168",
+      "ram_diff": [
+        {
+          "address": "0x8019af4a",
+          "before": 8,
+          "after": 10
+        },
+        {
+          "address": "0x8019af4b",
+          "before": 7,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "HP": 11,
+      "path": "private/hp-pair-candidate/stationary-input11.pst",
+      "sha256": "4664b370f50d1c2467fdbb10ed94b712f9021ea0ee8b9470caea094d023fba01",
+      "ram_diff": [
+        {
+          "address": "0x8019af4a",
+          "before": 8,
+          "after": 11
+        },
+        {
+          "address": "0x8019af4b",
+          "before": 7,
+          "after": 0
+        }
+      ]
+    }
+  ],
+  "only_defender_inputHP_changed": true,
+  "all_other_RAM_header_nonRAM_unchanged": true
+}
