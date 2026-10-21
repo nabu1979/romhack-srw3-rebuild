@@ -1,0 +1,11 @@
+{
+  "reason": "Debian libwebp contains decoder symbols; separate libwebpdecoder unavailable",
+  "old_cmake_sha256": "ddb84e990ceabcd0b050bdc9438631f29302aeb9a3bd07d4fe0b80e5cdf1d0bb",
+  "new_cmake_sha256": "aa1127fcb02062a36d63dd55f25c8237531d13f7cfa851a42ec223e2f94811ed",
+  "required_symbols": [
+    "WebPDecodeRGBAInto",
+    "WebPGetFeaturesInternal"
+  ],
+  "target_library_sha256": "c2441224ca2bff9d8edcfe0b067defed2ad8b0992d8f846c41de17ec649c43e8",
+  "game_or_guard_source_changed": false
+}

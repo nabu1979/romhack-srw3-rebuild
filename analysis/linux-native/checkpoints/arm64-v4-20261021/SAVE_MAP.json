@@ -1,0 +1,547 @@
+{
+  "schema": "srw3-arm64-v4-git-save-map-v1",
+  "checkpoint_root": "analysis/linux-native/checkpoints/arm64-v4-20261021",
+  "remote_write_performed": false,
+  "files": [
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/restore.py",
+      "restore_to": "private/arm64-v4-tooling/restore.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/restore.py",
+      "sha256": "ff1edb8377f1a3ec0ca7e3d1a6b9834456a8a5d5fe780a35bf69816e2e186550",
+      "bytes": 5188,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/prepare_roots.py",
+      "restore_to": "private/arm64-v4-tooling/prepare_roots.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/prepare_roots.py",
+      "sha256": "2d24d944108de1adedd63ddb4fb430d4cb76461a3a947774066b20ebef207a0d",
+      "bytes": 2152,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/prepare_sdl.sh",
+      "restore_to": "private/arm64-v4-tooling/prepare_sdl.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/prepare_sdl.sh",
+      "sha256": "6321acebce94df1c6d79c90f263a380816af561e5383aa38cf00274162ca3783",
+      "bytes": 723,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/stage_sdl.py",
+      "restore_to": "private/arm64-v4-tooling/stage_sdl.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/stage_sdl.py",
+      "sha256": "203ea915bec142f03248cd2ca5c5f112fc5508fd159d0ebf34626162ef31af4a",
+      "bytes": 1116,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/test_candidate.sh",
+      "restore_to": "private/arm64-v4-tooling/test_candidate.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/test_candidate.sh",
+      "sha256": "f36f29e316a91ba5ba0a0107ccc54cbebbfb8c87b77adfbfa78cc43395653fce",
+      "bytes": 1786,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/toolchain.cmake",
+      "restore_to": "private/arm64-v4-tooling/toolchain.cmake",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/toolchain.cmake",
+      "sha256": "0c9d1e95fc77c63abe138538d30436e033c7abb878e4a6c1e33f7469d11c4c10",
+      "bytes": 1708,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/env.sh",
+      "restore_to": "private/arm64-v4-tooling/env.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/env.sh",
+      "sha256": "c9a6b2994b5759faeccae8a52f2b54eef4592ffa5662aefd6e1c5606be1df0f1",
+      "bytes": 599,
+      "kind": "authored recipe"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/aarch64-bullseye-toolchain.cmake",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/aarch64-bullseye-toolchain.cmake",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/aarch64-bullseye-toolchain.cmake",
+      "sha256": "f4f55abdd0bdd2b569a906d12b45dee8828572f8e639ad92c1720625617fa6ac",
+      "bytes": 1758,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/build-env.sh",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/build-env.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/build-env.sh",
+      "sha256": "7b2860e694d00b9f5acc06b605b9e732616441aa2d98fd9a46bfb0594e7ed4d3",
+      "bytes": 762,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/configure-runtime.sh",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/configure-runtime.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/configure-runtime.sh",
+      "sha256": "7e3145e828cfcc7bd2479e7f58fd4806cc8289495e41e76103cbd88839442df0",
+      "bytes": 655,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/configure-sdl.sh",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/configure-sdl.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/configure-sdl.sh",
+      "sha256": "0647b2ef6ca05183cdc357a5c2ec514e284c2f52929b5e789212d285b54023d1",
+      "bytes": 696,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/extra-packages-receipt.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/extra-packages-receipt.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/extra-packages-receipt.json",
+      "sha256": "860d071595ce6046c02921f11b1e721bd2ef411edc2873972f0ca3b71dcb7bc7",
+      "bytes": 2470,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-build/prepare-sysroot.py",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-build/prepare-sysroot.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-build/prepare-sysroot.py",
+      "sha256": "9cd28105823fc78c7338eb3212022bae3318f5f94b7b26946b73dab4233c5442",
+      "bytes": 1156,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-target-packages.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-target-packages.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/bullseye-target-packages.json",
+      "sha256": "38afebd728b8fc56c922d11375078723287311e98241391a25f17e0aabbe3827",
+      "bytes": 333586,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-toolchain-packages.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-toolchain-packages.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/bullseye-toolchain-packages.json",
+      "sha256": "8170a18725872a8fdee1103aa3f54540f6944388700a98d1443e5516a201bd74",
+      "bytes": 55817,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/fetch_isolated_bullseye.py",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/fetch_isolated_bullseye.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/fetch_isolated_bullseye.py",
+      "sha256": "d48e34dc9b80455bbb4bc8e999d63b27aaa7af77a9d20d12d59e8e68321ebab2",
+      "bytes": 2244,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/newer-sdl-source-candidate.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/newer-sdl-source-candidate.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/newer-sdl-source-candidate.json",
+      "sha256": "a91f1fb07f2395e1d45b4dd170a128da3d1acb8c2358b151ecb40f679ede2362",
+      "bytes": 1111,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/sdl-source-receipt.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/sdl-source-receipt.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/sdl-source-receipt.json",
+      "sha256": "43b134863efbc2c86859210331c1f787eacde896867548a42301b5aa74f5e45e",
+      "bytes": 1083,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/arm-abi-plan/trixie-sdl-source-candidate.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/arm-abi-plan/trixie-sdl-source-candidate.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/arm-abi-plan/trixie-sdl-source-candidate.json",
+      "sha256": "d26cd7dda2b2bfbfec75014f3ada80874bc94018d5dbb8f4172758b370ae583e",
+      "bytes": 1906,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/receipts/qemu-user-packages.json",
+      "restore_to": "private/arm64-v4-tooling/receipts/qemu-user-packages.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/tooling/receipts/qemu-user-packages.json",
+      "sha256": "632d94e23fbb861848d5cad98f1ed5a786a3e3321a36f91bd067a853e6435745",
+      "bytes": 5217,
+      "kind": "pinned receipt with documented extra terminal LF"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/prepare.py",
+      "restore_to": "private/arm64-v4-preparation/prepare.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/prepare.py",
+      "sha256": "8c4d25d4b54fa7ea4d126ce7e41b6d44b6ecb6c03b6ea6dafe848e6da678b143",
+      "bytes": 4700,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/CMakeLists.txt",
+      "restore_to": "private/arm64-v4-preparation/CMakeLists.txt",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/CMakeLists.txt",
+      "sha256": "aa1127fcb02062a36d63dd55f25c8237531d13f7cfa851a42ec223e2f94811ed",
+      "bytes": 1283,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/native-target.cmake",
+      "restore_to": "private/arm64-v4-preparation/native-target.cmake",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/native-target.cmake",
+      "sha256": "71a8c0487a8a4c5cc9a1b0ec6419ea9640ad681247055659c3a7b70a44fb50ca",
+      "bytes": 2853,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/configure.sh",
+      "restore_to": "private/arm64-v4-preparation/configure.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/configure.sh",
+      "sha256": "4cf62c6c11732da8147cb20379af530ca47baf23929193483508931fe4aa72c5",
+      "bytes": 1092,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/audit_compile.py",
+      "restore_to": "private/arm64-v4-preparation/audit_compile.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/audit_compile.py",
+      "sha256": "69235f01f3f00a3fa2c2dfce8d7042eeb875bd8b8d6167594757a1fa79f6b82f",
+      "bytes": 3553,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/audit_elf.py",
+      "restore_to": "private/arm64-v4-preparation/audit_elf.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/audit_elf.py",
+      "sha256": "89e6c3239968dad29ffe5d1b88cd3eb059da9fb886565f0b91fe11ce8f3853eb",
+      "bytes": 3132,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/build_owner.py",
+      "restore_to": "private/arm64-v4-preparation/build_owner.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/build_owner.py",
+      "sha256": "f49db8bb833e53271fab778cd5cf26068fa8b789d534e6d4f8ce8d657917d228",
+      "bytes": 6692,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/owner_smoke.py",
+      "restore_to": "private/arm64-v4-preparation/owner_smoke.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/owner_smoke.py",
+      "sha256": "6db4377ca4be635b34c0674f8f2f9cd4f5e3323b65eb64f40f423334377b95fa",
+      "bytes": 3597,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/launch_arm_trial.py",
+      "restore_to": "private/arm64-v4-preparation/launch_arm_trial.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/launch_arm_trial.py",
+      "sha256": "78042be8a0796dc73f244907bd6dac0462d9297403ff86da1d1083f9df35483b",
+      "bytes": 3533,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/arm_trial.py",
+      "restore_to": "private/arm64-v4-preparation/arm_trial.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/arm_trial.py",
+      "sha256": "c83b8aa9d5a3a2aca4c0a5188e619210f21918432a24d088289b0c1952bc35ed",
+      "bytes": 4349,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/launch_arm_seeded.py",
+      "restore_to": "private/arm64-v4-preparation/launch_arm_seeded.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/launch_arm_seeded.py",
+      "sha256": "7e3d8f6e6dcd4e3a2064597823a7a35be9a778e7c77460a1d83fae14874a4f29",
+      "bytes": 7228,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/arm_cold_trial.py",
+      "restore_to": "private/arm64-v4-preparation/arm_cold_trial.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/arm_cold_trial.py",
+      "sha256": "68421d59cb6e58bd18b31c53783d25741c92493d4d7f19613e94948cc18d47ce",
+      "bytes": 4435,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/collect_pairs.py",
+      "restore_to": "private/arm64-v4-preparation/collect_pairs.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/collect_pairs.py",
+      "sha256": "ae948ecd4d43c15ec43c0fa7c5a2894128e867e7be9461748f8665279b29dfa9",
+      "bytes": 3113,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/assemble_owner_package.py",
+      "restore_to": "private/arm64-v4-preparation/assemble_owner_package.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/assemble_owner_package.py",
+      "sha256": "380643ada03566a3bc958ce1af20d1fe2f8f7ec621c0ba5ea46f272594e929f4",
+      "bytes": 14449,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/README.md",
+      "restore_to": "private/arm64-v4-preparation/README.md",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md",
+      "sha256": "a91ad386eb58a2410773f3baf8e1e5893c512886bcb82be6399ea32912fb8ff0",
+      "bytes": 6943,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/GIT_SAVE_SCOPE.md",
+      "restore_to": "private/arm64-v4-preparation/GIT_SAVE_SCOPE.md",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/GIT_SAVE_SCOPE.md",
+      "sha256": "3d72b057506e72537deaa006b7dd352ff1a0e1b2ae40c8f8778c30a1529ddf8c",
+      "bytes": 2623,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/RECOVERY_LAYOUT.md",
+      "restore_to": "private/arm64-v4-preparation/RECOVERY_LAYOUT.md",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/RECOVERY_LAYOUT.md",
+      "sha256": "c36280ff9ce94c51a8d7207b2a76a963a6e2016583e04c251e19deaa00ada18d",
+      "bytes": 2995,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/OWNER_PACKAGE_INPUTS.json",
+      "restore_to": "private/arm64-v4-preparation/OWNER_PACKAGE_INPUTS.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/OWNER_PACKAGE_INPUTS.json",
+      "sha256": "5db719f6596d1821d1ae6b3d07c5bf3a2acd2822fbb93c5177aff18e5b598051",
+      "bytes": 12536,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/REFERENCE_LINKS.json",
+      "restore_to": "private/arm64-v4-preparation/REFERENCE_LINKS.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/REFERENCE_LINKS.json",
+      "sha256": "5fff0ef5ab5d3d615b9e229ae8b0d6a47cc9a9343cd78842c57e3a907ccb2cb1",
+      "bytes": 1028,
+      "kind": "authored recipe/document or input hash inventory"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/ARM_PAIRS.json",
+      "restore_to": "private/arm64-v4-preparation/ARM_PAIRS.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/ARM_PAIRS.json",
+      "sha256": "5202427dab91c771d75484cd1df72ff840df914d64855be6628b323b0164fce9",
+      "bytes": 54687,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/WEBP_LINK_FIX.json",
+      "restore_to": "private/arm64-v4-preparation/WEBP_LINK_FIX.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/WEBP_LINK_FIX.json",
+      "sha256": "6d65e3d8230b1ed1f2a61363bcc4cc0492bf7a0e943b1182188cbe8f91188907",
+      "bytes": 496,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/RECEIPTS_REVERIFY.json",
+      "restore_to": "private/arm64-v4-preparation/RECEIPTS_REVERIFY.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/RECEIPTS_REVERIFY.json",
+      "sha256": "1884b4d37edf209a929729b1c3500800ceb1e1470635786cce578247ee37eec1",
+      "bytes": 6424,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/CANDIDATE_TESTS.json",
+      "restore_to": "private/arm64-v4-tooling/CANDIDATE_TESTS.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/CANDIDATE_TESTS.json",
+      "sha256": "8c652b43b1397148ab4d22bacce767d94b51fdf7eaa57e9abcc36e04cbe0cc70",
+      "bytes": 743,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/RESTORED.json",
+      "restore_to": "private/arm64-v4-tooling/RESTORED.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/RESTORED.json",
+      "sha256": "dc700978f5889f264c39c2a63afb952df6d285dfa714a6a8bbad3d73d5c2b343",
+      "bytes": 48772,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/SDL_STAGE.json",
+      "restore_to": "private/arm64-v4-tooling/SDL_STAGE.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/SDL_STAGE.json",
+      "sha256": "7ac42de01d0a121772f16539c3f6bbdc314f343edf70ae0b801acdc29797227e",
+      "bytes": 10076,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/index-verification.json",
+      "restore_to": "private/arm64-v4-tooling/index-verification.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/index-verification.json",
+      "sha256": "2a2693fd3a86710a6d944d3778c2024c4ac8ff1b50e126e1da892c2d6dd6bbe7",
+      "bytes": 1834,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-tooling/root-relocations.json",
+      "restore_to": "private/arm64-v4-tooling/root-relocations.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/root-relocations.json",
+      "sha256": "1686bd13989cb5608ec124d6e2d4886f2892b522d3fff19b57ff94d7bfc5b72f",
+      "bytes": 4197,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/arm64-v4/ELF_AUDIT.json",
+      "restore_to": "build/arm64-v4/ELF_AUDIT.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/DIAGNOSTIC_ELF_AUDIT.json",
+      "sha256": "02db7871ba56f1c6d17d01bc116159b364a0411a57e4587f9f01af5f692d7f80",
+      "bytes": 5072,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/build/arm64-v4/COMPILE_AUDIT.json",
+      "restore_to": "build/arm64-v4/COMPILE_AUDIT.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/COMPILE_AUDIT.json",
+      "sha256": "e2a14df28f66b9e10d807b9cd16e87253eeebc59590f5bf95e1b81f837920c91",
+      "bytes": 270,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-owner-build/ELF_AUDIT.json",
+      "restore_to": "private/arm64-v4-owner-build/ELF_AUDIT.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/OWNER_ELF_AUDIT.json",
+      "sha256": "bf514ad81cff5ad3973bb0d8f834d45aa2bab7c844846c87af094b0445addc14",
+      "bytes": 5080,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-owner-build/COMPANION_FILES.json",
+      "restore_to": "private/arm64-v4-owner-build/COMPANION_FILES.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/OWNER_COMPANION_FILES.json",
+      "sha256": "2dc782d215dd88b8aa78100aa148680c9484aab081a94ebf0b1af75cb4839bc8",
+      "bytes": 531,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm-owner-smoke-2/RESULT.json",
+      "restore_to": "private/arm-owner-smoke-2/RESULT.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/OWNER_SMOKE.json",
+      "sha256": "ce9c8b623947f352ae81c98f06bb8155b444101f23a89cb016763c79bc5105f4",
+      "bytes": 5516,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-setup-qa/RESULT.json",
+      "restore_to": "private/arm64-v4-package-setup-qa/RESULT.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/SETUP_QA.json",
+      "sha256": "1080aa9f1c91eb7584d00e9461c2b915a1a3871d56d0b978153c08d3d99fb155",
+      "bytes": 2861,
+      "kind": "sanitized aggregate/hash evidence"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/REFERENCE_MANIFEST.json",
+      "restore_to": "private/arm64-v4-package-reference/REFERENCE_MANIFEST.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/REFERENCE_MANIFEST.json",
+      "sha256": "e9518a30451e9ceec3c2dfce5e0e776db79b35783f59b2d580441f5472f9a538",
+      "bytes": 3296,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/first_run.sh",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/first_run.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/first_run.sh",
+      "sha256": "a856ebd6392575a240d1b786121e8552f23bb3599b093340bb2b1d6201c089ef",
+      "bytes": 8680,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/launch_private.sh",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/launch_private.sh",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/launch_private.sh",
+      "sha256": "3d0e77c0ad0b562638e7abf009566c75cca97f6a0f4ea1cb409fa37860027761",
+      "bytes": 6593,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/PRIVATE_NOTICE.txt",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/PRIVATE_NOTICE.txt",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/PRIVATE_NOTICE.txt",
+      "sha256": "d75ece965fd62021fff5798e21a38c72669cdbd9da85953ea6b4970825ee8b59",
+      "bytes": 295,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/profile/game.toml",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/profile/game.toml",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/profile/game.toml",
+      "sha256": "edf4391ebbda49761dc094c6c397c3d85b2f220d0e32d0c7b9a493e78fe6e8ed",
+      "bytes": 750,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/profile/disc.sha256",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/profile/disc.sha256",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/profile/disc.sha256",
+      "sha256": "df15398021f82ba5781801db1c515fbeea1653702b8fe7f8cbe29cc519c3833a",
+      "bytes": 65,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-reference/portmaster-first-run/profile/disc.size",
+      "restore_to": "private/arm64-v4-package-reference/portmaster-first-run/profile/disc.size",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/references/portmaster-first-run/profile/disc.size",
+      "sha256": "43b330681da110f6c461e2c3172c1a13b6b2c1391502daa6f918ae3a64a0f9fa",
+      "bytes": 10,
+      "kind": "pinned authored setup reference; restore to separate reference root"
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/collect_cold.py",
+      "restore_to": "private/arm64-v4-preparation/collect_cold.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/collect_cold.py",
+      "kind": "authored aggregate collector",
+      "sha256": "27a41c434c97e19e25d2d1a547546b5609a3328e4d70cb03cdbc4b7e6230f36a",
+      "bytes": 5600
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/ARM_SAVE_COLD.json",
+      "restore_to": "private/arm64-v4-preparation/ARM_SAVE_COLD.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/ARM_SAVE_COLD.json",
+      "kind": "sanitized bounded cold Continue evidence",
+      "sha256": "60c25dd86b1abe452159b95c33f239bff10619a55cfbdb8dbd39439f4c6cd17c",
+      "bytes": 43908
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/SRW3_ARM64_v4_owner_trial_20261021.package-result.json",
+      "restore_to": "private/SRW3_ARM64_v4_owner_trial_20261021.package-result.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/PACKAGE_RESULT.json",
+      "kind": "sanitized evidence",
+      "sha256": "0791783fab1687e7d59f0e968a5b0f604ef16167b6b39c345c037ea59b5369d9",
+      "bytes": 333
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/ORIGINALS_FINAL.json",
+      "restore_to": "private/arm64-v4-preparation/ORIGINALS_FINAL.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/ORIGINALS_FINAL.json",
+      "kind": "sanitized evidence",
+      "sha256": "1ef74c71e47ae7c826058bc86afbbba5034be5cae44adeead954a58abaa196e4",
+      "bytes": 1367
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/correct_owner_zip_instructions.py",
+      "restore_to": "private/correct_owner_zip_instructions.py",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/correct_owner_zip_instructions.py",
+      "kind": "authored recipe",
+      "sha256": "f49044b6154fbb6f89a47af826f15425f61dfcc3c30b63c36a6e455ce3e5d0bf",
+      "bytes": 3570
+    },
+    {
+      "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/DRIVE_DISTRIBUTION.json",
+      "restore_to": "private/arm64-v4-preparation/DRIVE_DISTRIBUTION.json",
+      "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/evidence/DRIVE_DISTRIBUTION.json",
+      "kind": "sanitized evidence",
+      "sha256": "d559b1fc2f210099c9ae25bcfaab0a20e327e91f1d72da07e24a021a083a9509",
+      "bytes": 1577
+    }
+  ],
+  "file_count": 66,
+  "total_bytes": 734470,
+  "pending": [],
+  "excluded": "game-derived source, binaries, ROM/disc/BIOS payload, PST/cards/rawRAM/assets/ZIP/cache/logbulk; root README owned by parent",
+  "manifest_self": {
+    "local_path": "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-preparation/SAVE_MAP.json",
+    "repository_path": "analysis/linux-native/checkpoints/arm64-v4-20261021/SAVE_MAP.json",
+    "restore_to": "private/arm64-v4-preparation/SAVE_MAP.json",
+    "sha256_policy": "compute from final manifest bytes immediately before save; not embedded to avoid self-hash cycle"
+  },
+  "file_count_excluding_self": 66,
+  "total_bytes_excluding_self": 734470
+}

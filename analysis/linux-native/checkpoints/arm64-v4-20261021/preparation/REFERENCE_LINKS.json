@@ -1,0 +1,9 @@
+{
+  "reference_commit": "e6677c94b88bd99a37868ad702c746a5c3f880fd",
+  "first_run_directory": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/e6677c94b88bd99a37868ad702c746a5c3f880fd/analysis/linux-native/portmaster-first-run/README.md",
+  "owner_package_prior_contract": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/e6677c94b88bd99a37868ad702c746a5c3f880fd/analysis/linux-native/owner-trial-package/README.md",
+  "private_notice": "https://github.com/nabu1979/romhack-srw3-rebuild/blob/e6677c94b88bd99a37868ad702c746a5c3f880fd/analysis/linux-native/portmaster-first-run/PRIVATE_NOTICE.txt",
+  "notice_provenance": "preparation/OWNER_PACKAGE_INPUTS.json maps exact original notice path/hash; no game assets included",
+  "debian_package_sources": "tooling/receipts/ signed-index/package/source receipts",
+  "existing_upstream_components": "framework/OpenBIOS/libchdr/SDL2/WebP/zlib/GCC/fmt/toml/stb/xxhash notices must be restored from the pinned original component sources, not inferred from this checkpoint."
+}

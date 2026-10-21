@@ -1,0 +1,43 @@
+{
+  "original_package": {
+    "file_name": "SRW3_ARM64_v4_owner_trial_20261021.zip",
+    "file_id": "13HDSzCyugQoix0lX1_MyHue8CatPlgdu",
+    "folder_name": "agent-work",
+    "folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+    "bytes": 28226309,
+    "sha256": "cd217c0a6ab8110b49680be7e7b12fa85d5bd820c552c3728b81c657722b61af",
+    "shared": false,
+    "permissions_changed": false,
+    "new_upload_count": 1,
+    "exact_filename_matches_after": 1
+  },
+  "documentation_correction": {
+    "original_sha256": "cd217c0a6ab8110b49680be7e7b12fa85d5bd820c552c3728b81c657722b61af",
+    "corrected_bytes": 28226753,
+    "corrected_sha256": "bcce4f3fc2243e042c0d2d5dbb69fa239b0a4931aa7a5a7f6622c1177dfd3006",
+    "changed_members": [
+      "MANIFEST.json",
+      "はじめに.txt"
+    ],
+    "same_members": 57,
+    "CRC": "passed",
+    "manifest_all_hashes": "passed",
+    "original_preserved": true,
+    "code_binary_assets_unchanged": true
+  },
+  "current_drive": {
+    "file_id": "13HDSzCyugQoix0lX1_MyHue8CatPlgdu",
+    "name": "SRW3_ARM64_v4_owner_trial_20261021.zip",
+    "folder_name": "agent-work",
+    "folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+    "shared": false,
+    "same_id_name_parent_preserved": true,
+    "update_calls": 1,
+    "modified_time": "2026-10-21T22:11:19.865Z",
+    "full_bytes_sha256_crc_manifest_readback": "passed"
+  },
+  "launch_file": "SRW3 Native Trial.sh",
+  "placement": "ports/SRW3 Native Trial.sh alongside ports/srw3/; owner CHD in ports/srw3/gamedata/",
+  "first_run_direct_execution": false,
+  "prior_user_files_overwritten": false
+}

@@ -1,0 +1,77 @@
+{
+  "repository": "nabu1979/romhack-srw3-rebuild",
+  "ref": "e6677c94b88bd99a37868ad702c746a5c3f880fd",
+  "read_via": "GitHub connector fetch_file",
+  "files": {
+    "portmaster-first-run/.gitignore": {
+      "git_blob_sha": "b2190d731f95b5c63a2bbea5a5649897dd5449e4",
+      "bytes": 25,
+      "sha256": "d86c845599d951642b3a0f165a2838d4f35dc8f470140140d61ce904726ba448"
+    },
+    "portmaster-first-run/PRIVATE_NOTICE.txt": {
+      "git_blob_sha": "0aba568d6b9bac8d675ccff8f9174d45cf3f3e8f",
+      "bytes": 295,
+      "sha256": "d75ece965fd62021fff5798e21a38c72669cdbd9da85953ea6b4970825ee8b59"
+    },
+    "portmaster-first-run/README.md": {
+      "git_blob_sha": "1e51e3cc447d9e0ab2505946008b8b9d5974cc26",
+      "bytes": 18391,
+      "sha256": "21fbf2f73420ff16616fe4180add23156d6350eba4886cbcf5ca3d341890d285"
+    },
+    "portmaster-first-run/TEST-RESULTS.txt": {
+      "git_blob_sha": "9fcd51d97fdc1a72781a3bf90409dab926cf44eb",
+      "bytes": 13755,
+      "sha256": "a02d030e7954e0a66932fca1aaf6f560f3d3688002e24b4578925b462435b312"
+    },
+    "portmaster-first-run/first_run.sh": {
+      "git_blob_sha": "7a206eb3ea702c3274753272d8dcf6dd85f673fc",
+      "bytes": 8680,
+      "sha256": "a856ebd6392575a240d1b786121e8552f23bb3599b093340bb2b1d6201c089ef"
+    },
+    "portmaster-first-run/launch_private.sh": {
+      "git_blob_sha": "130739c6c2ca2067fd1f8fe344a1511a6694240a",
+      "bytes": 6593,
+      "sha256": "3d0e77c0ad0b562638e7abf009566c75cca97f6a0f4ea1cb409fa37860027761"
+    },
+    "portmaster-first-run/validation.json": {
+      "git_blob_sha": "4e8ad79d83ab3bf9f20312c7d880af3cefeb2e0b",
+      "bytes": 7641,
+      "sha256": "efc5e4f060f8059a2782912dda7cac09c0812a4a5568fc2e099822b4c22aa37e"
+    },
+    "owner-trial-package/README.md": {
+      "git_blob_sha": "abb48d956e00343b8293492e8810eaf8d6ecb7fa",
+      "bytes": 2433,
+      "sha256": "5c509af61281b06aaae71f7ae23e5aa1c904ddcbeadfa49b249f176253218336"
+    },
+    "owner-trial-package/assemble_private_trial.py": {
+      "git_blob_sha": "5f67fe02f28d6b078515fc7710850d2391a59b34",
+      "bytes": 3646,
+      "sha256": "22c3df921aff7860bd00cdde112bad4959cea2cfc5ab6ae6a428681da03c5a15"
+    },
+    "owner-trial-package/build_no_listener_runtime.py": {
+      "git_blob_sha": "76c3ea3047bd4fd1f52df39aa4a254365ea2bcb1",
+      "bytes": 2119,
+      "sha256": "0a63ac11193249c33ebf530d29b2d86e7634b48d50291165455f3c72d21ff0b1"
+    },
+    "owner-trial-package/validation.json": {
+      "git_blob_sha": "3e939f9de9f36469bcc0a5323a5f05d6e7928d4e",
+      "bytes": 2243,
+      "sha256": "35ff6d2839dea854dfa7e264f9034c6133ef0316422491eb4bebdab0ce06a10a"
+    },
+    "portmaster-first-run/profile/disc.sha256": {
+      "git_blob_sha": "3fb1b00287b2b12760b7a03bc6afeaa68406259e",
+      "bytes": 65,
+      "sha256": "df15398021f82ba5781801db1c515fbeea1653702b8fe7f8cbe29cc519c3833a"
+    },
+    "portmaster-first-run/profile/disc.size": {
+      "git_blob_sha": "86ccb78da9b7c9c48cc81e2ecfd495048307aa7c",
+      "bytes": 10,
+      "sha256": "43b330681da110f6c461e2c3172c1a13b6b2c1391502daa6f918ae3a64a0f9fa"
+    },
+    "portmaster-first-run/profile/game.toml": {
+      "git_blob_sha": "bf9b773eb33e00d59ae4795532cded08f0c98154",
+      "bytes": 750,
+      "sha256": "edf4391ebbda49761dc094c6c397c3d85b2f220d0e32d0c7b9a493e78fe6e8ed"
+    }
+  }
+}

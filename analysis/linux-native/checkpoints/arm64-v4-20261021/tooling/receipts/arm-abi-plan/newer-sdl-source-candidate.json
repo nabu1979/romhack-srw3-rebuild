@@ -1,0 +1,22 @@
+{
+  "purpose": "Alternative plan: build official Debian SDL2 source on Bullseye sysroot; source archives not downloaded or executed.",
+  "source_control_url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.26.5+dfsg-1.dsc",
+  "source_control_sha256": "95b9a18130d98164e7856eca8ac1a2eb65d822ac4872ef8862ceed2cb1662136",
+  "source_control_signature_verified": false,
+  "source_archives": [
+    {
+      "filename": "libsdl2_2.26.5+dfsg.orig.tar.gz",
+      "sha256": "b3f2c822151804125d08db94c65852f711c2e5df2145a59da120748dc32eb9c3",
+      "size_bytes": 5510715,
+      "url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.26.5+dfsg.orig.tar.gz"
+    },
+    {
+      "filename": "libsdl2_2.26.5+dfsg-1.debian.tar.xz",
+      "sha256": "45a0454e18b1bea85960d090e691c39216442610e600a6aec7cc99de525f4158",
+      "size_bytes": 35740,
+      "url": "https://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.26.5+dfsg-1.debian.tar.xz"
+    }
+  ],
+  "warning": "DSC fetched as read-only package metadata. Verify signed Debian Sources index / DSC before downloading source archives."
+}
+

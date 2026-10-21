@@ -1,0 +1,183 @@
+{
+  "schema": "arm64-v4-private-elf-audit-v1",
+  "architecture": "AArch64",
+  "class": "ELF64",
+  "binary_sha256": "d26a091977aab768b03010e47e16b332b91c6daf781a4707a19c2bfa33351918",
+  "interpreter": "/lib/ld-linux-aarch64.so.1",
+  "custom_symbols_exact_once": [
+    "srw_map_sound_block",
+    "srw_map_before_dispatch",
+    "srw_map_after_return",
+    "srw_native_skip_note",
+    "srw_native_skip_confirm",
+    "srw_native_skip_player_confirm",
+    "srw_native_skip_branch"
+  ],
+  "max_required_versions": {
+    "GLIBC_": "GLIBC_2.29",
+    "GLIBCXX_": "GLIBCXX_3.4.26",
+    "CXXABI_": "CXXABI_1.3.9"
+  },
+  "closure": [
+    {
+      "path": "private/arm64-v4-owner-build/SRW3_ARM64_v4_owner_trial",
+      "sha256": "d26a091977aab768b03010e47e16b332b91c6daf781a4707a19c2bfa33351918",
+      "needed": [
+        "libSDL2-2.0.so.0",
+        "libz.so.1",
+        "libdl.so.2",
+        "libwebp.so.6",
+        "libpthread.so.0",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "CXXABI_1.3",
+        "CXXABI_1.3.3",
+        "CXXABI_1.3.5",
+        "CXXABI_1.3.9",
+        "GLIBCXX_3.4",
+        "GLIBCXX_3.4.11",
+        "GLIBCXX_3.4.14",
+        "GLIBCXX_3.4.18",
+        "GLIBCXX_3.4.19",
+        "GLIBCXX_3.4.20",
+        "GLIBCXX_3.4.21",
+        "GLIBCXX_3.4.22",
+        "GLIBCXX_3.4.26",
+        "GLIBCXX_3.4.9",
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.29"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libc-2.31.so",
+      "sha256": "18981828b0d9a48b03d893445682cd118c65eb64a58155bef039fc7630d067be",
+      "needed": [
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/ld-2.31.so",
+      "sha256": "882880bbde22bc903c5cc4c5a707faf40f27405386da03c4835ee8a855696f6c",
+      "needed": [],
+      "rpaths": [],
+      "required_versions": []
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libgcc_s.so.1",
+      "sha256": "4fe749ef03239678d5b1a49649d77a8579fe82ea49698ba1f113f8f0bd6bc445",
+      "needed": [
+        "libc.so.6"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libm-2.31.so",
+      "sha256": "7f4bbd6ba34696d10446b74314f0fc3107ac11e39965646f965d163487862468",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28",
+      "sha256": "20a9317b0b33288ad1f004bfaf768c86168b2404f3f89bfb023046ed4b677cd6",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17",
+        "GLIBC_2.18"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libpthread-2.31.so",
+      "sha256": "fd1c36ed25137517b4d6050b6611a59b9c00b4b6b9fd724ee4691d8afb84c1a0",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/usr/lib/aarch64-linux-gnu/libwebp.so.6.0.2",
+      "sha256": "c2441224ca2bff9d8edcfe0b067defed2ad8b0992d8f846c41de17ec649c43e8",
+      "needed": [
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17",
+        "GLIBC_2.29"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libdl-2.31.so",
+      "sha256": "78ecab2fb2712b9f5ed69a27a88784f73b372f45a31eca6170c6586a12d23585",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/lib/aarch64-linux-gnu/libz.so.1.2.11",
+      "sha256": "7fb37d1568085015270b83b794d78bece261bdd617b664d2263780fd1093d5f4",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17"
+      ]
+    },
+    {
+      "path": "private/arm64-v4-tooling/target/usr/lib/aarch64-linux-gnu/libSDL2-2.0.so.0.3200.4",
+      "sha256": "02cae182aaec6535fbf8cc7a48cc6466afd549e2c9a3b3adbcfbbd05070453c8",
+      "needed": [
+        "libm.so.6",
+        "libdl.so.2",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "rpaths": [],
+      "required_versions": [
+        "GLIBC_2.17",
+        "GLIBC_2.27",
+        "GLIBC_2.29"
+      ]
+    }
+  ],
+  "private_rpath_present": false,
+  "game_execution": false,
+  "physical_device_tested": false
+}

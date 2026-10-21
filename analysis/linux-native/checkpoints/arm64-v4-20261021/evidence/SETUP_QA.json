@@ -1,0 +1,75 @@
+{
+  "schema": "arm64-v4-package-setup-qa-v1",
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-setup-qa/portmaster-first-run/tests/test_first_run.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.48,
+      "log": "test_first_run-normal.log",
+      "log_sha256": "0fbac89d9be309fcce92a13b6a70e561bcd8ccba5e6728b1369c1d45195bd530",
+      "tests": 26,
+      "unittest_ok": true,
+      "skips": 0
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-setup-qa/portmaster-first-run/tests/test_launch_private.py"
+      ],
+      "returncode": 0,
+      "seconds": 4.714,
+      "log": "test_launch_private-normal.log",
+      "log_sha256": "dbfaed65ca71456bfa6f783c514e11ce6be48cc139cfb091d58c3be458a2464d",
+      "tests": 28,
+      "unittest_ok": true,
+      "skips": 0
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-setup-qa/portmaster-first-run/tests/test_first_run.py"
+      ],
+      "returncode": 0,
+      "seconds": 34.887,
+      "log": "test_first_run-optimized.log",
+      "log_sha256": "4dfbb4542a794140f72767dd5020762d99a8820b8f189f38ea05de78015938d1",
+      "tests": 26,
+      "unittest_ok": true,
+      "skips": 0
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/879b949cdddc/srw-linux-recovery-20261019/private/arm64-v4-package-setup-qa/portmaster-first-run/tests/test_launch_private.py"
+      ],
+      "returncode": 0,
+      "seconds": 6.832,
+      "log": "test_launch_private-optimized.log",
+      "log_sha256": "3aa0cefd868d645ab83ad82e051ebe116808bbb7c8517bc08d1066247749f45d",
+      "tests": 28,
+      "unittest_ok": true,
+      "skips": 0
+    }
+  ],
+  "all_input_and_reference_hashes_unchanged": true,
+  "game_or_bios_executed": false,
+  "official_portmaster_scripts_executed": false,
+  "fixtures": "authored mocks only",
+  "package_created": false,
+  "tests_per_mode": 54,
+  "test_executions_total": 108,
+  "coverage": [
+    "initial setup and relaunch persistence",
+    "existing settings/save/cache/unknown-file byte preservation",
+    "wrong size/hash and changed disc rejection",
+    "profile/pointer malformed data and shell punctuation safety",
+    "symlink protections and CFW root aliases",
+    "concurrent/stale lock rejection and caller lock preservation",
+    "runtime/helper signal cleanup and error status propagation"
+  ]
+}

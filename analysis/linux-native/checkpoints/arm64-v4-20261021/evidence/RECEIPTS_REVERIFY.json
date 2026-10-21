@@ -1,0 +1,110 @@
+{
+  "ref": "e6677c94b88bd99a37868ad702c746a5c3f880fd",
+  "verification": "GitHub recursive commit tree compared with exact local bytes minus one terminal LF",
+  "receipts": [
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/aarch64-bullseye-toolchain.cmake",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/aarch64-bullseye-toolchain.cmake",
+      "original_git_blob_sha": "c605d3879e2f006c3c98f9531fbd9ec1ecd65868",
+      "local_sha256": "f4f55abdd0bdd2b569a906d12b45dee8828572f8e639ad92c1720625617fa6ac",
+      "bytes": 1758,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/build-env.sh",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/build-env.sh",
+      "original_git_blob_sha": "6ca2c1eb21baa89fc913ab8fd979e323744e309d",
+      "local_sha256": "7b2860e694d00b9f5acc06b605b9e732616441aa2d98fd9a46bfb0594e7ed4d3",
+      "bytes": 762,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/configure-runtime.sh",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/configure-runtime.sh",
+      "original_git_blob_sha": "c30c439219813f64bace35b75a93f64aabefe083",
+      "local_sha256": "7e3145e828cfcc7bd2479e7f58fd4806cc8289495e41e76103cbd88839442df0",
+      "bytes": 655,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/configure-sdl.sh",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/configure-sdl.sh",
+      "original_git_blob_sha": "db741936b85a3aca009ba010e5faaedd36716018",
+      "local_sha256": "0647b2ef6ca05183cdc357a5c2ec514e284c2f52929b5e789212d285b54023d1",
+      "bytes": 696,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/extra-packages-receipt.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/extra-packages-receipt.json",
+      "original_git_blob_sha": "e60b2051e39046e7ab031bec034e1e0704ae2886",
+      "local_sha256": "860d071595ce6046c02921f11b1e721bd2ef411edc2873972f0ca3b71dcb7bc7",
+      "bytes": 2470,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-build/prepare-sysroot.py",
+      "original_repository_path": "analysis/linux-native/arm-abi-build/prepare-sysroot.py",
+      "original_git_blob_sha": "b3fbba0d7384b5131400b8ec6954367b319711a6",
+      "local_sha256": "9cd28105823fc78c7338eb3212022bae3318f5f94b7b26946b73dab4233c5442",
+      "bytes": 1156,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-target-packages.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/bullseye-target-packages.json",
+      "original_git_blob_sha": "260c569e55c3025437161753d7281a0be66d44a9",
+      "local_sha256": "38afebd728b8fc56c922d11375078723287311e98241391a25f17e0aabbe3827",
+      "bytes": 333586,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/bullseye-toolchain-packages.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/bullseye-toolchain-packages.json",
+      "original_git_blob_sha": "a7365db52eb44adf877c4fc15327e6bc0b48f2b4",
+      "local_sha256": "8170a18725872a8fdee1103aa3f54540f6944388700a98d1443e5516a201bd74",
+      "bytes": 55817,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/fetch_isolated_bullseye.py",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/fetch_isolated_bullseye.py",
+      "original_git_blob_sha": "736574e2cf5714f85d1c19e70a9545dbe042f183",
+      "local_sha256": "d48e34dc9b80455bbb4bc8e999d63b27aaa7af77a9d20d12d59e8e68321ebab2",
+      "bytes": 2244,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/newer-sdl-source-candidate.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/newer-sdl-source-candidate.json",
+      "original_git_blob_sha": "58e001dab0e057bb382f27f5cfa5723a107ff623",
+      "local_sha256": "a91f1fb07f2395e1d45b4dd170a128da3d1acb8c2358b151ecb40f679ede2362",
+      "bytes": 1111,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/sdl-source-receipt.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/sdl-source-receipt.json",
+      "original_git_blob_sha": "d48687382798fa3a95ce61d3f027faaf96357490",
+      "local_sha256": "43b134863efbc2c86859210331c1f787eacde896867548a42301b5aa74f5e45e",
+      "bytes": 1083,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/arm-abi-plan/trixie-sdl-source-candidate.json",
+      "original_repository_path": "analysis/linux-native/arm-abi-plan/trixie-sdl-source-candidate.json",
+      "original_git_blob_sha": "d2addef9ac6b1052fce66165a7ab1015008307e0",
+      "local_sha256": "d26cd7dda2b2bfbfec75014f3ada80874bc94018d5dbb8f4172758b370ae583e",
+      "bytes": 1906,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    },
+    {
+      "local": "private/arm64-v4-tooling/receipts/qemu-user-packages.json",
+      "original_repository_path": "analysis/linux-native/qemu-user-packages.json",
+      "original_git_blob_sha": "61f398bc1711dc56632b407b0799e4e7155fce94",
+      "local_sha256": "632d94e23fbb861848d5cad98f1ed5a786a3e3321a36f91bd067a853e6435745",
+      "bytes": 5217,
+      "difference": "one additional trailing LF; all preceding bytes match original Git blob"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://deb.debian.org/debian/dists/bullseye/main/binary-amd64/Packages.xz",
+    "sha256": "1c3405444297ead864711c18e64bce4810db63b48340a2f9d81182d9f235ad71",
+    "release_sha256": "7917d4598768bfc4a25776eb0f6bf2f7d1f13301c2dc1e16467ef170dd752d40",
+    "signature_verified": true
+  },
+  {
+    "url": "https://deb.debian.org/debian-security/dists/bullseye-security/main/binary-amd64/Packages.xz",
+    "sha256": "f8863ad9e81b60ff7056c01764e15c3c6ec9e144ab6874304d0e4349af1a5fb1",
+    "release_sha256": "405ed3dd62cd1fb797b1f5340ccef3f14b32352e564ba65b4d68c29933660ff4",
+    "signature_verified": true
+  },
+  {
+    "url": "https://deb.debian.org/debian/dists/bullseye/main/binary-arm64/Packages.xz",
+    "sha256": "71a52585dc5ca78e5d682e13fc702a077c2b14355bce020ab0ff94e4ef84107a",
+    "release_sha256": "7917d4598768bfc4a25776eb0f6bf2f7d1f13301c2dc1e16467ef170dd752d40",
+    "signature_verified": true
+  },
+  {
+    "url": "https://deb.debian.org/debian-security/dists/bullseye-security/main/binary-arm64/Packages.xz",
+    "sha256": "5624f634ddd2daa0ac2c32dfd3baf289a1d7a5e46cee1edf58735b0d7340bdae",
+    "release_sha256": "405ed3dd62cd1fb797b1f5340ccef3f14b32352e564ba65b4d68c29933660ff4",
+    "signature_verified": true
+  },
+  {
+    "url": "https://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.xz",
+    "sha256": "7778d3e3f303b7ddb8ce0fe7c8d57473a076c6bf2e8f241f75421d2396352498",
+    "release_sha256": "0584fba32e13e0ab8285fb16c27adea1ec03a73669c18702821094fd6ca86675",
+    "signature_verified": true
+  },
+  {
+    "url": "https://deb.debian.org/debian/dists/trixie/main/source/Sources.xz",
+    "sha256": "6002f81f463a2d976d84b34170367cc16da2d60bd0ba9ab9d868d6e1c1a935d9",
+    "release_sha256": "0584fba32e13e0ab8285fb16c27adea1ec03a73669c18702821094fd6ca86675",
+    "signature_verified": true
+  }
+]

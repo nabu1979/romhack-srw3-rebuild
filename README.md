@@ -1,6 +1,6 @@
 # romhack-srw3-rebuild
 
-## 現在地：限定zero候補の敵phase完走と中断保存・cold再開を確認（2026-10-21）
+## 現在地：ARM64隔離buildとQEMUの限定○/□比較を確認（2026-10-21）
 
 本人の「音はあとででもいいよ」「続けてね」に従い、既存PS1計算を保つ□候補を検証した。制御入力HP10/11で命中0/1＋正反撃446、MAP表示、描画pool/metadata復元と縦柱の描画崩れ修正を確認。同process再load再利用、reloadなし自然次戦fallbackも限定確認済み。自然campaign由来のセーブ全般や全戦闘の証明ではない。HP11の一時的raw actors不一致は保持し、選択機体の表示点滅位相との整合を源コードとsnapshotで確認した。
 
@@ -8,9 +8,9 @@
 
 run145/146は専用空カードへの通常MAP「セーブ」完了後、そのカードのみを別processへ複製。PST読込みなしのcoldbootから「コンティニュー」でturn7へ復帰し、通常カーソル・phaseメニュー・取消と資金/EXP/17機HP・EN・pilot/robot状態を確認した。番号付き通常「ロード」枠は空であり、証拠は**中断保存/Continue**に限定。撤退3機の弾数行の不一致は保持し、原saveの行省略→load時zero初期化に整合することを静的に確認した。全保存値一致や動的last-writer証明とはしない。両runtime/harness exit0だが、単一quitのbusy応答は別記している。[保存・再開証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/V4_SAVE_COLD.json)
 
-**未確認・境界:** 全phaseの通常○対照、一般○/□同等性・全RAM/RNG・全campaign、同epoch第二exact-zero、番号付き通常保存、最新v4のARM64実行/携帯実機は未確認。run141□missとrun142○lethalの不一致は保持し、run143/142の同結果比較は後選択された条件付き経路証拠に限る。音は本人指定で後回し。checkpointを全体完成やproduction採用としない。
+**未確認・境界:** 全phaseの通常○対照、一般○/□同等性・全RAM/RNG・全campaign、同epoch第二exact-zero、番号付き通常保存、ARM64での全敵phase/campaign・携帯実機は未確認。run141□missとrun142○lethalの不一致は保持し、run143/142の同結果比較は後選択された条件付き経路証拠に限る。音は本人指定で後回し。checkpointを全体完成やproduction採用としない。
 
-[候補全体の検証索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) ／ [採用前の残条件](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ADOPTION_EVIDENCE_MATRIX.json)。既定v6・旧候補・原入力/既存saveは保持。最新v4 binaryはlocalのみ、Drive ZIPは過去checkpointのまま。次の最終目的へのgapはARM64/PortMaster反映で、工具の新規取得・導入は承認待ちのため未実行。SFC戦闘式移植やmiss追加探索は再開しない。以下の停止/再開節は過去の経緯であり、現在は本人の最新指示と本節を優先する。
+[候補全体の検証索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) ／ [採用前の残条件](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ADOPTION_EVIDENCE_MATRIX.json)。既定v6・旧候補・原入力/既存saveは保持。最新ARM64 owner試用ZIPは本人の明示承認で既存Drive保存先 `agent-work` に旧版を保持して保存し、全bytes/SHA/CRCを再検証した。ソースと集約証拠のみを本repoへ保存し、ROM/PST/binary/ZIPは含めない。本人の明示承認後、Debian公式署名/hashを照合した工具を専用フォルダへ展開し、全471 TUをARM64で新規buildした（OS導入/実機接続なし）。ARM O2のBinding15,974＋Machine69,830件が成功。QEMU上のHP10/11 ○/□計4実行で、安定MAPの17actor/raw/pilot/ammo・資源・金/EXP・結果flags/damageの一致と□pool/metadata復元・元commitを確認した。表示scratch差は保持し、全RAM/RNG同等とはしない。診断TCPを起動しないowner版は別binaryとして限定smoke済み。中断保存のcold Continueとowner試用packageの最終結果は[ARM検証記録](analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md)を参照。実機ABI/性能/操作/音と全campaignは未確認。SFC戦闘式移植やmiss追加探索は再開しない。以下の停止/再開節は過去の経緯であり、現在は本人の最新指示と本節を優先する。
 
 ## 以前の保存地点：再ビルドと防御経路の限定回帰を確認（2026-10-20 23:26 UTC）
 

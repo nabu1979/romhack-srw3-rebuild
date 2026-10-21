@@ -1,0 +1,121 @@
+[
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libtirpc.so",
+    "old": "/lib/aarch64-linux-gnu/libtirpc.so.3.0.0",
+    "new": "../../../lib/aarch64-linux-gnu/libtirpc.so.3.0.0"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libpthread.so",
+    "old": "/lib/aarch64-linux-gnu/libpthread.so.0",
+    "new": "../../../lib/aarch64-linux-gnu/libpthread.so.0"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libselinux.so",
+    "old": "/lib/aarch64-linux-gnu/libselinux.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libselinux.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libz.so",
+    "old": "/lib/aarch64-linux-gnu/libz.so.1.2.11",
+    "new": "../../../lib/aarch64-linux-gnu/libz.so.1.2.11"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libBrokenLocale.so",
+    "old": "/lib/aarch64-linux-gnu/libBrokenLocale.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libBrokenLocale.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libm.so",
+    "old": "/lib/aarch64-linux-gnu/libm.so.6",
+    "new": "../../../lib/aarch64-linux-gnu/libm.so.6"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libpcre.so",
+    "old": "/lib/aarch64-linux-gnu/libpcre.so.3",
+    "new": "../../../lib/aarch64-linux-gnu/libpcre.so.3"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libcrypt.so",
+    "old": "/lib/aarch64-linux-gnu/libcrypt.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libcrypt.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libnss_dns.so",
+    "old": "/lib/aarch64-linux-gnu/libnss_dns.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libnss_dns.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libnss_compat.so",
+    "old": "/lib/aarch64-linux-gnu/libnss_compat.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libnss_compat.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libdbus-1.so",
+    "old": "/lib/aarch64-linux-gnu/libdbus-1.so.3.19.17",
+    "new": "../../../lib/aarch64-linux-gnu/libdbus-1.so.3.19.17"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libutil.so",
+    "old": "/lib/aarch64-linux-gnu/libutil.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libutil.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libsepol.so",
+    "old": "/lib/aarch64-linux-gnu/libsepol.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libsepol.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/librt.so",
+    "old": "/lib/aarch64-linux-gnu/librt.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/librt.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libnss_hesiod.so",
+    "old": "/lib/aarch64-linux-gnu/libnss_hesiod.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libnss_hesiod.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libthread_db.so",
+    "old": "/lib/aarch64-linux-gnu/libthread_db.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libthread_db.so.1"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libdl.so",
+    "old": "/lib/aarch64-linux-gnu/libdl.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libdl.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libnss_files.so",
+    "old": "/lib/aarch64-linux-gnu/libnss_files.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libnss_files.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libresolv.so",
+    "old": "/lib/aarch64-linux-gnu/libresolv.so.2",
+    "new": "../../../lib/aarch64-linux-gnu/libresolv.so.2"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libanl.so",
+    "old": "/lib/aarch64-linux-gnu/libanl.so.1",
+    "new": "../../../lib/aarch64-linux-gnu/libanl.so.1"
+  },
+  {
+    "path": "target/usr/lib/python3.9/sitecustomize.py",
+    "old": "/etc/python3.9/sitecustomize.py",
+    "new": "../../../etc/python3.9/sitecustomize.py"
+  },
+  {
+    "path": "target/usr/share/X11/rgb.txt",
+    "old": "/etc/X11/rgb.txt",
+    "new": "../../../etc/X11/rgb.txt"
+  },
+  {
+    "path": "toolchain/lib64/ld-linux-x86-64.so.2",
+    "old": "/lib/x86_64-linux-gnu/ld-2.31.so",
+    "new": "../lib/x86_64-linux-gnu/ld-2.31.so"
+  },
+  {
+    "path": "target/usr/lib/aarch64-linux-gnu/libc.so",
+    "change": "sysroot-relative linker references"
+  }
+]

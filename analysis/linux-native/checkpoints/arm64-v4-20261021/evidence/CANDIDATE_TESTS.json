@@ -1,0 +1,17 @@
+{
+  "architecture": "aarch64",
+  "compiler_package": "g++-10-aarch64-linux-gnu 10.2.1-6cross1",
+  "qemu_package": "qemu-user 1:10.0.13+ds-0+deb13u1",
+  "optimization": "O2",
+  "binding_checks": 15974,
+  "machine_checks": 69830,
+  "exit": 0,
+  "game_execution": false,
+  "host_tests_only": true,
+  "log_sha256": "65444c3304b19cdb726da171c37219d5c683fca7644f93a49a84308bbc30f769",
+  "test_binary_sha256": {
+    "binding-o2": "b7bcb2d40cd2d563ad83ddd2577d144afbd02d1e8e072ed99ad45459930ab094",
+    "machine-o2": "902f200f2c32ac9db21ea6974307e4370143b2207e8e2f8b8c34f41ebfc87b4d"
+  },
+  "initial_failure": "Test harness include directory order caused include_next stdlib.h failure; C++ headers moved before C headers. Candidate code unchanged."
+}
