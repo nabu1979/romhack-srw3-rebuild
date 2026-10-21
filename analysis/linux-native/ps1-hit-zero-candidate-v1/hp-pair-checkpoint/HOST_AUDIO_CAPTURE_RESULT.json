@@ -1,0 +1,99 @@
+{
+  "scope": "Two existing binary/immutable input runs only, local host PCM evidence; no external audio upload",
+  "runs": [
+    {
+      "run": 112,
+      "hp_input": 10,
+      "backend_evidence": "SDL disk i/o audio driver logged",
+      "pcm_bytes": 1937408,
+      "sha256": "7fed89c01e9130fcb12c94b69a77ec86c1f097d39d4ad8ed4ae3e768c3954cdc",
+      "expected_format_from_runtime": "44100Hz S16SYS stereo, x86 little-endian; disk PCM has no embedded rate header",
+      "duration_at_requested_rate_seconds": 10.983038548752834,
+      "whole_capture": {
+        "interleaved_samples": 968704,
+        "frames": 484352,
+        "nonzero_samples": 304482,
+        "above_abs256_samples": 253027,
+        "peak_abs": 22046,
+        "rms": 1276.683225334495
+      },
+      "event_windows": [
+        {
+          "label": "first_host_second_after_display_begin",
+          "interpolated_byte_range": [
+            922096,
+            1096676
+          ],
+          "largest_size_sampling_interval_seconds": 1.056166556008975,
+          "metrics": {
+            "interleaved_samples": 87290,
+            "frames": 43645,
+            "nonzero_samples": 34577,
+            "above_abs256_samples": 31533,
+            "peak_abs": 22046,
+            "rms": 2569.118553986577
+          },
+          "limits": "Mixed host PCM; approximate monotonic/file-size interpolation, not isolated SE15 or exact emulated-frame alignment."
+        }
+      ],
+      "zero_sound_request_events": 1,
+      "canonical_commit_counter_final": 1,
+      "exit": {
+        "returncode": 0
+      },
+      "wav_payload_byte_identical": true,
+      "physical_audio_verified": false,
+      "isolated_se15_audibility_verified": false
+    },
+    {
+      "run": 113,
+      "hp_input": 11,
+      "backend_evidence": "SDL disk i/o audio driver logged",
+      "pcm_bytes": 3416064,
+      "sha256": "efa487f483a66acba241c0090a7f46ecf930abe0e0c710db61c239db49728064",
+      "expected_format_from_runtime": "44100Hz S16SYS stereo, x86 little-endian; disk PCM has no embedded rate header",
+      "duration_at_requested_rate_seconds": 19.365442176870747,
+      "whole_capture": {
+        "interleaved_samples": 1708032,
+        "frames": 854016,
+        "nonzero_samples": 553224,
+        "above_abs256_samples": 462285,
+        "peak_abs": 20191,
+        "rms": 1248.9586259411383
+      },
+      "event_windows": [
+        {
+          "label": "first_host_second_after_display_begin",
+          "interpolated_byte_range": [
+            758316,
+            912152
+          ],
+          "largest_size_sampling_interval_seconds": 1.146899832005147,
+          "metrics": {
+            "interleaved_samples": 76918,
+            "frames": 38459,
+            "nonzero_samples": 22629,
+            "above_abs256_samples": 18952,
+            "peak_abs": 20191,
+            "rms": 1572.9738759307947
+          },
+          "limits": "Mixed host PCM; approximate monotonic/file-size interpolation, not isolated SE15 or exact emulated-frame alignment."
+        }
+      ],
+      "zero_sound_request_events": 0,
+      "canonical_commit_counter_final": 1,
+      "exit": {
+        "returncode": 0
+      },
+      "wav_payload_byte_identical": true,
+      "physical_audio_verified": false,
+      "isolated_se15_audibility_verified": false
+    }
+  ],
+  "reproduction_source_sha256": {
+    "launch_audio_trial.py": "e19df5aadecb54fd599683b961dfe891d8e0170cb4e6826302ed0479898166c7",
+    "capture_host_audio.py": "694d0166c407de0dc4189b68e705dd860931daa838394e5a441440016823806b",
+    "analyze_host_audio.py": "7e351a8e436c88e1d0d2f12d85860c2487412a4878fcb459009554cf1ebba322"
+  },
+  "binary_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1"
+}

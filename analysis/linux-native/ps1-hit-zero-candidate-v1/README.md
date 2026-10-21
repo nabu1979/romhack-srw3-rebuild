@@ -7,7 +7,7 @@ HP10/HP11の独立した制御入力を同一修正版で通常○/候補□各�
 - 現候補SHA256 `7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1`。元binary・従来候補・control.pyは不変。production昇格なし。
 - 全2560bytesの保存/復元、foreign mutation拒否、正規FF退役形、source pinを独立レビュー・O2/ASan/UBSanで検証。未知の状態を成功扱いしない。
 - HP10は全比較項目一致。HP11は点滅byte8019A22B差による`actors:false`をそのまま保持し、それ以外の記録した結果・資源は一致。全campaign/RNG同等性の証明ではない。
-- zero側の元SE要求1回を確認したが、実際に聞こえる音は未確認。全シナリオ・全描画の完成を意味しない。
+- zero側の元SE要求1回と、既存SDL backendからの実ホストPCM非無音出力を確認。BGM/確認音混合のためSE15単独の可聴・物理再生は未確認。[限定音声観測](hp-pair-checkpoint/HOST_AUDIO_CAPTURE_20261021.md)。全シナリオ・全描画の完成を意味しない。
 - 詳細：[限定修正結果](hp-pair-checkpoint/TASK_POOL_FIX_RESULT_20261021.md)、[現在のsource/記録の索引](hp-pair-checkpoint/README.md)。既存Drive ZIPは過去checkpointのまま。依頼された修正後画像3枚だけを既存比較フォルダへ追加し、バイト一致を検証した。
 
 

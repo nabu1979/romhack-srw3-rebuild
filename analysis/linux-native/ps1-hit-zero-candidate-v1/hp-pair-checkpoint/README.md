@@ -8,3 +8,6 @@
 - task_pool_lease.hは元EE90のexact resetと全pool snapshot/guard付き復元。未知mutationは拒否。TASK_POOL_INIT_DESIGN.mdに契約、VISUAL_ATTRIBUTION_20261021.mdに原因証拠。
 - 元project/build/artifactを復元した既存承認済み環境用の自作差分。新しいソフト導入やgame asset配布を含まない。PST/RAM/binary/生成game Cはrepo非収録。
 - 隔離試験候補でありproduction昇格なし。音の可聴確認・全シナリオ/描画/RNG同等性未確認。Drive ZIPは過去checkpointのまま。
+
+## 音声出力の限定確認
+既存SDL disk backendで同じ候補/HP10・HP11を各1回実行し、ホストPCMの非無音出力を確認した。実SE要求だけより一段先の証拠だが、BGM/確認音が混ざるためSE15単独の可聴確認・物理再生とは区別する。[音声観測報告](HOST_AUDIO_CAPTURE_20261021.md)、[限定metrics](HOST_AUDIO_CAPTURE_RESULT.json)。音声ファイルはlocalのみ、repo/Driveへ未掲載。
