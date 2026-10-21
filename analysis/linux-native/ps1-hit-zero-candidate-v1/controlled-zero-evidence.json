@@ -1,0 +1,68 @@
+{
+  "schema": "controlled-zero-fallback-evidence-v1",
+  "date": "2026-10-21",
+  "controlled_not_natural_progression": true,
+  "input": {
+    "original_sha256": "2b9c9e0f36ad2c2f6a01a6f70f37817e5f2bc50fd593ae24bc0b9b804fcee159",
+    "controlled_sha256": "30d77e1e0dda055471b5ac384272f76f4ee94576d24a68e76b3d0056bbb7fdef",
+    "only_ram_change": {
+      "address": "0x8019aeb0",
+      "before": 0,
+      "after": 7,
+      "meaning": "defender equipment slot0"
+    },
+    "other_ram_header_nonram_unchanged": true
+  },
+  "original_control": {
+    "damage": 474,
+    "defender_hp": 0,
+    "defender_en": 94
+  },
+  "controlled_pair": {
+    "actions": [
+      1,
+      251
+    ],
+    "flags": [
+      2,
+      0
+    ],
+    "damage": [
+      0,
+      0
+    ],
+    "defender_hp": 474,
+    "defender_en": 89,
+    "vm": "0x80010d03",
+    "route_square": "original_branch_fallback",
+    "map_presentation_begin": false
+  },
+  "equal": {
+    "actors": false,
+    "robot_pilot_ammo_rows": true,
+    "hp_en": true,
+    "money_experience_aggregates": true,
+    "action_resource_byte": true,
+    "immutable_results": true
+  },
+  "raw_actor_difference": {
+    "actor": 10,
+    "offset": 3,
+    "normal": 11,
+    "square": 9,
+    "xor": 2,
+    "classification": "selected actor blink bit; static writer/consumer evidence only"
+  },
+  "preserved": {
+    "candidate_binary_sha256": "260a3e318cf710f48349a41a1323f6cb6fa7cbd451a81dd521f26b6fddd503b7",
+    "v8_binary_sha256": "778f332acc0f255d6d3430744610328a406463b9d50e676c39209441525528bf",
+    "original_snapshot_unchanged": true
+  },
+  "limits": [
+    "candidate zero MAP renderer not exercised",
+    "positive counter not tested",
+    "audio driver dummy; audible SE unverified",
+    "natural progression and future RNG equivalence unproven"
+  ],
+  "all_three_runs_exit": 0
+}
