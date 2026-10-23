@@ -1,5 +1,13 @@
 # romhack-srw3-rebuild
 
+## 2026-10-23 継続作業
+
+本人の再開指示に従い、保存済みv4と元UI入力の同一性を確認して残作業を継続する。□省略の実装・限定戦闘検証と、全戦闘対応の完成は区別する。未対応は安全に元アニメへ戻す契約を維持し、SFC戦闘式移植は再開しない。
+
+純粋host状態機械について、guest入力なしで実行できる専用runnerと、表示/元fallback・自軍/敵軍の前後16組を同一Machineで2戦完走する回帰を追加した。O2/UBSan/ASan各75,174 checks成功。古いreceipt、古いnative return、重複commitを拒否し、productionコードは変更していない。これは実ゲーム第二zeroや全戦闘対応を証明しない。[検証記録](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json)
+
+既存ARM64本人用試用ZIPは引き続き限定試用版。最新本体や元saveを推測で作り直さず、復元・実源契約の照合と未対応戦闘の実装/検証を進める。
+
 ## 現在地：ARM64隔離buildとQEMUの限定○/□比較を確認（2026-10-21）
 
 本人の「音はあとででもいいよ」「続けてね」に従い、既存PS1計算を保つ□候補を検証した。制御入力HP10/11で命中0/1＋正反撃446、MAP表示、描画pool/metadata復元と縦柱の描画崩れ修正を確認。同process再load再利用、reloadなし自然次戦fallbackも限定確認済み。自然campaign由来のセーブ全般や全戦闘の証明ではない。HP11の一時的raw actors不一致は保持し、選択機体の表示点滅位相との整合を源コードとsnapshotで確認した。

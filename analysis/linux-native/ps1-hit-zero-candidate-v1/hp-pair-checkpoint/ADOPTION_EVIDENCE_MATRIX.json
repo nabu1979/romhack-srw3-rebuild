@@ -1,6 +1,6 @@
 {
   "scope": "Candidate adoption evidence matrix, not full project completion",
-  "as_of_utc": "2026-10-21T13:51:00Z",
+  "as_of_utc": "2026-10-23T22:47:00Z",
   "candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
   "items": [
     {
@@ -26,7 +26,7 @@
     {
       "condition": "Zero battle to whole enemy phase and next player MAP operation",
       "status": "passed_observed_phase_path",
-      "evidence": "run144 initialzero\u219211originalcommits sameepoch\u2192bothwithdrawals\u2192turn7playerMAP withnormalcursor/unitmenu/phasemenu/cancel; exit0; fourpool+metadatarestores; no wholephaseCircle/RNG equivalence"
+      "evidence": "run144 initialzero→11originalcommits sameepoch→bothwithdrawals→turn7playerMAP withnormalcursor/unitmenu/phasemenu/cancel; exit0; fourpool+metadatarestores; no wholephaseCircle/RNG equivalence"
     },
     {
       "condition": "Second exact zero display in same epoch after natural progression",
@@ -47,11 +47,16 @@
     {
       "condition": "ARM64 PortMaster final-user trial of this latest candidate",
       "status": "not_verified",
-      "limits": "Current validation x86-64 only"
+      "limits": "ARM64 fresh build and bounded QEMU HP10/11 Circle/Square plus suspend-save cold Continue passed; owner trial ZIP saved and verified. Physical PortMaster hardware/user acceptance remains not verified; see ../../checkpoints/arm64-v4-20261021/preparation/README.md."
     },
     {
       "condition": "Isolated SE audibility and physical audio",
       "status": "deferred_by_user"
+    },
+    {
+      "condition": "Pure Machine consecutive owner contract without guest fixtures",
+      "status": "passed_synthetic_host_only",
+      "evidence": "b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json: 16 ordered pairs, 75174 checks in O2/UBSan/ASan; no production change; not second real-game zero proof"
     }
   ],
   "decision": "Do not equate checkpoint, bounded candidate validation, or no crash with full project completion; no unconditional profile relaxation.",

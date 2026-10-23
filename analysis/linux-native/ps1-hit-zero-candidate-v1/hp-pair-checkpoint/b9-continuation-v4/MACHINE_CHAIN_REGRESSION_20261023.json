@@ -1,0 +1,92 @@
+{
+  "scope": "Synthetic authored Machine regression only; no guest execution or private game input",
+  "base_commit": "5ab4dc47b2c05dec937aaa331015235e71104d78",
+  "baseline_checks_per_mode": 69830,
+  "current_checks_per_mode": 75174,
+  "added_checks_per_mode": 5344,
+  "modes": {
+    "o2": {
+      "baseline": {
+        "exit_code": 0,
+        "log": "machine-regression-baseline/o2.log",
+        "sha256": "dbbd7c70984740d1dc7c1abb8bf6b575bbd57b0a9416dfe9a2d362210d4a601e"
+      },
+      "current": {
+        "exit_code": 0,
+        "log": "machine-regression-reviewed/o2.log",
+        "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+      },
+      "intermediate": {
+        "exit_code": 0,
+        "log": "machine-regression-current/o2.log",
+        "sha256": "af6b128f377cb37284721e165b8faad569db0cfee4d2e04d235e7fd390b358a9"
+      }
+    },
+    "ubsan": {
+      "baseline": {
+        "exit_code": 0,
+        "log": "machine-regression-baseline/ubsan.log",
+        "sha256": "dbbd7c70984740d1dc7c1abb8bf6b575bbd57b0a9416dfe9a2d362210d4a601e"
+      },
+      "current": {
+        "exit_code": 0,
+        "log": "machine-regression-reviewed/ubsan.log",
+        "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+      },
+      "intermediate": {
+        "exit_code": 0,
+        "log": "machine-regression-current/ubsan.log",
+        "sha256": "af6b128f377cb37284721e165b8faad569db0cfee4d2e04d235e7fd390b358a9"
+      }
+    },
+    "asan": {
+      "baseline": {
+        "exit_code": 0,
+        "log": "machine-regression-baseline/asan.log",
+        "sha256": "dbbd7c70984740d1dc7c1abb8bf6b575bbd57b0a9416dfe9a2d362210d4a601e"
+      },
+      "current": {
+        "exit_code": 0,
+        "log": "machine-regression-reviewed/asan.log",
+        "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+      },
+      "intermediate": {
+        "exit_code": 0,
+        "log": "machine-regression-current/asan.log",
+        "sha256": "af6b128f377cb37284721e165b8faad569db0cfee4d2e04d235e7fd390b358a9"
+      }
+    }
+  },
+  "production_sources_unchanged": {
+    "no_animation.cpp": "7b22c7b6dd8c4b4eba9a81043f8161e42e29c609ce2721c0a63a0af6c2247ae3",
+    "no_animation.h": "6b253d44b45afcf2b63c47a8f1036da9302c2beac274cd0cb03bd5204526f151"
+  },
+  "authored_changes": {
+    "test_no_animation.cpp": "f9f739a2edbae20a3ab9b155ce3669b0bda5da9d06aba40fd044549f5880ec52",
+    "run_machine_tests.sh": "c05302f8a95245dcd06dd4c116161508cea4eda4cee54075e7bc2ba7c4cc8fb5"
+  },
+  "coverage": [
+    "16 ordered pairs: player/enemy confirmation route crossed with selected MAP branch/original fallback",
+    "same Machine: first full calculation/branch/shared commit then fresh synthetic receipt and second full transaction",
+    "independent negative sequences: old completed receipt after second begin; old native return after second begin; duplicate commit after second completion",
+    "existing Fixture wrappers assert View bytes unchanged by const Machine operations",
+    "Additional independent old-receipt rejection after SECOND commit_completed with no active call, matching existing battle_floor check; no guard changes."
+  ],
+  "limits": [
+    "Synthetic receipt authentication is supplied by fixture; outer Binding/source authentication is not verified here",
+    "No actual battle/profile expansion, no runtime/binary/game/save changes",
+    "No proof of actual MAP visuals, actual same-epoch second exact-zero, whole campaign, ARM hardware or audio",
+    "Binding BOOT/source-ram suites were not run; their previously recorded pass is historical",
+    "Initial fault1 checks stale receipt in next-owner context; added fault4 verifies stale battle-floor refusal after second completed owner with no active call. Source begin checks battle_floor, not a blanket active-owner prohibition."
+  ],
+  "excluded_from_git": [
+    "machine-regression-*/test-* executables"
+  ],
+  "review": "Independent final read-only review approved: 16 chained route pairs, postcompletion old battle-floor rejection, three-mode 75174 results, unchanged production sources and fresh-output runner.",
+  "runner_guard": {
+    "bash_syntax": "passed",
+    "existing_baseline_output_refused_exit_code": 2,
+    "labels": "output labels only; historical baseline requires exact pinned source revision"
+  },
+  "intermediate_checks_per_mode": 73846
+}

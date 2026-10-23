@@ -507,6 +507,66 @@ void passive_animation_guards() {
 } // namespace
 
 
+// Exercise two complete transactions on the SAME host Machine. Synthetic
+// receipt authentication is supplied by this fixture, not proof of game input.
+void chained_machine_transactions() {
+ auto configure=[](Fixture& f,unsigned kind,unsigned battle) {
+  Fixture seed;
+  f.receipt=seed.receipt;f.view=seed.view;
+  f.receipt.context.battle=f.receipt.context.request=battle;
+  const auto floor=1000u*battle;
+  f.receipt.prompt_floor=floor;
+  f.receipt.release_generation=floor+1;
+  f.receipt.press_generation=f.receipt.raw_generation=f.receipt.mapped_generation=floor+2;
+  f.receipt.confirmation_occurrence=floor+3;
+  if(kind&1u){
+   f.receipt.route=InputRoute::enemy_51;f.receipt.base_depth=6;
+   f.receipt.prefix={{0x80010101u,0x80020202u,0x80030303u,0x80040404u,0x80050505u,0x800173b1u}};
+   f.receipt.confirmation_return=0x5002;
+   f.receipt.choice_occurrence=floor+4;f.receipt.choice_return=0x5001;
+  }
+  f.view.context=f.receipt.context;f.view.prefix=f.receipt.prefix;
+  f.view.depth=f.receipt.base_depth;f.next=floor+10;
+ };
+ auto complete=[](Fixture& f,unsigned kind) {
+  if(kind&2u){f.select_original();f.original_join();}
+  else {f.select();f.join();}
+  f.continuation(0x6001,f.receipt.base_depth+1);f.finish();
+  const auto st=f.machine.status();
+  check(st.phase==Phase::commit_completed&&st.branch_consumed&&st.commit_occurrence&&!st.call_active,
+        "chained transaction original commit completed once");
+  check(st.original_decision==bool(kind&2u),"chained decision has no prior route residue");
+ };
+ for(unsigned first=0;first<4;++first)for(unsigned second=0;second<4;++second){
+  // Every pair first completes BOTH transactions. Fault cases use independent
+  // Machines so refusal cannot contaminate or be hidden by the positive path.
+  for(unsigned fault=0;fault<5;++fault){
+   Fixture f;configure(f,first,1);complete(f,first);
+   const auto old_receipt=f.receipt;const auto old_return=f.view;
+   configure(f,second,2);
+   if(fault==1){
+    f.begin();check(!f.machine.begin(old_receipt),"old completed receipt rejected after next begin");
+    check(f.machine.status().phase==Phase::cancelled,"stale receipt cannot keep next owner active");
+   }else if(fault==2){
+    f.begin();f.view=old_return;f.rejected(f.returned());
+   }else{
+    complete(f,second);
+    if(fault==3){
+     f.call(0x80011eefu,0x89,5,0x800934f4u,0x800957a8u);
+     f.rejected(f.dispatch());
+    }else if(fault==4){
+     check(f.machine.status().phase==Phase::commit_completed&&!f.machine.status().call_active,
+           "stale receipt checked after completed owner with no active call");
+     check(!f.machine.begin(old_receipt),"old completed battle floor cannot be replayed after next commit");
+     check(f.machine.status().phase==Phase::cancelled,"postcompletion stale receipt cancels");
+    }else{
+     check(f.receipt.context.epoch==1&&old_receipt.context.epoch==1,"two completions remain same synthetic epoch");
+    }
+   }
+  }
+ }
+}
+
 void withdrawal_dialogue_tests(){
  bool seen[7]{};
  for(unsigned input=0;input<65536;++input){unsigned index=0;bool selected=false;for(unsigned bit:{0x20u,0x40u,0x4u,0x8u,0x1u,0x2u}){if(input&bit){selected=true;break;}++index;} (void)selected;check(index<=6,"source selector bounded");seen[index]=true;}
@@ -525,6 +585,7 @@ void withdrawal_dialogue_tests(){
  }
 }
 int main() {
+ chained_machine_transactions();
  withdrawal_dialogue_tests();
     success(); bad_input(); owner_rejection(); sequences(); timelines();
     original_routes(); passive_animation_guards();

@@ -1,0 +1,30 @@
+{
+  "scope": "Existing Binding suite restored from original owner input and authenticated fixed framework, no runtime/game success claimed",
+  "base_commit": "5ab4dc47b2c05dec937aaa331015235e71104d78",
+  "checks_per_mode": 15974,
+  "modes": {
+    "o2": {
+      "exit_code": 0,
+      "log_sha256": "1fd2c63fd1ce7137619be9050f56f96b3d6f60c617c9a42167217de030640186"
+    },
+    "ubsan": {
+      "exit_code": 0,
+      "log_sha256": "1fd2c63fd1ce7137619be9050f56f96b3d6f60c617c9a42167217de030640186"
+    },
+    "asan": {
+      "exit_code": 0,
+      "log_sha256": "1fd2c63fd1ce7137619be9050f56f96b3d6f60c617c9a42167217de030640186"
+    }
+  },
+  "boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "source_ram_sha256": "d60544188466ceb614627fcd4cfdb05c6f2f06dabcfe971bdf40106600e0b43d",
+  "source_ram_origin": "Unmodified original run057 slot11 in verified private v8 archive; all17 B9 pin spans matched before use",
+  "framework_revision": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "framework_authentication": "Official old repository redirects to RetroPortingToolKit/psxrecomp; fixed commit Git tree verified all2496 archive regular-file blobs before use",
+  "production_sources_changed": false,
+  "limits": [
+    "Not a fresh native runtime build",
+    "Original 2026-10-21 HP10/11 private input states are not recovered by this result",
+    "No whole-RAM/RNG or device proof"
+  ]
+}
