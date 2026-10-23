@@ -1,0 +1,506 @@
+{
+  "date_utc": "2026-10-23",
+  "framework_commit": "53a057f548cd1f93f1b4d8300caaeded72f4160d",
+  "authored_source_baseline_commit": "5ab4dc47b2c05dec937aaa331015235e71104d78",
+  "scope": "fresh x86_64 v4 recovery, observation-only derivative and v5 three-TU derivative; build/static checks only",
+  "all_baseline_objects_fresh": true,
+  "preparation": {
+    "inputs": {
+      "count": 2832,
+      "canonical_mapping_sha256": "997f55da7391447d477174861cb26089e0b61ead805a76e591eca92ddf497d8f"
+    },
+    "outputs": {
+      "count": 311,
+      "canonical_mapping_sha256": "cfea7f11136567b1914758b90e48f72580995edb569a9803ba6003f9e9544eb7"
+    }
+  },
+  "preparation_full_manifest_sha256": "82f8aea5194fe5ebbce71b8f10b9ec66f06bc22d60f6e10e4ee13c5ad11e8e0e",
+  "compile_audit": {
+    "status": "compile graph audit passed; not build/runtime verification",
+    "entries": 470,
+    "six_modules_once": true,
+    "five_original_overlay_shards_once": true,
+    "derived116_once": true,
+    "main_GL0": true,
+    "unified_candidate_headers": true,
+    "fresh_build_tree": true,
+    "O2_BLOCK_CYCLES_NATIVE_BUILD": true,
+    "compile_commands_sha256": "dce5b1e583291b864768eb3fb3697d74547b00bf24a7b689b7080ee643ff6be8"
+  },
+  "binary_variants": {
+    "v4": {
+      "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v4_recovered_candidate",
+      "sha256": "4a30265c22fb27835ce1356f7b78fb3d999d27c3b9c625d2ebfd36938d5a6490",
+      "size": 76019304,
+      "machine": "x86_64",
+      "source_input_hashes_unchanged": 2832,
+      "prepared_output_hashes_unchanged": 311,
+      "unique_hook_symbols": {
+        "srw_native_skip_note": "0000000003cc5f50 T srw_native_skip_note",
+        "srw_native_skip_confirm": "0000000003cc60b0 T srw_native_skip_confirm",
+        "srw_native_skip_player_confirm": "0000000003cc61e0 T srw_native_skip_player_confirm",
+        "srw_native_skip_branch": "0000000003cc6a80 T srw_native_skip_branch",
+        "srw_map_sound_block": "0000000003cc6c50 T srw_map_sound_block",
+        "srw_map_before_dispatch": "0000000003cc6d20 T srw_map_before_dispatch",
+        "srw_map_after_return": "0000000003cc78c0 T srw_map_after_return"
+      },
+      "execution_companion": {
+        "path": "build/runtime-v4-fresh/SRW3_UI_x86_v4_recovered_candidate.execution.json",
+        "sha256": "9b6eef910b508864e150411b90cdb6ea338c802df22602394f7e33031b0f03ae"
+      },
+      "dependencies": {
+        "libcrypto.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+          "sha256": "8ae56f0a9481280a68c19f59809cd242a07a91ad7142944d21a878221992244b"
+        },
+        "libSDL2-2.0.so.0": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4",
+          "sha256": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+        },
+        "libz.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libz.so.1.3.1",
+          "sha256": "85590dd58edf5445e18bc7193e5ebc01ac5841f1ae187e97705a662e90c6421e"
+        },
+        "libwebp.so.7": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libwebp.so.7.1.10",
+          "sha256": "5f547b804f9c8f70aa2d64a70d49eb406ec4e295fa0772ebcadfba719f8c8668"
+        },
+        "libstdc++.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33",
+          "sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00"
+        },
+        "libm.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+          "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+        },
+        "libgcc_s.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+          "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+        },
+        "libc.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+          "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+        },
+        "libzstd.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7",
+          "sha256": "27f07c9a49c2c956bcfb64cd4712976586a66facbf15fc7f09bc37413b5f2b21"
+        },
+        "libasound.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libasound.so.2.0.0",
+          "sha256": "0faa79c7a37189b9efcd9bff5874cd1af1c05b0cc66831733087d84cbe87e811"
+        },
+        "libpulse.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libpulse.so.0.24.3",
+          "sha256": "2bce57f25d08141a071c348021f5f3c94bc0fdcf644b3dd22a592d6f303ce8fa"
+        },
+        "libsamplerate.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsamplerate.so.0.2.2",
+          "sha256": "2c6ac93554ae3297ad18e81d377c39d291141e4d40a73e6f7281e49a7fcb033b"
+        },
+        "libX11.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libX11.so.6.4.0",
+          "sha256": "b03e563b316b8b53c7988f0ee91d6656cc425538e00947a8b14482d179e80099"
+        },
+        "libXext.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXext.so.6.4.0",
+          "sha256": "74cef58f0855cbbe23fce87566249f717e5c8ebeceee09efee393616a9b17697"
+        },
+        "libXcursor.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2",
+          "sha256": "0a860c0162ffa5b37d88d2075d143e4e24295416fe85bb868e2daff07d2732fd"
+        },
+        "libXi.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXi.so.6.1.0",
+          "sha256": "8ca60a4e6a90bba494e601e03e792b2d440cced9985deca64431abbd78613adb"
+        },
+        "libXfixes.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0",
+          "sha256": "85e29f4739a349d94d61db7a696f764d21dfe5c8db6ba7444af21416a0339187"
+        },
+        "libXrandr.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0",
+          "sha256": "c99f3f78690b66428f91b5d66fa8531bcce8166e2324d34c911b61206b11ff52"
+        },
+        "libXss.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXss.so.1.0.0",
+          "sha256": "ee25b3f08bed4d97c703890fb8ba27a70e0df6af67c13161e39a1e34db3396e4"
+        },
+        "libdrm.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdrm.so.2.124.0",
+          "sha256": "eb7a0ac1a08aa514ed9615c137d72b4b5b84dc252aa2da30b6ae712ec6378e00"
+        },
+        "libgbm.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libgbm.so.1.0.0",
+          "sha256": "ab1e16db65ef9809ee3bc2925c611dcb15e2d78a510c310f0193716c16ea6c2e"
+        },
+        "libwayland-egl.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.23.1",
+          "sha256": "1c8c722cbe4a412f935ec77b07506c797e3278b61e783edc6f139c940871e416"
+        },
+        "libwayland-client.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-client.so.0.23.1",
+          "sha256": "6932364e0e0c77f55b889c344abaeec0c8e0330f8cb9a017e048380937f73e10"
+        },
+        "libwayland-cursor.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.23.1",
+          "sha256": "b19fd9ab0cdb67f922261a92d3654892ed03a0ea23707889ba943ad6d4f20def"
+        },
+        "libxkbcommon.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0",
+          "sha256": "9f26c41577e0e036cbf42352e85b13db6bce953fb730555b4fc7de5362dc93bb"
+        },
+        "libdecor-0.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdecor-0.so.0.200.2",
+          "sha256": "4a5259c44dac64939de8d87b3983636f2619cc7fef65a25979dbd069eb42b5be"
+        },
+        "libsharpyuv.so.0": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libsharpyuv.so.0.1.1",
+          "sha256": "36969fea33a1afb64c381f053a8870b486c41cba93e9cc4779a42687c1b391ca"
+        },
+        "libpulsecommon-17.0.so": {
+          "path": "/usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-17.0.so",
+          "sha256": "916b99b9bf3d354bdffa0aedc26480655d1ecf697e0d481ef02dc7ba5039024f"
+        },
+        "libdbus-1.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdbus-1.so.3.38.3",
+          "sha256": "f8c5475204730fa615547b10b642d7e27e5954ed1c12c47507743f2b486ba5a0"
+        },
+        "libxcb.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0",
+          "sha256": "a1cde2cec9b7b8b38e4cca450c55c63651efb80a2458d76964b56b763043f533"
+        },
+        "libXrender.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0",
+          "sha256": "39fed75f787ac251cba86e30ccd979e3df1f84dd73c63a75eeb86a18fd413e64"
+        },
+        "libexpat.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0",
+          "sha256": "36e7e50d21edcabed383bfddc594bb261c1c7cce456afdf23c5f53e849cda67c"
+        },
+        "libffi.so.8": {
+          "path": "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4",
+          "sha256": "922024ec5a23f7de1095b1cff2f6cbfb377b5d58cd51fd0ec2e8fe35427653e2"
+        },
+        "libsndfile.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37",
+          "sha256": "643e4862f5847d6e5ecb442222d93735a6d4190283df26d4b63d104141a9a056"
+        },
+        "libX11-xcb.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0",
+          "sha256": "c73c2e98ad556a412dd6eef44b857dbd3cc02f191db8af30968084565f60f311"
+        },
+        "libsystemd.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsystemd.so.0.40.0",
+          "sha256": "c59f9015342de9c2dcb2decccb3d83218849fe3e4388c723a6528254fd7606f0"
+        },
+        "libasyncns.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1",
+          "sha256": "03429d16fdb490790adb62a0140573111ff8ce2f2e17937a25b93096e8570051"
+        },
+        "libXau.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXau.so.6.0.0",
+          "sha256": "4275ec5b14bec21770c44447b3a52977e211c7ba08745008f3a1783878e091bb"
+        },
+        "libXdmcp.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0",
+          "sha256": "761409b24c818719f8c8a2a64a61c8ac6a3067f3d8882485dca64a98d7500040"
+        },
+        "libFLAC.so.14": {
+          "path": "/usr/lib/x86_64-linux-gnu/libFLAC.so.14.0.0",
+          "sha256": "b39619be623caffbf2b04e7a2c9cc51b4ef20af8ae0434fb2693b50ebff9090f"
+        },
+        "libvorbis.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9",
+          "sha256": "0685850ab1d1e71e4c162c18b26bfa41a9dd97ff22682a773df4ba6df3bc961a"
+        },
+        "libvorbisenc.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12",
+          "sha256": "db5b676baf57298eedf65528ec31837f8c6fd9b7c8f03b162fc1666ce127c347"
+        },
+        "libopus.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libopus.so.0.10.1",
+          "sha256": "621e97f23655dbf2727873b7717e3b65ae8c734f84a0848f88c21edb95202357"
+        },
+        "libogg.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libogg.so.0.8.5",
+          "sha256": "642a3280273c5ecd8e1ff6c58c9fac3bffc1da41b878c9362473f59174937f77"
+        },
+        "libmpg123.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.3",
+          "sha256": "b5963c5d72f19d4c86010150277a9630a13ce784b4f8af27659b66b69b25b3b8"
+        },
+        "libmp3lame.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0",
+          "sha256": "98d0d7579c760053242a1deac2ebe335b8f8636f44235580f05b732f5fa207bb"
+        },
+        "libcap.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libcap.so.2.75",
+          "sha256": "41217b0af128444f66dee8adda52b2ceaf19da00e5b0b155e2b87b857671286b"
+        }
+      },
+      "audit_file_sha256": "4eb22b466fe3e3f676d9f3d45d1532cf32de1196b2ce8ae9b53588f741f5f39a"
+    },
+    "v5": {
+      "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v5_hayato_candidate",
+      "sha256": "79d1a83deffa0a1809854066a472310c2880c5874114d7a9e601b933e8d936dc",
+      "size": 76019304,
+      "machine": "x86_64",
+      "source_input_hashes_unchanged": 2832,
+      "prepared_output_hashes_unchanged": 311,
+      "unique_hook_symbols": {
+        "srw_native_skip_note": "0000000003cc5fd0 T srw_native_skip_note",
+        "srw_native_skip_confirm": "0000000003cc6130 T srw_native_skip_confirm",
+        "srw_native_skip_player_confirm": "0000000003cc6260 T srw_native_skip_player_confirm",
+        "srw_native_skip_branch": "0000000003cc6b00 T srw_native_skip_branch",
+        "srw_map_sound_block": "0000000003cc6cd0 T srw_map_sound_block",
+        "srw_map_before_dispatch": "0000000003cc6da0 T srw_map_before_dispatch",
+        "srw_map_after_return": "0000000003cc7940 T srw_map_after_return"
+      },
+      "execution_companion": {
+        "path": "build/runtime-v4-fresh/SRW3_UI_x86_v5_hayato_candidate.execution.json",
+        "sha256": "9b6eef910b508864e150411b90cdb6ea338c802df22602394f7e33031b0f03ae"
+      },
+      "dependencies": {
+        "libcrypto.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+          "sha256": "8ae56f0a9481280a68c19f59809cd242a07a91ad7142944d21a878221992244b"
+        },
+        "libSDL2-2.0.so.0": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4",
+          "sha256": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+        },
+        "libz.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libz.so.1.3.1",
+          "sha256": "85590dd58edf5445e18bc7193e5ebc01ac5841f1ae187e97705a662e90c6421e"
+        },
+        "libwebp.so.7": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libwebp.so.7.1.10",
+          "sha256": "5f547b804f9c8f70aa2d64a70d49eb406ec4e295fa0772ebcadfba719f8c8668"
+        },
+        "libstdc++.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33",
+          "sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00"
+        },
+        "libm.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+          "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+        },
+        "libgcc_s.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+          "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+        },
+        "libc.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+          "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+        },
+        "libzstd.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7",
+          "sha256": "27f07c9a49c2c956bcfb64cd4712976586a66facbf15fc7f09bc37413b5f2b21"
+        },
+        "libasound.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libasound.so.2.0.0",
+          "sha256": "0faa79c7a37189b9efcd9bff5874cd1af1c05b0cc66831733087d84cbe87e811"
+        },
+        "libpulse.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libpulse.so.0.24.3",
+          "sha256": "2bce57f25d08141a071c348021f5f3c94bc0fdcf644b3dd22a592d6f303ce8fa"
+        },
+        "libsamplerate.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsamplerate.so.0.2.2",
+          "sha256": "2c6ac93554ae3297ad18e81d377c39d291141e4d40a73e6f7281e49a7fcb033b"
+        },
+        "libX11.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libX11.so.6.4.0",
+          "sha256": "b03e563b316b8b53c7988f0ee91d6656cc425538e00947a8b14482d179e80099"
+        },
+        "libXext.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXext.so.6.4.0",
+          "sha256": "74cef58f0855cbbe23fce87566249f717e5c8ebeceee09efee393616a9b17697"
+        },
+        "libXcursor.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2",
+          "sha256": "0a860c0162ffa5b37d88d2075d143e4e24295416fe85bb868e2daff07d2732fd"
+        },
+        "libXi.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXi.so.6.1.0",
+          "sha256": "8ca60a4e6a90bba494e601e03e792b2d440cced9985deca64431abbd78613adb"
+        },
+        "libXfixes.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0",
+          "sha256": "85e29f4739a349d94d61db7a696f764d21dfe5c8db6ba7444af21416a0339187"
+        },
+        "libXrandr.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0",
+          "sha256": "c99f3f78690b66428f91b5d66fa8531bcce8166e2324d34c911b61206b11ff52"
+        },
+        "libXss.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXss.so.1.0.0",
+          "sha256": "ee25b3f08bed4d97c703890fb8ba27a70e0df6af67c13161e39a1e34db3396e4"
+        },
+        "libdrm.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdrm.so.2.124.0",
+          "sha256": "eb7a0ac1a08aa514ed9615c137d72b4b5b84dc252aa2da30b6ae712ec6378e00"
+        },
+        "libgbm.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libgbm.so.1.0.0",
+          "sha256": "ab1e16db65ef9809ee3bc2925c611dcb15e2d78a510c310f0193716c16ea6c2e"
+        },
+        "libwayland-egl.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.23.1",
+          "sha256": "1c8c722cbe4a412f935ec77b07506c797e3278b61e783edc6f139c940871e416"
+        },
+        "libwayland-client.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-client.so.0.23.1",
+          "sha256": "6932364e0e0c77f55b889c344abaeec0c8e0330f8cb9a017e048380937f73e10"
+        },
+        "libwayland-cursor.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.23.1",
+          "sha256": "b19fd9ab0cdb67f922261a92d3654892ed03a0ea23707889ba943ad6d4f20def"
+        },
+        "libxkbcommon.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0",
+          "sha256": "9f26c41577e0e036cbf42352e85b13db6bce953fb730555b4fc7de5362dc93bb"
+        },
+        "libdecor-0.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdecor-0.so.0.200.2",
+          "sha256": "4a5259c44dac64939de8d87b3983636f2619cc7fef65a25979dbd069eb42b5be"
+        },
+        "libsharpyuv.so.0": {
+          "path": "private/recovered-host-tools/sysroot/usr/lib/x86_64-linux-gnu/libsharpyuv.so.0.1.1",
+          "sha256": "36969fea33a1afb64c381f053a8870b486c41cba93e9cc4779a42687c1b391ca"
+        },
+        "libpulsecommon-17.0.so": {
+          "path": "/usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-17.0.so",
+          "sha256": "916b99b9bf3d354bdffa0aedc26480655d1ecf697e0d481ef02dc7ba5039024f"
+        },
+        "libdbus-1.so.3": {
+          "path": "/usr/lib/x86_64-linux-gnu/libdbus-1.so.3.38.3",
+          "sha256": "f8c5475204730fa615547b10b642d7e27e5954ed1c12c47507743f2b486ba5a0"
+        },
+        "libxcb.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0",
+          "sha256": "a1cde2cec9b7b8b38e4cca450c55c63651efb80a2458d76964b56b763043f533"
+        },
+        "libXrender.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0",
+          "sha256": "39fed75f787ac251cba86e30ccd979e3df1f84dd73c63a75eeb86a18fd413e64"
+        },
+        "libexpat.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0",
+          "sha256": "36e7e50d21edcabed383bfddc594bb261c1c7cce456afdf23c5f53e849cda67c"
+        },
+        "libffi.so.8": {
+          "path": "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4",
+          "sha256": "922024ec5a23f7de1095b1cff2f6cbfb377b5d58cd51fd0ec2e8fe35427653e2"
+        },
+        "libsndfile.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37",
+          "sha256": "643e4862f5847d6e5ecb442222d93735a6d4190283df26d4b63d104141a9a056"
+        },
+        "libX11-xcb.so.1": {
+          "path": "/usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0",
+          "sha256": "c73c2e98ad556a412dd6eef44b857dbd3cc02f191db8af30968084565f60f311"
+        },
+        "libsystemd.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libsystemd.so.0.40.0",
+          "sha256": "c59f9015342de9c2dcb2decccb3d83218849fe3e4388c723a6528254fd7606f0"
+        },
+        "libasyncns.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1",
+          "sha256": "03429d16fdb490790adb62a0140573111ff8ce2f2e17937a25b93096e8570051"
+        },
+        "libXau.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXau.so.6.0.0",
+          "sha256": "4275ec5b14bec21770c44447b3a52977e211c7ba08745008f3a1783878e091bb"
+        },
+        "libXdmcp.so.6": {
+          "path": "/usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0",
+          "sha256": "761409b24c818719f8c8a2a64a61c8ac6a3067f3d8882485dca64a98d7500040"
+        },
+        "libFLAC.so.14": {
+          "path": "/usr/lib/x86_64-linux-gnu/libFLAC.so.14.0.0",
+          "sha256": "b39619be623caffbf2b04e7a2c9cc51b4ef20af8ae0434fb2693b50ebff9090f"
+        },
+        "libvorbis.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9",
+          "sha256": "0685850ab1d1e71e4c162c18b26bfa41a9dd97ff22682a773df4ba6df3bc961a"
+        },
+        "libvorbisenc.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12",
+          "sha256": "db5b676baf57298eedf65528ec31837f8c6fd9b7c8f03b162fc1666ce127c347"
+        },
+        "libopus.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libopus.so.0.10.1",
+          "sha256": "621e97f23655dbf2727873b7717e3b65ae8c734f84a0848f88c21edb95202357"
+        },
+        "libogg.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libogg.so.0.8.5",
+          "sha256": "642a3280273c5ecd8e1ff6c58c9fac3bffc1da41b878c9362473f59174937f77"
+        },
+        "libmpg123.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.3",
+          "sha256": "b5963c5d72f19d4c86010150277a9630a13ce784b4f8af27659b66b69b25b3b8"
+        },
+        "libmp3lame.so.0": {
+          "path": "/usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0",
+          "sha256": "98d0d7579c760053242a1deac2ebe335b8f8636f44235580f05b732f5fa207bb"
+        },
+        "libcap.so.2": {
+          "path": "/usr/lib/x86_64-linux-gnu/libcap.so.2.75",
+          "sha256": "41217b0af128444f66dee8adda52b2ceaf19da00e5b0b155e2b87b857671286b"
+        }
+      },
+      "audit_file_sha256": "9b3c51c348f311e1d9ebbc251e40c3f4ed1a6ea42d3c4647ec2d9a800eda7f8c",
+      "three_tus": [
+        "native_binding",
+        "native_bridge",
+        "native_source"
+      ],
+      "protected_unchanged_count": 484,
+      "authored_source_hashes": {
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/test_no_animation.cpp": "f9f739a2edbae20a3ab9b155ce3669b0bda5da9d06aba40fd044549f5880ec52",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/no_animation.h": "6b253d44b45afcf2b63c47a8f1036da9302c2beac274cd0cb03bd5204526f151",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/native_binding.h": "23543f04950c072fa122fd38f0c906d0c3626d608626a1f00b109a44ed16d4d6",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/no_animation.cpp": "7b22c7b6dd8c4b4eba9a81043f8161e42e29c609ce2721c0a63a0af6c2247ae3",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/native_bridge.cpp": "0e175a9c466e3c6bc40dd55e0363625c3691fd59b989e66cb0259b70571c145a",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/b9_source_pins.h": "4686f8b452a1332e072dbe5394dcb3d4e6aeea08c605413d20cee771211e0a15",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/native_binding.cpp": "2b7dff622c51ceab43bc77c30697c34592c3befa6a25392562a9a15ddcbb9bca",
+        "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/test_binding.cpp": "b3c9b5c2fd31157b7f6b8c8091175663a34f7e9f591389d1aa9e14e64c4aaba7"
+      }
+    },
+    "diagnostic": {
+      "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v4_depth_diagnostic",
+      "sha256": "f92a33b9a91c41a1a572e32c83fe7c37e81eaf79dcebe6512429ac29b573ee6f",
+      "size": 76019304,
+      "original_source_sha256": "1da28503247b9585c5113d2a410336f30cd3fdf327cd02f890621b57fdeed555",
+      "diagnostic_source_sha256": "9aa9040bc1536cf87e5cf3a8d2ad862b58ca59e3f3101af05bbd6771f4d88792",
+      "protected_unchanged_count": 461,
+      "limits": [
+        "failure-only logging changes timing; not used for equivalence claims",
+        "runtime not started",
+        "guard and fail/return unchanged"
+      ]
+    }
+  },
+  "failures_and_corrections": [
+    "First prepare attempt referenced unavailable public input modules; corrected to exact restored analysis/linux-native sources before fresh output creation.",
+    "Compile audit initially checked NATIVE_BUILD rather than actual PSX_NATIVE_BUILD macro; corrected audit only.",
+    "Binary audit initially resolved preparation output paths from workspace rather than prepared project; corrected audit only.",
+    "libwebpdecoder is present in link inputs but dropped by as-needed; actual DT_NEEDED closure has libwebp, not decoder; audit corrected accordingly.",
+    "First diagnostic link omitted LIBRARY_PATH and failed to find SDL/WebP. Failed directory retained; same approved sysroot path supplied and isolated relink passed. Link dependency sidecar moved private."
+  ],
+  "limitations": [
+    "No game execution by this build worker; parent owns runtime evidence separately.",
+    "Host system baseline libraries supplement fixed local SDL/WebP; not a hermetic sysroot build.",
+    "Fresh compiler output is not claimed byte-identical to old lost binary.",
+    "Generated game code, BIOS/disc, raw RAM/PST, headers derived from private inputs and executables are excluded from this checkpoint.",
+    "Checkpoint alone cannot reproduce runtime without separately recovered private inputs."
+  ],
+  "sound_derived116": {
+    "original_sha256": "05c194bb0d171a409dafce1f4f5d8a5df906d682363c902b1992c0443af0b733",
+    "derived_sha256": "76b015c8c5b9c9e59847dccce9b85be9a7d76a007a183944fd75f549ed0a8bbe",
+    "exact_inverse_one_declaration_nine_calls": true
+  }
+}

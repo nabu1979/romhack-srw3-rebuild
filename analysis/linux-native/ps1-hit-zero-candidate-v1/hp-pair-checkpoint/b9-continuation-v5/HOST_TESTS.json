@@ -1,0 +1,52 @@
+{
+  "tests": [
+    {
+      "mode": "o2",
+      "suite": "binding",
+      "checks": 22927,
+      "log": "PASS 22927 checks; synthetic host tests and static-source reads only",
+      "log_sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d"
+    },
+    {
+      "mode": "o2",
+      "suite": "machine",
+      "checks": 75174,
+      "log": "PASS 75174 synthetic host assertions; no guest execution",
+      "log_sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+    },
+    {
+      "mode": "ubsan",
+      "suite": "binding",
+      "checks": 22927,
+      "log": "PASS 22927 checks; synthetic host tests and static-source reads only",
+      "log_sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d"
+    },
+    {
+      "mode": "ubsan",
+      "suite": "machine",
+      "checks": 75174,
+      "log": "PASS 75174 synthetic host assertions; no guest execution",
+      "log_sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+    },
+    {
+      "mode": "asan",
+      "suite": "binding",
+      "checks": 22927,
+      "log": "PASS 22927 checks; synthetic host tests and static-source reads only",
+      "log_sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d"
+    },
+    {
+      "mode": "asan",
+      "suite": "machine",
+      "checks": 75174,
+      "log": "PASS 75174 synthetic host assertions; no guest execution",
+      "log_sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36"
+    }
+  ],
+  "runtime_claim": false,
+  "unchanged_machine": true,
+  "normal_case_site_count": 3,
+  "ordered_cross_site_pairs": 6,
+  "initial_runner_setup_failure": "First local compile used absent public/ps1-native-input-v2 path; corrected to restored analysis/linux-native/ps1-native-input-v2 before all reported successful runs. Production source not changed for this setup issue.",
+  "reproduction": "bash analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v5/run_tests.sh private/<fresh-output>"
+}

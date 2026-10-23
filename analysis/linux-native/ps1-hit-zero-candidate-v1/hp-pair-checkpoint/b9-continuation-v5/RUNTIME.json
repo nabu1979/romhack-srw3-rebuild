@@ -1,0 +1,131 @@
+{
+  "scope": "third fixed Hayato B9 fallback continuation, not lethal Defense display implementation",
+  "binary_sha256": "79d1a83deffa0a1809854066a472310c2880c5874114d7a9e601b933e8d936dc",
+  "host_tests": {
+    "binding_checks_per_mode": 22927,
+    "machine_checks_per_mode": 75174,
+    "modes": [
+      "O2",
+      "UBSan",
+      "ASan"
+    ]
+  },
+  "comparison": {
+    "selected_actor_count": 11,
+    "equal": {
+      "actors": true,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": true,
+      "vm": true
+    },
+    "raw_difference_count": 0,
+    "limits": "selected metrics only; snapshot timing may differ; no whole RAM/RNG equivalence claim"
+  },
+  "runs": {
+    "204": {
+      "exit": {
+        "returncode": 0
+      },
+      "last_audit": {
+        "monotonic_seconds": "6237.678319497",
+        "note": "7763",
+        "packet_valid": "645",
+        "packet_invalid": "0",
+        "source_reject": "9",
+        "sequence_reject": "1",
+        "input_accept": "1",
+        "confirmed": "1",
+        "calculation": "1",
+        "branch_accept": "1",
+        "commit_complete": "0",
+        "completed": "0",
+        "cancelled": "11",
+        "timeline_change": "1",
+        "token_failure": "return_depth"
+      },
+      "token_failures": [
+        "none",
+        "return_depth"
+      ],
+      "load_request_count": 0,
+      "presentation_begin": 0,
+      "pool_restores": 0,
+      "metadata_restores": 0
+    },
+    "205": {
+      "exit": {
+        "returncode": 0
+      },
+      "last_audit": {
+        "monotonic_seconds": "6815.783094744",
+        "note": "253951",
+        "packet_valid": "17851",
+        "packet_invalid": "0",
+        "source_reject": "7680",
+        "sequence_reject": "0",
+        "input_accept": "2",
+        "confirmed": "2",
+        "calculation": "2",
+        "branch_accept": "2",
+        "commit_complete": "2",
+        "completed": "1",
+        "cancelled": "7682",
+        "timeline_change": "2",
+        "token_failure": "none"
+      },
+      "token_failures": [
+        "none"
+      ],
+      "load_request_count": 1,
+      "presentation_begin": 1,
+      "pool_restores": 1,
+      "metadata_restores": 1
+    },
+    "206": {
+      "exit": {
+        "returncode": 0
+      },
+      "last_audit": null,
+      "token_failures": [],
+      "load_request_count": 1,
+      "presentation_begin": 0,
+      "pool_restores": 0,
+      "metadata_restores": 0
+    },
+    "207": {
+      "exit": {
+        "returncode": 0
+      },
+      "last_audit": null,
+      "token_failures": [],
+      "load_request_count": 1,
+      "presentation_begin": 0,
+      "pool_restores": 0,
+      "metadata_restores": 0
+    }
+  },
+  "source_preserved": true,
+  "known_failures": [
+    "run204 is deliberate first failure diagnostic, not candidate success",
+    "run206 excluded from comparison: slot6 filename mismatch caused load failure; retained separately",
+    "source_reject/cancelled counts are retained, not claimed globally zero",
+    "run207 after-death snapshot is intermediate VM depth6 and excluded from final comparison; after-cursor used",
+    "quit responses report busy/frozen; runtime exit0 is separately verified"
+  ],
+  "limits": [
+    "lethal Defense still uses original animation fallback",
+    "audio, physical handheld, all campaign and arbitrary B9 sites unverified",
+    "controlled HP input is not natural progression proof"
+  ],
+  "policy": {
+    "new_owner_packages": "deferred until feature completion per latest user",
+    "physical_device_test_request": "not requested from user",
+    "internal_binaries_and_checkpoints": "continue within delegated implementation"
+  },
+  "private_evidence": "Detailed snapshot metrics, row hashes, raw inputs and acquisition report remain only in the existing private execution workspace; not part of this repository publication."
+}

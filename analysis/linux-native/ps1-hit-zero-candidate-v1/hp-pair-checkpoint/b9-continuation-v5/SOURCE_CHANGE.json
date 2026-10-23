@@ -1,0 +1,35 @@
+{
+  "baseline": "b9-continuation-v4",
+  "change": "third fixed Hayato B9 site only; display admission unchanged",
+  "new_site_operand": "0x80192a1e",
+  "new_source_pin": {
+    "address": "0x80192a1d",
+    "size": 10,
+    "sha256": "626897781aa6d5e35f45c063353c98c3ef58b6dc702d8b864cfd2309c29dc8bd"
+  },
+  "old_files": {
+    "native_binding.cpp": "1da28503247b9585c5113d2a410336f30cd3fdf327cd02f890621b57fdeed555",
+    "native_binding.h": "5db382608ee95260142756bde842f2beb79b5c4e54a18e892c5fe805b678c7b3",
+    "b9_source_pins.h": "56773e0c3a12b180e88028d35eb1adb8948a26c5fcb457f4ff5c79ea271cda4b",
+    "test_binding.cpp": "da26bf289fb9e4fa7c0cad2f9d9ea0614a471960d19c9179c5235ecdc2ad6c11",
+    "native_bridge.cpp": "0e175a9c466e3c6bc40dd55e0363625c3691fd59b989e66cb0259b70571c145a",
+    "native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "no_animation.cpp": "7b22c7b6dd8c4b4eba9a81043f8161e42e29c609ce2721c0a63a0af6c2247ae3",
+    "no_animation.h": "6b253d44b45afcf2b63c47a8f1036da9302c2beac274cd0cb03bd5204526f151",
+    "test_no_animation.cpp": "f9f739a2edbae20a3ab9b155ce3669b0bda5da9d06aba40fd044549f5880ec52"
+  },
+  "new_files": {
+    "native_binding.cpp": "2b7dff622c51ceab43bc77c30697c34592c3befa6a25392562a9a15ddcbb9bca",
+    "native_binding.h": "23543f04950c072fa122fd38f0c906d0c3626d608626a1f00b109a44ed16d4d6",
+    "b9_source_pins.h": "4686f8b452a1332e072dbe5394dcb3d4e6aeea08c605413d20cee771211e0a15",
+    "test_binding.cpp": "b3c9b5c2fd31157b7f6b8c8091175663a34f7e9f591389d1aa9e14e64c4aaba7",
+    "native_bridge.cpp": "0e175a9c466e3c6bc40dd55e0363625c3691fd59b989e66cb0259b70571c145a",
+    "native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "no_animation.cpp": "7b22c7b6dd8c4b4eba9a81043f8161e42e29c609ce2721c0a63a0af6c2247ae3",
+    "no_animation.h": "6b253d44b45afcf2b63c47a8f1036da9302c2beac274cd0cb03bd5204526f151",
+    "test_no_animation.cpp": "f9f739a2edbae20a3ab9b155ce3669b0bda5da9d06aba40fd044549f5880ec52"
+  },
+  "runtime_proven": "bounded same-binary comparison and next Square receipt; see RUNTIME.json"
+}

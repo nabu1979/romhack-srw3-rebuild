@@ -1,0 +1,51 @@
+{
+  "files": {
+    "analysis/linux-native/checkpoints/resume-20261023/build/BUILD_SUMMARY.json": {
+      "bytes": 26255,
+      "sha256": "142c0ac04d278444256707846ade91e6b64faa2b56456ab92bcc211fbef442b2"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/prepare.py": {
+      "bytes": 4036,
+      "sha256": "452fb29d2425bf80468b4221cfd82a3f4941bb35667286786aeb4d02c21bcf6f"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/build_v5_hayato.py": {
+      "bytes": 4370,
+      "sha256": "26e2cf844b7c58d89cea1acb1ea56fbfb00ff92e2c669f01fc143b61e5136eb1"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/README.md": {
+      "bytes": 6002,
+      "sha256": "d49dee8e1674c15e9b96ce7757ef68c82cf5b0d7a0670c1c6f5995dde5fbe726"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/CMakeLists.txt": {
+      "bytes": 1401,
+      "sha256": "5b562952b35e9414228b089e7aeea9015c601de4b0cbc27d93b23857cce28687"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/audit_binary.py": {
+      "bytes": 3050,
+      "sha256": "cf81b1929319eab113d2c7d7ab610afb33f591c690678ab7f710225e36b5d140"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/configure.sh": {
+      "bytes": 1325,
+      "sha256": "3224b649377b6af576cfc6741553c3a478e57b75ece2f69388888190143797f9"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/audit_compile.py": {
+      "bytes": 3045,
+      "sha256": "2be026b4b5e12939162be1d7988e71e3c7b27a2977e4e22044e02eec60e3bfa1"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/GIT_SOURCE_PINS.json": {
+      "bytes": 7277,
+      "sha256": "1753be6c19c029ce1cc63ccc58d7a544015a8a3b0083dd16da9367016b9b8389"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/native-target.cmake": {
+      "bytes": 2853,
+      "sha256": "71a8c0487a8a4c5cc9a1b0ec6419ea9640ad681247055659c3a7b70a44fb50ca"
+    },
+    "analysis/linux-native/checkpoints/resume-20261023/build/build_depth_diagnostic.py": {
+      "bytes": 4411,
+      "sha256": "82c15864cfcf37f4366554b86265b904a1f025e94c036a865071ab569981c4e7"
+    }
+  },
+  "payload_count": 11,
+  "payload_bytes": 64025,
+  "excludes": "raw/generated game data, binary, source manifest large input mappings"
+}
