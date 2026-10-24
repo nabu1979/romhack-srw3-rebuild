@@ -1,0 +1,32 @@
+{
+  "schema": "linked-feedback-v25-aggregate",
+  "linked_miss_flags": [
+    "0",
+    "1"
+  ],
+  "linked_hit_flags": [
+    "2",
+    "3",
+    "6",
+    "7"
+  ],
+  "zero_feedback_original_opponent": true,
+  "positive_feedback_final_recipient": true,
+  "hp_commit_recipient_separate": true,
+  "raw_publication_unchanged": true,
+  "focused_host_checks": 42,
+  "same_v24_display_header_and_object_required": true,
+  "zero_sound_receipt_once_proof_unchanged": true,
+  "build_completed": true,
+  "new_runtime_trial_performed": false,
+  "limits": [
+    "Synthetic host evidence only for linked miss/zero.",
+    "No synthetic state imported into gameplay.",
+    "Referenced lethal/recovery/special/single remain unsupported.",
+    "Actual linked zero visuals and audible output not observed."
+  ],
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "old_protected_files_unchanged": 1301
+}

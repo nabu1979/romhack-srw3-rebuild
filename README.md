@@ -28,9 +28,10 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 ## 次に進める作業
 
 1. 対応範囲付きスキップ版v17を固定済み。同一ソースのARM64 build、ABI/依存、内部QEMUの必要最小限の代表・連続/保存確認、旧成果を上書きしない版固定/hash manifest付きprivate保存・全byte読戻しまで完了。全戦闘・全project完成とは呼ばず、本人の検証を前提にしない。
-2. 固定成果保存後のx86残実装として、[v18の原半減結果表示](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-half-damage-v18/README.md)を追加し、通常対照・復元・元commit・MAP操作を確認した。続く[v19](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-mitigation-v19/README.md)では取消分類と半減zero/致死をsource/host根拠で接続し、既存致死の実回帰を確認した（新組合せのruntimeは未観測）。[v20の直接link resolver](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v20/README.md)はoriginal資源ownerとresolved HP受取先を分離してsource/host実装、非link実回帰済み（実link入力は未取得）。[v21](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v21/README.md)でhelperのbit4分岐とlink専用の非回復方向guardを追加した（source/host/build、実linkは未観測）。[v22](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v22/README.md)でcalc/commitが別recipientになる正・非致死経路を実装・隔離buildした（両HP境界・非回復条件、実入力未取得）。[v23](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-modifier-v23/README.md)は補正済みbit40の正・非致死数値を接続した（source/host/build、live未観測）。[v24](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recovery-v24/README.md)は元の正entryを使う回復方向を実装し、新Display ABIの通常実回帰を確認した（実回復入力は未取得）。次は残るrecipientと結果の組合せを閉じる。無根拠に通常扱いへ混ぜず、機能確定後のARM更新をまとめる。
-3. 特殊/link・未認証後続で実際に制約が出た場合は具体的に記録し、全対応としない。一方、全campaign/全CFG/全端末の事前証明を本人の最低完成条件へ追加しない。無表示skipへの仕様変更は採用していない。
-4. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。意味ある区切りで最新mainとの競合確認、ソース/集約保存、全本文読戻しを行う。途中報告やcheckpointだけを完成とはしない。
+2. 固定版後のx86追加候補は[v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-linked-feedback-v25/README.md)。半減・取消・補正済み数値、recipient分離、回復方向、linked miss/zeroを共通処理へ追加した。半減には実対照、最新Display ABIには通常実回帰がある一方、追加link/回復等はsource/host/buildまでで実入力未取得。固定v17 ARMと混同しない。
+3. 要件順序に従い、[③全人物・機体・武器と全MAP敵の対応/例外棚卸し](analysis/linux-native/campaign-data-scope-20261019/README.md)を再開する。共通masterと出現時設定を分け、一意/複数候補/対応なし/未抽出を数える。新たなSFC戦闘エンジン実装は再開せず、棚卸し結果から残りの採否を本人が判断する。
+4. 特殊/link・未認証後続で実際に制約が出た場合は具体的に記録し、全対応としない。一方、全campaign/全CFG/全端末の事前証明を本人の最低完成条件へ追加しない。無表示skipへの仕様変更は採用していない。
+5. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。意味ある区切りで最新mainとの競合確認、ソース/集約保存、全本文読戻しを行う。途中報告やcheckpointだけを完成とはしない。
 
 ## 読む順序・復元の入口
 

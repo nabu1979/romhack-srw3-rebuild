@@ -24,7 +24,7 @@ v10–17で通常numeric、action別の非反撃、miss、命中0、致死・撤
 |guard/critical|v11で正・非致死22/23/26/27を共通receiptへ実装|23代表runtime、4集合host確認。zero/lethalは別契約|
 |lethal/撤退（v15–17共通実装）|sealed callback receiptとnumeric結果、primary致死のcounter impact抑止を分離|単側/反撃/primary致死の代表・原commit/資源/操作確認済み。未知callback形状は未対応|
 |反撃なし（v12以降）|FB/FC/FDと原side計算スキップを別証明|action別flags分類を実装、guard/撤退等の代表確認。UI名だけから効果を推定しない|
-|special/link/substitute|v18の半減正値は通常対照済み。v19は取消80/100と半減zero/致死をsource/hostで接続。残る分類とrecipient/資源所有は別契約|v19新組合せはruntime未観測、既存致死回帰のみ。v20直接linkの正非致死はsource/host実装、実link未観測。v21 helper bit4分岐は同recipient条件＋非回復weapon guardでsource/host実装。v22でcalc/commit別recipientの正非致死をsource/host/buildまで接続、実入力未取得。v23 bit40正非致死はsource/host/buildまで接続。v24 no-link回復は符号付き元rootでsource/host実装・通常ABI実回帰、実回復未取得。linkのzero/致死/回復は未対応|
+|special/link/substitute|v18の半減正値は通常対照済み。v19は取消80/100と半減zero/致死をsource/hostで接続。残る分類とrecipient/資源所有は別契約|v19新組合せはruntime未観測、既存致死回帰のみ。v20直接linkの正非致死はsource/host実装、実link未観測。v21 helper bit4分岐は同recipient条件＋非回復weapon guardでsource/host実装。v22でcalc/commit別recipientの正非致死をsource/host/buildまで接続、実入力未取得。v23 bit40正非致死はsource/host/buildまで接続。v24 no-link回復は符号付き元rootでsource/host実装・通常ABI実回帰、実回復未取得。v25でlinked miss/zeroを原feedback位置とfinal HP recipientに分離しsource/host/buildまで追加。実link未取得、linked致死/回復等はfallback|
 |mission後続|外部script入口/範囲/CFGとdynamic continuation|未知missionを認証済みと呼ばず、元commit/outerexit/再受付が合法に閉じる一般証明|
 
 ## 最低完成とproject全体の違い
@@ -45,4 +45,10 @@ v17はx86の[連続・保存/cold回帰](post-v17-regression/README.md)と[ARM�
 
 現在は固定版を保ったままx86の残機能を実装する。機能確定後にARM更新をまとめ、途中候補ごとのARM再buildや本人向け試用生成物は作らない。本人の検証を前提に停止しない。
 
-次の有限工程は、v22で分離したrecipientの境界を維持し、補正済み数値と回復方向等の実用的な穴を閉じること。回復結果、linkのzero／lethal等を未確認のまま通常扱いしない。一方、全campaign／全CFG／全端末の事前証明を新たな完成条件にはしない。未対応の元長アニメfallbackは、表示省略完了とは数えない。
+v25保存後は要件正本の③全人物・機体・武器と全MAP敵の対応/例外棚卸しへ移る。固定v17と追加候補v25の対応範囲を保ち、未実観測・linked致死/回復等のfallbackを全skip完了へ言い換えない。一方、全campaign／全CFG／全端末の事前証明を新たな完成条件にはしない。未対応の元長アニメfallbackは、表示省略完了とは数えない。
+
+## ③棚卸しへの工程境界
+
+本人1792404297.302049の順序は、skipを最低限の成果点として、その後に全データ対応・例外調査を行い、残るSFC仕様移植か範囲見直しかを本人が判断するもの。固定v17のARM/連続/保存成果を保持したうえで、追加候補v25までを保存し③へ移行する。全特殊/全campaign/全CFG事前証明は③開始条件に追加しない。
+
+調査は既存parserと入力の可用性を確認し、共通master/mountと全MAP出現設定を別に測る。原入力・全抽出tableは私的環境内、repoは自作parser・集約・未解決条件のみ。SFC計算式/成長/武器改造除外の大実装は本人の次の判断前に行わない。要件自体は取消していない。
