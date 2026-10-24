@@ -31,4 +31,4 @@
 
 旧高RAM案、固定rendererデータと衝突するheap carve、MAP_EFF末尾のsector/辞書競合を持つ2 MiB案は採用しない。拒否された旧TIM reader解析を再試行していない。元source復元はcommit9ca6ca362950af26314da5c5bbece87e85bcd1daを基準に、旧入力と成果を保持した。
 
-この成功版を固定保持し、[カイLv1「根性」→「偵察」](../../kai-spirit/README.md)の最小変更を別版へ実装・媒体整合確認しました。単独uploadはせず、起動CRCの同値高速化と合わせて次回更新へ同梱する予定です。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。
+この成功版を固定保持し、[カイLv1「根性」→「偵察」](../../kai-spirit/README.md)の最小変更を別版へ実装・媒体整合確認しました。単独uploadはせず、起動CRCの同値高速化と合わせた[更新版](../../startup-crc/media/README.md)を生成・非公開Driveへ4分割保存し、全byte読戻しを確認しました。新追加部分の実動確認は未実施です。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。

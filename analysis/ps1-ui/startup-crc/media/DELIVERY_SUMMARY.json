@@ -1,0 +1,54 @@
+{
+  "schema": "srw-startup-crc-delivery-v1",
+  "artifact": "SRW3_UI_20261024_CHD8M_Kai_startupCRC_v1.chd",
+  "bytes": 347573690,
+  "sha256": "2da43d1b8e6e724a281536e262d132774921f5fb81fb6d98c58093ce7207a71e",
+  "archive": "SRW3_CHD8M_Kai_startupCRC_20261024_v1.zip",
+  "archive_bytes": 347577350,
+  "archive_sha256": "0c772566778e878c795668c6e4b67048d02e40e76416afc305ce9321e7e871d7",
+  "parts": [
+    {
+      "name": "SRW3_CHD8M_Kai_startupCRC_20261024_v1.zip.001",
+      "bytes": 86894338,
+      "sha256": "e07f03b7c268058ffde13c2280654f3c9ae1d68a57cf3c4be93b98535ab5f055",
+      "verified": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_startupCRC_20261024_v1.zip.002",
+      "bytes": 86894338,
+      "sha256": "36317d17d8b0dbf53e39d6e1ddb7cf91ce38a6fb180e2ac69208ddb484370b8f",
+      "verified": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_startupCRC_20261024_v1.zip.003",
+      "bytes": 86894338,
+      "sha256": "a5018dcf9cdc37014a90eba0bb70a6abb984cf995027a91b55d3ad7f3439b7f0",
+      "verified": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_startupCRC_20261024_v1.zip.004",
+      "bytes": 86894336,
+      "sha256": "8753566b65d8191a253d908a066426529b6f62d74d73e784e258b5296130c1a0",
+      "verified": true
+    }
+  ],
+  "private_existing_folder": true,
+  "previous_versions_preserved": true,
+  "all_part_bytes_readback": true,
+  "joined_zip_crc_verified": true,
+  "extracted_chd_sha256_verified": true,
+  "source_commit": "1e4316b36bc802b73793d53b72efee7e2f6f18d1",
+  "user_runtime_verified": false,
+  "boot_seconds_measured": false,
+  "changes": [
+    "Kai level-1 Guts to Recon only",
+    "CRC32 equivalent nibble-table implementation; all four integrity checks retained"
+  ],
+  "not_changed": [
+    "skip core",
+    "game ready waits",
+    "audio",
+    "PS1 systems"
+  ],
+  "next_scope": "proposal only: 8MB caching/prefetch; no implementation"
+}
