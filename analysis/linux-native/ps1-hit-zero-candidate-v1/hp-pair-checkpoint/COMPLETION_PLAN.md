@@ -24,7 +24,7 @@ v10–17で通常numeric、action別の非反撃、miss、命中0、致死・撤
 |guard/critical|v11で正・非致死22/23/26/27を共通receiptへ実装|23代表runtime、4集合host確認。zero/lethalは別契約|
 |lethal/撤退（v15–17共通実装）|sealed callback receiptとnumeric結果、primary致死のcounter impact抑止を分離|単側/反撃/primary致死の代表・原commit/資源/操作確認済み。未知callback形状は未対応|
 |反撃なし（v12以降）|FB/FC/FDと原side計算スキップを別証明|action別flags分類を実装、guard/撤退等の代表確認。UI名だけから効果を推定しない|
-|special/link/substitute|v18の半減正値は通常対照済み。v19は取消80/100と半減zero/致死をsource/hostで接続。残る分類とrecipient/資源所有は別契約|v19新組合せはruntime未観測、既存致死回帰のみ。v20直接linkの正非致死はsource/host実装、実link未観測。v21 helper bit4分岐は同recipient条件＋非回復weapon guardでsource/host実装。v22でcalc/commit別recipientの正非致死をsource/host/buildまで接続、実入力未取得。linkのzero/致死/回復は未対応|
+|special/link/substitute|v18の半減正値は通常対照済み。v19は取消80/100と半減zero/致死をsource/hostで接続。残る分類とrecipient/資源所有は別契約|v19新組合せはruntime未観測、既存致死回帰のみ。v20直接linkの正非致死はsource/host実装、実link未観測。v21 helper bit4分岐は同recipient条件＋非回復weapon guardでsource/host実装。v22でcalc/commit別recipientの正非致死をsource/host/buildまで接続、実入力未取得。v23 bit40正非致死はsource/host/buildまで接続。linkのzero/致死/回復は未対応|
 |mission後続|外部script入口/範囲/CFGとdynamic continuation|未知missionを認証済みと呼ばず、元commit/outerexit/再受付が合法に閉じる一般証明|
 
 ## 最低完成とproject全体の違い

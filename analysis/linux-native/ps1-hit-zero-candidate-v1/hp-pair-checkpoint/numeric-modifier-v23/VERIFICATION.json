@@ -1,0 +1,25 @@
+{
+  "schema": "numeric-bit40-v23-aggregate",
+  "exact_added_flags": [
+    "42",
+    "43",
+    "46",
+    "47"
+  ],
+  "no_link_ordinary_positive_nonlethal_pair_only": true,
+  "raw_publication_unchanged": true,
+  "original_effect_kind_57_58_exact_reproduction_claimed": false,
+  "focused_checks": 45,
+  "build_completed": true,
+  "new_runtime_trial_performed": false,
+  "unknown_modifier_masking": false,
+  "limits": [
+    "Source, host and isolated build evidence for new bit40 numeric branch; no live observation.",
+    "Referenced/single/zero/lethal/guard/recovery combinations remain outside this addition.",
+    "No physical device or audible verification."
+  ],
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "old_protected_files_unchanged": 1232
+}
