@@ -1,0 +1,48 @@
+{
+  "schema": "arm64-v17-fresh-build-v1",
+  "binary": "build/arm64-v17/SRW3_ARM64_v17_internal_candidate",
+  "binary_sha256": "4c62dc40010b5ef219232915d3567693c02d22d7b176e77e03367595a81ceda9",
+  "architecture": "AArch64",
+  "build_exit_code": 0,
+  "compile_audit": {
+    "schema": "arm64-v17-compile-audit-v1",
+    "translation_units": 471,
+    "all_compilers_aarch64": true,
+    "no_x86_objects_reused": true,
+    "candidate_layout_unified": true,
+    "sound_inverse_proof": true,
+    "protected_hashes_unchanged": true,
+    "game_execution": false
+  },
+  "prepared_inputs": 3150,
+  "prepared_outputs": 318,
+  "protected_existing_artifacts": 116,
+  "protected_unchanged": true,
+  "elf_audit_sha256": "14913507c6a3c679603152702d747416d1b17effee0bb0e8cb883999c7e5d69f",
+  "focused_tests": {
+    "architecture": "AArch64",
+    "executor": "explicit QEMU user; no binfmt",
+    "optimization": "O2",
+    "context_checks": 28,
+    "binding_checks": 1318,
+    "exit_code": 0,
+    "binary_sha256": {
+      "context": "9ffc8a3f29a3107fa48ca1aed6f95a655a9d0f276a5e67cfb517fe63e1e9d3ed",
+      "binding": "3e6ab6db6fba4acb99d04044299f8d15fda36698947038d6a3f60a44ff50ea66"
+    },
+    "logs_sha256": {
+      "context.log": "ba4737c86cd394e683010ccf2d3702fe83fdfbabb490690f712d8b2e07e20121",
+      "binding.log": "555d95ebaaff0d05c76102dbcda631f56b2d3d25f1be163e8f1834ba16d2955e"
+    },
+    "full_suite": false,
+    "game_execution": false,
+    "physical_device": false
+  },
+  "game_execution": false,
+  "physical_device_tested": false,
+  "owner_package_created": false,
+  "limits": [
+    "Fresh target build and QEMU focused tests only; game runtime verification is separate.",
+    "Runtime evidence is maintained separately; this receipt covers the build only."
+  ]
+}

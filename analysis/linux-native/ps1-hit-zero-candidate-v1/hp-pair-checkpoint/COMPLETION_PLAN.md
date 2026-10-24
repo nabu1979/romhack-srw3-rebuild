@@ -21,11 +21,11 @@ v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復�
 |カテゴリ|残る共通契約|代表・境界の終了条件|
 |---|---|---|
 |正の攻撃＋反撃（v10共通化・代表確認済み）|原両side receipt→numeric descriptor、slot個体依存除去を実装|両positive非致死、別source/slot、critical数値の既知分類、資源/元結果/次操作一致|
-|zero|primary/counter/both/guardをhitと別分類、root所有/順序|0 digit/gaugeを誤生成せず命中結果が伝わり、正側・両zeroで復元/commit|
+|zero（v14共通実装）|primary/counter/both/guardのhit-zero分類、root所有/順序を実装|counter-zero代表実確認、両zeroは有限sound proof/host確認。全sound slot使用中は保守的fallback|
 |miss/evade（v13）|hitなしとzero hitを分離、元miss表示の最小部品|missとzeroが混ざらず当否/資源/反撃実行/復帰を保持。長い探索でなくsource contractを先に確定|
 |guard/critical|v11で正・非致死22/23/26/27を共通receiptへ実装|23代表runtime、4集合host確認。zero/lethalは別契約|
-|lethal/撤退|numeric結果と後続event receiptを分離|自攻撃/反撃/防御の致死と原event/報酬/退役/次入力。特定pilot追加だけで全完了としない|
-|反撃なし|action sentinelとside未実行の証明|flags0単独で推定せず、正常no-counterと未取得/特殊結果を区別|
+|lethal/撤退（v15–17共通実装）|sealed callback receiptとnumeric結果、primary致死のcounter impact抑止を分離|単側/反撃/primary致死の代表・原commit/資源/操作確認済み。未知callback形状は未対応|
+|反撃なし（v12以降）|FB/FC/FDと原side計算スキップを別証明|action別flags分類を実装、guard/撤退等の代表確認。UI名だけから効果を推定しない|
 |special/link/substitute|実recipientと効果/資源の所有|対象変更/連結/特殊作用を保持する契約がない間は未対応|
 |mission後続|外部script入口/範囲/CFGとdynamic continuation|未知missionを認証済みと呼ばず、元commit/outerexit/再受付が合法に閉じる一般証明|
 
@@ -47,4 +47,6 @@ v17でprimary致死によるcounter HP-impact抑止を元commit源と実○対�
 
 次は最新ARM統合→代表連続戦闘/次操作→ゲーム内中断保存とcold Continue。特殊/linkや未知後続は確認済みとしないが、全campaign/全CFG証明を最低完成条件として際限なく追加しない。元結果とMAP表示を保持する方針であり、未知recipientを無表示skipへ勝手に変更する案は不採用。内部検証で実際の阻害が出たものだけ具体的に修正し、必要最低限を閉じる。物理ARM未検証と本人向け生成物の保留は別に明記する。
 
-最新v17のx86回帰は[連続・保存/cold回帰](post-v17-regression/README.md)で閉じた。1回の初期load以後reloadなし2戦→撤退後次□→次player MAP/メニュー→新規私的カード中断保存、別processの通常Continue→方向/メニュー/取消を確認。意味的永続値は一致し、元保存仕様に整合する撤退機ammo差1件をraw=falseのまま保持。次の依存工程はARM工具再取得承認と最新統合であり、追加x86ケース探索を完成条件にしない。
+最新v17のx86回帰は[連続・保存/cold回帰](post-v17-regression/README.md)で閉じた。1回の初期load以後reloadなし2戦→撤退後次□→次player MAP/メニュー→新規私的カード中断保存、別processの通常Continue→方向/メニュー/取消を確認。意味的永続値は一致し、元保存仕様に整合する撤退機ammo差1件をraw=falseのまま保持。工具再取得は本人承認済み。2026-10-24の最新指示に従い、現在の対応範囲付きv17を同一sourceのARM build・最少回帰後に版固定成果として保存し、その後に残機能実装へ戻る。これは全戦闘/全project完成を意味しない。未対応recipient/特殊分類を消さず、本人の試験を待たない。
+
+固定v17のARM回帰も[ARM代表・保存確認](post-v17-arm-regression/README.md)で完了。2戦→次player MAP→中断保存→別process通常Continue→操作まで、元資源/意味的永続値と復元を確認した。版固定保存後は残recipient/特殊分類の実装へ戻る。
