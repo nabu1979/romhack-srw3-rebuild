@@ -13,5 +13,5 @@ cmake -S "$R/public/android-baseline/native" -B "$R/build/android-baseline" -G N
  -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS_RELEASE='-O2 -DNDEBUG' -DCMAKE_CXX_FLAGS_RELEASE='-O2 -DNDEBUG' \
  -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_DISABLE_FIND_PACKAGE_OpenSSL=TRUE \
  -DSRW_ROOT="$R" -DSRW_ANDROID_PRIVATE="$R/private/android-baseline" \
- -DSRW_SDL_SOURCE="$R/private/arm64-v4-tooling/sdl-src" -DSRW_WEBP_SOURCE="$SRW_WEBP_SOURCE" \
+ -DSRW_SDL_SOURCE="$R/private/android-deps/SDL2-2.32.4" -DSRW_WEBP_SOURCE="$SRW_WEBP_SOURCE" \
  -DSRW_CHDR_SOURCE="$R/private/recovered-runtime-deps/libchdr-6cde5348eb118da3baf94f75a69577a005a484fd"

@@ -1,0 +1,52 @@
+{
+  "status": "native_build_in_progress",
+  "apk_generated": false,
+  "android_runtime_verified": false,
+  "java_api_compile": {
+    "sources": 13,
+    "classes": 51,
+    "api": 35,
+    "success": true,
+    "initial_missing_lambda_stub_failure_retained": true
+  },
+  "manifest_resource_and_dex": {
+    "success": true,
+    "dex_bytes": 98224
+  },
+  "verified_import_host_checks": "passed; synthetic tiny inputs only",
+  "tooling": {
+    "status": "restored",
+    "packages": [
+      {
+        "package": "ndk/30.0.16248370",
+        "url": "https://dl.google.com/android/repository/android-ndk-r30-linux.zip",
+        "bytes": 738633529,
+        "official_sha1": "5107f898313790e449e87eee2183d9a20602dee9",
+        "sha256": "753611f410d002cfcd3f3dc2ef49aad532089d3180b436c060a90bf0fcb64df2"
+      },
+      {
+        "package": "platforms/android-35",
+        "url": "https://dl.google.com/android/repository/platform-35_r02.zip",
+        "bytes": 64273788,
+        "official_sha1": "0bb560a90a7a2cbd0dd8348224d518b638fe7949",
+        "sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0"
+      },
+      {
+        "package": "build-tools/35.0.0",
+        "url": "https://dl.google.com/android/repository/build-tools_r35_linux.zip",
+        "bytes": 61958799,
+        "official_sha1": "2cfaa0bbb2336e9ec18ed3ecea84fa2e2af607bc",
+        "sha256": "bd3a4966912eb8b30ed0d00b0cda6b6543b949d5ffe00bea54c04c81e1561d88"
+      },
+      {
+        "package": "platform-tools",
+        "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-linux.zip",
+        "bytes": 9054187,
+        "official_sha1": "477254aa5f903c15cf51001717bdf347fb6b53e0",
+        "sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1"
+      }
+    ]
+  },
+  "old_portmaster_preserved": true,
+  "stop_after": "APK completion, minimum verification, private save; no subsequent modification"
+}

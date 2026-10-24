@@ -11,8 +11,10 @@ base=R/'private/project-arm64-v17';proof=json.loads((base/'PREPARATION.json').re
 for n,h in proof['inputs'].items():assert sha(R/n)==h,n
 for n,h in proof['outputs'].items():assert sha(base/n)==h,n
 framework=R/'private/psxrecomp-software';cm=framework/'runtime/runtime.cmake';original=cm.read_text();needle='    add_executable(${target}\n';assert original.count(needle)==1
-D.mkdir();shutil.copytree(framework,D/'framework');(D/'framework/runtime/runtime.cmake').write_text(original.replace(needle,'    add_library(${target} SHARED\n'))
+webp=R/'private/android-deps/libwebp.tar.gz';assert sha(webp)=='923f3382a47a2af185c3240c954cf004428b237bd7317413a95146d01eb4b94b'
+D.mkdir();shutil.copytree(framework,D/'framework');shutil.copyfile(webp,D/'framework/third_party/libwebp-4fa21912338357f89e4fd51cf2368325b59e9bd9.tar.gz');(D/'framework/runtime/runtime.cmake').write_text(original.replace(needle,'    add_library(${target} SHARED\n'))
 assert (D/'framework/runtime/runtime.cmake').read_text().replace('    add_library(${target} SHARED\n',needle)==original
+dma=D/'framework/runtime/src/dma.c';before=dma.read_text();old='    struct timespec ts; timespec_get(&ts, TIME_UTC);   /* C11; diagnostics only */';new='    struct timespec ts;\n#if defined(__ANDROID__)\n    if (clock_gettime(CLOCK_REALTIME, &ts) != 0) return 0; /* Android API26 diagnostics only */\n#else\n    timespec_get(&ts, TIME_UTC);\n#endif';assert before.count(old)==1;dma.write_text(before.replace(old,new))
 (D/'project').mkdir();shutil.copytree(base/'generated',D/'project/generated');shutil.copytree(V/'candidate',D/'project/candidate')
 (D/'host').mkdir();text=(O/'main.cpp').read_text();anchor='static std::filesystem::path exe_dir_from_argv(const char* argv0) {\n';assert text.count(anchor)==1
 patch=anchor+'''#if defined(__ANDROID__)

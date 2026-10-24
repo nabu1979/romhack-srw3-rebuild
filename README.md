@@ -28,9 +28,11 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 最終ソースは[skip-final-v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/README.md)、ARM証拠は[連続・保存/Continue](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v25-arm-regression/README.md)と[build/owner監査](analysis/linux-native/checkpoints/arm64-skip-final-v25-20261024/preparation/README.md)。入力時刻による元結果差、後選択比較、表示scratch/点滅位相の差は既存詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
 
-## 現在の作業範囲・残り
+## 現在の作業範囲・停止条件
 
 PortMaster v25の配布保存は完了済み。現在はそのコードを保ったAndroid版の起動・CHD取込・外付け入力・保存/Continueを実装します。③全人物/機体/武器・全MAP敵の対応調査、残る特殊/link範囲、SFC仕様移植へは自動再開しません。元要件は取消していません。[完了計画と未確認範囲](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を再開時の入口とします。
+
+**APK化・必要最小限の確認・保存が完了したら停止します。** スキップ後の改修は本人が検討中であり、次工程・SFC改修・データ棚卸し・PortMaster再調整へ進みません。
 
 全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 
@@ -52,5 +54,5 @@ PortMaster v25の配布保存は完了済み。現在はそのコードを保っ
 ## 保存・運用上の境界
 
 - repoは非公開。自作ソース・解析・集約検証結果・照合hashを保存する。ROM/CHD/BIN、BIOS、PST、カード、raw RAM、抽出素材、ゲーム由来生成C、private binary/ZIPは含めない。
-- 新ソフト導入・権限変更・実機接続等は既存承認範囲を確認して扱う。Android SDK/NDKの規約同意は明示承認を待つ。固定PortMasterのコード・実行条件は変更しない。
+- 新ソフト導入・権限変更・実機接続等は既存承認範囲を確認して扱う。Android SDK/NDKの規約同意・専用環境への取得は本人承認済み。固定PortMasterのコード・実行条件は変更しない。
 - 過去の停止／再開指示は履歴資料として保持する。現作業は本人の2026-10-23の再開・整理・小まめな保存指示に従う。過去の「未確認」と後日の検証結果を混同しない。

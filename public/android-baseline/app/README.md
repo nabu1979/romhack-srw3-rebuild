@@ -1,6 +1,6 @@
 # Android app scaffold
 
-Authored application sources only. No SDK/SDL sources, CHD, BIOS binary, generated game code or native library is stored here. Not yet compiled or device-tested.
+Authored application sources only. No SDK/SDL sources, CHD, BIOS binary, generated game code or native library is stored here. Java app plus pinned SDL glue compiled against Android API 35; native integration and device runtime remain unverified.
 
 - Package/namespace/applicationId: `jp.nabu.srw3`; minimum API 26 (atomic `java.nio.file.Files.move`); compile SDK >= 31 for backup rules.
 - Launcher is exported; SDL game activity is private. No Internet or broad storage permission.
@@ -30,4 +30,6 @@ Native build currently proposes `libmain.so.execution.json` and `psx_execution/S
 
 The existing Java runtime exposes `com.sun.tools.javac.Main` (21.0.12.1), despite no standalone javac executable. Focused `VerifiedImportTest` compiled with `-source 8 -target 8` and passed using tiny synthetic inputs only: oversized/undersized/hash mismatch/provider failure/pre-cancel/mid-copy cancel preserve the previous destination, valid atomic replacement succeeds and temporary files are removed. The initial `--release 8` attempt was unsupported by this runtime; the successful compile emitted bootstrap-classpath/obsolete-option warnings and is NOT an Android API compatibility check. No software was downloaded.
 
-Android integration still must compile against the approved SDK/SDL sources and test SAF cancel/retry, Activity recreation, valid import/start, gamepad input, background/resume and save persistence. No APK/Android runtime success is claimed here.
+The 4 application Java sources and 9 official SDL 2.32.4 Java sources compiled successfully against the approved Android API 35 SDK with `core-lambda-stubs.jar` in the bootstrap classpath. The initial android.jar-only attempt failed on LambdaMetafactory, then succeeded with this existing SDK stub dependency; no application change was needed. Override visibility matches upstream SDL. This is compilation, not an APK runtime test.
+
+SDL pause/resume, multi-window stop/start and normal destroy/nativeQuit handling are inherited without overrides. This does not guarantee saves on forced process kill. Standard OS gamepad input is inherited; direct BLE HID discovery requiring Bluetooth permission is not enabled. Native/APK integration still must verify SAF cancel/retry, Activity recreation, valid import/start, controller input, background/resume and save persistence where execution is available. No emulator/device execution was available to this worker, and no Android runtime success is claimed.

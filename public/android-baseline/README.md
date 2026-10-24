@@ -4,9 +4,11 @@
 
 ## 成果と未完
 
-- **設計／実装着手。APK未生成、Android実動未確認。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
-- 既存Javaのcompiler/jartool moduleを利用可能。SDK/NDKは未配置でGoogle SDK規約の同意待ち。工具取得・同意は未実行。
+- **アプリJavaはAPI35でコンパイル済み、NDK全TUビルド中。APK未生成、Android実動未確認。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
+- 既存Javaのcompiler/jartool moduleを利用可能。Google SDK規約同意・取得は本人承認済み。公式NDK r30（30.0.16248370）／API35／Build-tools35.0.0／platform-tools37.0.1を専用環境へ展開、公式hash・CRC照合とclang/aapt2起動を確認。追加OpenJDK/Gradleの取得は不要。
 - v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再buildする。Linux ARMのobject/binaryは流用しない。
+
+自作CHD取込のfocused試験では、不一致・失敗・取消時の旧入力保持と正常atomic置換を確認。Android Activity/SDL Java計13ソースはAPI35＋SDK lambda stubでコンパイル成功。SAFや物理パッドの実動確認とは区別する。
 
 ## 最小構成
 
@@ -31,3 +33,7 @@
 - [Storage Access Framework](https://developer.android.com/training/data-storage/shared/documents-files)
 
 SDK、Android Studio、第三者source、秘密鍵や媒体はこのディレクトリへ保存しない。生成物はprivate環境へ分離する。
+
+## 停止条件
+
+本人の追加指示に従い、APK化・必要最小限の検証・保存で停止する。スキップ後の改修は本人検討中。次の改修、SFC仕様、データ棚卸し、PortMaster再調整には着手しない。
