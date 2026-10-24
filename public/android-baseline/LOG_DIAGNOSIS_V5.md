@@ -30,4 +30,4 @@ v5は原因箇所を特定するための診断修正版で、途中□不能／
 
 ## 生成・確認結果
 
-同署名のversionCode5 APKを生成し、署名/ABI/16KiB配置/CRCを確認。65,559,529 bytes、SHA256 `152d149d900507aa2c68aa70ea8816bbe9b9a349cd83e5a6694441c25e30237a`。v4と27件のassets・Java DEXが同一。共有guard/取消は同じで、focused host検査は監査無効・同token重複抑止・次token・guest不変・失敗後locked維持を確認した。音声statsは短いSDL lockでコピーし解放後ログ、native compile/link/ELF監査成功。配布は承認待ち。端末でのv5実行・症状解消は未確認。
+同署名のversionCode5 APKを生成し、署名/ABI/16KiB配置/CRCを確認。65,559,529 bytes、SHA256 `152d149d900507aa2c68aa70ea8816bbe9b9a349cd83e5a6694441c25e30237a`。v4と27件のassets・Java DEXが同一。共有guard/取消は同じで、focused host検査は監査無効・同token重複抑止・次token・guest不変・失敗後locked維持を確認した。音声statsは短いSDL lockでコピーし解放後ログ、native compile/link/ELF監査成功。本人承認後にDriveへ保存し、全byte読戻し一致を確認済み。端末でのv5実行・症状解消は未確認。
