@@ -6,11 +6,13 @@
 
 戦闘を計算してjoin/commitする権限と、結果をMAPに描く能力を分離する。元計算code認証・同owner/epoch/token/計算receipt、participants/actions/resultの不変snapshot、両sideが実行された証明、recipient mapping、正のprecommit HP、valid bounds/presence/非aliasを共通proofにする。表示leaseを退役・復元してから元commitを一度だけ通す。未知categoryは元routeで安全に完走するが、これはskip実装済みとは数えない。
 
-通常の正の非致死pairで数字/HPだけを描く場合、特定unit/weapon/slot列挙は段階導入制約でありrendererの本質的条件ではない。v9の有限resolverは保持しつつ、次の変更では原producer/両side計算/結果receiptを根拠に一般numeric descriptorを作る。武器effect全体の意味を勝手に推定しない。
+通常の正の非致死pairで数字/HPだけを描く場合、特定unit/weapon/slot列挙は段階導入制約でありrendererの本質的条件ではない。v9の有限resolverは保持しつつ、v10以降は原producer/両side計算/結果receiptを根拠に一般numeric descriptorを使う。武器effect全体の意味を勝手に推定しない。
 
 具体的な入口は既存Machine publicationである。原89/04の結果初期化・各side計算経路・recipient publicationをsourceで追い、計算済みreceiptをBindingからowner/epoch/root/token/計算回数付きでread-only公開する。slotはsentinel除外だけでは足りず、元tableの境界・unit record・slot<count・有効entry解決を一般的に証明する。特定weapon ID/hashは要求しない。原計算された両sideの証明が得られるまでは一般化を実装済みとしない。
 
 v10では共通publication receiptと通常positive pair consumerを実装し、個別weapon許可表外の代表slotで表示・commit・MAP操作を確認した。通常○と元criticalが分かれた試行は比較不成立として保持し、全caseの無条件同等とはしない。
+
+v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復元・元commit・MAP操作を代表確認。FC以外の非実行action、zero/miss/lethalは別の原分類として次に閉じる。
 
 通常pair工程の判定基準：固定actor/unit/weapon/ordinary slotへの依存を新通常positive pair契約から除き、両side正・非致死・認証済みflags集合、原計算実行とrecipient対応をsource/host/実例で証明する。異なるsource/slotを含む既存代表入力で通常対照・数字/HP・復元・commit・次操作を検証し、未知flags/zero/lethal/guard等が混入しない境界試験を通す。旧zero/guard/lethal/fallback次□の既存証拠と影響範囲を確認し、変更が及ぶものだけ必要な回帰を行う。共通receiptの旧/別token・epoch・計算未完了・結果改変拒否、flags分類とaction/HP/aliasの重要境界を確認する。既存証拠を再利用し、同じconsumerの代表正例と変更で壊れやすい境界を必要最低限だけ検証する。カテゴリ状態は「表示省略対応」「元route fallbackのみ」「未検証」を分ける。
 
@@ -21,7 +23,7 @@ v10では共通publication receiptと通常positive pair consumerを実装し、
 |正の攻撃＋反撃（v10共通化・代表確認済み）|原両side receipt→numeric descriptor、slot個体依存除去を実装|両positive非致死、別source/slot、critical数値の既知分類、資源/元結果/次操作一致|
 |zero|primary/counter/both/guardをhitと別分類、root所有/順序|0 digit/gaugeを誤生成せず命中結果が伝わり、正側・両zeroで復元/commit|
 |miss/evade|hitなしとzero hitを分離、元miss表示の最小部品|missとzeroが混ざらず当否/資源/反撃実行/復帰を保持。長い探索でなくsource contractを先に確定|
-|guard/critical|元flag producerから表示分類を定義|既知23/2B以外を無根拠許可せず、境界ごとの原結果と表示を確認|
+|guard/critical|v11で正・非致死22/23/26/27を共通receiptへ実装|23代表runtime、4集合host確認。zero/lethalは別契約|
 |lethal/撤退|numeric結果と後続event receiptを分離|自攻撃/反撃/防御の致死と原event/報酬/退役/次入力。特定pilot追加だけで全完了としない|
 |反撃なし|action sentinelとside未実行の証明|flags0単独で推定せず、正常no-counterと未取得/特殊結果を区別|
 |special/link/substitute|実recipientと効果/資源の所有|対象変更/連結/特殊作用を保持する契約がない間は未対応|

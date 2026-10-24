@@ -1,0 +1,24 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v11_numeric_guard_candidate",
+  "sha256": "32541e60bc33434e91e7bb3490d1606c5ca6cea6c288591f916103e5cdb8b388",
+  "size": 76028808,
+  "v10_baseline_sha256": "b595470b6e84d5e7f34dfbc98c7c6ffe46ed6b0b6dc90d30c6fa5a148a53e340",
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v10_tus": [
+    "native_binding",
+    "native_source",
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/native_bridge.cpp": "3c61232fe721de583db0bbe876121f422df2cf7ee3cd28cc69e00b5689817cdd",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/ordinary_numeric_context.h": "c397947453a51d72367eacbdc67f1e063916dee3f99c4cf0887b227e371feb68"
+  },
+  "protected_unchanged_count": 725,
+  "limits": [
+    "build only; no runtime success inferred",
+    "v10 receipts and contexts retained; numeric-guard consumer and bridge added without table-specific pin expansion",
+    "no generated/game payload allowed in Git recipe"
+  ]
+}

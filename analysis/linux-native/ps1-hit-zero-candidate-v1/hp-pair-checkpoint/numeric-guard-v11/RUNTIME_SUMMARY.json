@@ -1,0 +1,45 @@
+{
+  "status": "common_positive_nonlethal_guard_verified_representative",
+  "binary_sha256": "32541e60bc33434e91e7bb3490d1606c5ca6cea6c288591f916103e5cdb8b388",
+  "runs": {
+    "229": {
+      "runtime_exit": 0,
+      "single_successful_load": true,
+      "seed_and_binary_preserved": true,
+      "generic_guard_numeric_display": true,
+      "pool_and_metadata_restored": true,
+      "commit_count": 1,
+      "token_failure": false,
+      "timeline_changes": 2,
+      "launcher_failure": true
+    },
+    "230": {
+      "runtime_exit": 0,
+      "single_successful_load": true,
+      "seed_and_binary_preserved": true,
+      "generic_guard_numeric_display": true,
+      "pool_and_metadata_restored": true,
+      "commit_count": 1,
+      "token_failure": false,
+      "timeline_changes": 1,
+      "launcher_failure": false,
+      "map_after_ordinary_direction_input": true,
+      "metrics_recomputed": true,
+      "hp_matches_original_damage": true,
+      "nonexecuted_counter_hp_en_ammo_preserved": true
+    }
+  },
+  "visual": {
+    "actual_composed_frame": true,
+    "original_numeric_damage_and_hp_gauge_seen": true,
+    "no_visible_column_corruption": true
+  },
+  "known_failure": "Trial229 displayed/restored/committed successfully, but an invalid launcher request schema stopped the harness before final snapshot. Runtime exited0; no MAP/snapshot success inferred for229. Trial230 closed that missing endpoint with correct controls.",
+  "limits": [
+    "One representative original guard23 outcome;22/26/27 acceptance checked at host boundary, not separately runtime exercised",
+    "No fresh normal comparison or whole legacy suite: unchanged numeric renderer/commit and prior guard controls reused",
+    "Runtime metadata includes existing source_reject/cancelled; not globally rejection-free",
+    "No new zero,miss,lethal,special,unknown mission or audio guarantee",
+    "Raw game/save/input details remain private"
+  ]
+}

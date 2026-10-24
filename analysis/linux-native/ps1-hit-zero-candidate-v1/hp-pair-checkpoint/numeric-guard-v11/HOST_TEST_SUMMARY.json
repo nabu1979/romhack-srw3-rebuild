@@ -1,0 +1,15 @@
+{
+  "mode": "O2",
+  "focused_checks": 21,
+  "passed": true,
+  "coverage": [
+    "positive pair retained",
+    "four exact guard flag variants",
+    "zero/lethal/miss/special rejected",
+    "counter flags/damage rejected",
+    "FD not guard",
+    "active action mutation rejected"
+  ],
+  "full_legacy_suite_repeated": false,
+  "new_guest_execution_in_host_tests": false
+}
