@@ -32,7 +32,7 @@ v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器�
 ## 次に進める作業
 
 1. 対応範囲付きスキップ版v17を固定済み。同一ソースのARM64 build、ABI/依存、内部QEMUの必要最小限の代表・連続/保存確認、旧成果を上書きしない版固定/hash manifest付きprivate保存・全byte読戻しまで完了。全戦闘・全project完成とは呼ばず、本人の検証を前提にしない。
-2. 固定成果保存後のx86残実装として、[v18の原半減結果表示](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-half-damage-v18/README.md)を追加し、通常対照・復元・元commit・MAP操作を確認した。続く[v19](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-mitigation-v19/README.md)では取消分類と半減zero/致死をsource/host根拠で接続し、既存致死の実回帰を確認した（新組合せのruntimeは未観測）。残る分類、link等のHP recipientと元資源所有者は別契約で進める。無根拠に通常扱いへ混ぜず、機能確定後のARM更新をまとめる。
+2. 固定成果保存後のx86残実装として、[v18の原半減結果表示](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-half-damage-v18/README.md)を追加し、通常対照・復元・元commit・MAP操作を確認した。続く[v19](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-mitigation-v19/README.md)では取消分類と半減zero/致死をsource/host根拠で接続し、既存致死の実回帰を確認した（新組合せのruntimeは未観測）。[v20の直接link resolver](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v20/README.md)はoriginal資源ownerとresolved HP受取先を分離してsource/host実装、非link実回帰済み（実link入力は未取得）。次はbit4分岐でcalc/commit recipientの整合を閉じる。無根拠に通常扱いへ混ぜず、機能確定後のARM更新をまとめる。
 3. 特殊/link・未認証後続で実際に制約が出た場合は具体的に記録し、全対応としない。一方、全campaign/全CFG/全端末の事前証明を本人の最低完成条件へ追加しない。無表示skipへの仕様変更は採用していない。
 4. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。意味ある区切りで最新mainとの競合確認、ソース/集約保存、全本文読戻しを行う。途中報告やcheckpointだけを完成とはしない。
 

@@ -1,0 +1,28 @@
+{
+  "schema": "direct-recipient-v20-aggregate",
+  "direct_link_source_host_implemented": true,
+  "direct_link_runtime_observed": false,
+  "host_synthetic_rows_imported_into_gameplay": false,
+  "focused_checks": 42,
+  "prior_boundary_checks": 28,
+  "prior_mitigation_checks": 142,
+  "target_hp_en_master_prefix_guard": true,
+  "full_builder_all_data_snapshot_claimed": false,
+  "isolated_final_build": true,
+  "old_protected_files_unchanged": 1096,
+  "runtime_nonlink_regression": {
+    "counter_critical_lethal": true,
+    "two_number_roots": true,
+    "pool_metadata_restore": true,
+    "commit_count": 1,
+    "normal_map_direction_controls": true,
+    "exit_zero": true,
+    "token_failure_none": true
+  },
+  "limits": [
+    "Actual direct-link input not acquired; source/host evidence only.",
+    "Transformation did not produce a linked battle and is not success evidence.",
+    "Earlier build run stopped after load before battle; final runtime uses master-guard revision.",
+    "Physical device/audio/full campaign unverified."
+  ]
+}
