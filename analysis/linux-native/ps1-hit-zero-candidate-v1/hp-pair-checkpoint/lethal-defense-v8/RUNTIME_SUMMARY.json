@@ -1,0 +1,175 @@
+{
+  "status": "passed_bounded",
+  "binary_sha256": "82b3cd5810747b7d864096a72edba8551a8b3701d255a1dcd3d74f578161a62d",
+  "source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_binding.h": "dd2d2bb324fa0d2b23bc9303627a990637329dc3fde966b29a621797f5d76185",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_bridge.cpp": "1c79be1c1d9dde7a6dae25a223d8b7a829abbfa2f1713883996892616813bcb9",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/lethal_defense_source_context.h": "962491eb25c289a720d73f7700d8666710c90fe33d1ae32f30f112799d64ba8b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/withdrawal_receipt.h": "870fbd0a0a190f3fecaee57087b6fbc42f69e60742b3747e8ce9012704fedd0c",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/test_lethal_defense_context.cpp": "bb7b4655a35766db81866192529fc161a1481f83bcd19907eb08b00516ee26c7",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_binding.cpp": "4a128b5d90b6241697a665bff3b323d7cbd37d3b538d12e0521830b2331dde48",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/test_binding.cpp": "8c36a67d118dcc935bf179a95e64416c30813b52505eca0a3a4c6358adb92f63"
+  },
+  "all_authored_sources_unchanged": true,
+  "protected_unchanged_count": 566,
+  "cases": {
+    "gm": {
+      "runs": {
+        "square": {
+          "runtime_exit_code": 0,
+          "one_successful_load": true,
+          "snapshot_recomputed": true,
+          "last_candidate_counts": {
+            "input_accept": 1,
+            "confirmed": 1,
+            "calculation": 1,
+            "branch_accept": 1,
+            "commit_complete": 1,
+            "completed": 0,
+            "sequence_reject": 0,
+            "source_reject": 1394,
+            "cancelled": 1396,
+            "timeline_change": 2
+          },
+          "token_failure_observed": false,
+          "presentation_begin_count": 1,
+          "pool_restore_count": 1,
+          "metadata_restore_count": 1,
+          "quit_responses_ok": [
+            false
+          ]
+        },
+        "normal": {
+          "runtime_exit_code": 0,
+          "one_successful_load": true,
+          "snapshot_recomputed": true,
+          "last_candidate_counts": {
+            "input_accept": 0,
+            "confirmed": 0,
+            "calculation": 0,
+            "branch_accept": 0,
+            "commit_complete": 0,
+            "completed": 0,
+            "sequence_reject": 1,
+            "source_reject": 8350,
+            "cancelled": 8353,
+            "timeline_change": 2
+          },
+          "token_failure_observed": false,
+          "presentation_begin_count": 0,
+          "pool_restore_count": 0,
+          "metadata_restore_count": 0,
+          "quit_responses_ok": [
+            false
+          ]
+        }
+      },
+      "same_binary_and_input": true,
+      "selected_actor_count": 11,
+      "endpoint": "MAP after ordinary cursor movement",
+      "equal": {
+        "actors": true,
+        "action_resource_byte": true,
+        "money": true,
+        "money_aggregate": true,
+        "experience_aggregate": true,
+        "current_participants": true,
+        "selected_actions": true,
+        "result_records": false,
+        "vm": true
+      },
+      "all_selected_metrics_equal": false,
+      "raw_actor_rows_equal": true,
+      "immutable_result_fields_equal": true,
+      "result_scratch_only_difference": true,
+      "visual_numeric_and_empty_hp_gauge_confirmed": true
+    },
+    "hayato": {
+      "runs": {
+        "square": {
+          "runtime_exit_code": 0,
+          "one_successful_load": true,
+          "snapshot_recomputed": true,
+          "last_candidate_counts": {
+            "input_accept": 2,
+            "confirmed": 2,
+            "calculation": 2,
+            "branch_accept": 2,
+            "commit_complete": 2,
+            "completed": 1,
+            "sequence_reject": 0,
+            "source_reject": 6892,
+            "cancelled": 6894,
+            "timeline_change": 2
+          },
+          "token_failure_observed": false,
+          "presentation_begin_count": 2,
+          "pool_restore_count": 2,
+          "metadata_restore_count": 2,
+          "quit_responses_ok": [
+            false
+          ]
+        },
+        "normal": {
+          "runtime_exit_code": 0,
+          "one_successful_load": true,
+          "snapshot_recomputed": true,
+          "last_candidate_counts": {
+            "input_accept": 0,
+            "confirmed": 0,
+            "calculation": 0,
+            "branch_accept": 0,
+            "commit_complete": 0,
+            "completed": 0,
+            "sequence_reject": 1,
+            "source_reject": 15794,
+            "cancelled": 15797,
+            "timeline_change": 2
+          },
+          "token_failure_observed": false,
+          "presentation_begin_count": 0,
+          "pool_restore_count": 0,
+          "metadata_restore_count": 0,
+          "quit_responses_ok": [
+            false
+          ]
+        }
+      },
+      "same_binary_and_input": true,
+      "selected_actor_count": 11,
+      "endpoint": "next normal reaction prompt",
+      "equal": {
+        "actors": true,
+        "action_resource_byte": true,
+        "money": true,
+        "money_aggregate": true,
+        "experience_aggregate": true,
+        "current_participants": true,
+        "selected_actions": true,
+        "result_records": false,
+        "vm": true
+      },
+      "all_selected_metrics_equal": false,
+      "raw_actor_rows_equal": true,
+      "immutable_result_fields_equal": true,
+      "result_scratch_only_difference": true,
+      "visual_numeric_and_empty_hp_gauge_confirmed": true
+    }
+  },
+  "scope": "same-binary normal/Square finite known-withdrawal tuples; aggregate evidence only",
+  "limits": [
+    "No full mission/CFG preflight authentication",
+    "No generic victim/weapon, whole RAM/RNG, full campaign, physical-device or audible-sound claim",
+    "Controlled HP-only fixtures are not natural-progression proof",
+    "Private detailed input/state/actor/hash payloads are intentionally excluded"
+  ],
+  "known_failures": [
+    "Intermediate O2 compile namespace qualifier error corrected before final three-mode success",
+    "GM preliminary snapshot named next-reaction was actually MAP; current comparisons use stable semantic endpoints",
+    "Run218 normal ended in next-reaction prelude; endpoint gate rejected it. Preserved as incomplete and excluded, retried as219 from original input.",
+    "Quit busy response is distinct from actual process exit"
+  ],
+  "continuation": "Hayato Square additionally accepts a fresh ordinary Defense/Square and reaches second original commit; final later-phase snapshot is not a new ready-prompt proof. GM returns to controllable MAP; completed audit remains zero in last observed log."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "context_assertions_per_mode": 134568,
+  "binding_assertions_per_mode": 23836,
+  "machine_assertions_per_mode": 75174,
+  "production_change": "Readonly completed-withdrawal receipt and finite two-victim source context; original callback transitions/source/presentation unchanged",
+  "source_hashes": {
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "native_binding.h": "dd2d2bb324fa0d2b23bc9303627a990637329dc3fde966b29a621797f5d76185",
+    "native_bridge.cpp": "1c79be1c1d9dde7a6dae25a223d8b7a829abbfa2f1713883996892616813bcb9",
+    "test_bridge_order.py": "9f8a94438a433454fa316b7ab2bc953dc01fb26e8d10f6f62bafabb1ef860800",
+    "lethal_defense_source_context.h": "962491eb25c289a720d73f7700d8666710c90fe33d1ae32f30f112799d64ba8b",
+    "native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "withdrawal_receipt.h": "870fbd0a0a190f3fecaee57087b6fbc42f69e60742b3747e8ce9012704fedd0c",
+    "test_lethal_defense_context.cpp": "bb7b4655a35766db81866192529fc161a1481f83bcd19907eb08b00516ee26c7",
+    "native_binding.cpp": "4a128b5d90b6241697a665bff3b323d7cbd37d3b538d12e0521830b2331dde48",
+    "test_binding.cpp": "8c36a67d118dcc935bf179a95e64416c30813b52505eca0a3a4c6358adb92f63",
+    "run_tests.sh": "8ddc760cec7194aa05669e36a9ae9efece317801a81d9f9ec6f1782f62cfe7a0"
+  },
+  "known_failures": [
+    "Second O2 compile failed because new bridge phase check lacked srw3 namespace qualifier; corrected before final suite."
+  ],
+  "limits": [
+    "Controlled input and synthetic tests do not prove general campaign/mission/RNG or hardware behavior."
+  ],
+  "final_runner_exit_code": 0,
+  "logs": {
+    "context-ubsan.log": {
+      "sha256": "ad5164e30f156ff14f32e74e8a2813b21e9aae399e1f4c98d4b52226e3b9587d",
+      "last_line": "PASS withdrawal-bound lethal defense context 134568 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "machine-asan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-asan.log": {
+      "sha256": "ad5164e30f156ff14f32e74e8a2813b21e9aae399e1f4c98d4b52226e3b9587d",
+      "last_line": "PASS withdrawal-bound lethal defense context 134568 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "machine-ubsan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-o2.log": {
+      "sha256": "ad5164e30f156ff14f32e74e8a2813b21e9aae399e1f4c98d4b52226e3b9587d",
+      "last_line": "PASS withdrawal-bound lethal defense context 134568 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "binding-asan.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-o2.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-ubsan.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "machine-o2.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    }
+  },
+  "legacy_tests": "Unchanged profile admission/pool/sound gate test binaries rerun successfully in all three modes."
+}

@@ -14,21 +14,21 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在地（2026-10-24）
 
-**戦闘スキップは限定ケースの実装・検証済み。全戦闘対応・実機検証・案件全体の完成ではありません。** 最新作業候補は `lethal-defense-v7` です。評価済み旧版を保持し、未対応は元アニメーションへ戻す安全側の分岐を維持しています。
+**戦闘スキップは限定ケースの実装・検証済み。全戦闘対応・実機検証・案件全体の完成ではありません。** 最新作業候補は `lethal-defense-v8` です。評価済み旧版を保持し、未対応は元アニメーションへ戻す安全側の分岐を維持しています。
 
 | 項目 | 確認できたこと | 境界・残り |
 |---|---|---|
-| □省略・MAP表示 | 通常攻撃＋反撃、先制撃墜、非致死防御の固定ケース。限定pairの命中0/1＋正反撃、描画崩れ修正、表示用pool/metadata復元 | v6/v7でsource認証した致死防御と別攻撃actorを追加検証。全武器・全致死防御ではなく、未対応分は元アニメへ戻る |
+| □省略・MAP表示 | 通常攻撃＋反撃、先制撃墜、非致死防御の固定ケース。限定pairの命中0/1＋正反撃、描画崩れ修正、表示用pool/metadata復元 | v8で既知2victimの致死防御と実撤退receiptを追加検証。全武器・全致死防御ではなく、未対応分は元アニメへ戻る |
 | 次戦・撤退台詞 | x86 v4の観測した敵phaseで元commit11回、GM/Getter撤退後の次□、次player MAPの通常操作 | completed監査は10。全phaseの○対照・全campaign・同epoch第二exact-zeroは未確認 |
 | 保存・再開（v4の既存証拠） | x86/ARMでゲーム内中断保存→別processのcold Continue、MAP操作 | 番号付き通常保存ではない。撤退機ammo等の原保存仕様に整合する差は記録を保持 |
 | ARM64試用版（v4旧成果） | 全TU新規build、QEMUでHP10/11の○/□比較、中断保存/Continue。本人用ZIPを既存Driveへ保存済み | 携帯実機の起動・操作・性能・音は未確認。QEMU成功を実機成功としない |
-| 今回の再開 | v7で同機体・武器の別攻撃actorも致死防御の数字・空HPゲージ→復元→元commit→次reaction。同一v7○/□で11actor・選択資源・元flags/damage一致、次□と第2commitも確認 | victim・撤退経路は限定。表示scratch差のresult_records=falseを保持。第2commit後の次prompt受付・全RAM/RNG一致は未証明 |
+| 今回の再開 | v8で既知GM/Hayatoの致死防御を実撤退receiptと照合し数字・空HPゲージ→復元→元commit。GMはMAP操作、Hayatoは次□と第2commit。同一v8の2組○/□で11actor・資源・元flags/damage一致 | 固定2victim/武器。表示scratch差のresult_records=falseを保持。全mission認証・第2commit後の次prompt受付・全RAM/RNG一致は未証明 |
 
 一般的な○/□同等性、全RAM/RNG不変は未証明です。入力時刻で元結果が分かれた試行、後選択の同結果比較、点滅位相のraw actor差等を隠さず詳細に残しています。音は本人指定で後回し。完成前の新しい本人用packageは作成・更新せず、実機試験を本人へ依頼しない。内部binaryと検証・checkpoint保存は継続する。missの長時間探索とSFC戦闘式移植は再開しません。
 
 ## 次に進める作業
 
-1. v7の自作source・host試験・同一binary○/□の集約結果を保存・読戻しし、既知撤退経路を持つ別defender条件への適用をsource根拠から検討・実証する。詳細private入力payloadは再提出しない。
+1. v8の自作source・host試験・2組の同一binary○/□集約結果を保存・読戻しする。未対応カテゴリと共通化に必要なsource/receipt証明を整理し、actor単位の追加だけで全対応としない。詳細private入力payloadは再提出しない。
 2. 限定致死防御の成功を無根拠に一般化せず、表示分類と撤退後続認証の未対応範囲を列挙し、source根拠のある契約へ広げる。新条件は元計算とsource根拠に沿って検証し、flagsや結果を成功させるために書き換えない。
 3. 未対応分と[採用前の証拠一覧](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ADOPTION_EVIDENCE_MATRIX.json)を順に閉じる。実ゲーム第二zero・携帯実機等は証拠が得られるまで未確認のままにする。
 4. 意味ある作業区切りごとに、ソース・結果・残課題・次手を保存し、最新mainとの競合確認とcommit本文読戻しを行う。途中報告やcheckpoint保存だけで作業を完了扱いしない。
@@ -37,7 +37,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 | 調べたいこと | 入口 |
 |---|---|
-| 最新候補のソース・実ゲーム証拠・制約 | [v7 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v7/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
+| 最新候補のソース・実ゲーム証拠・制約 | [v8 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
 | 命中0候補全体・原計算と表示の境界 | [候補索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) |
 | ARM64の固定工具・全TU build・QEMU・package再現 | [ARM準備・検証README](analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md) |
 | 復元に使う保存済みチェックポイント | [v8保存manifest](analysis/linux-native/checkpoints/v8-fallback-20261020/manifest.json) ／ [復元・build検証](analysis/linux-native/checkpoints/build-resumption-20261020/REPORT.md) |

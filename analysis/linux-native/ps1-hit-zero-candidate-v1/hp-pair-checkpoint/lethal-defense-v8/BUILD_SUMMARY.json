@@ -1,0 +1,29 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v8_withdrawal_bound_candidate",
+  "sha256": "82b3cd5810747b7d864096a72edba8551a8b3701d255a1dcd3d74f578161a62d",
+  "size": 76023992,
+  "three_tus": [
+    "native_binding",
+    "native_bridge",
+    "native_source"
+  ],
+  "protected_unchanged_count": 566,
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_binding.h": "dd2d2bb324fa0d2b23bc9303627a990637329dc3fde966b29a621797f5d76185",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_bridge.cpp": "1c79be1c1d9dde7a6dae25a223d8b7a829abbfa2f1713883996892616813bcb9",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/lethal_defense_source_context.h": "962491eb25c289a720d73f7700d8666710c90fe33d1ae32f30f112799d64ba8b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/withdrawal_receipt.h": "870fbd0a0a190f3fecaee57087b6fbc42f69e60742b3747e8ce9012704fedd0c",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/test_lethal_defense_context.cpp": "bb7b4655a35766db81866192529fc161a1481f83bcd19907eb08b00516ee26c7",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/native_binding.cpp": "4a128b5d90b6241697a665bff3b323d7cbd37d3b538d12e0521830b2331dde48",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/test_binding.cpp": "8c36a67d118dcc935bf179a95e64416c30813b52505eca0a3a4c6358adb92f63"
+  },
+  "status": "passed static build audit; runtime reported separately",
+  "static_audit": {
+    "elf_architecture": "x86_64",
+    "seven_hooks_exactly_once": true,
+    "no_missing_dependencies": true,
+    "execution_companions_match": true
+  }
+}
