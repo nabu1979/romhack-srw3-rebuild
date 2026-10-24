@@ -17,3 +17,11 @@ Android API26 lacks timespec_get (NDK documents API29). The private DMA host-dia
 ## Verified native build checkpoint
 
 NDK30.0.16248370/API26/arm64-v8a all-fresh build completed; 834 compile-graph entries were audited (includes dependency/unused test targets, not 834 game TUs). Final shared link enforces no-undefined/fatal warnings. ELF audit verified main/SDL2/libc++ closure, no glibc imports or TEXTREL, non-executable GNU_STACK, 16KiB LOAD alignment, SDL_main/JNI/7 bridge exports, and preserved PortMaster binaries. Exact binary hashes are in BUILD_SUMMARY.json. Android emulator/device execution and actual pad/audio are not claimed. Original main shared object includes debug sections; packaging may strip a separate staged copy, with its own hash/ELF audit, never overwrite the native-build original.
+
+## 起動修正（APK 0.2）
+
+初版は本人の端末でCHD取込み後のPlayが終了した。端末ログ未取得のため、その原因はまだ確定していない。読取りで確定した別の欠陥として、SDL所有のargv[0]を一時的なC++文字列へ置換していたため、SDL_main復帰後にSDLが無効なポインタを解放する問題を修正した。新実装はローカルの引数ポインタ配列だけを変更し、SDLの元配列と各文字列を保持する。Androidの正当なapp-privateパス別名もrealpath後のディレクトリとして受容する。
+
+JNI準備時にapp-private `logs/startup.log` を作り、stdout/stderrを上限1MiBで記録する。超過分を読み捨てて実行を妨げず、新プロセスの初回だけtruncateする。同プロセスのActivity再作成では現在のログを保持する。これは元実行時診断出力であり、保存データや媒体のコピーではない。異常終了直前のpipe内未転送バイトは失われる場合がある。
+
+局所host試験で元argvの解放安全性と2MiB入力のdrain・1MiB出力上限を確認。Androidの2TU再ビルド／ELF閉包・16KiB配置監査は成功したが、端末上で今回のPlay終了が解消したとはまだ主張しない。元APK／nativeバイナリは保存済み。実行profile sidecarとmanifestは初版APKと同一bytes、SDL2とlibc++も不変。

@@ -90,5 +90,33 @@
     "Android ucontext absent, reviewed host-only cooperative fiber backend introduced"
   ],
   "execution_sidecar_matches_generated_profile": true,
-  "runtime_or_device_tested": false
+  "runtime_or_device_tested": false,
+  "launch_fix": {
+    "schema": "android-launchfix-native-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318028392,
+      "sha256": "b1dd7eb3823626f6e1822a76a1064ae6c836a2fee5f5855eee4fbda39e1b091d",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "original_apk_preserved": true,
+    "original_native_archived": true,
+    "sdl_cpp_runtime_unchanged": true,
+    "execution_companions_identical_to_v1_apk": true,
+    "focused_tests": "argv original free after localcopy lifetime + 2MiB pipe input drained with exact1MiB output",
+    "build_exit": 0,
+    "elf_audit_pass": true,
+    "device_cause_confirmed": false,
+    "startup_log_limit_bytes": 1048576
+  }
 }

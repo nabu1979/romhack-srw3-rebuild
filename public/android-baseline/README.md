@@ -47,3 +47,7 @@ NDK/Bionic用の協調fiber backendは独立スタック・callee-saved/FP state
 初回署名は同じpassword fileをstore/key用に二度指定したためEOF失敗。重複指定を除き、承認済み同じ鍵で成功した。鍵/パスワードはprivateローカルのみ、Git/配布物/Driveへ含めない。詳細集計は [BUILD_STATUS.json](BUILD_STATUS.json)、使い方は [USAGE.md](USAGE.md)。
 
 保存先は既存private `agent-work / SRW3_Android_v25_20261024.apk`。Driveから全bytesを再取得しローカルAPKと一致確認済み。以後の改修は停止。
+
+## 起動不具合の対応
+
+v1で「CHD取込後プレイで終了」の本人報告あり。[v2起動修正](LAUNCH_FIX_V2.md)を実装・署名・構造検証した。端末での原因/解消は未確定。v2は本人承認後に同じprivate保存先へ保存し、全bytes再取得一致を確認済み。追加機能へは進まない。

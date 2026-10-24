@@ -11,7 +11,7 @@ def main():
  p=argparse.ArgumentParser(); p.add_argument('--sdk',type=Path,required=True); p.add_argument('--jdk',type=Path,required=True)
  p.add_argument('--sdl-java',type=Path,required=True); p.add_argument('--native',type=Path,required=True)
  p.add_argument('--companions',type=Path,required=True); p.add_argument('--output',type=Path,required=True)
- p.add_argument('--keystore',type=Path); p.add_argument('--password-file',type=Path); p.add_argument('--unsigned-only',action='store_true'); p.add_argument('--alias',default='srw3-private')
+ p.add_argument('--keystore',type=Path); p.add_argument('--password-file',type=Path); p.add_argument('--unsigned-only',action='store_true'); p.add_argument('--version-code',type=int,default=1); p.add_argument('--version-name',default='0.1-android-v25'); p.add_argument('--alias',default='srw3-private')
  a=p.parse_args(); root=Path(__file__).resolve().parent; out=a.output.resolve()
  if out.exists(): raise RuntimeError('Fresh output directory required; old APK preserved')
  if not a.unsigned_only and (not a.keystore or not a.password_file or not a.keystore.is_file() or not a.password_file.is_file()): raise RuntimeError('Explicitly approved private signing identity required')
@@ -43,7 +43,7 @@ def main():
  os.environ.update(env)
  run([bt/'aapt2','compile','--dir',root/'app/src/main/res','-o',out/'resources.zip'])
  gen=out/'generated'; gen.mkdir()
- run([bt/'aapt2','link','-o',out/'resources.apk','--manifest',root/'app/src/main/AndroidManifest.xml','-I',api,'--min-sdk-version','26','--target-sdk-version','35','--version-code','1','--version-name','0.1-android-v25','--java',gen,'-A',out/'assets',out/'resources.zip'])
+ run([bt/'aapt2','link','-o',out/'resources.apk','--manifest',root/'app/src/main/AndroidManifest.xml','-I',api,'--min-sdk-version','26','--target-sdk-version','35','--version-code',str(a.version_code),'--version-name',a.version_name,'--java',gen,'-A',out/'assets',out/'resources.zip'])
  java=sorted((root/'app/src/main/java').rglob('*.java'))+sorted(a.sdl_java.rglob('*.java'))+sorted(gen.rglob('*.java'))
  if not any(x.name=='SDLActivity.java' for x in java): raise RuntimeError('Pinned SDL Android Java missing')
  classes=out/'classes'; classes.mkdir(); args=out/'javac.args'

@@ -13,7 +13,7 @@ Authored application sources only. No SDK/SDL sources, CHD, BIOS binary, generat
 
 Use the exact pinned SDL 2.32.4 Android Java sources as an external build dependency. Do not copy third-party sources into this authored directory. Build must supply `org.libsdl.app.SDLActivity`, AArch64 `libSDL2.so` and `libmain.so` and merge the SDL-required packaging settings. SDK acquisition/licenses/build are outside this scaffold's actions.
 
-`GameActivity.getLibraries()` loads SDL2 then main. Its `getArguments()` calls JNI `Java_jp_nabu_srw3_GameActivity_nativePrepareRuntime` with the absolute app-private runtime root. JNI must validate/chdir/set the native root and required XDG/cache environment; failure must abort before SDL_main. Native executable-path assumptions must anchor to this root, not APK/library location.
+`GameActivity.getLibraries()` loads SDL2 then main. Its `loadLibraries()` override calls the base library loader, canonicalizes the app-private root, then calls JNI `Java_jp_nabu_srw3_GameActivity_nativePrepareRuntime` with the canonical absolute app-private runtime root. JNI must validate/chdir/set the native root; failure is caught by SDLActivity startup and shown as an error dialog, before SDL_main. `getArguments()` uses the prepared canonical root without repeating JNI setup. Native executable-path assumptions must anchor to this root, not APK/library location.
 
 Arguments:
 ```
@@ -35,3 +35,11 @@ The 4 application Java sources and 9 official SDL 2.32.4 Java sources compiled s
 SDL pause/resume, multi-window stop/start and normal destroy/nativeQuit handling are inherited without overrides. This does not guarantee saves on forced process kill. Standard OS gamepad input is inherited; direct BLE HID discovery requiring Bluetooth permission is not enabled. Native/APK integration still must verify SAF cancel/retry, Activity recreation, valid import/start, controller input, background/resume and save persistence where execution is available. No emulator/device execution was available to this worker, and no Android runtime success is claimed.
 
 SDL2 `getMainSharedObject()` opens `<nativeLibraryDir>/libmain.so`; the manifest explicitly enables native library extraction so that path exists. APK native files and ELF alignment are still verified.
+
+## Launch compatibility correction (version 2)
+
+The previous absolute-path JNI check could reject a canonical alias and throw outside SDL's startup catch. Preparation now occurs inside caught `loadLibraries`; this is a concrete failure-path correction, not confirmation of the user's crash cause. The native startup diagnostic writes `runtime/logs/startup.log`. The launcher offers **起動ログを保存** only when this file exists; user-selected `ACTION_CREATE_DOCUMENT` copies only that local log as text. It never exports automatically or accesses game media/saves for diagnostics. A cancelled/failed export may leave a partial chosen document; the private source log remains intact. The next game launch replaces the prior log.
+
+`../prepare_sdl_java.py` creates an external private SDL Java copy and patches only the API33+ USB dynamic receiver to `RECEIVER_NOT_EXPORTED`, retaining older API behavior and the existing app-targeted USB permission PendingIntent. USB attach/detach system broadcasts remain eligible; direct Bluetooth receiver behavior is unchanged. This addresses target35 compatibility, not proven force-close causality (SDL's HID JNI layer clears/logs this exception). [Android receiver requirements](https://developer.android.com/about/versions/14/behavior-changes-14#runtime-receivers-exported).
+
+App plus patched SDL sources compiled against API35 successfully. Device execution and the actual user's failure cause remain unverified. Import atomicity and save-file handling were not changed.

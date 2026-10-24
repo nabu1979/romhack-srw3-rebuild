@@ -30,7 +30,11 @@ new=entry+'''#if defined(__ANDROID__)
     if (!android_root || android_root[0] != '/' || argc < 1 || !argv) return 1;
     // Keep every argv-derived sidecar anchored to app-private runtime, not app_process/APK.
     std::string android_argv0 = std::string(android_root) + "/libmain.so";
-    argv[0] = android_argv0.data();
+    // SDL owns and frees its original argv; never replace its pointers.
+    std::vector<char*> android_args(argv, argv + argc);
+    android_args.push_back(nullptr);
+    android_args[0] = android_argv0.data();
+    argv = android_args.data();
 #endif
 '''
 text=text.replace(entry,new);assert text.replace(patch,anchor).replace(new,entry)==(O/'main.cpp').read_text();(D/'host/main.cpp').write_text(text)

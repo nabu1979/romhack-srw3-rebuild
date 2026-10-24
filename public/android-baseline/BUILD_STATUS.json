@@ -1,5 +1,5 @@
 {
-  "status": "signed_apk_built_and_package_verified",
+  "status": "launchfix_v2_signed_apk_verified_saved",
   "apk_generated": true,
   "android_runtime_verified": false,
   "java_api_compile": {
@@ -57,17 +57,29 @@
   },
   "apk": {
     "apk": "SRW3_Android_v25.apk",
-    "bytes": 65547241,
-    "sha256": "0d6c908835ab5ea38eaa34baedc9226fe9685298aed5c2806a15c45415b81fc1",
+    "bytes": 65551337,
+    "sha256": "eea481a287f662240180ee39cb6ea96f9c53bb1a72906d11a8935524ac728b51",
     "native": {
       "libSDL2.so": "ad1cac819dba48ad8d61e9e86ebb0e7bbf94f484fab1a85314b6a9ade1b50bbb",
       "libc++_shared.so": "b5d97c38a728afe28d341cda3369f512d35eaf9c680c1b0563cd6a63e395230f",
-      "libmain.so": "21393c264d6576399fdcd4334dc1f313a4e9f1e10ddf41943904003272840364"
+      "libmain.so": "09cc4624196d5c2e3228f1ebb8853e9714169639f0797f5a1a06942871889b98"
     }
   },
   "first_signing_attempt": "Failed: same password file consumed twice; fixed redundant key-pass argument, same approved key, retry succeeded",
   "native_build_and_elf_audit": "passed: all Android ABI, 16KiB LOAD alignment, no unresolved custom hooks, no TEXTREL, NX stack",
   "package_checks": "signature, zipalign16KiB, CRC, all native/companion bytes match; no CHD/save/secret",
-  "delivery": "private Drive saved; full readback bytes and SHA256 match",
-  "stopped_after_apk": true
+  "delivery": "v2 saved after explicit approval; full readback bytes and SHA256 match",
+  "stopped_after_apk": false,
+  "version_code": 2,
+  "version_name": "0.2-android-v25-launchfix",
+  "user_report": "v1 installs and imports exact CHD, but Play closes app",
+  "device_crash_cause_confirmed": false,
+  "device_fix_verified": false,
+  "launchfix": [
+    "SDL argv ownership preserved using local pointer vector",
+    "canonical app-private path accepted; preparation inside SDL caught loadLibraries",
+    "API33+ USB receiver explicit NOT_EXPORTED",
+    "app-private bounded1MiB startup log, explicit user export only"
+  ],
+  "update_preservation": "same signer certificate; all immutable companions byte-identical; CHD/save paths unchanged"
 }
