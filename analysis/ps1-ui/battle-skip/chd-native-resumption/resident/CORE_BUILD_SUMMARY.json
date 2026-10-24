@@ -1,0 +1,44 @@
+{
+  "schema": "srw-chd-native-8mb-core-summary-v1",
+  "core_sha256": "8f86991d69f8bc93c3a5969f079c81eb8c0619fb9f531b193b695503ea178720",
+  "core_bytes": 32768,
+  "environment": "DuckStation with Enable8MBRAM",
+  "capability_probe_before_load_required": true,
+  "region": [
+    2149580800,
+    2149613568
+  ],
+  "code_bytes": 8408,
+  "display_state_bytes": 4224,
+  "owner_state_bytes": 32,
+  "private_metadata_bytes": 782,
+  "hook_sites": 8,
+  "hook_words": 13,
+  "global_vm_dispatch_unchanged": true,
+  "heap_unchanged": true,
+  "original_inputs_unchanged": true,
+  "complete_payload_readback": true,
+  "native_model_checks": 28,
+  "prior_adapter_model_checks": 88,
+  "original_game_calls_stubbed_in_models": true,
+  "game_executed": false,
+  "media_assembly": "separate authorized worker; not executed by this core linker",
+  "source_sha256": {
+    "input_pair_native.py": "bca9f43ea301f6d9c25729d22402ebacf3419c255a2b996af4ff7960fc1fa2ec",
+    "calculation_wrapper.py": "0ba259c5dbb4ebd56f119d880717c2afee85c4ae7855166b168886bbf60b4314",
+    "d0_admission.py": "665e5e9d8ccd8f056326f13efb898d2ae9c1f382b9599ca903236050a0556ae5",
+    "d0_gate_compact.py": "7c95dce2fba011c3429163aab5749c97a73e5918c62f5fc086a3a02960d62226",
+    "commit_wrapper.py": "1ff967bdb72b77a39e68ccb9ae6206d22e52a70c535eb6e11b756498a24e64ed",
+    "root_reset.py": "68847817826c7c2585f5e8113dd1984f2ad7677e611f00c5f14776cf5727c88c",
+    "window_wrapper.py": "73254178ca7841a8b7a0f459d07e867ad4c57ce8c9cdf609c01149bf73fc5a1f",
+    "source_contract.py": "5b4b87b97dfc7c34f9846d2326e2020da2899f634850a1501e958d75582e5048",
+    "d0_gate.py": "ab69f0f96d3165ec6eeedb61931d6bee76b920eeccd5055fa39fe10385454b18",
+    "native_display.py": "483fd6bf691cc87494ecf7d9735d925317ac91d0df7afa5c54a45775403b6b2b"
+  },
+  "limits": [
+    "Needs restoring 8MB nonalias capability test and CRC/FlushCache publication in separate wrapper",
+    "Models are not emulator/gameplay success",
+    "Safe pre-lease rejection may omit candidate display while preserving original commit",
+    "Unknown active display owner failure holds; no foreign restore"
+  ]
+}

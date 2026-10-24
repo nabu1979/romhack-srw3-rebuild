@@ -1,0 +1,44 @@
+{
+  "status": "8MiB_full_backup_static_and_synthetic_model_pass_native_game_unverified",
+  "required_environment": "DuckStation Enable8MBRAM; explicit user-approved compatibility restriction",
+  "code_bytes": 6040,
+  "state_bytes": 4224,
+  "payload_bytes": 782,
+  "layout": {
+    "code": 2149580800,
+    "state": 2149597184,
+    "payload": 2149605376
+  },
+  "entries": {
+    "step": 2149580800,
+    "prepare": 2149584740,
+    "window_template": 2149586204
+  },
+  "pool_backup": "full2560 bytes; no compressed production representation",
+  "metadata_backup_bytes": 1326,
+  "eight_mib_adopted": true,
+  "native_execution": false,
+  "emulator_started": false,
+  "source_sha256": {
+    "test_structure.py": "3830b995474f58e73abcc35feb38db57a9518faf15f5af051c1bffcad9483d04",
+    "extract_metadata.py": "2492b783f53af94d6a248aba5e8a501a04b9b71524d4353df0f0f463941cb25b",
+    "native_display.py": "483fd6bf691cc87494ecf7d9735d925317ac91d0df7afa5c54a45775403b6b2b",
+    "test_native_model.py": "5f495fb1d5fbb255e0476190bd568f79d0b72413bc3694bd3d6f93ca28d67431"
+  },
+  "remaining": [
+    "real native game execution unverified"
+  ],
+  "synthetic_model": {
+    "cases": [
+      "miss_only",
+      "prelease_reject",
+      "positive_start_wait",
+      "stubbed_retirement_exact_restore_next_tick_ready"
+    ],
+    "original_functions": "ABI stubs; no game execution",
+    "pass": true
+  },
+  "owner_contract": "step independently checks a0 equals saved resident owner pointer; caller authenticates canonical phase/prefix/token freshness. Internal request serial is not independent token authentication.",
+  "component_review": "passed narrow ABI/ownership review",
+  "integration_evidence": "This component report is scoped to display emission and synthetic checks. Final resident/loader/capability/hooks and media verification are recorded separately by the core/media integrator; they are not pending component-review gates."
+}

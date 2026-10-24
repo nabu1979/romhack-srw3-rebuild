@@ -1,0 +1,35 @@
+{
+  "schema": "srw-chd-unlinked-native-adapters-v1",
+  "checks": 88,
+  "source_preimages": 6,
+  "source_verified": true,
+  "bytes": {
+    "input": 968,
+    "receipt": 972,
+    "d0": 344,
+    "commit": 372,
+    "root_reset": 44,
+    "owner_state": 32,
+    "subtotal": 2732,
+    "optional_ingress": 380
+  },
+  "production_allocation_approved": false,
+  "media_modified": false,
+  "game_executed": false,
+  "source_sha256": {
+    "input_pair.py": "159a8791d4b6c35a93c337950c8da4590f5f4a3f57f65367f559037c63efa836",
+    "dispatch_receipt.py": "ae4d468c9033c3355fe28f62d9e0f56af0c2d8a3f4b810c92ca266be19f3d277",
+    "d0_gate_compact.py": "7c95dce2fba011c3429163aab5749c97a73e5918c62f5fc086a3a02960d62226",
+    "commit_wrapper.py": "f616958b66cb43a6221b97fb4f352133b5eadcecaebdc9d4c714b94d1a28eb59",
+    "root_reset.py": "68847817826c7c2585f5e8113dd1984f2ad7677e611f00c5f14776cf5727c88c",
+    "ingress.py": "b75e67a7100bc800f7fae0b5692d2581c71717dbcfb3f14e43df71d53b1787f3",
+    "source_contract.py": "5b4b87b97dfc7c34f9846d2326e2020da2899f634850a1501e958d75582e5048",
+    "test_adapters.py": "fd1075ff3e7bb7bdf8e49fa71e8dd56bb8726088078843a129849e37f19a08ff"
+  },
+  "unresolved": [
+    "combined placement budget",
+    "loader/bootstrap ownership publication",
+    "unexpected VM root while display active",
+    "media diff and user runtime"
+  ]
+}

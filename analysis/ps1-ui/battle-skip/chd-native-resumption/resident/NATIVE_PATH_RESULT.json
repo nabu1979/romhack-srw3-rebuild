@@ -1,0 +1,31 @@
+{
+  "schema": "srw-chd-native-path-model-v1",
+  "focused_checks": 28,
+  "older_adapter_checks": 88,
+  "emitted_bytes": {
+    "input_pair_native.py": 1004,
+    "calculation_wrapper.py": 376,
+    "d0_admission.py": 172,
+    "d0_gate_compact.py": 344,
+    "commit_wrapper.py": 384,
+    "root_reset.py": 44,
+    "window_wrapper.py": 44
+  },
+  "owner_state_bytes": 32,
+  "global_vm_dispatch_unchanged": true,
+  "script_cancellation_source_confirmed": true,
+  "original_calls_are_model_callbacks": true,
+  "game_executed": false,
+  "media_modified": false,
+  "source_sha256": {
+    "input_pair_native.py": "bca9f43ea301f6d9c25729d22402ebacf3419c255a2b996af4ff7960fc1fa2ec",
+    "calculation_wrapper.py": "0ba259c5dbb4ebd56f119d880717c2afee85c4ae7855166b168886bbf60b4314",
+    "d0_admission.py": "665e5e9d8ccd8f056326f13efb898d2ae9c1f382b9599ca903236050a0556ae5",
+    "d0_gate_compact.py": "7c95dce2fba011c3429163aab5749c97a73e5918c62f5fc086a3a02960d62226",
+    "commit_wrapper.py": "1ff967bdb72b77a39e68ccb9ae6206d22e52a70c535eb6e11b756498a24e64ed",
+    "root_reset.py": "68847817826c7c2585f5e8113dd1984f2ad7677e611f00c5f14776cf5727c88c",
+    "window_wrapper.py": "73254178ca7841a8b7a0f459d07e867ad4c57ce8c9cdf609c01149bf73fc5a1f",
+    "build_core_8mb.py": "059bf72c275172769e348e6b80b052c32fcca0944fbae2b844e6e4b42ad9f005",
+    "test_native_path.py": "2233e9d55d6bcadd7b05eab26c776ab602bb592d30c2ff16c55dee77a9ef655c"
+  }
+}
