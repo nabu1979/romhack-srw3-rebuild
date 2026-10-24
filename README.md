@@ -9,9 +9,10 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 - 以後の開発基盤はAndroid（arm64-v8a）。APKにゲーム媒体を同梱せず、本人所有の対応UI統合CHDを選択・照合して利用する。ゲーム操作は外付けゲームパッドを対象とし、ゲーム用仮想パッドは作らない。初期画面・ゲーム外メニューだけタッチ操作に対応する。
 - 固定PortMaster v25は変更せず保持し、最終完了時にPortMaster化を再検討する。利用者側の開発環境構築は不要とする。
 - PS1のシナリオ・会話と戦闘ごとの手動反撃選択を維持する。
-- SFC戦闘・育成仕様、武器改造除外等の元要件は取消していない。ただし、その実装再開は現在の優先作業ではない。戦闘スキップ後にデータ対応調査と本人の判断へ進む。
+- **SFC戦闘・育成移植は全面中止。PS1のゲームシステム（武器改造・ニュータイプ等を含む）を維持する。** 改修は既存演出の保持、戦闘skip不具合修正、修正確認後のカイ・シデンLv1「根性」→「偵察」に限定する。カイは未実装・未着手。
+- 本人指定の演出項目は「エピローグの演出変更」「各ステージのタイトル表示」。既存実装記録の冒頭テロップとエピローグの対応は未確認であり、黙って同一視しない。
 
-要件正本：[Linuxネイティブ移植計画](requirements/LINUX_NATIVE_PORT.md) ／ [戦闘・育成の範囲](analysis/sfc-ps1-rules/integration/COMBAT_PORT_SCOPE.md) ／ [仕様採否原則](requirements/RECONSTRUCTION_PRINCIPLES.md)
+要件正本：[現行改修要件](requirements/CURRENT_SCOPE.md)。旧Linux計画・SFC研究・採否原則は履歴として保持し、現在の工程にはしません。
 
 ## 現在地（2026-10-24）
 
@@ -19,7 +20,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 **Androidの本人報告を受けた不具合修正中です。** v2は本人端末で起動・初期の戦闘省略を確認済みですが、途中の□受付不能・FPS低下・ぼやけが報告されています。未配布v3の限定再受付修正・nearest整数表示を含むv4に、Androidの戻る／右上⋮から「再開・初期画面へ戻る（未保存警告）・ログ保存」へ進む経路を実装しました。F7等のデスクトップ専用案内をAndroidから除去しました。[Android現在地](public/android-baseline/README.md) ／ [v4メニュー設計・限界](public/android-baseline/MENU_V4.md)。v4署名APK生成・構造検証とnavigation gateの18確認は完了、本人承認後に旧版を残してDriveへ保存し、全bytes再取得一致を確認しました。端末実動は未確認です。□とFPSの問題が解消したとはしていません。
 
-既存v25の確認範囲は下表に保持します。全戦闘・全campaign・SFC移植を含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
+既存v25の確認範囲は下表に保持します。全戦闘・全campaignを含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
 
 配布物：`agent-work / SRW3_PortMaster_skip_v25_20261024.zip`（28,240,923 bytes）。起動は **`SRW3 Skip v25.sh`**、同階層の `srw3-skip-v25/` にruntime・必要ライブラリ・初回設定を同梱します。利用者側のコンパイラは不要。対応する本人所有CHDは別途配置する形式で、ROM/CHD・retail BIOS・セーブは同梱しません。旧v17/v4と旧保存は保持しています。[配布記録と使い方](analysis/linux-native/checkpoints/portmaster-v25-20261024/README.md)
 
@@ -34,7 +35,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在の作業範囲・停止条件
 
-PortMaster v25とAndroid v2の配布保存は完了済みです。現在は本人が報告したAndroid起動後の受付・画質・メニュー導線の不具合に対応しており、「停止済み」ではありません。今回の修正・必要最小限の確認・保存が終われば停止します。スキップ後の次工程、③全人物/機体/武器・全MAP敵の対応調査、SFC改修、PortMaster再調整へは自動再開しません。元要件は取消していません。[完了計画と未確認範囲](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を再開時の入口とします。
+PortMaster v25とAndroid v2の配布保存は完了済みです。現在は本人が報告したAndroid起動後の受付・画質・メニュー導線の不具合に対応しており、「停止済み」ではありません。現在のskip不具合修正・確認を優先し、その後に限ってカイの指定精神コマンド変更へ進みます。SFC移植とそのための全データ対応調査は中止です。PortMaster再調整へは自動再開しません。[現行要件](requirements/CURRENT_SCOPE.md)と[skip計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を参照してください。
 
 全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 
