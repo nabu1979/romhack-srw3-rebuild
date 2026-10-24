@@ -23,7 +23,7 @@
 - no-link通常pair、FB/FC/FD単側の通常命中・miss・命中0・防御・致死を分類する設計。
 - linked／身代わり、回復、modifier40、mitigation80/100/180、未知分類は元routeへ戻す。**APK v25全機能との同等性、全戦闘対応ではない。**
 - 表示開始前の安全な拒否は元commitへ戻るが、表示成功には数えない。表示中の所有権異常は無条件解除／他ownerへの復元をしない。
-- モデルの原関数はABI stub。通常／移動後／敵側の実戦、連続skipと通常戦闘、保存/Continue、速度・音はnative版で未確認。
+- モデルの原関数はABI stub。本人から想定どおりの動作と移動後skip・画像乱れ解消の確認あり。各分類・連続/通常戦闘対照・保存/Continue・速度/音の個別確認までは主張しない。
 
 ## 再現・証拠
 [resident実装とmodel](resident/README.md) ／ [表示](display/README.md) ／ [媒体recipe・最終集約](media/README.md) ／ [再現・EX移植手順](PORTING_PROCEDURE.md)。
@@ -31,4 +31,4 @@
 
 旧高RAM案、固定rendererデータと衝突するheap carve、MAP_EFF末尾のsector/辞書競合を持つ2 MiB案は採用しない。拒否された旧TIM reader解析を再試行していない。元source復元はcommit9ca6ca362950af26314da5c5bbece87e85bcd1daを基準に、旧入力と成果を保持した。
 
-この成功版を固定保持し、既承認のカイLv1「根性」→「偵察」の最小変更へ着手します。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。
+この成功版を固定保持し、[カイLv1「根性」→「偵察」](../../kai-spirit/README.md)の最小変更を別版へ実装・媒体整合確認しました。単独uploadはせず、起動CRCの同値高速化と合わせて次回更新へ同梱する予定です。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。
