@@ -1,0 +1,30 @@
+# Product metadata only. No game bytes, generated source, or build-host paths.
+# Exact supported disc bytes are gated by profile/disc.sha256 before launch.
+[game]
+name = "SRW3_UI_20261013"
+id = "SLPS-02530"
+players = 1
+exe = "disc/SLPS_025.30"
+load_address = "0x80010000"
+entry_pc = "0x8013C000"
+text_size = "0x0012C800"
+stack_base = "0x801FFFF0"
+
+# Required by the pinned config parser; Play does not open these seeds.
+# No generation/compiler command is configured or shipped.
+[recompiler]
+seeds = "unused-runtime-seeds.txt"
+
+[runtime]
+window_title = "SRW3 Skip v25"
+memcard_dir = "saves"
+overlay_cache = true
+openbios = true
+
+[video]
+renderer = "software"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+p1_device = "auto"

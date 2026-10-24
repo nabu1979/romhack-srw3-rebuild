@@ -1,0 +1,35 @@
+SRW3 Skip v25 — 本人用 PortMaster配布版
+
+起動ファイルは「SRW3 Skip v25.sh」です。
+
+1. PortMasterのportsフォルダに、次の2つを同じ階層で展開します。
+   ports/
+     SRW3 Skip v25.sh
+     srw3-skip-v25/
+2. 本人所有の対応するUI統合版CHDを、srw3-skip-v25/gamedata/ に1つ置きます。
+3. 端末のPortsメニューから「SRW3 Skip v25」を起動します。
+
+初回設定用の setup/first_run.sh を直接起動する必要はありません。
+開発環境・コンパイラは不要です。初回と以後の起動時に対応CHDのsize/SHA256を照合し、別のデータなら起動しません。
+ROM/CHD・retail BIOS・セーブデータは同梱していません。OpenBIOSはライセンス付きのOSS runtime componentです。
+
+旧版のsrw3フォルダと起動scriptは、そのまま残せます。
+本版の保存先は srw3-skip-v25/saves/ です。既存セーブの自動移行・上書きはしません。
+新しい専用フォルダに展開し、既存版の上へ重ねないでください。
+
+操作は既存のPS1方式です。SDL標準では右face=○、下=×、左=□、上=△。
+戦闘確認で□を一度押すと、対応する結果の長い戦闘演出を省略してMAPへ進みます。
+端末側ボタン印字との対応は端末のcontroller mappingに依存します。
+
+ARM64 Linux、PortMasterのcontrol/helper環境、対応する描画・音声driverが必要です。
+アプリ用SDL2/WebP/zlib/libstdc++/libgccを同梱し、OSのglibc/loaderは同梱しません。
+実機の動作・速度・音・全CFW互換は未確認です。QEMU上の確認は実機保証とは分けています。
+詳細なABI条件、対応範囲、実施済み確認と未確認事項は VERIFICATION.json を参照してください。
+
+これは今回のskip実装を固定した本人専用配布物です。
+全戦闘・全campaign・SFC仕様まで完成したという意味ではありません。
+未対応分類は元の戦闘経路へ戻ります。linked／特殊／回復等の限定追加について、host確認と実ゲーム確認を区別しています。
+公開配布・PortMaster公式収録用ではありません。元のゲーム利用許諾を付与しません。
+
+起動エラーの記録: srw3-skip-v25/logs/runtime.log
+既存settings/input/keybinds/save等は保持されます。異なるgame.tomlを自動で上書きしません。

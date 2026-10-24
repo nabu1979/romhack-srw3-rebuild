@@ -1,0 +1,20 @@
+{
+  "reference_commit": "9b571eec8f38b8171435f0759238bdc4fac6e99d",
+  "reference_base": "analysis/linux-native/portmaster-first-run",
+  "changes": [
+    "versioned install directory srw3-skip-v25 to preserve prior srw3",
+    "launcher message and window title only",
+    "private notice version/scope wording",
+    "test fixture directory matches versioned install directory"
+  ],
+  "files": {
+    "PRIVATE_NOTICE.txt": "31b6ccc3f8df0eacc65465e05bb604c87cd1d8644faf36d82e45cb7214bd5f41",
+    "launch_private.sh": "5308a5f45c8d3268530c59dc808092d32d31943767c49ab201533b98066558d7",
+    "first_run.sh": "a856ebd6392575a240d1b786121e8552f23bb3599b093340bb2b1d6201c089ef",
+    "tests/test_first_run.py": "6fe661c61bb9fd245193fa649269c241d611865f232e8fd4558f55cd305294ed",
+    "tests/test_launch_private.py": "35ccb49ab0f6e4252b1145d276bc286dd443f584ab29513af162d3ab28d11397",
+    "profile/disc.size": "43b330681da110f6c461e2c3172c1a13b6b2c1391502daa6f918ae3a64a0f9fa",
+    "profile/game.toml": "6fa1e92a20cda1e1e6968575964bc26f71ca90ab9980893c7c8ee682cb775c98",
+    "profile/disc.sha256": "df15398021f82ba5781801db1c515fbeea1653702b8fe7f8cbe29cc519c3833a"
+  }
+}

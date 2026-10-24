@@ -1,0 +1,95 @@
+{
+  "schema": "post-v25-arm-continuation-save-cold-aggregate-v1",
+  "binary_sha256": "44bbe975e96447442af9b412f2899dd8cf840cde28920713c04b59cd90296d5f",
+  "source_unchanged": true,
+  "binary_unchanged": true,
+  "non_none_token_failure_count": 0,
+  "architecture": "AArch64",
+  "execution": "explicit QEMU; not physical hardware",
+  "runs": {
+    "continuous": {
+      "runtime_exit": 0,
+      "observed_pst_load_count": 1,
+      "controls_allowlist_and_no_protocol_override": true,
+      "last_audit_counts": {
+        "confirmed": 2,
+        "calculation": 2,
+        "branch_accept": 2,
+        "commit_complete": 2,
+        "completed": 1,
+        "sequence_reject": 0,
+        "source_reject": 339,
+        "cancelled": 341,
+        "timeline_change": 2
+      },
+      "pool_restore_count": 2,
+      "metadata_restore_count": 2,
+      "quit_response_ok": [
+        false
+      ]
+    },
+    "cold": {
+      "runtime_exit": 0,
+      "observed_pst_load_count": 0,
+      "controls_allowlist_and_no_protocol_override": true,
+      "last_audit_counts": null,
+      "pool_restore_count": 0,
+      "metadata_restore_count": 0,
+      "quit_response_ok": [
+        false
+      ]
+    }
+  },
+  "save_cold": {
+    "cold_endpoint": "cold-continued",
+    "same_binary": true,
+    "original_seed_card_preserved": true,
+    "seed_card_header_directory_checksums_valid": true,
+    "cold_card_final_equal_to_seed": true,
+    "all_three_endpoints_MAP": true,
+    "selected_actor_count": 11,
+    "raw_actor_metrics_equal": false,
+    "persistent_resources_equal": {
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true
+    },
+    "selected_actor_semantic_and_robot_pilot_fields_equal": true,
+    "selected_actor_blink_only_difference_count": 0,
+    "withdrawn_zero_HP_ammo_zeroed_difference_count": 1,
+    "unclassified_difference_count": 0
+  },
+  "limits": [
+    "Only selected persistent fields compared; not full RAM, RNG, campaign or physical device/audio equivalence.",
+    "Raw actor/ammo inequality is retained; blink/withdrawn-ammo patterns are source-consistent classifications, not newly instrumented writer proofs.",
+    "Participants/actions/result scratch are transient and not required to persist across cold startup.",
+    "Actual controls and launcher schema exclude PST load/protocol override in this cold run; boot/reset timeline count is retained, not forced to one.",
+    "UI save/Continue/phase-menu images require separate visual confirmation; successful runtime exit does not imply quit response success.",
+    "No raw game data, individual actor values, state/input/card hashes are published. This is the final v25 integration checkpoint verification, not a new feature or full campaign proof.",
+    "Final ARM trial did not capture the instantaneous numeric display; MAP/continuation/save/Continue only are visually verified.",
+    "Diagnostic ARM runtime and no-listener owner artifact are distinct binaries; owner smoke/package evidence is separate."
+  ],
+  "ui_verified": {
+    "map_after_skip_verified": true,
+    "save_complete_dialog": true,
+    "cold_title_continue": true,
+    "map_controls_after_continue": true
+  },
+  "ui_verification_basis": {
+    "reviewer": "runtime controller direct image inspection, communicated 2026-10-24",
+    "map_after_skip_verified": "run259 phase-menu-final.png and map-stable state",
+    "save_complete_dialog": "run259 save-complete.png; not save-status.png",
+    "cold_title_continue": "run260 title-menu-ready.png / continue-selected.png / continue-map.png",
+    "map_controls_after_continue": "run260 phase-menu-final.png and cold-continued state"
+  },
+  "excluded_attempts": [
+    {
+      "run": "256",
+      "status": "startup failed before input; missing BIOS companion",
+      "runtime_exit": 1,
+      "observed_pst_load_count": 0,
+      "correction": "verified companion files staged, then fresh run259; no source change"
+    }
+  ]
+}

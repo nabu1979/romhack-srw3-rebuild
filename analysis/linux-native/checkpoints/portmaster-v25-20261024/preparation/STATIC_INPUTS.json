@@ -1,0 +1,229 @@
+{
+  "schema": "srw3-v25-portmaster-static-inputs-v1",
+  "files": {
+    "srw3-skip-v25/licenses/psxrecomp-LICENSE": {
+      "source": "private/psxrecomp-software/LICENSE",
+      "sha256": "133629d3a7fa3543e96e27cc8c03c27dd6cd6c395e0a02fc1eda307d1d206cc6",
+      "bytes": 3892,
+      "component": "framework PolyForm Noncommercial 1.0.0",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/libchdr-NOTICES.txt": {
+      "source": "private/psxrecomp-software/runtime/licenses/libchdr-NOTICES.txt",
+      "sha256": "056f95d48f9705f4a9d7a25cbc9c598fe8f80fd8123dfa90e0c54e0062dcd6af",
+      "bytes": 4539,
+      "component": "actual runtime/static dependency notice",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/xxhash-NOTICES.txt": {
+      "source": "private/psxrecomp-software/runtime/licenses/xxhash-NOTICES.txt",
+      "sha256": "6cb38d511f203cca16703124e215f6b1ab6ba904efa3255901e958e10f4f934e",
+      "bytes": 1678,
+      "component": "actual runtime/static dependency notice",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/stb_image-NOTICES.txt": {
+      "source": "private/psxrecomp-software/runtime/licenses/stb_image-NOTICES.txt",
+      "sha256": "a1d3556896c67d311bde272b1ce316a9fb0f923c4b55b8c8923950efeb04bae9",
+      "bytes": 2735,
+      "component": "actual runtime/static dependency notice",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/toml11-NOTICES.txt": {
+      "source": "private/psxrecomp-software/runtime/licenses/toml11-NOTICES.txt",
+      "sha256": "cf0e87fe5a877e4fdc3a7b97278a34dc7d98cd2bad4769ddec94542a32448ab9",
+      "bytes": 1092,
+      "component": "actual runtime/static dependency notice",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/fmt-LICENSE.rst": {
+      "source": "private/psxrecomp-software/recompiler/lib/fmt/LICENSE.rst",
+      "sha256": "825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8",
+      "bytes": 1408,
+      "component": "fmt headers",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/SDL2-LICENSE.txt": {
+      "source": "private/arm64-v4-tooling/sdl-src/LICENSE.txt",
+      "sha256": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+      "bytes": 884,
+      "component": "built SDL2 2.32.4 source",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/SDL2-hidapi-LICENSE.txt": {
+      "source": "private/arm64-v4-tooling/sdl-src/src/hidapi/LICENSE.txt",
+      "sha256": "7d3b087c34f35d4d538e3bcddd1ff8f66e92f9ef336881999482800ddf840913",
+      "bytes": 530,
+      "component": "SDL vendored hidapi",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/libwebp6-Debian-copyright": {
+      "source": "private/arm64-v4-tooling/target/usr/share/doc/libwebp6/copyright",
+      "sha256": "01eb328708a9454061dd13931b19135e1c2c6251a7e6a6d0efc4b9bc436109c7",
+      "bytes": 2027,
+      "component": "actual approved Debian libwebp6",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/zlib1g-Debian-copyright": {
+      "source": "private/arm64-v4-tooling/target/usr/share/doc/zlib1g/copyright",
+      "sha256": "d77204eee882807240f6351c4f5ae2a4bcdb5b773ff77d10647b9b66b826b2fb",
+      "bytes": 2920,
+      "component": "actual approved Debian zlib1g",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/libstdc++6-Debian-copyright": {
+      "source": "private/arm64-v4-tooling/target/usr/share/doc/libstdc++6/copyright",
+      "sha256": "719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+      "bytes": 70612,
+      "component": "actual approved Debian libstdc++6",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/libgcc-s1-Debian-copyright": {
+      "source": "private/arm64-v4-tooling/target/usr/share/doc/libgcc-s1/copyright",
+      "sha256": "719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+      "bytes": 70612,
+      "component": "actual approved Debian libgcc-s1",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/libchdr-source-LICENSE.txt": {
+      "source": "private/recovered-runtime-deps/libchdr-6cde5348eb118da3baf94f75a69577a005a484fd/LICENSE.txt",
+      "sha256": "e3989a7aee74a91b8cdbdfe204a6b8d03288863ec7533a21c51f1a987ba73539",
+      "bytes": 1493,
+      "component": "actual static libchdr source",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/lzma-source-LICENSE.txt": {
+      "source": "private/recovered-runtime-deps/libchdr-6cde5348eb118da3baf94f75a69577a005a484fd/deps/lzma-25.01/LICENSE",
+      "sha256": "06721414a6decad6d6677feb470f01f47126e154d895d85bc1e17628697715e5",
+      "bytes": 261,
+      "component": "actual static LZMA source",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/GPL-3": {
+      "source": "/usr/share/common-licenses/GPL-3",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/GPL-2": {
+      "source": "/usr/share/common-licenses/GPL-2",
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "bytes": 17984,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/LGPL-2.1": {
+      "source": "/usr/share/common-licenses/LGPL-2.1",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "bytes": 26419,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/LGPL-3": {
+      "source": "/usr/share/common-licenses/LGPL-3",
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "bytes": 7652,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/Apache-2.0": {
+      "source": "/usr/share/common-licenses/Apache-2.0",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/Artistic": {
+      "source": "/usr/share/common-licenses/Artistic",
+      "sha256": "b7fd9b73ea99602016a326e0b62e6646060d18febdd065ceca8bb482208c3d88",
+      "bytes": 6111,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/licenses/common/GFDL-1.2": {
+      "source": "/usr/share/common-licenses/GFDL-1.2",
+      "sha256": "2652c22ba086f92e55ae4a9f9c890ad4766ffd7814a73d318e22a597edf857a4",
+      "bytes": 20394,
+      "component": "standard licence text referenced by Debian notices",
+      "mode": 420,
+      "reference_bytes_equal": true
+    },
+    "srw3-skip-v25/setup/first_run.sh": {
+      "source": "private/portmaster-v25/source/first_run.sh",
+      "sha256": "a856ebd6392575a240d1b786121e8552f23bb3599b093340bb2b1d6201c089ef",
+      "bytes": 8680,
+      "mode": 493
+    },
+    "srw3-skip-v25/setup/PRIVATE_NOTICE.txt": {
+      "source": "private/portmaster-v25/source/PRIVATE_NOTICE.txt",
+      "sha256": "31b6ccc3f8df0eacc65465e05bb604c87cd1d8644faf36d82e45cb7214bd5f41",
+      "bytes": 330,
+      "mode": 420
+    },
+    "srw3-skip-v25/setup/profile/game.toml": {
+      "source": "private/portmaster-v25/source/profile/game.toml",
+      "sha256": "6fa1e92a20cda1e1e6968575964bc26f71ca90ab9980893c7c8ee682cb775c98",
+      "bytes": 738,
+      "mode": 420
+    },
+    "srw3-skip-v25/setup/profile/disc.sha256": {
+      "source": "private/portmaster-v25/source/profile/disc.sha256",
+      "sha256": "df15398021f82ba5781801db1c515fbeea1653702b8fe7f8cbe29cc519c3833a",
+      "bytes": 65,
+      "mode": 420
+    },
+    "srw3-skip-v25/setup/profile/disc.size": {
+      "source": "private/portmaster-v25/source/profile/disc.size",
+      "sha256": "43b330681da110f6c461e2c3172c1a13b6b2c1391502daa6f918ae3a64a0f9fa",
+      "bytes": 10,
+      "mode": 420
+    },
+    "SRW3 Skip v25.sh": {
+      "source": "private/portmaster-v25/source/launch_private.sh",
+      "sha256": "5308a5f45c8d3268530c59dc808092d32d31943767c49ab201533b98066558d7",
+      "bytes": 6597,
+      "mode": 493
+    }
+  },
+  "pending": [
+    "final owner binary and RESULT.json",
+    "owner ELF_AUDIT.json/closure",
+    "owner companions execution.json, bios/OpenBIOS/LICENSE, assets, psx_execution",
+    "final diagnostic regression + owner smoke",
+    "final source commit/readback"
+  ],
+  "known_target_application_libraries": [
+    "libSDL2-2.0.so.0",
+    "libwebp.so.6",
+    "libz.so.1",
+    "libstdc++.so.6",
+    "libgcc_s.so.1"
+  ],
+  "qa": {
+    "bash_syntax": true,
+    "authored_mock_tests": 54,
+    "passed": true,
+    "actual_game_or_device": false
+  }
+}

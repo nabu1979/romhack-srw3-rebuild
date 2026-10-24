@@ -14,31 +14,30 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在地（2026-10-24）
 
-**戦闘スキップは通常の主要結果を共通処理へ接続し、代表動作を確認済み。全戦闘対応・実機検証・案件全体の完成ではありません。** 現在の対応範囲付き固定版は `primary-lethal-impact-v17` です。[版固定成果](analysis/linux-native/checkpoints/arm64-v17-20261024/fixed-artifact/README.md)を既存private Driveへ保存・再取得検証済みです。評価済み旧版を保持し、未対応は元アニメーションへ戻す安全側の分岐を維持しています。
+**v25までを含む戦闘スキップ統合版と本人用PortMaster配布物を確定・保存済みです。本人の指示により、ここで作業をいったん停止します。** 全戦闘・全campaign・SFC移植を含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
 
-| 項目 | 確認できたこと | 境界・残り |
+配布物：`agent-work / SRW3_PortMaster_skip_v25_20261024.zip`（28,240,923 bytes）。起動は **`SRW3 Skip v25.sh`**、同階層の `srw3-skip-v25/` にruntime・必要ライブラリ・初回設定を同梱します。利用者側のコンパイラは不要。対応する本人所有CHDは別途配置する形式で、ROM/CHD・retail BIOS・セーブは同梱しません。旧v17/v4と旧保存は保持しています。[配布記録と使い方](analysis/linux-native/checkpoints/portmaster-v25-20261024/README.md)
+
+| 項目 | 確認できたこと | 境界・未確認 |
 |---|---|---|
-| □省略・MAP結果（v17） | 正/critical、miss、命中0、非反撃/防御、単側致死・反撃致死、primary致死時のcounter HP-impact抑止を共通元計算receiptへ接続。代表表示→pool/metadata復元→原commit→MAP操作 | 特殊/link・未認証recipientは安全側の元route。全weapon/campaign成功ではない。元outcome差・表示scratch差は記録 |
-| 連続・撤退（v17） | 同process/reloadなしの2戦、撤退台詞後の次□、2commit/1completed、次player MAPの方向/メニュー操作 | 敵phase途中からの代表継続。旧v4の11commit/10completed証拠は保持するが最新全phase対照ではない |
-| 保存・再開（v17） | 新規私的カードに通常UI中断保存→別processの通常cold Continue→MAP方向/メニュー/取消を実行 | 永続値照合：11actor意味的状態・資源一致、撤退HP0機ammo再構成1件でraw差を保持。番号付き通常save・全campaign互換を証明したものではない |
-| ARM64（v17） | 全471TU fresh build、ABI/依存監査、QEMUで2戦連続省略→中断保存→別process通常Continue→MAP操作 | 対応範囲付き固定版。実機・速度・音・全戦闘は未確認。旧v4証拠とは別に保存 |
+| □省略・MAP結果 | 正/critical、miss、命中0、非反撃/防御、致死・撤退、primary致死時のcounter HP-impact抑止を元計算receiptへ接続。v18–25の限定特殊/link/回復追加も統合 | 半減には実対照。追加link/回復等はsource/host確認までで実入力未取得。未対応分類は元routeへ戻すため全戦闘対応ではない |
+| 最終source是正 | 装備list位置と実スロットを分離し、一意のencoded slotを解決。通常positive pairのx86実回帰で元HP結果・復元・commit・MAP操作を確認 | 重複/未解釈条件付きslotは安全側拒否。元計算・結果を変更しない |
+| 最終ARM・連続/保存 | 同processで撤退を含む2戦、2commit/1completed→通常中断保存→カードだけの別process Continue→MAP/cursor/menu/取消、両exit0 | QEMU上の代表。永続値一致、退役HP0機ammo再構成1件のraw差は保持。全RAM/RNG・全campaign互換の保証ではない |
+| PortMaster配布 | version専用launcher/初回設定・5依存lib・OSS OpenBIOS/notice同梱、旧保存非上書き。no-listener owner版と全44file/CRC/Drive全byte一致 | 実機の速度・音・controller・全CFW互換は未確認。配布owner版は診断版からmainの2callだけを除去、戦闘回帰とowner起動確認は別証拠 |
 
-固定版の詳細な実装順序・代表検証・残カテゴリは[完了計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)と各版READMEを参照。一般的な○/□同等性、全RAM/RNG不変は未証明。入力時刻による元結果差、後選択比較、点滅位相のraw差を詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
+最終ソースは[skip-final-v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/README.md)、ARM証拠は[連続・保存/Continue](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v25-arm-regression/README.md)と[build/owner監査](analysis/linux-native/checkpoints/arm64-skip-final-v25-20261024/preparation/README.md)。入力時刻による元結果差、後選択比較、表示scratch/点滅位相の差は既存詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
 
-## 現在進める作業と停止点
+## 停止点・残り
 
-1. **v25までの追加も戦闘スキップの範囲**として、既存v17を保全したまま最終統合する。武器の装備リスト位置と実スロット番号の相違に対する必要なguard修正だけを加え、元計算・結果は変更しない。
-2. 最終x86/ARMビルド、必要最小限の代表動作・保存/通常Continue、PortMaster起動スクリプトと依存構成を確認し、利用者側の開発環境構築を不要にする配布物を版固定する。内部binaryのcheckpointだけで配布物完成とはしない。
-3. 自作ソース・集約は本repoへ、元ゲーム由来を含む実行物は既存private Driveへ別版として保存し、本文・全byte・manifest整合を確認する。実機・音・追加link/回復等の実動未確認と安全側fallbackを明記する。
-4. **今回のビルドとPortMaster配布物の完成・保存後はいったん停止する。** ③全人物/機体/武器・全MAP敵の対応調査とSFC仕様移植へ自動で進まない。元要件は取消していないが、最新の本人指示で工程を保留する。
+今回のbuild・PortMaster配布・private保存検証でいったん停止します。③全人物/機体/武器・全MAP敵の対応調査、残る特殊/link範囲、SFC仕様移植へは自動再開しません。元要件は取消していません。[完了計画と未確認範囲](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を再開時の入口とします。
 
-追加候補の範囲は[v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-linked-feedback-v25/README.md)を参照。固定v17と統合準備中の最新コードを混同せず、未対応時の元長アニメfallbackを全skip対応とは数えない。全campaign/全CFG/全端末の事前証明を新たな完成条件には追加しない。
+全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 
 ## 読む順序・復元の入口
 
 | 調べたいこと | 入口 |
 |---|---|
-| 最新固定版のソース・実ゲーム証拠・制約 | [v17 ARM確認](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v17-arm-regression/README.md) ／ [v17連続・保存/cold回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v17-regression/README.md) ／ [v17 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/README.md) ／ [v16 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/README.md) ／ [v15 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/README.md) ／ [v14 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/README.md) ／ [v13 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/README.md) ／ [v11 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/README.md) ／ [v10 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/README.md) ／ [v9証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/README.md) ／ [v8証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
+| 旧v17と先行版のソース・実ゲーム証拠・制約 | [v17 ARM確認](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v17-arm-regression/README.md) ／ [v17連続・保存/cold回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v17-regression/README.md) ／ [v17 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/README.md) ／ [v16 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/README.md) ／ [v15 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/README.md) ／ [v14 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/README.md) ／ [v13 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/README.md) ／ [v11 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/README.md) ／ [v10 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/README.md) ／ [v9証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/README.md) ／ [v8証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
 | 命中0候補全体・原計算と表示の境界 | [候補索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) |
 | ARM64の固定工具・全TU build・QEMU・package再現 | [ARM準備・検証README](analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md) |
 | 復元に使う保存済みチェックポイント | [v8保存manifest](analysis/linux-native/checkpoints/v8-fallback-20261020/manifest.json) ／ [復元・build検証](analysis/linux-native/checkpoints/build-resumption-20261020/REPORT.md) |

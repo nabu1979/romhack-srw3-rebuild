@@ -50,3 +50,9 @@ v17はx86の[連続・保存/cold回帰](post-v17-regression/README.md)と[ARM�
 終了条件は、最終x86/ARM統合・最小代表/保存/通常Continue・PortMaster launcherと依存構成・private配布物の版固定/全byte検証・自作source/集約のmain読戻し。利用者側開発環境不要の配布物までが対象で、内部checkpointだけでは終了しない。実機未検証、音後回し、追加カテゴリの実動未確認・fallbackは明記する。全campaignや全CFGの網羅証明は追加しない。
 
 **本人1792831544.011209の指示により、このビルドとPortMaster配布物が完了したらいったん停止する。** ③全人物/機体/武器・全MAP敵対応調査と残りSFC実装へは自動再開しない。③の既存資料・原要件は保持し、取消したとは扱わない。
+
+## 今回の確定結果・停止
+
+v25＋effective slot是正を最終x86/ARMへ統合し、x86 positive代表・ARM同process2commit/1completed・通常保存/カードのみcold Continue・MAP操作を確認した。[最終ARM集約](post-v25-arm-regression/README.md)。配布ownerは同計算/表示objectsを保持し、mainのdebug/sampler2callだけを除去、無listener起動/終了を別確認した。PortMaster launcher・必要5lib・OSS companion・noticeを含む配布ZIPを旧版と別にprivate Driveへ保存し、全44file/CRC/全byte一致を確認。[配布記録](../../checkpoints/portmaster-v25-20261024/README.md)。
+
+ここでいったん停止する。追加link/回復等の実入力未確認、未対応fallback、実機・音の限界はそのまま保持し、全skip/全project完成へ言い換えない。③・残機能の新規作業は再開しない。
