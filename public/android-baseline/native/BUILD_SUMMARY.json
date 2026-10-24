@@ -345,5 +345,57 @@
     "old_v5_preserved": true,
     "device_result_pending": true,
     "scope": "Finite authenticated player base1/enemy base6 withdrawal continuation; not arbitrary base or general mission proof"
+  },
+  "android_v7_integrated_native": {
+    "schema": "android-v7-integrated-native-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318085976,
+      "sha256": "0999799ea51e2252386962d1962e6394a9c0f05592b0d4ae128c6e8f857b5d49",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "compile_and_ELF_audit_pass": true,
+    "v29_pins": {
+      "native_binding.cpp": {
+        "old": "2959a9195f6454fc7dc3dba8401ae8d0da1b2a329dab6acf920e92245b9e9aac",
+        "new": "eff1cc22442fda794ba8ae93ff11cf5e70f6d7e32ca7760f7fc8ad36d5bb470b"
+      },
+      "native_binding.h": {
+        "old": "5bcd2fb4f00fc3f289b477cfe4e37528f856dcc3b6fef8af85abe39a20a3a636",
+        "new": "3ca59b577b484b119f17dd001a3d866ceaf0e4908f0f949ffebeda0810415730"
+      }
+    },
+    "v30_authored_pins": {
+      "native_bridge.cpp": "83f0dc1829007763afb38f18176a71781258f65f84e9ecc912e4e07b82b4966a",
+      "window_template_repair.h": "5b65eebc92a35be52ca6323477c4ee45a09d26d5d1d5ccb6f724dc6d5253027e",
+      "generate_window_hook.py": "1b98bdaaa19200bd4e978c4f51c614c74420995532eeaae5c8605ecc73613b8a"
+    },
+    "full125_inverse_exact": true,
+    "window_hook_export_exact_once": true,
+    "full125_compile_entry_exact_once": true,
+    "old8objects_snapshot_preserved": true,
+    "old116_and_5overlay_sources_preserved": true,
+    "old_v6_binary_preserved": true,
+    "SDL_cpp_unchanged": true,
+    "JNI_revision_only": "android-v25-v7-lifecycle-diagnostics",
+    "phase_timing_main_sha256": "a25c720da113ad7fe5630b149283c924593d7dd97356c5d786ec84a77f2637b9",
+    "device_validation_pending": true,
+    "limits": [
+      "v30 representative runtime is x86, not Android device proof",
+      "v29 lifecycle and four timing buckets are observations, not a phase8 rearm repair",
+      "timing is partial wall intervals, not CPU utilization or 100% decomposition",
+      "audio algorithm, game cadence and nearest rendering unchanged"
+    ]
   }
 }

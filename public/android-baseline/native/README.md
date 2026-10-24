@@ -62,3 +62,13 @@ Androidのsavestateパネルだけ、上部の`F7 MENU`を`MENU`へ変更し、�
 ### Android v6 player withdrawal integration
 
 `apply_relative_withdrawal.py` applies the reviewed v28 Binding/Machine sources over the v5 unified candidate, preserving the old binary/source first. Input, Binding, bridge, native_source and Machine are rebuilt against the same headers; JNI changes only the revision line to `android-v25-v6-player-withdrawal`. This repairs finite authenticated player-base1/enemy-base6 withdrawal continuation; it does not permit arbitrary stack bases. Audio observation, timing, renderer, nearest/integer scaling, Display and assets are unchanged. Compile/ELF audits passed; device success is not established by this build.
+
+### Android v7 integration
+
+Recovery order after the v6 baseline: `apply_lifecycle_diagnostics.py --root ...`, then `apply_window_template.py --root ...`, incremental NDK build, and `audit_v7_integration.py --root ...`. These recipes require the documented private recovered baseline and exact hashes; they do not contain game data or recreate a project from the public files alone. The lifecycle recipe invokes `apply_phase_timing.py` and updates only the JNI revision string.
+
+The final integration rebuilds eight translation units: Input/Binding/bridge/native_source/Machine, private generated shard125, host main, and JNI. The v30 shard has only one declaration and one call after the existing slice boundary at the background builder; removing those additions exactly reconstructs the original source. The old v6 binary, source and eight object snapshots are retained privately. Existing shard116 and five overlays remain unchanged.
+
+v30 repairs the owned background template at its actual builder; its local two-skip→weapon-menu comparison is x86 evidence, not Android device success. v29 and timing add observations, not a remedy for the newly observed phase8 rearm rejection. Audio processing, guest cadence, nearest/integer scaling, Java, and immutable companions are unchanged.
+
+Timing fields are milliseconds accumulated in the same one-second wall-time window: `guest_between_vblank_ms` includes scheduler/OS waiting and guest-side GPU work; `sw_prepare_upload_ms` includes normal software scanout/readback, upload and draw enqueue, not all GPU rasterization; `present_wait_ms` uses the existing RenderPresent timestamps; `pacer_wait_ms` uses existing pacing timestamps. Blank/early-return rendering and other unclassified work are not fully covered. Pause and boundary-crossing segments can affect attribution, so these are neither CPU utilization nor percentages summing to 100%. No per-VM clock probes were added.
