@@ -19,6 +19,12 @@
 
 ## 復元状態
 
-今回の実行環境では前作業rootが見つからなかった。Gitの自作ソースはcommit `9ca6ca362950af26314da5c5bbece87e85bcd1da` に保存済み。専用作業rootへ必要ソースと承認済みprivate入力を復元中。入力・旧配布物を上書きしない。APK v8は以前の生成・検証記録を保持するが、この環境での現物復元は未完了、Drive未保存。
+今回の実行環境では前作業rootが見つからなかった。Gitの自作ソースはcommit `9ca6ca362950af26314da5c5bbece87e85bcd1da` に保存済み。専用作業rootへ必要ソース、対応UI CHD、旧runtime/PSTバックアップを復元し、入力hash・ZIP CRC・全manifest payloadの一致を確認した。旧PSTから既存parserでRAMを復元したが、新native版の実行はまだ行っていない。入力・旧配布物を上書きしない。APK v8は以前の生成・検証記録を保持するが、この環境での現物復元は未完了、Drive未保存。
 
 旧TIM読取解析の拒否された操作は再試行していない。過去の止まり方は[shifted-runtime記録](../native-build/shifted-runtime/REPORT_ja.md)、旧配置根拠は[native-loading記録](../native-loading/REPORT_ja.md)を参照する。旧設計を安全と読み替えない。
+
+## 最初のコード実測（未接続）
+
+元VMのhandler返却0によるyieldと、D0の元true/false分岐を復元RAMで確認した。[resident D0 gate](resident/README.md)は元分岐を一度だけ選ぶ未接続MIPS試作で、code424B＋state32B、focusedモデル68項目が成功した。入力発行・loader・表示・次戦への接続は未実装、完成controllerが928Bに収まるという証拠ではない。
+
+`inspect_media.py` は既存ISO/sector検証器を再利用し、固定UI imageからBOOTとMAP_EFFをfresh private出力へ読むための自作準備script。syntax・参照pathのみ確認済みで、媒体での実行はまだない。CHD工具と独立PS1 emulatorの固定公式版復元・実行は承認され、元入力を保持して専用フォルダで進める。旧高RAM配置・拒否されたTIM読取解析は再実行していない。
