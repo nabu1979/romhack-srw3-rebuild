@@ -1,7 +1,7 @@
 # CHD単体skip — DuckStation 8 MiB版
 
 ## 現在地
-元UI統合CHDから、独立起動wrapperと32 KiBのMIPS skip制御を持つ別CHDを生成しました。最終版は `SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd`（347,573,626 bytes、SHA-256 `498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e`）。39sectorの変更限定、逆復元で原BIN一致、CHD verify、再展開BIN/CUE全byte一致、原入力不変を確認済みです。本人承認後、既存非公開Driveへ4分割ZIPとして保存し、全4本の全byte再取得・結合ZIP CRC・展開CHDのhash一致を確認しました。配布記録は[DELIVERY_SUMMARY.json](media/DELIVERY_SUMMARY.json)。Android／PortMaster成果は保持します。**nativeゲーム実行は未検証**で、今回の実動確認は本人が行います。モデル成功やCHD verifyを戦闘動作成功とは表記しません。
+元UI統合CHDから、独立起動wrapperと32 KiBのMIPS skip制御を持つ別CHDを生成しました。最終版は `SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd`（347,573,626 bytes、SHA-256 `498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e`）。39sectorの変更限定、逆復元で原BIN一致、CHD verify、再展開BIN/CUE全byte一致、原入力不変を確認済みです。本人承認後、既存非公開Driveへ4分割ZIPとして保存し、全4本の全byte再取得・結合ZIP CRC・展開CHDのhash一致を確認しました。配布記録は[DELIVERY_SUMMARY.json](media/DELIVERY_SUMMARY.json)。Android／PortMaster成果は保持します。本人から**想定どおりの動作・移動後skip・画像乱れ解消**の成功報告を受けました。[本人確認記録](USER_VERIFICATION.json)。こちらではエミュレーターを実行しておらず、全campaign／全分類／音の個別確認へは拡張しません。モデル成功やCHD verifyを戦闘動作成功とは表記しません。
 
 ## ダウンロード後
 `SRW3_CHD8M_skip_prologue6x_v2.zip.001`〜`.004`の4本を同じフォルダへ保存し、分割ZIPの結合に対応する解凍機能で`.001`から展開する。特定Androidアプリの対応は未確認。拡張子をCHDへ変えるだけでは使えない。通常ZIPのみ扱える場合は001→004順でバイナリ結合してから展開する。元の単一CHD保存はconnectorの100 MiB上限で書込み前に失敗し、分割形式へ本人承認のうえ変更した。
@@ -31,4 +31,4 @@
 
 旧高RAM案、固定rendererデータと衝突するheap carve、MAP_EFF末尾のsector/辞書競合を持つ2 MiB案は採用しない。拒否された旧TIM reader解析を再試行していない。元source復元はcommit9ca6ca362950af26314da5c5bbece87e85bcd1daを基準に、旧入力と成果を保持した。
 
-カイは未着手。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。
+この成功版を固定保持し、既承認のカイLv1「根性」→「偵察」の最小変更へ着手します。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。

@@ -1,0 +1,21 @@
+{
+  "schema": "srw3-chd-user-verification-v1",
+  "artifact": "SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd",
+  "sha256": "498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e",
+  "reported_by": "owner",
+  "user_report": "全て想定通りに動いた。移動後の戦闘スキップも画像の乱れの除外も正しく動作してる",
+  "confirmed_scope": [
+    "user-reported intended behavior",
+    "moved-attack skip",
+    "visual corruption resolved"
+  ],
+  "not_claimed": [
+    "all campaign",
+    "all unsupported classifications",
+    "separate audio stability verification",
+    "agent-run emulator execution"
+  ],
+  "preservation": "delivered CHD and split parts retained; Kai change will be separate version",
+  "next_scope": "Kai Shiden level-1 spirit only: Guts to Recon; no other balance change",
+  "ex_started": false
+}
