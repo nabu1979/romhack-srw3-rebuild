@@ -1,0 +1,32 @@
+{
+  "schema": "numeric-recovery-v24-aggregate",
+  "exact_added_flags": [
+    "402",
+    "403",
+    "406",
+    "407"
+  ],
+  "no_link_ordinary_positive_nonlethal_pair_only": true,
+  "recovery_request_amount_preserved": true,
+  "host_max_hp_recalculation": false,
+  "raw_publication_unchanged": true,
+  "focused_context_checks": 45,
+  "focused_signed_display_checks_passed": true,
+  "entry_pool_restored_in_host_test": true,
+  "guest_hp_unchanged_in_host_test": true,
+  "build_completed": true,
+  "new_runtime_trial_performed": true,
+  "requires_fresh_bridge_and_presentation_same_header": true,
+  "limits": [
+    "New recovery source/host only; isolated build and unchanged ordinary runtime ABI regression passed.",
+    "Recovery zero/lethal/linked/single/modifier combinations remain unsupported.",
+    "Actual recovery visuals and original commit comparison not yet observed."
+  ],
+  "rebuilt_tus": [
+    "native_bridge",
+    "presentation"
+  ],
+  "old_protected_files_unchanged": 1266,
+  "ordinary_abi_runtime_regression_passed": true,
+  "actual_recovery_runtime_observed": false
+}
