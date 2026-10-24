@@ -1,0 +1,27 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v13_numeric_outcome_candidate",
+  "sha256": "86219f585e0ae3ccdff7a3dcf9ee5d689811d41bfbcdda5617681e5daa854f24",
+  "size": 76028816,
+  "v10_baseline_sha256": "5280366e278259ecb2b684d7f477c6c1386610cdb652cc388051ba1f4e530025",
+  "rebuilt_tus": [
+    "native_bridge",
+    "presentation"
+  ],
+  "retained_v10_tus": [
+    "native_binding",
+    "native_source",
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/native_bridge.cpp": "d74169578731ca2ff533a3c99e893ccd2c2f505f6ddfbc408309d9af2cbdd060",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/ordinary_numeric_context.h": "87346159e42e2ff7a55622faa4aa1c84eaa5f62c390ccd1cd22b8abc05a3449b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/presentation.cpp": "6d81479d09d393e3db40dc284c5ca279a51f7c6ec6f1fc5452d64271fff3e3e7",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/presentation.h": "e22b07c2eaf93ed20cdbb1acfd171c968c07b262a52228b774d5a77ad6658156"
+  },
+  "protected_unchanged_count": 791,
+  "limits": [
+    "build only; no runtime success inferred",
+    "existing receipts/slot retained; bridge and presentation use the same v13 Display header",
+    "no generated/game payload allowed in Git recipe"
+  ]
+}

@@ -12,7 +12,7 @@
 
 v10では共通publication receiptと通常positive pair consumerを実装し、個別weapon許可表外の代表slotで表示・commit・MAP操作を確認した。通常○と元criticalが分かれた試行は比較不成立として保持し、全caseの無条件同等とはしない。
 
-v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復元・元commit・MAP操作を代表確認。FC以外の非実行action、zero/miss/lethalは別の原分類として次に閉じる。
+v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復元・元commit・MAP操作を代表確認。v12はFB/FDの正非致死をaction別分類で実装。v13はmissだけを表示maskから外し、実miss-onlyを元commit/MAPまで確認。zero/lethalは別の原分類として次に閉じる。
 
 通常pair工程の判定基準：固定actor/unit/weapon/ordinary slotへの依存を新通常positive pair契約から除き、両side正・非致死・認証済みflags集合、原計算実行とrecipient対応をsource/host/実例で証明する。異なるsource/slotを含む既存代表入力で通常対照・数字/HP・復元・commit・次操作を検証し、未知flags/zero/lethal/guard等が混入しない境界試験を通す。旧zero/guard/lethal/fallback次□の既存証拠と影響範囲を確認し、変更が及ぶものだけ必要な回帰を行う。共通receiptの旧/別token・epoch・計算未完了・結果改変拒否、flags分類とaction/HP/aliasの重要境界を確認する。既存証拠を再利用し、同じconsumerの代表正例と変更で壊れやすい境界を必要最低限だけ検証する。カテゴリ状態は「表示省略対応」「元route fallbackのみ」「未検証」を分ける。
 
@@ -22,7 +22,7 @@ v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復�
 |---|---|---|
 |正の攻撃＋反撃（v10共通化・代表確認済み）|原両side receipt→numeric descriptor、slot個体依存除去を実装|両positive非致死、別source/slot、critical数値の既知分類、資源/元結果/次操作一致|
 |zero|primary/counter/both/guardをhitと別分類、root所有/順序|0 digit/gaugeを誤生成せず命中結果が伝わり、正側・両zeroで復元/commit|
-|miss/evade|hitなしとzero hitを分離、元miss表示の最小部品|missとzeroが混ざらず当否/資源/反撃実行/復帰を保持。長い探索でなくsource contractを先に確定|
+|miss/evade（v13）|hitなしとzero hitを分離、元miss表示の最小部品|missとzeroが混ざらず当否/資源/反撃実行/復帰を保持。長い探索でなくsource contractを先に確定|
 |guard/critical|v11で正・非致死22/23/26/27を共通receiptへ実装|23代表runtime、4集合host確認。zero/lethalは別契約|
 |lethal/撤退|numeric結果と後続event receiptを分離|自攻撃/反撃/防御の致死と原event/報酬/退役/次入力。特定pilot追加だけで全完了としない|
 |反撃なし|action sentinelとside未実行の証明|flags0単独で推定せず、正常no-counterと未取得/特殊結果を区別|
@@ -38,3 +38,5 @@ v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復�
 ## 検証量の運用
 
 残機能の実装→必要最低限の代表/重要境界確認→保存→次工程を基本とする。同一試験の全mode反復、既に確認した条件の細分化、毎段階の独立監査を完了条件にしない。新しいメモリ所有/計算/保存の危険や実失敗が出た場合に限り、その原因へ絞って追加確認する。原結果の正しさ、操作継続、元save/入力保全は省略しない。
+
+現時点のmiss-onlyは実省略済み、片missのrecipient保持はfocused host確認。元fallbackで完走したv12をv12のpositive表示成功とは数えない。次は共通zero分類と既存hit-effect/SE所有を接続する。

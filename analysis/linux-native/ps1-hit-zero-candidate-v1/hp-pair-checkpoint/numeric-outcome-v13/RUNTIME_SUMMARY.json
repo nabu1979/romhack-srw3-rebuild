@@ -1,0 +1,40 @@
+{
+  "status": "miss_only_skip_verified_with_original_fallback_control",
+  "binary_sha256": "86219f585e0ae3ccdff7a3dcf9ee5d689811d41bfbcdda5617681e5daa854f24",
+  "runtime": {
+    "original_miss_only": true,
+    "no_number_zero_hit_sound_or_overlay_lease": true,
+    "one_original_commit": true,
+    "map_and_direction_input": true,
+    "runtime_exit": 0,
+    "successful_load_count": 1,
+    "seed_and_binary_preserved": true,
+    "metrics_recomputed": true,
+    "comparison_with_prior_original_fallback": {
+      "actors": true,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": true,
+      "vm": true
+    }
+  },
+  "host": {
+    "outcome_checks": 17,
+    "renderer_mask_scenarios": 4,
+    "bridge_entry_order_pass": true,
+    "side1_recipient_and_number_preserved": true,
+    "default_both_display_preserved": true,
+    "whole_pool_restoration": true
+  },
+  "limits": [
+    "Comparison uses prior version original-fallback route, not same-binary Circle control; no unconditional RNG/timing equivalence claim",
+    "Actual runtime covers FD miss-only. Mixed hit/miss and pair miss-only traversal are focused host checked, not each live-tested",
+    "Hit-zero still separate and unsupported by common context; legacy narrow zero remains",
+    "First renderer host invocation used an active calculated fixture and rejected; required existing renderer-ready fixture passes without production weakening",
+    "Original snapshot values/source materials stay private; no detailed input tables uploaded"
+  ]
+}
