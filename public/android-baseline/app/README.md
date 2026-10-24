@@ -43,3 +43,15 @@ The previous absolute-path JNI check could reject a canonical alias and throw ou
 `../prepare_sdl_java.py` creates an external private SDL Java copy and patches only the API33+ USB dynamic receiver to `RECEIVER_NOT_EXPORTED`, retaining older API behavior and the existing app-targeted USB permission PendingIntent. USB attach/detach system broadcasts remain eligible; direct Bluetooth receiver behavior is unchanged. This addresses target35 compatibility, not proven force-close causality (SDL's HID JNI layer clears/logs this exception). [Android receiver requirements](https://developer.android.com/about/versions/14/behavior-changes-14#runtime-receivers-exported).
 
 App plus patched SDL sources compiled against API35 successfully. Device execution and the actual user's failure cause remain unverified. Import atomicity and save-file handling were not changed.
+
+## Android navigation (v4)
+
+System Back or the small **⋮** button opens a menu: resume, return to the initial screen, and (when present) save the startup log. This is navigation only, not a virtual gamepad. The overlay does not take gamepad focus; PS1 pad buttons remain routed through SDL. The menu and log-document picker keep SDL paused; closing the menu resumes through the existing SDL lifecycle.
+
+Returning warns that progress not saved inside the game will be lost. GameActivity runs as a private single-instance `:game` process because the existing native quit path flushes and calls `std::exit`. Launcher remains in its original process and preserves the imported CHD, settings and save directory. It disables Play/import while the own-UID game process is observed alive (or process status is unavailable), and rechecks rather than assuming Activity.finish means native cleanup has completed. A new Play starts only after absence is observed.
+
+If SDL teardown returns normally (including failure before SDL_main starts), GameActivity performs a normal `System.exit(0)` only after `super.onDestroy()` and only with its own `:game` process identity confirmed. This follows SDL's thread join/nativeQuit and does not use killProcess/SIGKILL or bypass cleanup. It prevents a cached startup-failure process from blocking the next launch indefinitely. Android26/27 use the own-PID/UID process list; inability to establish identity fails closed.
+
+API35 compilation and focused source-order checks passed; on-device navigation/pause/export/relaunch are not yet established by these checks. The original runtime's flush request is not a promise of successful disk persistence or saving after forced OS termination.
+
+The final navigation revision also runs the actual shared `NavigationPolicy` predicates through 18 focused host state-transition checks (menu→confirmation→cancel, SAF pending→menu, leaving/destroyed resume refusal, own game process alive/unknown/absent launch gates). These model callback sequences; they are not Android lifecycle execution. The final 5 app plus 9 SDL Java sources compile against API35. `singleInstance` finishing is expected to reveal the retained launcher task under Android task semantics; that navigation is still an on-device verification boundary.

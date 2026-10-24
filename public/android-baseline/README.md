@@ -1,10 +1,10 @@
-# Android baseline — 署名APK生成済み
+# Android baseline — 本人報告に基づく不具合修正中
 
 2026-10-24。本人指定の「APK＋別CHD＋外付けパッド」を以後の開発基盤とする。固定PortMaster v25（main `6663090a`）と旧saveは変更しない。最終完了時にPortMaster化を再検討する。
 
 ## 成果と未完
 
-- **署名APK生成・構造検証済み。v2は本人からAndroid起動成功の報告あり。戦闘・保存等の安定性は未確認です。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
+- **v2は本人端末で起動・初期の戦闘省略を確認済みです。途中の□受付不能・FPS低下は未解決。未配布v3の修正を含むv4メニュー版を実装中で、v4はnative/Javaコンパイルまで、APK生成・配布・端末成功は未確認です。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
 - 既存Javaのcompiler/jartool moduleを利用可能。Google SDK規約同意・取得は本人承認済み。公式NDK r30（30.0.16248370）／API35／Build-tools35.0.0／platform-tools37.0.1を専用環境へ展開、公式hash・CRC照合とclang/aapt2起動を確認。追加OpenJDK/Gradleの取得は不要。
 - v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再build済み。Linux ARMのobject/binaryは流用しない。
 
@@ -13,7 +13,7 @@
 ## 最小構成
 
 1. Android Activityから本人所有の対応UI統合CHDを選択する。URIを通常pathとみなさず、アプリ専用領域へ容量上限付きでコピーしSHA256照合。失敗・取消時は既存の有効入力を保持する。
-2. SDL2 Activity/JNIでnative shared libraryを開始。software PS1 renderer・SDL映像/音声・外付けgamepadを使用する。タッチパッド新設は対象外。
+2. SDL2 Activity/JNIでnative shared libraryを開始。software PS1 renderer・SDL映像/音声・外付けgamepadを使用する。ゲーム用仮想パッドは対象外。初期画面・ゲーム外メニューだけタッチに対応する。
 3. BIOS/実行profile等の必要companionはprivate build時に検証して梱包する。ROM/CHD、retail BIOS、既存saveをAPKへ同梱しない。Gitは自作recipe/コード/集約だけ。
 4. カード・設定はアプリ専用領域で保持し、再起動後もContinue可能にする。更新でsaveを上書きせず、Activity休止復帰と正常終了を確認する。アンインストールでアプリ専用saveが削除される制約は説明する。
 
@@ -38,22 +38,29 @@ SDK、Android Studio、第三者source、秘密鍵や媒体はこのディレク
 
 本人の追加指示に従い、APK化・必要最小限の検証・保存で停止する。スキップ後の改修は本人検討中。次の改修、SFC仕様、データ棚卸し、PortMaster再調整には着手しない。
 
-## 出力と検証の境界
+## 初版v1の出力記録と検証の境界
 
 `SRW3_Android_v25_20261024.apk`、65,547,241 bytes。SHA256 `0d6c908835ab5ea38eaa34baedc9226fe9685298aed5c2806a15c45415b81fc1`。Android 8.0/API26以上のarm64-v8a用。署名・ZIP/ELF 16KiB alignment・CRC・全native/companion内容一致を確認。CHD/セーブ/署名秘密情報は含まない。
 
-NDK/Bionic用の協調fiber backendは独立スタック・callee-saved/FP state・owner復帰をLinux AArch64/QEMUでfocused確認。これはAndroidでの起動・戦闘・保存成功を意味しない。この環境にAndroid実機/実行emulatorがないため、SAF・物理パッド・音・速度・Activity休止復帰・Android上の保存/Continueは未実測。既存v25のLinux/QEMU回帰は保持。
+NDK/Bionic用の協調fiber backendは独立スタック・callee-saved/FP state・owner復帰をLinux AArch64/QEMUでfocused確認。これはAndroidでの起動・戦闘・保存成功を意味しない。この環境にAndroid実機/実行emulatorはない。本人からv2のCHD取込・起動・初期省略の成功報告を受けたが、音・速度・Activity休止復帰・Android上の保存/Continueの完了確認ではない。既存v25のLinux/QEMU回帰は保持。
 
 初回署名は同じpassword fileをstore/key用に二度指定したためEOF失敗。重複指定を除き、承認済み同じ鍵で成功した。鍵/パスワードはprivateローカルのみ、Git/配布物/Driveへ含めない。詳細集計は [BUILD_STATUS.json](BUILD_STATUS.json)、使い方は [USAGE.md](USAGE.md)。
 
-保存先は既存private `agent-work / SRW3_Android_v25_20261024.apk`。Driveから全bytesを再取得しローカルAPKと一致確認済み。以後の改修は停止。
+保存先は既存private `agent-work / SRW3_Android_v25_20261024.apk`。Driveから全bytesを再取得しローカルAPKと一致確認済み。この初版保存後、本人の不具合報告に基づき限定修正へ再開した。
 
 ## 起動不具合の対応
 
 v1で「CHD取込後プレイで終了」の本人報告あり。[v2起動修正](LAUNCH_FIX_V2.md)を実装・署名・構造検証した。個別の原因は未確定。v2で本人から起動成功の報告あり。v2は本人承認後に同じprivate保存先へ保存し、全bytes再取得一致を確認済み。追加機能へは進まない。
 
-2026-10-24、本人からv2で「動作した。少し試してみる」と報告あり。Android起動は本人報告で確認。戦闘/保存/パッドの安定性・長時間動作は未確認のまま、追加作業は停止中。
+2026-10-24、本人からv2で「動作した。少し試してみる」と報告あり。Android起動は本人報告で確認。その後の途中□受付不能・FPS低下・メニュー導線の報告を受け、現在は限定不具合修正中。戦闘/保存/パッドの安定性・長時間動作は未確認。
 
 ## v3再受付・画質の修正
 
-本人がv2で省略動作を確認した一方、途中から□が使えない・フレーム低下・ぼやけを報告。限定再受付修正とnearest整数表示を統合したv3 APKを生成。FPS低下は未解決で、今回有効化したログによる切分け待ち。端末でのv3改善は未確認。[対応記録](REARM_PIXELS_V3.md)。v3のDrive保存は本人承認待ち、次機能は停止。
+本人がv2で省略動作を確認した一方、途中から□が使えない・フレーム低下・ぼやけを報告。限定再受付修正とnearest整数表示を統合したv3 APKを生成。FPS低下は未解決で、今回有効化したログによる切分け待ち。端末でのv3改善は未確認。[対応記録](REARM_PIXELS_V3.md)。v3は未配布のまま、追加のメニュー問題を含むv4へまとめる。次機能へは進まない。
+
+
+## v4 ゲーム外メニューと初期画面復帰
+
+Android system Back／右上⋮から、再開・初期画面へ戻る（未保存警告）・ログ保存を扱う。専用`:game` processで既存SDL正常終了経路を使い、旧processの終了後に新たなPlayを許可する設計を実装した。SDLのsuper.onDestroy（quit／join／nativeQuit）完了後に専用processを通常終了し、同process native再起動や強制killは使わない。F7見出しとデスクトップ専用キーボード行をAndroidから除去する。[設計・未確認条件](MENU_V4.md)。
+
+以前ログ保存を案内した際、ゲームから初期画面へ戻る経路を先に確認していなかった。導線を含めて修正する。v4の署名APK生成・構造/署名検証・navigation gateの18確認は成功。配布は承認待ち、端末での戻る／再Playは未確認。今回の修正・最小確認・保存後に停止する。

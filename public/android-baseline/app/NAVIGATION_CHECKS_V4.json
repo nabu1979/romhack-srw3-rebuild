@@ -1,0 +1,57 @@
+{
+  "schema": "android-navigation-v4-focused-v1",
+  "API35_Java_compile_exit": 0,
+  "source_checks": {
+    "game_process_is_dedicated": true,
+    "game_single_instance": true,
+    "game_not_exported": true,
+    "launcher_default_process": true,
+    "same_uid_game_gate": true,
+    "unknown_process_state_closed": true,
+    "gate_rechecks_while_resumed": true,
+    "menu_button_does_not_take_pad_focus": true,
+    "pad_back_not_intercepted": true,
+    "modal_and_picker_resume_gate": true,
+    "dialog_switch_does_not_resume": true,
+    "unsaved_progress_warning": true,
+    "log_export_user_SAF_only": true,
+    "exit_after_SDL_super_destroy": true,
+    "exit_guarded_by_own_process_name": true,
+    "no_killProcess_call": true,
+    "no_new_permissions": true,
+    "VerifiedImport.java_unchanged": true,
+    "RuntimeFiles.java_unchanged": true
+  },
+  "changed_sources_sha256": {
+    "public/android-baseline/app/src/main/java/jp/nabu/srw3/GameActivity.java": "70d2c7be6e53c5bca5b9072ec042db8932b300c3814afd679cce8358e5d4d7c8",
+    "public/android-baseline/app/src/main/java/jp/nabu/srw3/LauncherActivity.java": "2d78d0edd983f2d4f5742a896fb1a1b35e93a94c2c65aff3e5982660e2f030b6",
+    "public/android-baseline/app/src/main/AndroidManifest.xml": "a82614690d25f17815c84bbc67d1d138013594ca43b589972769bab7ecc2c8e3",
+    "public/android-baseline/app/src/main/java/jp/nabu/srw3/NavigationPolicy.java": "6a183101de2213e8493b6ce3343865b757465539fb745140bdc610815fa13314",
+    "public/android-baseline/app/src/test/java/jp/nabu/srw3/NavigationPolicyTest.java": "7ab44bacaa3f3074416ec0b69f63a570ef7862823df9f9b9bda2b7c256f8f609"
+  },
+  "lifecycle_contract": "separate :game process; confirmation finish -> SDL nativeSendQuit/thread join/nativeQuit; only after super.onDestroy returns guarded normal System.exit; Launcher survives and observes game process absence before Play",
+  "device_runtime_verified": false,
+  "save_flush_guaranteed": false,
+  "limits": [
+    "source-order and compile checks, not Android runtime execution",
+    "normal exit requests original runtime memcard flush but does not prove disk persistence on device",
+    "forced process kill/OS termination can lose unsaved progress",
+    "no PS1 touchscreen pad or gamepad button remapping",
+    "singleInstance finish returning to retained Launcher follows Android task semantics; device navigation is not executed by these host checks"
+  ],
+  "focused_gate_test": {
+    "class": "jp.nabu.srw3.NavigationPolicyTest",
+    "exit": 0,
+    "checks": 18,
+    "actual_production_predicates": true,
+    "callback_sequence_model_not_android_execution": true,
+    "scenarios": [
+      "pause-confirmation-switch-cancel-resume",
+      "SAF-pending-return-menu-resume",
+      "leaving-and-destroyed-refuse-resume",
+      "game-process-alive-or-unknown-refuse-Play-absent-allows",
+      "busy-and-missing-input-refuse-Play"
+    ]
+  },
+  "API35_Java_source_count": 14
+}

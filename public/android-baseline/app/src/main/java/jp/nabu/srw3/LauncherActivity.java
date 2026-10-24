@@ -18,7 +18,33 @@ public final class LauncherActivity extends Activity {
     private Button play, choose, stop, logs;
     private TextView status;
     private ProgressBar progress;
-    private boolean busy, ready, destroyed;
+    private boolean busy, ready, destroyed, resumed;
+    private int lastGameState;
+    private final android.os.Handler gameWatch = new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable refreshGame = this::refreshGameControls;
+    // 0=observed absent, 1=own game process exists, 2=observation unavailable.
+    private int gameProcessState() {
+        android.app.ActivityManager manager = (android.app.ActivityManager)getSystemService(ACTIVITY_SERVICE);
+        if (manager == null) return 2;
+        java.util.List<android.app.ActivityManager.RunningAppProcessInfo> processes;
+        try { processes = manager.getRunningAppProcesses(); }
+        catch (RuntimeException unavailable) { return 2; }
+        if (processes == null) return 2;
+        for (android.app.ActivityManager.RunningAppProcessInfo process : processes)
+            if (process.uid == android.os.Process.myUid() && (getPackageName() + ":game").equals(process.processName)) return 1;
+        return 0;
+    }
+    private void refreshGameControls() {
+        if (destroyed) return;
+        int state = gameProcessState();
+        choose.setEnabled(!busy && state == 0);
+        play.setEnabled(NavigationPolicy.canPlay(state, busy, ready));
+        gameWatch.removeCallbacks(refreshGame);
+        if (state == 0 && lastGameState != 0 && !busy) status.setText(ready ? "" : "対応するCHDを選んでください");
+        lastGameState = state;
+        if (state != 0 && !busy) status.setText(state == 1 ? "ゲームの終了を待っています…" : "ゲームの実行状態を確認できません");
+        if (resumed && state != 0) gameWatch.postDelayed(refreshGame, 500);
+    }
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         LinearLayout layout = new LinearLayout(this);
@@ -49,13 +75,20 @@ public final class LauncherActivity extends Activity {
     private void controls(boolean running) {
         busy = running; choose.setEnabled(!running); play.setEnabled(!running && ready);
         logs.setEnabled(!running);
+        refreshGameControls();
         stop.setVisibility(running ? android.view.View.VISIBLE : android.view.View.GONE);
         progress.setVisibility(running ? android.view.View.VISIBLE : android.view.View.GONE);
     }
     @Override protected void onResume() {
         super.onResume();
+        resumed = true;
+        if (play != null) refreshGameControls();
         if (logs != null) logs.setVisibility(new File(RuntimeFiles.root(this), "logs/startup.log").isFile()
                 ? android.view.View.VISIBLE : android.view.View.GONE);
+    }
+    @Override protected void onPause() {
+        resumed = false; gameWatch.removeCallbacks(refreshGame);
+        super.onPause();
     }
     private void saveStartupLog() {
         if (busy) return;
@@ -95,7 +128,10 @@ public final class LauncherActivity extends Activity {
                 if (destroyed || cancel.get()) return;
                 ready = valid;
                 status.setText(valid ? "" : "対応するCHDを選んでください");
-                if (launch && valid) startActivity(new Intent(this, GameActivity.class));
+                if (launch && valid) {
+                    if (NavigationPolicy.gameAbsent(gameProcessState())) startActivity(new Intent(this, GameActivity.class));
+                    else refreshGameControls();
+                }
             });
         });
     }
@@ -141,7 +177,7 @@ public final class LauncherActivity extends Activity {
         if (busy) cancelWork(); else super.onBackPressed();
     }
     @Override protected void onDestroy() {
-        destroyed = true;
+        destroyed = true; gameWatch.removeCallbacks(refreshGame);
         synchronized (cancel) { cancel.set(true); }
         super.onDestroy();
     }

@@ -1,5 +1,5 @@
 {
-  "status": "v3_rearm_pixels_signed_local_delivery_pending",
+  "status": "v4_menu_signed_local_delivery_pending",
   "apk_generated": true,
   "android_runtime_verified": false,
   "java_api_compile": {
@@ -89,5 +89,68 @@
   "device_v3_verified": false,
   "frame_rate_issue": "unresolved; guest-vblank telemetry enabled, no measured Android cause or improvement",
   "pixel_change": "Android nearest plus uniform integer centered scaling; no crop or telemetry overlay",
-  "rearm_fix": "preserve proven completed outer-exit receipt only across temporary source observation rejection; current prompt must reauthenticate"
+  "rearm_fix": "preserve proven completed outer-exit receipt only across temporary source observation rejection; current prompt must reauthenticate",
+  "current_version_code": 4,
+  "v4_menu": {
+    "package": {
+      "status": "built_and_package_verified",
+      "android_execution_verified": false,
+      "apk": "SRW3_Android_v25.apk",
+      "bytes": 65559529,
+      "sha256": "180a68c567d6543cd055db3e940ca4e9726569710fd125d0faa3c848b8a310ca",
+      "native": {
+        "libSDL2.so": "ad1cac819dba48ad8d61e9e86ebb0e7bbf94f484fab1a85314b6a9ade1b50bbb",
+        "libc++_shared.so": "b5d97c38a728afe28d341cda3369f512d35eaf9c680c1b0563cd6a63e395230f",
+        "libmain.so": "ee72c18e5970d8ac6d274013dac1b12190e725f60adfa35b2f50a48babd00e4b"
+      },
+      "members": [
+        "AndroidManifest.xml",
+        "res/xml/data_extraction_rules.xml",
+        "resources.arsc",
+        "assets/runtime/assets/psxrecomp.png",
+        "assets/runtime/bios/OpenBIOS.LICENSE",
+        "assets/runtime/bios/openbios.bin",
+        "assets/runtime/companions.tsv",
+        "assets/runtime/game.toml",
+        "assets/runtime/libmain.so.execution.json",
+        "assets/runtime/licenses/NDK-toolchain-NOTICE",
+        "assets/runtime/licenses/SDL2-LICENSE.txt",
+        "assets/runtime/licenses/SDL2-hidapi-LICENSE.txt",
+        "assets/runtime/licenses/WebP-COPYING",
+        "assets/runtime/licenses/common/Apache-2.0",
+        "assets/runtime/licenses/common/Artistic",
+        "assets/runtime/licenses/common/GFDL-1.2",
+        "assets/runtime/licenses/common/GPL-2",
+        "assets/runtime/licenses/common/GPL-3",
+        "assets/runtime/licenses/common/LGPL-2.1",
+        "assets/runtime/licenses/common/LGPL-3",
+        "assets/runtime/licenses/fmt-LICENSE.rst",
+        "assets/runtime/licenses/libchdr-NOTICES.txt",
+        "assets/runtime/licenses/libchdr-source-LICENSE.txt",
+        "assets/runtime/licenses/lzma-source-LICENSE.txt",
+        "assets/runtime/licenses/psxrecomp-LICENSE",
+        "assets/runtime/licenses/stb_image-NOTICES.txt",
+        "assets/runtime/licenses/toml11-NOTICES.txt",
+        "assets/runtime/licenses/xxhash-NOTICES.txt",
+        "assets/runtime/psx_execution/SRW3_UI_Native_Prototype/manifest.json",
+        "assets/runtime/psx_execution/SRW3_UI_Native_Prototype/profile.h",
+        "lib/arm64-v8a/libSDL2.so",
+        "lib/arm64-v8a/libc++_shared.so",
+        "lib/arm64-v8a/libmain.so",
+        "classes.dex",
+        "META-INF/SRW3-PRI.SF",
+        "META-INF/SRW3-PRI.RSA",
+        "META-INF/MANIFEST.MF"
+      ],
+      "game_media_included": false
+    },
+    "navigation_host_checks": 18,
+    "android_device_tested": false,
+    "assets_unchanged_from_v3": true,
+    "same_signing_certificate": true,
+    "separate_game_process": true,
+    "normal_sdl_teardown_before_process_exit": true,
+    "external_delivery": "pending_specific_approval",
+    "fps_issue_resolved": false
+  }
 }

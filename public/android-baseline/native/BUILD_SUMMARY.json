@@ -185,5 +185,31 @@
     ],
     "superseded_hud_binary_sha256": "c8b8f82baae73848b7ae179d3d7489f58ecff7c7fd7b503a85a3e82706c05e51",
     "android_fps_telemetry_log_only": true
+  },
+  "android_v4_menu": {
+    "schema": "android-v4-menu-labels-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318034408,
+      "sha256": "2c00683ecd06186862e930ea6c759b080bcb07fb3025acc3c6e36108ad038c91",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "elf_audit": true,
+    "old_v3_preserved": true,
+    "sdl_cpp_execution_profile_unchanged": true,
+    "source_change": "Android-only MENU header and desktop KEYS footer hidden; pad rows unchanged",
+    "native_exit_lifecycle_changed": false,
+    "device_tested": false
   }
 }

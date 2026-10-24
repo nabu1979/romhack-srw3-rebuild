@@ -34,3 +34,7 @@ JNI準備時にapp-private `logs/startup.log` を作り、stdout/stderrを上限
 - native6関連TUの増分compile/linkとELF監査は成功。Machine/Displayは変更なし。SDL2/libc++と実行profile sidecarは以前のAPKと同一。APKの組立／署名／配布／端末での再確認は別工程。
 
 参考として既存SHA実装のx86局所計測はsmall8span1708Bが約27µs/組、strong4span824232Bが約11.3ms/組だった。端末測定でも全proof測定でもなく、Android性能や改善量の推定に使わない。source検証は削除していない。
+
+## APK 0.4 メニュー表示補正
+
+Androidのsavestateパネルだけ、上部の`F7 MENU`を`MENU`へ変更し、最下段のデスクトップキーボード専用案内を隠す。既存の方向／ロード／保存／戻るのパッド表示は保持する。`apply_menu_labels.py`が固定元源SHAと2箇所の本文を照合し、private frameworkだけに適用する（prepareから呼び出す）。実build graph中の`psx_savestate_menu.c` 1TUのみ再compileし、ELF監査に合格した。nativeの終了／カードflush経路は変更していない。Java側の初期画面復帰・別プロセス化は別担当の記録を参照する。端末動作は未確認。
