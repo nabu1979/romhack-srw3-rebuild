@@ -1,0 +1,94 @@
+{
+  "schema": "android-native-baseline-build-v1",
+  "build_exit_code": 0,
+  "compile": {
+    "translation_units": 834,
+    "all_ndk_android26_arm64": true,
+    "all_linked_native_library_sources_pic": true,
+    "unused_benchmark_pie": true,
+    "candidate_single_snapshot": true,
+    "linux_object_reuse": false,
+    "no_desktop_headers": true,
+    "game_execution": false
+  },
+  "elf": {
+    "schema": "android-baseline-elf-v1",
+    "api": 26,
+    "abi": "arm64-v8a",
+    "ndk": "30.0.16248370",
+    "libraries": [
+      {
+        "name": "libmain.so",
+        "bytes": 317987368,
+        "sha256": "1512a942a507c1aa81e04c1727e69144aca98a7c2dbf2c664f72b44a5d1642ec",
+        "needed": [
+          "libSDL2.so",
+          "libdl.so",
+          "liblog.so",
+          "libandroid.so",
+          "libz.so",
+          "libm.so",
+          "libc++_shared.so",
+          "libc.so"
+        ],
+        "all_load_align_at_least_16KiB": true
+      },
+      {
+        "name": "libSDL2.so",
+        "bytes": 5571360,
+        "sha256": "722d45d6ec8fc2275ddd4e7149edf0b4b9ff6ae67c16e608f63a88a01a980f5b",
+        "needed": [
+          "libm.so",
+          "libOpenSLES.so",
+          "libdl.so",
+          "liblog.so",
+          "libandroid.so",
+          "libGLESv1_CM.so",
+          "libGLESv2.so",
+          "libc++_shared.so",
+          "libc.so"
+        ],
+        "all_load_align_at_least_16KiB": true
+      },
+      {
+        "name": "libc++_shared.so",
+        "bytes": 9485032,
+        "sha256": "7466ed097631a564ed6bff0b47768caa76bf03270d2047b5a65c03f497b824df",
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "all_load_align_at_least_16KiB": true
+      }
+    ],
+    "exports_exact_once": [
+      "SDL_main",
+      "Java_jp_nabu_srw3_GameActivity_nativePrepareRuntime",
+      "srw_map_sound_block",
+      "srw_map_before_dispatch",
+      "srw_map_after_return",
+      "srw_native_skip_note",
+      "srw_native_skip_confirm",
+      "srw_native_skip_player_confirm",
+      "srw_native_skip_branch"
+    ],
+    "original_portmaster_binaries_unchanged": true,
+    "device_or_android_runtime_tested": false
+  },
+  "fiber_focused": {
+    "platform": "Linux AArch64/QEMU only",
+    "exit_code": 0,
+    "separate_stacks_registers_fp_and_longjmp": true,
+    "cross_thread_rejected": true,
+    "android_runtime_claim": false
+  },
+  "preserved_failures": [
+    "offline WebP archive requirement despite prefetched source, resolved by staging pinned archive",
+    "audit incorrectly demanded PIC for unused CHDR executable benchmark, narrowed to PIE there",
+    "API26 missing diagnostic timespec_get, private equivalent CLOCK_REALTIME adaptation",
+    "Android ucontext absent, reviewed host-only cooperative fiber backend introduced"
+  ],
+  "execution_sidecar_matches_generated_profile": true,
+  "runtime_or_device_tested": false
+}

@@ -1,6 +1,6 @@
 {
-  "status": "native_build_in_progress",
-  "apk_generated": false,
+  "status": "signed_apk_built_and_package_verified",
+  "apk_generated": true,
   "android_runtime_verified": false,
   "java_api_compile": {
     "sources": 13,
@@ -54,5 +54,20 @@
     "independent_review": "passed",
     "android_execution_verified": false,
     "scope": "Android only; original POSIX/Win32 and guest scheduler unchanged"
-  }
+  },
+  "apk": {
+    "apk": "SRW3_Android_v25.apk",
+    "bytes": 65547241,
+    "sha256": "0d6c908835ab5ea38eaa34baedc9226fe9685298aed5c2806a15c45415b81fc1",
+    "native": {
+      "libSDL2.so": "ad1cac819dba48ad8d61e9e86ebb0e7bbf94f484fab1a85314b6a9ade1b50bbb",
+      "libc++_shared.so": "b5d97c38a728afe28d341cda3369f512d35eaf9c680c1b0563cd6a63e395230f",
+      "libmain.so": "21393c264d6576399fdcd4334dc1f313a4e9f1e10ddf41943904003272840364"
+    }
+  },
+  "first_signing_attempt": "Failed: same password file consumed twice; fixed redundant key-pass argument, same approved key, retry succeeded",
+  "native_build_and_elf_audit": "passed: all Android ABI, 16KiB LOAD alignment, no unresolved custom hooks, no TEXTREL, NX stack",
+  "package_checks": "signature, zipalign16KiB, CRC, all native/companion bytes match; no CHD/save/secret",
+  "delivery": "private Drive saved; full readback bytes and SHA256 match",
+  "stopped_after_apk": true
 }

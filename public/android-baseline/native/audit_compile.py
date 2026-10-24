@@ -9,6 +9,7 @@ assert files.count(str(P/'project/generated/SLPS_025.30_full_116.c'))==1
 for e in entries:
  args=e.get('arguments') or shlex.split(e['command']);assert '/private/android-tooling/sdk/ndk/' in args[0],args[0]
  assert any('aarch64-none-linux-android26' in x or 'aarch64-linux-android26' in x for x in args),e['file']
+ assert not any('shadow-call-stack' in x or '+sve' in x or '+sme' in x or 'vector-pcs' in x for x in args),e['file']
  assert '-fPIC' in args or (e['file'].endswith('/tests/benchmark.c') and '-fPIE' in args),e['file']
  assert not any('/arm64-v4-tooling/' in x or '/recovered-host-tools/sysroot/usr/include' in x for x in args),e['file']
  f=e['file']

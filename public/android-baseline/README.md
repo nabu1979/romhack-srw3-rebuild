@@ -1,12 +1,12 @@
-# Android baseline — 実装中
+# Android baseline — 署名APK生成済み
 
 2026-10-24。本人指定の「APK＋別CHD＋外付けパッド」を以後の開発基盤とする。固定PortMaster v25（main `6663090a`）と旧saveは変更しない。最終完了時にPortMaster化を再検討する。
 
 ## 成果と未完
 
-- **アプリJavaはAPI35でコンパイル済み、NDK全TUビルド中。APK未生成、Android実動未確認。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
+- **署名APK生成・構造検証済み。Android実動は未確認です。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
 - 既存Javaのcompiler/jartool moduleを利用可能。Google SDK規約同意・取得は本人承認済み。公式NDK r30（30.0.16248370）／API35／Build-tools35.0.0／platform-tools37.0.1を専用環境へ展開、公式hash・CRC照合とclang/aapt2起動を確認。追加OpenJDK/Gradleの取得は不要。
-- v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再buildする。Linux ARMのobject/binaryは流用しない。
+- v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再build済み。Linux ARMのobject/binaryは流用しない。
 
 自作CHD取込のfocused試験では、不一致・失敗・取消時の旧入力保持と正常atomic置換を確認。Android Activity/SDL Java計13ソースはAPI35＋SDK lambda stubでコンパイル成功。SAFや物理パッドの実動確認とは区別する。
 
@@ -37,3 +37,13 @@ SDK、Android Studio、第三者source、秘密鍵や媒体はこのディレク
 ## 停止条件
 
 本人の追加指示に従い、APK化・必要最小限の検証・保存で停止する。スキップ後の改修は本人検討中。次の改修、SFC仕様、データ棚卸し、PortMaster再調整には着手しない。
+
+## 出力と検証の境界
+
+`SRW3_Android_v25_20261024.apk`、65,547,241 bytes。SHA256 `0d6c908835ab5ea38eaa34baedc9226fe9685298aed5c2806a15c45415b81fc1`。Android 8.0/API26以上のarm64-v8a用。署名・ZIP/ELF 16KiB alignment・CRC・全native/companion内容一致を確認。CHD/セーブ/署名秘密情報は含まない。
+
+NDK/Bionic用の協調fiber backendは独立スタック・callee-saved/FP state・owner復帰をLinux AArch64/QEMUでfocused確認。これはAndroidでの起動・戦闘・保存成功を意味しない。この環境にAndroid実機/実行emulatorがないため、SAF・物理パッド・音・速度・Activity休止復帰・Android上の保存/Continueは未実測。既存v25のLinux/QEMU回帰は保持。
+
+初回署名は同じpassword fileをstore/key用に二度指定したためEOF失敗。重複指定を除き、承認済み同じ鍵で成功した。鍵/パスワードはprivateローカルのみ、Git/配布物/Driveへ含めない。詳細集計は [BUILD_STATUS.json](BUILD_STATUS.json)、使い方は [USAGE.md](USAGE.md)。
+
+保存先は既存private `agent-work / SRW3_Android_v25_20261024.apk`。Driveから全bytesを再取得しローカルAPKと一致確認済み。以後の改修は停止。

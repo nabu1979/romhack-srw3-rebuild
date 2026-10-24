@@ -62,7 +62,7 @@ def main():
   result={'status':'unsigned_apk_built','installable':False,'android_execution_verified':False,'apk':'aligned.apk','bytes':(out/'aligned.apk').stat().st_size,'sha256':sha(out/'aligned.apk')}
   (out/'PACKAGE_RESULT.json').write_text(json.dumps(result,indent=2)+'\n'); print(json.dumps(result)); return
  final=out/'SRW3_Android_v25.apk'
- run([bt/'apksigner','sign','--ks',a.keystore,'--ks-key-alias',a.alias,'--ks-pass','file:'+str(a.password_file),'--key-pass','file:'+str(a.password_file),'--out',final,out/'aligned.apk'])
+ run([bt/'apksigner','sign','--ks',a.keystore,'--ks-key-alias',a.alias,'--ks-pass','file:'+str(a.password_file),'--out',final,out/'aligned.apk'])
  run([bt/'apksigner','verify','--verbose','--print-certs',final]); run([bt/'zipalign','-c','-P','16','4',final])
  with zipfile.ZipFile(final) as z:
   bad=z.testzip()

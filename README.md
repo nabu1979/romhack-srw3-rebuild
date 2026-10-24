@@ -15,7 +15,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在地（2026-10-24）
 
-**固定PortMaster v25を保存した後、本人の追加指示によりAndroid版の実装へ再開しました。** [Androidの構成・実装状況](public/android-baseline/README.md)。APKはまだ未生成・未検証です。既存v25の確認範囲は下表に保持します。 全戦闘・全campaign・SFC移植を含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
+**固定PortMaster v25を保存した後、本人の追加指示によりAndroid版の実装へ再開しました。** [Androidの構成・実装状況](public/android-baseline/README.md)。署名APK生成・ABI/構造検証済みです。Android実機/エミュレータ実行は未確認で、起動・パッド・保存の成功を主張しません。既存v25の確認範囲は下表に保持します。 全戦闘・全campaign・SFC移植を含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
 
 配布物：`agent-work / SRW3_PortMaster_skip_v25_20261024.zip`（28,240,923 bytes）。起動は **`SRW3 Skip v25.sh`**、同階層の `srw3-skip-v25/` にruntime・必要ライブラリ・初回設定を同梱します。利用者側のコンパイラは不要。対応する本人所有CHDは別途配置する形式で、ROM/CHD・retail BIOS・セーブは同梱しません。旧v17/v4と旧保存は保持しています。[配布記録と使い方](analysis/linux-native/checkpoints/portmaster-v25-20261024/README.md)
 
@@ -30,9 +30,9 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在の作業範囲・停止条件
 
-PortMaster v25の配布保存は完了済み。現在はそのコードを保ったAndroid版の起動・CHD取込・外付け入力・保存/Continueを実装します。③全人物/機体/武器・全MAP敵の対応調査、残る特殊/link範囲、SFC仕様移植へは自動再開しません。元要件は取消していません。[完了計画と未確認範囲](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を再開時の入口とします。
+PortMaster v25の配布保存は完了済み。そのコードを保ったAndroid APKを生成済みです。CHD取込・外付け入力・保存経路を実装し、パッケージ検証を完了しましたがAndroid実動は未確認です。保存後は停止します。③全人物/機体/武器・全MAP敵の対応調査、残る特殊/link範囲、SFC仕様移植へは自動再開しません。元要件は取消していません。[完了計画と未確認範囲](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を再開時の入口とします。
 
-**APK化・必要最小限の確認・保存が完了したら停止します。** スキップ後の改修は本人が検討中であり、次工程・SFC改修・データ棚卸し・PortMaster再調整へ進みません。
+**APK化・必要最小限の確認・保存を完了し、停止しました。** スキップ後の改修は本人が検討中であり、次工程・SFC改修・データ棚卸し・PortMaster再調整へ進みません。
 
 全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 

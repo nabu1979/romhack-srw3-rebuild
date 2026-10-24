@@ -14,7 +14,10 @@ for p in libs:
 syms=read('nm','-D','--defined-only',str(libs[0]));required=['SDL_main','Java_jp_nabu_srw3_GameActivity_nativePrepareRuntime','srw_map_sound_block','srw_map_before_dispatch','srw_map_after_return','srw_native_skip_note','srw_native_skip_confirm','srw_native_skip_player_confirm','srw_native_skip_branch']
 for n in required:assert sum(line.split()[-1]==n for line in syms.splitlines() if line.split())==1,n
 # Recheck original Linux source/artifacts, not whole historical private data.
-prep=json.loads((R/'private/android-baseline/PREPARATION.json').read_text());owner=R/'private/arm64-v25-owner-build';assert sha(owner/'main.cpp')==prep['preserved_linux_owner_main_sha256'];assert sha(owner/'SRW3_ARM64_v25_owner_trial')=='1e3ec7ebabe3f3e68163e6e2f2cbce27747573a06985655dc3f753a2135be07a'
+prep=json.loads((R/'private/android-baseline/PREPARATION.json').read_text());
+for n,h in prep['candidate_source_hashes'].items():assert sha(R/'private/android-baseline/project/candidate'/n)==h,n
+assert sha(R/'private/android-baseline/host/main.cpp')==prep['android_main_sha256']
+owner=R/'private/arm64-v25-owner-build';assert sha(owner/'main.cpp')==prep['preserved_linux_owner_main_sha256'];assert sha(owner/'SRW3_ARM64_v25_owner_trial')=='1e3ec7ebabe3f3e68163e6e2f2cbce27747573a06985655dc3f753a2135be07a'
 assert sha(R/'build/arm64-v25/SRW3_ARM64_v25_internal_candidate')=='44bbe975e96447442af9b412f2899dd8cf840cde28920713c04b59cd90296d5f'
 ninja=(B/'build.ninja').read_text();assert '--no-undefined' in ninja and '--fatal-warnings' in ninja
 report={'schema':'android-baseline-elf-v1','api':26,'abi':'arm64-v8a','ndk':'30.0.16248370','libraries':out,'exports_exact_once':required,'original_portmaster_binaries_unchanged':True,'device_or_android_runtime_tested':False};(B/'ELF_AUDIT.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
