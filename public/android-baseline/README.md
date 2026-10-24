@@ -5,7 +5,7 @@
 ## 成果と未完
 
 - **設計／実装着手。APK未生成、Android実動未確認。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
-- Java実行環境はあるがSDK/NDK/Java compilerは未配置。Google SDK規約の同意待ち。工具取得・同意は未実行。
+- 既存Javaのcompiler/jartool moduleを利用可能。SDK/NDKは未配置でGoogle SDK規約の同意待ち。工具取得・同意は未実行。
 - v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再buildする。Linux ARMのobject/binaryは流用しない。
 
 ## 最小構成

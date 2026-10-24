@@ -1,0 +1,36 @@
+"""Create private Android source copies only; no downloads, tool execution, or APK build."""
+from pathlib import Path
+import argparse,hashlib,json,shutil
+ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,required=True);a=ap.parse_args();R=a.root.resolve();D=R/'private/android-baseline';assert not D.exists()
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+V=R/'private/arm64-v25-build';v=json.loads((V/'BUILD.json').read_text())
+assert v['source_snapshot_binary_sha256']=='c76268ab2cf3eabcd2e1486e4cc12c7ba7c05f26f27516fdce3a80169147d87d'
+for n,h in v['source_snapshot_hashes'].items():assert sha(V/'candidate'/n)==h,n
+O=R/'private/arm64-v25-owner-build';o=json.loads((O/'RESULT.json').read_text());assert sha(O/'main.cpp')==o['patched_source_sha256']
+base=R/'private/project-arm64-v17';proof=json.loads((base/'PREPARATION.json').read_text())
+for n,h in proof['inputs'].items():assert sha(R/n)==h,n
+for n,h in proof['outputs'].items():assert sha(base/n)==h,n
+framework=R/'private/psxrecomp-software';cm=framework/'runtime/runtime.cmake';original=cm.read_text();needle='    add_executable(${target}\n';assert original.count(needle)==1
+D.mkdir();shutil.copytree(framework,D/'framework');(D/'framework/runtime/runtime.cmake').write_text(original.replace(needle,'    add_library(${target} SHARED\n'))
+assert (D/'framework/runtime/runtime.cmake').read_text().replace('    add_library(${target} SHARED\n',needle)==original
+(D/'project').mkdir();shutil.copytree(base/'generated',D/'project/generated');shutil.copytree(V/'candidate',D/'project/candidate')
+(D/'host').mkdir();text=(O/'main.cpp').read_text();anchor='static std::filesystem::path exe_dir_from_argv(const char* argv0) {\n';assert text.count(anchor)==1
+patch=anchor+'''#if defined(__ANDROID__)
+    const char* root = std::getenv("SRW_ANDROID_ROOT");
+    if (root && root[0] == '/') return std::filesystem::path(root);
+    std::fprintf(stderr, "Android runtime directory not prepared\\n");
+    std::abort();
+#endif
+'''
+text=text.replace(anchor,patch);entry='int main(int argc, char** argv) {\n';assert text.count(entry)==1
+new=entry+'''#if defined(__ANDROID__)
+    const char* android_root = std::getenv("SRW_ANDROID_ROOT");
+    if (!android_root || android_root[0] != '/' || argc < 1 || !argv) return 1;
+    // Keep every argv-derived sidecar anchored to app-private runtime, not app_process/APK.
+    std::string android_argv0 = std::string(android_root) + "/libmain.so";
+    argv[0] = android_argv0.data();
+#endif
+'''
+text=text.replace(entry,new);assert text.replace(patch,anchor).replace(new,entry)==(O/'main.cpp').read_text();(D/'host/main.cpp').write_text(text)
+report={'schema':'android-baseline-private-source-v1','source_snapshot':'final-v25','all_objects_must_be_android_ndk_fresh':True,'preserved_linux_owner_main_sha256':sha(O/'main.cpp'),'android_main_sha256':sha(D/'host/main.cpp'),'main_patch_inverse_equal':True,'framework_patch':'one add_executable to SHARED target in private copy','framework_original_cmake_sha256':sha(cm),'candidate_source_hashes':v['source_snapshot_hashes'],'generated_file_count':len(list((D/'project/generated').iterdir())),'downloads':False,'build_executed':False}
+(D/'PREPARATION.json').write_text(json.dumps(report,indent=2)+'\n');print('Private Android source prepared; no toolchain invoked')
