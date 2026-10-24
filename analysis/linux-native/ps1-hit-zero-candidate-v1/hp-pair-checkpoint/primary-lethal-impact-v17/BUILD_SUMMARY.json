@@ -1,0 +1,35 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v17_primary_lethal_candidate",
+  "sha256": "06c3219366d3b19e2534fae46274479be5789f424552c26dec9b98fd4b993630",
+  "size": 76041456,
+  "v16_baseline_sha256": "524883b105ffff1c2a5f16699c7ec313e02cb2ffd05a18ba9106cc58c29e2cb6",
+  "rebuilt_tus": [
+    "native_bridge",
+    "presentation"
+  ],
+  "retained_v15_tus": [
+    "native_binding",
+    "native_source"
+  ],
+  "retained_v10_tus": [
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/native_bridge.cpp": "292acc455b89b8608a1146b8f8123ccb72d55dce7673539356c25bb59bf02e7a",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/ordinary_numeric_context.h": "1bdabbfbe3e9f60dc8fb48b204c41342dc7fbff7b334950a2541e58326fd4320",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/presentation.cpp": "395a42cd0253e8974d46e31545ec941132d5f0931f047c12682bbd0c2e356a3a",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/primary-lethal-impact-v17/presentation.h": "015e300c171385c1aa02df7b51d0faeae59be0c1e4088ab779191d498a60cc35"
+  },
+  "protected_unchanged_count": 962,
+  "limits": [
+    "build only; no runtime success inferred",
+    "bridge/presentation use uniform v17 Display header; v15 Binding/native_source ABI and v14 sound proof retained",
+    "no generated/game payload allowed in Git recipe"
+  ],
+  "audit": {
+    "ELF_machine": "x86_64",
+    "resolved_dependencies": true,
+    "required_callbacks_exactly_once": 7,
+    "execution_companion_verified": true
+  }
+}

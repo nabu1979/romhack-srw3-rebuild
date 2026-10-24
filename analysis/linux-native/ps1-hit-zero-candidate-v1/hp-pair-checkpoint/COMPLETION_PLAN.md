@@ -40,3 +40,9 @@ v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復�
 残機能の実装→必要最低限の代表/重要境界確認→保存→次工程を基本とする。同一試験の全mode反復、既に確認した条件の細分化、毎段階の独立監査を完了条件にしない。新しいメモリ所有/計算/保存の危険や実失敗が出た場合に限り、その原因へ絞って追加確認する。原結果の正しさ、操作継続、元save/入力保全は省略しない。
 
 現時点のmiss-onlyは実省略済み、片missのrecipient保持はfocused host確認。元fallbackで完走したv12をv12のpositive表示成功とは数えない。v14で共通zero分類と既存hit-effect/SE所有を接続し、counter-zero代表の原計算・復元・MAP継続を確認した。全音slot使用中等は保守的fallbackで、可聴音確認は延期。v15で固定caller列挙ではない元callback receiptと単側致死表示を接続し、代表撤退台詞・HP0表示・復元・原commit・MAP操作を確認した。v16で反撃側致死を共通consumerへ接続し、元○対照の同結果・資源・MAP復帰を確認。次はprimary致死でcounteraction/計算damageが残っても原commitが反撃を抑止する実行maskを閉じ、その後に特殊recipientの必要範囲と最終継続/保存/ARM統合を閉じる。固定B9 siteではなく実呼出spanのsealed leaseを検証するが、全mission CFG認証を達成したとはしない。
+
+## v17後の優先工程
+
+v17でprimary致死によるcounter HP-impact抑止を元commit源と実○対照へ合わせた。counter結果/資源処理全体を省略するのではなく、虚偽のcounter数字/HP変化だけを出さない。代表実行はHP0表示・復元・元commit・MAP方向操作まで確認した。
+
+次は最新ARM統合→代表連続戦闘/次操作→ゲーム内中断保存とcold Continue。特殊/linkや未知後続は確認済みとしないが、全campaign/全CFG証明を最低完成条件として際限なく追加しない。元結果とMAP表示を保持する方針であり、未知recipientを無表示skipへ勝手に変更する案は不採用。内部検証で実際の阻害が出たものだけ具体的に修正し、必要最低限を閉じる。物理ARM未検証と本人向け生成物の保留は別に明記する。
