@@ -1,0 +1,29 @@
+{
+  "status": "passed_focused_O2",
+  "assertions_including_reused_fixture_setup": 295,
+  "production_state_or_transition_changes": false,
+  "new_storage_members": false,
+  "guest_execution": false,
+  "source_hashes": {
+    "native_binding.cpp": "bfb46f1d5baad2aaa56fedced5af88f4e168466c8193cf6a0f562384896232ca",
+    "native_binding.h": "71dc2011a984b38c31c98d179145b71ac356365b56c9651a36e3144affcbc58b",
+    "native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "no_animation.cpp": "f2aba23587a5e8e68aeb1e4ac15595502a66426efed28b4b5062da82c54852d7",
+    "no_animation.h": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+    "test_published_calculation.cpp": "ebe0a23a09f559bbca6c22dfee686d448ac871529b8e13b9a559f7396e2d48f9"
+  },
+  "limits": [
+    "Frame full source proof must be freshly obtained for supplied RAM by runtime Sources owner",
+    "memory_owner in output binds supplied current RAM, not a newly retained historical pointer",
+    "No comprehensive suite repetition or gameplay claim"
+  ],
+  "corrected_test_harness_failures": [
+    "Initial fixture include duplicated pragma-once Sources class; removed duplicate include",
+    "Renamed unused historical main required local return-type warning suppression only around fixture include",
+    "Original route branch(false) returns false while recording original_decision; assertion corrected to existing API semantics"
+  ],
+  "ordinary_context_focused_checks": 35,
+  "bridge_owner_static": "passed",
+  "all_modes_or_full_suite_repeated": false
+}

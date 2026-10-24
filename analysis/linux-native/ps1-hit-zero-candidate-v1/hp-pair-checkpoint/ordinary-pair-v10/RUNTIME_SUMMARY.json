@@ -1,0 +1,112 @@
+{
+  "status": "generic_positive_pair_path_verified_not_unconditional_equivalence",
+  "binary_sha256": "b595470b6e84d5e7f34dfbc98c7c6ffe46ed6b0b6dc90d30c6fa5a148a53e340",
+  "source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/ordinary_pair_context.h": "071211948cffbd1fd722e5ac6278c6209b2d95ccc8645c63a8a097d0b9c9a75e",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/no_animation.h": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_binding.h": "71dc2011a984b38c31c98d179145b71ac356365b56c9651a36e3144affcbc58b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/no_animation.cpp": "f2aba23587a5e8e68aeb1e4ac15595502a66426efed28b4b5062da82c54852d7",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/ordinary_slot.h": "90f15f025c682d07102e1a53cae5079a836c1265f6d0ed6f3fe52e9955c3373b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_bridge.cpp": "84048be798a70b07c3e39a549bdb684f83f0af62235fe55f153420376d41e560",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_binding.cpp": "bfb46f1d5baad2aaa56fedced5af88f4e168466c8193cf6a0f562384896232ca"
+  },
+  "runs": {
+    "square": {
+      "exit_code": 0,
+      "one_successful_load": true,
+      "same_saved_input_and_binary": true,
+      "map_after_cursor_operation": true,
+      "metrics_recomputed": true,
+      "hp_matches_own_original_damage": true,
+      "two_numeric_displays": true,
+      "pool_and_metadata_restored": true,
+      "last_counts": {
+        "input_accept": 1,
+        "confirmed": 1,
+        "calculation": 1,
+        "branch_accept": 1,
+        "commit_complete": 1,
+        "completed": 0,
+        "sequence_reject": 0,
+        "source_reject": 729,
+        "cancelled": 731,
+        "timeline_change": 2
+      },
+      "token_failure": false,
+      "quit_response_ok": [
+        false
+      ]
+    },
+    "normal": {
+      "exit_code": 0,
+      "one_successful_load": true,
+      "same_saved_input_and_binary": true,
+      "map_after_cursor_operation": true,
+      "metrics_recomputed": true,
+      "hp_matches_own_original_damage": true,
+      "two_numeric_displays": false,
+      "pool_and_metadata_restored": false,
+      "last_counts": {
+        "input_accept": 0,
+        "confirmed": 0,
+        "calculation": 0,
+        "branch_accept": 0,
+        "commit_complete": 0,
+        "completed": 0,
+        "sequence_reject": 1,
+        "source_reject": 5726,
+        "cancelled": 5729,
+        "timeline_change": 2
+      },
+      "token_failure": false,
+      "quit_response_ok": [
+        false
+      ]
+    }
+  },
+  "comparison": {
+    "equal": {
+      "actors": false,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "same_original_outcome": false,
+    "repeated_for_matching_outcome": false,
+    "selected_resource_fields_equal": true,
+    "resource_fields": [
+      "EN",
+      "ammo_resource_row_sha256",
+      "morale",
+      "kills"
+    ],
+    "hp_matches_each_original_result": true,
+    "numbers_match_original_results": true
+  },
+  "visual": {
+    "actual_composed_frames": true,
+    "both_critical_numbers_and_hp_gauges": true,
+    "nonconsecutive_sampling": true
+  },
+  "known_failures": [
+    "Initial prototype trial ended before game load while fixed layout bounds were completed",
+    "First gameplay trial226 kept original results/commit/MAP but omitted numeric display: unrelated D0 predicates reset the context. Owned-testing-only capture fixes the lifetime bug; trial retained.",
+    "Quit busy response kept separate from exit0"
+  ],
+  "limits": [
+    "Only a representative new weapon/slot runtime and normal control; no whole-category gameplay sweep",
+    "Normal and Square original critical outcomes differed; no unconditional equivalence or RNG timing invariance claim",
+    "No result/HP/RNG edit and no repeated outcome selection",
+    "Fixed-version actor/raw/master layout bounds remain; not all versions",
+    "Full mission/CFG, whole campaign, physical device and audible sound are not proved",
+    "Old zero/guard/lethal implementations preserved but not all re-executed for this focused change",
+    "Detailed input/actor/state/hash lists remain private"
+  ]
+}

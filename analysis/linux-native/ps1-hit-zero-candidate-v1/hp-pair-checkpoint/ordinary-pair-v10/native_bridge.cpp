@@ -1,0 +1,325 @@
+#include "native_binding.h"
+#include "native_source.h"
+#include "native_notifications.h"
+#include "cpu_state.h"
+#include <cstdio>
+#include <chrono>
+#include <cstdlib>
+#include <cstring>
+#if defined(PSX_OVERLAY_DLL_BUILD) || defined(PSX_COSIM) || (defined(PSX_PGXP) && PSX_PGXP)
+#error Native branch binding requires static native without COSIM/PGXP
+#endif
+extern "C" {
+ unsigned char* memory_get_ram_ptr(void);
+ unsigned memory_get_ram_bytes(void);
+ std::uint64_t srw_visual_skip_host_timeline_serial(void);
+}
+namespace {
+using namespace srw3::native_binding;
+Binding binding;Sources sources;
+bool busy=false,reentered=false;
+constexpr const char* labels[]={"note","packet_valid","packet_invalid","source_reject","sequence_reject",
+ "input_accept","confirmed","calculation","branch_accept","commit_complete","completed","cancelled","timeline_change"};
+static_assert(sizeof(labels)/sizeof(*labels)==counter_count);
+void audit() noexcept {
+ static const bool enabled=[](){const auto* p=std::getenv("PSX_SRW_NATIVE_SKIP_AUDIT");return p&&std::strcmp(p,"1")==0;}();
+ if(!enabled)return;
+ std::fprintf(stderr,"[srw-native-skip] monotonic_seconds=%.9f",std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());const auto& c=binding.counters();
+ for(unsigned i=0;i<counter_count;++i)std::fprintf(stderr," %s=%llu",labels[i],static_cast<unsigned long long>(c[i]));
+ std::fprintf(stderr," token_failure=%s",failure_name(binding.token_failure()));
+ std::fputc('\n',stderr);std::fflush(stderr);
+}
+Frame frame(const CPUState* cpu,std::uint32_t site,bool strong) noexcept {
+ Memory m{memory_get_ram_ptr(),memory_get_ram_bytes()};const auto epoch=srw_visual_skip_host_timeline_serial();
+ return {cpu?cpu->gpr:nullptr,m,epoch,sources.check(m,epoch,site,strong)};
+}
+bool square_candidate() noexcept {
+ if(!binding.input_status().armed)return false;
+ const auto* p=memory_get_ram_ptr();if(!p||memory_get_ram_bytes()!=0x200000u)return false;
+ return p[0x1557e4]==0x80&&p[0x1557e5]==0&&p[0x1557f4]==0x80&&p[0x1557f5]==0;
+}
+bool leave(bool result,const Counters& before) noexcept {
+ busy=false;
+ if(reentered){reentered=false;sources.invalidate();binding.cancel(Failure::reentrant);result=false;}
+ const auto& now=binding.counters();
+ static Failure reported_token_failure=Failure::none;
+ const bool new_failure=binding.token_failure()!=Failure::none&&binding.token_failure()!=reported_token_failure;
+ reported_token_failure=binding.token_failure();
+ if(now[input_accept]!=before[input_accept]||now[branch_accept]!=before[branch_accept]||
+    now[commit_complete]!=before[commit_complete]||
+    new_failure||
+    (before[sequence_reject]==0&&now[sequence_reject]!=0))audit();
+ return result;
+}
+std::uint32_t site(std::uint32_t event) noexcept {
+ switch(event){
+ case SRW_VISUAL_INPUT_BEGIN:return 0x8005499cu;
+ case SRW_VISUAL_INPUT_PORT_BEGIN:return 0x800549e0u;
+ case SRW_VISUAL_INPUT_HEADER:return 0x800549fcu;
+ case SRW_VISUAL_INPUT_VALID_BRANCH:return 0x80054a14u;
+ case SRW_VISUAL_INPUT_WORD:return 0x80054a38u;
+ case SRW_VISUAL_INPUT_PUBLISH:return 0x80054bb4u;
+ case SRW_VISUAL_VM_ROOT_RESET:return 0x80069850u;
+ case SRW_VISUAL_VM_DISPATCH:return 0x80069aecu;
+ case SRW_VISUAL_VM_RETURN:return 0x80069af4u;
+ case SRW_VISUAL_CONFIRM_ENTER:return 0x8006a72cu;
+ case SRW_VISUAL_COMMIT_ENTER:return 0x800957a8u;
+ case SRW_VISUAL_COMMIT_TAIL:return 0x80095da4u;
+ default:return 0;
+ }
+}
+}
+extern "C" void srw_native_skip_note(const CPUState* cpu,std::uint32_t event,std::uint32_t a,std::uint32_t b){
+ if(busy){reentered=true;return;}busy=true;const auto before=binding.counters();
+ binding.note(frame(cpu,site(event),false),event,a,b);(void)leave(false,before);
+}
+extern "C" int srw_native_skip_confirm(const CPUState* cpu,std::uint32_t synthetic){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ const auto f=frame(cpu,0x8006a7a8u,square_candidate());
+ return leave(binding.confirm(f,synthetic,false),before)?1:0;
+}
+extern "C" int srw_native_skip_player_confirm(const CPUState* cpu){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ const auto f=frame(cpu,0x8006b6b4u,square_candidate());
+ return leave(binding.confirm(f,0,true),before)?1:0;
+}
+namespace { bool presentation_profile_supported(const Frame&); }
+extern "C" int srw_native_skip_branch(const CPUState* cpu){
+ if(busy){reentered=true;return 0;}busy=true;const auto before=binding.counters();
+ const bool testing=binding.branch_status().phase==srw3::native_no_animation::Phase::testing;
+ const auto f=frame(cpu,0x800b9efcu,testing);
+ const bool override_animation=testing&&presentation_profile_supported(f);
+ const bool decision=binding.branch(f,override_animation);
+ if(testing&&!override_animation&&binding.branch_status().original_decision)
+  std::fprintf(stderr,"[srw-map-presentation] original_branch_fallback admitted=1\n");
+ return leave(decision,before)?1:0;
+}
+
+// Fixed pre-commit presentation adapter. Original canonical 89/05 remains sole
+// game-state commit. No renderer wait opens a canonical VM dispatch receipt.
+#include "presentation.h"
+#include "combined_metadata_lease.h"
+#include "profile_admission.h"
+#include "pair_source_context.h"
+#include "lethal_defense_source_context.h"
+#include "ordinary_pair_context.h"
+#include "hit_sound_gate.h"
+#include "sound_path_proof.h"
+#include <chrono>
+namespace {
+srw3::map_presentation::Display display;
+srw3::map_presentation::CombinedMetadataLease metadata;
+srw3::map_presentation::HitSoundGate hit_sound;
+srw3::map_presentation::SoundPathProof sound_path;
+bool zero_sound_pending{};
+bool shown_zero{};
+srw3::map_presentation::PairSourceContext pair_context;
+srw3::map_presentation::WithdrawalBoundLethalDefenseContext lethal_defense_context;
+srw3::map_presentation::OrdinaryPairContext positive_pair_context;
+extern "C" void gr_vram_transfer_out(int,int,int,int,std::uint16_t*);
+std::array<std::uint16_t,86*256> metadata_cache{};
+std::array<std::uint16_t,24*16> glyph_pixels{};
+std::array<std::uint16_t,848> hit_pixels{};
+bool metadata_restoring{};
+std::array<std::uint32_t,32> presentation_regs{};
+std::uint32_t presentation_hi{},presentation_lo{};
+std::uint64_t presentation_epoch{},presentation_serial{},completed_serial{},completed_epoch{};
+unsigned shown_side=~0u;
+unsigned presentation_return{}; // 1=wait; 2=palette resolve; 3=palette shadow copy
+bool restore_palette{};
+auto presentation_started=std::chrono::steady_clock::time_point{};
+[[noreturn]] void presentation_fatal(const char* why){
+ std::fprintf(stderr,"[srw-map-presentation] fatal=%s ticks=%u\n",why,display.ticks());std::fflush(stderr);
+ std::_Exit(70); // trial process only; never fall through with live renderer owners
+}
+std::uint32_t pu(const unsigned char* p,std::uint32_t a,unsigned n=4){
+ if(!p||a<0x80000000u||a>0x80200000u-n)return 0;
+ std::uint32_t v=0;
+ for(unsigned i=0;i<n;++i)v|=std::uint32_t(p[a-0x80000000u+i])<<(8*i);
+ return v;
+}
+void read_metadata_pixels(){
+ gr_vram_transfer_out(832,0,86,256,metadata_cache.data());
+ gr_vram_transfer_out(340,224,24,16,glyph_pixels.data());
+ gr_vram_transfer_out(328,0,4,20,hit_pixels.data());
+ gr_vram_transfer_out(332,0,8,32,hit_pixels.data()+80);
+ gr_vram_transfer_out(340,0,8,32,hit_pixels.data()+336);
+ gr_vram_transfer_out(348,0,8,32,hit_pixels.data()+592);
+}
+bool zero_renderer_ready(const unsigned char* p){
+ using namespace srw3::map_presentation;
+ const bool sound=HitSoundGate::ready(p,memory_get_ram_bytes())||
+  (pair_context.active()&&SoundPathProof::ready(p,memory_get_ram_bytes()));
+ if(!sound||!srw3::native_binding::hash_equal(p+0x1c16bf,0x12,"8ad9308298277beec758ae5c310a3198821c085d6da93747ccc563403fd9a98b"))return false;
+ read_metadata_pixels();
+ const auto* cache=reinterpret_cast<const unsigned char*>(metadata_cache.data());
+ return MetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(glyph_pixels.data()),sizeof(glyph_pixels))&&
+  HitMetadataLease::validate(p,memory_get_ram_bytes(),cache,sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(hit_pixels.data()),sizeof(hit_pixels));
+}
+bool presentation_sides(const unsigned char* p,std::array<srw3::map_presentation::Side,2>& s,unsigned& count,const Frame& f,bool branch_probe=false){
+ if(branch_probe){pair_context.reset();lethal_defense_context.reset();positive_pair_context.reset();}
+ else if(pair_context.active()&&!pair_context.matches(p,memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation]))return false;
+ if(!branch_probe&&lethal_defense_context.active()&&
+    (!lethal_defense_context.matches(p,memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation])||
+     !lethal_defense_context.matches_withdrawal(binding.completed_withdrawal({p,memory_get_ram_bytes()}))))return false;
+ if(!branch_probe&&positive_pair_context.active()&&!positive_pair_context.matches(p,memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],binding.published_calculation(f)))return false;
+ if(!p||memory_get_ram_bytes()!=0x200000)return false;
+ const auto actors=pu(p,0x8013bd28),raw=pu(p,0x8013bd34);
+ if(actors<0x80000000||actors>0x801ff000||raw<0x80000000||raw>0x801fe200)return false;
+ for(unsigned i=0;i<2;++i){
+  const auto actor=pu(p,0x8013bffc+(1-i),1),row=actors+16*actor;
+  if(actor==0xff||pu(p,row+8,1)!=0xff||(pu(p,row+4)&4))return false;
+  const auto robot=pu(p,row+2,1),r=raw+30*robot;
+  s[i]={static_cast<std::uint16_t>(actor),static_cast<std::uint16_t>(pu(p,i?0x8013c10a:0x8013c112,2)),static_cast<std::uint16_t>(pu(p,r+0x16,2)),r};
+ }
+ using namespace srw3::map_presentation;
+ ResultProfile profile{{static_cast<std::uint16_t>(pu(p,0x8013c0ac,1)),static_cast<std::uint16_t>(pu(p,0x8013c0ad,1))},
+  {static_cast<std::uint16_t>(pu(p,0x8013c110,2)),static_cast<std::uint16_t>(pu(p,0x8013c108,2))},
+  {s[0].damage,s[1].damage},{s[0].hp,s[1].hp}};
+ const auto published=binding.published_calculation(f);
+ const bool ordinary=branch_probe?positive_pair_context.capture(p,memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],published):positive_pair_context.active();
+ auto a=ordinary?positive_pair_context.admit():admit_profile(profile);
+ if(a.profile==Profile::unsupported){
+  const auto candidate=admit_profile(profile,true);
+  // First integration handles only a primary zero followed by positive counter.
+  // Later/both zero requires separate sound-slot lifetime evidence.
+  if(candidate.profile!=Profile::unsupported&&candidate.zero_mask==1&&zero_renderer_ready(p))a=candidate;
+  else {
+   const auto epoch=srw_visual_skip_host_timeline_serial();
+   const auto& counters=binding.counters();
+   const auto owner=binding.input_status();
+   const bool owner_ok=owner.locked&&owner.phase==srw3::ps1_input::Phase::confirmed&&owner.token.confirmed_owner&&owner.token.timeline.epoch==epoch;
+   const bool lethal=branch_probe?owner_ok&&lethal_defense_context.capture(p,memory_get_ram_bytes(),epoch,counters[confirmed],counters[calculation],owner.token.timeline.root,owner.token.serial):lethal_defense_context.active();
+   if(lethal){a=lethal_defense_context.admit();}
+   else {
+   if(branch_probe){
+    if(!pair_context.capture(p,memory_get_ram_bytes(),epoch,counters[confirmed],counters[calculation]))return false;
+   }else if(!pair_context.matches(p,memory_get_ram_bytes(),epoch,counters[confirmed],counters[calculation]))return false;
+   a=pair_context.admit(false);
+   if(a.profile==Profile::unsupported){
+    if(!zero_renderer_ready(p))return false;
+    a=pair_context.admit(true);
+   }
+   if(a.profile==Profile::unsupported)return false;
+   }
+  }
+ }
+ count=a.sides;
+ return s[0].actor!=s[1].actor&&s[0].raw!=s[1].raw;
+}
+bool presentation_profile_supported(const Frame& f){
+ std::array<srw3::map_presentation::Side,2> sides{};unsigned count{};
+ return presentation_sides(memory_get_ram_ptr(),sides,count,f,true);
+}
+void wait_frame(CPUState* cpu){presentation_return=1;cpu->gpr[2]=0;cpu->pc=0x80069af4;}
+void call_hit_sound(CPUState* cpu){
+ const auto* p=memory_get_ram_ptr();const auto n=memory_get_ram_bytes();
+ if(srw3::map_presentation::HitSoundGate::ready(p,n)){
+  if(!hit_sound.begin(p,n))presentation_fatal("hit_sound_slot_not_free");
+ }else if(!pair_context.active()||!sound_path.begin(p,n,srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],cpu->gpr[29]))presentation_fatal("hit_sound_path_not_owned");
+ std::copy(cpu->gpr,cpu->gpr+32,presentation_regs.begin());presentation_hi=cpu->hi;presentation_lo=cpu->lo;
+ presentation_return=4;cpu->gpr[4]=0;cpu->gpr[5]=15;cpu->gpr[6]=124;cpu->gpr[7]=124;
+ cpu->gpr[31]=0x80069af4;cpu->pc=0x80056db8;
+}
+void call_palette(CPUState* cpu,bool restore){
+ std::copy(cpu->gpr,cpu->gpr+32,presentation_regs.begin());presentation_hi=cpu->hi;presentation_lo=cpu->lo;
+ restore_palette=restore;presentation_return=2;
+ cpu->gpr[4]=restore?0x30:0x31;cpu->gpr[5]=restore?0xe2:0;cpu->gpr[31]=0x80069af4;cpu->pc=0x8005fd10;
+}
+}
+extern "C" void srw_map_sound_block(const CPUState* cpu,std::uint32_t pc){
+ if(!sound_path.active())return;
+ const auto* p=memory_get_ram_ptr();const auto n=memory_get_ram_bytes();
+ const auto e=srw_visual_skip_host_timeline_serial(),r=binding.counters()[confirmed],c=binding.counters()[calculation];
+ if(!cpu||presentation_return!=4||!pair_context.matches(p,n,e,r,c)||!sound_path.observe(p,n,e,r,c,cpu->gpr,pc))presentation_fatal("sound_allocator_path_changed");
+}
+extern "C" int srw_map_before_dispatch(CPUState* cpu){
+ if(!cpu)return 0;
+ const auto serial=binding.counters()[confirmed],epoch=srw_visual_skip_host_timeline_serial();
+ if(pair_context.active()&&(display.active()||metadata_restoring)&&
+    !pair_context.matches(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,serial,binding.counters()[calculation]))presentation_fatal("pair_source_identity_changed");
+ if(lethal_defense_context.active()&&(display.active()||metadata_restoring)&&
+    (!lethal_defense_context.matches(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,serial,binding.counters()[calculation])||
+     !lethal_defense_context.matches_withdrawal(binding.completed_withdrawal({memory_get_ram_ptr(),memory_get_ram_bytes()}))))presentation_fatal("lethal_defense_source_identity_changed");
+ if(positive_pair_context.active()&&(display.active()||metadata_restoring)&&
+    !positive_pair_context.matches(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,serial,binding.counters()[calculation],binding.published_calculation(frame(cpu,0x80069aec,false))))presentation_fatal("positive_pair_source_identity_changed");
+ if(metadata_restoring){
+  if(epoch!=presentation_epoch||serial!=presentation_serial)presentation_fatal("metadata_restore_identity");
+  metadata_restoring=false;completed_serial=serial;completed_epoch=epoch;pair_context.reset();lethal_defense_context.reset();positive_pair_context.reset();
+  std::fprintf(stderr,"[srw-map-presentation] metadata_restored frame_boundary=1 normal_commit_next=1\n");return 0;
+ }
+ if(!display.active()&&!binding.presentation_ready(frame(cpu,0x80069aec,false)))return 0;
+ if(!display.active()&&completed_serial==serial&&completed_epoch==epoch)return 0;
+ if(display.active()&&(epoch!=presentation_epoch||serial!=presentation_serial))presentation_fatal("identity_changed");
+ using srw3::map_presentation::Step;
+ Step action;
+ if(!display.active()){
+  std::array<srw3::map_presentation::Side,2>s{};unsigned side_count{};
+  if(!presentation_sides(memory_get_ram_ptr(),s,side_count,frame(cpu,0x80069aec,false))){
+   completed_serial=serial;completed_epoch=epoch;
+   std::fprintf(stderr,"[srw-map-presentation] unsupported_narrow_profile ordinary_active=%u receipt_valid=%u\n",positive_pair_context.active()?1u:0u,binding.published_calculation(frame(cpu,0x80069aec,false)).valid?1u:0u);return 0;
+  }
+  read_metadata_pixels();
+  if(!metadata.begin(memory_get_ram_ptr(),memory_get_ram_bytes(),reinterpret_cast<const unsigned char*>(metadata_cache.data()),sizeof(metadata_cache),reinterpret_cast<const unsigned char*>(glyph_pixels.data()),sizeof(glyph_pixels),s[0].damage==0,reinterpret_cast<const unsigned char*>(hit_pixels.data()),sizeof(hit_pixels))){
+   if(metadata.active())presentation_fatal("metadata_partial_rollback");
+   completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] metadata_rejected\n");return 0;
+  }
+  action=display.start(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch,s,side_count);
+  if(action==Step::reject){if(!metadata.restore())presentation_fatal("metadata_admission_restore");completed_serial=serial;completed_epoch=epoch;std::fprintf(stderr,"[srw-map-presentation] admission_rejected\n");return 0;}
+  hit_sound=srw3::map_presentation::HitSoundGate{};sound_path=srw3::map_presentation::SoundPathProof{};zero_sound_pending=s[0].damage==0;
+  if(pair_context.active())std::fprintf(stderr,"[srw-map-presentation] bounded_pair_source_identity profile=getter_tomahawk_graf_melee_v1 epoch=%llu receipt=%llu calculation=%llu\n",static_cast<unsigned long long>(epoch),static_cast<unsigned long long>(serial),static_cast<unsigned long long>(binding.counters()[calculation]));
+  if(lethal_defense_context.active())std::fprintf(stderr,"[srw-map-presentation] bounded_lethal_defense_source_identity profile=dratsche_gm_known_withdrawal_v3 epoch=%llu receipt=%llu calculation=%llu\n",static_cast<unsigned long long>(epoch),static_cast<unsigned long long>(serial),static_cast<unsigned long long>(binding.counters()[calculation]));
+  if(positive_pair_context.active())std::fprintf(stderr,"[srw-map-presentation] ordinary_calculated_pair profile=positive_nonlethal_v1 epoch=%llu receipt=%llu calculation=%llu\n",static_cast<unsigned long long>(epoch),static_cast<unsigned long long>(serial),static_cast<unsigned long long>(binding.counters()[calculation]));
+  shown_zero=false;shown_side=~0u;presentation_epoch=epoch;presentation_serial=serial;presentation_started=std::chrono::steady_clock::now();
+  std::fprintf(stderr,"[srw-map-presentation] begin profile=%s monotonic_seconds=%.9f\n",side_count==2?"two_nonlethal_hits":(s[0].damage==s[0].hp?"single_lethal_no_counter":"single_guard_no_counter"),std::chrono::duration<double>(presentation_started.time_since_epoch()).count());
+ }else{
+  if(!metadata.unchanged())presentation_fatal("metadata_changed");
+  if(!binding.presentation_ready(frame(cpu,0x80069aec,false)))presentation_fatal("canonical_boundary_changed");
+  action=display.tick(memory_get_ram_ptr(),memory_get_ram_bytes(),epoch);
+ }
+ if(action==Step::fatal)presentation_fatal(display.reason());
+ if(display.active()&&display.zero_seen()&&!shown_zero){
+  shown_zero=true;std::fprintf(stderr,"[srw-map-presentation] zero_hit_root_seen side=%u number_gauge_for_zero=0\n",display.side());
+ }
+ if(display.active()&&display.number_seen()&&display.side()<2&&shown_side!=display.side()){
+  shown_side=display.side();std::fprintf(stderr,"[srw-map-presentation] number_root_seen side=%u monotonic_seconds=%.9f\n",shown_side,std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count());
+ }
+ if(action==Step::done){
+  std::fprintf(stderr,"[srw-map-presentation] task_pool_snapshot_restored bytes=2560 exact_entry_snapshot=1\n");
+  if(!metadata.restore())presentation_fatal("metadata_retired_restore");
+  metadata_restoring=true;
+  auto seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-presentation_started).count();
+  std::fprintf(stderr,"[srw-map-presentation] retired ticks=%u display_seconds=%.6f normal_commit_next=0\n",display.ticks(),seconds);wait_frame(cpu);return 1;
+ }
+ if(zero_sound_pending){zero_sound_pending=false;call_hit_sound(cpu);return 1;}
+ if(action==Step::palette_prepare||action==Step::palette_restore)call_palette(cpu,action==Step::palette_restore);
+ else wait_frame(cpu);
+ return 1;
+}
+// 0 normal receipt; 1 bypass receipt and execute original zero-result unwind;
+// 2 continue the fixed palette helper CPS call before unwinding.
+extern "C" int srw_map_after_return(CPUState* cpu){
+ if(!presentation_return)return 0;
+ if(srw_visual_skip_host_timeline_serial()!=presentation_epoch)presentation_fatal("palette_epoch_changed");
+ if(presentation_return==1){presentation_return=0;return 1;}
+ if(presentation_return==4){
+  const bool path=sound_path.active();
+  if(path&&(cpu->gpr[31]!=0x80069af4||!pair_context.matches(memory_get_ram_ptr(),memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation])))presentation_fatal("sound_allocator_return_identity");
+  const bool accepted=path?sound_path.complete(memory_get_ram_ptr(),memory_get_ram_bytes(),srw_visual_skip_host_timeline_serial(),binding.counters()[confirmed],binding.counters()[calculation],cpu->gpr[29],cpu->gpr[2]):hit_sound.complete(memory_get_ram_ptr(),memory_get_ram_bytes(),cpu->gpr[2]);
+  if(cpu->gpr[29]!=presentation_regs[29]||!accepted)presentation_fatal("hit_sound_request_return");
+  if(path)std::fprintf(stderr,"[srw-map-presentation] sound_allocator_attested slot=%u one_original_request=1\n",sound_path.selected());
+  std::copy(presentation_regs.begin(),presentation_regs.end(),cpu->gpr);cpu->hi=presentation_hi;cpu->lo=presentation_lo;
+  cpu->gpr[2]=0;presentation_return=0;
+  std::fprintf(stderr,"[srw-map-presentation] hit_sound_request_returned accepted_path=1 audible_unverified=1\n");return 1;
+ }
+ if(presentation_return==2){
+  const auto resolved=cpu->gpr[2];if(resolved<0x80000000||resolved>0x80200000u-(restore_palette?2u:32u))presentation_fatal("palette_pointer");
+  cpu->gpr[4]=restore_palette?0x1102:0x1100;cpu->gpr[5]=resolved;cpu->gpr[6]=restore_palette?1:0x10;
+  cpu->gpr[31]=0x80069af4;cpu->pc=0x8005f84c;presentation_return=3;return 2;
+ }
+ if(cpu->gpr[29]!=presentation_regs[29])presentation_fatal("palette_stack_return");
+ std::copy(presentation_regs.begin(),presentation_regs.end(),cpu->gpr);cpu->hi=presentation_hi;cpu->lo=presentation_lo;
+ cpu->gpr[2]=0;presentation_return=0;
+ if(!display.palette_done(restore_palette))presentation_fatal(display.reason());
+ return 1;
+}

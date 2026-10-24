@@ -1,0 +1,35 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v10_ownedcontext_candidate",
+  "sha256": "b595470b6e84d5e7f34dfbc98c7c6ffe46ed6b0b6dc90d30c6fa5a148a53e340",
+  "size": 76028808,
+  "v10_baseline_sha256": "e10579ef68a0b902f68a7253e4de6395c7c9c54a0130819bba263b65c5a7dec1",
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v10_tus": [
+    "native_binding",
+    "native_source",
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_bridge.cpp": "84048be798a70b07c3e39a549bdb684f83f0af62235fe55f153420376d41e560"
+  },
+  "protected_unchanged_count": 693,
+  "limits": [
+    "build only; no runtime success inferred",
+    "all v10 production content except bridge context gate and observation logging retained unchanged",
+    "no generated/game payload allowed in Git recipe"
+  ],
+  "final_source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/ordinary_pair_context.h": "071211948cffbd1fd722e5ac6278c6209b2d95ccc8645c63a8a097d0b9c9a75e",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/no_animation.h": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_binding.h": "71dc2011a984b38c31c98d179145b71ac356365b56c9651a36e3144affcbc58b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/no_animation.cpp": "f2aba23587a5e8e68aeb1e4ac15595502a66426efed28b4b5062da82c54852d7",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/ordinary_slot.h": "90f15f025c682d07102e1a53cae5079a836c1265f6d0ed6f3fe52e9955c3373b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_bridge.cpp": "84048be798a70b07c3e39a549bdb684f83f0af62235fe55f153420376d41e560",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/native_binding.cpp": "bfb46f1d5baad2aaa56fedced5af88f4e168466c8193cf6a0f562384896232ca"
+  },
+  "reproduction": "build_candidate.py rebuilds all four final candidate TUs from verified v9 baseline; historical intermediate builds are not required"
+}
