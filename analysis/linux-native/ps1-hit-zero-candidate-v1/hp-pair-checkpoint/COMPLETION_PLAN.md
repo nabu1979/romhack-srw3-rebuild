@@ -46,3 +46,5 @@ v11では同じreceiptを正・非致死guardへ共通化し、数字/HP・復�
 v17でprimary致死によるcounter HP-impact抑止を元commit源と実○対照へ合わせた。counter結果/資源処理全体を省略するのではなく、虚偽のcounter数字/HP変化だけを出さない。代表実行はHP0表示・復元・元commit・MAP方向操作まで確認した。
 
 次は最新ARM統合→代表連続戦闘/次操作→ゲーム内中断保存とcold Continue。特殊/linkや未知後続は確認済みとしないが、全campaign/全CFG証明を最低完成条件として際限なく追加しない。元結果とMAP表示を保持する方針であり、未知recipientを無表示skipへ勝手に変更する案は不採用。内部検証で実際の阻害が出たものだけ具体的に修正し、必要最低限を閉じる。物理ARM未検証と本人向け生成物の保留は別に明記する。
+
+最新v17のx86回帰は[連続・保存/cold回帰](post-v17-regression/README.md)で閉じた。1回の初期load以後reloadなし2戦→撤退後次□→次player MAP/メニュー→新規私的カード中断保存、別processの通常Continue→方向/メニュー/取消を確認。意味的永続値は一致し、元保存仕様に整合する撤退機ammo差1件をraw=falseのまま保持。次の依存工程はARM工具再取得承認と最新統合であり、追加x86ケース探索を完成条件にしない。
