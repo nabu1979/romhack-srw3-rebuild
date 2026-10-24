@@ -1,0 +1,33 @@
+{
+  "schema": "srw-kai-chd-artifact-verified-v1",
+  "artifact": "SRW3_UI_20261024_CHD8M_skip_prologue6x_Kai_v1.chd",
+  "bytes": 347573632,
+  "sha256": "5e40205a81bff4f62af47df7baabcb2fbfb084f3301fc7d77749e59bc873fdb1",
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "core_sha256": "8f86991d69f8bc93c3a5969f079c81eb8c0619fb9f531b193b695503ea178720",
+  "wrapper_sha256": "78ea2b65ce1127522a0368b52a755ccd6db9bc7efa63ed9abe3ffa91e9d23087",
+  "candidate_bin_sha256": "539eea3f6bc91972a84d4559daa844fcdb4e2d0b91391b51ddc5aa2bf38a0ade",
+  "modified_raw_sector_count": 40,
+  "baseline_comparison": {
+    "schema": "srw-kai-media-delta-v1",
+    "baseline_chd_sha256": "498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e",
+    "changed_files": [
+      "SLPS_025.30",
+      "WRAP.EXE"
+    ],
+    "boot_changed_bytes": 1,
+    "wrapper_changed_bytes": 4,
+    "wrapper_difference_only_regenerated_body_crc": true,
+    "all_other_files_equal": true,
+    "core_equal": true,
+    "runtime_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_previous_chd_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "upload_performed": false,
+  "distribution_deferred_by_user": true
+}
