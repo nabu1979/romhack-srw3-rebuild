@@ -1,64 +1,86 @@
 {
   "scope": "Candidate adoption evidence matrix, not full project completion",
-  "as_of_utc": "2026-10-23T22:47:00Z",
-  "candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
+  "as_of_utc": "2026-10-24T00:06:00Z",
   "items": [
     {
       "condition": "Exact pair zero hit and positive counter display, pool/metadata restoration",
       "status": "passed_bounded",
-      "evidence": "runs108-111,116-117"
+      "evidence": "runs108-111,116-117",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Same-process reload epoch rearming",
       "status": "passed_bounded",
-      "evidence": "runs116-117"
+      "evidence": "runs116-117",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Same-epoch next unsupported battle fallback and commit",
       "status": "passed_bounded",
-      "evidence": "run118"
+      "evidence": "run118",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Selected actor byte3 bit1 difference source attribution",
       "status": "supported_by_static_source_and_snapshots",
-      "evidence": "writer800762B8..E8, renderer80078E38..44/80078FC8..D4; run117 selectedactor1 and blinkcounter"
+      "evidence": "writer800762B8..E8, renderer80078E38..44/80078FC8..D4; run117 selectedactor1 and blinkcounter",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Zero battle to whole enemy phase and next player MAP operation",
       "status": "passed_observed_phase_path",
-      "evidence": "run144 initialzero→11originalcommits sameepoch→bothwithdrawals→turn7playerMAP withnormalcursor/unitmenu/phasemenu/cancel; exit0; fourpool+metadatarestores; no wholephaseCircle/RNG equivalence"
+      "evidence": "run144 initialzero\u219211originalcommits sameepoch\u2192bothwithdrawals\u2192turn7playerMAP withnormalcursor/unitmenu/phasemenu/cancel; exit0; fourpool+metadatarestores; no wholephaseCircle/RNG equivalence",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Second exact zero display in same epoch after natural progression",
       "status": "not_verified_current_branch_actor_withdrawn",
-      "requirement": "run144 originalcombat withdraws Getter atHP0; cannot test samepair again on thisbranch without separatelegitimate setup; no resurrection/HP/result edits"
+      "requirement": "run144 originalcombat withdraws Getter atHP0; cannot test samepair again on thisbranch without separatelegitimate setup; no resurrection/HP/result edits",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
-      "condition": "Latest candidate in-game save and cold-load continuation",
+      "condition": "Historical v4 in-game save and cold-load continuation",
       "status": "passed_bounded_suspend_save_cold_continue",
       "limits": "Not numbered scenario-save; no allRAM equality",
-      "evidence": "runs145-146; noPST coldboot Continue, turn7/17actor persistentfields/resources and MAPcontrols; withdrawn ammo false source-consistent omission"
+      "evidence": "runs145-146; noPST coldboot Continue, turn7/17actor persistentfields/resources and MAPcontrols; withdrawn ammo false source-consistent omission",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "All combat types, all future RNG/campaign states",
       "status": "not_verified",
-      "limits": "Unsupported profile falls back, not all-skips completion"
+      "limits": "Unsupported profile falls back, not all-skips completion",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
-      "condition": "ARM64 PortMaster final-user trial of this latest candidate",
+      "condition": "Physical ARM64 PortMaster validation",
       "status": "not_verified",
-      "limits": "ARM64 fresh build and bounded QEMU HP10/11 Circle/Square plus suspend-save cold Continue passed; owner trial ZIP saved and verified. Physical PortMaster hardware/user acceptance remains not verified; see ../../checkpoints/arm64-v4-20261021/preparation/README.md."
+      "limits": "Historical v4 ARM64 build/QEMU and saved owner ZIP are not v6 ARM/device proof. Physical verification remains unverified.",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6",
+      "policy": "Not a user-action blocker for current implementation; no user trial request/new owner package before feature completion"
     },
     {
       "condition": "Isolated SE audibility and physical audio",
-      "status": "deferred_by_user"
+      "status": "deferred_by_user",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
     },
     {
       "condition": "Pure Machine consecutive owner contract without guest fixtures",
       "status": "passed_synthetic_host_only",
-      "evidence": "b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json: 16 ordered pairs, 75174 checks in O2/UBSan/ASan; no production change; not second real-game zero proof"
+      "evidence": "b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json: 16 ordered pairs, 75174 checks in O2/UBSan/ASan; no production change; not second real-game zero proof",
+      "evidence_generation": "inherited pre-v6 record; status unchanged, not implicitly rerun on v6"
+    },
+    {
+      "condition": "Exact lethal Defense single-side display, withdrawal continuation and next Square commit",
+      "status": "passed_bounded",
+      "evidence": "lethal-defense-v6/RUNTIME_SUMMARY.json and HOST_SUMMARY.json",
+      "evidence_generation": "v6 same-binary Circle/Square",
+      "limits": "Selected actors/resources/flags/damage equal; result_records false due presentation scratch. Second commit observed; following prelude is not ready-prompt proof."
     }
   ],
   "decision": "Do not equate checkpoint, bounded candidate validation, or no crash with full project completion; no unconditional profile relaxation.",
-  "latest_continuation_candidate_sha256": "7b34ae0cb8df86cc007b91279670af626aa0814daad6f07561e114f46fa2401d"
+  "historical_candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
+  "historical_continuation_candidate_sha256": "7b34ae0cb8df86cc007b91279670af626aa0814daad6f07561e114f46fa2401d",
+  "latest_candidate_sha256": "43b69ba437e3112d9844b26fed24f67b4dc199bf630df67ff5de6c791da02778",
+  "latest_candidate": "lethal-defense-v6",
+  "publication_scope": "Self-authored sources and aggregate evidence only; no detailed private input/state payload resubmission"
 }

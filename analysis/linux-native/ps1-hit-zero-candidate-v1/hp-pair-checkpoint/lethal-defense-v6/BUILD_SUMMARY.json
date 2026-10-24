@@ -1,0 +1,21 @@
+{
+  "binary_sha256": "43b69ba437e3112d9844b26fed24f67b4dc199bf630df67ff5de6c791da02778",
+  "binary_bytes": 76023744,
+  "authored_source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v6/native_bridge.cpp": "ab4e30179335afbbac0911a5b6c5ef8d1bc7de7a768cf7f465ea9708799d77a6",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v6/lethal_defense_source_context.h": "7569fddf766e7fa6f23f1517712dc8c10b12e8ccb437f085b0ec3a68f7f8600c"
+  },
+  "rebuilt_tu_count": 1,
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "protected_files_unchanged_count": 488,
+  "ELF_machine": "x86_64",
+  "native_map_hooks_exactly_once": true,
+  "missing_dependencies": false,
+  "execution_companion_matches": true,
+  "limits": [
+    "Build validation is separate from runtime tests",
+    "No private input/state metadata included"
+  ]
+}

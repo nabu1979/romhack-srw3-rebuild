@@ -1,0 +1,93 @@
+{
+  "modes": [
+    "O2",
+    "UBSan",
+    "ASan"
+  ],
+  "host_tests": {
+    "context": {
+      "o2": {
+        "passed": true,
+        "checks": 5012
+      },
+      "ubsan": {
+        "passed": true,
+        "checks": 5012
+      },
+      "asan": {
+        "passed": true,
+        "checks": 5012
+      }
+    },
+    "binding": {
+      "o2": {
+        "passed": true,
+        "checks": 22927
+      },
+      "ubsan": {
+        "passed": true,
+        "checks": 22927
+      },
+      "asan": {
+        "passed": true,
+        "checks": 22927
+      }
+    },
+    "machine": {
+      "o2": {
+        "passed": true,
+        "checks": 75174
+      },
+      "ubsan": {
+        "passed": true,
+        "checks": 75174
+      },
+      "asan": {
+        "passed": true,
+        "checks": 75174
+      }
+    }
+  },
+  "legacy_regressions": {
+    "profile_admission": {
+      "o2": {
+        "passed": true
+      },
+      "ubsan": {
+        "passed": true
+      },
+      "asan": {
+        "passed": true
+      },
+      "cases_per_mode": 716800
+    },
+    "task_pool_lease": {
+      "o2": {
+        "passed": true
+      },
+      "ubsan": {
+        "passed": true
+      },
+      "asan": {
+        "passed": true
+      },
+      "flag_values_per_mode": 65536,
+      "byte_patterns_per_mode": 256
+    },
+    "hit_sound_gate": {
+      "o2": {
+        "passed": true
+      },
+      "ubsan": {
+        "passed": true
+      },
+      "asan": {
+        "passed": true
+      }
+    }
+  },
+  "limits": [
+    "host assertions are not game/device proof",
+    "private fixture values and state hashes omitted"
+  ]
+}

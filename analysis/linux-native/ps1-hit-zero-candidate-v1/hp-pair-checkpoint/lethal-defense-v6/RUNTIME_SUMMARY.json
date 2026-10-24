@@ -1,0 +1,96 @@
+{
+  "scope": "exact lethal Defense presentation and fixed withdrawal continuation; aggregate evidence only",
+  "binary_sha256": "43b69ba437e3112d9844b26fed24f67b4dc199bf630df67ff5de6c791da02778",
+  "source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v6/native_bridge.cpp": "ab4e30179335afbbac0911a5b6c5ef8d1bc7de7a768cf7f465ea9708799d77a6",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v6/lethal_defense_source_context.h": "7569fddf766e7fa6f23f1517712dc8c10b12e8ccb437f085b0ec3a68f7f8600c"
+  },
+  "all_authored_sources_unchanged": true,
+  "retained_build_files_unchanged_count": 488,
+  "runs": {
+    "square": {
+      "exit_code": 0,
+      "one_successful_initial_load": true,
+      "snapshot_recomputed": true,
+      "candidate_audit_present": true,
+      "last_candidate_counts": {
+        "input_accept": 2,
+        "confirmed": 2,
+        "calculation": 2,
+        "branch_accept": 2,
+        "commit_complete": 2,
+        "completed": 1,
+        "sequence_reject": 0,
+        "source_reject": 7597,
+        "cancelled": 7599,
+        "timeline_change": 2
+      },
+      "candidate_failure_observed": false,
+      "presentation_begin_count": 2,
+      "pool_restore_count": 2,
+      "metadata_restore_count": 2,
+      "quit_response_ok": [
+        false
+      ],
+      "controls_unchanged_during_collection": true
+    },
+    "normal": {
+      "exit_code": 0,
+      "one_successful_initial_load": true,
+      "snapshot_recomputed": true,
+      "candidate_audit_present": true,
+      "last_candidate_counts": {
+        "input_accept": 0,
+        "confirmed": 0,
+        "calculation": 0,
+        "branch_accept": 0,
+        "commit_complete": 0,
+        "completed": 0,
+        "sequence_reject": 1,
+        "source_reject": 20581,
+        "cancelled": 20584,
+        "timeline_change": 2
+      },
+      "candidate_failure_observed": false,
+      "presentation_begin_count": 0,
+      "pool_restore_count": 0,
+      "metadata_restore_count": 0,
+      "quit_response_ok": [
+        false
+      ],
+      "controls_unchanged_during_collection": true
+    }
+  },
+  "comparison": {
+    "same_binary": true,
+    "same_initial_input_verified_privately": true,
+    "stable_after_cursor_selected_actor_count": 11,
+    "equal": {
+      "actors": true,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "all_selected_metrics_equal": false,
+    "raw_actor_rows_equal": true,
+    "result_flags_damage_equal": true,
+    "result_scratch_only_difference": true
+  },
+  "next_battle_boundary": "Square second original commit observed; final next prelude snapshot is not proof of a ready next prompt",
+  "known_failures": [
+    "Initial context weapon-slot offset assumption corrected from32 to34 before reviewed build; failed capture retained privately.",
+    "External helper connection refused because exec-local namespace; not a game/runtime failure.",
+    "quit response and actual process exit are reported separately."
+  ],
+  "limits": [
+    "No full RAM/RNG/general campaign equality claim",
+    "No physical device/audio confirmation",
+    "No new owner package until completion; internal builds/checkpoints continue",
+    "Detailed private input/state/actor/hash lists are intentionally not published and must not be resubmitted under a renamed payload"
+  ]
+}
