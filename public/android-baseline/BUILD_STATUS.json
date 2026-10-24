@@ -1,5 +1,5 @@
 {
-  "status": "v4_menu_signed_local_delivery_pending",
+  "status": "v4_menu_signed_saved_and_stopped",
   "apk_generated": true,
   "android_runtime_verified": false,
   "java_api_compile": {
@@ -150,7 +150,10 @@
     "same_signing_certificate": true,
     "separate_game_process": true,
     "normal_sdl_teardown_before_process_exit": true,
-    "external_delivery": "pending_specific_approval",
-    "fps_issue_resolved": false
+    "external_delivery": "verified_private_agent_work",
+    "fps_issue_resolved": false,
+    "full_byte_readback_verified": true,
+    "old_versions_retained": true,
+    "further_feature_work": "stopped"
   }
 }
