@@ -1,0 +1,28 @@
+{
+  "schema": "android-moved-attack-v31-focused-1",
+  "limited_production_change": "three caller predicates plus shared exact-two-caller helper",
+  "unchanged_header_abi": true,
+  "source_pins_unchanged": true,
+  "binding_checks": 1081,
+  "machine_checks": 8,
+  "mode": "O2 -Wall -Wextra -Werror",
+  "exit_code": 0,
+  "old_same_test_exit": 1,
+  "synthetic_only": true,
+  "new_runtime_verified": false,
+  "production_sha256": {
+    "native_binding.cpp": "b8a2fb96d73b90331ec14d1110599d9b7609f21ef797f96d535336cd31717718",
+    "native_binding.h": "3ca59b577b484b119f17dd001a3d866ceaf0e4908f0f949ffebeda0810415730",
+    "native_input.cpp": "e28f47256164ff55c46b8086b8a2f497a667b2e75167ffe40eef9b0fb25c70f2",
+    "native_input.h": "43fc37f4501537afc27e94d680225d154029d23638ff9913a307edb0fec5c2df",
+    "no_animation.cpp": "488b26602084463b169068a6dba9542b37f1e5c733ff565ba6c7a43abaaff14d",
+    "no_animation.h": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+    "player_callers.h": "f54fa774dc13948a5f65b66a091fc023ae98e3a7c8238fd3c4641ba0d23ff790"
+  },
+  "test_sha256": {
+    "binding_fixture.h": "7447686f8b6d16044a1d41e37e3cebd421a9220cd6c24937b31c93a844a5d2ee",
+    "test_player_callers.cpp": "31e189b1310ce7fa793f7a1f1cd2d5a200e4171c80d9e7f78c582912cfd2ae6d",
+    "test_machine_callers.cpp": "08f5db26c38a42a258a5219bbed34a88e00c182e03803b5a52cd9d0ff06f3510",
+    "run_focused.sh": "ca1c2e90b3d6949cdbb169f21e8f1d45eb1f88cecd3d7dfb1d94999d3a1b669c"
+  }
+}

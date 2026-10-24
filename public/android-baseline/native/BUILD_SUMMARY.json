@@ -397,5 +397,67 @@
       "timing is partial wall intervals, not CPU utilization or 100% decomposition",
       "audio algorithm, game cadence and nearest rendering unchanged"
     ]
+  },
+  "android_v8_moved_attack": {
+    "schema": "android-v8-moved-attack-native-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318086584,
+      "sha256": "e62539efff176d5aa1f27c3404752a6fc01d03d50d25f122fa9196a7a5a6bca1",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "compile_and_ELF_audit_pass": true,
+    "five_candidate_TUs_plus_JNI": true,
+    "source_pins": {
+      "native_binding.cpp": {
+        "old": "eff1cc22442fda794ba8ae93ff11cf5e70f6d7e32ca7760f7fc8ad36d5bb470b",
+        "new": "b8a2fb96d73b90331ec14d1110599d9b7609f21ef797f96d535336cd31717718"
+      },
+      "native_binding.h": {
+        "old": "3ca59b577b484b119f17dd001a3d866ceaf0e4908f0f949ffebeda0810415730",
+        "new": "3ca59b577b484b119f17dd001a3d866ceaf0e4908f0f949ffebeda0810415730"
+      },
+      "native_input.cpp": {
+        "old": "2ab5cecd57008ad5a32e3687cff8a409773d0bf6ecdc09f00ed3a653a982be23",
+        "new": "e28f47256164ff55c46b8086b8a2f497a667b2e75167ffe40eef9b0fb25c70f2"
+      },
+      "native_input.h": {
+        "old": "43fc37f4501537afc27e94d680225d154029d23638ff9913a307edb0fec5c2df",
+        "new": "43fc37f4501537afc27e94d680225d154029d23638ff9913a307edb0fec5c2df"
+      },
+      "no_animation.cpp": {
+        "old": "b7c0bf32f7ad55d3fd960ec3f038054ff9063ab11986bd56d52d82d2de06c683",
+        "new": "488b26602084463b169068a6dba9542b37f1e5c733ff565ba6c7a43abaaff14d"
+      },
+      "no_animation.h": {
+        "old": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+        "new": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8"
+      },
+      "player_callers.h": {
+        "old": null,
+        "new": "f54fa774dc13948a5f65b66a091fc023ae98e3a7c8238fd3c4641ba0d23ff790"
+      }
+    },
+    "revision": "android-v25-v8-moved-attack",
+    "other_candidate_bytes_unchanged": true,
+    "protected_objects_and_sources_count": 724,
+    "v7_preserved": true,
+    "v30_window_hook_export_exact_once": true,
+    "SDL_cpp_unchanged": true,
+    "audio_graphics_phase_timing_unchanged": true,
+    "device_validation_pending": true,
+    "runtime_evidence": "x86 run271 moved-caller skip accepted, commit/MAP and comparison against run270; not Android device proof",
+    "scope": "exact stationary11375 and moved1128D authenticated player callers only, no arbitrary caller/depth allowance"
   }
 }

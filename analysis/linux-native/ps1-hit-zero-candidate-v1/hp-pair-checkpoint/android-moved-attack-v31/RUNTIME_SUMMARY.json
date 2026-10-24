@@ -1,0 +1,37 @@
+{
+  "status": "local_x86_moved_attack_skip_pass",
+  "comparison": "run270 v30 normal versus run271 v31 skip; same input, different binaries",
+  "actor_count": 12,
+  "aggregate_equal": {
+    "actors": true,
+    "action_resource_byte": true,
+    "money": true,
+    "money_aggregate": true,
+    "experience_aggregate": true,
+    "current_participants": true,
+    "selected_actions": true,
+    "result_records": false,
+    "vm": true
+  },
+  "immutable_flags_damage_equal": true,
+  "result_difference": "scratch only; raw result_records equality remains false",
+  "runtime_exits": [
+    0,
+    0
+  ],
+  "skip_commit_count": 1,
+  "skip_completed_count": 1,
+  "pool_restore_count": 1,
+  "metadata_restore_count": 1,
+  "non_none_token_failure_count": 0,
+  "MAP_verified": true,
+  "ordinary_cursor_right_left_completed": true,
+  "source_unchanged": true,
+  "limits": [
+    "Local x86 validation; Android device untested",
+    "Normal uses prior v30 binary while skip uses scoped v31 fix",
+    "Full raw/RNG equivalence not claimed; result scratch false preserved",
+    "quit busy response separate from actual exit0"
+  ],
+  "independent_review": "Recompared both saved full-metrics JSON documents; raw inputs and individual actor hashes remain private."
+}
