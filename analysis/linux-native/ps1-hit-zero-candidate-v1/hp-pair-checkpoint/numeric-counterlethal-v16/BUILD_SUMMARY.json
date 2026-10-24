@@ -1,0 +1,35 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v16_counterlethal_candidate",
+  "sha256": "524883b105ffff1c2a5f16699c7ec313e02cb2ffd05a18ba9106cc58c29e2cb6",
+  "size": 76041456,
+  "v15_baseline_sha256": "9c8db3b0e564594eac736e4ef1e85e33e006dcb8dafa78dbf4e1b5da1d1cc7ca",
+  "rebuilt_tus": [
+    "native_bridge",
+    "presentation"
+  ],
+  "retained_v15_tus": [
+    "native_binding",
+    "native_source"
+  ],
+  "retained_v10_tus": [
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/native_bridge.cpp": "360b58d48212d813e417d2a5ea2e7b9c2be64fabd489aa758e15ea36b2b4770b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/ordinary_numeric_context.h": "ff3ae60bb22b67b33f107ca39e775f1e18fa63e89e27f0557555433782e6ecd6",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/presentation.cpp": "8dc2ea9d85b4d768519a9ad8cdefb38550169133f5ecef5e22b1ccec67ae0fb0",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-counterlethal-v16/presentation.h": "e22b07c2eaf93ed20cdbb1acfd171c968c07b262a52228b774d5a77ad6658156"
+  },
+  "protected_unchanged_count": 928,
+  "limits": [
+    "build only; no runtime success inferred",
+    "bridge/presentation use uniform v16 Display header; v15 Binding/native_source ABI and v14 sound proof retained",
+    "no generated/game payload allowed in Git recipe"
+  ],
+  "audit": {
+    "ELF_machine": "x86_64",
+    "resolved_dependencies": true,
+    "required_callbacks_exactly_once": 7,
+    "execution_companion_verified": true
+  }
+}
