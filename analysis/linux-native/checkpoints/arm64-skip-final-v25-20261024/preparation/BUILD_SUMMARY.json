@@ -1,0 +1,36 @@
+{
+  "schema": "arm64-v25-two-tu-build-v1",
+  "binary": "build/arm64-v25/SRW3_ARM64_v25_internal_candidate",
+  "sha256": "44bbe975e96447442af9b412f2899dd8cf840cde28920713c04b59cd90296d5f",
+  "size": 77721936,
+  "baseline_arm_sha256": "4c62dc40010b5ef219232915d3567693c02d22d7b176e77e03367595a81ceda9",
+  "source_snapshot_binary_sha256": "c76268ab2cf3eabcd2e1486e4cc12c7ba7c05f26f27516fdce3a80169147d87d",
+  "rebuilt_tus": [
+    "native_bridge",
+    "presentation"
+  ],
+  "changed_snapshot_files": [
+    "native_bridge.cpp",
+    "ordinary_numeric_context.h",
+    "ordinary_slot.h",
+    "presentation.cpp",
+    "presentation.h",
+    "recipient_resolution.h"
+  ],
+  "affected_baseline_objects": [
+    "CMakeFiles/SRW3_UI_Native_Prototype.dir/candidate/native_bridge.cpp.o",
+    "CMakeFiles/SRW3_UI_Native_Prototype.dir/candidate/presentation.cpp.o"
+  ],
+  "linked_target_inputs": 457,
+  "protected_unchanged": true,
+  "protected_count": 489,
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/native_bridge.cpp": "f95de942f4fd0b0110835540fbc403c4664736c066e2196c9e9e92fee4033e84",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/ordinary_numeric_context.h": "eba16757b6e446e2fd77bbea2a0ad4a8a92a84203152981e84f789f5d8bd2018",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/recipient_resolution.h": "156384fd0c86400ea9797ca4787e1944ebf41937431ff010207a1f1699435ee0",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/ordinary_slot.h": "944f90105f9171111e1d84176ca4b6fd01c374690796c800cac3ebe5654e6c79"
+  },
+  "game_execution": false,
+  "companion_files_count": 5,
+  "initial_runtime_companion_failure_retained": true
+}

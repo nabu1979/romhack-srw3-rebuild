@@ -1,0 +1,16 @@
+{
+  "binary_sha256": "1e3ec7ebabe3f3e68163e6e2f2cbce27747573a06985655dc3f753a2135be07a",
+  "binary_bytes": 77659616,
+  "patched_source_sha256": "2f44dcb76e26003409a86b98f3c75dcd449ef10d4e1fb8c7dbdfe17ba5c58934",
+  "owner_object_sha256": "6835e8a381840cf089e2103a60ebef59d52a6e065b48c2a8a9ba55b44261dd06",
+  "all_originals_unchanged": true,
+  "source_inverse_equal": true,
+  "changed_translation_units": 1,
+  "change": "Remove only debug_server_init and host_sampler_start calls in copied main",
+  "original_object_count": 451,
+  "post_build_commands_executed": false,
+  "game_executed": false,
+  "physical_device_tested": false,
+  "protected_artifacts_count": 465,
+  "companion_files_count": 5
+}

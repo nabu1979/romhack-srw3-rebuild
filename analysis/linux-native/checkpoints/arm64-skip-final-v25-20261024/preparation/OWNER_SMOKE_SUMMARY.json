@@ -1,0 +1,16 @@
+{
+  "binary_sha256": "1e3ec7ebabe3f3e68163e6e2f2cbce27747573a06985655dc3f753a2135be07a",
+  "binary_unchanged": true,
+  "scheduler_reached": true,
+  "stop_method": "SIGTERM after bounded cold-start; not normal controller quit",
+  "returncode": 0,
+  "smoke_completed": true,
+  "error": null,
+  "observed_no_tcp_listener": true,
+  "no_state_load": true,
+  "controller_or_audio_tested": false,
+  "cold_title_visual_verified": false,
+  "observation_count": 28,
+  "observation_duration_seconds": 57.702,
+  "all_observations_no_listener": true
+}
