@@ -1,0 +1,76 @@
+{
+  "schema": "android-rearm-v26-x86-two-battle-aggregate-v1",
+  "status": "known_same_process_skip_then_skip_passed",
+  "binary_sha256": "65877cbbaabfb8f62379e7a33be9373ae021db8da0247f18c3e3aca78cd47ad5",
+  "rebuilt_tus": [
+    "native_input",
+    "native_binding",
+    "native_bridge",
+    "native_source"
+  ],
+  "old_binary_and_inputs_preserved": true,
+  "observed_PST_load_count": 1,
+  "same_process_no_reload_between_battles": true,
+  "first_skip": "single lethal numeric presentation after original withdrawal continuation",
+  "second_skip": "ordinary positive two-side numeric presentation",
+  "square_attempts": [
+    {
+      "accepted": "1",
+      "input_phase": "3",
+      "locked": "1",
+      "armed": "0",
+      "source": "source_dynamic_script",
+      "token_failure": "none"
+    },
+    {
+      "accepted": "1",
+      "input_phase": "3",
+      "locked": "1",
+      "armed": "0",
+      "source": "source_dynamic_script",
+      "token_failure": "none"
+    }
+  ],
+  "last_audit": {
+    "input_accept": 2,
+    "confirmed": 2,
+    "calculation": 2,
+    "branch_accept": 2,
+    "commit_complete": 2,
+    "completed": 2,
+    "source_reject": 9,
+    "sequence_reject": 0,
+    "cancelled": 10,
+    "timeline_change": 1,
+    "input_phase": 8,
+    "locked": 1,
+    "armed": 0,
+    "epoch": 3,
+    "root": 1,
+    "serial": 2
+  },
+  "non_none_token_failure_count": 0,
+  "pool_restore_count": 2,
+  "metadata_restore_count": 2,
+  "final_MAP_after_normal_cursor": true,
+  "runtime_exit": 0,
+  "quit_response_ok": [
+    false
+  ],
+  "earlier_v25_normal_then_skip": {
+    "status": "known_path_passed",
+    "summary": "private/run262-normal-then-skip/SUMMARY.json",
+    "same_process": true,
+    "observed_load_count": 1,
+    "candidate_commit_count": 1
+  },
+  "limits": [
+    "x86 runtime regression only; Android device sequence not executed here",
+    "known-path success does not prove cause or resolution of user-reported campaign symptom",
+    "skip-normal-skip three-battle sequence not run: restored known route ends after two reactions",
+    "no detailed input/state or game bytes in this aggregate",
+    "first normal->skip run261 setup error retained, not a product failure",
+    "Square source_dynamic_script telemetry can coexist with accepted=1; not an acceptance-failure reason",
+    "quit busy response and actual exit0 are separate"
+  ]
+}

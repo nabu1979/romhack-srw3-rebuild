@@ -69,7 +69,8 @@ Java_jp_nabu_srw3_GameActivity_nativePrepareRuntime(JNIEnv* env, jclass, jstring
     if(!valid) { fail("Runtime directory must resolve to an existing absolute directory"); return; }
     const char* old=std::getenv("SRW_ANDROID_ROOT");
     if(old && std::strcmp(old,canonical)!=0) { fail("Runtime directory cannot change during this process"); return; }
-    if(chdir(canonical)!=0 || setenv("SRW_ANDROID_ROOT",canonical,1)!=0 || setenv("PSX_OVERLAY_AUTOCOMPILE_OFF","1",1)!=0) {
+    if(chdir(canonical)!=0 || setenv("SRW_ANDROID_ROOT",canonical,1)!=0 || setenv("PSX_OVERLAY_AUTOCOMPILE_OFF","1",1)!=0 ||
+        setenv("PSX_SRW_NATIVE_SKIP_AUDIT","1",1)!=0 || setenv("PSX_FPS_TELEMETRY","1",1)!=0) {
         fail("Cannot establish Android private runtime directory"); return;
     }
     if(!startup_log(canonical)) fail("Cannot create private startup log");

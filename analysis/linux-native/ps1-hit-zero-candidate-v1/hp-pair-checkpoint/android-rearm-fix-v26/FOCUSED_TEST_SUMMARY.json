@@ -1,0 +1,36 @@
+{
+  "scope": "terminal exit receipt preservation on source observation rejection only",
+  "tests": {
+    "focused_adapter_O2_Werror": {
+      "exit": 0,
+      "checks": 379
+    },
+    "same_test_old_behavior": {
+      "exit": 1,
+      "expected_failure": "source loss retains only terminal proof"
+    },
+    "new_binding_translation_unit_O2_Werror": {
+      "exit": 0
+    }
+  },
+  "baseline_sha256": {
+    "native_input.h": "0c87d3842405214891bab2dafe7971ae3b6740eaa1dd87e8bd51202afc58712f",
+    "native_input.cpp": "2f8cda168cd53cf29bf107fa734cf2c5e977c4960b3081ec88b2836c6e8dcb9c",
+    "native_binding.h": "2f0d51483ac2811c18c89b28bd27081a47eec4d1d7e77a0654bfe04c236a8edb",
+    "native_binding.cpp": "f89974d63b3492ca6c172744ba3af785a6e30aa9fc0afdfab57d4356347001ea"
+  },
+  "candidate_sha256": {
+    "native_input.h": "43fc37f4501537afc27e94d680225d154029d23638ff9913a307edb0fec5c2df",
+    "native_input.cpp": "2ab5cecd57008ad5a32e3687cff8a409773d0bf6ecdc09f00ed3a653a982be23",
+    "native_binding.h": "f116aaa837aeb98adbb58ecc5f5d2c5d10615532af2686e86fb290a6afc80147",
+    "native_binding.cpp": "740823316347b72a6ea0dfb5f7f0f3e6b39a1f4212537139a3c1dfdaa9fe27c9",
+    "test_terminal_rearm.cpp": "4a46f1cfe07d1675b4b1560d9c61435e5612fb5043919deb49241214f1d30b4a"
+  },
+  "android_runtime_tested": false,
+  "limitations": [
+    "This reproduces a source-observation terminal-lock hole, not proof of the user device failure.",
+    "Source cache sticky-invalid failures are separate and not changed.",
+    "Binding integration is compiled; focused behavioral checks exercise Adapter directly.",
+    "No runtime binary/APK build, game data edit, or external publication performed by reviewer."
+  ]
+}

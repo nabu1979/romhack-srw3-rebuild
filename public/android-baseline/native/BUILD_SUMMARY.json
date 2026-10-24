@@ -118,5 +118,72 @@
     "elf_audit_pass": true,
     "device_cause_confirmed": false,
     "startup_log_limit_bytes": 1048576
+  },
+  "android_v3": {
+    "schema": "android-v3-native-build-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318036328,
+      "sha256": "391247b38829f30fb44e47cabdad2c250814052bf2fc8e80dd118af6ae46169d",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "elf_audit": true,
+    "old_native_and_snapshot_preserved": true,
+    "sdl_cpp_unchanged": true,
+    "execution_profile_identical_to_initial_apk": true,
+    "focused_geometry_cases": 400,
+    "focused_rearm_checks": 379,
+    "android_device_validation": false,
+    "full_game_replay": false,
+    "input_patch": {
+      "schema": "android-v3-apply-v1",
+      "pins": {
+        "native_input.h": {
+          "old": "0c87d3842405214891bab2dafe7971ae3b6740eaa1dd87e8bd51202afc58712f",
+          "new": "43fc37f4501537afc27e94d680225d154029d23638ff9913a307edb0fec5c2df"
+        },
+        "native_input.cpp": {
+          "old": "2f8cda168cd53cf29bf107fa734cf2c5e977c4960b3081ec88b2836c6e8dcb9c",
+          "new": "2ab5cecd57008ad5a32e3687cff8a409773d0bf6ecdc09f00ed3a653a982be23"
+        },
+        "native_binding.h": {
+          "old": "2f0d51483ac2811c18c89b28bd27081a47eec4d1d7e77a0654bfe04c236a8edb",
+          "new": "f116aaa837aeb98adbb58ecc5f5d2c5d10615532af2686e86fb290a6afc80147"
+        },
+        "native_binding.cpp": {
+          "old": "f89974d63b3492ca6c172744ba3af785a6e30aa9fc0afdfab57d4356347001ea",
+          "new": "740823316347b72a6ea0dfb5f7f0f3e6b39a1f4212537139a3c1dfdaa9fe27c9"
+        },
+        "native_bridge.cpp": {
+          "old": "f95de942f4fd0b0110835540fbc403c4664736c066e2196c9e9e92fee4033e84",
+          "new": "5f0761839771babd8fd4e0e995ac7989510b3bad980ad421431e9b1589ff6f12"
+        }
+      },
+      "unchanged_candidate_files": 26,
+      "old_binary_preserved": true
+    },
+    "additional_changes": [
+      "Android nearest integer centered display",
+      "existing FPS and skip audit enabled"
+    ],
+    "limits": [
+      "Native texel aspect is preserved; prior 4:3 nonuniform stretch is not applied.",
+      "When output is smaller than the source, nearest fractional fit prevents cropping.",
+      "No measured device performance improvement claimed.",
+      "Signing key was not opened or modified by native builder."
+    ],
+    "superseded_hud_binary_sha256": "c8b8f82baae73848b7ae179d3d7489f58ecff7c7fd7b503a85a3e82706c05e51",
+    "android_fps_telemetry_log_only": true
   }
 }

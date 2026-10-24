@@ -25,3 +25,12 @@ NDK30.0.16248370/API26/arm64-v8a all-fresh build completed; 834 compile-graph en
 JNI準備時にapp-private `logs/startup.log` を作り、stdout/stderrを上限1MiBで記録する。超過分を読み捨てて実行を妨げず、新プロセスの初回だけtruncateする。同プロセスのActivity再作成では現在のログを保持する。これは元実行時診断出力であり、保存データや媒体のコピーではない。異常終了直前のpipe内未転送バイトは失われる場合がある。
 
 局所host試験で元argvの解放安全性と2MiB入力のdrain・1MiB出力上限を確認。Androidの2TU再ビルド／ELF閉包・16KiB配置監査は成功したが、端末上で今回のPlay終了が解消したとはまだ主張しない。元APK／nativeバイナリは保存済み。実行profile sidecarとmanifestは初版APKと同一bytes、SDL2とlibc++も不変。
+
+## APK 0.3 native差分
+
+- `apply_rearm_fix.py --root <復元root>` はAndroid private snapshot作成後、configure/build前に実行する。最終v25の旧5ファイルhashとレビュー済み`android-rearm-fix-v26`の新hashを両方確認し、元snapshot/nativeを保全してからInput/Binding/bridgeを置換する。通常終端でのsource観測不一致後に終了証拠が失われる問題への限定修正。今回の端末症状と同じ原因と断定しない。新headerに依存するnative_sourceも再compileする。
+- `prepare.py` は `apply_pixel_present.py` を呼び、Android mainだけnearest描画へ変更する。実drawable内に**元画像の同一整数倍率**で中央配置し、黒余白を残す。従来の非整数logical拡大と4:3への非均一stretchは使わない。出力が元画像より小さい場合だけ、切取りを避けるnearest fitへ退避する。400組の純粋配置試験で範囲内／共通整数倍率を確認した。画面の実見は端末待ち。
+- JNI準備で既存`PSX_FPS_TELEMETRY=1`と`PSX_SRW_NATIVE_SKIP_AUDIT=1`を有効化。AndroidではFPSの画面上ラベルを追加せずログのみ記録する。1秒単位のFPSはguest vblank速度で、必ずしもdisplay present頻度ではない。ログは既存1MiB上限内。ゲームの速度目標やvsync/pacer、source guardは変えない。
+- native6関連TUの増分compile/linkとELF監査は成功。Machine/Displayは変更なし。SDL2/libc++と実行profile sidecarは以前のAPKと同一。APKの組立／署名／配布／端末での再確認は別工程。
+
+参考として既存SHA実装のx86局所計測はsmall8span1708Bが約27µs/組、strong4span824232Bが約11.3ms/組だった。端末測定でも全proof測定でもなく、Android性能や改善量の推定に使わない。source検証は削除していない。

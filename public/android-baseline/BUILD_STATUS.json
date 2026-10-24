@@ -1,5 +1,5 @@
 {
-  "status": "launchfix_v2_signed_apk_verified_saved",
+  "status": "v3_rearm_pixels_signed_local_delivery_pending",
   "apk_generated": true,
   "android_runtime_verified": false,
   "java_api_compile": {
@@ -57,21 +57,21 @@
   },
   "apk": {
     "apk": "SRW3_Android_v25.apk",
-    "bytes": 65551337,
-    "sha256": "eea481a287f662240180ee39cb6ea96f9c53bb1a72906d11a8935524ac728b51",
+    "bytes": 65555433,
+    "sha256": "d72121082bf1427e2b32634a20a1116bef2d87d3b26df265f44b70139276cf5b",
     "native": {
       "libSDL2.so": "ad1cac819dba48ad8d61e9e86ebb0e7bbf94f484fab1a85314b6a9ade1b50bbb",
       "libc++_shared.so": "b5d97c38a728afe28d341cda3369f512d35eaf9c680c1b0563cd6a63e395230f",
-      "libmain.so": "09cc4624196d5c2e3228f1ebb8853e9714169639f0797f5a1a06942871889b98"
+      "libmain.so": "799c1a2977766e0d9058decc70baa1235ca40fd698b04fefe786b77a6298fd08"
     }
   },
   "first_signing_attempt": "Failed: same password file consumed twice; fixed redundant key-pass argument, same approved key, retry succeeded",
   "native_build_and_elf_audit": "passed: all Android ABI, 16KiB LOAD alignment, no unresolved custom hooks, no TEXTREL, NX stack",
   "package_checks": "signature, zipalign16KiB, CRC, all native/companion bytes match; no CHD/save/secret",
-  "delivery": "v2 saved after explicit approval; full readback bytes and SHA256 match",
+  "delivery": "v3 local verified; external upload approval pending; v1/v2 retained",
   "stopped_after_apk": false,
-  "version_code": 2,
-  "version_name": "0.2-android-v25-launchfix",
+  "version_code": 3,
+  "version_name": "0.3-android-v25-rearm-pixels",
   "user_report": "v1 installs and imports exact CHD, but Play closes app",
   "device_crash_cause_confirmed": false,
   "device_fix_verified": "user reported launch works; exact crash cause not isolated",
@@ -84,5 +84,10 @@
   "update_preservation": "same signer certificate; all immutable companions byte-identical; CHD/save paths unchanged",
   "user_report_v2": "2026-10-24: 動作した。少し試してみる",
   "android_launch_user_reported": true,
-  "next_features_paused": true
+  "next_features_paused": true,
+  "user_report_v2_skip": "initial skip works; later Square unavailable, exact condition unknown; frequent frame drops and blur",
+  "device_v3_verified": false,
+  "frame_rate_issue": "unresolved; guest-vblank telemetry enabled, no measured Android cause or improvement",
+  "pixel_change": "Android nearest plus uniform integer centered scaling; no crop or telemetry overlay",
+  "rearm_fix": "preserve proven completed outer-exit receipt only across temporary source observation rejection; current prompt must reauthenticate"
 }
