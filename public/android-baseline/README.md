@@ -4,7 +4,7 @@
 
 ## 成果と未完
 
-- **署名APK生成・構造検証済み。Android実動は未確認です。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
+- **署名APK生成・構造検証済み。v2は本人からAndroid起動成功の報告あり。戦闘・保存等の安定性は未確認です。** Linux/QEMUの既存成功をAndroid成功へ読み替えない。
 - 既存Javaのcompiler/jartool moduleを利用可能。Google SDK規約同意・取得は本人承認済み。公式NDK r30（30.0.16248370）／API35／Build-tools35.0.0／platform-tools37.0.1を専用環境へ展開、公式hash・CRC照合とclang/aapt2起動を確認。追加OpenJDK/Gradleの取得は不要。
 - v25自作code・変換済みprivate game sourcesをAndroid NDKで全TU再build済み。Linux ARMのobject/binaryは流用しない。
 
@@ -50,4 +50,6 @@ NDK/Bionic用の協調fiber backendは独立スタック・callee-saved/FP state
 
 ## 起動不具合の対応
 
-v1で「CHD取込後プレイで終了」の本人報告あり。[v2起動修正](LAUNCH_FIX_V2.md)を実装・署名・構造検証した。端末での原因/解消は未確定。v2は本人承認後に同じprivate保存先へ保存し、全bytes再取得一致を確認済み。追加機能へは進まない。
+v1で「CHD取込後プレイで終了」の本人報告あり。[v2起動修正](LAUNCH_FIX_V2.md)を実装・署名・構造検証した。個別の原因は未確定。v2で本人から起動成功の報告あり。v2は本人承認後に同じprivate保存先へ保存し、全bytes再取得一致を確認済み。追加機能へは進まない。
+
+2026-10-24、本人からv2で「動作した。少し試してみる」と報告あり。Android起動は本人報告で確認。戦闘/保存/パッドの安定性・長時間動作は未確認のまま、追加作業は停止中。

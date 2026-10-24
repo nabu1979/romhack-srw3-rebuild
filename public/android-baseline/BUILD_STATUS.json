@@ -74,12 +74,15 @@
   "version_name": "0.2-android-v25-launchfix",
   "user_report": "v1 installs and imports exact CHD, but Play closes app",
   "device_crash_cause_confirmed": false,
-  "device_fix_verified": false,
+  "device_fix_verified": "user reported launch works; exact crash cause not isolated",
   "launchfix": [
     "SDL argv ownership preserved using local pointer vector",
     "canonical app-private path accepted; preparation inside SDL caught loadLibraries",
     "API33+ USB receiver explicit NOT_EXPORTED",
     "app-private bounded1MiB startup log, explicit user export only"
   ],
-  "update_preservation": "same signer certificate; all immutable companions byte-identical; CHD/save paths unchanged"
+  "update_preservation": "same signer certificate; all immutable companions byte-identical; CHD/save paths unchanged",
+  "user_report_v2": "2026-10-24: 動作した。少し試してみる",
+  "android_launch_user_reported": true,
+  "next_features_paused": true
 }
