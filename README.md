@@ -14,7 +14,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在地（2026-10-24）
 
-**戦闘スキップは限定ケースの実装・検証済み。全戦闘対応・実機検証・案件全体の完成ではありません。** 最新作業候補は `numeric-zero-v14` です。評価済み旧版を保持し、未対応は元アニメーションへ戻す安全側の分岐を維持しています。
+**戦闘スキップは限定ケースの実装・検証済み。全戦闘対応・実機検証・案件全体の完成ではありません。** 最新作業候補は `generic-continuation-v15` です。評価済み旧版を保持し、未対応は元アニメーションへ戻す安全側の分岐を維持しています。
 
 | 項目 | 確認できたこと | 境界・残り |
 |---|---|---|
@@ -26,7 +26,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 v10で個別weapon許可表に依存しない通常positive pairを共通の元計算receiptへ接続。別slotの両側critical数字・HP表示→復元→元commit→MAP操作を確認。通常対照は元outcomeが異なり、各runの元damage/最終HP対応と資源等の一致を分けて記録。raw差と過去の後選択比較の限界を保持しています。
 
-v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器表なしで数字・HP、復元・元commit・MAP操作を代表確認。v12でFB/FDの正非致死を原action別に実装し、v13でmiss-onlyの省略→元commit→MAP操作まで確認。v14で共通命中0を追加し、正primary→counter命中0の原hit-root・元SE要求・復元・commit・MAP操作を確認。致死/特殊/後続一般化等は残っています。
+v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器表なしで数字・HP、復元・元commit・MAP操作を代表確認。v12でFB/FDの正非致死を原action別に実装し、v13でmiss-onlyの省略→元commit→MAP操作まで確認。v14で共通命中0を追加し、正primary→counter命中0の原hit-root・元SE要求・復元・commit・MAP操作を確認。v15で固定caller/pilot列挙を元B9 callbackの有限ABI認証へ替え、原後続完了receiptから単側致死を共通表示。代表撤退台詞→数字/HP0→復元→元commit→MAP操作を確認。反撃側致死・特殊・外部mission全体の入口/CFG等は残っています。
 
 一般的な○/□同等性、全RAM/RNG不変は未証明です。入力時刻で元結果が分かれた試行、後選択の同結果比較、点滅位相のraw actor差等を隠さず詳細に残しています。音は本人指定で後回し。完成前の新しい本人用packageは作成・更新せず、実機試験を本人へ依頼しない。内部binaryと検証・checkpoint保存は継続する。missの長時間探索とSFC戦闘式移植は再開しません。
 
@@ -41,7 +41,7 @@ v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器�
 
 | 調べたいこと | 入口 |
 |---|---|
-| 最新候補のソース・実ゲーム証拠・制約 | [v14 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/README.md) ／ [v13 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/README.md) ／ [v11 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/README.md) ／ [v10 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/README.md) ／ [v9証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/README.md) ／ [v8証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
+| 最新候補のソース・実ゲーム証拠・制約 | [v15 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/README.md) ／ [v14 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/README.md) ／ [v13 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-outcome-v13/README.md) ／ [v11 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-guard-v11/README.md) ／ [v10 README](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ordinary-pair-v10/README.md) ／ [v9証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/README.md) ／ [v8証拠](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v8/README.md) ／ [fresh build復元](analysis/linux-native/checkpoints/resume-20261023/build/README.md) |
 | 命中0候補全体・原計算と表示の境界 | [候補索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) |
 | ARM64の固定工具・全TU build・QEMU・package再現 | [ARM準備・検証README](analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md) |
 | 復元に使う保存済みチェックポイント | [v8保存manifest](analysis/linux-native/checkpoints/v8-fallback-20261020/manifest.json) ／ [復元・build検証](analysis/linux-native/checkpoints/build-resumption-20261020/REPORT.md) |

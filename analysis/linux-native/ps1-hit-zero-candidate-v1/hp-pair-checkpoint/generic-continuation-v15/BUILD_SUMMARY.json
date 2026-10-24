@@ -1,0 +1,37 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v15_sealedopcode_candidate",
+  "sha256": "9c8db3b0e564594eac736e4ef1e85e33e006dcb8dafa78dbf4e1b5da1d1cc7ca",
+  "size": 76041456,
+  "v15_baseline_sha256": "800ecf17f1956ecf149ac26bee4b3bcaafeb6615bd3dbdaee1f52ca9c293487e",
+  "rebuilt_tus": [
+    "native_binding",
+    "native_bridge",
+    "native_source"
+  ],
+  "retained_v13_tus": [
+    "presentation"
+  ],
+  "retained_v10_tus": [
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_binding.cpp": "f89974d63b3492ca6c172744ba3af785a6e30aa9fc0afdfab57d4356347001ea",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_binding.h": "2f0d51483ac2811c18c89b28bd27081a47eec4d1d7e77a0654bfe04c236a8edb",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_bridge.cpp": "6e62babd44c556f076265c6dea32d9b877c303aa02640e119b96e6b568132642",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/ordinary_numeric_context.h": "e27805253bf4384bd46bf3fd23c570ff33ad76abf639ad26d7c58acb9c32a743"
+  },
+  "protected_unchanged_count": 893,
+  "limits": [
+    "build only; no runtime success inferred",
+    "Binding/bridge/native_source use unified v15 lease header; unchanged v13 Display header/object and v14 sound proof retained",
+    "no generated/game payload allowed in Git recipe"
+  ],
+  "audit": {
+    "ELF_machine": "x86_64",
+    "resolved_dependencies": true,
+    "required_callbacks_exactly_once": 7,
+    "execution_companion_verified": true
+  }
+}

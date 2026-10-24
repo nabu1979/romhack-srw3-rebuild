@@ -1,0 +1,104 @@
+{
+  "scope": "generic source-attested finite B9 withdrawal and single-lethal presentation; one actual FC representative; aggregate evidence only",
+  "binary_sha256": "9c8db3b0e564594eac736e4ef1e85e33e006dcb8dafa78dbf4e1b5da1d1cc7ca",
+  "source_sha256": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_binding.cpp": "f89974d63b3492ca6c172744ba3af785a6e30aa9fc0afdfab57d4356347001ea",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_binding.h": "2f0d51483ac2811c18c89b28bd27081a47eec4d1d7e77a0654bfe04c236a8edb",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_source.cpp": "1c2e206b0fdd9c6542504e49a929cec518af1da6fef73c25ab33ebf85e16a9be",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_source.h": "630f1b5532b7454170670c6ffc6354f26732ea13cbbda18ca4596e34c89084b5",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/native_bridge.cpp": "6e62babd44c556f076265c6dea32d9b877c303aa02640e119b96e6b568132642",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/generic-continuation-v15/ordinary_numeric_context.h": "e27805253bf4384bd46bf3fd23c570ff33ad76abf639ad26d7c58acb9c32a743"
+  },
+  "all_authored_sources_unchanged": true,
+  "retained_build_files_unchanged_count": 893,
+  "runs": {
+    "square": {
+      "exit_code": 0,
+      "one_successful_initial_load": true,
+      "snapshot_recomputed": true,
+      "candidate_audit_present": true,
+      "last_candidate_counts": {
+        "input_accept": 1,
+        "confirmed": 1,
+        "calculation": 1,
+        "branch_accept": 1,
+        "commit_complete": 1,
+        "completed": 0,
+        "sequence_reject": 0,
+        "source_reject": 7964,
+        "cancelled": 7966,
+        "timeline_change": 2
+      },
+      "candidate_failure_observed": false,
+      "presentation_begin_count": 1,
+      "pool_restore_count": 1,
+      "metadata_restore_count": 1,
+      "quit_response_ok": [
+        false
+      ],
+      "controls_unchanged_during_collection": true
+    },
+    "normal": {
+      "exit_code": 0,
+      "one_successful_initial_load": true,
+      "snapshot_recomputed": true,
+      "candidate_audit_present": true,
+      "last_candidate_counts": {
+        "input_accept": 0,
+        "confirmed": 0,
+        "calculation": 0,
+        "branch_accept": 0,
+        "commit_complete": 0,
+        "completed": 0,
+        "sequence_reject": 1,
+        "source_reject": 20581,
+        "cancelled": 20584,
+        "timeline_change": 2
+      },
+      "candidate_failure_observed": false,
+      "presentation_begin_count": 0,
+      "pool_restore_count": 0,
+      "metadata_restore_count": 0,
+      "quit_response_ok": [
+        false
+      ],
+      "controls_unchanged_during_collection": true
+    }
+  },
+  "comparison": {
+    "same_binary": false,
+    "normal_reference": "run209 prior v6 normal Circle; same private input, stable after-cursor endpoint; not a same-version control",
+    "same_initial_input_verified_privately": true,
+    "stable_after_cursor_selected_actor_count": 11,
+    "equal": {
+      "actors": true,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "all_selected_metrics_equal": false,
+    "raw_actor_rows_equal": true,
+    "result_flags_damage_equal": true,
+    "result_scratch_only_difference": true
+  },
+  "next_battle_boundary": "This run ends after first commit and ordinary Right input on MAP; completed-token count0 and no next-battle proof",
+  "known_failures": [
+    "Initial v15 binary was preserved unexecuted; explicit captured opcode/sub validation was added before this runtime.",
+    "Focused test linker initially retained unused historical bridge test entry; section garbage collection excludes that unused suite, no mock production callbacks.",
+    "Normal reference has nonzero source/sequence rejection counts, retained rather than called rejection-free.",
+    "quit response and actual process exit are reported separately."
+  ],
+  "limits": [
+    "No full RAM/RNG/general campaign equality claim; different binaries and input timing are not controlled",
+    "Generic B9 lease proves pinned native ABI with an 8byte caller snapshot, not full mission CFG; at most one finite A/B chain per token",
+    "FB/FC/FD single-lethal supported by focused host tests; actual representative here is FC only; counter-lethal remains unimplemented",
+    "No physical device/audio confirmation",
+    "No new owner package until completion; internal builds/checkpoints continue",
+    "Detailed private input/state/actor/hash lists are intentionally not published and must not be resubmitted under a renamed payload"
+  ]
+}
