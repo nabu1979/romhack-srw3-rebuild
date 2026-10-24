@@ -1,0 +1,31 @@
+{
+  "schema": "numeric-mitigation-v19-aggregate",
+  "implemented": {
+    "half_zero_lethal": true,
+    "hit_cancel_80_100": true
+  },
+  "focused_checks": 142,
+  "previous_primary_lethal_checks": 28,
+  "single_tu_build": true,
+  "old_protected_files_unchanged": 1029,
+  "runtime_existing_lethal_representative": {
+    "original_withdrawal": true,
+    "single_number_root": true,
+    "counter_hp_impact_suppressed": true,
+    "pool_metadata_restored": true,
+    "commit_count": 1,
+    "normal_map_direction_controls": true,
+    "exit_zero": true,
+    "token_failure_none": true
+  },
+  "new_half_lethal_runtime_observed": false,
+  "new_half_zero_runtime_observed": false,
+  "new_cancel_runtime_observed": false,
+  "original_results_modified": false,
+  "limits": [
+    "Source/host confirmed new combinations; representative runtime used existing ordinary lethal classification.",
+    "v18 positive half comparison reused, not rerun as new evidence.",
+    "Capture helper connection failed; runtime continued normally.",
+    "Physical device/audio/full campaign unverified."
+  ]
+}
