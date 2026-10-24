@@ -1,0 +1,33 @@
+{
+  "schema": "half-damage-runtime-aggregate-v18",
+  "new_half_class_originally_observed": true,
+  "same_input_same_binary": true,
+  "ordinary_and_candidate_same_original_outcome": true,
+  "comparison": {
+    "actors": true,
+    "action_resource_byte": true,
+    "money": true,
+    "money_aggregate": true,
+    "experience_aggregate": true,
+    "current_participants": true,
+    "selected_actions": true,
+    "result_records": false,
+    "vm": true
+  },
+  "immutable_result_fields_equal": true,
+  "result_difference_display_scratch_only": true,
+  "raw_actor_fields_equal": true,
+  "both_common_map_and_normal_direction_controls": true,
+  "both_runtime_exit_zero": true,
+  "candidate_original_commit_count": 1,
+  "candidate_two_number_roots": true,
+  "pool_and_metadata_restored": true,
+  "candidate_token_failure_none": true,
+  "composed_image_of_new_numbers_captured": false,
+  "limits": [
+    "Earlier ordinary outcomes retained; comparison is conditional on matching original outcome, not timing/RNG invariance.",
+    "Controlled raw level input, not natural progression proof.",
+    "Actual number roots verified in log; captured composed image is after display, not evidence of digits.",
+    "Physical device/audio/full campaign unverified."
+  ]
+}
