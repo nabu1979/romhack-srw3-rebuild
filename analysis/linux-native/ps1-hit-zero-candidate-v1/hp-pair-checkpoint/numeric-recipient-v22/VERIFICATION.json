@@ -1,0 +1,25 @@
+{
+  "schema": "recipient-calc-commit-v22-aggregate",
+  "separate_calculation_commit_recipients": true,
+  "original_bit4_supported_only_authenticated_numeric_branch": true,
+  "both_calc_final_hp_positive_nonlethal_required": true,
+  "both_selected_weapons_nonrecovery_source_required": true,
+  "same_actor_role_reuse_allowed": true,
+  "cross_side_actor_and_different_actor_raw_alias_rejected": true,
+  "focused_checks": 82,
+  "host_synthetic_only": true,
+  "build_completed": true,
+  "new_runtime_trial_performed": false,
+  "new_link_bit4_runtime_observed": false,
+  "original_bridge_fallback_unchanged": true,
+  "limits": [
+    "Source, focused host and isolated build evidence; no live changed-recipient input.",
+    "No synthetic link rows imported into game saves.",
+    "Referenced zero/lethal/special/recovery remain unsupported.",
+    "Physical device/audio/full campaign unverified."
+  ],
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "old_protected_files_unchanged": 1198
+}

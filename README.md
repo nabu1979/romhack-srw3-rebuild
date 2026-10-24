@@ -23,16 +23,12 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 | 保存・再開（v17） | 新規私的カードに通常UI中断保存→別processの通常cold Continue→MAP方向/メニュー/取消を実行 | 永続値照合：11actor意味的状態・資源一致、撤退HP0機ammo再構成1件でraw差を保持。番号付き通常save・全campaign互換を証明したものではない |
 | ARM64（v17） | 全471TU fresh build、ABI/依存監査、QEMUで2戦連続省略→中断保存→別process通常Continue→MAP操作 | 対応範囲付き固定版。実機・速度・音・全戦闘は未確認。旧v4証拠とは別に保存 |
 
-v10で個別weapon許可表に依存しない通常positive pairを共通の元計算receiptへ接続。別slotの両側critical数字・HP表示→復元→元commit→MAP操作を確認。通常対照は元outcomeが異なり、各runの元damage/最終HP対応と資源等の一致を分けて記録。raw差と過去の後選択比較の限界を保持しています。
-
-v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器表なしで数字・HP、復元・元commit・MAP操作を代表確認。v12でFB/FDの正非致死を原action別に実装し、v13でmiss-onlyの省略→元commit→MAP操作まで確認。v14で共通命中0を追加し、正primary→counter命中0の原hit-root・元SE要求・復元・commit・MAP操作を確認。v15で固定caller/pilot列挙を元B9 callbackの有限ABI認証へ替え、原後続完了receiptから単側致死を共通表示。代表撤退台詞→数字/HP0→復元→元commit→MAP操作を確認。v16で反撃側致死を共通化し、元○との同入力対照で原結果/HP/資源一致、復元・commit・MAP操作を確認（異版対照、表示scratch差を保持）。v17でprimary致死時のcounter HP-impact抑止を元commitと同順序で分類し、元counter計算/資源処理は維持。元○対照・HP0表示・復元/commit/MAP操作を確認。特殊/link・未知mission後続は未確認境界として残します。全campaign/全CFGの証明を最低完成条件へ追加せず、最新ARM統合と代表的な連続・保存回帰まで確認しました。
-
-一般的な○/□同等性、全RAM/RNG不変は未証明です。入力時刻で元結果が分かれた試行、後選択の同結果比較、点滅位相のraw actor差等を隠さず詳細に残しています。音は本人指定で後回し。本人の2026-10-24の指示により、現時点の対応範囲付きスキップ版v17を版固定の成果物として保存し、その後に残機能を実装する。本人へ検証は依頼しない。内部binaryと検証・checkpoint保存は継続する。missの長時間探索とSFC戦闘式移植は再開しません。
+固定版の詳細な実装順序・代表検証・残カテゴリは[完了計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)と各版READMEを参照。一般的な○/□同等性、全RAM/RNG不変は未証明。入力時刻による元結果差、後選択比較、点滅位相のraw差を詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
 
 ## 次に進める作業
 
 1. 対応範囲付きスキップ版v17を固定済み。同一ソースのARM64 build、ABI/依存、内部QEMUの必要最小限の代表・連続/保存確認、旧成果を上書きしない版固定/hash manifest付きprivate保存・全byte読戻しまで完了。全戦闘・全project完成とは呼ばず、本人の検証を前提にしない。
-2. 固定成果保存後のx86残実装として、[v18の原半減結果表示](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-half-damage-v18/README.md)を追加し、通常対照・復元・元commit・MAP操作を確認した。続く[v19](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-mitigation-v19/README.md)では取消分類と半減zero/致死をsource/host根拠で接続し、既存致死の実回帰を確認した（新組合せのruntimeは未観測）。[v20の直接link resolver](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v20/README.md)はoriginal資源ownerとresolved HP受取先を分離してsource/host実装、非link実回帰済み（実link入力は未取得）。[v21](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v21/README.md)でhelperのbit4分岐とlink専用の非回復方向guardを追加した（source/host/build、実linkは未観測）。calc/commitが別recipientになる残経路を続ける。無根拠に通常扱いへ混ぜず、機能確定後のARM更新をまとめる。
+2. 固定成果保存後のx86残実装として、[v18の原半減結果表示](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-half-damage-v18/README.md)を追加し、通常対照・復元・元commit・MAP操作を確認した。続く[v19](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-mitigation-v19/README.md)では取消分類と半減zero/致死をsource/host根拠で接続し、既存致死の実回帰を確認した（新組合せのruntimeは未観測）。[v20の直接link resolver](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v20/README.md)はoriginal資源ownerとresolved HP受取先を分離してsource/host実装、非link実回帰済み（実link入力は未取得）。[v21](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v21/README.md)でhelperのbit4分岐とlink専用の非回復方向guardを追加した（source/host/build、実linkは未観測）。[v22](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-recipient-v22/README.md)でcalc/commitが別recipientになる正・非致死経路を実装・隔離buildした（両HP境界・非回復条件、実入力未取得）。次は補正済み数値と回復方向等の残るHP作用を整理する。無根拠に通常扱いへ混ぜず、機能確定後のARM更新をまとめる。
 3. 特殊/link・未認証後続で実際に制約が出た場合は具体的に記録し、全対応としない。一方、全campaign/全CFG/全端末の事前証明を本人の最低完成条件へ追加しない。無表示skipへの仕様変更は採用していない。
 4. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。意味ある区切りで最新mainとの競合確認、ソース/集約保存、全本文読戻しを行う。途中報告やcheckpointだけを完成とはしない。
 
@@ -49,7 +45,7 @@ v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器�
 
 復元には本人所有の入力媒体と承認済み非公開バックアップが必要です。repoだけでゲームを生成できるとはしていません。古いbackupの実行ファイル・PSTを最新候補のものと取り違えず、manifest/hashと対象versionを照合します。元入力・既存save・旧候補を保持し、新しいbuildと試験は隔離します。
 
-本人用ZIPの起動スクリプトは **`SRW3 Native Trial.sh`**。`srw3/` と同じ階層に展開する試用手順はZIP内の説明を参照してください。初回設定用scriptの直接起動を通常の起動手順とはしません。
+旧v4試用ZIPの起動スクリプトは **`SRW3 Native Trial.sh`**。`srw3/` と同じ階層に展開する試用手順はZIP内の説明を参照してください。初回設定用scriptの直接起動を通常の起動手順とはしません。新しい固定v17は内部成果の版固定保存であり、依存ライブラリを同梱した単独インストーラーではありません。
 
 ## 保存・運用上の境界
 
