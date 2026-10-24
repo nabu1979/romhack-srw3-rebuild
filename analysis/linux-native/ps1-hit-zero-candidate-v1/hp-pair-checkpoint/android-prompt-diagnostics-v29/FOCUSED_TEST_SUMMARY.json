@@ -1,0 +1,21 @@
+{
+  "schema": "android-prompt-diagnostics-v29-focused-1",
+  "observation_only": true,
+  "guard_inverse_equals_v28": true,
+  "focused_mode": "O2 -Wall -Wextra -Werror",
+  "assertions": 245,
+  "exit_code": 0,
+  "synthetic_only": true,
+  "phone_cause_identified": false,
+  "gameplay_run": false,
+  "first_harness_compile_failure_retained": true,
+  "source_sha256": {
+    "README.md": "9655bf8f84533b0cbd08748a5cd14390c10522775385a8140e5c7a6932ddf069",
+    "native_binding.cpp": "eff1cc22442fda794ba8ae93ff11cf5e70f6d7e32ca7760f7fc8ad36d5bb470b",
+    "native_binding.h": "3ca59b577b484b119f17dd001a3d866ceaf0e4908f0f949ffebeda0810415730",
+    "run_focused.sh": "2a511d988446be57d58efa4f2a99805761217650f0a6babfe5705c046fba7dec",
+    "terminal_fixture.h": "25a3a507f7524edc4849849278779fe6f8b312011cc3542720994755c320ad97",
+    "test_prompt_diagnostics.cpp": "fd379fd8671d38c9ab1bf1f1813e30d355cbbfc03b75fd77c032bb5c2387f046"
+  },
+  "result_log_sha256": "1d1f458dd43d4308fbc306cb90f9f07c751225053d1b594561cedd319491e2f4"
+}

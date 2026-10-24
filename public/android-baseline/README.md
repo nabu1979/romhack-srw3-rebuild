@@ -80,3 +80,7 @@ Android system Back／右上⋮から、再開・初期画面へ戻る（未保�
 v5端末ログで特定したplayer側B9の絶対深さ拒否を修正。既知player/enemyだけのbase相対契約へBindingとMachineを揃え、元の結果・owner・prefix・取消/lockを保持しました。旧版player失敗→新版focused成功と独立scopeレビュー、NDK再build/ABI監査を確認。端末での解消は未確認です。[修正と残る制約](SKIP_FIX_V6.md)。音声・画像設定・Javaメニューは変更していません。ゲッター選択画面の乱れは未再現、カイ変更には未着手です。
 
 保存済み修正版：`agent-work / SRW3_Android_v25_v6_player_withdrawal_20261024.apk`（65,559,529 bytes、SHA256 `f4e4cd136dbb163a6a5fe4c782adcc2c8761c35a49c2e3c073b39d811dc74d5b`）。同署名versionCode6、全bytes再取得一致・37member CRC正常、旧版保持・共有変更なし。v5と27assets/Java DEX一致、端末での修正成功は未確認。
+
+## v6追加報告の対応中
+
+3skip完了後の再受付不能・音声遅延・武器menu背景破損を調査中。描画は同入力通常○対照との違いをローカル再現済み、原因修正は未完了。観測専用v29と4区分timingを準備したがAndroid統合/新APK生成はまだ実施していない。[現在の所見](V6_FOLLOWUP.md)。カイ変更は未着手。

@@ -1,0 +1,3 @@
+#include "android_phase_timing.h"
+#include <cassert>
+int main(){SrwAndroidPhaseTiming t;t.enter(10);t.sample(false,1000);t.leave(20);t.enter(120);t.add(t.sw_prepare_upload,125,145);t.add(t.present_wait,145,160);t.add(t.pacer_wait,0,5);auto a=t.sample(true,1000);assert(a.ms[0]==100&&a.ms[1]==20&&a.ms[2]==15&&a.ms[3]==5);auto b=t.sample(true,1000);for(double v:b.ms)assert(v==0);t.add(t.pacer_wait,10,9);t.leave(200);t.enter(1200);assert(t.sample(false,1000).ms[0]==0);auto c=t.sample(true,1000);assert(c.ms[0]==1000&&c.ms[3]==0);t.leave(2000);t.enter(1999);assert(t.sample(true,1000).ms[0]==0);t.add(t.present_wait,0,2);assert(t.sample(true,0).ms[2]==0);assert(t.sample(true,1000).ms[2]==2);}

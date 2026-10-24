@@ -1,0 +1,28 @@
+{
+  "schema": "android-phase-timing-isolated-v1",
+  "model_test_exit": 0,
+  "NDK_main_compile_exit": 0,
+  "linked": false,
+  "current_binary_unchanged_sha256": "6fd8d748fe69563d4039647e717d4ee37128c3d8bec599e34bb5d335dc58ddc8",
+  "original_main_unchanged_sha256": "5c06106081b40d65d3496037a45ea204beb8ede6118364a25a412d5ee7be3da0",
+  "patched_isolated_main_sha256": "a25c720da113ad7fe5630b149283c924593d7dd97356c5d786ec84a77f2637b9",
+  "files": {
+    "public/android-baseline/native/android_phase_timing.h": "37fb69a846812cb3791531d09448ce33823acb5801c9bb2194b475d3e5b84af0",
+    "public/android-baseline/native/apply_phase_timing.py": "890dba3f28b68cd4109c9ea510743408a7d57b95e3ec0acef4a0c8585978c47e",
+    "public/android-baseline/native/test_android_phase_timing.cpp": "75b96afa9448a04cae219fc692058c4706729b2356c4a32a3297ae226258ed5a"
+  },
+  "intervals": {
+    "guest_between_vblank_ms": "Prior normal vblank-body scope exit to next entry; includes scheduler/OS wait and guest-side GPU work, not CPU utilisation",
+    "sw_prepare_upload_ms": "Normal software display scanout preparation/readback through upload/draw enqueue before RenderPresent; excludes blank/early-return/GL paths",
+    "present_wait_ms": "Existing SDL_RenderPresent before/after timestamps",
+    "pacer_wait_ms": "Existing frame_pacer_wait elapsed; zero when driver vsync owns pacing"
+  },
+  "limits": [
+    "Common Android-PERF wall-clock windows include pause; totals are partial and need not sum to wall time",
+    "Unclassified vblank work remains outside the four categories",
+    "A segment crossing window boundary is attributed when it completes",
+    "No per-VM source-proof timing or all-hook clocks",
+    "Scope-exit timing assumes ordinary C++ return/unwind; unexpected nonlocal jumps are not proof of CPU work",
+    "No game-speed/audio/pacing/nearest/guard change; isolated only pending v29 integration"
+  ]
+}
