@@ -1,0 +1,24 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v12_numeric_single_candidate",
+  "sha256": "5280366e278259ecb2b684d7f477c6c1386610cdb652cc388051ba1f4e530025",
+  "size": 76028808,
+  "v10_baseline_sha256": "32541e60bc33434e91e7bb3490d1606c5ca6cea6c288591f916103e5cdb8b388",
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v10_tus": [
+    "native_binding",
+    "native_source",
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-single-v12/native_bridge.cpp": "907622a586a2d6af4f8435a22fb4b9086953ddb88af3b548f9ca219322cf7e15",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-single-v12/ordinary_numeric_context.h": "de0efa75952ab59cf041af6cb4f9e5669e6ba8dc6ef9783d53aab8e6652ea1a5"
+  },
+  "protected_unchanged_count": 758,
+  "limits": [
+    "build only; no runtime success inferred",
+    "existing readonly receipts and slot resolver retained; numeric-single consumer and bridge only",
+    "no generated/game payload allowed in Git recipe"
+  ]
+}

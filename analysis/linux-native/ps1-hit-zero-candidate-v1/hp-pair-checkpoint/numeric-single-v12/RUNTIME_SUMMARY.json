@@ -1,0 +1,23 @@
+{
+  "status": "positive_single_actions_implemented_host_checked_miss_boundary_runtime_only",
+  "focused_host_checks": 38,
+  "host_passed": true,
+  "runtime": {
+    "normal_ui_selected_evade_FD": true,
+    "actual_original_outcome": "miss",
+    "positive_numeric_runtime_exercised": false,
+    "expected_original_fallback": true,
+    "commit_once": true,
+    "map_and_direction_input": true,
+    "runtime_exit": 0,
+    "metrics_recomputed": true,
+    "token_failure": false
+  },
+  "limits": [
+    "No repeated outcome hunt; actual miss retained rather than counted as positive display success",
+    "FB/FD positive paths source-derived and host checked; fresh positive runtime not yet observed",
+    "No claim unknown10 class or zero/lethal/special supported",
+    "Initial batched direction controls were overwritten before application; separated ordinary input confirmed selection",
+    "Miss implementation is next step, not yet supported by this version"
+  ]
+}

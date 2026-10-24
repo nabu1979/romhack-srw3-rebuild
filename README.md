@@ -32,7 +32,7 @@ v11は同じ元計算receiptへ正・非致死防御を共通化。個別武器�
 
 ## 次に進める作業
 
-1. v8/v9はmain保存・読戻し済み。v10で通常positive pairを共通化した。次は、[カテゴリ別完了計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)の共通計算receiptからguard/反撃なし等の残カテゴリを実装する。固定個体の追加を完成率にしない。詳細private入力payloadは再提出しない。
+1. v10の通常positive pair、v11の正・非致死guardはmain保存・読戻し済み。v12はFB/FDの正・非致死単側表示をsource/hostで実装し、実FDはmiss境界の元fallbackを確認した。positive実表示の成功とはしない。次はmissと命中0を区別する共通表示maskを、[カテゴリ別完了計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)の共通計算receiptへ接続し残カテゴリを実装する。固定個体の追加を完成率にしない。詳細private入力payloadは再提出しない。
 2. 限定致死防御の成功を無根拠に一般化せず、表示分類と撤退後続認証の未対応範囲を列挙し、source根拠のある契約へ広げる。新条件は元計算とsource根拠に沿って検証し、flagsや結果を成功させるために書き換えない。
 3. 未対応分と[採用前の証拠一覧](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/ADOPTION_EVIDENCE_MATRIX.json)を順に閉じる。実ゲーム第二zero・携帯実機等は証拠が得られるまで未確認のままにする。
 4. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。同一試験の全mode反復や毎段階の独立監査を必須にしない。意味ある作業区切りごとに、ソース・結果・残課題・次手を保存し、最新mainとの競合確認とcommit本文読戻しを行う。途中報告やcheckpoint保存だけで作業を完了扱いしない。
