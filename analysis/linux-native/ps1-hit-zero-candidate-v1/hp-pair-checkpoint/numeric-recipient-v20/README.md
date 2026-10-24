@@ -24,3 +24,7 @@
 - 最初のbuildの試行はload後、master補強を優先して戦闘前に終了した。成功戦闘数へ繰り上げない。
 
 次は元resolverのbit4分岐。calc recipientとcommit recipientの一致を別に確認し、一括で身代わり等と呼ばない。ARM更新は残機能確定後にまとめる。
+
+## 後続の修正
+
+[v21](../numeric-recipient-v21/README.md)で、link時のproducer/commit回復判定相手が異なる場合に備える非回復weapon source guardを追加した。v20の新link経路はこの方向proofが不足していたため、継続実装ではv21以降を使う。v20の非link実回帰と固定v17の対応範囲は取り消していない。
