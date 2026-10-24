@@ -211,5 +211,91 @@
     "source_change": "Android-only MENU header and desktop KEYS footer hidden; pad rows unchanged",
     "native_exit_lifecycle_changed": false,
     "device_tested": false
+  },
+  "android_v5_diagnostics": {
+    "schema": "android-v5-native-diagnostics-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318045616,
+      "sha256": "29f081c16202b13cc39287dd16f5d0e8446c879e0a056d45b4cc4243d873e463",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "revision": "android-v25-v5-diagnostics",
+    "build_exit": 0,
+    "elf_audit": true,
+    "v4_and_intermediate_preserved": true,
+    "sdl_cpp_execution_profile_unchanged": true,
+    "unchanged_other_candidate_file_count": 29,
+    "guard_behavior_changed": false,
+    "graphics_changed_from_v4": false,
+    "device_performance_improved": false,
+    "device_validation_pending": true,
+    "v27_cpp_sha256": "785628311ad27041bdd7ea7606334933e32b9fbb600d7161932e5c985d8ffbcd",
+    "v27_header_sha256": "b4a80d2c89d13118dc3e6874675fbdfe646f4683a8a7b64b975e89171481f6ed",
+    "diagnostic_model_pass": true,
+    "diagnostic_model_scope": "Separate callback/present counts in common monotonic window; old zero FPS invalid",
+    "first_build_four_header_consistent_TUs": true,
+    "final_rebuild_binding_only": "adds wide_sub/indirect_target observations with identical header",
+    "new_fps_limits": [
+      "wall window includes pauses",
+      "callback rate is not new game-image rate",
+      "normal software Present completions exclude pause/hold redraws"
+    ],
+    "old_global_frame_counter_unchanged": true
+  },
+  "android_v5_audio_observation": {
+    "schema": "android-v5-audio-observation-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318045616,
+      "sha256": "29f081c16202b13cc39287dd16f5d0e8446c879e0a056d45b4cc4243d873e463",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "audit_pass": true,
+    "only_main_recompiled": true,
+    "previous_v5_binary_preserved": true,
+    "SDL_and_cpp_unchanged": true,
+    "audio_API_thread_safety": "Android DRC stats/target copy protected with existing SDL device lock; log after unlock",
+    "callers_reviewed": [
+      "main vblank telemetry (new)",
+      "runtime_perf_diag_tick (existing disabled)",
+      "debug command handler (owner listener disabled)"
+    ],
+    "audio_callback_does_not_call_stats": true,
+    "meaning": {
+      "fill": "last observed bridge fill ms, not measured device latency",
+      "underruns": "cumulative ring-dry events; legacy empty-queue observations",
+      "overflow": "cumulative source frames dropped",
+      "correction": "existing signed ratio correction",
+      "host_rate": "configured opened device sample rate"
+    },
+    "limits": [
+      "No Android device performance or audio result yet",
+      "No guest speed, audio algorithm, safety guard or graphics change",
+      "Intentional mute/pause can affect counters; not every increment proves unwanted audible glitch",
+      "Snapshot once per existing one-second wall-time window; window may include pause"
+    ],
+    "source_main_sha256": "5c06106081b40d65d3496037a45ea204beb8ede6118364a25a412d5ee7be3da0"
   }
 }

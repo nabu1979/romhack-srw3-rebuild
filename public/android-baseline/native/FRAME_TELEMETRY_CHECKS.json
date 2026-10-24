@@ -1,0 +1,23 @@
+{
+  "schema": "android-independent-frame-telemetry-v1",
+  "cause": "Owner omitted debug init while debug-enabled present delegated frame increments to uninitialized history recorder; previous zero FPS is invalid measurement",
+  "changes": [
+    "independent vblank callback count at present body entry",
+    "independent normal software RenderPresent completed count",
+    "shared one-second monotonic window; log only; wall window includes pauses"
+  ],
+  "guest_or_debug_frame_counter_modified": false,
+  "guard_or_speed_changes": false,
+  "debug_listener_restored": false,
+  "focused_model_pass": true,
+  "ndk_main_compile_exit": 0,
+  "linked_binary_changed": false,
+  "old_v4_binary_sha256": "2c00683ecd06186862e930ea6c759b080bcb07fb3025acc3c6e36108ad038c91",
+  "device_performance_improved": false,
+  "device_measurement_pending": true,
+  "initial_recipe_placeholder_assertion_failed_before_source_change": true,
+  "source_sha256": {
+    "public/android-baseline/native/apply_frame_telemetry.py": "34d0a881ebee42ac24bf47a9b2d65a4b1c819583871aa5764b4d6a7f615894bf",
+    "public/android-baseline/native/android_frame_telemetry.h": "dd0bc8b6e70fc307909926e14eb7efc16624bea2555186f14bb37ea011f38467"
+  }
+}

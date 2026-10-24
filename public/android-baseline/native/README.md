@@ -38,3 +38,23 @@ JNI準備時にapp-private `logs/startup.log` を作り、stdout/stderrを上限
 ## APK 0.4 メニュー表示補正
 
 Androidのsavestateパネルだけ、上部の`F7 MENU`を`MENU`へ変更し、最下段のデスクトップキーボード専用案内を隠す。既存の方向／ロード／保存／戻るのパッド表示は保持する。`apply_menu_labels.py`が固定元源SHAと2箇所の本文を照合し、private frameworkだけに適用する（prepareから呼び出す）。実build graph中の`psx_savestate_menu.c` 1TUのみ再compileし、ELF監査に合格した。nativeの終了／カードflush経路は変更していない。Java側の初期画面復帰・別プロセス化は別担当の記録を参照する。端末動作は未確認。
+
+## Android FPS計測の是正（compileのみ、統合link待ち）
+
+本人提供ログの従来`[FPS] frames: 0`は実速度0を意味しない。debug有効ビルドのままlistener初期化を省いたowner版では、frame更新を委譲するdebug recorderに履歴bufferがなく、通常経路で増分前にreturnするためだった。FMVでは別に増分するので、既存frameへ無条件加算する修正も行わない。
+
+`apply_frame_telemetry.py`は元mainのexact SHAを確認して、Androidだけ独立したvblank callback数と通常software RenderPresent完了数を追加する。同じ単調時刻の約1秒窓で別々に記録し、guest/debug frame、ゲーム速度、guardには触れない。これは端末display refreshや新規ゲーム画像数の測定ではない。pauseを含むwall時間窓であり、停止中の低下を処理性能低下と混同しない。画面ラベルやlistenerを追加しない。
+
+局所count model（独立回数・共通窓・短い窓・zero frequency・pause・clock rebase）成功、Android mainの隔離object compile成功。旧v4のlinked binaryは不変で、combined link／APK化／端末性能改善はまだ未確認。
+
+## APK v5 診断版のnative統合
+
+上記独立counterと`android-shared-dispatch-v27`の観測専用Bindingを統合し、native link／ELF監査を完了した。これは□不具合のguard緩和や性能修正ではない。v27は最初の失敗箇所・capture mask・wide sub／indirect targetを記録し、元のfail/cancel条件を保持する。JNI先頭ログのrevisionは`android-v25-v5-diagnostics`。画質・renderer・Machine・Displayはv4から変更しない。
+
+復元時は元v25のprivate sourceを`prepare.py`で作成し、既存`apply_rearm_fix.py`の5ファイル差替え後、`apply_shared_diagnostics.py`でv27の2ファイルをexact旧／新hash照合して適用する。後者は`private/android-v5-originals/candidate`の保全済み基準も要求するため、前段source／実行物の保存工程なしで単独実行できない。全Input／Binding／bridge／native_sourceが同じBinding headerを見る。初回4TUのcompile後、診断2fieldsの追記だけをBinding1TUへ再compileした。未配布の中間binaryと旧v4は保存した。
+
+最終結果はBUILD_SUMMARYの`android_v5_diagnostics`参照。APK生成／配布は別工程。端末での性能改善・□解消は未確認。既存global frame counterは今回の独立診断では変更していない。元counterは条件付きturbo-load／widescreen判定にも使われるため「全て診断専用」とは扱わず、未有効条件を今回症状の原因と断定しない。
+
+### v5 audio observation addendum
+
+`apply_audio_telemetry.py` follows the frame-telemetry patch. The same one-second Android log window samples the existing audio output API: availability, legacy mode, host sample rate, last observed fill and target (ms), cumulative underrun events, overflow-dropped source frames, and signed DRC ratio correction. The plain DRC statistics are copied under the existing SDL audio-device lock and the lock is released before logging. Callback/present cadence and audio-buffer health remain separate observations; fill is not measured device latency. Intentional mute/pause may affect counters. No audio algorithm, guest pacing, renderer, or safety guard is changed; device performance/audio outcome is still unverified. The pre-audio v5 binary remains privately preserved.

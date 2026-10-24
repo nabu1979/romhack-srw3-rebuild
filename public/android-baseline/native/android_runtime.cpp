@@ -53,7 +53,8 @@ bool startup_log(const char* root) {
     bool ok=dup2(fds[1],STDOUT_FILENO)>=0 && dup2(fds[1],STDERR_FILENO)>=0;
     close(fds[1]);if(!ok)return false;
     setvbuf(stdout,nullptr,_IOLBF,BUFSIZ);setvbuf(stderr,nullptr,_IOLBF,BUFSIZ);
-    initialized=true;std::fprintf(stderr,"SRW Android: runtime root established; startup log active\n");return true;
+    initialized=true;std::fprintf(stderr,"SRW Android: revision=android-v25-v5-diagnostics\n");
+    std::fprintf(stderr,"SRW Android: runtime root established; startup log active\n");return true;
 }
 }
 extern "C" JNIEXPORT void JNICALL

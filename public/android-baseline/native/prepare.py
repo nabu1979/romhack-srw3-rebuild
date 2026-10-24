@@ -41,5 +41,7 @@ text=text.replace(entry,new);assert text.replace(patch,anchor).replace(new,entry
 import subprocess,sys
 subprocess.run([sys.executable,str(Path(__file__).with_name('apply_pixel_present.py')),'--main',str(D/'host/main.cpp')],check=True)
 subprocess.run([sys.executable,str(Path(__file__).with_name('apply_menu_labels.py')),'--menu',str(D/'framework/runtime/src/psx_savestate_menu.c')],check=True)
+subprocess.run([sys.executable,str(Path(__file__).with_name('apply_frame_telemetry.py')),'--main',str(D/'host/main.cpp')],check=True)
+subprocess.run([sys.executable,str(Path(__file__).with_name('apply_audio_telemetry.py')),'--main',str(D/'host/main.cpp')],check=True)
 report={'schema':'android-baseline-private-source-v1','source_snapshot':'final-v25','all_objects_must_be_android_ndk_fresh':True,'preserved_linux_owner_main_sha256':sha(O/'main.cpp'),'android_main_sha256':sha(D/'host/main.cpp'),'main_patch_inverse_equal':True,'framework_patch':'one add_executable to SHARED target in private copy','framework_original_cmake_sha256':sha(cm),'candidate_source_hashes':v['source_snapshot_hashes'],'generated_file_count':len(list((D/'project/generated').iterdir())),'downloads':False,'build_executed':False}
 (D/'PREPARATION.json').write_text(json.dumps(report,indent=2)+'\n');print('Private Android source prepared; no toolchain invoked')

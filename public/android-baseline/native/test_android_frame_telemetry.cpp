@@ -1,0 +1,4 @@
+#include "android_frame_telemetry.h"
+#include <cassert>
+#include <cstdio>
+int main(){SrwAndroidFrameTelemetry t;assert(!t.sample(0,0).ready);assert(!t.sample(1000,1000).ready);for(int i=0;i<60;++i)t.vblank();for(int i=0;i<30;++i)t.presented();assert(!t.sample(1999,1000).ready);auto a=t.sample(2000,1000);assert(a.ready&&a.window_seconds==1&&a.vblank_delta==60&&a.present_delta==30&&a.vblank_per_second==60&&a.present_per_second==30);for(int i=0;i<60;++i)t.vblank();auto b=t.sample(4000,1000);assert(b.ready&&b.window_seconds==2&&b.vblank_per_second==30&&b.present_per_second==0&&b.present_total==30);assert(!t.sample(3500,1000).ready);auto c=t.sample(4500,1000);assert(c.ready&&c.vblank_delta==0&&c.present_delta==0);puts("Independent callbacks/presents, common window, zero frequency, short window, pause and clock rebase: pass");}
