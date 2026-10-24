@@ -34,3 +34,13 @@
 プロローグR1早送りは、実BOOTで従来最大2内部更新/callbackを確認した。通常速度・本文・BGM・既存全文skipを保持し、R1時だけ最大6更新（従来早送りの約3倍）にする最小修正を進める。まだ生成媒体への統合・実動確認は完了していない。
 
 第三次の戦闘skip完成後にPS1版EXへ適用するための[再現・移植手順](PORTING_PROCEDURE.md)を保存する。EXの実装には着手せず、SRW3固有のアドレスを流用しない。
+
+## 現行配置：拡張RAM対応エミュレーター向け
+
+通常2 MiBの追加配置案では既存rendererの固定データと衝突し、MAP_EFF末尾も元decoderの辞書参照・sector単位転送がある。これらを安全と読み替えず、現行版は8 MiB RAMを有効にした対応DuckStationへ対象を限定する。元のheap・MAP_EFF・2 MiB内のゲームデータ配置は変更しない。
+
+低2 MiBの起動wrapperが自分のprobe用wordと、その+2/+4/+6 MiB bankをuncached経由で独立性検査し、元wordを全て戻す。失敗時は追加fileを読み込まずskipのhookも公開しない。成功時だけ追加code/stateを拡張RAMへ読み込み、長さ・CRC・全hook変更前命令を確認しcache flushして公開する。これは新実装中の設計で、まだ実動成功ではない。
+
+prologueの6更新変更は媒体BOOTの独立差分とするため、拡張RAM不成立の通常ゲームfallbackでも保持する。旧CHD・APK/PortMasterは別に保持する。エミュレーターはcold bootで起動し、旧2 MiBステートから継続しない。Android版DuckStationでの設定場所は未確認で、desktopの手順をそのままAndroidへ転記しない。
+
+一次資料：[DuckStation RAM実装](https://github.com/stenzek/duckstation/blob/master/src/core/bus.cpp)、[RAM定義](https://github.com/stenzek/duckstation/blob/master/src/core/bus.h)、[公式Console設定UI](https://github.com/stenzek/duckstation/blob/master/src/duckstation-qt/consolesettingswidget.cpp)。ゲーム内RAM windowレジスタの書換えだけで物理RAMが増えるとはしない。

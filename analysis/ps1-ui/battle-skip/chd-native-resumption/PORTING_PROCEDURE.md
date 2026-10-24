@@ -1,6 +1,6 @@
 # CHD単体skipの再現・移植手順
 
-この手順は実装とともに更新する。現在はSRW3実装途中で、EXを実装・検証した記録ではない。
+この手順は実装とともに更新する。現在はSRW3実装途中で、EXを実装・検証した記録ではない。EXへの実装はSRW3で本人による良好な実動結果を確認してからであり、SRW3のbuild完了だけでは開始しない。
 
 ## 共通に再利用できる工程
 
@@ -21,6 +21,10 @@
 - MAP_EFF読込とVRAM退避・展開は異なる所有期間を持つ。ファイル末尾だけを使えるRAM境界としない。
 - 旧高RAM配置は資産読取/stack競合が未解決で廃案。旧TIM readerの拒否された解析は再実行しない。詳細は旧shifted-runtime記録に保持する。
 - host版で見つかったwindow背景packetの残留は、元templateの静的部分だけを正しいbuilder境界で再生成する。全GPU状態の巻戻しはしない。
+
+## 拡張RAM方式の追加条件
+
+現行SRW3案は8 MiB RAM設定の対応DuckStationに限定する。CHD内wrapperによる自律loadであり、debugger/web serverのhot reloadを利用者手順にしない。CHDだけでRAM設定を自動変更出来るとはしない。wrapper所有のprobe wordを各bankで検査・完全復元し、通常2 MiBのmirrorを拡張RAMと誤認しない。未成立時は追加codeを読み込まずskip用hookを公開しない。元ゲームの2 MiB配置/heapは維持する。code load後のcache flush、cold bootと旧savestateのRAM量復元に注意する。
 
 ## EXで再発見が必要な事項
 
