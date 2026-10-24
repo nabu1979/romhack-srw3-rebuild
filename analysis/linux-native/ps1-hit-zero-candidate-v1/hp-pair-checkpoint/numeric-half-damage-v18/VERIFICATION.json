@@ -1,0 +1,32 @@
+{
+  "schema": "half-damage-numeric-v18-aggregate-v1",
+  "status": "implemented_and_focused_tested_runtime_class_not_observed",
+  "new_focused_checks": 40,
+  "previous_boundary_checks_with_new_header": 28,
+  "isolated_x86_build": true,
+  "new_arm_build": false,
+  "old_artifacts_preserved": true,
+  "original_trial_count": 2,
+  "half_class_observed": false,
+  "original_trial_exit_zero": true,
+  "runtime_comparison_for_new_class_complete": false,
+  "physical_device_verified": false,
+  "audio_verified": false,
+  "harness_notes": [
+    "Previous boundary test initially included old source-local header; corrected runner uses new header via stdin compilation.",
+    "One manual test invocation omitted RAM argument and failed argc; corrected invocation passed.",
+    "First runtime load failed due missing openbios subdirectory; corrected copy location and confirmed successful load before actual battle. Failed request preserved."
+  ],
+  "limits": [
+    "No result/flags/RNG changes",
+    "Controlled level input is not natural progression proof",
+    "No claim of new-class runtime display or full battle coverage"
+  ],
+  "existing_ordinary_path_regression": {
+    "two_number_roots": true,
+    "pool_and_metadata_restored": true,
+    "original_commit_count": 1,
+    "token_failure_none": true,
+    "exit_zero": true
+  }
+}
