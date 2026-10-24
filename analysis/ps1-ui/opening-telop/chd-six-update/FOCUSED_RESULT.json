@@ -1,0 +1,71 @@
+{
+  "schema": "prologue-six-update-focused-v1",
+  "status": "PASS",
+  "cases": 16,
+  "old_fast_updates": 2,
+  "new_fast_updates": 6,
+  "normal_updates": 1,
+  "renderer_calls_per_normal_callback": 1,
+  "changed_words": 6,
+  "callback_bytes": 416,
+  "runtime_validated": false,
+  "scope": "Synthetic MIPS-I execution with ABI-clobbering callees; not real game/BGM timing",
+  "input_boot_sha256": "2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319",
+  "candidate_boot_sha256": "3aeebcd0acdf2065b0c2cb57c4d2c06a05029915c66e4e404fd5f90ef0fb057f",
+  "candidate_callback_sha256": "c29d44f65a48ac3b54f6236a07a9e64714db1bfe8170b390e41ac828009fbe20",
+  "changed_bytes": 17,
+  "outside_six_words_unchanged": true,
+  "updater_leaf_checks": [
+    {
+      "start": "0x800e9d2c",
+      "end_exclusive": "0x800e9e4c",
+      "sha256": "105d8168bf601865cf3d0892bae1b89c96a752fd4aeeb05db478b60e420c9d3c",
+      "leaf_no_s0_s1_s2_writes": true
+    },
+    {
+      "start": "0x800e9ad0",
+      "end_exclusive": "0x800e9d2c",
+      "sha256": "fe94553685717260a2a36cc498e7886c6713729124adf2989ce534ec89b5ebd5",
+      "leaf_no_s0_s1_s2_writes": true
+    }
+  ],
+  "third_updater_s0_s1_s2_save_restore_verified": true,
+  "words": [
+    {
+      "pc": "0x800e97f0",
+      "boot_offset": "0xd9ff0",
+      "before": "0x24120010",
+      "after": "0x24120006"
+    },
+    {
+      "pc": "0x800e9864",
+      "boot_offset": "0xda064",
+      "before": "0x0",
+      "after": "0x3a100010"
+    },
+    {
+      "pc": "0x800e986c",
+      "boot_offset": "0xda06c",
+      "before": "0x0",
+      "after": "0x2652ffff"
+    },
+    {
+      "pc": "0x800e9874",
+      "boot_offset": "0xda074",
+      "before": "0x0",
+      "after": "0x2e510001"
+    },
+    {
+      "pc": "0x800e9888",
+      "boot_offset": "0xda088",
+      "before": "0x2125026",
+      "after": "0x2115025"
+    },
+    {
+      "pc": "0x800e98bc",
+      "boot_offset": "0xda0bc",
+      "before": "0x2412ffff",
+      "after": "0x0"
+    }
+  ]
+}
