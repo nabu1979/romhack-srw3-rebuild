@@ -75,12 +75,19 @@
       "evidence": "lethal-defense-v6/RUNTIME_SUMMARY.json and HOST_SUMMARY.json",
       "evidence_generation": "v6 same-binary Circle/Square",
       "limits": "Selected actors/resources/flags/damage equal; result_records false due presentation scratch. Second commit observed; following prelude is not ready-prompt proof."
+    },
+    {
+      "condition": "Source-bound alternative attacker lethal Defense and subsequent Square commit",
+      "status": "passed_bounded",
+      "evidence": "lethal-defense-v7/RUNTIME_SUMMARY.json and HOST_SUMMARY.json",
+      "evidence_generation": "v7 same-binary Circle/Square",
+      "limits": "Same unit/slot/weapon and fixed victim/known withdrawal. All checked raw actors/resources and immutable result fields equal; result scratch remains different. No generic victim/weapon/mission, whole RAM/RNG or physical proof."
     }
   ],
   "decision": "Do not equate checkpoint, bounded candidate validation, or no crash with full project completion; no unconditional profile relaxation.",
   "historical_candidate_sha256": "7ec44e1d7ed855e33d632b020eca3433f5f065a70dd61d988ba42c2514af50d1",
   "historical_continuation_candidate_sha256": "7b34ae0cb8df86cc007b91279670af626aa0814daad6f07561e114f46fa2401d",
-  "latest_candidate_sha256": "43b69ba437e3112d9844b26fed24f67b4dc199bf630df67ff5de6c791da02778",
-  "latest_candidate": "lethal-defense-v6",
+  "latest_candidate_sha256": "15fd6dc1d51fd7a3a1f657aba1d0fd5678ce77c1e217eebecd9eb12320f7e596",
+  "latest_candidate": "lethal-defense-v7",
   "publication_scope": "Self-authored sources and aggregate evidence only; no detailed private input/state payload resubmission"
 }

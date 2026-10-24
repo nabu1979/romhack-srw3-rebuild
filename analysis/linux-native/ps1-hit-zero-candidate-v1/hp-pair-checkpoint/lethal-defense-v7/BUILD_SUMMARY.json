@@ -1,0 +1,26 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v7_attacker_bound_candidate",
+  "sha256": "15fd6dc1d51fd7a3a1f657aba1d0fd5678ce77c1e217eebecd9eb12320f7e596",
+  "size": 76023768,
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v5_tus": [
+    "native_binding",
+    "native_source"
+  ],
+  "protected_unchanged_count": 515,
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v7/native_bridge.cpp": "18b278374219f7ab4ff6fc6d8f0f4178b42efc8c14f8b09fe69a551761b8a3ef",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/lethal-defense-v7/lethal_defense_source_context.h": "46d6cba7903d2fe4a5df41e568ab42449004394f77fc1e88337a7c6e023ff3b1"
+  },
+  "preserved_v6_sha256": "43b69ba437e3112d9844b26fed24f67b4dc199bf630df67ff5de6c791da02778",
+  "architecture": "x86_64",
+  "status": "passed",
+  "static_audit": {
+    "elf_architecture": "x86_64",
+    "seven_hooks_exactly_once": true,
+    "no_missing_dependencies": true,
+    "execution_companions_match": true
+  }
+}

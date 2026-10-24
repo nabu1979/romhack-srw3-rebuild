@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "context_assertions_per_mode": 134437,
+  "binding_assertions_per_mode": 22927,
+  "machine_assertions_per_mode": 75174,
+  "modes": [
+    "O2",
+    "UBSan",
+    "ASan+UBSan"
+  ],
+  "source_files": {
+    "lethal_defense_source_context.h": "46d6cba7903d2fe4a5df41e568ab42449004394f77fc1e88337a7c6e023ff3b1",
+    "native_bridge.cpp": "18b278374219f7ab4ff6fc6d8f0f4178b42efc8c14f8b09fe69a551761b8a3ef",
+    "test_lethal_defense_context.cpp": "024a2cb483375dafa05bfc4faf15163af4178d0f6e361bfe1b3393a651fe049b",
+    "test_bridge_order.py": "f036f3d7e868d919f348331e9471dac19560192128575477f9d2f1db04c80f45",
+    "run_tests.sh": "deedc6420abdbd2c1c18a2611eec027e83588c842604a51a851d67e031d51169"
+  },
+  "scope": "synthetic host checks plus private original-calculated RAM reads; no guest execution or general outcome guarantee",
+  "failures_retained": [
+    "Initial runner was edited during execution and failed at its tail after binary tests; final unchanged runner was fully rerun with exit0."
+  ],
+  "legacy_tests": "Unchanged existing profile/pool/sound gate test binaries rerun all three modes; no legacy source changes.",
+  "final_runner_exit_code": 0,
+  "logs": {
+    "context-ubsan.log": {
+      "sha256": "119ddff2638cdc13ee608c2da7b4848db122d9a7399d6da02668ec76a27374b7",
+      "last_line": "PASS attacker-bound lethal defense context 134437 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "machine-asan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-asan.log": {
+      "sha256": "119ddff2638cdc13ee608c2da7b4848db122d9a7399d6da02668ec76a27374b7",
+      "last_line": "PASS attacker-bound lethal defense context 134437 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "machine-ubsan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-o2.log": {
+      "sha256": "119ddff2638cdc13ee608c2da7b4848db122d9a7399d6da02668ec76a27374b7",
+      "last_line": "PASS attacker-bound lethal defense context 134437 checks: actual input, source pins, exact identity, fail closed, read only"
+    },
+    "binding-asan.log": {
+      "sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d",
+      "last_line": "PASS 22927 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-o2.log": {
+      "sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d",
+      "last_line": "PASS 22927 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-ubsan.log": {
+      "sha256": "9f37a99d6ac2518799e1827c5e7d09d042666a83ffac16a1d3d36ddd0c1d908d",
+      "last_line": "PASS 22927 checks; synthetic host tests and static-source reads only"
+    },
+    "machine-o2.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    }
+  }
+}
