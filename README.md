@@ -10,13 +10,13 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 - 固定PortMaster v25は変更せず保持し、最終完了時にPortMaster化を再検討する。利用者側の開発環境構築は不要とする。
 - PS1のシナリオ・会話と戦闘ごとの手動反撃選択を維持する。
 - **SFC戦闘・育成移植は全面中止。PS1のゲームシステム（武器改造・ニュータイプ等を含む）を維持する。** 改修は既存演出の保持、戦闘skip不具合修正、修正確認後のカイ・シデンLv1「根性」→「偵察」に限定する。カイは未実装・未着手。
-- 新規開始直後の世界情勢説明テロップは、対象ナレーションの再生要求を除外し、R1保持中は文字送りを2倍にする。既存のSTART／○による全文スキップと本文・BGMを保持する。各ステージのタイトルをMAP上に表示する。
+- 新規開始直後の世界情勢説明テロップは、対象ナレーションの再生要求を除外し、R1保持中の文字送りを、従来の早送り（通常の2倍）の約3倍へ変更する。通常速度・本文・BGMは変更しない。既存のSTART／○による全文スキップと本文・BGMを保持する。各ステージのタイトルをMAP上に表示する。
 
 要件正本：[現行改修要件](requirements/CURRENT_SCOPE.md)。旧Linux計画・SFC研究・採否原則は履歴として保持し、現在の工程にはしません。
 
 ## 現在地（2026-10-24）
 
-**移動後の攻撃をv8で修正：** 通常UIで□非受理を再現し、確認画面の正規caller認証漏れを是正。同入力の通常○と新版□で元結果・資源を保持し、数字表示→MAP復帰→通常操作→正常終了まで確認しました。署名APK生成・構成検証済み、Drive保存承認待ちです。新指示によりAPK/PortMaster成果を保持し、CHD単体でskipを実装する方法の再検討へ切り替えます。検討後の実装指示を受け、元の計算・結果確定を維持するCHD単体版の配置・読込方式から実装を進めます。旧高RAM配置は再利用せず、常駐領域と既存bufferの非衝突を先に確認します。[v8原因と確認範囲](public/android-baseline/MOVED_ATTACK_V8.md)。v7の背景修復・くっきりした画質を保持。Android端末でのv8確認・音声安定性は未確認、カイは未着手です。
+**移動後の攻撃をv8で修正：** 通常UIで□非受理を再現し、確認画面の正規caller認証漏れを是正。同入力の通常○と新版□で元結果・資源を保持し、数字表示→MAP復帰→通常操作→正常終了まで確認しました。署名APK生成・構成検証済み、Drive保存承認待ちです。新指示によりAPK/PortMaster成果を保持し、CHD単体でskipを実装する方法の再検討へ切り替えます。検討後の実装指示を受け、元の計算・結果確定を維持するCHD単体版の配置・読込方式から実装を進めます。旧高RAM配置は再利用せず、常駐領域と既存bufferの非衝突を先に確認します。エミュレータ取得は中止し、媒体の静的・構造・差分・CHD整合確認をこちらで行い、実動確認は本人が行います。完成前に動作検証済みとは表記しません。[v8原因と確認範囲](public/android-baseline/MOVED_ATTACK_V8.md)。v7の背景修復・くっきりした画質を保持。Android端末でのv8確認・音声安定性は未確認、カイは未着手です。
 
 **自軍側撤退の不具合を限定修正：** v5ログで、2回目のskipは入力・元計算まで成立する一方、自軍側の撤退callbackを敵側専用の深さ条件で拒否していることを確認しました。Binding/Machineを既知の自軍・敵軍それぞれの相対深さへ是正し、旧版で失敗するfocused試験と新版の有限鎖・重要な拒否条件を確認。v6を生成・構成検証し、旧版を残してDrive保存・全byte読戻し一致を確認しました。その後のv6端末ログで3回のskip完了を確認しましたが、後続の別の再受付問題が残っています。[v6原因と修正範囲](public/android-baseline/SKIP_FIX_V6.md)。音声処理・受入れ済みnearest整数表示は変更しません。武器menuの描画破損は上記v7でローカル再現・修正確認しました。
 
@@ -33,7 +33,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 | 最終ARM・連続/保存 | 同processで撤退を含む2戦、2commit/1completed→通常中断保存→カードだけの別process Continue→MAP/cursor/menu/取消、両exit0 | QEMU上の代表。永続値一致、退役HP0機ammo再構成1件のraw差は保持。全RAM/RNG・全campaign互換の保証ではない |
 | PortMaster配布 | version専用launcher/初回設定・5依存lib・OSS OpenBIOS/notice同梱、旧保存非上書き。no-listener owner版と全44file/CRC/Drive全byte一致 | 実機の速度・音・controller・全CFW互換は未確認。配布owner版は診断版からmainの2callだけを除去、戦闘回帰とowner起動確認は別証拠 |
 
-最終ソースは[skip-final-v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/README.md)、ARM証拠は[連続・保存/Continue](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v25-arm-regression/README.md)と[build/owner監査](analysis/linux-native/checkpoints/arm64-skip-final-v25-20261024/preparation/README.md)。入力時刻による元結果差、後選択比較、表示scratch/点滅位相の差は既存詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
+最終ソースは[skip-final-v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/skip-final-v25/README.md)、ARM証拠は[連続・保存/Continue](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/post-v25-arm-regression/README.md)と[build/owner監査](analysis/linux-native/checkpoints/arm64-skip-final-v25-20261024/preparation/README.md)。入力時刻による元結果差、後選択比較、表示scratch/点滅位相の差は既存詳細記録に保持しています。この表は既存host版の検証範囲です。新CHD単体版の実動確認とは分けます。
 
 ## 現在の作業範囲・停止条件
 
