@@ -25,13 +25,14 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 固定版の詳細な実装順序・代表検証・残カテゴリは[完了計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)と各版READMEを参照。一般的な○/□同等性、全RAM/RNG不変は未証明。入力時刻による元結果差、後選択比較、点滅位相のraw差を詳細記録に保持しています。音は後回し、本人へ検証は依頼しません。
 
-## 次に進める作業
+## 現在進める作業と停止点
 
-1. 対応範囲付きスキップ版v17を固定済み。同一ソースのARM64 build、ABI/依存、内部QEMUの必要最小限の代表・連続/保存確認、旧成果を上書きしない版固定/hash manifest付きprivate保存・全byte読戻しまで完了。全戦闘・全project完成とは呼ばず、本人の検証を前提にしない。
-2. 固定版後のx86追加候補は[v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-linked-feedback-v25/README.md)。半減・取消・補正済み数値、recipient分離、回復方向、linked miss/zeroを共通処理へ追加した。半減には実対照、最新Display ABIには通常実回帰がある一方、追加link/回復等はsource/host/buildまでで実入力未取得。固定v17 ARMと混同しない。
-3. 要件順序に従い、[③全人物・機体・武器と全MAP敵の対応/例外棚卸し](analysis/linux-native/campaign-data-scope-20261019/README.md)を再開する。共通masterと出現時設定を分け、一意/複数候補/対応なし/未抽出を数える。新たなSFC戦闘エンジン実装は再開せず、棚卸し結果から残りの採否を本人が判断する。
-4. 特殊/link・未認証後続で実際に制約が出た場合は具体的に記録し、全対応としない。一方、全campaign/全CFG/全端末の事前証明を本人の最低完成条件へ追加しない。無表示skipへの仕様変更は採用していない。
-5. 残機能実装→必要最低限の代表/重要境界確認→保存を基本とし、検証数を目的化しない。意味ある区切りで最新mainとの競合確認、ソース/集約保存、全本文読戻しを行う。途中報告やcheckpointだけを完成とはしない。
+1. **v25までの追加も戦闘スキップの範囲**として、既存v17を保全したまま最終統合する。武器の装備リスト位置と実スロット番号の相違に対する必要なguard修正だけを加え、元計算・結果は変更しない。
+2. 最終x86/ARMビルド、必要最小限の代表動作・保存/通常Continue、PortMaster起動スクリプトと依存構成を確認し、利用者側の開発環境構築を不要にする配布物を版固定する。内部binaryのcheckpointだけで配布物完成とはしない。
+3. 自作ソース・集約は本repoへ、元ゲーム由来を含む実行物は既存private Driveへ別版として保存し、本文・全byte・manifest整合を確認する。実機・音・追加link/回復等の実動未確認と安全側fallbackを明記する。
+4. **今回のビルドとPortMaster配布物の完成・保存後はいったん停止する。** ③全人物/機体/武器・全MAP敵の対応調査とSFC仕様移植へ自動で進まない。元要件は取消していないが、最新の本人指示で工程を保留する。
+
+追加候補の範囲は[v25](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-linked-feedback-v25/README.md)を参照。固定v17と統合準備中の最新コードを混同せず、未対応時の元長アニメfallbackを全skip対応とは数えない。全campaign/全CFG/全端末の事前証明を新たな完成条件には追加しない。
 
 ## 読む順序・復元の入口
 

@@ -1,0 +1,26 @@
+{
+  "schema": "skip-final-v25-effective-slot-aggregate",
+  "effective_slot_from_encoded_high5": true,
+  "list_position_not_action": true,
+  "duplicate_including_conditional_rejected": true,
+  "selected_conditional_entry_rejected": true,
+  "selected_four_bytes_index_and_address_in_identity": true,
+  "context_matches_rescans_all_entries": true,
+  "focused_host_checks": 19,
+  "historical_sources_unchanged": true,
+  "build_completed": true,
+  "new_runtime_trial_performed": true,
+  "limits": [
+    "Host synthetic evidence for corrected effective-slot selection.",
+    "Conditional/duplicate slot resolution intentionally unsupported.",
+    "Final ARM snapshot must include corrected ordinary_slot.h."
+  ],
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "old_protected_files_unchanged": 1335,
+  "ordinary_slot_consuming_cpp_tus": [
+    "native_bridge.cpp"
+  ],
+  "runtime_summary": "RUNTIME_SUMMARY.json"
+}
