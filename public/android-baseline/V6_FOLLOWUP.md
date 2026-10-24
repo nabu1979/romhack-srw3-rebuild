@@ -12,7 +12,9 @@ rawlog/画像/PSTはprivateのみ。Kai未着手。診断はguard/lock/原計算
 
 ## ローカル対照
 
-v28同binary・同入力の2戦で、元outcome/actor/資源/金/EXP/VMを保持した通常○対照を取得。skip後のweaponmenuは緑の縦列と背景欠け、通常○後は正常。結果scratchの差は保持。両exit0。画像/PSTはprivateに置き、同fixtureでのskip経路依存を確認したに留める。原因となる描画stateは調査中で、修正済みとはしない。文字canvas/descriptor/paletteと対応VRAMは両者一致、pool clip/scaleも一致し、背景primitive/texture側を調べる。
+v28同binary・同入力の2戦で、元outcome/actor/資源/金/EXP/VMを保持した通常○対照を取得。skip後のweaponmenuは緑の縦列と背景欠け、通常○後は正常。結果scratchの差は保持。両exit0。画像/PSTはprivateに置き、同fixtureでのskip経路依存を確認したに留める。文字canvas/descriptor/paletteと対応VRAMは両者一致し、pool clip/scaleも一致する。続く限定primitive traceで、skip数字用の古いFT4形式が共有背景sprite領域に残り、後の元menu更新が形式・座標を再初期化しないまま再利用することを確認した。通常対照はspriteのままだが、異常側は古いquadが別texture pageを選び、後続背景も誤ったpageを読む。
+
+最初に検討したwindow dirty bitは別のoverlay領域を初期化するため撤回した。実際の背景領域の元initializerを確認し、当該skip後・正規背景builder時だけ固定template部分を復旧する[v30修正](../../analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/android-window-template-repair-v30/README.md)を実装した。新規同入力の2skip→武器menuで背景・枠が正常化し、全4領域のsprite形式/座標を確認。旧skipと全比較値一致、通常対照との差は表示scratchのみで、元結果・資源・commit/completed2を保持しexit0。これはローカル実行の修復確認であり、Android端末改善は未確認。異常quadは本来の小spriteより大きい描画範囲を持つため音声供給不足と共通の負荷原因になり得るが、端末上の因果や改善は未測定。音声アルゴリズムを推測で変更しない。
 
 ## 観測専用の準備
 

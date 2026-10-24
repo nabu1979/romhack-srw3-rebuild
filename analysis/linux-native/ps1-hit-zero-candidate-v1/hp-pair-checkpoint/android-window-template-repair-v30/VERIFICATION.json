@@ -1,0 +1,67 @@
+{
+  "status": "focused_host_build_and_fresh_two_skip_weapon_menu_verified",
+  "base": "v28 native bridge; v29 Binding diagnostics not included",
+  "focused_host": "O2 PASS: immutable six-byte template and ownership guards",
+  "rebuilt_translation_units": [
+    "native_bridge.cpp",
+    "generated shard125 with one callback"
+  ],
+  "source_inverse_exact": true,
+  "original_sources_objects_binary_preserved": true,
+  "changes": [
+    "original background template fields only",
+    "one actual-builder first-row hook",
+    "deferred RAM/timeline-owned per-buffer repair",
+    "no audio/scaling/VRAM/calculation changes"
+  ],
+  "limits": [
+    "Android integration/run pending",
+    "old corrupted snapshots lack deferred ownership and are not repaired",
+    "physical audio improvement unverified; malformed quad increased raster bounding area but timing not measured",
+    "bounded representative only, not every menu/campaign state"
+  ],
+  "authored_sha256": {
+    "generate_window_hook.py": "1b98bdaaa19200bd4e978c4f51c614c74420995532eeaae5c8605ecc73613b8a",
+    "README.md": "a35b7010f303e5d5360ab9c150e023db2d4a72d4265f5276f4bc472d5399009c",
+    "window_template_repair.h": "5b65eebc92a35be52ca6323477c4ee45a09d26d5d1d5ccb6f724dc6d5253027e",
+    "native_bridge.cpp": "83f0dc1829007763afb38f18176a71781258f65f84e9ecc912e4e07b82b4966a",
+    "test_window_template_repair.cpp": "2426c63dabe95722f926d404434decc0c77e01270796b42bc56be805a9b0c2dc"
+  },
+  "runtime": {
+    "fresh_input_route": "two Square skips then normal unit/weapon menu; no corrupt-snapshot load",
+    "runtime_exit_code": 0,
+    "original_inputs_and_binary_preserved": true,
+    "commits": 2,
+    "completed": 2,
+    "pool_restores": 2,
+    "metadata_restores": 2,
+    "template_repairs": 8,
+    "sequence_reject": 0,
+    "source_reject": 9,
+    "cancelled": 10,
+    "token_failure": "none",
+    "visible_weapon_menu": "normal grid, frame and background independently viewed",
+    "fixed_template_errors_all_four_arenas": {
+      "length": 0,
+      "opcode": 0,
+      "xy": 0,
+      "stale_quad": 0
+    },
+    "old_skip_bad_arena": {
+      "length_errors": 46,
+      "opcode_errors": 28,
+      "xy_errors": 44,
+      "stale_quad": 10
+    },
+    "same_endpoint_11_actor_comparison_to_old_skip": {
+      "all_nine_metrics_equal": true
+    },
+    "same_endpoint_comparison_to_normal": {
+      "all_eight_non_result_metrics_equal": true,
+      "immutable_flags_damage_equal": true,
+      "raw_result_records_equal": false,
+      "difference": "presentation scratch only"
+    },
+    "descriptor_palette_atlas_clut_equal_to_normal": true
+  }
+}
