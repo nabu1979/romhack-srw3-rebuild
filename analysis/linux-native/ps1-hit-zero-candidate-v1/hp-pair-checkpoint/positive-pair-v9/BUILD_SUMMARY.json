@@ -1,0 +1,24 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v9_positive_pair_candidate",
+  "sha256": "8307fa7fd7ed1aac61ba714f2e8bbe8702c59aa9235693ad47b983580e988c9c",
+  "size": 76028680,
+  "v8_baseline_sha256": "82b3cd5810747b7d864096a72edba8551a8b3701d255a1dcd3d74f578161a62d",
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v8_tus": [
+    "native_binding",
+    "native_source"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/native_bridge.cpp": "233896bf1c313fcd8aff089fa738b585eb1b1d12178dee2732839409e1ac264e",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/bounded_slot_source.h": "11e6df609ef7cf7530351ffbd5f0ece5293161d33e4a81fb87c22ea8769c7629",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/positive-pair-v9/positive_pair_source_context.h": "0c585de602468a1ced709aa61d0ead5f3fdd32ea61f40a680bc57ec7bf5fcb39"
+  },
+  "protected_unchanged_count": 596,
+  "limits": [
+    "build only; no runtime success inferred",
+    "v8 Binding/Machine/receipt/context retained unchanged",
+    "no generated/game payload allowed in Git recipe"
+  ]
+}

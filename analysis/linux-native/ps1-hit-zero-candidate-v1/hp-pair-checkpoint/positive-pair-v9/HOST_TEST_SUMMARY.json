@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "modes": [
+    "o2",
+    "ubsan",
+    "asan_ubsan"
+  ],
+  "context_checks_per_mode": 133784,
+  "binding_checks_per_mode": 23836,
+  "machine_checks_per_mode": 75174,
+  "bridge_order_static": "passed",
+  "logs": {
+    "context-ubsan.log": {
+      "sha256": "5ed6f1695912bef143e20598527b40316dad105d13c48b5ccdf1eed0a0dace67",
+      "last_line": "PASS ordinary positive pair context 133784 checks; original calculated input, finite resolver, no guest writes"
+    },
+    "machine-asan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-asan.log": {
+      "sha256": "5ed6f1695912bef143e20598527b40316dad105d13c48b5ccdf1eed0a0dace67",
+      "last_line": "PASS ordinary positive pair context 133784 checks; original calculated input, finite resolver, no guest writes"
+    },
+    "machine-ubsan.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    },
+    "context-o2.log": {
+      "sha256": "5ed6f1695912bef143e20598527b40316dad105d13c48b5ccdf1eed0a0dace67",
+      "last_line": "PASS ordinary positive pair context 133784 checks; original calculated input, finite resolver, no guest writes"
+    },
+    "binding-asan.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-o2.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "binding-ubsan.log": {
+      "sha256": "0e694b707027aedd96dcea0d824e041939b2698eb52ce5f67dc4d8dd55d58238",
+      "last_line": "PASS 23836 checks; synthetic host tests and static-source reads only"
+    },
+    "machine-o2.log": {
+      "sha256": "9fc51c1272eb9b5aabfcf7ac8c903df2880d2d7d472dd3f9ec13d0890b2a7c36",
+      "last_line": "PASS 75174 synthetic host assertions; no guest execution"
+    }
+  },
+  "limits": [
+    "Host/source reads only; no runtime success implied",
+    "No private input hashes or state rows included"
+  ]
+}

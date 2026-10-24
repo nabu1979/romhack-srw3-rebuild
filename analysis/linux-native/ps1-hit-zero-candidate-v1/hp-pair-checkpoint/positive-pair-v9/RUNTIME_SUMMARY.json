@@ -1,0 +1,156 @@
+{
+  "status": "bounded_path_passed_conditional_comparison",
+  "binary_sha256": "8307fa7fd7ed1aac61ba714f2e8bbe8702c59aa9235693ad47b983580e988c9c",
+  "runs": {
+    "square": {
+      "runtime_exit_code": 0,
+      "one_successful_load": true,
+      "input_and_binary_verified": true,
+      "snapshot_recomputed": true,
+      "map_endpoint": true,
+      "last_candidate_counts": {
+        "input_accept": 1,
+        "confirmed": 1,
+        "calculation": 1,
+        "branch_accept": 1,
+        "commit_complete": 1,
+        "completed": 0,
+        "sequence_reject": 0,
+        "source_reject": 73,
+        "cancelled": 75,
+        "timeline_change": 2
+      },
+      "token_failure_observed": false,
+      "candidate_two_number_display": true,
+      "pool_metadata_exact_restore": true,
+      "quit_responses_ok": [
+        false
+      ]
+    },
+    "normal_mismatched": {
+      "runtime_exit_code": 0,
+      "one_successful_load": true,
+      "input_and_binary_verified": true,
+      "snapshot_recomputed": true,
+      "map_endpoint": true,
+      "last_candidate_counts": {
+        "input_accept": 0,
+        "confirmed": 0,
+        "calculation": 0,
+        "branch_accept": 0,
+        "commit_complete": 0,
+        "completed": 0,
+        "sequence_reject": 1,
+        "source_reject": 4779,
+        "cancelled": 4782,
+        "timeline_change": 2
+      },
+      "token_failure_observed": false,
+      "candidate_two_number_display": false,
+      "pool_metadata_exact_restore": false,
+      "quit_responses_ok": [
+        false
+      ]
+    },
+    "visual": {
+      "runtime_exit_code": 0,
+      "one_successful_load": true,
+      "input_and_binary_verified": true,
+      "snapshot_recomputed": true,
+      "map_endpoint": true,
+      "last_candidate_counts": {
+        "input_accept": 1,
+        "confirmed": 1,
+        "calculation": 1,
+        "branch_accept": 1,
+        "commit_complete": 1,
+        "completed": 0,
+        "sequence_reject": 0,
+        "source_reject": 253,
+        "cancelled": 255,
+        "timeline_change": 2
+      },
+      "token_failure_observed": false,
+      "candidate_two_number_display": true,
+      "pool_metadata_exact_restore": true,
+      "quit_responses_ok": [
+        false
+      ]
+    },
+    "normal_matched": {
+      "runtime_exit_code": 0,
+      "one_successful_load": true,
+      "input_and_binary_verified": true,
+      "snapshot_recomputed": true,
+      "map_endpoint": true,
+      "last_candidate_counts": {
+        "input_accept": 0,
+        "confirmed": 0,
+        "calculation": 0,
+        "branch_accept": 0,
+        "commit_complete": 0,
+        "completed": 0,
+        "sequence_reject": 1,
+        "source_reject": 5489,
+        "cancelled": 5492,
+        "timeline_change": 2
+      },
+      "token_failure_observed": false,
+      "candidate_two_number_display": false,
+      "pool_metadata_exact_restore": false,
+      "quit_responses_ok": [
+        false
+      ]
+    }
+  },
+  "matched_outcome_comparison": {
+    "same_binary_and_input": true,
+    "equal": {
+      "actors": false,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "selected_actor_count": 11,
+    "immutable_result_fields_equal": true,
+    "result_scratch_only_difference": true,
+    "raw_actor_rows_equal": false,
+    "actor_semantic_fields_equal": true,
+    "actor_row_difference": "selected actor blink bit only; actual raw comparison remains false",
+    "postselected_same_original_outcome": true
+  },
+  "first_normal_trial": {
+    "outcome_differed": true,
+    "equal": {
+      "actors": false,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "excluded_from_same_outcome_comparison_but_preserved": true
+  },
+  "visual_capture": {
+    "separate_replay": true,
+    "two_numbers_and_hp_gauges_seen": true,
+    "sampling_nonconsecutive": true,
+    "first_square_initial_image_was_prompt_not_display": true
+  },
+  "limits": [
+    "Normal trial222 produced original critical while Square221 did not; later matching trial224 is a conditional, postselected outcome comparison, not general RNG or unconditional equivalence proof",
+    "Raw actor row difference at selected blink bit is source-consistent; no dynamic last-writer trace was taken",
+    "No result, HP or random state edits; input came from ordinary weapon-selection UI",
+    "Finite unit/weapon/slot rules only; old positive and zero profiles unchanged",
+    "No full mission/CFG, whole RAM, full campaign, device or audio claim",
+    "Detailed input/state/hash/actor records retained privately, not published"
+  ]
+}
