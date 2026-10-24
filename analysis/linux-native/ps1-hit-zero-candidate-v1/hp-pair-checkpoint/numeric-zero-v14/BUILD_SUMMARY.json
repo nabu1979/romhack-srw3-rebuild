@@ -1,0 +1,28 @@
+{
+  "binary": "build/runtime-v4-fresh/SRW3_UI_x86_v14_numeric_zero_candidate",
+  "sha256": "f8a6b0b47645f0952c00d0aeaadc11fc975f77370873ef7291c10489f70a3508",
+  "size": 76037512,
+  "v10_baseline_sha256": "86219f585e0ae3ccdff7a3dcf9ee5d689811d41bfbcdda5617681e5daa854f24",
+  "rebuilt_tus": [
+    "native_bridge"
+  ],
+  "retained_v13_tus": [
+    "presentation"
+  ],
+  "retained_v10_tus": [
+    "native_binding",
+    "native_source",
+    "no_animation"
+  ],
+  "authored_source_hashes": {
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/native_bridge.cpp": "5566cf8ea363c4cf124d6e486399f6a71ffbcffa3a96862a7e9e13baa1fbe12b",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/ordinary_numeric_context.h": "d50793452a32e66056c4f48b70471a88e1bd4593de27768347a326a5dcdce260",
+    "analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/numeric-zero-v14/sound_path_proof.h": "49ef94a7d55aa1b5ae096096db1dac19e91b86ceb9707d51d6b2d6f0712b5b73"
+  },
+  "protected_unchanged_count": 825,
+  "limits": [
+    "build only; no runtime success inferred",
+    "existing receipts/slot retained; bridge uses unchanged v13 Display header and v13 presentation object",
+    "no generated/game payload allowed in Git recipe"
+  ]
+}

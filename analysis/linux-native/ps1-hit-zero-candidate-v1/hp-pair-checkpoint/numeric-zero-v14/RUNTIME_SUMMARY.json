@@ -1,0 +1,79 @@
+{
+  "status": "common_counter_hit_zero_verified_controlled_input",
+  "binary_sha256": "f8a6b0b47645f0952c00d0aeaadc11fc975f77370873ef7291c10489f70a3508",
+  "controlled_input": {
+    "isolated_copy": true,
+    "one_equipment_byte_changed": true,
+    "other_ram_identical": true,
+    "nonram_sections_identical": 18,
+    "original_inputs_preserved": true,
+    "result_flags_actions_rng_unmodified": true,
+    "not_natural_progression_proof": true,
+    "normal_ui_selected_beam_slot": true
+  },
+  "runs": {
+    "234": {
+      "runtime_exit": 0,
+      "one_successful_load": true,
+      "map_after_direction_input": true,
+      "metrics_recomputed": true,
+      "counter_hit_zero_original": true,
+      "hp_matches_own_original_damage": true,
+      "sound_original_request_count": 1,
+      "sound_audible_verified": false,
+      "display_side0_positive_side1_hit_zero": true,
+      "restored_pool_and_metadata": true,
+      "original_commit_receipt": 1
+    },
+    "235": {
+      "runtime_exit": 0,
+      "one_successful_load": true,
+      "map_after_direction_input": true,
+      "metrics_recomputed": true,
+      "counter_hit_zero_original": true,
+      "hp_matches_own_original_damage": true,
+      "sound_original_request_count": null,
+      "sound_audible_verified": false,
+      "display_side0_positive_side1_hit_zero": false,
+      "restored_pool_and_metadata": false,
+      "original_commit_receipt": "normal original route; no candidate token"
+    }
+  },
+  "comparison": {
+    "equal": {
+      "actors": false,
+      "action_resource_byte": true,
+      "money": true,
+      "money_aggregate": true,
+      "experience_aggregate": true,
+      "current_participants": true,
+      "selected_actions": true,
+      "result_records": false,
+      "vm": true
+    },
+    "same_original_outcome": false,
+    "counter_zero_in_both_original_calculations": true,
+    "hp_matches_each_original_result": true,
+    "selected_en_ammo_morale_kills_equal": true,
+    "barrier_en_cost_not_assumed": true,
+    "no_repeated_outcome_hunt": true
+  },
+  "host": {
+    "partition_checks": 14,
+    "finite_sound_checks": 353,
+    "bridge_once_selection_pass": true
+  },
+  "known_failures": [
+    "Initial intended zero trial233 selected nonbeam Vulcan, produced positive counter and restored/committed normally. Retained, not zero success. Source/UI corrected to actual beam slot via normal controls.",
+    "Circle/Square primary critical and counter critical flags differed; no same-outcome equivalence claim",
+    "Quit busy responses separate from actual exit0"
+  ],
+  "limits": [
+    "Live test is positive primary then counter zero; both-zero/guardzero/primaryzero common variants have host coverage, not all replayed live",
+    "Hit root/source logs verify zero route; current screenshot not counted as new impact-frame visual proof",
+    "One original SE request path observed, no audible or hardware test",
+    "Four occupied sound slots or insufficient handles conservatively fallback; not all allocator states",
+    "Full mission/CFG and general lethal/special not completed",
+    "No raw save/ROM/state details included"
+  ]
+}
