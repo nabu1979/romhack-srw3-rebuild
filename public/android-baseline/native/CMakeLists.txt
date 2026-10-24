@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(SRW3_UI_Native_Prototype LANGUAGES C CXX)
+project(SRW3_UI_Native_Prototype LANGUAGES C CXX ASM)
 if(NOT ANDROID OR NOT ANDROID_ABI STREQUAL "arm64-v8a")
  message(FATAL_ERROR "Android NDK arm64-v8a toolchain required; Linux objects are not usable")
 endif()
@@ -47,5 +47,5 @@ psxrecomp_add_game_runtime(SRW3_UI_Native_Prototype
 include("${CMAKE_CURRENT_LIST_DIR}/native-target.cmake")
 target_sources(SRW3_UI_Native_Prototype PRIVATE "${CMAKE_CURRENT_LIST_DIR}/android_runtime.cpp")
 target_link_libraries(SRW3_UI_Native_Prototype PRIVATE log android)
-target_link_options(SRW3_UI_Native_Prototype PRIVATE "-Wl,-z,max-page-size=16384")
+target_link_options(SRW3_UI_Native_Prototype PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,--no-undefined")
 set_target_properties(SRW3_UI_Native_Prototype PROPERTIES OUTPUT_NAME main)

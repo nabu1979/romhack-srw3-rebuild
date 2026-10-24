@@ -61,3 +61,22 @@ if(NOT _a EQUAL _b)
  message(FATAL_ERROR "Duplicate source in fresh target")
 endif()
 file(GENERATE OUTPUT "${CMAKE_BINARY_DIR}/candidate-target-sources.txt" CONTENT "$<JOIN:$<TARGET_PROPERTY:SRW3_UI_Native_Prototype,SOURCES>,\n>\n")
+
+# Android bionic has no ucontext APIs. Preserve native scheduler ABI with host fibers.
+get_target_property(_android_sources SRW3_UI_Native_Prototype SOURCES)
+set(_old_fiber "${PSXRECOMP_ROOT}/runtime/src/psx_fiber.c")
+set(_fiber_hits 0)
+foreach(_s IN LISTS _android_sources)
+ if(_s MATCHES "/runtime/src/psx_fiber.c$")
+  set(_old_fiber "${_s}")
+  math(EXPR _fiber_hits "${_fiber_hits}+1")
+ endif()
+endforeach()
+if(NOT _fiber_hits EQUAL 1)
+ message(FATAL_ERROR "Expected exactly one original host-fiber source")
+endif()
+list(REMOVE_ITEM _android_sources "${_old_fiber}")
+set_property(TARGET SRW3_UI_Native_Prototype PROPERTY SOURCES "${_android_sources}")
+target_sources(SRW3_UI_Native_Prototype PRIVATE
+ "${CMAKE_CURRENT_LIST_DIR}/android_fiber.c"
+ "${CMAKE_CURRENT_LIST_DIR}/android_fiber_arm64.S")

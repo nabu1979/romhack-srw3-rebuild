@@ -1,0 +1,109 @@
+.text
+.p2align 2
+.global test_saved_registers
+.type test_saved_registers,%function
+test_saved_registers:
+    sub sp,sp,#176
+    stp x19,x20,[sp,#0]
+    stp x21,x22,[sp,#16]
+    stp x23,x24,[sp,#32]
+    stp x25,x26,[sp,#48]
+    stp x27,x28,[sp,#64]
+    stp x29,x30,[sp,#80]
+    stp d8,d9,[sp,#96]
+    stp d10,d11,[sp,#112]
+    stp d12,d13,[sp,#128]
+    stp d14,d15,[sp,#144]
+    mov x19,#119
+    mov x20,#120
+    mov x21,#121
+    mov x22,#122
+    mov x23,#123
+    mov x24,#124
+    mov x25,#125
+    mov x26,#126
+    mov x27,#127
+    mov x28,#128
+    mov x29,#129
+    mov x9,#200
+    fmov d8,x9
+    mov x9,#201
+    fmov d9,x9
+    mov x9,#202
+    fmov d10,x9
+    mov x9,#203
+    fmov d11,x9
+    mov x9,#204
+    fmov d12,x9
+    mov x9,#205
+    fmov d13,x9
+    mov x9,#206
+    fmov d14,x9
+    mov x9,#207
+    fmov d15,x9
+    bl psx_fiber_switch
+    cmp x19,#119
+    b.ne 1f
+    cmp x20,#120
+    b.ne 1f
+    cmp x21,#121
+    b.ne 1f
+    cmp x22,#122
+    b.ne 1f
+    cmp x23,#123
+    b.ne 1f
+    cmp x24,#124
+    b.ne 1f
+    cmp x25,#125
+    b.ne 1f
+    cmp x26,#126
+    b.ne 1f
+    cmp x27,#127
+    b.ne 1f
+    cmp x28,#128
+    b.ne 1f
+    cmp x29,#129
+    b.ne 1f
+    fmov x9,d8
+    cmp x9,#200
+    b.ne 1f
+    fmov x9,d9
+    cmp x9,#201
+    b.ne 1f
+    fmov x9,d10
+    cmp x9,#202
+    b.ne 1f
+    fmov x9,d11
+    cmp x9,#203
+    b.ne 1f
+    fmov x9,d12
+    cmp x9,#204
+    b.ne 1f
+    fmov x9,d13
+    cmp x9,#205
+    b.ne 1f
+    fmov x9,d14
+    cmp x9,#206
+    b.ne 1f
+    fmov x9,d15
+    cmp x9,#207
+    b.ne 1f
+    mov w0,#0
+    b 2f
+1:
+    mov w0,#1
+2:
+    ldp x19,x20,[sp,#0]
+    ldp x21,x22,[sp,#16]
+    ldp x23,x24,[sp,#32]
+    ldp x25,x26,[sp,#48]
+    ldp x27,x28,[sp,#64]
+    ldp x29,x30,[sp,#80]
+    ldp d8,d9,[sp,#96]
+    ldp d10,d11,[sp,#112]
+    ldp d12,d13,[sp,#128]
+    ldp d14,d15,[sp,#144]
+    add sp,sp,#176
+    ret
+.size test_saved_registers,.-test_saved_registers
+.section .note.GNU-stack,"",%progbits

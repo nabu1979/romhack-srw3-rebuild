@@ -48,5 +48,11 @@
     ]
   },
   "old_portmaster_preserved": true,
-  "stop_after": "APK completion, minimum verification, private save; no subsequent modification"
+  "stop_after": "APK completion, minimum verification, private save; no subsequent modification",
+  "android_fiber_backend": {
+    "status": "implemented_and_focused_linux_aarch64_qemu_test_passed",
+    "independent_review": "passed",
+    "android_execution_verified": false,
+    "scope": "Android only; original POSIX/Win32 and guest scheduler unchanged"
+  }
 }
