@@ -74,3 +74,9 @@ Android system Back／右上⋮から、再開・初期画面へ戻る（未保�
 本人ログで2回目の元計算後`shared_scope_dispatch`による停止を確認。再受付そのものではなく後処理の拒否が起点です。拒否箇所の詳細と、更新されていなかった旧FPS counterの計測を修正しました。既存音声buffer統計も同じ低頻度窓に追加。署名APK生成・構成検証済み、本人承認後に保存・全byte読戻し確認済みです。[所見](LOG_DIAGNOSIS_V5.md)。実際の□停止／FPS低下の解消とはしません。画像は本人確認済みで変更しません。
 
 保存済み診断版：`agent-work / SRW3_Android_v25_v5_diagnostics_20261024.apk`（65,559,529 bytes、SHA256 `152d149d900507aa2c68aa70ea8816bbe9b9a349cd83e5a6694441c25e30237a`）。旧版を保持し、再取得全bytesと37 ZIP memberのCRCを確認。共有設定は変更していない。v5の端末実行・症状解消は未確認。
+
+## v6 自軍側撤退処理の修正
+
+v5端末ログで特定したplayer側B9の絶対深さ拒否を修正。既知player/enemyだけのbase相対契約へBindingとMachineを揃え、元の結果・owner・prefix・取消/lockを保持しました。旧版player失敗→新版focused成功と独立scopeレビュー、NDK再build/ABI監査を確認。端末での解消は未確認です。[修正と残る制約](SKIP_FIX_V6.md)。音声・画像設定・Javaメニューは変更していません。ゲッター選択画面の乱れは未再現、カイ変更には未着手です。
+
+保存済み修正版：`agent-work / SRW3_Android_v25_v6_player_withdrawal_20261024.apk`（65,559,529 bytes、SHA256 `f4e4cd136dbb163a6a5fe4c782adcc2c8761c35a49c2e3c073b39d811dc74d5b`）。同署名versionCode6、全bytes再取得一致・37member CRC正常、旧版保持・共有変更なし。v5と27assets/Java DEX一致、端末での修正成功は未確認。

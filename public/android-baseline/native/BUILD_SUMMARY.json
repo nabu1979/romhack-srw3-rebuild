@@ -297,5 +297,53 @@
       "Snapshot once per existing one-second wall-time window; window may include pause"
     ],
     "source_main_sha256": "5c06106081b40d65d3496037a45ea204beb8ede6118364a25a412d5ee7be3da0"
+  },
+  "android_v6_player_withdrawal": {
+    "schema": "android-v6-player-withdrawal-native-v1",
+    "binary": {
+      "name": "libmain.so",
+      "bytes": 318048712,
+      "sha256": "6fd8d748fe69563d4039647e717d4ee37128c3d8bec599e34bb5d335dc58ddc8",
+      "needed": [
+        "libSDL2.so",
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libz.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "all_load_align_at_least_16KiB": true
+    },
+    "build_exit": 0,
+    "compile_graph_audit_pass": true,
+    "ELF_audit_pass": true,
+    "five_candidate_TUs_plus_JNI": true,
+    "pins": {
+      "native_binding.cpp": {
+        "old": "785628311ad27041bdd7ea7606334933e32b9fbb600d7161932e5c985d8ffbcd",
+        "new": "2959a9195f6454fc7dc3dba8401ae8d0da1b2a329dab6acf920e92245b9e9aac"
+      },
+      "native_binding.h": {
+        "old": "b4a80d2c89d13118dc3e6874675fbdfe646f4683a8a7b64b975e89171481f6ed",
+        "new": "5bcd2fb4f00fc3f289b477cfe4e37528f856dcc3b6fef8af85abe39a20a3a636"
+      },
+      "no_animation.cpp": {
+        "old": "f2aba23587a5e8e68aeb1e4ac15595502a66426efed28b4b5062da82c54852d7",
+        "new": "b7c0bf32f7ad55d3fd960ec3f038054ff9063ab11986bd56d52d82d2de06c683"
+      },
+      "no_animation.h": {
+        "old": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8",
+        "new": "02a4039560d099fcad11e98ea3c55e8fc25b511cfc6bcb150b13247f739907a8"
+      }
+    },
+    "revision": "android-v25-v6-player-withdrawal",
+    "JNI_revision_only": true,
+    "main_audio_graphics_unchanged": true,
+    "SDL_cpp_unchanged": true,
+    "old_v5_preserved": true,
+    "device_result_pending": true,
+    "scope": "Finite authenticated player base1/enemy base6 withdrawal continuation; not arbitrary base or general mission proof"
   }
 }

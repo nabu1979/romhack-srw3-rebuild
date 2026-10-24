@@ -58,3 +58,7 @@ Androidのsavestateパネルだけ、上部の`F7 MENU`を`MENU`へ変更し、�
 ### v5 audio observation addendum
 
 `apply_audio_telemetry.py` follows the frame-telemetry patch. The same one-second Android log window samples the existing audio output API: availability, legacy mode, host sample rate, last observed fill and target (ms), cumulative underrun events, overflow-dropped source frames, and signed DRC ratio correction. The plain DRC statistics are copied under the existing SDL audio-device lock and the lock is released before logging. Callback/present cadence and audio-buffer health remain separate observations; fill is not measured device latency. Intentional mute/pause may affect counters. No audio algorithm, guest pacing, renderer, or safety guard is changed; device performance/audio outcome is still unverified. The pre-audio v5 binary remains privately preserved.
+
+### Android v6 player withdrawal integration
+
+`apply_relative_withdrawal.py` applies the reviewed v28 Binding/Machine sources over the v5 unified candidate, preserving the old binary/source first. Input, Binding, bridge, native_source and Machine are rebuilt against the same headers; JNI changes only the revision line to `android-v25-v6-player-withdrawal`. This repairs finite authenticated player-base1/enemy-base6 withdrawal continuation; it does not permit arbitrary stack bases. Audio observation, timing, renderer, nearest/integer scaling, Display and assets are unchanged. Compile/ELF audits passed; device success is not established by this build.
