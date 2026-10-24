@@ -1,0 +1,144 @@
+{
+  "schema": "startup-nibble-crc-focused-v1",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "known_random_0",
+      "bytes": 0,
+      "instructions": 9
+    },
+    {
+      "case": "known_random_1",
+      "bytes": 9,
+      "instructions": 198
+    },
+    {
+      "case": "known_random_2",
+      "bytes": 256,
+      "instructions": 5385
+    },
+    {
+      "case": "known_random_3",
+      "bytes": 1,
+      "instructions": 30
+    },
+    {
+      "case": "known_random_4",
+      "bytes": 7,
+      "instructions": 156
+    },
+    {
+      "case": "known_random_5",
+      "bytes": 31,
+      "instructions": 660
+    },
+    {
+      "case": "known_random_6",
+      "bytes": 255,
+      "instructions": 5364
+    },
+    {
+      "case": "known_random_7",
+      "bytes": 1024,
+      "instructions": 21513
+    },
+    {
+      "case": "boot",
+      "bytes": 1232896,
+      "instructions": 25890825,
+      "corrupt_crc_differs": true
+    },
+    {
+      "case": "core",
+      "bytes": 32768,
+      "instructions": 688137,
+      "corrupt_crc_differs": true
+    }
+  ],
+  "code_data_bytes": 1764,
+  "old_instructions_per_byte": 72,
+  "new_instructions_per_byte": 21,
+  "runtime_seconds_measured": false,
+  "bios_game_execution": false,
+  "loader_control_flow": {
+    "schema": "resident-loader-focused-v1",
+    "status": "PASS",
+    "cases": [
+      {
+        "fault": "none",
+        "target_entered": true,
+        "patch_stores": 2,
+        "flushes": 2,
+        "probe_words_restored": true,
+        "aux_opened": true
+      },
+      {
+        "fault": "missing_aux",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": true
+      },
+      {
+        "fault": "short_aux",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": true
+      },
+      {
+        "fault": "corrupt_aux",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": true
+      },
+      {
+        "fault": "short_body",
+        "target_entered": false,
+        "patch_stores": 0,
+        "flushes": 0,
+        "probe_words_restored": true,
+        "aux_opened": false
+      },
+      {
+        "fault": "bad_header",
+        "target_entered": false,
+        "patch_stores": 0,
+        "flushes": 0,
+        "probe_words_restored": true,
+        "aux_opened": false
+      },
+      {
+        "fault": "last_preimage",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": true
+      },
+      {
+        "fault": "two_mib",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": false
+      },
+      {
+        "fault": "copy_corruption",
+        "target_entered": true,
+        "patch_stores": 0,
+        "flushes": 1,
+        "probe_words_restored": true,
+        "aux_opened": true
+      }
+    ],
+    "runtime_validated": false,
+    "crc_stubbed": true,
+    "bios_high_ram_reads": 0
+  }
+}

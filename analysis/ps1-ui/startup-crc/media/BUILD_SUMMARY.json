@@ -1,0 +1,31 @@
+{
+  "schema": "startup-crc-artifact-verified-v1",
+  "artifact": "SRW3_UI_20261024_CHD8M_Kai_startupCRC_v1.chd",
+  "bytes": 347573690,
+  "sha256": "2da43d1b8e6e724a281536e262d132774921f5fb81fb6d98c58093ce7207a71e",
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "core_sha256": "8f86991d69f8bc93c3a5969f079c81eb8c0619fb9f531b193b695503ea178720",
+  "wrapper_sha256": "28fe26a19ed7394e47171c9a375e1164187ed1bcdbfc772da6187454c351bc2b",
+  "candidate_bin_sha256": "0f7df8f4016c3c62109e9be96d17f85ccfdd6169ad740223c9838fee91f83a33",
+  "modified_raw_sector_count": 40,
+  "baseline_comparison": {
+    "schema": "startup-crc-media-comparison-v1",
+    "changed_files_from_kai": [
+      "WRAP.EXE"
+    ],
+    "all_loader_contract_fields_equal": true,
+    "boot_core_map_and_other_files_identical": true,
+    "original_heap_hooks_io_geometry_unchanged": true,
+    "runtime_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_previous_chds_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "runtime_seconds_measured": false,
+  "crc_instructions_before": 93487132,
+  "crc_instructions_after": 27267108,
+  "upload_performed": false
+}
