@@ -1,0 +1,29 @@
+{
+  "schema": "srw3-v17-fixed-private-artifact-v1",
+  "source_commit": "c660a3214e92d67bc97dac3e2e8493c330673faf",
+  "file_name": "SRW3_skip_v17_fixed_20261024.zip",
+  "folder_name": "agent-work",
+  "folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+  "file_id": "1-9Wn5mACF0qQLJUeVUtiZ9jx21x13u7_",
+  "size_bytes": 52631439,
+  "sha256": "a11decf7c9eda560f07e8fa0c3ece165a1f13ab817d5dfc96a89f2cb8ea58373",
+  "shared": false,
+  "full_download_sha256_match": true,
+  "crc_and_all_member_bytes_verified": true,
+  "member_count": 7,
+  "binary_sha256": {
+    "x86_64": "06c3219366d3b19e2534fae46274479be5789f424552c26dec9b98fd4b993630",
+    "aarch64": "4c62dc40010b5ef219232915d3567693c02d22d7b176e77e03367595a81ceda9"
+  },
+  "previous_v4_metadata_unchanged": true,
+  "standalone_installation": false,
+  "debug_capable": true,
+  "dependency_binaries_bundled": false,
+  "game_inputs_bios_saves_assets_bundled": false,
+  "limits": [
+    "Private owner-only native binaries contain transformed game code; not stored in this repo.",
+    "Fixed scoped skip implementation, not all-combat or whole-project completion.",
+    "No user verification requested; remaining implementation continues.",
+    "Physical device performance/controllers/audio remain unverified."
+  ]
+}
