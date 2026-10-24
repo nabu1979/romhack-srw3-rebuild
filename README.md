@@ -16,7 +16,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲー
 
 ## 現在地（2026-10-24）
 
-**CHD単体版の実装・媒体生成完了（実動未確認）：** 元VMの計算→無演出分岐→撤退等の後処理→数字/HP表示→元結果確定を接続した32 KiBのMIPSコードを作成。起動wrapperが8 MiBの独立性を復元付きで検査し、通常RAMに読み込んでCRC確認後、CPUで拡張RAMへコピーしてフックを公開します。元heap・MAP_EFFは変更しません。標準2 MiBでは追加skipを有効にせず、通常ゲームへ戻ります。プロローグR1は最大2→6内部更新へ変更しました。最終CHDは347,573,626 bytes。39sectorの限定差分・元BINへの逆復元一致・CHD verify・再抽出全byte一致を確認しました。モデル・静的確認と媒体整合確認は実ゲーム実行の代用ではありません。[CHD版の手順・対応範囲](analysis/ps1-ui/battle-skip/chd-native-resumption/README.md)。
+**CHD単体版の実装・媒体生成完了（実動未確認）：** 元VMの計算→無演出分岐→撤退等の後処理→数字/HP表示→元結果確定を接続した32 KiBのMIPSコードを作成。起動wrapperが8 MiBの独立性を復元付きで検査し、通常RAMに読み込んでCRC確認後、CPUで拡張RAMへコピーしてフックを公開します。元heap・MAP_EFFは変更しません。標準2 MiBでは追加skipを有効にせず、通常ゲームへ戻ります。プロローグR1は最大2→6内部更新へ変更しました。最終CHDは347,573,626 bytes。`SRW3_CHD8M_skip_prologue6x_v2.zip.001`〜`.004`の4分割ZIPとして既存非公開Driveへ保存済み。4本の全byte再取得・結合ZIPのCRC・展開CHD hash一致まで確認しました。39sectorの限定差分・元BINへの逆復元一致・CHD verify・再抽出全byte一致を確認しました。モデル・静的確認と媒体整合確認は実ゲーム実行の代用ではありません。[CHD版の手順・対応範囲](analysis/ps1-ui/battle-skip/chd-native-resumption/README.md)。
 
 以下は保持しているAndroid／PortMaster成果です。CHD版へ全機能を移植済みという意味ではありません。
 

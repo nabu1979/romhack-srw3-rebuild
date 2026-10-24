@@ -1,7 +1,10 @@
 # CHD単体skip — DuckStation 8 MiB版
 
 ## 現在地
-元UI統合CHDから、独立起動wrapperと32 KiBのMIPS skip制御を持つ別CHDを生成しました。最終版は `SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd`（347,573,626 bytes、SHA-256 `498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e`）。39sectorの変更限定、逆復元で原BIN一致、CHD verify、再展開BIN/CUE全byte一致、原入力不変を確認済みです。Drive保存は承認待ちです。Android／PortMaster成果は保持します。**nativeゲーム実行は未検証**で、今回の実動確認は本人が行います。モデル成功やCHD verifyを戦闘動作成功とは表記しません。
+元UI統合CHDから、独立起動wrapperと32 KiBのMIPS skip制御を持つ別CHDを生成しました。最終版は `SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd`（347,573,626 bytes、SHA-256 `498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e`）。39sectorの変更限定、逆復元で原BIN一致、CHD verify、再展開BIN/CUE全byte一致、原入力不変を確認済みです。本人承認後、既存非公開Driveへ4分割ZIPとして保存し、全4本の全byte再取得・結合ZIP CRC・展開CHDのhash一致を確認しました。配布記録は[DELIVERY_SUMMARY.json](media/DELIVERY_SUMMARY.json)。Android／PortMaster成果は保持します。**nativeゲーム実行は未検証**で、今回の実動確認は本人が行います。モデル成功やCHD verifyを戦闘動作成功とは表記しません。
+
+## ダウンロード後
+`SRW3_CHD8M_skip_prologue6x_v2.zip.001`〜`.004`の4本を同じフォルダへ保存し、分割ZIPの結合に対応する解凍機能で`.001`から展開する。特定Androidアプリの対応は未確認。拡張子をCHDへ変えるだけでは使えない。通常ZIPのみ扱える場合は001→004順でバイナリ結合してから展開する。元の単一CHD保存はconnectorの100 MiB上限で書込み前に失敗し、分割形式へ本人承認のうえ変更した。
 
 ## 使う環境
 - 対応DuckStationの **Enable8MBRAM** を有効にし、新CHDをcold bootする。設定場所は版により異なり、Android版UIの場所は未確認。

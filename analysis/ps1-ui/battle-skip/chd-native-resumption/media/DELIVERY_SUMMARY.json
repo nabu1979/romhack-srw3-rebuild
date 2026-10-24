@@ -1,0 +1,38 @@
+{
+  "schema": "srw-chd8m-split-delivery-v1",
+  "archive": "SRW3_CHD8M_skip_prologue6x_v2.zip",
+  "archive_bytes": 347575413,
+  "archive_sha256": "98455133885500d66a4c2f9c9984fa2cfe9648a82e05df31eb4ef8baf7288591",
+  "parts": [
+    {
+      "name": "SRW3_CHD8M_skip_prologue6x_v2.zip.001",
+      "bytes": 94371840,
+      "sha256": "b67c510a3d222d138cacf601a765e3df60ca1350c0c01462f8910db2762ad0fc"
+    },
+    {
+      "name": "SRW3_CHD8M_skip_prologue6x_v2.zip.002",
+      "bytes": 94371840,
+      "sha256": "d34f8a632306463f783aa97a317b20a318abcf8f2c00e41fb1b79db18f80d28d"
+    },
+    {
+      "name": "SRW3_CHD8M_skip_prologue6x_v2.zip.003",
+      "bytes": 94371840,
+      "sha256": "18f0c2e8b405b461cf54cdc4a2b3abd82228745d2459967b354db923de8148f0"
+    },
+    {
+      "name": "SRW3_CHD8M_skip_prologue6x_v2.zip.004",
+      "bytes": 64459893,
+      "sha256": "decfd527529917afb7ec94f117693d8e22f9fc5781da4c7aced1dc08afa0212a"
+    }
+  ],
+  "chd_sha256": "498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e",
+  "chd_bytes": 347573626,
+  "joined_zip_crc_ok": true,
+  "joined_chd_exact": true,
+  "external_upload": true,
+  "all_four_full_drive_readbacks_equal": true,
+  "joined_download_chd_exact": true,
+  "shared": false,
+  "runtime_verified": false,
+  "upload_replaced_or_deleted_existing_files": false
+}
