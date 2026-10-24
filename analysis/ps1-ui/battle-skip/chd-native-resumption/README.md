@@ -1,46 +1,31 @@
-# CHD単体skip実装の再開
+# CHD単体skip — DuckStation 8 MiB版
 
-2026-10-24。APK/PortMasterの成果を保持し、CHD単体の実装を進める。現時点で新しいnative版の完成・動作成功を意味しない。
+## 現在地
+元UI統合CHDから、独立起動wrapperと32 KiBのMIPS skip制御を持つ別CHDを生成しました。最終版は `SRW3_UI_20261024_CHD8M_skip_prologue6x_v2.chd`（347,573,626 bytes、SHA-256 `498e0a2e112c09813dcdbdab2f1d4d55516ece84f68886d5cca5d0154eafec8e`）。39sectorの変更限定、逆復元で原BIN一致、CHD verify、再展開BIN/CUE全byte一致、原入力不変を確認済みです。Drive保存は承認待ちです。Android／PortMaster成果は保持します。**nativeゲーム実行は未検証**で、今回の実動確認は本人が行います。モデル成功やCHD verifyを戦闘動作成功とは表記しません。
 
-## 方式と最初の実装境界
+## 使う環境
+- 対応DuckStationの **Enable8MBRAM** を有効にし、新CHDをcold bootする。設定場所は版により異なり、Android版UIの場所は未確認。
+- CHDだけでは8 MiB設定を有効にしない。旧2 MiB savestateから再開しない（stateがRAM量を復元する場合がある）。
+- 標準2 MiB／独立bank検査不成立では追加skip用フックを公開せず、通常ゲームを起動する。
+- 元CHD・旧版・セーブを保持する。APK v8は今回の配布対象ではない。
 
-元89/04計算→D0/02の既存無演出分岐→元共有後処理・撤退会話→表示制御→元89/05結果確定を利用する。host監査用の有限B9状態機械をそのまま移植しない。89/09全体の再実行によるbookkeeping二重適用はしない。
+## 実装
+□の新しい押下を正規戦闘確認画面で受け、通常攻撃／移動後攻撃／敵側反応を元入力処理へ渡す。元89/04計算→既存無演出分岐→元共有後処理・撤退会話→追加数字/HP表示→元89/05結果確定を利用し、計算・報酬・資源更新を二重実行しない。元89/09全体やhost B9監査機械の移植は行わない。
 
-最初にresidentコード・状態・読込領域を確定する。旧4KiB高RAM案は資産読取とstackの競合が未解決で再採用しない。既存UI所有領域と固定copyは保持する。heap予約だけで固定writerを排除できたとはしない。元表示部品の寿命、metadata/pool復元、後続window背景packet再初期化も設計対象。
+起動wrapperは自分の所有wordと+2/+4/+6 MiB bankをuncachedで検査し、全元値を復元する。成功時だけcoreを低RAM stagingへ読み込み、長さ・CRC検査→CPUコピー→コピー先CRC→cache flush→全変更前命令照合→フック公開を行う。BIOSの拡張RAM直接転送を前提にしない。元heap・MAP_EFFと元ゲームの2 MiB配置は不変更。
 
-## 必要最小限の完了確認
+表示は元数字/ゲージ/命中0部品を再利用し、task pool全2560 B・metadataを退役後に復元する。次のwindow背景生成で静的template部分を再構築し、古いpacket形式を残さない。プロローグR1は最大2→6内部更新（従来早送りの約3倍）。通常速度・本文・BGM・全文skipは保持する。
 
-1. 配置・loaderの境界、既存UI保持、生成媒体の構造・整合。
-2. 原計算・結果確定各1回、通常○と□の元結果・資源比較。
-3. 通常攻撃・移動後攻撃・敵側反応、連続skipと通常戦闘を挟む継続。
-4. 数字/HP表示、MAP操作、中断保存/Continueを保全。
+## 対応範囲と限界
+- no-link通常pair、FB/FC/FD単側の通常命中・miss・命中0・防御・致死を分類する設計。
+- linked／身代わり、回復、modifier40、mitigation80/100/180、未知分類は元routeへ戻す。**APK v25全機能との同等性、全戦闘対応ではない。**
+- 表示開始前の安全な拒否は元commitへ戻るが、表示成功には数えない。表示中の所有権異常は無条件解除／他ownerへの復元をしない。
+- モデルの原関数はABI stub。通常／移動後／敵側の実戦、連続skipと通常戦闘、保存/Continue、速度・音はnative版で未確認。
 
-エミュレータ取得・buildは停止し、今回のCHD実動確認は本人が行う。上記の実動項目は未実施のまま成功扱いしない。全campaignの事前証明を条件にしない。未対応は明記し、成功前に全対応と呼ばない。カイの精神変更はまだ開始しない。
+## 再現・証拠
+[resident実装とmodel](resident/README.md) ／ [表示](display/README.md) ／ [媒体recipe・最終集約](media/README.md) ／ [再現・EX移植手順](PORTING_PROCEDURE.md)。
+承認済みchdman 0.276で別媒体を生成し、差分・逆復元・verify・再抽出byte一致を確認する。ゲーム由来入力／payload／媒体はprivate保持し、Gitには自作recipeと集約だけを保存する。
 
-## 復元状態
+旧高RAM案、固定rendererデータと衝突するheap carve、MAP_EFF末尾のsector/辞書競合を持つ2 MiB案は採用しない。拒否された旧TIM reader解析を再試行していない。元source復元はcommit9ca6ca362950af26314da5c5bbece87e85bcd1daを基準に、旧入力と成果を保持した。
 
-今回の実行環境では前作業rootが見つからなかった。Gitの自作ソースはcommit `9ca6ca362950af26314da5c5bbece87e85bcd1da` に保存済み。専用作業rootへ必要ソース、対応UI CHD、旧runtime/PSTバックアップを復元し、入力hash・ZIP CRC・全manifest payloadの一致を確認した。旧PSTから既存parserでRAMを復元したが、新native版の実行はまだ行っていない。入力・旧配布物を上書きしない。APK v8は以前の生成・検証記録を保持するが、この環境での現物復元は未完了、Drive未保存。
-
-旧TIM読取解析の拒否された操作は再試行していない。過去の止まり方は[shifted-runtime記録](../native-build/shifted-runtime/REPORT_ja.md)、旧配置根拠は[native-loading記録](../native-loading/REPORT_ja.md)を参照する。旧設計を安全と読み替えない。
-
-## 最初のコード実測（未接続）
-
-元VMのhandler返却0によるyieldと、D0の元true/false分岐を復元RAMで確認した。[resident D0 gate](resident/README.md)は元分岐を一度だけ選ぶ未接続MIPS試作で、code424B＋state32B、focusedモデル68項目が成功した。入力発行・loader・表示・次戦への接続は未実装、完成controllerが928Bに収まるという証拠ではない。
-
-`inspect_media.py` は既存ISO/sector検証器を再利用し、固定UI imageからBOOTとMAP_EFFをfresh private出力へ読むための自作準備script。承認済みchdman 0.276で媒体を展開・verifyし、このscriptでBOOTとMAP_EFFを取得した。元入力hashは保持、BOOTは既存codegen元と一致した。MAP_EFFの実ファイル長だけでは安全な配置は確定しない。原VRAM退避の書込み範囲・loader寿命を確認しながらnative表示controllerと入力gateを実装中。独立エミュレータ取得は中止し、ここでは静的・構造・差分・CHD整合を確認する。旧高RAM配置・拒否されたTIM読取解析は再実行していない。
-
-## 追加の今回要件
-
-プロローグR1早送りは、実BOOTで従来最大2内部更新/callbackを確認した。通常速度・本文・BGM・既存全文skipを保持し、R1時だけ最大6更新（従来早送りの約3倍）にする最小修正を進める。まだ生成媒体への統合・実動確認は完了していない。
-
-第三次の戦闘skip完成後にPS1版EXへ適用するための[再現・移植手順](PORTING_PROCEDURE.md)を保存する。EXの実装には着手せず、SRW3固有のアドレスを流用しない。
-
-## 現行配置：拡張RAM対応エミュレーター向け
-
-通常2 MiBの追加配置案では既存rendererの固定データと衝突し、MAP_EFF末尾も元decoderの辞書参照・sector単位転送がある。これらを安全と読み替えず、現行版は8 MiB RAMを有効にした対応DuckStationへ対象を限定する。元のheap・MAP_EFF・2 MiB内のゲームデータ配置は変更しない。
-
-低2 MiBの起動wrapperが自分のprobe用wordと、その+2/+4/+6 MiB bankをuncached経由で独立性検査し、元wordを全て戻す。失敗時は追加fileを読み込まずskipのhookも公開しない。成功時だけ追加code/stateを拡張RAMへ読み込み、長さ・CRC・全hook変更前命令を確認しcache flushして公開する。これは新実装中の設計で、まだ実動成功ではない。
-
-prologueの6更新変更は媒体BOOTの独立差分とするため、拡張RAM不成立の通常ゲームfallbackでも保持する。旧CHD・APK/PortMasterは別に保持する。エミュレーターはcold bootで起動し、旧2 MiBステートから継続しない。Android版DuckStationでの設定場所は未確認で、desktopの手順をそのままAndroidへ転記しない。
-
-一次資料：[DuckStation RAM実装](https://github.com/stenzek/duckstation/blob/master/src/core/bus.cpp)、[RAM定義](https://github.com/stenzek/duckstation/blob/master/src/core/bus.h)、[公式Console設定UI](https://github.com/stenzek/duckstation/blob/master/src/duckstation-qt/consolesettingswidget.cpp)。ゲーム内RAM windowレジスタの書換えだけで物理RAMが増えるとはしない。
+カイは未着手。EXはSRW3の良好な実動結果を本人が確認してから開始する。build完了だけでは着手しない。

@@ -1,6 +1,6 @@
 # CHD単体skipの再現・移植手順
 
-この手順は実装とともに更新する。現在はSRW3実装途中で、EXを実装・検証した記録ではない。EXへの実装はSRW3で本人による良好な実動結果を確認してからであり、SRW3のbuild完了だけでは開始しない。
+この手順は実装とともに更新する。現在はSRW3媒体生成・整合確認までで、EXを実装・検証した記録ではない。EXへの実装はSRW3で本人による良好な実動結果を確認してからであり、SRW3のbuild完了だけでは開始しない。
 
 ## 共通に再利用できる工程
 
@@ -25,6 +25,13 @@
 ## 拡張RAM方式の追加条件
 
 現行SRW3案は8 MiB RAM設定の対応DuckStationに限定する。CHD内wrapperによる自律loadであり、debugger/web serverのhot reloadを利用者手順にしない。CHDだけでRAM設定を自動変更出来るとはしない。wrapper所有のprobe wordを各bankで検査・完全復元し、通常2 MiBのmirrorを拡張RAMと誤認しない。未成立時は追加codeを読み込まずskip用hookを公開しない。元ゲームの2 MiB配置/heapは維持する。code load後のcache flush、cold bootと旧savestateのRAM量復元に注意する。
+
+## 選択版の再現入口
+
+1. [metadata抽出](display/extract_metadata.py)を、本人所有の対応PSTとfresh private出力に適用する。抽出素材はGitへ保存しない。
+2. `python -B analysis/ps1-ui/battle-skip/chd-native-resumption/resident/build_core_8mb.py --boot "$BOOT" --metadata "$METADATA" --out "$FRESH_CORE_DIR"` でcoreとprivate loader-inputを生成する。
+3. [media README](media/README.md)の実行手順でfresh BIN/CUEとCHDを作り、verify・再抽出・全byte比較を行う。入力は既知UI版のhash固定、版が違えば停止する。
+4. [core集約](resident/CORE_BUILD_SUMMARY.json)・[媒体集約](media/BUILD_SUMMARY.json)とsource hashを対応させる。旧高RAM／2 MiB案を選択版へ混在させない。
 
 ## EXで再発見が必要な事項
 

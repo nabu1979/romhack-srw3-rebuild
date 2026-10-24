@@ -1,0 +1,81 @@
+{
+  "schema": "resident-loader-focused-v1",
+  "status": "PASS",
+  "cases": [
+    {
+      "fault": "none",
+      "target_entered": true,
+      "patch_stores": 2,
+      "flushes": 2,
+      "probe_words_restored": true,
+      "aux_opened": true
+    },
+    {
+      "fault": "missing_aux",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": true
+    },
+    {
+      "fault": "short_aux",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": true
+    },
+    {
+      "fault": "corrupt_aux",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": true
+    },
+    {
+      "fault": "short_body",
+      "target_entered": false,
+      "patch_stores": 0,
+      "flushes": 0,
+      "probe_words_restored": true,
+      "aux_opened": false
+    },
+    {
+      "fault": "bad_header",
+      "target_entered": false,
+      "patch_stores": 0,
+      "flushes": 0,
+      "probe_words_restored": true,
+      "aux_opened": false
+    },
+    {
+      "fault": "last_preimage",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": true
+    },
+    {
+      "fault": "two_mib",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": false
+    },
+    {
+      "fault": "copy_corruption",
+      "target_entered": true,
+      "patch_stores": 0,
+      "flushes": 1,
+      "probe_words_restored": true,
+      "aux_opened": true
+    }
+  ],
+  "runtime_validated": false,
+  "crc_stubbed": true,
+  "bios_high_ram_reads": 0
+}

@@ -1,6 +1,6 @@
-# SRW3 — Androidネイティブ調整版（開発中）
+# SRW3 — CHD単体skip版／Android・PortMaster成果
 
-PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容・既存UI改善を引き継ぎ、**Android APK＋別途UI統合CHD＋外付けゲームパッドで遊べるネイティブ版**を作る非公開プロジェクトです。Linux x86-64とQEMUでの検証は中間段階であり、携帯実機の動作保証ではありません。
+PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲームシステムと既存UI改善を維持し、戦闘スキップを追加する非公開プロジェクトです。現在は**8 MiB RAM設定の対応DuckStationで動くCHD単体版**を作成しています。Android／PortMaster成果は保持し、今回のnative CHD実動は本人による確認待ちです。
 
 ## 目的と完成条件
 
@@ -15,6 +15,10 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 要件正本：[現行改修要件](requirements/CURRENT_SCOPE.md)。旧Linux計画・SFC研究・採否原則は履歴として保持し、現在の工程にはしません。
 
 ## 現在地（2026-10-24）
+
+**CHD単体版の実装・媒体生成完了（実動未確認）：** 元VMの計算→無演出分岐→撤退等の後処理→数字/HP表示→元結果確定を接続した32 KiBのMIPSコードを作成。起動wrapperが8 MiBの独立性を復元付きで検査し、通常RAMに読み込んでCRC確認後、CPUで拡張RAMへコピーしてフックを公開します。元heap・MAP_EFFは変更しません。標準2 MiBでは追加skipを有効にせず、通常ゲームへ戻ります。プロローグR1は最大2→6内部更新へ変更しました。最終CHDは347,573,626 bytes。39sectorの限定差分・元BINへの逆復元一致・CHD verify・再抽出全byte一致を確認しました。モデル・静的確認と媒体整合確認は実ゲーム実行の代用ではありません。[CHD版の手順・対応範囲](analysis/ps1-ui/battle-skip/chd-native-resumption/README.md)。
+
+以下は保持しているAndroid／PortMaster成果です。CHD版へ全機能を移植済みという意味ではありません。
 
 **移動後の攻撃をv8で修正：** 通常UIで□非受理を再現し、確認画面の正規caller認証漏れを是正。同入力の通常○と新版□で元結果・資源を保持し、数字表示→MAP復帰→通常操作→正常終了まで確認しました。署名APK生成・構成検証済み、Drive保存承認待ちです。新指示によりAPK/PortMaster成果を保持し、CHD単体でskipを実装する方法の再検討へ切り替えます。検討後の実装指示を受け、元の計算・結果確定を維持するCHD単体版の配置・読込方式から実装を進めます。旧高RAM配置は再利用せず、**8 MiB RAM設定を有効にした対応DuckStation向け**に追加コードを拡張RAMへ読み込む方式で実装します。CHDだけでRAM設定を有効化するものではありません。追加読込み前に独立したRAM bankを検査し、不成立時はskip用フックを公開せず通常ゲームへ戻す設計です。エミュレータ取得は中止し、媒体の静的・構造・差分・CHD整合確認をこちらで行い、実動確認は本人が行います。完成前に動作検証済みとは表記しません。[v8原因と確認範囲](public/android-baseline/MOVED_ATTACK_V8.md)。v7の背景修復・くっきりした画質を保持。Android端末でのv8確認・音声安定性は未確認、カイは未着手です。
 
@@ -37,7 +41,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）の内容
 
 ## 現在の作業範囲・停止条件
 
-PortMaster v25とAndroid v2の配布保存は完了済みです。現在は本人が報告したAndroid起動後の受付・画質・メニュー導線の不具合に対応しており、「停止済み」ではありません。現在のskip不具合修正・確認を優先し、その後に限ってカイの指定精神コマンド変更へ進みます。SFC移植とそのための全データ対応調査は中止です。PortMaster再調整へは自動再開しません。[現行要件](requirements/CURRENT_SCOPE.md)と[skip計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を参照してください。
+PortMaster v25と既配布Android版を保持します。現在はCHD単体skip版の生成・保存を優先し、実動確認は本人が行います。Android v8のDrive保存は別承認待ちで、今回同時に配布しません。カイの指定精神コマンド変更はskip修正・確認後まで未着手です。EXはSRW3で本人による良好な実動結果が確認されてからであり、build完了だけでは開始しません。SFC移植とそのための全データ対応調査は中止です。PortMaster再調整へは自動再開しません。[現行要件](requirements/CURRENT_SCOPE.md)と[skip計画](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/COMPLETION_PLAN.md)を参照してください。
 
 全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 
