@@ -49,7 +49,7 @@ PortMaster v25と既配布Android版を保持します。現在はCHD単体skip�
 
 本人がオリジナル版と比較し、起動から初回メーカーロゴまでの待ち時間も同じだったと確認したため、この待ち時間は完全に調査対象外とします。追加調査・計測版作成は行いません。配布済みKai＋CRC更新版は変更せず保持します。
 
-汎用5 MiB cacheは孤立controllerとモデルを保存した段階で、統合・媒体buildを停止しました。先にユニット選択・曲切替・関連素材の原処理を確認し、既存reuseを維持したうえで、複数asset/曲の常駐管理を含む[8 MiB向け設計比較](analysis/ps1-ui/expanded-ram-cache/BATTLE_IO_REVIEW.md)を提案します。cacheだけを前提にせず、追加実装は選択待ちです。配布済みCHDは変更しません。
+汎用5 MiB cacheは孤立controllerとモデルを保存した段階で、統合・媒体buildを停止しました。先にユニット選択・曲切替・関連素材の原処理を確認し、既存reuseを維持したうえで、複数asset/曲の常駐管理を含む[8 MiB向け設計比較](analysis/ps1-ui/expanded-ram-cache/BATTLE_IO_REVIEW.md)を提案します。正規化済み複数画像・複数曲sourceのMAP跨ぎ常駐方式の実装承認を受け、画像A→B→Aから隔離実装を開始しました。次に音楽source/handle寿命を扱います。汎用rawcacheの先行統合には戻らず、配布済みCHDは変更しません。
 
 ## 読む順序・復元の入口
 
