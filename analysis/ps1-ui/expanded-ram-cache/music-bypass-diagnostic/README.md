@@ -40,3 +40,6 @@ in this repository.
 
 Use the same 8 MiB emulator setting and cold boot, not a state carrying old
 runtime hooks. Actual sound and dialogue progress remain unverified here.
+
+
+診断版CHD（347,580,486 bytes、SHA256 `f3eede3635a368cea15978498c06982fbd551a86a5e64be13d231b50dc2ff518`）を同じ非公開Driveへ4分割保存しました。全part再取得・再結合ZIP CRC・展開CHD hash一致を確認済みです。比較用v3四本の存在も再確認し、今回は既存版を削除していません。音声/会話の復旧は未実動確認。次の実装には進まず、診断版の本人結果を待ちます。

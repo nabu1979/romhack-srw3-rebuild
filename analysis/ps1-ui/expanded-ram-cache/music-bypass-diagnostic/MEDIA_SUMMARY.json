@@ -1,0 +1,44 @@
+{
+  "schema": "music-original-diagnostic-artifact-verified-v1",
+  "source_commit": "75c56683f990b9fe18b453a0e350b105b6a6e11a",
+  "artifact": "SRW3_UI_20261025_CHD8M_music_original_diagnostic_v1.chd",
+  "bytes": 347580486,
+  "sha256": "f3eede3635a368cea15978498c06982fbd551a86a5e64be13d231b50dc2ff518",
+  "core_bytes": 65536,
+  "core_sha256": "a5c20284c3ecb68c14ee3f6392732df5bc8d7a577e9501710b80a71f5b77a7fd",
+  "wrapper_sha256": "6f38e0b67186c270f755a4710e69f4a4ddb78d6710aac1040c0817d33f599279",
+  "wrapper_code_data_bytes": 2140,
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "candidate_bin_sha256": "e2c735b74d9b31d1c61dc21379b04008191d5a05adf9052923a920fea71d4dbe",
+  "modified_raw_sector_count": 56,
+  "chunk_lengths": [
+    32768,
+    32768
+  ],
+  "hook_preimage_words": 27,
+  "baseline_comparison": {
+    "schema": "music-bypass-media-comparison-v1",
+    "changed_files_from_v3": [
+      "WRAP.EXE"
+    ],
+    "core_byte_identical": true,
+    "music_patch_words_removed": 10,
+    "original_music_preimages_preserved": true,
+    "remaining_patch_order_and_values_identical": true,
+    "boot_all_assets_and_file_extents_preserved": true,
+    "symptom_resolution_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_prior_chds_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "audio_or_dma_runtime_verified": false,
+  "elapsed_speed_measured": false,
+  "upload_performed": true,
+  "private_drive_four_parts_verified": true,
+  "all_byte_readback_join_zip_crc_chd_verified": true,
+  "comparison_v3_drive_parts_preserved": true,
+  "other_versions_deleted": false
+}
