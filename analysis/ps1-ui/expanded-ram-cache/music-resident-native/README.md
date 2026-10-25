@@ -52,14 +52,14 @@ not a measured transfer on the user's particular emulator build.
 
 - Existing shared-image core is preserved, SHA recorded in `build_core.py`.
 - Music bridge: `8020B000..8020BADC` (2780 bytes).
-- Combined init: `8020BAE0..8020BB24`.
+- Combined init: `8020BAE0..8020BB4C`.
 - Music state: `8021B000..8021B0A0`.
 - Pool metadata: `80218000..80218C20`; image adapter state:
   `8021A000..8021A010`; existing image bridge state: `80214000..80214080`.
 - Final core is 64 KiB. Linker verifies every inherited part hash, disjoint code
-  and state ranges, all six new patch preimages, and preservation of the base.
+  and state ranges, all eight music patch preimages plus five face patch preimages, and preservation of the base.
 - Init is original image init (legacy metadata only), shared pool, image adapter,
-  music state zero, all before hooks are published. No second live image pool.
+  face adapter init, music/face state zero, all before hooks are published. No second live image pool.
 
 ## Reproduction / evidence limits
 
@@ -70,7 +70,7 @@ python3 analysis/ps1-ui/expanded-ram-cache/music-resident-native/test_music_brid
 python3 analysis/ps1-ui/expanded-ram-cache/music-resident-native/build_core.py \
   --base-core private/chd8m-shared-image-v1 \
   --boot private/derived-ui/inputs/SLPS_025.30 \
-  --out private/chd8m-music-resident-v1
+  --out private/chd8m-face-music-resident-v2
 ```
 
 Output must be a fresh private directory. The test runs emitted MIPS and the
@@ -84,3 +84,30 @@ No actual game, CD DMA, SPU audio, performance timing, or emulator save-state
 compatibility was tested here. Old-state/different-media injection is not an
 admitted persistence mechanism. Raw game data, private core, and original
 instruction slices are not included in these authored source files.
+
+## v1 completion correction / v2 closure
+
+v1 notified only the ordinary replacement close at `557CC`. The original reset
+close `5534C` and stop-command close `55FF0` also close the same `S+332` music
+handle; v1 could retain a stale active pin after those operations. v2 routes all
+three exact calls through the same post-close matching-handle release wrapper.
+Other direct SDK close sites use the separate sound-effect handle family and
+are unchanged. Original reset/stop semantics and shared published entries are
+not cleared; only the matching active reference is released.
+
+
+## Final combined v2
+
+The separate face component contributes three parts at `8020C000..8020CF00`,
+`8020D000..8020D67C`, `8020E000..8020E32C`, and five exact hooks. Its independent
+adapter/bridge state is `8021C000..8021C010` / `8021C100..8021C180`.
+The final linker includes these and checks all ranges against inherited skip,
+image, pool, and music owners. Highest occupied code end is `8020E32C` (the CLI's
+`code_end` field reports the last-added combined init end, not the maximum).
+Final core contains 35 patches; original v1 core/media remain untouched.
+
+The close regression checks each of the three original JAL preimages and invokes
+its common wrapper with an active source, then loads/opens the next song with
+direct sequence reuse. It does not execute entire reset or stop-command handlers.
+`A_B_A_real_read_count` in the historical model schema counts **read ABI-stub
+calls**, not actual CD reads. Actual audio and timing remain unmeasured.

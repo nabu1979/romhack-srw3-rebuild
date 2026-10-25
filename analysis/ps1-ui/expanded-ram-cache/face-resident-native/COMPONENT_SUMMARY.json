@@ -1,0 +1,36 @@
+{
+  "schema": "face-resident-component-v1",
+  "status": "emitted_static_PASS",
+  "parts": [
+    {
+      "name": "face_bridge",
+      "base": 2149629952,
+      "end": 2149633792,
+      "bytes": 3840,
+      "sha256": "326d9aac39bc0aa1ca75e2ac6a08bdce36c32437ef49e1e48735240740933119"
+    },
+    {
+      "name": "face_normalizer_private_clone",
+      "base": 2149634048,
+      "end": 2149635708,
+      "bytes": 1660,
+      "sha256": "eb424e1a01c75b4783cbec07b93d3b76a074dac8bc80159d6b4a6154e84f0b04"
+    },
+    {
+      "name": "face_adapter",
+      "base": 2149638144,
+      "end": 2149638956,
+      "bytes": 812,
+      "sha256": "a38d7e489c916c1e6bfc05fc27d03f14aa1ab1dcd2899a4f276470f99f3165b3"
+    }
+  ],
+  "hook_count": 5,
+  "clone_inverse_equal": true,
+  "source_sha256": {
+    "face_bridge.py": "20ffd7d24177c91da2a382da836ec5ada8abc09261ec656ce00dc2eb85e8efa9",
+    "face_adapter.py": "fc111134d2519935187913863e5b02a76f548a97d6709b8a5d19a62464f85dd8",
+    "component.py": "d6a14573928c3deff50bc2a832e50306bd26065d242fb4cab8f5ebc15cb3cfff"
+  },
+  "game_executed": false,
+  "media_modified": false
+}

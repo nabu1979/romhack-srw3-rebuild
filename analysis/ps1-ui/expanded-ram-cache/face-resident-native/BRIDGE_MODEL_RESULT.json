@@ -1,0 +1,16 @@
+{
+  "status": "synthetic_bridge_PASS",
+  "cases": [
+    "allocation_generation",
+    "cold_original_route",
+    "stale_generation_no_capture",
+    "resident_hit_no_load",
+    "resident_pointer_draw",
+    "posthit_guard_reacquire_face_buffer",
+    "robot_buffer_preserved",
+    "failed_or_empty_reacquire_no_draw"
+  ],
+  "original_functions": "loader/draw ABI stubs",
+  "game_execution": false,
+  "bridge_bytes": 3840
+}

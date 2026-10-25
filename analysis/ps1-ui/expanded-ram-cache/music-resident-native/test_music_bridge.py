@@ -74,6 +74,21 @@ assert bytes(c.get(pa+i,1) for i in range(len(rawA)))==rawA
 # Mutable bank work copy may change without changing resident source.
 c.put(0x801a0000+32+8,0xaabbccdd);assert bytes(c.get(pa+i,1) for i in range(len(rawA)))==rawA
 invoke(br['entries']['close'],(aa,));assert c.get(STATE+64)==0
+# All three same-owner callsites use the identical close wrapper. Exercise
+# each call's identical wrapper after checking its original JAL preimage.
+# No claim of executing the entire reset/stop handlers; SDK close is stubbed.
+boot_path=Path(__file__).resolve().parents[4]/'private/derived-ui/inputs/SLPS_025.30'
+import struct,hashlib
+boot_bytes=boot_path.read_bytes();assert hashlib.sha256(boot_bytes).hexdigest()=='2c8fb04e5229702a09d02b81001faf8eea4740c92dd006723672187bda3a6319'
+for closepc in (0x800557cc,0x8005534c,0x80055ff0):
+ off=closepc-0x80010000+2048
+ assert struct.unpack_from('<I',boot_bytes,off)[0]==0x0c000000|((0x800f1808>>2)&0x3ffffff)
+ sdk,ptr=start(1,500,rawA);assert c.get(STATE+64)!=0
+ # Both reset and stop call with the same signed S+332 SDK handle.
+ invoke(br['entries']['close'],(sdk,));assert c.get(STATE+64)==0
+ sdk2,ptr2=start(2,12000,rawB);assert opens[-1][0]==ptr2+8
+ invoke(br['entries']['close'],(sdk2,));assert c.get(STATE+64)==0
+assert len(reads)==2
 # Oversize request falls back unchanged to original chunk read.
 c.put(S+292,0x100001);c.put(S+300,0);c.put(S+296,0x30000)
 invoke(br['entries']['read'],(1,0x6006,0,0xffffffff),(0x30000,0x801c0000,0x801c0000),True)
@@ -110,5 +125,5 @@ invoke(br['entries']['copy'],(0,0x801a0000,pa,128));assert copies[-1]==(0,0x801a
 c.put(STATE+64,0);c.put(STATE+52,len(rawA));invoke(br['entries']['copy'],(0,0x801a0000,pa,128))
 c.put(STATE+64,123);invoke(br['entries']['open'],(0x801a0008,4));assert c.get(STATE)==4
 step_status=0;invoke(br['entries']['step']);assert c.get(STATE)==4
-report={'status':'synthetic_emitted_music_PASS','code_bytes':len(br['code']),'A_B_A_real_read_count':2,'sequence_direct_pointer':True,'mutable_bank_copy_only':True,'immutable_source_preserved':True,'original_close_release':True,'oversize_original_chunk_fallback':True,'stale_job_no_publication':True,'partial_read_original_error_no_consume':True,'DMA_busy_wait_pin':True,'unexpected_active_pin_not_released':True,'original_calls':'CD/SDK/copy/stage ABI stubs','game_execution':False,'actual_SPU_or_DMA_execution':False}
+report={'status':'synthetic_emitted_music_PASS','code_bytes':len(br['code']),'A_B_A_real_read_count':2,'sequence_direct_pointer':True,'mutable_bank_copy_only':True,'immutable_source_preserved':True,'original_close_release':True,'all_three_same_owner_close_next_song':True,'oversize_original_chunk_fallback':True,'stale_job_no_publication':True,'partial_read_original_error_no_consume':True,'DMA_busy_wait_pin':True,'unexpected_active_pin_not_released':True,'original_calls':'CD/SDK/copy/stage ABI stubs','game_execution':False,'actual_SPU_or_DMA_execution':False}
 print(json.dumps(report,indent=2));Path(__file__).with_name('MODEL_RESULT.json').write_text(json.dumps(report,indent=2)+'\n')

@@ -1,0 +1,19 @@
+{
+  "status": "synthetic_original_vs_normalized_hit_PASS",
+  "source_sha256": "a155d21b3c39c476a52f802e2a0c493f4a9a77cb36bb73deb4be938c1a769850",
+  "actual_inverse_relocation_equal": true,
+  "pool_bytes": 812,
+  "clone_bytes": 1660,
+  "bridge_bytes": 3840,
+  "normalization_repeated_on_hit": false,
+  "GPU_upload_arguments_and_bytes_equal": true,
+  "palette_and_packet_output_equal": true,
+  "game_execution": false,
+  "original_decoder": "synthetic decompressed body stub",
+  "actual_assets_decoded": false,
+  "two_assets_A_B_A": true,
+  "selected_start_fallback0_key_distinct": true,
+  "selected_start1_original_output_equal": true,
+  "unrelated_raw_caller_preserved": true,
+  "invalid_normalized_range_never_decoded": true
+}
