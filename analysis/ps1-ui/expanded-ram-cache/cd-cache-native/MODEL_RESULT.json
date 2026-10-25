@@ -1,0 +1,25 @@
+{
+  "status": "synthetic_emitted_MIPS_PASS",
+  "code_bytes": 1940,
+  "metadata_bytes": 1344,
+  "payload_bytes": 5242880,
+  "slots": 20,
+  "max_request_bytes": 262144,
+  "cases": [
+    "first_success_publish",
+    "repeat_other_destination",
+    "inflight_no_evict",
+    "pending_sync",
+    "CdRead_failure",
+    "ReadSync_failure",
+    "unaligned_offset_whole_sector",
+    "unaligned_destination_fallback",
+    "over_capacity_fallback",
+    "LRU_eviction",
+    "wrong_completion_identity"
+  ],
+  "sdk_hooks_verified": false,
+  "game_executed": false,
+  "speed_measured": false,
+  "source_sha256": "a9d4ff8a27a893210a6c407baa9f2a6e7bcc10b2629b7b91d9bf8a31e8a7d2f8"
+}
