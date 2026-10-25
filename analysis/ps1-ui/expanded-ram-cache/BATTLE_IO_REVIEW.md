@@ -62,3 +62,7 @@
 最小の次実装単位は画像の二つの既知assetをA→B→Aと切り替え、Aの再選択でCD/LZ/不変変換を呼ばず同じ描画用payloadと正しいID/contextへ戻ることを確認するもの。生のVRAM画面や動的menu packetをcacheせず、配置依存descriptorと不変素材を分ける。続いて同じ所有権管理で音楽sourceのA→B→Aを扱う。これは実装の入口案であり、現在の配布物には追加していない。
 
 画像の分離は限定源でさらに具体化できる。不変側はdescriptor相対offset/寸法のbyte順、format由来の幅、4bpp画素nibble順、palette endian/bit15/先頭色0の正規化。切替時に作る側はVRAM矩形、UV/CLUT、画面XY、表示枠descriptor、機体ID由来配置補正である（`80073950..80073A84`、`8007884C/80078884` 対 `80073AC8..80073C38`、`8006F628..8006F6B8`）。完成済み描画packetのcacheではなく、**正規化pixel/palette＋相対offset/寸法＋asset ID**を保持し、配置計算・LoadImage・packet作成を選択時に行う設計とする。
+
+音楽sequenceの直接切替にもsource根拠がある。`80055CD0→800F1E6C` は既存sequenceのpointerを渡し、`800F1E74→800F3F8C`、`800F4050` と `800F41B8/800F41D0/800F41D4` がsequence objectへ元pointerと開始/繰返し位置を保存する。SDKが全sequenceを内部複製する契約ではないため、曲別のsequenceを追加RAMへ保持し、open時のpointerを切替える構成が候補になる。**再生handleが参照するentryはclose完了まで固定し、追出し禁止**とする。原の単一RAMbufferへの再copyを減らす余地があり、単なるCD sector cacheとは別の改善である。SPU音色bankの容量・転送・handle管理は別に残るため、主RAM常駐だけで全音声切替処理を省略するとはしない。
+
+bankも `800FC08C→800FC46C→800FC590` が入力header pointerをhandle表へ保持するので、upload後すぐsourceを追い出す設計は採らない。元sequence close `800F1808→800F168C` はhandle/voice状態をclearし、限定読取ではsource本体をfreeしない。bank close `800FBC8C→800FBD0C` はhandle印とSPU allocationを解放する。初版候補は曲sourceをMAP跨ぎで保持し、active sequence/bankをpinしつつ、旧handle stop/close→新open/upload/startを維持する方式。bank parseがsource内を書き換える範囲、absolute pointerと実使用サイズは実装前の限定確認事項として残す。全曲SPU常駐やhandleの無制限温存は提案に含めない。
