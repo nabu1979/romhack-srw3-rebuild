@@ -47,7 +47,7 @@ PortMaster v25と既配布Android版を保持します。現在はCHD単体skip�
 
 全campaign/全CFG/全端末の事前証明を新たな完成条件には追加せず、未対応時の元長アニメfallbackも全skip対応とは数えません。
 
-次は8 MiB拡張RAMを利用した画面切替等の先読み／キャッシュを**提案のみ**検討します。[オンデマンドBGMキャッシュ案](analysis/ps1-ui/expanded-ram-cache/PROPOSAL.md)を保存しました。新しい最適化コードは承認前に実装しません。
+次は8 MiB拡張RAMを利用した画面切替等の先読み／キャッシュを**提案のみ**検討します。[繰返しCD読込みのオンデマンドキャッシュ案](analysis/ps1-ui/expanded-ram-cache/PROPOSAL.md)を保存しました。新しい最適化コードは承認前に実装しません。
 
 ## 読む順序・復元の入口
 
