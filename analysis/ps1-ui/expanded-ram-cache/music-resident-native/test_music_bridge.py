@@ -34,6 +34,11 @@ def invoke(entry,args=(),stack=(),original_read=False):
    c.r[2]=8
   elif pc==0x800f1808:closes.append(c.r[4]);c.r[2]=0
   elif pc==0x800f1e6c:opens.append(tuple(c.r[4:8]));c.r[2]=next_handle;next_handle+=1
+  elif pc==0x80054d48:c.r[2]=0
+  elif pc==0x800fc08c:c.r[2]=1
+  elif pc==0x800fc84c:c.r[2]=1
+  elif pc==0x800fcacc:c.r[2]=1
+  elif pc in (0x800f635c,0x800f671c,0x800f43fc):c.r[2]=0
   elif pc==0x800556bc and not actual_stage:c.put(S+330,step_status,1);c.r[2]=1
   else:c.step();continue
   c.pc=c.r[31];c.next_pc=c.pc+4
@@ -89,6 +94,36 @@ for closepc in (0x800557cc,0x8005534c,0x80055ff0):
  sdk2,ptr2=start(2,12000,rawB);assert opens[-1][0]==ptr2+8
  invoke(br['entries']['close'],(sdk2,));assert c.get(STATE+64)==0
 assert len(reads)==2
+# Success is sealed at the real worker boundary, before a completed slot can
+# be reused. Observer reproduces status=8A and resumes at original5A900.
+c.code[0x8005a900]=0x03e00008;c.code[0x8005a904]=0
+c.put(S+328,4,1);c.put(0x8011cfd4+4,4,1);c.put(S+292,4096);c.put(S+300,0);c.put(S+296,4096)
+invoke(br['entries']['read'],(1,0x6006,24000,0xffffffff),(4096,0x801c0000,0x801c0000),True)
+rr=c.get(STATE+12);c.put(rr,32);c.put(rr+4,124)
+# Wrong job and wrong generation do not acquire a receipt.
+c.r[2]=0x801562a0+36;invoke(br['entries']['completed']);assert c.get(STATE+104)==0
+savedgen=c.get(GEN);c.put(GEN,savedgen+1);c.r[2]=0x801562a0;invoke(br['entries']['completed']);assert c.get(STATE+104)==0
+c.put(GEN,savedgen);c.r[2]=0x801562a0;invoke(br['entries']['completed']);assert c.get(STATE+104)==1 and c.get(0x801562a0)==0x8a
+# The old slot is now an unrelated unfinished job; our own source is complete.
+c.put(GEN,savedgen+1);c.put(0x801562a0,0x83)
+handle=c.get(STATE+4);c.put(STATE+4,handle+128)
+assert invoke(br['entries']['poll'],(0,))==0xffffffff and c.get(STATE)==1
+c.put(STATE+4,handle)
+assert invoke(br['entries']['poll'],(0,))==0 and c.get(STATE)==2 and c.get(rr)==32
+# Repeated original stage polls remain complete despite the unrelated new job.
+assert invoke(br['entries']['poll'],(0,))==0
+# Connect original stage machine and sequence-open command, not just wrappers.
+for lo,hi in [(0x800556bc,0x80055c58),(0x80055c58,0x80055d80)]:c.code.update(m.words(boot_bytes[lo-0x80010000+2048:hi-0x80010000+2048],lo))
+for pc,name in [(0x80055734,'poll'),(0x8005583c,'copy'),(0x800557cc,'close'),(0x80055cd0,'open')]:c.code[pc]=0x0c000000|((br['entries'][name]>>2)&0x3ffffff)
+c.put(S,0);c.put(S+330,1,1);c.put(S+331,0x80,1);c.put(S+329,2,1);c.put(S+20,S+24);c.put(S+24,0x01000000);c.put(S+28,0x02000000)
+c.put(S+280,rr);c.put(S+284,c.get(STATE+24)+2048);c.put(S+292,0);c.put(S+296,4096);c.put(S+300,0)
+actual_stage=True
+c.put(S+12,c.get(c.get(S+20)));invoke(br['entries']['step']);assert c.get(S+330,1)==1 and c.get(c.get(S+20))==0x01010000
+c.put(S+12,c.get(c.get(S+20)));invoke(br['entries']['step']);assert c.get(S+330,1)==2 and c.get(S+329,1)==1
+c.put(S+12,c.get(c.get(S+20)));sdk_before=next_handle;invoke(0x80055c58)
+assert opens[-1][0]==rr+8 and c.get(S+329,1)==0 and c.get(S+331,1)==0x81
+actual_stage=False
+invoke(br['entries']['close'],(sdk_before,));assert c.get(STATE+64)==0
 # Oversize request falls back unchanged to original chunk read.
 c.put(S+292,0x100001);c.put(S+300,0);c.put(S+296,0x30000)
 invoke(br['entries']['read'],(1,0x6006,0,0xffffffff),(0x30000,0x801c0000,0x801c0000),True)
@@ -125,5 +160,5 @@ invoke(br['entries']['copy'],(0,0x801a0000,pa,128));assert copies[-1]==(0,0x801a
 c.put(STATE+64,0);c.put(STATE+52,len(rawA));invoke(br['entries']['copy'],(0,0x801a0000,pa,128))
 c.put(STATE+64,123);invoke(br['entries']['open'],(0x801a0008,4));assert c.get(STATE)==4
 step_status=0;invoke(br['entries']['step']);assert c.get(STATE)==4
-report={'status':'synthetic_emitted_music_PASS','code_bytes':len(br['code']),'A_B_A_real_read_count':2,'sequence_direct_pointer':True,'mutable_bank_copy_only':True,'immutable_source_preserved':True,'original_close_release':True,'all_three_same_owner_close_next_song':True,'oversize_original_chunk_fallback':True,'stale_job_no_publication':True,'partial_read_original_error_no_consume':True,'DMA_busy_wait_pin':True,'unexpected_active_pin_not_released':True,'original_calls':'CD/SDK/copy/stage ABI stubs','game_execution':False,'actual_SPU_or_DMA_execution':False}
+report={'status':'synthetic_emitted_music_PASS','code_bytes':len(br['code']),'A_B_A_real_read_count':2,'sequence_direct_pointer':True,'mutable_bank_copy_only':True,'immutable_source_preserved':True,'original_close_release':True,'all_three_same_owner_close_next_song':True,'success_then_slot_reuse_preserved_and_opened':True,'original_stage_queue_drained_playstate81':True,'wrong_job_generation_allocation_receipt_rejected':True,'oversize_original_chunk_fallback':True,'stale_job_no_publication':True,'partial_read_original_error_no_consume':True,'DMA_busy_wait_pin':True,'unexpected_active_pin_not_released':True,'original_calls':'CD/SDK/copy/stage ABI stubs','game_execution':False,'actual_SPU_or_DMA_execution':False}
 print(json.dumps(report,indent=2));Path(__file__).with_name('MODEL_RESULT.json').write_text(json.dumps(report,indent=2)+'\n')

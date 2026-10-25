@@ -111,3 +111,42 @@ its common wrapper with an active source, then loads/opens the next song with
 direct sequence reuse. It does not execute entire reset or stop-command handlers.
 `A_B_A_real_read_count` in the historical model schema counts **read ABI-stub
 calls**, not actual CD reads. Actual audio and timing remain unmeasured.
+
+
+## v3: successful-read receipt before reusable job-slot retirement
+
+The reported v2 symptoms were no sound from the first logo and a later dialogue
+wait while background animation continued. A concrete implementation defect was
+reproduced: the original allocator can reuse a completed `8A` job slot, but v2
+waited on that new job and then treated the changed generation as failure,
+zeroing an already successful music record header. This establishes a defect,
+not proof that it explains every reported symptom on the user's machine.
+
+v3 observes only the original successful raw-read completion at `5A8F8..5A8FC`.
+It reproduces `v1=8A; job.status=v1`, preserves live registers/stack, seals the
+matching pending allocation handle/base/record/length/job/generation, then
+returns to original `5A900`. Original queue-count decrement is unchanged.
+The success flag is written last. Poll authenticates that historical receipt
+before consulting a possibly reused slot; unfinished/foreign jobs cannot mint
+it. New admissions and pending cleanup clear the receipt. Failed read handling
+and active source pins remain; no global unlock or battle-only gate is added.
+
+Focused old-v2 emitted instructions reproduce wait-on-unrelated-job followed by
+successful-header destruction. The new test preserves the header and opens its
+sequence after the same slot reuse; wrong job, generation, or allocation cannot
+use the receipt. The original `556BC` stages and `55C58` command are executed
+from the pinned private BOOT: header-copy stage, bank-upload stage, sequence-open
+call, queue count to zero, and playback state `81`. CD, copy execution, SDK bank,
+SPU, and sequence operations remain explicit ABI stubs. This is not sound output
+validation or proof that the user's dialogue stopping point is fixed.
+
+v3 core: 64 KiB / 37 patch words; music code `8020B000..8020BE1C`, combined init
+`8020BE20..8020BE8C`, face maximum remains `8020E32C`. Existing 160-byte music
+state contains receipt fields at offsets 80..104. v2 core/media are preserved.
+Reproduce with the same commands above, changing output to the fresh directory
+`private/chd8m-face-music-resident-v3`.
+
+The SDK CD and SPU DMA paths retain full source/destination addresses; no fixed
+2 MiB software mask was found in these finite paths. Official current
+DuckStation DMA directions use the configured RAM mask. That does not establish
+the exact user's emulator source revision or actual transfer correctness.

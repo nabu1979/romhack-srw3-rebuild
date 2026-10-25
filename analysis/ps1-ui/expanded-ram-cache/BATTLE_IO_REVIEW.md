@@ -2,7 +2,7 @@
 
 ## 現在地（配布後の回帰修正）
 
-本書の設計を受け、既知unit windowの機体・顔の正規化画像と通常曲source/sequenceの共有5 MiB resident方式を実装した。BGM曲替/stop/resetの既知3close通知まで含む最終v2を生成・媒体整合確認・非公開4分割保存・全byte再取得照合済み。配布後、本人から初回ロゴから無音・1話会話が進まないとの報告を受けた。音楽ジョブの完了とslot再利用を切り離す局所是正を進める。端末上の原因確定・修復成功・速度改善はまだ主張しない。実装正本は[機体](image-resident-native/README.md)・[顔](face-resident-native/README.md)・[共有pool](music-resident-native/shared_pool/README.md)・[音楽](music-resident-native/README.md)。以下の比較/提案は採用判断の記録として保持し、現在の未着手状態を意味しない。
+本書の設計を受け、既知unit windowの機体・顔の正規化画像と通常曲source/sequenceの共有5 MiB resident方式を実装した。BGM曲替/stop/resetの既知3close通知まで含む最終v2を生成・媒体整合確認・非公開4分割保存・全byte再取得照合済み。配布後、本人から初回ロゴから無音・1話会話が進まないとの報告を受けた。本人指定の全画面方針を維持し、音楽ジョブの完了とslot再利用を切り離す局所是正を実装した。元音楽stageを接続した命令モデルでheader保持・open呼出・queue排出を確認し、v3媒体生成を進める。端末上の原因確定・修復成功・速度改善はまだ主張しない。実装正本は[機体](image-resident-native/README.md)・[顔](face-resident-native/README.md)・[共有pool](music-resident-native/shared_pool/README.md)・[音楽](music-resident-native/README.md)。以下の比較/提案は採用判断の記録として保持し、現在の未着手状態を意味しない。
 
 ## 設計時の判断
 

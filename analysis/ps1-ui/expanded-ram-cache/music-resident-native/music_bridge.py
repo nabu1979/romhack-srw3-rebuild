@@ -44,7 +44,7 @@ def emit(base,state,pool,image_generations=0x80214040):
  a.add('a0','s6',40);ld('a1',24,'s6');call(pool['lookup']);ne('v0','zero','read_hit')
  a.add('a0','s6',40);ld('a1',24,'s6');call(pool['reserve']);eq('v0','zero','read_original');a.li('t0',1);st('t0',0,'s6');j('read_adopt')
  a.label('read_hit');a.li('t0',2);st('t0',0,'s6')
- a.label('read_adopt');st('v0',4,'s6');st('v1',8,'s6');ld('t0',20,'s6');a.rr(33,'t0','v1','t0','addu');st('t0',12,'s6');st('v1',68,'sp');ld('t0',24,'s6');a.add('t0','t0',2048);st('t0',72,'sp');ld('t0',16,'s6');st('t0',296,'s7')
+ a.label('read_adopt');st('zero',104,'s6');st('v0',4,'s6');st('v1',8,'s6');ld('t0',20,'s6');a.rr(33,'t0','v1','t0','addu');st('t0',12,'s6');st('v1',68,'sp');ld('t0',24,'s6');a.add('t0','t0',2048);st('t0',72,'sp');ld('t0',16,'s6');st('t0',296,'s7')
  ld('t1',0,'s6');a.li('t2',2);eq('t1','t2','read_hit_done')
  ld('t1',12,'s6');st('zero',0,'t1');st('zero',4,'t1')
  restore_args();st('t0',16,'sp');ld('t1',8,'s6');st('t1',20,'sp');st('t1',24,'sp');call(0x8005865c);a.mov('s5','v0');a.i(11,'t0','v0',8,'sltiu');eq('t0','zero','read_abort')
@@ -56,7 +56,11 @@ def emit(base,state,pool,image_generations=0x80214040):
  call(0x8005865c);ret('read_ret')
  # Music poll only: a hit has no CD job; original helper already treats>=8
  # as finished. All physical misses call the unchanged helper first.
- frame('poll');call(0x8005ae74);a.mov('s5','v0');ne('v0','zero','poll_ret_value');ld('t0',0,'s6');a.li('t1',1);ne('t0','t1','poll_ret_value')
+ frame('poll');ld('t0',28,'s6');ne('a0','t0','poll_original');ld('t0',0,'s6');a.li('t1',2);eq('t0','t1','poll_owned_ready');a.li('t1',1);ne('t0','t1','poll_original');ld('t0',104,'s6');a.li('t1',1);ne('t0','t1','poll_original')
+ for off,src in [(80,4),(84,8),(88,12),(92,16),(96,28),(100,32)]:ld('t0',off,'s6');ld('t1',src,'s6');ne('t0','t1','poll_original')
+ ld('a0',4,'s6');call(pool['publish']);eq('v0','zero','poll_original');a.li('t0',2);st('t0',0,'s6')
+ a.label('poll_owned_ready');a.mov('v0','zero');j('poll_ret')
+ a.label('poll_original');restore_args();call(0x8005ae74);a.mov('s5','v0');ne('v0','zero','poll_ret_value');ld('t0',0,'s6');a.li('t1',1);ne('t0','t1','poll_ret_value')
  ld('t0',28,'s6');ld('t1',32,'sp');ne('t0','t1','poll_invalid');a.i(11,'t1','t0',8,'sltiu');eq('t1','zero','poll_invalid')
  a.shift(0,'t1','t0',2,'sll');a.li('t2',image_generations);a.rr(33,'t2','t2','t1','addu');ld('t2',0,'t2');ld('t3',32,'s6');ne('t2','t3','poll_invalid')
  a.shift(0,'t2','t0',5,'sll');a.rr(33,'t2','t2','t1','addu');a.li('t1',0x801562a0);a.rr(33,'t2','t2','t1','addu')
@@ -82,5 +86,20 @@ def emit(base,state,pool,image_generations=0x80214040):
  # no uploader/source remains active: discard only our outstanding source pin.
  frame('step');call(0x800556bc);a.mov('s5','v0');ld('t0',330,'s7',1);ne('t0','zero','step_return');call('drop_pending')
  a.label('step_return');a.mov('v0','s5');ret('step_ret')
- frame('drop_pending');ld('t0',0,'s6');eq('t0','zero','drop_return');a.li('t1',4);eq('t0','t1','drop_return');ld('a0',4,'s6');a.li('t1',2);eq('t0','t1','drop_valid');call(pool['abort']);j('drop_clear');a.label('drop_valid');call(pool['release']);a.label('drop_clear');st('zero',0,'s6');st('zero',72,'s6');a.label('drop_return');ret('drop_ret')
- blob=a.finish();return {'code':blob,'rows':a.rows,'state_bytes':STATE_BYTES,'entries':{n:a.labels[n] for n in ['read','poll','copy','close','open','step']}}
+ frame('drop_pending');ld('t0',0,'s6');eq('t0','zero','drop_return');a.li('t1',4);eq('t0','t1','drop_return');ld('a0',4,'s6');a.li('t1',2);eq('t0','t1','drop_valid');call(pool['abort']);j('drop_clear');a.label('drop_valid');call(pool['release']);a.label('drop_clear');st('zero',104,'s6');st('zero',0,'s6');st('zero',72,'s6');a.label('drop_return');ret('drop_ret')
+ # Inline worker success observer: replace 5A8F8/FC, reproduce both original
+ # instructions, seal before allocator can reuse the completed slot. No calls.
+ a.label('completed');a.li('v1',0x8a);st('v1',0,'v0');a.add('sp','sp',-80)
+ regs=['v0','v1','a0','a1','a2','a3','t0','t1','t2','t3','t4','t5','t6','t7','t8','t9','ra']
+ for i,r in enumerate(regs):st(r,4*i,'sp')
+ a.li('t0',state);ld('t1',0,'t0');a.li('t2',1);ne('t1','t2','completed_return')
+ ld('t1',28,'t0');a.i(11,'t2','t1',8,'sltiu');eq('t2','zero','completed_return');a.shift(0,'t2','t1',5,'sll');a.shift(0,'t3','t1',2,'sll');a.rr(33,'t2','t2','t3','addu');a.li('t4',0x801562a0);a.rr(33,'t2','t2','t4','addu');ne('v0','t2','completed_return')
+ a.li('t4',image_generations);a.rr(33,'t4','t4','t3','addu');ld('t4',0,'t4');ld('t5',32,'t0');ne('t4','t5','completed_return')
+ for off,val,w in [(4,1,4),(12,0x6006,2),(20,0xffffffff,4)]:ld('t3',off,'t2',w);a.li('t4',val);ne('t3','t4','completed_return')
+ for jo,so in [(28,8),(24,16)]:ld('t3',jo,'t2');ld('t4',so,'t0');ne('t3','t4','completed_return')
+ for dst,src in [(80,4),(84,8),(88,12),(92,16),(96,28),(100,32)]:ld('t3',src,'t0');st('t3',dst,'t0')
+ a.li('t3',1);st('t3',104,'t0')
+ a.label('completed_return')
+ for i,r in enumerate(regs):ld(r,4*i,'sp')
+ a.add('sp','sp',80);a.j(0x8005a900);a.nop()
+ blob=a.finish();return {'code':blob,'rows':a.rows,'state_bytes':STATE_BYTES,'entries':{n:a.labels[n] for n in ['read','poll','copy','close','open','step','completed']}}

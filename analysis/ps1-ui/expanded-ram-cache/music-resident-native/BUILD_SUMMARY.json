@@ -1,13 +1,13 @@
 {
-  "schema": "shared-face-image-music-core-v2",
+  "schema": "shared-face-image-music-core-v3-receipt",
   "core_bytes": 65536,
-  "core_sha256": "c3213a55de6f095ab66743d1a01d3bd9420f6c51b68d851057dae9357f0a5bdf",
-  "patch_count": 35,
+  "core_sha256": "a5c20284c3ecb68c14ee3f6392732df5bc8d7a577e9501710b80a71f5b77a7fd",
+  "patch_count": 37,
   "source_sha256": {
-    "music_bridge.py": "6258aefdd1b813656cce2bfcb07fd7e920e5cdbf03a0279e68d1165c8bdfa8ab",
+    "music_bridge.py": "0b81e203289662893185ad3e499c3e300c9fc89b612dd122c8d1898a4b6c8a81",
     "contract.py": "37809bff246f627e2704d581ef1ca45d0d962380dca11cf8116ef71733d4fe90",
-    "build_core.py": "7d584c9d6951e58055797dadcefe9cd88025ddcd4fb2934b88ba49225373dc22",
-    "test_music_bridge.py": "a00984880aeb8e1c23167a3906a4348a4a7488e0f1c3d7db7fa15b1721307fa7"
+    "build_core.py": "16aee0fea8c0848372342ad2d7f30545472b1b650e63418841712c4fbfa04116",
+    "test_music_bridge.py": "c7a21b1691a4bd8a9882f867e77380ca1f08c3fc40f87e06130d04980f85449f"
   },
   "base_core_unchanged": true,
   "boot_unchanged": true,
@@ -23,9 +23,12 @@
   "media_modified": false,
   "speed_measured": false,
   "face_clone_inverse_equal": true,
-  "music_code_bytes": 2780,
+  "music_code_bytes": 3612,
   "nonoverlap_and_preimages_verified": true,
   "same_music_owner_close_sites": 3,
   "face_component_included": true,
-  "highest_part_end": 2149638956
+  "highest_part_end": 2149638956,
+  "successful_read_receipt": true,
+  "original_stage_model_queue_drained": true,
+  "user_symptom_resolution_unverified": true
 }
