@@ -53,3 +53,8 @@ PortMaster v25と既配布Android版を保持します。現在はCHD単体skip�
 
 
 修正版resident v3のCHDは347,580,558 bytes、SHA256 `f2f9a1cf85850c9c78caa5697ecc080c666ae5b447bc40d386e87a2f3dbf6d02`。sourceは`328e9e9a1b9fb6d3f8106e0b06df373a36aedd1e`。同じ非公開Driveへ4分割保存し、全byte再取得・結合ZIP CRC・展開CHD hash一致を確認しました。本人承認により、不具合resident v2のDrive分割ZIP 001〜004だけを完全削除し、削除後の不存在と新v3の存在/非公開を確認しました。以前の成功版・Kai＋CRC版・ローカルv2研究履歴は保持します。v3の実音声・会話進行の改善はまだ未確認です。ここで追加変更を停止し、本人の実動結果を待ちます。
+
+
+**v3本人確認結果：** 最初のメーカーロゴ・タイトル・プロローグも無音との報告を受けました。正常読込後のjob再利用欠陥は修正したものの、今回の音声回帰を解消していません。全画面方針を維持しつつ、元の低RAM配置・copy・SDK/SPU契約との違いを調査します。実SDK bank parserの限定比較では全copyとheader-only copyの出力差は見つからず、原因未特定です。未証明の追加patchや機能拡張は行わず、音楽の直接高RAM消費を続ける実現性と、元consumer配置を保つ限定的な保持方式を比較します。新しい配布・削除はまだ行いません。
+
+次は[音楽だけ元処理へ戻す診断版](analysis/ps1-ui/expanded-ram-cache/music-bypass-diagnostic/README.md)を隔離生成します。v3の画像/shared/skip等を保持し、音楽の10patchだけを外して元読込/copy/SDK/SPUへ戻します。音が復帰するかで追加音楽経路とそれ以外を切り分けるための版で、最終最適化版ではありません。置換cacheは同時実装しません。

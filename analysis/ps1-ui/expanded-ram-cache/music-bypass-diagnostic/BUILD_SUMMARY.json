@@ -1,0 +1,16 @@
+{
+  "schema": "resident-v3-music-bypass-diagnostic",
+  "core_sha256": "a5c20284c3ecb68c14ee3f6392732df5bc8d7a577e9501710b80a71f5b77a7fd",
+  "core_bytes": 65536,
+  "original_patch_count": 37,
+  "remaining_patch_count": 27,
+  "music_patch_words_removed": 10,
+  "core_identical": true,
+  "init_entry_identical": true,
+  "remaining_patch_words_identical": true,
+  "original_UI_music_instructions_preserved": true,
+  "unused_music_state_zero_init_retained": true,
+  "game_executed": false,
+  "symptom_resolution_unverified": true,
+  "source_recipe_sha256": "518f791a804abd2346ac61e6d52d1ff09bb032a81ae2d5f24c57c5e65e7e02ba"
+}
