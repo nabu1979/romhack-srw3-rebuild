@@ -1,0 +1,51 @@
+{
+  "schema": "image-original-diagnostic-artifact-verified-v1",
+  "source_commit": "498e04f447fa68b278bd957f27108ab0e1e4ec2e",
+  "artifact": "SRW3_UI_20261025_CHD8M_image_original_diagnostic_v1.chd",
+  "bytes": 347581003,
+  "sha256": "bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170",
+  "core_bytes": 65536,
+  "core_sha256": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+  "wrapper_sha256": "8b8854849307c97b22f0644d9e7fb99f9ec1d638b4111f9453db6aca4478e90a",
+  "wrapper_code_data_bytes": 2080,
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "candidate_bin_sha256": "400bddc39cb958874254bf0afbf4c3b6a351f2f08069d344c123daea2c08e718",
+  "modified_raw_sector_count": 56,
+  "chunk_lengths": [
+    32768,
+    32768
+  ],
+  "hook_preimage_words": 22,
+  "baseline_comparison": {
+    "schema": "image-bypass-media-comparison-v1",
+    "changed_files_from_music_chunk_cache": [
+      "WRAP.EXE"
+    ],
+    "core_identical": true,
+    "boot_all_assets_and_file_extents_preserved": true,
+    "patch_words_before": 31,
+    "patch_words_after": 22,
+    "image_hook_words_removed": 9,
+    "allocator_five_observers_preserved": true,
+    "music_four_hooks_preserved": true,
+    "changed_sectors_from_chunk_candidate": [
+      232473,
+      232474
+    ],
+    "runtime_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_prior_chds_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "audio_or_dma_runtime_verified": false,
+  "elapsed_speed_measured": false,
+  "upload_performed": true,
+  "private_drive_four_parts_verified": true,
+  "all_byte_readback_virtual_join_zip_crc_chd_verified": true,
+  "drive_versions_deleted": false,
+  "authorized_regenerable_temporary_bins_removed": 4,
+  "source_BIN_CHD_inputs_preserved": true
+}
