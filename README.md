@@ -11,6 +11,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲー
 - SHA256：`bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170`
 - 配布：`SRW3_CHD8M_image_original_diagnostic_20261025_v1.zip.001` ～ `.004`（既存の非公開Drive）
 - 対象：8 MiB RAM設定を有効にした対応DuckStation。CHDが設定を自動変更するわけではありません。旧版のエミュレーターstateを使わずcold bootします。
+- [旧配布物の整理状況（13件削除確認・5件残存、完成版4partは保持）](DISTRIBUTION_STATUS.md)
 - [再現recipe・限定差分・媒体検証](analysis/ps1-ui/expanded-ram-cache/image-bypass-diagnostic/README.md)
 
 ## 含まれる変更

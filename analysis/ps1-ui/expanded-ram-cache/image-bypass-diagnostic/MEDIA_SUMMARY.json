@@ -45,7 +45,6 @@
   "upload_performed": true,
   "private_drive_four_parts_verified": true,
   "all_byte_readback_virtual_join_zip_crc_chd_verified": true,
-  "drive_versions_deleted": false,
   "authorized_regenerable_temporary_bins_removed": 4,
   "source_BIN_CHD_inputs_preserved": true,
   "acceptance": {
@@ -57,5 +56,14 @@
     "whole_game_verified": false,
     "audio_or_speed_individually_inferred": false,
     "further_work_stopped": true
+  },
+  "drive_cleanup_status": {
+    "date": "2026-10-25",
+    "superseded_files_absence_verified": 13,
+    "superseded_files_retained_after_block": 5,
+    "current_final_four_parts_untouched": true,
+    "further_deletion_stopped": true,
+    "historical_source_and_research_preserved": true,
+    "record": "DISTRIBUTION_STATUS.md"
   }
 }
