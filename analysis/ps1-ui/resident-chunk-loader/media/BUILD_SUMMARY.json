@@ -1,0 +1,40 @@
+{
+  "schema": "image-music-resident-artifact-verified-v1",
+  "artifact": "SRW3_UI_20261025_CHD8M_Kai_CRC_image_music_resident_v1.chd",
+  "bytes": 347578348,
+  "sha256": "4110e4c5f72d941e49664ed76427eb6da23e0d4820cdee0baa53390dbb53310a",
+  "core_bytes": 65536,
+  "core_sha256": "7fd71b965d0ca4418ea1b79557a54969d9ffd38ded3181c858bc52fc4ff06b56",
+  "wrapper_sha256": "c92386c53b8137a9077dffc9d2b9b992a07dedaacc9efebc72f71b2df8e396bb",
+  "wrapper_code_data_bytes": 2152,
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "candidate_bin_sha256": "9595bc6d31f7fa9e33389511f2faa1ac1322f9f1fe86a7f4429489f5934cd9ae",
+  "modified_raw_sector_count": 56,
+  "chunk_lengths": [
+    32768,
+    32768
+  ],
+  "hook_preimage_words": 28,
+  "baseline_comparison": {
+    "schema": "resident-media-comparison-v1",
+    "changed_files_from_kai_crc": [
+      "SKIP.BIN",
+      "WRAP.EXE"
+    ],
+    "kai_prologue_boot_unchanged": true,
+    "map_and_original_assets_unchanged": true,
+    "same_original_file_extents": true,
+    "only_new_core_extent_size_increased": true,
+    "wrapper_allocation_unchanged": true,
+    "runtime_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_prior_chd_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "audio_or_dma_runtime_verified": false,
+  "elapsed_speed_measured": false,
+  "upload_performed": false
+}
