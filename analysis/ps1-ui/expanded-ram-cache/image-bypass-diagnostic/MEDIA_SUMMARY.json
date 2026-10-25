@@ -47,5 +47,15 @@
   "all_byte_readback_virtual_join_zip_crc_chd_verified": true,
   "drive_versions_deleted": false,
   "authorized_regenerable_temporary_bins_removed": 4,
-  "source_BIN_CHD_inputs_preserved": true
+  "source_BIN_CHD_inputs_preserved": true,
+  "acceptance": {
+    "status": "accepted_completed_current_deliverable",
+    "date": "2026-10-25",
+    "user_report": "Normal within tested range; battle skip works; completed for now",
+    "exact_existing_artifact_retained": true,
+    "rebuilt_or_renamed": false,
+    "whole_game_verified": false,
+    "audio_or_speed_individually_inferred": false,
+    "further_work_stopped": true
+  }
 }

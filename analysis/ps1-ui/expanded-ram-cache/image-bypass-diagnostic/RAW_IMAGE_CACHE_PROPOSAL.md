@@ -1,6 +1,6 @@
 # Proposal: raw image retention, original consumers unchanged
 
-Status: proposal only. No new implementation, media build or deployment.
+Status: archived, unimplemented research. The user accepted the current CHD as completed on 2026-10-25. No further investigation, implementation, build or deployment is active.
 
 ## Current working baseline
 
@@ -64,6 +64,4 @@ allocator checks can be reused. Runtime display, phase progression, audio and
 speed remain user-test questions; model success must not be promoted to those
 claims.
 
-Recommendation: retain the current working baseline, then implement this bounded
-raw-read variant only after approval. Do not revive normalized high-RAM direct
-graphics consumption or expand to every archive/streaming path.
+Disposition: retain the accepted completed baseline. This proposal is not an active next step. Do not implement it or revive normalized high-RAM consumption without a new request.

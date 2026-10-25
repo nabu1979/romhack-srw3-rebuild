@@ -1,7 +1,7 @@
-# Image-only bypass diagnostic
+# Accepted completed CHD — original image path
 
 最新 music chunk cache 版の **画像resident経路だけ**を外す比較版の生成recipe。
-修正・症状解消を主張する版ではない。元CHD・元core・旧版は保持する。
+生成時は原因切分け用でしたが、本人の限定正常・戦闘skip成功報告を受け、2026-10-25に同一媒体を完成成果として固定しました。ファイル名は変更しません。全campaign検証を意味しません。
 
 - Robot/face の load/draw 4 callsite、normalizer redirect 5 callsite の計9 patchを除去。
 - 残り22 patch・64 KiB core全bytes・init entryは完全同一。
@@ -26,12 +26,14 @@ Faceの実recordはsubimage 1個なので、有効なnonzero選択を実素材�
 別のsynthetic PX/256色例も一致した。
 
 **症状はこのモデルでは未再現。** GPU/DMA、実DrawSync、BIOS memcpy本体、ゲームの非同期スケジュールはstub/未実行である。
-モデル一致を実画面・実速度・音声の成功に繰り上げない。比較版の実動結果待ち。
+モデル一致を実画面・実速度・音声の成功に繰り上げない。後に本人が確認範囲での正常と戦闘skip成功を報告し、この媒体を完成としました。
 私的素材・record offset・画素body・元命令列はこの記録へ含めない。
 
 ## 媒体と配布
 
-比較CHD（347,581,003 bytes、SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170`）の媒体整合確認を完了し、同じ非公開Driveへ4分割保存しました。全byte再取得・仮想再結合ZIP CRC・展開CHD hash一致を確認。元CHD・配布ZIP・sourceは保持し、承認済みの旧4版の一時再抽出BINだけを整理しました。Drive上の旧版は削除していません。比較版を症状解消済みとはせず、ここで追加実装を停止し本人の実動結果を待ちます。
+比較CHD（347,581,003 bytes、SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170`）の媒体整合確認を完了し、同じ非公開Driveへ4分割保存しました。全byte再取得・仮想再結合ZIP CRC・展開CHD hash一致を確認。元CHD・配布ZIP・sourceは保持し、承認済みの旧4版の一時再抽出BINだけを整理しました。Drive上の旧版は削除していません。比較版を症状解消済みとはせず、この媒体を完成固定し、追加作業を停止します。
 
 
-**現在の本人確認基準：** 画像residentだけ原処理へ戻し音楽chunk保持を残したCHD SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170` について、「確認した範囲では正常に動作した」との報告を得ました。この媒体/core/manifestを不変の現行基準として保持します。確認した個別場面・音声・速度・全campaignの成功は報告から推定しません。追加画像経路または他機能との相互作用を問題範囲として絞る証拠であり、精密な原因の確定ではありません。次は元lowRAM配置・decode・normalizer・drawを保持した画像raw読込cacheの実現性を提案として確認するだけで、新build/配布・normalized高RAM直接消費の再導入は行いません。
+## 完成固定
+
+本人確認済みの同一CHDと既存4partを完成成果として保持します。新たな画像cache・EX・別runtime作業は行いません。以前の診断結果と失敗版の研究は保存しますが、現在の残作業ではありません。
