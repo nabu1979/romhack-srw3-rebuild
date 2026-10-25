@@ -1,6 +1,10 @@
 # 戦闘関連I/O：現行処理と8 MiB向け設計比較
 
-## 現在の判断
+## 現在地（実装batch完了）
+
+本書の設計を受け、既知unit windowの機体・顔の正規化画像と通常曲source/sequenceの共有5 MiB resident方式を実装した。BGM曲替/stop/resetの既知3close通知まで含む最終v2を生成・媒体整合確認・非公開4分割保存・全byte再取得照合済み。実ゲーム/音声/速度は未確認。実装正本は[機体](image-resident-native/README.md)・[顔](face-resident-native/README.md)・[共有pool](music-resident-native/shared_pool/README.md)・[音楽](music-resident-native/README.md)。以下の比較/提案は採用判断の記録として保持し、現在の未着手状態を意味しない。
+
+## 設計時の判断
 
 汎用raw cacheの統合・媒体buildは停止した。`cd-cache-native/` は孤立controllerと命令モデルだけで、配布CHDには入っていない。ここではユニット選択・関連画面・戦闘時の既存再利用を先に確認し、追加RAMで処理方式そのものを変える候補を比較する。正規化画像と曲sourceの常駐設計が承認され、画像A→B→Aを最初の単位として隔離実装を開始した。音楽は画像の確認後に進む。汎用rawcache統合は再開しない。
 

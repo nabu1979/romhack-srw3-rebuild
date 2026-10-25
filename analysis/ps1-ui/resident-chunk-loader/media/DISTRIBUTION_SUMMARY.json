@@ -1,0 +1,36 @@
+{
+  "schema": "resident-drive-readback-v2",
+  "parts": [
+    {
+      "name": "SRW3_CHD8M_Kai_CRC_image_face_music_resident_20261025_v2.zip.001",
+      "bytes": 86896124,
+      "sha256": "9d9fcb60eb10d6caabc3878387c1661042aafdfc8d05dd25b30b187c872b8ef7",
+      "equal": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_CRC_image_face_music_resident_20261025_v2.zip.002",
+      "bytes": 86896124,
+      "sha256": "d40bfd63f410c1d8154200d01b771e4767630a2453932451b1ef8cb930882223",
+      "equal": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_CRC_image_face_music_resident_20261025_v2.zip.003",
+      "bytes": 86896124,
+      "sha256": "d7b8570b0baf891adce0fbf6e337d1b5dca510c73de87b93cfc3344581da77d2",
+      "equal": true
+    },
+    {
+      "name": "SRW3_CHD8M_Kai_CRC_image_face_music_resident_20261025_v2.zip.004",
+      "bytes": 86896124,
+      "sha256": "391457f91854ff071f78dbc63ee8bbe311356e1a0183f4a4c6e686686a5cbbd3",
+      "equal": true
+    }
+  ],
+  "zip_crc_pass": true,
+  "joined_zip_sha256_equal": true,
+  "extracted_chd_sha256_equal": true,
+  "chd_sha256": "67c46714b057f0307f12a3d23083d9c73573a6ed51d895d89e4826112abba9ea",
+  "private_owner_only": true,
+  "old_files_preserved": true,
+  "runtime_verified": false
+}
