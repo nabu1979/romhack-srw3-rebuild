@@ -39,7 +39,7 @@ Do not overwrite v3 or earlier working media. No copyrighted input/output belong
 in this repository.
 
 Use the same 8 MiB emulator setting and cold boot, not a state carrying old
-runtime hooks. Actual sound and dialogue progress remain unverified here.
+runtime hooks. The user subsequently reported that everything was normal within two tested turns. This is limited user runtime evidence, not whole-game validation.
 
 
-診断版CHD（347,580,486 bytes、SHA256 `f3eede3635a368cea15978498c06982fbd551a86a5e64be13d231b50dc2ff518`）を同じ非公開Driveへ4分割保存しました。全part再取得・再結合ZIP CRC・展開CHD hash一致を確認済みです。比較用v3四本の存在も再確認し、今回は既存版を削除していません。音声/会話の復旧は未実動確認。次の実装には進まず、診断版の本人結果を待ちます。
+診断版CHD（347,580,486 bytes、SHA256 `f3eede3635a368cea15978498c06982fbd551a86a5e64be13d231b50dc2ff518`）を同じ非公開Driveへ4分割保存しました。全part再取得・再結合ZIP CRC・展開CHD hash一致を確認済みです。比較用v3四本の存在も再確認し、今回は既存版を削除していません。本人の2ターン確認で正常との報告あり。このCHD/core/manifestは以後変更せず、原consumer配置を保つ限定音楽chunk cacheの比較基準とします。
