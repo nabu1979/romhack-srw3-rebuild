@@ -32,3 +32,6 @@ Faceの実recordはsubimage 1個なので、有効なnonzero選択を実素材�
 ## 媒体と配布
 
 比較CHD（347,581,003 bytes、SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170`）の媒体整合確認を完了し、同じ非公開Driveへ4分割保存しました。全byte再取得・仮想再結合ZIP CRC・展開CHD hash一致を確認。元CHD・配布ZIP・sourceは保持し、承認済みの旧4版の一時再抽出BINだけを整理しました。Drive上の旧版は削除していません。比較版を症状解消済みとはせず、ここで追加実装を停止し本人の実動結果を待ちます。
+
+
+**現在の本人確認基準：** 画像residentだけ原処理へ戻し音楽chunk保持を残したCHD SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170` について、「確認した範囲では正常に動作した」との報告を得ました。この媒体/core/manifestを不変の現行基準として保持します。確認した個別場面・音声・速度・全campaignの成功は報告から推定しません。追加画像経路または他機能との相互作用を問題範囲として絞る証拠であり、精密な原因の確定ではありません。次は元lowRAM配置・decode・normalizer・drawを保持した画像raw読込cacheの実現性を提案として確認するだけで、新build/配布・normalized高RAM直接消費の再導入は行いません。
