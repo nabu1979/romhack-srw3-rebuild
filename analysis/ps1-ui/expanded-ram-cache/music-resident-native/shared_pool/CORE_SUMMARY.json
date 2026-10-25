@@ -1,0 +1,17 @@
+{
+  "schema": "shared-pool-image-core-v1",
+  "core_bytes": 65536,
+  "core_sha256": "0fa1f2e948592d487fa994341e44830577714a1a8c384741ee52cbd071f7c109",
+  "source_sha256": {
+    "shared_pool.py": "2faecf2a42e67a4b73489ac6db9c45fff602a4aac35aed51cac117d538b63b13",
+    "image_adapter.py": "75abc61b407fba3afd8fc51a8c76f73f4c0e34adfd4292a76dd7bcbc7355094f",
+    "build_shared_image_core.py": "fccad38f093cc837f180b07a8b818f865d9d7a0314ce1f00d3fe3ea8d0b1e1b0"
+  },
+  "old_image_core_unchanged": true,
+  "boot_unchanged": true,
+  "media_modified": false,
+  "game_executed": false,
+  "speed_measured": false,
+  "image_bridge_changes": "only lookup/release/publish JAL destinations; original normalizer clone unchanged",
+  "music_bridge_present": false
+}

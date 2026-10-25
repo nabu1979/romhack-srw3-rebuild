@@ -1,0 +1,26 @@
+{
+  "schema": "shared-image-music-core-v1",
+  "core_bytes": 65536,
+  "core_sha256": "7fd71b965d0ca4418ea1b79557a54969d9ffd38ded3181c858bc52fc4ff06b56",
+  "patch_count": 28,
+  "source_sha256": {
+    "music_bridge.py": "6258aefdd1b813656cce2bfcb07fd7e920e5cdbf03a0279e68d1165c8bdfa8ab",
+    "contract.py": "37809bff246f627e2704d581ef1ca45d0d962380dca11cf8116ef71733d4fe90",
+    "build_core.py": "44e2f2c17f7b19b5b33f0fdcdd820c86c0c24e8edcc7a793adafb7602e984fb7",
+    "test_music_bridge.py": "e7cab398bc97023f77ef1b59a148c29a7960ac5b03a79b8a0eb490f35a914f73"
+  },
+  "base_core_unchanged": true,
+  "boot_unchanged": true,
+  "init_order": [
+    "original image init (legacy metadata only)",
+    "shared pool init",
+    "image adapter init",
+    "music state zero"
+  ],
+  "game_executed": false,
+  "actual_DMA_or_SPU_tested": false,
+  "media_modified": false,
+  "speed_measured": false,
+  "music_code_bytes": 2780,
+  "nonoverlap_and_preimages_verified": true
+}

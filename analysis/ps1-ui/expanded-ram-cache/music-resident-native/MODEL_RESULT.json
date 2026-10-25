@@ -1,0 +1,17 @@
+{
+  "status": "synthetic_emitted_music_PASS",
+  "code_bytes": 2780,
+  "A_B_A_real_read_count": 2,
+  "sequence_direct_pointer": true,
+  "mutable_bank_copy_only": true,
+  "immutable_source_preserved": true,
+  "original_close_release": true,
+  "oversize_original_chunk_fallback": true,
+  "stale_job_no_publication": true,
+  "partial_read_original_error_no_consume": true,
+  "DMA_busy_wait_pin": true,
+  "unexpected_active_pin_not_released": true,
+  "original_calls": "CD/SDK/copy/stage ABI stubs",
+  "game_execution": false,
+  "actual_SPU_or_DMA_execution": false
+}
