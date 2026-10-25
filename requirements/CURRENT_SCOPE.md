@@ -61,3 +61,5 @@ Android／PortMasterの過去の修正・検証状態は[研究索引](../RESEAR
 
 
 **現在の本人確認基準：** 画像residentだけ原処理へ戻し音楽chunk保持を残したCHD SHA256 `bd84cff4b85d738c3f4a0f4d1400bd7946391bb39bcfba73aca720897a735170` について、「確認した範囲では正常に動作した」との報告を得ました。この媒体/core/manifestを不変の現行基準として保持します。確認した個別場面・音声・速度・全campaignの成功は報告から推定しません。追加画像経路または他機能との相互作用を問題範囲として絞る証拠であり、精密な原因の確定ではありません。次は元lowRAM配置・decode・normalizer・drawを保持した画像raw読込cacheの実現性を提案として確認するだけで、新build/配布・normalized高RAM直接消費の再導入は行いません。
+
+原低RAMの画像read/decode/normalize/drawを保つ[限定raw画像cache案](../analysis/ps1-ui/expanded-ram-cache/image-bypass-diagnostic/RAW_IMAGE_CACHE_PROPOSAL.md)を整理しました。既知robot/faceの2読込入口、成功後のoffset補正済みbytesだけを保持する提案です。再読込み削減の源上の機会はありますが、実速度は未測定で、実装前に元転送span/各buffer上限を確定する必要があります。現行正常版は変更せず、実装・build・配布は行っていません。
