@@ -1,0 +1,24 @@
+{
+  "status": "isolated_core_linked_synthetic_checks_and_narrow_review_pass",
+  "core_bytes": 32768,
+  "core_sha256": "f079bc7770680db0f553eb873f295b548ade83c46be7872ef12568d4261cca5c",
+  "new_hooks": 9,
+  "source_sha256": {
+    "build_core.py": "14954b838659796e46a96a8a3b3418e34ee5cca0e1f4614d1118d7cc9b824441",
+    "image_resident_pool.py": "3db7b174ad2f685083c1c74fba8a204d8a0c42e0acda5e7e0f2fd1a663f7b095",
+    "normalizer_clone.py": "f435b88bd96492b32e1c9b40b2ac5b970f9cf9cb1c1e703d9c5d370c52069a90",
+    "test_bridge.py": "d78a2bba2e54e333e27765ef29971909e4cd604a7ba0a220fb4d6f888ad260cd",
+    "test_normalizer.py": "e42e1a911a921dd6521f6e3465bb100702295cc1f3fe78d3dd2c304085dd1019",
+    "test_image_resident_pool.py": "50b195d73e1d33e2e0e53e58a094462e3fad4abed45f0b101a48fa8c4ee5e91b",
+    "bridge.py": "308c98c14ed2403146e69aec4ffad98bc47110f831cfec2d906d48594c0b2913"
+  },
+  "actual_inverse_relocation_equal": true,
+  "metadata_bytes": 2208,
+  "resident_payload_bytes": 5242880,
+  "code_end": "0x802079A4",
+  "old_inputs_unchanged": true,
+  "game_executed": false,
+  "media_modified": false,
+  "speed_measured": false,
+  "scope": "P_ROBOT known window pair, start0/count1 PX/pX; no face residency"
+}
