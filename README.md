@@ -63,3 +63,6 @@ PortMaster v25と既配布Android版を保持します。現在はCHD単体skip�
 
 
 診断版CHD（347,580,486 bytes、SHA256 `f3eede3635a368cea15978498c06982fbd551a86a5e64be13d231b50dc2ff518`）を同じ非公開Driveへ4分割保存しました。全part再取得・再結合ZIP CRC・展開CHD hash一致を確認済みです。比較用v3四本の存在も再確認し、今回は既存版を削除していません。診断版は本人の2ターン確認で正常との報告を得ました。限定確認の範囲を維持して保持し、上記の元consumer配置を保つ置換へ進みます。
+
+
+**音楽chunk保持の限定置換を実装：** [原低RAM配置を保つ音楽cache](analysis/ps1-ui/expanded-ram-cache/music-chunk-cache-native/README.md)は、元2読込入口と成功通知の4wordだけを追加する31patch版です。元SDK/SPU・全copy・poll・close・callbackは診断版の原処理を維持します。成功済みchunkの同じsector丸上げ範囲を元dstへ戻し、CDqueue/SDK readがbusyなら通常readへ戻すため先行要求を追い越しません。missは各要求の絶対CD位置を元workerが再設定します。実caller/allocator/成功通知を含む合成命令モデルと独立狭reviewは通過しました。媒体確認中で、実音声・会話・速度の改善は未確認です。

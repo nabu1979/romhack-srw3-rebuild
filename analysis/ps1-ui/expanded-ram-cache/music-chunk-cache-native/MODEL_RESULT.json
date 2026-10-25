@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "bridge_bytes": 1464,
+  "actual_first_and_subsequent_caller": true,
+  "actual_allocator_and_generation_observer": true,
+  "actual_original_completion_count_once": true,
+  "A_B_A_read_calls": 2,
+  "sector_padding_exact": true,
+  "original_low_RAM_fields_and_callee_saved_preserved": true,
+  "incomplete_and_stale_no_publish": true,
+  "unsupported_original_read": true,
+  "original_SDK_copy_open_close_poll_unmodified": true,
+  "queued_read_not_overtaken": true,
+  "SDK_busy_and_destination_wrap_fallback": true,
+  "actual_caller_differential_sound_fields_equal": true,
+  "game_execution": false,
+  "CD_DMA_SPU_execution": false,
+  "original_payload": "synthetic only",
+  "source_scope": "actual private caller/allocator/completion; no audio validation"
+}

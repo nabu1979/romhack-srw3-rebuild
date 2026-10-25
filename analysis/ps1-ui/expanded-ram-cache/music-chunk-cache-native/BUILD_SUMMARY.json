@@ -1,0 +1,34 @@
+{
+  "schema": "music-original-low-RAM-chunk-cache-v1",
+  "core_bytes": 65536,
+  "core_sha256": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+  "patch_count": 31,
+  "base_patch_count": 27,
+  "added_patch_words": 4,
+  "base_patch_words_identical": true,
+  "original_music_SDK_paths_preserved": true,
+  "prior_music_direct_pointer_hooks_absent": true,
+  "base_core_preserved": true,
+  "old_init_code_and_entry_call_preserved": true,
+  "code_region": [
+    2149639168,
+    2149640708
+  ],
+  "bridge_bytes": 1464,
+  "state_region": [
+    2149699584,
+    2149699664
+  ],
+  "shared_pool_source_unchanged": true,
+  "namespace": 4,
+  "cache_pin_lifetime": "CPU copy only; no DMA or SDK ownership of high RAM",
+  "game_execution": false,
+  "audio_verified": false,
+  "physical_CD_DMA_tested": false,
+  "source_sha256": {
+    "chunk_bridge.py": "41568b234d4666d49bf48896a7979ba5604fa9022d4c715147d05a2d7814b905",
+    "test_chunk_bridge.py": "29dfdcfcaf4d54271c1a5f545b463901ff17fbea8957e39f1f650e28edf8188a",
+    "build_core.py": "a8bae6f2ebd7ab2f1ae06f217439e4d7b9302324fdf8c383882e7d1e59ac88fe",
+    "README.md": "77d7bfadf5d75b27066ddf308a52f59084870952f65ae5f6e5db28b62feb4798"
+  }
+}
