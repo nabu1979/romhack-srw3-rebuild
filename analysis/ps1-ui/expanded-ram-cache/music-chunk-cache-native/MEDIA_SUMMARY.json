@@ -1,0 +1,39 @@
+{
+  "schema": "music-chunk-cache-artifact-verified-v1",
+  "source_commit": "478057f3382c01f8042d698e82cf6d5f8e9ea7e8",
+  "artifact": "SRW3_UI_20261025_CHD8M_music_chunk_cache_v1.chd",
+  "bytes": 347581059,
+  "sha256": "203bb51dc3d37ec848a6fea5699d3cfaf661089dd01c6f4c8794136a2c75a8fe",
+  "core_bytes": 65536,
+  "core_sha256": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+  "wrapper_sha256": "965e3b8578d42c1c147f651c52434a401d4b44d6ad3ff7f2ab15e9273c9a0b93",
+  "wrapper_code_data_bytes": 2188,
+  "media_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "candidate_bin_sha256": "8ae74575cc4812c2d259cfaaf565485d6e1c8767bfa966d177c1dbc0c46ce1a4",
+  "modified_raw_sector_count": 56,
+  "chunk_lengths": [
+    32768,
+    32768
+  ],
+  "hook_preimage_words": 31,
+  "baseline_comparison": {
+    "schema": "music-chunk-cache-media-comparison-v1",
+    "changed_files_from_working_diagnostic": [
+      "SKIP.BIN",
+      "WRAP.EXE"
+    ],
+    "original_27_patches_retained": true,
+    "new_music_patch_words": 4,
+    "boot_all_assets_and_file_extents_preserved": true,
+    "runtime_verified": false
+  },
+  "chd_create_verify_extract_exit0": true,
+  "roundtrip_bin_cue_exact": true,
+  "original_and_prior_chds_preserved": true,
+  "source_hashes_preserved": true,
+  "inverse_rollback_matches_original": true,
+  "runtime_verified": false,
+  "audio_or_dma_runtime_verified": false,
+  "elapsed_speed_measured": false,
+  "upload_performed": false
+}
