@@ -1,0 +1,28 @@
+{
+  "schema": "srw3-index-repeat-independent-review-v1",
+  "passed": true,
+  "source_sha256": {
+    "native_cache.py": "e4a8168621f823b08150955a93fe34fd7cb3ada9ec3e2e8adba7d3346eecb26b",
+    "build_component.py": "98e07dae56a0594dd1b58866d8a28daf985047980d1c850d5537de45e766a253"
+  },
+  "independent_machine_sha256": "2a4a7b76b57f63843278cdf004b72ba16627a54d5158e1ed0525e88701ef7eef",
+  "private_input_sha256": {
+    "SLPS_025.30": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+    "EFFECT.BIN.header2048": "f9760fd7f08570039812e0b5c528e98964f17148f14c7c0d62893f2f169dc879"
+  },
+  "native_binding_gates": 20,
+  "header_frame_delta": 144,
+  "native_continuation_differential_cases": 18,
+  "corrupted_owned_pair_rejection_cases": 12,
+  "separate_machine_load_hazards": 0,
+  "accepted_wrapper_byte_identical": true,
+  "unrelated_core_and_hooks_preserved": true,
+  "addressed_review_issue": "Revalidate six owned pair words at lookup, not only at initial CRC/fill.",
+  "runtime_verified": false,
+  "performance_measured": false,
+  "scope": "Source gates and emitted MIPS tests plus actual native continuation snippets with synthetic mutable state; no SDK/CD/GPU execution.",
+  "limitations": [
+    "Static branch 80010ED7 ->80010BCF proves a script re-entry path, not all-map runtime coverage.",
+    "No full campaign, emulator interruption, BIOS/IRQ/DMA, audio or timing validation."
+  ]
+}

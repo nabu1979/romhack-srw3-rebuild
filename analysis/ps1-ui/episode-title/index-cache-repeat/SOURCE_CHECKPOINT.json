@@ -1,0 +1,76 @@
+{
+  "schema": "srw3-index-repeat-source-checkpoint-v1",
+  "baseline_srw3_commit": "278fb649ff8414b6a9d85a846afee503c8173ef1",
+  "reference_srw2_commit": "f24a5b130d9b2c3268012328ad1bc5c77d1992e3",
+  "baseline_native_tests": 17,
+  "new_native_tests": 16,
+  "new_native_normal_optimized_pass": true,
+  "source_binding_and_differential": {
+    "input_proof": {
+      "input_sha256": {
+        "SLPS_025.30": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+        "WRAP.EXE": "8b8854849307c97b22f0644d9e7fb99f9ec1d638b4111f9453db6aca4478e90a",
+        "SKIP.BIN": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+        "EFFECT.BIN.header2048": "f9760fd7f08570039812e0b5c528e98964f17148f14c7c0d62893f2f169dc879"
+      },
+      "wrapper_reproduced": true,
+      "old_root_adapter_exact": true,
+      "script_reentry_target": "0x80010bcf",
+      "first_header_vm_operand": "0x80010bea",
+      "read_vm_operands": [
+        "0x80010bfb",
+        "0x80010c07",
+        "0x80010c13"
+      ],
+      "scope_end": "0x80010c1e",
+      "header_frame_delta": 144,
+      "later_map_runtime_verified": false,
+      "original_helper_preserved": true
+    },
+    "private_original_parser_differential_cases": 18,
+    "generated_code_sha256": "8af968b2da523daabc966f922f33bc649da1ba8acbfe63cda8e873fabcfc38c0",
+    "native_CD_SDK_DMA_executed": false,
+    "game_runtime_verified": false,
+    "wall_clock_speed_measured": false
+  },
+  "modeled_header_paths": {
+    "schema": "srw3-index-header-path-model-v1",
+    "rows": [
+      {
+        "scenario": "initial_start",
+        "baseline_header_paths": 1,
+        "candidate_header_paths": 1
+      },
+      {
+        "scenario": "same_start_again",
+        "baseline_header_paths": 4,
+        "candidate_header_paths": 1
+      },
+      {
+        "scenario": "later_context",
+        "baseline_header_paths": 4,
+        "candidate_header_paths": 1
+      },
+      {
+        "scenario": "after_root_interruption",
+        "baseline_header_paths": 4,
+        "candidate_header_paths": 1
+      }
+    ],
+    "total_baseline": 13,
+    "total_candidate": 4,
+    "disk_reads_measured": false,
+    "elapsed_time_measured": false,
+    "interpretation": "Emitted local-pointer choices only; no CD/SDK/game scheduler execution. Each eligible scope retains first header and all payload/consumer paths."
+  },
+  "native_code_bytes": 3508,
+  "runtime_measured": false,
+  "media_built": false,
+  "source_sha256": {
+    "native_cache.py": "e4a8168621f823b08150955a93fe34fd7cb3ada9ec3e2e8adba7d3346eecb26b",
+    "compare_read_paths.py": "3cde1286b3d1021b96fa28db296aefb5c9d8b2868b55db56e655851ded34b43e",
+    "test_native.py": "ec3671200f533c115287499345c135d48129aadd40290a14e77a0deabdb92d3f",
+    "test_bindings.py": "e5d8dfe897809fab2825a5aa9755bcfa0965c4cc42e5cc853fa67a2258b5895e",
+    "build_component.py": "98e07dae56a0594dd1b58866d8a28daf985047980d1c850d5537de45e766a253"
+  }
+}

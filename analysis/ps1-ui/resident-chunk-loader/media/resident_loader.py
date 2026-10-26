@@ -97,7 +97,7 @@ def make_contract(target, expected_sha, aux, patches, aux_base, reserved_end, in
 def generate(c, target_name='TARGET.EXE;1', guard_mode='full'):
     need(guard_mode == 'full', 'Full original-body CRC required')
     need(isinstance(target_name,str) and re.fullmatch(r'[A-Z0-9_]{1,8}\.[A-Z0-9_]{1,3};1',target_name) is not None, 'Target name must be uppercase ASCII root ISO8.3 with version ;1, without a path')
-    need(target_name not in {'WRAP.EXE;1','SKIP.BIN;1','SYSTEM.CNF;1'}, 'Target must differ from loader, auxiliary and boot control files')
+    need(target_name not in {'WRAP.EXE;1','SRW3MOD.EXE;1','SKIP.BIN;1','SYSTEM.CNF;1'}, 'Target must differ from loader, auxiliary and boot control files')
     chunks=c['chunks']
     need(1<=len(chunks)<=2 and sum(x['size'] for x in chunks)==c['aux_size'],'Bounded chunk total')
     offset=0
