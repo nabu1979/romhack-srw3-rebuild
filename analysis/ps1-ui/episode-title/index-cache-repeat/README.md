@@ -51,8 +51,22 @@ python -O analysis/ps1-ui/episode-title/index-cache-repeat/test_native.py
 python analysis/ps1-ui/episode-title/index-cache-repeat/test_media.py
 python analysis/ps1-ui/episode-title/index-cache-repeat/compare_read_paths.py
 python analysis/ps1-ui/episode-title/index-cache-repeat/test_bindings.py --files <private accepted extraction>
+python analysis/ps1-ui/episode-title/index-cache-repeat/test_integrated_init.py --files <private accepted extraction>
+python analysis/ps1-ui/episode-title/index-cache-repeat/test_integrated_loader.py --files <private accepted extraction>
 python analysis/ps1-ui/episode-title/index-cache-repeat/build_component.py --files <private accepted extraction>
 python analysis/ps1-ui/episode-title/index-cache-repeat/build_media.py --image <accepted BIN> --cue <matching CUE> --files <private accepted extraction> --out <fresh private directory>
 ```
 
-Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、素材、save、raw RAMを保存しない。Source checkpoint時点では新媒体未生成。ゲーム実行・時間計測には対応DuckStationの8MiB設定とcold bootが必要。
+Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、素材、save、raw RAMを保存しない。Source checkpoint後に新媒体を生成し、CHD verify・再抽出BIN/CUEの全byte一致まで確認済み。ゲーム実行・時間計測には対応DuckStationの8MiB設定とcold bootが必要。
+
+## 媒体検証完了（実ゲーム未検証）
+
+`SRW3_MOD_v1.1.chd` を新規private生成しました。347,582,013 bytes、SHA256 `380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`。**未配布・未upload**です。旧完成CHDと配布4partはそのままです。
+
+- [媒体差分](MEDIA_RESULT.json)：変更は7sectorだけ。逆復元すると旧完成BINのhashに完全一致。
+- [独立媒体review](INDEPENDENT_MEDIA_REVIEW.json)：抽出wrapper/coreとsourceの一致、30hook、root chain、元BOOT・23file・全extent/track維持、SRW3MOD参照を確認。
+- [CHD検証](CHD_RESULT.json)：既存chdman0.276でcreate/verify/extract全exit0。raw/overall SHA1確認、再抽出BIN/CUEは生成前入力と全byte一致。
+- [実initializer chainの命令model](INTEGRATED_INIT_RESULT.json)：旧initializerをstubせず実行。追加state以外のmetadata・全code/pairs不変、元root adapter一度だけ実行、ABI一致。
+- [実wrapper/coreの命令model](INTEGRATED_LOADER_RESULT.json)：通常は30hookをpublish。2MiB環境と最後のpreimage不一致では0hook、元BOOTへfallback。原BIOSとCRC関数はstub。通常／`-O`で同一結果。
+
+実ゲームの後続MAP遷移・中断復帰・画面・音声・実CD読込回数・待ち時間は未実測。旧完成版の本人の正常報告をこの新媒体への承認には転用しません。初回／同じ開始の再実行／後続MAP／中断後の再開を区別する実機確認が残ります。旧版のemulator stateは使わず、本版をcold bootして確認します。

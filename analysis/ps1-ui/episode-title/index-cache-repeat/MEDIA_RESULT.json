@@ -1,0 +1,76 @@
+{
+  "schema": "srw3-map-index-repeat-media-v1",
+  "component": {
+    "schema": "srw3-map-index-repeat-v1",
+    "source_only": false,
+    "game_runtime_verified": false,
+    "performance_measured": false,
+    "input_proof": {
+      "input_sha256": {
+        "SLPS_025.30": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+        "WRAP.EXE": "8b8854849307c97b22f0644d9e7fb99f9ec1d638b4111f9453db6aca4478e90a",
+        "SKIP.BIN": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+        "EFFECT.BIN.header2048": "f9760fd7f08570039812e0b5c528e98964f17148f14c7c0d62893f2f169dc879"
+      },
+      "wrapper_reproduced": true,
+      "old_root_adapter_exact": true,
+      "script_reentry_target": "0x80010bcf",
+      "first_header_vm_operand": "0x80010bea",
+      "read_vm_operands": [
+        "0x80010bfb",
+        "0x80010c07",
+        "0x80010c13"
+      ],
+      "scope_end": "0x80010c1e",
+      "header_frame_delta": 144,
+      "later_map_runtime_verified": false,
+      "original_helper_preserved": true
+    },
+    "code_bytes": 3508,
+    "code_range": [
+      2149640960,
+      2149644468
+    ],
+    "metadata_range": [
+      2149703680,
+      2149703776
+    ],
+    "immutable_pairs": 2149644444,
+    "core_sha256": "5b14df47bac8dbd9bd2390243a5a9ba983d3da7621dcbf692a57b43405817be7",
+    "wrapper_sha256": "0cddd330874c87ee1ba089c2d479397b17e59291c608e1f52fea43659d9faca1",
+    "baseline_core_sha256": "6ee961670fe72d86e027fb097b7c94c6b95754f056e7aad360c6cc678710a15e",
+    "original_boot_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+    "unrelated_core_bytes_preserved": true,
+    "unrelated_hooks_preserved": true,
+    "image_hooks_remain_disabled": true,
+    "patch_count": 30,
+    "boot_name": "SRW3MOD.EXE",
+    "chd_name": "SRW3_MOD_v1.1.chd",
+    "source_sha256": {
+      "native_cache.py": "e4a8168621f823b08150955a93fe34fd7cb3ada9ec3e2e8adba7d3346eecb26b",
+      "build_component.py": "98e07dae56a0594dd1b58866d8a28daf985047980d1c850d5537de45e766a253"
+    }
+  },
+  "accepted_bin_sha256": "400bddc39cb958874254bf0afbf4c3b6a351f2f08069d344c123daea2c08e718",
+  "candidate_bin_sha256": "c7048f83ac96256fb9bf3f0ee4e017686af6c46c9fcea18ff6779a4d487d1ec9",
+  "changed_sectors": [
+    22,
+    232455,
+    232473,
+    232474,
+    232504,
+    232505,
+    232506
+  ],
+  "inverse_restoration_sha256": "400bddc39cb958874254bf0afbf4c3b6a351f2f08069d344c123daea2c08e718",
+  "unchanged_asset_bytes_and_extents": true,
+  "original_BOOT_bytes_unchanged": true,
+  "system_boot": "SRW3MOD.EXE;1",
+  "iso_boot": "SRW3MOD.EXE;1",
+  "old_wrapper_name_absent": true,
+  "chd_output_name": "SRW3_MOD_v1.1.chd",
+  "track_geometry_unchanged": true,
+  "independent_edc_ecc": true,
+  "game_runtime_verified": false,
+  "elapsed_time_measured": false
+}

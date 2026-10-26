@@ -1,0 +1,33 @@
+{
+  "schema": "srw3-index-integrated-loader-model-v1",
+  "passed": true,
+  "cases": [
+    {
+      "fault": "none",
+      "patch_stores": 30,
+      "flushes": 2,
+      "steps": 139420,
+      "load_hazards": 0
+    },
+    {
+      "fault": "two_mib",
+      "patch_stores": 0,
+      "flushes": 1,
+      "steps": 297,
+      "load_hazards": 0
+    },
+    {
+      "fault": "last_preimage",
+      "patch_stores": 0,
+      "flushes": 1,
+      "steps": 131874,
+      "load_hazards": 0
+    }
+  ],
+  "wrapper_sha256": "0cddd330874c87ee1ba089c2d479397b17e59291c608e1f52fea43659d9faca1",
+  "core_sha256": "5b14df47bac8dbd9bd2390243a5a9ba983d3da7621dcbf692a57b43405817be7",
+  "actual_core_init_executed": true,
+  "independent_model_sha256": "aff08a89c576886cfd382be5750e07c23bd40e45bbe0a163843041a15a67ea48",
+  "BIOS_and_CRC_stubbed": true,
+  "game_runtime_verified": false
+}

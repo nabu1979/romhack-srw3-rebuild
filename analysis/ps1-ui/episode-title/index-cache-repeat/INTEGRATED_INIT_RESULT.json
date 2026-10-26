@@ -1,0 +1,14 @@
+{
+  "schema": "srw3-index-integrated-init-v1",
+  "actual_baseline_init_executed": true,
+  "actual_new_and_old_init_chain_executed": true,
+  "non_index_metadata_identical": true,
+  "actual_root_adapter_chained_once": true,
+  "all_code_pairs_unchanged": true,
+  "source_code_sha256": "8af968b2da523daabc966f922f33bc649da1ba8acbfe63cda8e873fabcfc38c0",
+  "core_sha256": "5b14df47bac8dbd9bd2390243a5a9ba983d3da7621dcbf692a57b43405817be7",
+  "baseline_init_instructions": 7224,
+  "candidate_init_instructions": 7259,
+  "root_instructions": 23,
+  "game_runtime_verified": false
+}

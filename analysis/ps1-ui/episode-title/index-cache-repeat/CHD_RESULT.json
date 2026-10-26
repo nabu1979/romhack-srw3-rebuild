@@ -1,0 +1,47 @@
+{
+  "schema": "srw3-map-index-repeat-chd-packaging-v1",
+  "artifact": "SRW3_MOD_v1.1.chd",
+  "bytes": 347582013,
+  "sha256": "380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031",
+  "input_bin_sha256": "c7048f83ac96256fb9bf3f0ee4e017686af6c46c9fcea18ff6779a4d487d1ec9",
+  "input_cue_sha256": "355b607ac287a769c74cae523d7a55752487a15dd2439287c7ff657a57b123c7",
+  "roundtrip_bin_sha256": "c7048f83ac96256fb9bf3f0ee4e017686af6c46c9fcea18ff6779a4d487d1ec9",
+  "roundtrip_cue_sha256": "355b607ac287a769c74cae523d7a55752487a15dd2439287c7ff657a57b123c7",
+  "tool": {
+    "name": "chdman",
+    "version": "0.276",
+    "sha256": "85f0dbb1d75ab10c64291c2481e7370103b956a9e795f4278e47421e306a6c18"
+  },
+  "create_exit": 0,
+  "verify_exit": 0,
+  "extract_exit": 0,
+  "raw_sha1_verified": true,
+  "overall_sha1_verified": true,
+  "chd_overall_sha1": "3a77e5a880ea3b6f2cd22292afccb76fad00017d",
+  "chd_data_sha1": "ab89700776d89d76bdb24630f312fff0c1480c19",
+  "full_bin_cmp_exit": 0,
+  "full_cue_cmp_exit": 0,
+  "baseline_and_candidate_and_roundtrip_track_geometry_exact": true,
+  "track_geometry": [
+    "TRACK 01 MODE2/2352",
+    "INDEX 01 00:00:00",
+    "TRACK 02 AUDIO",
+    "INDEX 00 51:41:30",
+    "INDEX 01 51:43:30"
+  ],
+  "source_and_roundtrip_raw_sectors": 246255,
+  "preserved_all_inputs_and_outputs": true,
+  "uploaded": false,
+  "game_runtime_verified": false,
+  "performance_measured": false,
+  "logs_retained_in_private_workspace": [
+    "create.log",
+    "verify.log",
+    "info.log",
+    "extract.log",
+    "status.txt",
+    "commands.txt",
+    "tool.sha256",
+    "SHA256SUMS.txt"
+  ]
+}

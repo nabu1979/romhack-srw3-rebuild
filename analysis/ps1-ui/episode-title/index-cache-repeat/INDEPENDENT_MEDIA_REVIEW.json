@@ -1,0 +1,47 @@
+{
+  "schema": "srw3-index-repeat-independent-media-review-v1",
+  "passed": true,
+  "candidate_bin_sha256": "c7048f83ac96256fb9bf3f0ee4e017686af6c46c9fcea18ff6779a4d487d1ec9",
+  "accepted_bin_sha256": "400bddc39cb958874254bf0afbf4c3b6a351f2f08069d344c123daea2c08e718",
+  "exact_changed_sectors": [
+    22,
+    232455,
+    232473,
+    232474,
+    232504,
+    232505,
+    232506
+  ],
+  "independent_edc_ecc_pass": true,
+  "sector_headers_preserved": true,
+  "inverse_restore_exact": true,
+  "wrapper_reproduces_source": true,
+  "core_component_reproduces_source": true,
+  "new_code_bytes": 3508,
+  "patch_words": 30,
+  "baseline_patch_words": 22,
+  "baseline_patch_words_changed": [
+    "root hook target"
+  ],
+  "added_index_patch_words": 8,
+  "actual_extracted_root_chain_test": {
+    "index_and_skip_owner_cleared": true,
+    "generation_preserved": true,
+    "GPR_original_replay_equal": true,
+    "load_hazards": 0
+  },
+  "original_boot_unchanged": true,
+  "other_files_unchanged": 23,
+  "extents_unchanged": true,
+  "system_boot": "SRW3MOD.EXE;1",
+  "iso_boot": "SRW3MOD.EXE;1",
+  "old_wrapper_directory_entry_absent": true,
+  "cue_track_geometry_unchanged": true,
+  "game_runtime_verified": false,
+  "performance_measured": false,
+  "reviewed_source_sha256": {
+    "native_cache.py": "e4a8168621f823b08150955a93fe34fd7cb3ada9ec3e2e8adba7d3346eecb26b",
+    "build_component.py": "98e07dae56a0594dd1b58866d8a28daf985047980d1c850d5537de45e766a253",
+    "build_media.py": "1a3a0c09f96eefc2a35814f67a3861ee7b55802701bc2087389d2cd61c469d5b"
+  }
+}

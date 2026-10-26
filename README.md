@@ -6,7 +6,7 @@ PS1単品版『第3次スーパーロボット大戦』（SLPS-02530）のゲー
 
 本人の新しい依頼により、**索引キャッシュの再利用範囲と寿命管理だけ**を再開しました。[実装・source検証checkpoint](analysis/ps1-ui/episode-title/index-cache-repeat/README.md)。世代・VM文脈・発行位置・frame receiptを照合し、共通MAP開始blockの再入を安全側で扱います。元完成CHDは保持し、音楽・画像・skip等の別最適化は再開しません。
 
-この追加実装は命令model・元parser差分・独立reviewを通過した段階で、実ゲームで後続全MAPを検証したものではありません。今回の新出力要件は内部名`SRW3MOD.EXE`／外側`SRW3_MOD_v1.1.chd`です。以下の完成固定の本人確認は旧媒体への確認です。
+この追加実装は命令model・元parser差分・独立reviewを通過し、新CHDの媒体整合・再抽出一致も確認済みです。実ゲームで後続全MAPを検証したものではありません。新規private出力は内部名`SRW3MOD.EXE`／外側`SRW3_MOD_v1.1.chd`（SHA256`380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`）。未配布・実ゲーム未検証です。以下の完成固定の本人確認は旧媒体への確認です。
 
 ## 完成成果
 
