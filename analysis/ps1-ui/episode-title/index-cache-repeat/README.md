@@ -2,6 +2,14 @@
 
 2026-10-26の明示依頼によるSRW2設計の適応。完成固定CHDを上書きせず、**索引の再利用範囲・寿命管理だけ**を変更する。音楽・画像・戦闘skipの方式やゲームシステムは変更しない。
 
+## 本人の動作確認報告（2026-10-26）
+
+v1.1配布後、本人から次の報告を受けました。
+
+> 動作確認したよ。よくできてる
+
+本人が確認した範囲での動作確認報告として記録します。具体的なMAP・操作・試験項目は示されていないため、初回／同じ開始の再実行／後続MAP／中断後の再開をすべて個別確認済みとは扱いません。全MAP網羅、実CD読込回数・待ち時間の測定結果も推定しません。[発言・対象媒体・範囲の記録](USER_VERIFICATION.json)。コード・媒体・配布先は変更せず、旧完成版も保持します。
+
 ## 元版との差
 
 元の `index-cache-native/native_cache.py` は1832B、初期state0→active1→ended2で終了後再有効化なし。これは完成媒体のBOOT carrierとも一致する。古いsource・2KiB予約・helperは保持し、8MiB loaderの正常検証成功時だけ新しい4seamへ切り替える。
@@ -41,7 +49,7 @@ SRW2のアドレスをコピーしていない。完成媒体のBOOT/header/core
 - [独立review](INDEPENDENT_REVIEW.json)：pair integrity欠落を修正後PASS。
 - [source checkpoint](SOURCE_CHECKPOINT.json)：固定入力hash、生成code hash、検証範囲。
 
-4回のeligible scopeを命令modelで比較するとheader経路選択は元版 `[1,4,4,4]`、新方式 `[1,1,1,1]`。**実ディスク読込回数・実時間の測定ではない。** 最初のheaderとpayload/consumerは保持。実ゲーム／CD／SDK／DMA／画面・音声／後続MAPの実行は未検証で、完成版の本人確認を新媒体へ流用しない。
+4回のeligible scopeを命令modelで比較するとheader経路選択は元版 `[1,4,4,4]`、新方式 `[1,1,1,1]`。**実ディスク読込回数・実時間の測定ではない。** 最初のheaderとpayload/consumerは保持。この命令modelでは実ゲーム／CD／SDK／DMA／画面・音声／後続MAPを実行していません。上記のv1.1本人報告とは分けて扱い、旧完成版の確認を新媒体へ流用しません。
 
 ## 再現
 
@@ -59,9 +67,9 @@ python analysis/ps1-ui/episode-title/index-cache-repeat/build_media.py --image <
 
 Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、素材、save、raw RAMを保存しない。Source checkpoint後に新媒体を生成し、CHD verify・再抽出BIN/CUEの全byte一致まで確認済み。ゲーム実行・時間計測には対応DuckStationの8MiB設定とcold bootが必要。
 
-## 媒体検証完了（実ゲーム未検証）
+## 媒体検証完了（媒体検証時点では実ゲーム未検証）
 
-`SRW3_MOD_v1.1.chd` を新規private生成しました。347,582,013 bytes、SHA256 `380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`。本人の保存承認後、従来の非公開Driveへ4分割ZIPで保存し、全byte再取得まで検証しました。**実ゲーム未検証の試用版**であり、旧完成CHDと配布4partはそのままです。
+`SRW3_MOD_v1.1.chd` を新規private生成しました。347,582,013 bytes、SHA256 `380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`。本人の保存承認後、従来の非公開Driveへ4分割ZIPで保存し、全byte再取得まで検証しました。媒体検証時点では実ゲーム未検証でしたが、その後に上記の本人確認報告を受けました。旧完成CHDと配布4partはそのままです。
 
 - [媒体差分](MEDIA_RESULT.json)：変更は7sectorだけ。逆復元すると旧完成BINのhashに完全一致。
 - [独立媒体review](INDEPENDENT_MEDIA_REVIEW.json)：抽出wrapper/coreとsourceの一致、30hook、root chain、元BOOT・23file・全extent/track維持、SRW3MOD参照を確認。
@@ -69,7 +77,7 @@ Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、
 - [実initializer chainの命令model](INTEGRATED_INIT_RESULT.json)：旧initializerをstubせず実行。追加state以外のmetadata・全code/pairs不変、元root adapter一度だけ実行、ABI一致。
 - [実wrapper/coreの命令model](INTEGRATED_LOADER_RESULT.json)：通常は30hookをpublish。2MiB環境と最後のpreimage不一致では0hook、元BOOTへfallback。原BIOSとCRC関数はstub。通常／`-O`で同一結果。
 
-実ゲームの後続MAP遷移・中断復帰・画面・音声・実CD読込回数・待ち時間は未実測。旧完成版の本人の正常報告をこの新媒体への承認には転用しません。初回／同じ開始の再実行／後続MAP／中断後の再開を区別する実機確認が残ります。旧版のemulator stateは使わず、本版をcold bootして確認します。
+本人のv1.1動作確認報告は上記に記録しています。こちらでの実ゲーム実行・実CD読込回数・待ち時間の測定は行っていません。後続MAP遷移・中断復帰・画面・音声などの個別試験結果は未報告であり、確認済み範囲を推定しません。旧版のemulator stateは混用せず、本版はcold bootする運用です。
 
 ## 非公開Driveへの保存・読戻し確認（2026-10-26）
 
@@ -80,4 +88,4 @@ Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、
 - ZIPは347,584,508 bytes、SHA256 `10579756d6e6d52666d5c1dbae8da21d6b2de392dc206896fa9bc125a8e5e344`。CHD本体は上記の同一3508B component版から変更していません。
 - [配布ID・part hash・検証記録](DISTRIBUTION.json)。`CHD_RESULT.json`／`VALIDATION.json`の未upload記録は媒体検証時点の履歴で、現在の保存状態はこの配布記録が正本です。
 
-この保存・配布は実ゲームの正常動作や性能の承認ではありません。v1.1のruntime／実CD読込回数／待ち時間は引き続き未検証です。
+保存・配布の整合検証と、その後に届いた上記の本人動作確認報告は別の証拠です。過去の媒体／配布検証JSONのruntime未検証は各記録時点の履歴として保持し、現在の本人報告は`USER_VERIFICATION.json`に記録します。実CD読込回数・待ち時間は引き続き未実測です。

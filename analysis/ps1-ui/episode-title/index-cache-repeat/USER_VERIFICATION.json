@@ -1,0 +1,24 @@
+{
+  "schema": "srw3-v1.1-user-verification-v1",
+  "date": "2026-10-26",
+  "artifact": {
+    "name": "SRW3_MOD_v1.1.chd",
+    "sha256": "380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031",
+    "bytes": 347582013
+  },
+  "source_message": "slack:D0CB4KXATJS:1792643599.787599:1792983518.892599",
+  "user_quote": "動作確認したよ。よくできてる",
+  "status": "user_reported_operation_checked_positive",
+  "scope": "本人が確認した範囲での動作確認報告。具体的なMAP・操作・試験項目は未報告。",
+  "specified_test_matrix": false,
+  "all_maps_verified": false,
+  "initial_repeat_later_map_interruption_results_individually_reported": false,
+  "independent_game_runtime_executed_by_assistant": false,
+  "actual_CD_reads_or_elapsed_time_measured": false,
+  "code_media_and_distribution_links_changed": false,
+  "older_completed_baseline_preserved": true,
+  "notes": [
+    "元の発言をそのまま保持する。全MAP・全条件・個別機能の合格を推定しない。",
+    "過去の媒体／配布検証JSONのruntime未検証は、それぞれの記録時点の状態。今回の本人報告とは区別する。"
+  ]
+}
