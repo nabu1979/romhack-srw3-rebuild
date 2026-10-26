@@ -61,7 +61,7 @@ Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、
 
 ## 媒体検証完了（実ゲーム未検証）
 
-`SRW3_MOD_v1.1.chd` を新規private生成しました。347,582,013 bytes、SHA256 `380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`。**未配布・未upload**です。旧完成CHDと配布4partはそのままです。
+`SRW3_MOD_v1.1.chd` を新規private生成しました。347,582,013 bytes、SHA256 `380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031`。本人の保存承認後、従来の非公開Driveへ4分割ZIPで保存し、全byte再取得まで検証しました。**実ゲーム未検証の試用版**であり、旧完成CHDと配布4partはそのままです。
 
 - [媒体差分](MEDIA_RESULT.json)：変更は7sectorだけ。逆復元すると旧完成BINのhashに完全一致。
 - [独立媒体review](INDEPENDENT_MEDIA_REVIEW.json)：抽出wrapper/coreとsourceの一致、30hook、root chain、元BOOT・23file・全extent/track維持、SRW3MOD参照を確認。
@@ -70,3 +70,14 @@ Private inputsは完成CHD `bd84cff4…` の抽出物。repoにはROM/CHD/BIN、
 - [実wrapper/coreの命令model](INTEGRATED_LOADER_RESULT.json)：通常は30hookをpublish。2MiB環境と最後のpreimage不一致では0hook、元BOOTへfallback。原BIOSとCRC関数はstub。通常／`-O`で同一結果。
 
 実ゲームの後続MAP遷移・中断復帰・画面・音声・実CD読込回数・待ち時間は未実測。旧完成版の本人の正常報告をこの新媒体への承認には転用しません。初回／同じ開始の再実行／後続MAP／中断後の再開を区別する実機確認が残ります。旧版のemulator stateは使わず、本版をcold bootして確認します。
+
+## 非公開Driveへの保存・読戻し確認（2026-10-26）
+
+[従来の非公開保存先](https://drive.google.com/drive/folders/1mjj6F28widdM55wI1l_3lDpgJW2uImFR)に、`SRW3_MOD_v1.1_20261026.zip.001`〜`.004`を新規保存しました。本人のみの権限を確認し、既存46件（旧完成版4partを含む）を保持したまま、新規4件だけを追加しています。
+
+- [001](https://drive.google.com/file/d/1Sv0kfPFhKikSp0q7EK6xNd-NYYKhzqOp/view?usp=drivesdk)／[002](https://drive.google.com/file/d/1ElZGB2goVphxw37xg_Oxz2nfn8TqnAUM/view?usp=drivesdk)／[003](https://drive.google.com/file/d/1Qor3uEwwA3PyGQn2mYG7euKMw9krR1Py/view?usp=drivesdk)／[004](https://drive.google.com/file/d/1zLLObcyTrYwBg3qE-J8n3dD6PkD0vSfg/view?usp=drivesdk)
+- 全4partを再取得してbyte比較・SHA256一致。結合ZIPの全byte/SHA256一致、ZIP CRC、内包CHD hash、README/checksumsを確認済み。
+- ZIPは347,584,508 bytes、SHA256 `10579756d6e6d52666d5c1dbae8da21d6b2de392dc206896fa9bc125a8e5e344`。CHD本体は上記の同一3508B component版から変更していません。
+- [配布ID・part hash・検証記録](DISTRIBUTION.json)。`CHD_RESULT.json`／`VALIDATION.json`の未upload記録は媒体検証時点の履歴で、現在の保存状態はこの配布記録が正本です。
+
+この保存・配布は実ゲームの正常動作や性能の承認ではありません。v1.1のruntime／実CD読込回数／待ち時間は引き続き未検証です。

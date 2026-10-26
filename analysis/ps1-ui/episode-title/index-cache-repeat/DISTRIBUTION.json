@@ -1,0 +1,75 @@
+{
+  "schema": "srw3-v1.1-drive-readback-v1",
+  "source_commit": "3f2272298d192d9c6d929cc06bea198f4ffa0fa2",
+  "chd": {
+    "name": "SRW3_MOD_v1.1.chd",
+    "bytes": 347582013,
+    "sha256": "380300d65bb1a9bcff7daa3ef6ec20adb5ed89e10782ca8ef852bd822979b031"
+  },
+  "zip": {
+    "name": "SRW3_MOD_v1.1_20261026.zip",
+    "bytes": 347584508,
+    "sha256": "10579756d6e6d52666d5c1dbae8da21d6b2de392dc206896fa9bc125a8e5e344"
+  },
+  "parts": [
+    {
+      "name": "SRW3_MOD_v1.1_20261026.zip.001",
+      "bytes": 86896127,
+      "sha256": "338a3fd3814984dc8f60ccc122e3669bfa49aef222da6d354a5c6d22e8796411",
+      "drive_id": "1Sv0kfPFhKikSp0q7EK6xNd-NYYKhzqOp",
+      "url": "https://drive.google.com/file/d/1Sv0kfPFhKikSp0q7EK6xNd-NYYKhzqOp/view?usp=drivesdk",
+      "full_bytes_readback_equal": true,
+      "owner_only": true
+    },
+    {
+      "name": "SRW3_MOD_v1.1_20261026.zip.002",
+      "bytes": 86896127,
+      "sha256": "da186b96514179d7640566c74a043d102d98a1cde570fb6fdd9c461a2c9d8fef",
+      "drive_id": "1ElZGB2goVphxw37xg_Oxz2nfn8TqnAUM",
+      "url": "https://drive.google.com/file/d/1ElZGB2goVphxw37xg_Oxz2nfn8TqnAUM/view?usp=drivesdk",
+      "full_bytes_readback_equal": true,
+      "owner_only": true
+    },
+    {
+      "name": "SRW3_MOD_v1.1_20261026.zip.003",
+      "bytes": 86896127,
+      "sha256": "caa2a4ed15aa3256c37638871788d3921de7e8b292ec4e7343a2c6359ee94b81",
+      "drive_id": "1Qor3uEwwA3PyGQn2mYG7euKMw9krR1Py",
+      "url": "https://drive.google.com/file/d/1Qor3uEwwA3PyGQn2mYG7euKMw9krR1Py/view?usp=drivesdk",
+      "full_bytes_readback_equal": true,
+      "owner_only": true
+    },
+    {
+      "name": "SRW3_MOD_v1.1_20261026.zip.004",
+      "bytes": 86896127,
+      "sha256": "787d8c2dc1ea54dbffee22661c189de30fc6343e9ed6a8f87804f9028f613b2e",
+      "drive_id": "1zLLObcyTrYwBg3qE-J8n3dD6PkD0vSfg",
+      "url": "https://drive.google.com/file/d/1zLLObcyTrYwBg3qE-J8n3dD6PkD0vSfg/view?usp=drivesdk",
+      "full_bytes_readback_equal": true,
+      "owner_only": true
+    }
+  ],
+  "local_zip_crc_pass": true,
+  "local_contained_chd_hash_pass": true,
+  "game_runtime_verified": false,
+  "real_CD_reads_or_time_measured": false,
+  "folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+  "folder_url": "https://drive.google.com/drive/folders/1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+  "drive_readback_all_bytes_sha256_pass": true,
+  "joined_zip_all_bytes_equal": true,
+  "joined_zip_sha256_pass": true,
+  "zip_crc_pass": true,
+  "contained_chd_sha256_pass": true,
+  "contained_readme_checksums_pass": true,
+  "private_owner_only": true,
+  "old_files_preserved": true,
+  "preexisting_count": 46,
+  "final_count": 50,
+  "exactly_four_unique_new_parts": true,
+  "old_completed_parts_preserved": [
+    "1gs72rhdypBeoZrkyVKTHY-wwUKxEVZKf",
+    "1wVbik5kvWczV-w2r1MdeTYnE0btspszH",
+    "1nV4Ug5_ATFMdiBQXZSt5nCO5kFpk7nUt",
+    "1I-fr61M3TsfSym1Svt1HMQ4GwZJpuSxJ"
+  ]
+}
