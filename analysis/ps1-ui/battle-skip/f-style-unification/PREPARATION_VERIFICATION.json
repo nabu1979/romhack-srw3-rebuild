@@ -1,0 +1,35 @@
+{
+  "schema": "srw3-f-preparation-static-comparison-v1",
+  "checked_at_utc": "2026-11-02T23:07:00Z",
+  "F_original_exe_sha256": "8b02aae34321c7f4286d9ad9ca995d7ccddec49e6b4c842b8da56c5655d10d9d",
+  "SRW3_v11_exe_sha256": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+  "F_sequence": {
+    "music_request_60_06": "800119D5",
+    "queue_wait_60_05": "800119D7",
+    "numeric_ui_53_00_0A": "80011A0E",
+    "player_input_52_00": "80011AC2",
+    "enemy_menu_53_00_0B": "80011A40",
+    "enemy_input_51_01": "80011A4D",
+    "wait_handler": "800E2F90",
+    "queue_nonzero_yields": "80145969",
+    "vm_no_operand_advance_on_zero_return": "80068398",
+    "same_song_ready_guard": "800E3260..800E3278"
+  },
+  "SRW3_sequence": {
+    "music_request_60_06": "80011CDD",
+    "queue_wait_60_05": "80011CDF",
+    "numeric_ui_53_00_0A": "80011D16",
+    "player_input_52_00": "80011DCA",
+    "enemy_input_51_01": "80011D55",
+    "wait_handler": "800DBF04",
+    "queue_nonzero_yields": "801565F9",
+    "same_song_ready_guard": "800DC1E4..800DC1FC",
+    "stationary_moved_enemy_common_entry": "80011BA5",
+    "cancel_music_return_and_wait": "80011DD4..80011DF5",
+    "enemy_reselection_ui_menu": ["80011D80", "80011D45"]
+  },
+  "decision": "Preserve existing shared preparation order; no script relocation or new preparation loop.",
+  "scope": "Ordinary battle route; preserve existing special weapon branches and cancellation/reselection semantics.",
+  "evidence_kind": "Direct original script and handler inspection, compared with authored f_skip_probe.c operands.",
+  "game_runtime_verified": false
+}

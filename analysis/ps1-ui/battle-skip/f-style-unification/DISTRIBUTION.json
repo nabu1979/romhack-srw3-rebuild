@@ -1,0 +1,221 @@
+{
+  "source_commit": "fe329de777496d3489fe803b42f7347448713ac8",
+  "chd": {
+    "name": "SRW3_MOD_v1.2.chd",
+    "bytes": 347582245,
+    "sha256": "ec062e4f0f8fa2f0b4592221547a59888e05bdfe4f66eb5acb73b1a137309963"
+  },
+  "archive": {
+    "name": "SRW3_MOD_v1.2_TEST.zip",
+    "bytes": 347582377,
+    "sha256": "c8ae6f16b01ce651a47948463689d7f1e715e1471952b92e3e45b4191412e28f"
+  },
+  "parts": [
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.001",
+      "bytes": 86895595,
+      "sha256": "2a3e4bad90dee9a5569c4da17088a97eb2b1a210fa006531b35231448fdaf61a"
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.002",
+      "bytes": 86895595,
+      "sha256": "337ab4522b8edc6585494aee380ff989bc9468409a81fa0aa64cc4d0da46387d"
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.003",
+      "bytes": 86895595,
+      "sha256": "b6191593edb36090f45d75203535059faab298724ced842e759645fe4b68b2f6"
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.004",
+      "bytes": 86895592,
+      "sha256": "70bffae37e1c411ed8c4f06c6a4d1f04b7c0b3ffd1a1f864924adef974f27f3a"
+    }
+  ],
+  "schema": "srw3-f-style-distribution-v1",
+  "game_runtime_verified": false,
+  "chd_native_verify": true,
+  "chd_roundtrip_tracks_byte_identical": true,
+  "zip_crc_and_reassembly_verified": true,
+  "source_bundle_files": 126,
+  "source_zip_clean_rebuild_core_wrapper_identical": true,
+  "source_commit_full_changed_body_readback": true,
+  "documents": [
+    {
+      "name": "BUILD.json",
+      "bytes": 1988,
+      "sha256": "235c93a8795255a889b37ac4a3e09d15e21fcfdb0eb35c432679975fe468fc5b"
+    },
+    {
+      "name": "INIT_TEST.json",
+      "bytes": 447,
+      "sha256": "98064058b0f08261929102f1a381704647f7699648efe2dd689c7b67f1c7df24"
+    },
+    {
+      "name": "MEDIA.json",
+      "bytes": 2970,
+      "sha256": "4936eb6d6c0b647fbd7cc4e17d00df23dfdd4818369ee2c976e07107ea419008"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 2240,
+      "sha256": "a3b1e38553a5408e288e67f3400d8e130e33f10de3360b76fd26cfb6339077a4"
+    },
+    {
+      "name": "SOURCE_MANIFEST.json",
+      "bytes": 34543,
+      "sha256": "7d3c9d6aa474c8d05462abb438ca2e946b4db57bf29f4def6d3d3cf7ff0448fd"
+    },
+    {
+      "name": "SRW3_MOD_v1.2_source.zip",
+      "bytes": 315838,
+      "sha256": "94ab9cdd32de154c6a42bf772f3e0b21b94232d9f1d72c42ba8ef7731ceb06cf"
+    },
+    {
+      "name": "STATIC_VERIFICATION.json",
+      "bytes": 1471,
+      "sha256": "494de32030eb7f55963d2d99cf87512d2ba7de018e7d61717abade31cb8eea2a"
+    }
+  ],
+  "verified_at_utc": "2026-11-02T23:12:00Z",
+  "folder_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+  "authorization": "Slack 1793659910.126839",
+  "old_artifacts_preserved": true,
+  "shared_scope_unchanged": true,
+  "source_archive_scope": "126-file authored-source/reproduction dependency snapshot at source_commit, not a complete repository history",
+  "drive_files": [
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.001",
+      "unprefixed_name": "SRW3_MOD_v1.2_TEST.zip.001",
+      "file_id": "1UA-pFGjE2S8Gg_efWuTZjmBojRHXWXT9",
+      "url": "https://drive.google.com/file/d/1UA-pFGjE2S8Gg_efWuTZjmBojRHXWXT9/view?usp=drivesdk",
+      "bytes": 86895595,
+      "sha256": "2a3e4bad90dee9a5569c4da17088a97eb2b1a210fa006531b35231448fdaf61a",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.002",
+      "unprefixed_name": "SRW3_MOD_v1.2_TEST.zip.002",
+      "file_id": "1sL1hcNYvdlmJFjJZuwAN_lN9bgsxPvJa",
+      "url": "https://drive.google.com/file/d/1sL1hcNYvdlmJFjJZuwAN_lN9bgsxPvJa/view?usp=drivesdk",
+      "bytes": 86895595,
+      "sha256": "337ab4522b8edc6585494aee380ff989bc9468409a81fa0aa64cc4d0da46387d",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.003",
+      "unprefixed_name": "SRW3_MOD_v1.2_TEST.zip.003",
+      "file_id": "1FBpK2lFCMz3SArwS-TQohkJ81c85IT9M",
+      "url": "https://drive.google.com/file/d/1FBpK2lFCMz3SArwS-TQohkJ81c85IT9M/view?usp=drivesdk",
+      "bytes": 86895595,
+      "sha256": "b6191593edb36090f45d75203535059faab298724ced842e759645fe4b68b2f6",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_MOD_v1.2_TEST.zip.004",
+      "unprefixed_name": "SRW3_MOD_v1.2_TEST.zip.004",
+      "file_id": "1D655vCfXpYqEEg7QcQvW-LaNao-apRuJ",
+      "url": "https://drive.google.com/file/d/1D655vCfXpYqEEg7QcQvW-LaNao-apRuJ/view?usp=drivesdk",
+      "bytes": 86895592,
+      "sha256": "70bffae37e1c411ed8c4f06c6a4d1f04b7c0b3ffd1a1f864924adef974f27f3a",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_BUILD.json",
+      "unprefixed_name": "BUILD.json",
+      "file_id": "1Fkh8kN6mcd8ZsKjGTPu4bjszymApaeYB",
+      "url": "https://drive.google.com/file/d/1Fkh8kN6mcd8ZsKjGTPu4bjszymApaeYB/view?usp=drivesdk",
+      "bytes": 1988,
+      "sha256": "235c93a8795255a889b37ac4a3e09d15e21fcfdb0eb35c432679975fe468fc5b",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_DELIVERY_MANIFEST.json",
+      "unprefixed_name": "DELIVERY_MANIFEST.json",
+      "file_id": "1uA71KiitJQhrd5WsvgSk78RodO92f6nV",
+      "url": "https://drive.google.com/file/d/1uA71KiitJQhrd5WsvgSk78RodO92f6nV/view?usp=drivesdk",
+      "bytes": 2483,
+      "sha256": "3ffb2bcd30d492f45c3cea0588227a45afdfa4a4b79f76d506d25c05681b952b",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_INIT_TEST.json",
+      "unprefixed_name": "INIT_TEST.json",
+      "file_id": "1XbVLUGMtujG-rCMsN3L0xJI_2UGuUIKb",
+      "url": "https://drive.google.com/file/d/1XbVLUGMtujG-rCMsN3L0xJI_2UGuUIKb/view?usp=drivesdk",
+      "bytes": 447,
+      "sha256": "98064058b0f08261929102f1a381704647f7699648efe2dd689c7b67f1c7df24",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_MEDIA.json",
+      "unprefixed_name": "MEDIA.json",
+      "file_id": "1dX7C-WoeAT3XRZ6gnqu346rPkHiQ3_Ae",
+      "url": "https://drive.google.com/file/d/1dX7C-WoeAT3XRZ6gnqu346rPkHiQ3_Ae/view?usp=drivesdk",
+      "bytes": 2970,
+      "sha256": "4936eb6d6c0b647fbd7cc4e17d00df23dfdd4818369ee2c976e07107ea419008",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_README.txt",
+      "unprefixed_name": "README.txt",
+      "file_id": "1uxN84VepuIZrmqZSlb5UF5ZUex3AETsX",
+      "url": "https://drive.google.com/file/d/1uxN84VepuIZrmqZSlb5UF5ZUex3AETsX/view?usp=drivesdk",
+      "bytes": 2240,
+      "sha256": "a3b1e38553a5408e288e67f3400d8e130e33f10de3360b76fd26cfb6339077a4",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_SOURCE_MANIFEST.json",
+      "unprefixed_name": "SOURCE_MANIFEST.json",
+      "file_id": "1IT8oVoFXqM1QgzpcU8vu7mx06_KbPviu",
+      "url": "https://drive.google.com/file/d/1IT8oVoFXqM1QgzpcU8vu7mx06_KbPviu/view?usp=drivesdk",
+      "bytes": 34543,
+      "sha256": "7d3c9d6aa474c8d05462abb438ca2e946b4db57bf29f4def6d3d3cf7ff0448fd",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_SRW3_MOD_v1.2_source.zip",
+      "unprefixed_name": "SRW3_MOD_v1.2_source.zip",
+      "file_id": "1R0tCLQ1Web3ekoLwl7ViC7gOnegqJFV7",
+      "url": "https://drive.google.com/file/d/1R0tCLQ1Web3ekoLwl7ViC7gOnegqJFV7/view?usp=drivesdk",
+      "bytes": 315838,
+      "sha256": "94ab9cdd32de154c6a42bf772f3e0b21b94232d9f1d72c42ba8ef7731ceb06cf",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    },
+    {
+      "name": "SRW3_v1.2_STATIC_VERIFICATION.json",
+      "unprefixed_name": "STATIC_VERIFICATION.json",
+      "file_id": "1vwBiMPFbDBYbD-FZZLeJt8jPOAkI_UMq",
+      "url": "https://drive.google.com/file/d/1vwBiMPFbDBYbD-FZZLeJt8jPOAkI_UMq/view?usp=drivesdk",
+      "bytes": 1471,
+      "sha256": "494de32030eb7f55963d2d99cf87512d2ba7de018e7d61717abade31cb8eea2a",
+      "parent_id": "1mjj6F28widdM55wI1l_3lDpgJW2uImFR",
+      "shared": false,
+      "full_download_byte_equal": true
+    }
+  ],
+  "readback_verification": "Each of 12 uploaded files downloaded by parent worker and compared byte-for-byte. Rejoined ZIP hash/CRC and extracted CHD hash also verified."
+}

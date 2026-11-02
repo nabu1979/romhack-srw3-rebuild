@@ -43,3 +43,9 @@ python build_media.py --track1 '/path/private/v11 (Track 1).bin' --track2 '/path
 ## 試用の確認項目（未確認）
 
 対応DuckStationの8 MiB RAM設定でcold boot。旧savestateは使用しない。通常攻撃・移動後・敵反撃／防御／回避、命中／MISS／0／撃破／連続戦闘、取消・武器再選択、通常演出と終了後イベントを確認する。確認画面から直ちに入力可能か、Fと同じ位置・字体・色・減少速度・同期・消え方か、元の資源・報酬・撤退会話・シナリオが維持されるかを確認する。実時間・全MAP・実画面一致はこの静的検証だけで合格扱いにしない。
+
+## 保存済み成果物
+
+2026-11-03、本人承認済みの既存非公開Driveへ、試用CHDの4分割ZIPとsource ZIP・説明・検証資料を新規保存しました。[保存先／各file名・hash・再取得検証](DISTRIBUTION.json)。全12fileを再取得して全byte一致、共有範囲不変更・旧版保持を確認済みです。外部資料名には識別用`SRW3_v1.2_`prefixが付きます（内容はmanifestの元名と同一）。source ZIPはcommit `fe329de777496d3489fe803b42f7347448713ac8` の修正source＋再現依存126fileで、展開後の再buildで同じcore/wrapperを確認しました。
+
+F原EXEについても[準備順の直接比較](PREPARATION_VERIFICATION.json)を補強しました。実装・媒体の変更はありません。実画面の本人受入は引き続き未確認です。
