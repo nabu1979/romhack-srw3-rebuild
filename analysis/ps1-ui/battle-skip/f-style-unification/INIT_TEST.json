@@ -1,0 +1,14 @@
+{
+  "schema": "srw3-f-style-independent-init-test-v1",
+  "passed": true,
+  "core_sha256": "4577ff65f99fcf75ee53a025db518b8f26fcc450081697a76e77e200741f0873",
+  "old_init_instructions": 7259,
+  "new_init_instructions": 11880,
+  "old_metadata_identical": true,
+  "new_state_zero": true,
+  "adjacent_state_unchanged": true,
+  "abi_preserved": true,
+  "code_payload_unchanged": true,
+  "old_init_called_once": true,
+  "game_runtime_verified": false
+}

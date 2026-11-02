@@ -1,0 +1,63 @@
+{
+  "schema": "srw3-f-native-display-static-v1",
+  "F_revision": "1c85e09cc2921533a2862e0a8ee80497687b5551",
+  "SRW3_revision": "6f8c633f5d7e9edb1cf815f1d03f5bf0807ceb45",
+  "source_media": "accepted SRW3 MOD v1.1 plus original F diagnostic input",
+  "roots_byte_equal": [
+    {
+      "name": "numeric",
+      "F": "0x12ba",
+      "SRW3": "0x133a",
+      "bytes": 182,
+      "sha256": "de096450d4467bb669992d15ae884f8b008d98e9751c42544691252d2bb19913"
+    },
+    {
+      "name": "gauge",
+      "F": "0x1521",
+      "SRW3": "0x15b1",
+      "bytes": 162,
+      "sha256": "8724db8ce41f47cf97bdfb8339c569a99958178cbca5ca972e9e15c05f2d3604"
+    }
+  ],
+  "fixedpoint_renderer48B_equal": {
+    "F": "8005B7B8",
+    "SRW3": "8005C814",
+    "rule": "signed16 shifted16 then arithmetic19 = 1/8px"
+  },
+  "FA44_prefix24B_equal": {
+    "F": "800620FC",
+    "SRW3": "800632FC"
+  },
+  "metadata": {
+    "F_sha256": "97cf3ed6c712958f6ec3ed1126f54d04b218e93f7cbd5b5baa8b285b8893ab7b",
+    "SRW3_sha256": "35108aea52ca9ae99c2370d015049d341ebd58cd51b4329d6feca28071b01296",
+    "bytes": 782,
+    "changed_bytes": [
+      2,
+      16,
+      30,
+      44,
+      58,
+      72,
+      86,
+      100,
+      114,
+      128,
+      142,
+      156,
+      658,
+      690,
+      722
+    ],
+    "numeric_palette_row": [
+      16,
+      13
+    ],
+    "gauge_white": [
+      "FFBD",
+      "FFFF"
+    ]
+  },
+  "execution": "static original byte/instruction comparison only",
+  "runtime_verified": false
+}

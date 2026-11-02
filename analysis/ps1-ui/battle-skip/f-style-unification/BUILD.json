@@ -1,0 +1,114 @@
+{
+  "schema": "srw3-f-style-component-v1",
+  "input_sha256": {
+    "SLPS_025.30": "1793dbf71adb27fbe32539751b606d69c4c3e0e12777c456edf7bde4424ba6cf",
+    "SRW3MOD.EXE": "0cddd330874c87ee1ba089c2d479397b17e59291c608e1f52fea43659d9faca1",
+    "SKIP.BIN": "5b14df47bac8dbd9bd2390243a5a9ba983d3da7621dcbf692a57b43405817be7"
+  },
+  "wrapper_reproduced": true,
+  "core_sha256": "4577ff65f99fcf75ee53a025db518b8f26fcc450081697a76e77e200741f0873",
+  "wrapper_sha256": "5d4f1ffec1acea270da1f3dd5a9a303233358c2ada9a1d2ef7bbab567a19b841",
+  "metadata_sha256": "97cf3ed6c712958f6ec3ed1126f54d04b218e93f7cbd5b5baa8b285b8893ab7b",
+  "core_bytes": 65536,
+  "display_code_bytes": 6748,
+  "display_state_bytes": 4608,
+  "display_entries": {
+    "step": 2149580800,
+    "prepare": 2149584760,
+    "window_template": 2149586256
+  },
+  "new_owners": [
+    [
+      2149711872,
+      2149716480
+    ],
+    [
+      2149597184,
+      2149597966
+    ],
+    [
+      2149580800,
+      2149587548
+    ]
+  ],
+  "existing_owners": [
+    [
+      2149588992,
+      2149597184
+    ],
+    [
+      2149601536,
+      2149646336
+    ],
+    [
+      2149646336,
+      2149648416
+    ],
+    [
+      2149662720,
+      2149662848
+    ],
+    [
+      2149679104,
+      2149682208
+    ],
+    [
+      2149687296,
+      2149687424
+    ],
+    [
+      2149691392,
+      2149691648
+    ],
+    [
+      2149695488,
+      2149695504
+    ],
+    [
+      2149695744,
+      2149695872
+    ],
+    [
+      2149699584,
+      2149699664
+    ],
+    [
+      2149703680,
+      2149703776
+    ],
+    [
+      2150629376,
+      2155872256
+    ]
+  ],
+  "changed_adapters": [
+    [
+      0,
+      6748
+    ],
+    [
+      16384,
+      17166
+    ],
+    [
+      6912,
+      6980
+    ],
+    [
+      9584,
+      9756
+    ],
+    [
+      10112,
+      10496
+    ],
+    [
+      10544,
+      10588
+    ]
+  ],
+  "all_30_hooks_preserved": true,
+  "unrelated_core_preserved": true,
+  "game_runtime_verified": false,
+  "original_calculation_and_commit_unchanged": true
+}
