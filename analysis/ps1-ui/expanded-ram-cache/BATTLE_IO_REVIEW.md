@@ -1,14 +1,14 @@
-# 戦闘関連I/O：現行処理と8 MiB向け設計比較
+# 戦闘I/Oの解析結果と不採用方式
 
-## 現在地（配布後の回帰修正）
+現在は[音楽raw chunk保持](music-chunk-cache-native/README.md)と[原画像経路](image-bypass-diagnostic/README.md)を採用しています。以下は旧resident設計の比較根拠で、進行中の実装計画ではありません。
 
-本書の設計を受け、既知unit windowの機体・顔の正規化画像と通常曲source/sequenceの共有5 MiB resident方式を実装した。BGM曲替/stop/resetの既知3close通知まで含む最終v2を生成・媒体整合確認・非公開4分割保存・全byte再取得照合済み。配布後、本人から初回ロゴから無音・1話会話が進まないとの報告を受けた。本人指定の全画面方針を維持し、音楽ジョブの完了とslot再利用を切り離す局所是正を実装した。元音楽stageを接続した命令モデルでheader保持・open呼出・queue排出を確認し、v3媒体を生成・verify・再抽出全byte照合し、非公開Driveの4分割も全byte再取得/再結合確認した。端末上の原因確定・修復成功・速度改善はまだ主張しない。実装正本は[機体](image-resident-native/README.md)・[顔](face-resident-native/README.md)・[共有pool](music-resident-native/shared_pool/README.md)・[音楽](music-resident-native/README.md)。以下の比較/提案は採用判断の記録として保持し、現在の未着手状態を意味しない。
+## 採用結果と残った限界
 
-## 設計時の判断
+正規化画像と音楽source/sequenceの共有5 MiB resident方式は媒体整合を確認して配布しましたが、無音・会話停止、後にはunit statusの遅延・誤表示・敵phase切替停止が報告されました。queue・slotの局所是正と命令モデル一致だけでは端末症状の解消を証明できませんでした。
 
-汎用raw cacheの統合・媒体buildは停止した。`cd-cache-native/` は孤立controllerと命令モデルだけで、配布CHDには入っていない。ここではユニット選択・関連画面・戦闘時の既存再利用を先に確認し、追加RAMで処理方式そのものを変える候補を比較する。正規化画像と曲sourceの常駐設計が承認され、画像A→B→Aを最初の単位として隔離実装を開始した。音楽は画像の確認後に進む。汎用rawcache統合は再開しない。
+音楽はdirect pointer・SDK/copy/open/close/poll変更を取り外し、成功読込raw chunkを元lowRAMへ戻す方式へ変更。画像はload/draw・normalizer計9patchを外し、原経路へ戻した媒体を2026-10-25に本人が受け入れました。詳細な原因の単一確定ではありません。失敗版のsourceと試験は保持します。
 
-原2 MiBの制約下で成立する処理を「悪い実装」とは扱わない。一方、原処理だから必ず残すとも扱わず、同じゲーム結果・表示・音声を維持して除ける再読込み・再展開・再変換を対象にする。既に合理的な再利用は変更しない。起動からメーカーlogoまでの待ちは原版比較により完全に対象外。
+起動logoまでの待ちは原版でも同等との本人確認により対象外です。以下のsource上の再利用条件は、実操作の読込回数や速度の実測とは区別します。
 
 ## 確認できた既存の再利用
 
@@ -46,27 +46,16 @@
 | **複数画像の正規化済みresident管理** | 再readに加えてLZ展開・descriptor/画素/palette再変換 | 非破壊upload経路、ID/context、VRAM owner管理が必要。総展開量は未測定 |
 | **複数曲のsource/sequence resident管理** | A→B→A等の再read、設計次第で中間copy | SPU容量/handle寿命、bank共有・転送・再生状態を別管理する必要 |
 
-## 推奨する次の判断
 
-単に汎用cacheを先に完成させるのでなく、**ユニット選択で使う複数の顔・機体素材を正規化済みで保持し、ID/contextとともに直接切替える設計**を第一候補として比較する。画像は既にRAM pointerで表示する入口があり、CD待ち以外の反復加工も減らせる。初回は要求時だけ準備し、起動時全件先読みはしない。
+## 旧resident設計で重要だった依存条件
 
-音楽は同曲guardを保持し、**別曲へ替えた後に戻る場合**の複数source保持を次候補にする。全曲常駐やSPU増量を前提にしない。raw cacheは共通fallback/低変更量の代案として残すが、全ての結論をcacheに収束させない。
+- 不変payloadと配置依存descriptorを分け、asset ID、媒体版、format、正規化段階を照合する。原builderは上書き変換を行うため二重加工を避ける。
+- 追加RAMでもSPUは512 KiBのまま。sequence/bankはSDKがsource pointerを保持するため、upload完了だけでは解放できない。
+- 実装時は使用中entryのpin、close完了、世代、容量不足時fallbackが必要。共有5 MiBという上限は全画像常駐可能の証明ではない。
+- `932,572 B`はP_FACE＋P_ROBOTのarchive合計であり、展開・正規化後の総量ではない。
+- 機体の原RAM pointer枝は直前IDの配置contextも参照する。素材pointerだけ差し替えて同じ表示になるとは限らない。
+- sequence `80055CD0→800F1E6C`、`800F1E74→800F3F8C`、`800F4050/800F41B8/800F41D0/800F41D4`は元pointerと再生位置を保持。bank `800FC08C→800FC46C→800FC590`もheader pointerを保持する。
+- sequence close `800F1808→800F168C`はhandle/voiceをclearし、限定読取ではsourceをfreeしない。bank close `800FBC8C→800FBD0C`はhandle印とSPU allocationを解放する。
+- 正規化の不変側はdescriptor相対offset/寸法、幅、4bpp nibble、palette endian/bit15/先頭色0。動的側はVRAM矩形、UV/CLUT、XY、表示枠、ID配置補正（`80073950..80073A84`、`8007884C/80078884`対`80073AC8..80073C38`、`8006F628..8006F6B8`）。
 
-次実装を選ぶ際の最小確認は、同一素材/曲への戻りで原出力が一致すること、変換二重適用がないこと、使用中entryを追い出さないこと、容量不足で元経路へ戻れること、戦闘skip・通常操作・保存を維持すること。短縮秒数・効果順位はまだ実測値として提示しない。以下の常駐方式で実装を進める。
-
-## 常駐管理の実装方針（進行中）
-
-- **単位**：任意の256 KiB sector枠でなく、画像assetまたは曲sourceの実サイズを持つentryとする。媒体版・asset種別/ID・元範囲・format・正規化段階・長さを識別し、誤版や二重変換を拒否する。
-- **容量**：追加RAMのうち初期上限5 MiBを共有poolとし、既存skip core・管理情報・一時処理用の余裕を別に残す。画像用/曲用を先に固定分割せず、実サイズと使用状況で配分する。932,572 Bは圧縮archive量なので、全画像常駐可能という容量証明にはしない。
-- **初回**：要求されたassetだけ元の読込み/処理で準備する。正規化完了後の不変payloadを保持し、失敗/途中状態は公開しない。起動時一括先読みはしない。
-- **再選択**：不変payloadは再変換せず、選択ID・配置context・転送先を正規に切り替える。VRAM/SPUへの必要転送とゲームの完了通知を一回だけ行う。
-- **寿命**：描画/upload/CD/SPU処理が参照中のentryをpinし、完了後に解放可能にする。画面/MAP切替で無条件全破棄せず、同一媒体の不変entryは保持。古い/使われないentryから追い出し、必要なら頻度を減衰付きで加味する。
-- **不成立時**：大きすぎるasset、未対応format、owner不一致、容量不足は元処理へ戻す。既存データやゲームsaveを書き換えて成立させない。
-
-最小の次実装単位は画像の二つの既知assetをA→B→Aと切り替え、Aの再選択でCD/LZ/不変変換を呼ばず同じ描画用payloadと正しいID/contextへ戻ることを確認するもの。生のVRAM画面や動的menu packetをcacheせず、配置依存descriptorと不変素材を分ける。続いて同じ所有権管理で音楽sourceのA→B→Aを扱う。これは実装の入口案であり、現在の配布物には追加していない。
-
-画像の分離は限定源でさらに具体化できる。不変側はdescriptor相対offset/寸法のbyte順、format由来の幅、4bpp画素nibble順、palette endian/bit15/先頭色0の正規化。切替時に作る側はVRAM矩形、UV/CLUT、画面XY、表示枠descriptor、機体ID由来配置補正である（`80073950..80073A84`、`8007884C/80078884` 対 `80073AC8..80073C38`、`8006F628..8006F6B8`）。完成済み描画packetのcacheではなく、**正規化pixel/palette＋相対offset/寸法＋asset ID**を保持し、配置計算・LoadImage・packet作成を選択時に行う設計とする。
-
-音楽sequenceの直接切替にもsource根拠がある。`80055CD0→800F1E6C` は既存sequenceのpointerを渡し、`800F1E74→800F3F8C`、`800F4050` と `800F41B8/800F41D0/800F41D4` がsequence objectへ元pointerと開始/繰返し位置を保存する。SDKが全sequenceを内部複製する契約ではないため、曲別のsequenceを追加RAMへ保持し、open時のpointerを切替える構成が候補になる。**再生handleが参照するentryはclose完了まで固定し、追出し禁止**とする。原の単一RAMbufferへの再copyを減らす余地があり、単なるCD sector cacheとは別の改善である。SPU音色bankの容量・転送・handle管理は別に残るため、主RAM常駐だけで全音声切替処理を省略するとはしない。
-
-bankも `800FC08C→800FC46C→800FC590` が入力header pointerをhandle表へ保持するので、upload後すぐsourceを追い出す設計は採らない。元sequence close `800F1808→800F168C` はhandle/voice状態をclearし、限定読取ではsource本体をfreeしない。bank close `800FBC8C→800FBD0C` はhandle印とSPU allocationを解放する。初版候補は曲sourceをMAP跨ぎで保持し、active sequence/bankをpinしつつ、旧handle stop/close→新open/upload/startを維持する方式。bank parseがsource内を書き換える範囲、absolute pointerと実使用サイズは実装前の限定確認事項として残す。全曲SPU常駐やhandleの無制限温存は提案に含めない。
+[機体resident](image-resident-native/README.md)／[顔resident](face-resident-native/README.md)／[共有pool](music-resident-native/shared_pool/README.md)／[音楽resident](music-resident-native/README.md)には当時の実装契約と検証を残します。これらを現在の採用方式と混同しません。

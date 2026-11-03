@@ -53,3 +53,5 @@ python build_media.py --track1 '/path/private/v11 (Track 1).bin' --track2 '/path
 2026-11-03、本人承認済みの既存非公開Driveへ、試用CHDの4分割ZIPとsource ZIP・説明・検証資料を新規保存しました。[保存先／各file名・hash・再取得検証](DISTRIBUTION.json)。全12fileを再取得して全byte一致、共有範囲不変更・旧版保持を確認済みです。外部資料名には識別用`SRW3_v1.2_`prefixが付きます（内容はmanifestの元名と同一）。source ZIPはcommit `fe329de777496d3489fe803b42f7347448713ac8` の修正source＋再現依存126fileで、展開後の再buildで同じcore/wrapperを確認しました。
 
 F原EXEについても[準備順の直接比較](PREPARATION_VERIFICATION.json)を補強しました。実装・媒体の変更はありません。本人受入は上記のとおり完了しました。追加の独立実画面検証や個別試験結果を示すものではありません。
+
+現在の保存先は[完成受入版v1.2フォルダ](https://drive.google.com/drive/folders/1BWurew1XA8cSIKq3vFNS8CYTYJoA94qD)です。Drive整理後もfile ID・内容・hashは不変です。[配布版索引](../../../../DISTRIBUTION_STATUS.md)。

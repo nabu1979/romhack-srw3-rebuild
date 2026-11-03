@@ -1,18 +1,16 @@
-# Android／PortMaster研究・固定成果
+# Android／PortMaster研究
 
-現在の本筋は[8 MiB CHD単体版](README.md)です。この索引は既存実装・検証・再現手順を研究として保持するもので、APK／PortMasterの追加開発・再配布・最終再検討を予定するものではありません。原文中の「次」「現在」「承認待ち」は当時の記録であり、現行要件を上書きしません。元パス・ソース・成果物は削除しません。
+現在の完成品は[8 MiB CHD v1.2](README.md)です。ここは別runtimeの研究結果・再現入口です。APK／PortMasterの追加開発・再配布は停止しています。過去資料の次工程は現在の作業指示ではありません。
 
-以下は保持しているAndroid／PortMaster成果です。CHD版へ全機能を移植済みという意味ではありません。
+## 到達点と残る制約
 
-**移動後の攻撃をv8で修正：** 通常UIで□非受理を再現し、確認画面の正規caller認証漏れを是正。同入力の通常○と新版□で元結果・資源を保持し、数字表示→MAP復帰→通常操作→正常終了まで確認しました。署名APK生成・構成検証済み、Drive保存承認待ちです。新指示によりAPK/PortMaster成果を保持し、CHD単体でskipを実装する方法の再検討へ切り替えます。検討後の実装指示を受け、元の計算・結果確定を維持するCHD単体版の配置・読込方式から実装を進めます。旧高RAM配置は再利用せず、**8 MiB RAM設定を有効にした対応DuckStation向け**に追加コードを拡張RAMへ読み込む方式で実装します。CHDだけでRAM設定を有効化するものではありません。追加読込み前に独立したRAM bankを検査し、不成立時はskip用フックを公開せず通常ゲームへ戻す設計です。エミュレータ取得は中止し、媒体の静的・構造・差分・CHD整合確認をこちらで行い、実動確認は本人が行います。完成前に動作検証済みとは表記しません。[v8原因と確認範囲](public/android-baseline/MOVED_ATTACK_V8.md)。v7の背景修復・くっきりした画質を保持。Android端末でのv8確認・音声安定性は未確認です。
+- Linux x86-64：固定psxrecompとheadless software GPUでタイトル、第1話操作、通常戦闘・MAP復帰、中断保存とcold Continueを確認。未変換RAM/segment aliasのinterpreter fallbackは残ります。[初期実測](analysis/linux-native/X86_RECOMPILE_20261018.md)。
+- Android：本人端末のv2で起動と初期skipを確認。その後の□受付不能・FPS低下・ぼやけを受け、v4で戻る／⋮メニューとnearest整数表示を追加。v6は自軍撤退callbackの深さ誤認を修正し、端末ログで3回のskip完了を確認。v7は武器menu背景、v8は移動後攻撃の確認callerを修正しました。[全体](public/android-baseline/README.md)／[v6](public/android-baseline/SKIP_FIX_V6.md)／[v8](public/android-baseline/MOVED_ATTACK_V8.md)。
+- v8は同入力の通常○／新版□で結果・資源・MAP復帰・操作・正常終了を限定確認し、署名APK生成・構成を検証しました。Android端末でのv8と音声安定性は未確認です。以後の本筋はCHDへ移りました。
+- PortMaster v25：依存5libと初回設定を同梱した本人用ZIP。起動は`SRW3 Skip v25.sh`、本人所有CHDは別途配置し、利用者のコンパイラは不要。28,240,923 bytes。[配布・使い方](analysis/linux-native/checkpoints/portmaster-v25-20261024/README.md)。
+- v4試用ZIPの起動は`SRW3 Native Trial.sh`。v17は内部成果の固定保存で、依存同梱インストーラーではありません。旧版の手順・manifestを混用しません。
 
-**自軍側撤退の不具合を限定修正：** v5ログで、2回目のskipは入力・元計算まで成立する一方、自軍側の撤退callbackを敵側専用の深さ条件で拒否していることを確認しました。Binding/Machineを既知の自軍・敵軍それぞれの相対深さへ是正し、旧版で失敗するfocused試験と新版の有限鎖・重要な拒否条件を確認。v6を生成・構成検証し、旧版を残してDrive保存・全byte読戻し一致を確認しました。その後のv6端末ログで3回のskip完了を確認しましたが、後続の別の再受付問題が残っています。[v6原因と修正範囲](public/android-baseline/SKIP_FIX_V6.md)。音声処理・受入れ済みnearest整数表示は変更しません。武器menuの描画破損は上記v7でローカル再現・修正確認しました。
-
-**Androidの本人報告を受けた不具合修正中です。** v2は本人端末で起動・初期の戦闘省略を確認済みですが、途中の□受付不能・FPS低下・ぼやけが報告されています。未配布v3の限定再受付修正・nearest整数表示を含むv4に、Androidの戻る／右上⋮から「再開・初期画面へ戻る（未保存警告）・ログ保存」へ進む経路を実装しました。F7等のデスクトップ専用案内をAndroidから除去しました。[Android現在地](public/android-baseline/README.md) ／ [v4メニュー設計・限界](public/android-baseline/MENU_V4.md)。v4署名APK生成・構造検証とnavigation gateの18確認は完了、本人承認後に旧版を残してDriveへ保存し、全bytes再取得一致を確認しました。端末実動は未確認です。□とFPSの問題が解消したとはしていません。
-
-既存v25の確認範囲は下表に保持します。全戦闘・全campaignを含む案件全体の完成、または携帯実機の動作保証という意味ではありません。
-
-配布物：`agent-work / SRW3_PortMaster_skip_v25_20261024.zip`（28,240,923 bytes）。起動は **`SRW3 Skip v25.sh`**、同階層の `srw3-skip-v25/` にruntime・必要ライブラリ・初回設定を同梱します。利用者側のコンパイラは不要。対応する本人所有CHDは別途配置する形式で、ROM/CHD・retail BIOS・セーブは同梱しません。旧v17/v4と旧保存は保持しています。[配布記録と使い方](analysis/linux-native/checkpoints/portmaster-v25-20261024/README.md)
+## PortMaster v25の確認範囲
 
 | 項目 | 確認できたこと | 境界・未確認 |
 |---|---|---|
@@ -32,15 +30,14 @@
 | 命中0候補全体・原計算と表示の境界 | [候補索引](analysis/linux-native/ps1-hit-zero-candidate-v1/README.md) |
 | ARM64の固定工具・全TU build・QEMU・package再現 | [ARM準備・検証README](analysis/linux-native/checkpoints/arm64-v4-20261021/preparation/README.md) |
 | 復元に使う保存済みチェックポイント | [v8保存manifest](analysis/linux-native/checkpoints/v8-fallback-20261020/manifest.json) ／ [復元・build検証](analysis/linux-native/checkpoints/build-resumption-20261020/REPORT.md) |
-| 今回の自作コード回帰 | [Machine連続回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json) ／ [Binding復元回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/BINDING_RECOVERY_20261023.json) |
-| UI改善・SFC比較・過去の停止／再開経緯 | [旧README全文と詳細資料への索引](README_HISTORY_20261023.md) |
+| 自作コード回帰 | [Machine連続回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/MACHINE_CHAIN_REGRESSION_20261023.json) ／ [Binding復元回帰](analysis/linux-native/ps1-hit-zero-candidate-v1/hp-pair-checkpoint/b9-continuation-v4/BINDING_RECOVERY_20261023.json) |
+| UI改善・SFC比較・不採用理由 | [研究結果の索引](RESEARCH_RESULTS.md) |
 
 復元には本人所有の入力媒体と承認済み非公開バックアップが必要です。repoだけでゲームを生成できるとはしていません。古いbackupの実行ファイル・PSTを最新候補のものと取り違えず、manifest/hashと対象versionを照合します。元入力・既存save・旧候補を保持し、新しいbuildと試験は隔離します。
 
 旧v4試用ZIPの起動スクリプトは **`SRW3 Native Trial.sh`**。`srw3/` と同じ階層に展開する試用手順はZIP内の説明を参照してください。初回設定用scriptの直接起動を通常の起動手順とはしません。新しい固定v17は内部成果の版固定保存であり、依存ライブラリを同梱した単独インストーラーではありません。
 
 
-## 当時の要件側の経緯
 
-自軍側撤退の誤拒否と、skip後に武器menu背景が乱れる不具合を修正済み。追加報告の「移動後に攻撃すると□を受け付けない」は通常UIで再現し、正規確認画面への戻り先を移動前の1種類に限定していた認証漏れを修正した。同入力の通常○と新版□で元結果・資源一致、結果表示・MAP復帰・通常操作・正常終了まで確認。v8署名APKの生成・構成検証は完了し、Drive保存承認を待つ。次はAPK/PortMaster研究を保持したまま、CHD単体skipの方法を再検討する。CHD単体版は、特定エミュレーターへの限定とメモリ拡張を許容する条件のもと、8 MiB RAM設定の対応DuckStation向けに実装する。通常2 MiB領域への追加常駐配置を強行せず、追加読込み前のbank独立性検査・不成立時の通常ゲームfallback・code cache flushを必須にする。CHDだけではエミュレーターのRAM設定を変更しない。APK/PortMaster成果は保持し、v8の外部保存承認とは分ける。元VMの計算・無演出分岐・後処理・結果確定を利用し、追加表示制御による二重適用を防ぐ。エミュレータ取得を停止し、CHDの静的・構造・差分・整合確認を実施する。CHD単体版の実動確認は本人が行い、未実施の実動を検証済みとしない。第三次の戦闘skip完成後にPS1版EXへ同じ目的を適用できるよう、再現手順と作品固有の前提をrepoへ保存する。EXへの実装は、SRW3で本人による良好な実動結果が確認されてから開始する。build完了だけでは着手しない。Android端末でのv8結果と音声の安定性は未確認。画質設定・音声算法・PS1システムは変更しない。
 
+これらは本人専用の私的試作です。公開リリース・PortMaster公式収録・新規の第三者利用許諾は対象外。既存第三者ソフトのライセンス・権利表示を保全します。配布物の所在は[配布索引](DISTRIBUTION_STATUS.md)を参照してください。
