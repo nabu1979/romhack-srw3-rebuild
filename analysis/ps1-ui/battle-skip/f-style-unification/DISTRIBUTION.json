@@ -217,5 +217,13 @@
       "full_download_byte_equal": true
     }
   ],
-  "readback_verification": "Each of 12 uploaded files downloaded by parent worker and compared byte-for-byte. Rejoined ZIP hash/CRC and extracted CHD hash also verified."
+  "readback_verification": "Each of 12 uploaded files downloaded by parent worker and compared byte-for-byte. Rejoined ZIP hash/CRC and extracted CHD hash also verified.",
+  "user_acceptance": {
+    "status": "accepted_as_completed",
+    "record": "USER_VERIFICATION.json",
+    "message_id": "1793666171.791239",
+    "date_jst": "2026-11-03",
+    "unchanged_artifacts": true
+  },
+  "game_runtime_verified_scope": "Historical build-time assistant verification flag; user completion acceptance is separately recorded. No new independent runtime tests."
 }

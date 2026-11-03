@@ -1,0 +1,28 @@
+{
+  "schema": "srw3-f-style-user-acceptance-v1",
+  "version": "v1.2",
+  "status": "accepted_as_completed",
+  "source": {
+    "workspace_id": "T0C6DT4LJHH",
+    "channel_id": "D0CB4KXATJS",
+    "thread_id": "1792643599.787599",
+    "message_id": "1793666171.791239",
+    "sender": "nabu1979",
+    "exact_text": "確認した。完成品として受領するのでrepo更新してね"
+  },
+  "date_jst": "2026-11-03",
+  "accepted_artifact": {
+    "name": "SRW3_MOD_v1.2.chd",
+    "bytes": 347582245,
+    "sha256": "ec062e4f0f8fa2f0b4592221547a59888e05bdfe4f66eb5acb73b1a137309963"
+  },
+  "source_commit": "fe329de777496d3489fe803b42f7347448713ac8",
+  "distribution_record": "DISTRIBUTION.json",
+  "evidence_kind": "本人による確認・完成品受領の明示報告",
+  "individual_test_cases_reported": false,
+  "all_maps_or_battle_categories_verified": false,
+  "independent_runtime_validation_added": false,
+  "additional_work": "stopped; new explicit request required",
+  "code_and_published_media_unchanged": true,
+  "notes": "本人の受入を個別試験・全場面網羅・実測・独立検証に一般化しない。配布済みTEST名称、source ZIP、説明書は作成時点の記録として保持。"
+}

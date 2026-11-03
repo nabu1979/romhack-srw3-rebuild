@@ -1,6 +1,10 @@
-# 第3次：F方式の戦闘結果表示（v1.2 試用候補）
+# 第3次：F方式の戦闘結果表示（v1.2 完成・本人受入済み）
 
-2026-11-03 JST。基準は本人動作確認済み v1.1、repo `6f8c633f5d7e9edb1cf815f1d03f5bf0807ceb45`。新要求は Slack `D0CB4KXATJS / 1792643599.787599 / 1793659471.194839`、main反映・既存Driveへの新規保存承認は `1793659910.126839`。旧完成版と v1.1 は保持する。**候補の静的／命令モデル／媒体検証は実画面の受入完了ではない。**
+2026-11-03 JST。基準は本人動作確認済み v1.1、repo `6f8c633f5d7e9edb1cf815f1d03f5bf0807ceb45`。新要求は Slack `D0CB4KXATJS / 1792643599.787599 / 1793659471.194839`、main反映・既存Driveへの新規保存承認は `1793659910.126839`。旧完成版と v1.1 は保持する。静的／命令モデル／媒体検証の記録と、今回の本人受入報告を区別する。
+
+## 本人受入・停止
+
+2026-11-03、本人から「確認した。完成品として受領するのでrepo更新してね」との報告を受け、v1.2を完成品として受入済みにしました。具体的な試験場面・全MAP／全分類の網羅・Fとのフレーム単位比較や性能測定は報告されていないため、推測しません。コード・配布済みCHD・4分割ZIP・source ZIP・hashは変更せず、追加調査・実装は停止します。 [発言・対象媒体の記録](USER_VERIFICATION.json)。生成時の試用／TEST名称と配布済み資料は履歴としてそのまま保持する。
 
 ## 実コードで確認した差分
 
@@ -10,7 +14,7 @@
 - F current revision `1c85e09cc2921533a2862e0a8ee80497687b5551` と比較。数字script182B・ゲージscript162Bは原バイト完全一致、描画位置は双方1/8px。原script・元rendererをそのまま利用し、NEW独自の座標変換や枠先行対策は追加しない。
 - 数字・ゲージの画素／寸法／anchorも同じ。差はdescriptorのpalette16→13と3色のwhite FFBD→FFFF。v1.1私有metadataから15bytesを正規化し、独立比較したFmetadata SHAへ一致させる。ROM素材をrepoへ収録しない。
 
-## 候補の変更
+## 受入済みv1.2の変更
 
 1. MISSを表示対象に含め、Fと同じ3×5文字＋影の46描画片、既存数字atlasの白／黒の線を使う。45更新の私有scriptとnative完了signalで表示する。命中0は「0」でありMISSにしない。
 2. 命中0の旧専用script/SE15をやめ、Fと同じ通常数字rootへ接続する。
@@ -40,7 +44,7 @@ python build_media.py --track1 '/path/private/v11 (Track 1).bin' --track2 '/path
 
 `STATIC_VERIFICATION.json` は原バイト比較、`BUILD.json` はcomponent、`MEDIA.json` は全sector/readback/独立EDC-ECC/逆復元の記録。原BOOT、ISO entry、audio Track2、変更allowlist外全sectorが同じ。私有媒体・原素材・save・rawRAMはGitへ保存しない。
 
-## 試用の確認項目（未確認）
+## 試用時に提示した確認項目（項目別結果は未報告）
 
 対応DuckStationの8 MiB RAM設定でcold boot。旧savestateは使用しない。通常攻撃・移動後・敵反撃／防御／回避、命中／MISS／0／撃破／連続戦闘、取消・武器再選択、通常演出と終了後イベントを確認する。確認画面から直ちに入力可能か、Fと同じ位置・字体・色・減少速度・同期・消え方か、元の資源・報酬・撤退会話・シナリオが維持されるかを確認する。実時間・全MAP・実画面一致はこの静的検証だけで合格扱いにしない。
 
@@ -48,4 +52,4 @@ python build_media.py --track1 '/path/private/v11 (Track 1).bin' --track2 '/path
 
 2026-11-03、本人承認済みの既存非公開Driveへ、試用CHDの4分割ZIPとsource ZIP・説明・検証資料を新規保存しました。[保存先／各file名・hash・再取得検証](DISTRIBUTION.json)。全12fileを再取得して全byte一致、共有範囲不変更・旧版保持を確認済みです。外部資料名には識別用`SRW3_v1.2_`prefixが付きます（内容はmanifestの元名と同一）。source ZIPはcommit `fe329de777496d3489fe803b42f7347448713ac8` の修正source＋再現依存126fileで、展開後の再buildで同じcore/wrapperを確認しました。
 
-F原EXEについても[準備順の直接比較](PREPARATION_VERIFICATION.json)を補強しました。実装・媒体の変更はありません。実画面の本人受入は引き続き未確認です。
+F原EXEについても[準備順の直接比較](PREPARATION_VERIFICATION.json)を補強しました。実装・媒体の変更はありません。本人受入は上記のとおり完了しました。追加の独立実画面検証や個別試験結果を示すものではありません。
